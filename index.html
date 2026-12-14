@@ -254,6 +254,11 @@ details.fg[open] summary{border-color:var(--pri)}
 .fst.ok{color:var(--acc)}.fst.est{color:var(--lC)}.fst.na{color:var(--fg3)}
 .ius{font-size:11.5px;color:var(--fg3);margin-top:4px}
 .ist{margin-left:6px;font-size:10.5px;font-weight:700;padding:1px 6px;border-radius:3px;background:#fff4e0;color:#a05a00;vertical-align:middle}
+.vbox{margin:16px 0}.vbox h3{font-size:14px;margin:0 0 8px}
+.vgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:10px}
+.vcard{border:1px solid var(--line);border-left:4px solid var(--pri);border-radius:6px;padding:12px 14px;background:#fff}
+.vcard .vt{font-weight:700;margin-bottom:6px}.vcard dl{display:grid;grid-template-columns:72px 1fr;gap:4px 8px;margin:0;font-size:13px}
+.vcard dt{color:var(--fg3)}.vcard dd{margin:0}.vn{font-size:12px;color:var(--fg2);margin:8px 0 0}
 /* ===== 의료 리포트형 테마 ===== */
 :root:not([data-theme="dark"]){
   --bg:#ffffff;--card:#ffffff;--sec:#f5f7fa;--line:#e5e9ef;--line2:#d3d9e2;
@@ -510,6 +515,11 @@ function evGroup(S,p){
     src:s=>s.vendor||dtype(s)==="VND"?[3,"제조사 발표·보도"]:indep(s)?[1,"독립·외부 검증"]:[2,"논문·공식 자료 (제조사 참여 가능)"]}[EG];
   const g={};S.forEach(s=>{const [o,l]=key(s);(g[l]=g[l]||{o,a:[]}).a.push(s)});
   return Object.entries(g).sort((a,b)=>a[1].o-b[1].o).map(([l,{a}])=>`<h4 class="vg">${esc(l)} <span>${a.length}건</span></h4>${a.map(study).join("")}`).join("")}
+function varBox(p){const V=p.variants;if(!V)return"";
+  return`<div class="vbox"><h3>버전별 구분</h3><div class="vgrid">${V.map(v=>`<div class="vcard"><div class="vt">${esc(v.name)} <span class="vchip">${esc(v.version)}</span></div><dl>
+  <dt>근거 수준</dt><dd>${esc(v.level||NA)}</dd><dt>공개 연구</dt><dd>${v.studies}건</dd>
+  <dt>대표 지표</dt><dd>${v.metrics?esc(v.metrics):`<span class="dash">${NA}</span>`}${v.basis?`<div class="ius">${esc(v.basis)}</div>`:""}</dd>
+  <dt>검출 소견</dt><dd>${esc(v.findings||NA)}</dd></dl><p class="vn">${esc(v.note||"")}</p></div>`).join("")}</div></div>`}
 function verHead(p){const e=p.evidence;if(!e.current_version&&!e.version_note)return"";
   return`<div class="note" style="margin-top:12px"><b>연동 버전:</b> ${esc(e.current_version||NA)}${e.version_note?`<br>${esc(e.version_note)}`:""}</div>`}
 function byVer(S){if(!S.some(s=>s.version))return S.map(study).join("");
@@ -563,6 +573,7 @@ function detail(p){
         ${has(r.intended_use)?`<div class="kfo"><span>Intended use · 식약처</span>${esc(r.intended_use)}</div>`:""}
         ${has(t.output)?`<div class="kfo"><span>Output</span>${esc(t.output)}</div>`:""}</div>
     </div>
+    ${varBox(p)}
     <nav class="tabs" id="tabs">${secs.map(([k,ti,c],i)=>`<a href="#" data-jump="${k}" class="${i?"":"on"}">${ti}${c?`<sup>${c}</sup>`:""}</a>`).join("")}</nav>
     ${secs.map(([k,ti,,body])=>`<section class="ds" id="s-${k}"><h2>${ti}</h2>${body}</section>`).join("")}
     <p style="font-size:13px"><a href="#/">← 목록으로</a></p>

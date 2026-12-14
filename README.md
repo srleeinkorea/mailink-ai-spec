@@ -19,13 +19,12 @@
 ## 비교표
 
 <!-- TABLE:START -->
-### 흉부 (4)
+### 흉부 (3)
 
 | ID | 제품명 | 제조사 | 국내 허가분류 | 입력 데이터 | 대상부위 | 질환/상태 | 주요 기능 | CE | FDA | 처리시간 | 상세 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | 256 | **AVIEW LCS** | 코어라인소프트 | 평가유예 신의료기술 고시 확인 | 흉부 CT | 폐 | 폐결절, 폐암 | 결절 검출, 크기·상태 측정, Lung-RADS 분류 | CE MDR Class IIb (AVIEW LCS+) | 510(k) K201710 (Class II) | 확인 필요 | [보기](docs/products/256.md) |
-| 767 | **Lunit INSIGHT CXR3** | 루닛 | 혁신의료기술 고시 확인 | 흉부 X-ray | 흉부 | 폐결절, 기흉, 흉수, 경화, 무기폐, 심비대 등 10개 소견 | 흉부 X-ray 이상 소견 탐지 | CE MDR (CXR4, 2025-05), Class IIa | 510(k) K211733 (CXR Triage, Class II). CXR4는 FDA 미신청 | 약 15~20초/영상 (독립 연구 평균 15.2초, FDA 자료 ~20초) | [보기](docs/products/767.md) |
-| 768 | **Lunit INSIGHT CXR4** | 루닛 | 혁신의료기술 고시 확인 | 흉부 X-ray | 흉부 | 폐결절, 기흉, 흉수, 경화, 무기폐, 심비대 등 11개 소견 | 흉부 X-ray 이상 소견 탐지 | CE MDR (CXR4, 2025-05), Class IIa | 510(k) K211733 (CXR Triage, Class II). CXR4는 FDA 미신청 | 약 15~20초/영상 (독립 연구 평균 15.2초, FDA 자료 ~20초) | [보기](docs/products/768.md) |
+| 768 | **Lunit INSIGHT CXR** | 루닛 | 혁신의료기술 고시 확인 | 흉부 X-ray | 흉부 | 폐결절, 기흉, 흉수, 경화, 무기폐, 심비대 등 11개 소견 | 흉부 X-ray 이상 소견 탐지 | CE MDR (CXR4, 2025-05), Class IIa | 510(k) K211733 (CXR Triage, Class II). CXR4는 FDA 미신청 | 약 15~20초/영상 (독립 연구 평균 15.2초, FDA 자료 ~20초) | [보기](docs/products/768.md) |
 | 9004 | **VUNO Med-Chest X-ray** | 뷰노 | 인허가 | 흉부 X-ray | 흉부 | 흉부 이상 소견 | 이상 부위 검출·표시 | 확인 필요 | 확인 필요 | 확인 필요 | [보기](docs/products/9004.md) |
 
 ### 유방 (3)
