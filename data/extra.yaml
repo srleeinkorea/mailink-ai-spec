@@ -13,6 +13,7 @@
 "820":
   regulatory: {fda: "510(k) 획득 (Veuron-Brain-mN1)", ce: "CE (Veuron-Brain-mN1)"}
 "936":
+  evidence: {headline: "아밀로이드 PET 408명 AUC 0.988 · 민감도 95.7% · 특이도 95.6% (Sci Rep 2023)"}
   regulatory: {fda: "510(k) 획득 (Heuron Beta Amyloid)", ce: "CE (제조사 연혁)"}
 "686":
   regulatory: {mfds: "식약처 허가 제24-436호 (2024-07-01, 모델 XAIFN2211)"}
@@ -21,9 +22,11 @@
   regulatory: {mfds: "3등급 (2024-07, 혁신의료기기 2022-12 지정)", fda: "510(k) K260086 (2026-08, CadAI-B Dx)"}
   technical: {input_format: "B-mode 초음파 영상 (DICOM/RGB), 동적 영상 지원", processing_time: "프레임당 평균 0.02초 (제조사)", deployment: "온디바이스"}
 "493":
+  evidence: {headline: "확증 RCT (npj Digit Med 2023) · FDA 394건 민감도 95.5% · 특이도 98.5%"}
   regulatory: {mfds: "3등급 (2021-08, 메디컬인사이트플러스 뇌출혈)"}
   technical: {processing_time: "수 초 (제조사)", deployment: "클라우드"}
 "456":
+  evidence: {headline: "단독 AUROC 0.814 (Sci Rep 2026) · AI 보조 시 정확도 +3.6%p (917례)"}
   regulatory: {mfds: "3등급 (2024-02, 메디컬인사이트플러스 뇌경색)"}
 "137":
   regulatory: {mfds: "3등급 (2025-08)"}
@@ -35,3 +38,5 @@
   technical: {processing_time: "표준 12유도 10초 심전도 입력"}
 "714":
   regulatory: {other: "ClariQCT 자체 FDA 기록 없음 (같은 회사 ClariCT.AI·ClariPulmo는 FDA 510(k))"}
+"655":
+  evidence: {headline: "심혈관질환 2년 예측 AUC 남 0.96 / 여 0.90 (PLOS ONE 2019)"}

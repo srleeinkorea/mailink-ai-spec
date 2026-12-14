@@ -120,6 +120,17 @@ def main():
         p.setdefault("technical", {}).setdefault("integration", None)
         if not p["technical"].get("integration"):
             p["technical"]["integration"] = "maiLink 연동"
+    sa = yaml.safe_load((ROOT / "data" / "studies_add.yaml").read_text(encoding="utf-8")) or {}
+    for p in products:
+        add = sa.get(p["id"]) or {}
+        ev_ = p.setdefault("evidence", {})
+        for key in ("studies", "trials"):
+            if add.get(key):
+                ev_[key] = list(ev_.get(key) or []) + add[key]
+        if add.get("level"):
+            ev_["level"] = add["level"]
+        if add.get("studies"):
+            ev_["papers"] = sum(1 for s in ev_["studies"] if not s.get("vendor"))
     mt = yaml.safe_load((ROOT / "data" / "metrics.yaml").read_text(encoding="utf-8")) or {}
     for p in products:
         if p["id"] in mt:

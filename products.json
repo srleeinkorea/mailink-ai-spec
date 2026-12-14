@@ -18,7 +18,7 @@
     "fda": "510(k) K201710 (Class II)"
    },
    "evidence": {
-    "papers": 1,
+    "papers": 2,
     "hair_url": null,
     "level": "B",
     "headline": "초저선량 CT 283건에서 영상의학과 전문의 5명과 비교 (Lung Cancer 2022)",
@@ -40,6 +40,14 @@
       "result": "100mm³ 초과 결절 누락이 판독의보다 적음",
       "url": "https://www.auntminnie.com/clinical-news/ct/article/15711427/coreline-soft-coreline-soft-touts-clinical-results-for-aview-lcs",
       "vendor": true
+     },
+     {
+      "title": "Software with AI-derived algorithms for detecting and analysing lung nodules in CT scans: systematic review and economic evaluation",
+      "venue": "NIHR Health Technology Assessment",
+      "year": 2025,
+      "design": "체계적 문헌고찰 (AVIEW LCS+ 포함)",
+      "result": "AI 보조 시 판독 민감도 향상, 근거 질은 제한적",
+      "url": "https://doi.org/10.3310/jytw8921"
      }
     ],
     "notes": "영국 NICE DG55 폐결절 AI 평가 대상 제품.",
@@ -89,7 +97,7 @@
     "fda": "510(k) K211733 (CXR Triage, Class II). CXR4는 FDA 미신청"
    },
    "evidence": {
-    "papers": 2,
+    "papers": 5,
     "hair_url": null,
     "level": "A",
     "headline": "전향 4,752건 AUC 0.84 · 민감도 77% · 특이도 81%",
@@ -119,6 +127,31 @@
       "result": "AUC 0.93, 민감도 89%, 특이도 80% (판독의 평균 AUC 0.81)",
       "url": "https://prnewswire.com/news-releases/lunit-insight-cxr-excels-in-lung-nodule-detection---exceptional-performance-in-head-to-head-study-published-in-radiology-302036747.html",
       "vendor": true
+     },
+     {
+      "title": "Validation study of machine-learning chest radiograph software in primary and emergency medicine",
+      "venue": "Clinical Radiology",
+      "year": 2022,
+      "n": "1,960건 (1차 진료 992 · 응급실 968)",
+      "design": "독립 외부 검증, 흉부영상 전문의 2인 기준",
+      "result": "10개 소견별 AUROC 보고 (v3.1.2.0)",
+      "url": "https://www.clinicalradiologyonline.net/article/S0009-9260(22)00492-5/pdf"
+     },
+     {
+      "title": "Impact of AI-assisted CXR analysis in detecting incidental lung nodules and lung cancers in non-respiratory outpatient clinics",
+      "venue": "Frontiers / PMC",
+      "year": 2024,
+      "design": "실사용 단일기관 연구",
+      "result": "비호흡기 외래에서 우연 결절·폐암 발견에 AI 기여",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11335519/"
+     },
+     {
+      "title": "Comparison of different Lunit INSIGHT CXR software versions when reading chest radiographs for tuberculosis",
+      "venue": "PLOS Digital Health",
+      "year": 2025,
+      "design": "독립 버전 비교 (결핵)",
+      "result": "v3.9.0.1이 이전 버전보다 일부 성능 유의 향상. WHO 권고 결핵 CAD 3종 중 하나",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11999130/"
      }
     ],
     "notes": "논문 상당수는 이전 버전(INSIGHT CXR) 기준. CXR4 전용 독립 검증은 미확인.",
@@ -166,7 +199,7 @@
     "fda": "510(k) K260086 (2026-08, CadAI-B Dx)"
    },
    "evidence": {
-    "papers": 2,
+    "papers": 5,
     "hair_url": null,
     "level": "B",
     "headline": "판독의 15명·1,000영상 연구: 비전문 판독의 민감도·정확도 향상",
@@ -188,6 +221,31 @@
       "design": "단일기관 파일럿",
       "result": "세부 수치 미확인",
       "url": "https://ir.ymlib.yonsei.ac.kr/bitstream/22282913/212026/1/92542.pdf"
+     },
+     {
+      "title": "Real-time AI-CAD for breast ultrasound: a prospective, multicenter, multinational study",
+      "venue": "ASCO (학회 초록)",
+      "year": 2025,
+      "n": "75명 (한국 38 · 홍콩 37)",
+      "design": "전향 다기관·다국가, 실시간 사용",
+      "result": "전문의와 비슷한 성능",
+      "url": "https://www.asco.org/abstracts-presentations/252122"
+     },
+     {
+      "title": "Effect of an annotation-free AI system for simultaneous detection and diagnosis on breast ultrasonography: MRMC study",
+      "venue": "Ultrasonography",
+      "year": 2026,
+      "design": "다판독자 다증례 연구",
+      "result": "다양한 의료인의 진단 성능 유의 향상 (학습 67만 장)",
+      "url": "https://www.e-ultrasonography.org/journal/view.php?doi=10.14366%2Fusg.26033"
+     },
+     {
+      "title": "Effect of a real-time AI-assisted ultrasound system on BI-RADS C4 breast lesions based on breast density",
+      "venue": "Cancers",
+      "year": 2026,
+      "design": "후향 연구",
+      "result": "치밀 유방에서 진단 지표 개선",
+      "url": "https://www.mdpi.com/2072-6694/18/3/536"
      }
     ],
     "trials": [
@@ -195,6 +253,11 @@
       "title": "CadAI-B MRMC 후향 연구 (주평가: AULROC)",
       "status": "완료",
       "url": "https://ctv.veeva.com/study/multi-reader-multi-case-retrospective-study-to-evaluate-effectiveness-of-cadai-b-for-breast"
+     },
+     {
+      "title": "MRMC retrospective study of CadAI-B (NCT06352684)",
+      "status": "완료 2025-08",
+      "url": "https://clinicaltrials.gov/study/NCT06352684"
      }
     ],
     "metrics": {
@@ -245,7 +308,7 @@
     "fda": "510(k) K211678 (2021)"
    },
    "evidence": {
-    "papers": 2,
+    "papers": 3,
     "hair_url": null,
     "level": "A",
     "headline": "AI+판독의 1명 = 이중판독 대비 암 검출률 4.3 vs 4.1/1,000",
@@ -283,6 +346,15 @@
       "design": "외부 검증",
       "result": "AUC 0.93 vs 판독의 0.88 (유의차 없음)",
       "url": "https://www.auntminnie.com/clinical-news/womens-imaging/breast/article/15626741/lunit-touts-ai-mammography-studies"
+     },
+     {
+      "title": "FDA 510(k) K211678 Standalone Performance Study",
+      "venue": "FDA 510(k) Summary",
+      "year": 2021,
+      "n": "선별 유방촬영 2,412건 + 판독 연구 240건",
+      "design": "단독 성능 + MRMC 판독 연구",
+      "result": "AUROC 0.903, 민감도 85.7%, 특이도 75.6%",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf21/K211678.pdf"
      }
     ],
     "metrics": {
@@ -332,7 +404,7 @@
     "fda": "510(k) 획득 (제조사 연혁)"
    },
    "evidence": {
-    "papers": 2,
+    "papers": 3,
     "hair_url": null,
     "level": "B",
     "headline": "기준 판독 대비 ICC 0.982 (1.5mm) / 0.969 (3mm), 844명",
@@ -354,6 +426,15 @@
       "design": "외부(유럽) 후향",
       "result": "점수 일치도 0.986, 위험 범주 일치도 0.977, 재분류 3.6%",
       "url": "https://link.springer.com/article/10.1007/s12350-022-02940-7"
+     },
+     {
+      "title": "Validation of deep learning-based fully automated CAC scoring using non-ECG-gated chest CT in patients with cancer",
+      "venue": "Frontiers in Oncology",
+      "year": 2022,
+      "n": "암 환자 913명",
+      "design": "비동기화 흉부 CT, 수동 판독 대비",
+      "result": "ICC 0.992, 위험 범주 일치 kappa 0.946",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9530804/"
      }
     ],
     "metrics": {
@@ -398,7 +479,7 @@
     "fda": null
    },
    "evidence": {
-    "papers": 0,
+    "papers": 1,
     "hair_url": null,
     "level": "B",
     "headline": "검증 AUROC 0.907 (허가 시), 인하대 데이터 AUROC 0.940",
@@ -420,6 +501,14 @@
       "result": "AUROC 0.940, 정밀도 0.874, 재현율 0.879",
       "url": "https://medigatenews.com/news/3282787257",
       "vendor": true
+     },
+     {
+      "title": "A new deep learning algorithm of 12-lead electrocardiogram for identifying atrial fibrillation during sinus rhythm",
+      "venue": "Scientific Reports",
+      "year": 2021,
+      "design": "개발·검증 (인하대·딥카디오)",
+      "result": "동율동 심전도로 발작성 심방세동 판별 AUROC 0.75~0.79 (리뷰 인용, 원문 확인 필요)",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8211689/"
      }
     ],
     "trials": [
@@ -427,6 +516,16 @@
       "title": "DEEP-AF: AFrisk 점수 기반 심방세동 모니터링 다기관 무작위 임상 (연세대)",
       "status": "등록 전",
       "url": "https://ctv.veeva.com/study/a-prospective-multi-center-randomized-clinical-trial-to-evaluate-the-detection-of-atrial-fibrillat"
+     },
+     {
+      "title": "AIAFib: 다기관 후향 외부 검증 (SmartECG-AF)",
+      "status": "프로토콜 발표",
+      "url": "https://pure.korea.ac.kr/en/publications/artificial-intelligence-enhanced-12-lead-electrocardiography-for-/"
+     },
+     {
+      "title": "Prospective Validation of AI-based Prediction Algorithm for Paroxysmal AF (NCT05725187)",
+      "status": "등록",
+      "url": "https://clinicaltrials.gov/study/NCT05725187"
      }
     ],
     "notes": "2024-10 신의료기술 고시 '발작성 심방세동 진단 보조 검사' (사용 기간 2027-11-30까지).",
@@ -471,7 +570,7 @@
     "fda": null
    },
    "evidence": {
-    "papers": 1,
+    "papers": 2,
     "hair_url": null,
     "level": "C",
     "headline": "심전도 AI 심장 나이 연구 (Frontiers in Cardiovascular Medicine 2023)",
@@ -483,6 +582,14 @@
       "design": "후향 코호트",
       "result": "심장 나이가 실제 나이보다 높을수록 주요 심혈관 질환 위험 증가",
       "url": "https://medigatenews.com/news/1571808404"
+     },
+     {
+      "title": "AI-estimated biological heart age using 12-lead ECG predicts mortality and cardiovascular outcomes",
+      "venue": "EP Europace (학회 초록)",
+      "year": 2023,
+      "design": "후향 코호트",
+      "result": "심장나이 MAE 5.8년 (r=0.84). +7세 시 전체 사망 HR 1.62, MACE HR 1.92",
+      "url": "https://academic.oup.com/europace/article/25/Supplement_1/euad122.614/7177126"
      }
     ],
     "metrics": {
@@ -642,10 +749,10 @@
     "other": "대만 TFDA, 싱가포르 HSA 승인 (보도)"
    },
    "evidence": {
-    "papers": 0,
+    "papers": 1,
     "hair_url": null,
-    "level": "D",
-    "headline": "SCIE 논문 게재 보도, 싱가포르 국립대병원 검증 연구 진행 중",
+    "level": "B",
+    "headline": "아밀로이드 PET 408명 AUC 0.988 · 민감도 95.7% · 특이도 95.6% (Sci Rep 2023)",
     "studies": [
      {
       "title": "퇴행성 뇌질환 정량분석 AI SCIE 논문 게재",
@@ -664,6 +771,15 @@
       "result": "진행 중",
       "url": "https://www.dailymedi.com/news/news_view.php?wr_id=911911",
       "vendor": true
+     },
+     {
+      "title": "Comparison of Heuron and PMOD for amyloid quantification on 18F-flutemetamol PET",
+      "venue": "Scientific Reports",
+      "year": 2023,
+      "n": "408명",
+      "design": "정량 소프트웨어 비교",
+      "result": "AUC 0.988, 민감도 95.7%, 특이도 95.6% (PMOD와 동등)",
+      "url": "https://www.nature.com/articles/s41598-023-36986-5"
      }
     ],
     "metrics": {
@@ -776,10 +892,10 @@
     "fda": null
    },
    "evidence": {
-    "papers": 0,
+    "papers": 1,
     "hair_url": null,
     "level": "B",
-    "headline": "917례 다기관 임상, AI 보조 시 진단 정확도 +3.6%p",
+    "headline": "단독 AUROC 0.814 (Sci Rep 2026) · AI 보조 시 정확도 +3.6%p (917례)",
     "studies": [
      {
       "title": "급성 뇌경색 진단 AI 다기관 판독자 연구",
@@ -790,13 +906,24 @@
       "result": "AI 보조 시 정확도 +3.6%p (비영상의학과 +5.4%p), AI 단독 민감도가 AI 보조 판독보다 높음",
       "url": "https://view.asiae.co.kr/en/article/2026061109310083410",
       "vendor": true
+     },
+     {
+      "title": "Deep learning algorithm for automatic detection of acute ischemic stroke on noncontrast brain CT",
+      "venue": "Scientific Reports",
+      "year": 2026,
+      "design": "단독 성능 + 외부 검증",
+      "result": "AUROC 0.814, 정확도 73.8%, 민감도 75.8%, 특이도 72.6% (단독)",
+      "url": "https://www.nature.com/articles/s41598-026-55530-9"
      }
     ],
     "notes": "제품명은 CTA이나 공개된 연구는 비조영 CT 기반. 적응증 확인 필요.",
     "metrics": {
-     "other": "정확도 +3.6%p (AI 보조)",
-     "basis": "917례 다기관, Sci Rep 2026 · 외부 4개 병원 1,400례 검증 (민감도 수치는 원문 확인 필요)",
-     "url": "https://www.unicornfactory.co.kr/article/2026061115254341846"
+     "auroc": 0.814,
+     "sens": 75.8,
+     "spec": 72.6,
+     "other": "AI 보조 시 판독 정확도 +3.6%p (917례)",
+     "basis": "Sci Rep 2026 단독 성능",
+     "url": "https://www.nature.com/articles/s41598-026-55530-9"
     }
    },
    "technical": {
@@ -891,10 +1018,10 @@
     "fda": "510(k) K240353 (2024-07)"
    },
    "evidence": {
-    "papers": 1,
+    "papers": 3,
     "hair_url": null,
-    "level": "C",
-    "headline": "민감도 95.5% · 특이도 98.5% · AUC 0.986 (FDA 제출, 394건)",
+    "level": "A",
+    "headline": "확증 RCT (npj Digit Med 2023) · FDA 394건 민감도 95.5% · 특이도 98.5%",
     "studies": [
      {
       "title": "FDA 510(k) 성능 시험 (K240353)",
@@ -904,6 +1031,22 @@
       "design": "후향 · 신경영상의학 전문의 기준",
       "result": "민감도 95.45%, 특이도 98.47%, AUC 0.9864",
       "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf24/K240353.pdf"
+     },
+     {
+      "title": "Deep learning based automatic detection algorithm for acute intracranial haemorrhage: a pivotal randomized clinical trial",
+      "venue": "npj Digital Medicine",
+      "year": 2023,
+      "design": "확증 무작위 임상시험 (판독 보조)",
+      "result": "내부 민감도 98.5%. 외부 검증에서 AI 보조 판독 민감도 0.972로 비보조 대비 유의 향상",
+      "url": "https://www.nature.com/articles/s41746-023-00798-8"
+     },
+     {
+      "title": "Improved differentiation of cavernous malformation and acute intraparenchymal hemorrhage on CT using an AI algorithm",
+      "venue": "Scientific Reports",
+      "year": 2024,
+      "design": "후향 다판독자 연구",
+      "result": "AI 보조 시 정확도 79.9%→86.9%, 민감도 71.4%→81.2%, 특이도 92.6%→95.5%",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11116413/"
      }
     ],
     "metrics": {
@@ -1100,7 +1243,7 @@
     "fda": null
    },
    "evidence": {
-    "papers": 3,
+    "papers": 5,
     "hair_url": "https://www.healthairegister.com/radiology/products/vuno-boneage",
     "level": "B",
     "headline": "동료심사 논문 3편 (Radiology 2024, AJR 2017 등)",
@@ -1125,6 +1268,23 @@
       "year": 2024,
       "design": "외부(튀르키예) 비교",
       "url": "https://www.healthairegister.com/radiology/products/vuno-boneage"
+     },
+     {
+      "title": "Bone age assessment using VUNO Med-BoneAge v1.1.0 vs radiologists",
+      "venue": "PMC (2022)",
+      "year": 2022,
+      "n": "485건",
+      "design": "후향 단일기관 (서울아산병원)",
+      "result": "MAE 11.5개월 (판독의 13.1개월)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9226834"
+     },
+     {
+      "title": "Agreement of BoneAge v1.0.3 with reviewers in Korean children",
+      "venue": "Scientific Reports",
+      "year": 2022,
+      "design": "후향 코호트",
+      "result": "MAE·RMSE로 판독자와 일치도 평가",
+      "url": "https://www.nature.com/articles/s41598-022-05282-z"
      }
     ],
     "metrics": {
@@ -1267,7 +1427,7 @@
     "fda": null
    },
    "evidence": {
-    "papers": 1,
+    "papers": 3,
     "hair_url": null,
     "level": "B",
     "headline": "건보 코호트 약 42만 명 개발, CTA 5,942명 외부 검증",
@@ -1280,6 +1440,22 @@
       "design": "국가 코호트 개발 + 외부 검증",
       "result": "세부 성능 수치는 원문 확인 필요",
       "url": "https://www.dailymedi.com/news/news_view.php?wr_id=938748"
+     },
+     {
+      "title": "Prediction of intracranial aneurysm risk using machine learning",
+      "venue": "Scientific Reports",
+      "year": 2020,
+      "design": "국가검진 코호트 개발",
+      "result": "XGBoost AUROC 0.765",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7181629/"
+     },
+     {
+      "title": "Validation of prediction algorithm for risk estimation of intracranial aneurysm development using real-world data",
+      "venue": "Scientific Reports",
+      "year": 2023,
+      "design": "화순전남대 검진자 외부 검증",
+      "result": "발생 위험 모델이 유병 위험 예측에도 유효",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10480195/"
      }
     ],
     "notes": "약 100개 의료기관 도입 (2026-07 보도).",
@@ -1325,10 +1501,10 @@
     "fda": null
    },
    "evidence": {
-    "papers": 0,
+    "papers": 1,
     "hair_url": null,
-    "level": "D",
-    "headline": "정확도 90% 이상 (회사 발표, 검증 방식 미공개)",
+    "level": "C",
+    "headline": "심혈관질환 2년 예측 AUC 남 0.96 / 여 0.90 (PLOS ONE 2019)",
     "studies": [
      {
       "title": "건보공단 검진 51만 명 데이터 기반 개발, 세브란스 공동연구",
@@ -1339,6 +1515,14 @@
       "result": "정확도 90% 이상 (지표 미상)",
       "url": "https://zdnet.co.kr/view/?no=20170109093901",
       "vendor": true
+     },
+     {
+      "title": "Development and verification of prediction models for preventing cardiovascular diseases",
+      "venue": "PLOS ONE",
+      "year": 2019,
+      "design": "건강검진 코호트 개발·검증",
+      "result": "2년 심혈관질환 예측 AUC 남 0.96 / 여 0.90, 3~5년 약 0.8",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0222809"
      }
     ],
     "metrics": {
