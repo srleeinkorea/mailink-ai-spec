@@ -61,17 +61,6 @@ products:
     market: {on_market_since: null}
     sources: ["https://maihub.ai/mailink"]
 
-  - id: "714"
-    product: ClariQCT
-    vendor: 클라리파이
-    category: 근골격
-    general: {input_data: "척추 CT, 복부 CT", body_part: 척추, disease: null, task: null}
-    regulatory: {kr_status: 인허가, mfds: null, ce: null, fda: null}
-    evidence: {papers: null, hair_url: null}
-    technical: {input_format: null, output: null, output_format: null, processing_time: null, population: null}
-    market: {on_market_since: null}
-    sources: []
-
   - id: "936"
     product: Heuron AD
     vendor: 휴런
@@ -293,51 +282,6 @@ products:
     technical: {input_format: null, output: "이상 부위 윤곽선·색상 표시", output_format: null, processing_time: null, population: null, integration: "maiLink 연동 완료"}
     market: {on_market_since: null}
     sources: []
-
-  - id: "9005"
-    product: VUNO Med-Fundus AI
-    vendor: 뷰노
-    category: 안과
-    general: {input_data: 안저 사진, body_part: 망막, disease: "12가지 안저 이상 소견 (출혈, 드루젠, 녹내장성 시신경유두 이상 등)", task: 정상/비정상 판정 + 소견·위치 표시}
-    regulatory: {kr_status: 인허가, mfds: "3등급 허가 제허 20-244호 (2020-04-01)", ce: null, fda: null}
-    evidence: {papers: null, hair_url: null}
-    technical: {input_format: null, output: "정상/비정상, 12개 소견과 위치", output_format: null, processing_time: null, population: null, integration: "maiLink 연동 완료"}
-    market: {on_market_since: null}
-    sources: []
-
-  - id: "9006"
-    product: ClariCT.AI
-    vendor: 클라리파이
-    category: 영상 처리
-    general: {input_data: CT, body_part: "두부·흉부·복부", disease: 해당 없음 (영상 품질 개선), task: 저선량 CT 노이즈 저감}
-    regulatory: {kr_status: 인허가, mfds: "2등급 인증 제인 24-435호 (ClariCT.AI Plus 외, 2024-04-25)", ce: null, fda: "510(k) K183460 (2019-06) · K212074 (2021-07)"}
-    evidence: {papers: null, hair_url: null}
-    technical: {input_format: "CT DICOM", output: 노이즈 저감 CT 영상, output_format: DICOM, processing_time: null, population: null, integration: "maiLink 연동 완료"}
-    market: {on_market_since: null}
-    sources: []
-
-  - id: "9007"
-    product: SwiftMR
-    vendor: 에어스메디컬
-    category: 영상 처리
-    general: {input_data: MRI, body_part: 전신, disease: 해당 없음 (영상 품질 개선), task: MRI 노이즈 저감·선명도 향상 (촬영 시간 단축)}
-    regulatory: {kr_status: 인허가, mfds: "1등급 신고 제신 21-240호 (2021-02-24)", ce: null, fda: "510(k) K220416 (2022-05) · K253775 (2026-03)"}
-    evidence: {papers: null, hair_url: null}
-    technical: {input_format: "MRI DICOM", output: 화질 개선 MR 영상, output_format: DICOM, processing_time: null, population: null, integration: "maiLink 연동 완료"}
-    market: {on_market_since: null}
-    sources: []
-
-  - id: "9008"
-    product: Osteoporosis
-    vendor: 바이오메디카
-    category: 근골격
-    general: {input_data: null, body_part: 뼈, disease: 골다공증, task: null}
-    regulatory: {kr_status: null, mfds: null, ce: null, fda: null}
-    evidence: {papers: null, hair_url: null}
-    technical: {input_format: null, output: null, output_format: null, processing_time: null, population: null, integration: "maiLink 연동 완료"}
-    market: {on_market_since: null}
-    sources: []
-
 
   - id: "9010"
     product: 닥터아이 Aneurysms
