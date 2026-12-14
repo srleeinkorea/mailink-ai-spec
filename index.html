@@ -179,6 +179,7 @@ footer .wrap{display:flex;gap:12px;flex-wrap:wrap;justify-content:space-between}
 <header class="top"><div class="wrap">
   <a class="logo" href="#/"><i>m</i>maiLink AI 스펙<small>기술 스펙 · 임상 근거</small></a>
   <div class="sp"></div>
+  <a class="btn" href="#/about">자료 소개</a>
   <button class="btn" id="themeBtn" aria-label="테마 전환">◐</button>
 </div></header>
 <main id="app"></main>
@@ -212,6 +213,7 @@ addEventListener("hashchange",route);
 function route(){
   const m=location.hash.match(/^#\/p\/(.+)$/);
   if(m){const p=P.find(x=>x.id===decodeURIComponent(m[1]));if(p){detail(p);scrollTo(0,0);bar();return}}
+  if(location.hash.startsWith("#/about")){about();scrollTo(0,0);bar();return}
   if(location.hash.startsWith("#/compare")){compare();scrollTo(0,0);bar();return}
   list();bar();
 }
@@ -223,7 +225,7 @@ function list(){
   const withMetric=P.filter(p=>/AUC|민감도|ICC|HR|정확도|%p/.test(p.evidence.headline||"")).length;
   app.innerHTML=`<div class="wrap">
     <div class="ph"><h1>마이링크 연동 AI · 기술 스펙과 임상 근거</h1>
-      <p>마이링크에 연동된 AI 제품별로 입력·출력 사양과, 공개된 임상 근거(논문, 검증 규모, 성능 지표)를 정리했습니다. 행을 누르면 상세 스펙과 연구 목록을 볼 수 있습니다.</p></div>
+      <p>마이링크에 연동된 AI 제품별로 입력·출력 사양과, 공개된 임상 근거(논문, 검증 규모, 성능 지표)를 정리했습니다. 제품을 누르면 상세 스펙과 연구 목록을 볼 수 있습니다. <a href="#/about">근거 수준·지표 기준 보기 →</a></p></div>
     <div class="kpis">
       <div class="kpi"><b>${P.length}</b><span>연동 제품</span></div>
       <div class="kpi"><b>${cnt("A")+cnt("B")}</b><span>근거 수준 A·B (논문·외부 검증)</span></div>
@@ -337,6 +339,39 @@ function detail(p){
   ss.forEach(s=>io.observe(s));
 }
 
+/* ---------- about ---------- */
+function about(){
+  const cnt=l=>P.filter(p=>lvOf(p)===l).length;
+  const LVD={A:["다기관·전향 연구 또는 독립 연구팀 검증이 여러 건","예: 전향 다기관 연구, 제조사와 무관한 연구진의 외부 검증"],
+    B:["동료심사 논문 또는 외부·다기관 검증이 있음","예: 학술지 논문, 외부 병원 데이터 검증"],
+    C:["규제기관 제출 자료 또는 소규모·단일기관 연구","예: FDA 510(k) 요약 성능, 파일럿 연구"],
+    D:["제조사 발표·언론 보도 위주","수치는 있으나 연구 설계·규모를 확인하기 어려움"],
+    E:["공개 근거를 찾지 못함","공개 논문·규제 자료 모두 미확인"]};
+  const ds=(t,b)=>`<section class="ds"><h2>${t}</h2>${b}</section>`;
+  app.innerHTML=`<div class="wrap">
+    <div class="crumb"><a href="#/">마이링크 연동 AI</a> / 자료 소개</div>
+    <div class="ph" style="padding-top:10px"><h1>자료 소개</h1>
+      <p>이 사이트는 마이허브 maiLink에 연동된 AI ${P.length}개 제품의 기술 스펙과 임상 근거를 공개 자료로 정리한 비교표입니다. 항목 구조는 Health AI Register 제품 페이지를 참고했습니다.</p></div>
+    ${ds("근거 수준 (A~E)",`<dl class="kv">${Object.keys(LVD).map(k=>`<dt>${lvBadge(k)} &nbsp;${k} · ${cnt(k)}개</dt><dd><b>${LVD[k][0]}</b><div style="color:var(--fg3);font-size:13px">${LVD[k][1]}</div></dd>`).join("")}</dl>
+      <div class="note">공식 등급이 아니라 이 사이트에서 정한 분류입니다. 가장 강한 근거 하나를 기준으로 매겼습니다.</div>`)}
+    ${ds("대표 성능 지표",`<dl class="kv">
+      <dt>AUROC</dt><dd>ROC 곡선 아래 면적. 0.5는 무작위, 1.0은 완벽한 판별</dd>
+      <dt>SEN (민감도)</dt><dd>실제 질환이 있는 사람 중 AI가 양성으로 맞힌 비율</dd>
+      <dt>SPEC (특이도)</dt><dd>질환이 없는 사람 중 AI가 음성으로 맞힌 비율</dd>
+      <dt>기타 지표</dt><dd>ICC, HR, MAE, PPV, AI 보조 시 판독 정확도 변화 등 제품 특성에 맞는 지표</dd></dl>
+      <div class="note">제품마다 연구 대상·기준이 달라 수치를 서로 직접 비교할 수 없습니다. 각 제품 상세 페이지에 지표의 출처 연구를 링크해 두었습니다.</div>`)}
+    ${ds("표시 규칙",`<dl class="kv">
+      <dt><span class="chip pr">논문·공식 자료</span></dt><dd>동료심사 논문, 규제기관 공개 자료(FDA 510(k) 등)</dd>
+      <dt><span class="chip vd">제조사 발표</span></dt><dd>제조사 보도자료·브로슈어 수치. 독립 검증되지 않음</dd>
+      <dt><span class="dash">확인 필요</span></dt><dd>공개 자료에서 찾지 못한 값. 제조사 자료나 식약처 DB로 확인 필요</dd></dl>`)}
+    ${ds("자료 출처와 기준일",`<dl class="kv">
+      <dt>조사 기준일</dt><dd>2026-12-14</dd>
+      <dt>출처</dt><dd>PubMed/PMC 논문, FDA 510(k) 데이터베이스, 제조사 공식 자료, 국내 의료 전문지 보도</dd>
+      <dt>데이터 파일</dt><dd><code>data/products.yaml</code> 기본 정보 · <code>evidence.yaml</code> 연구 · <code>metrics.yaml</code> 대표 지표 · <code>extra.yaml</code> 허가·스펙 보강</dd>
+      <dt>주의</dt><dd>웹 조사로 모은 값으로, 일부는 초록·보도만 확인했습니다. 대외 자료로 쓰기 전 원문 확인이 필요합니다.</dd></dl>`)}
+    <p style="font-size:13px"><a href="#/">← 목록으로</a></p>
+  </div>`;
+}
 /* ---------- compare ---------- */
 function compare(){
   const L=st.pick.map(id=>P.find(p=>p.id===id)).filter(Boolean);
