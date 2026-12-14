@@ -152,7 +152,6 @@ footer .wrap{display:flex;gap:12px;flex-wrap:wrap;justify-content:space-between}
 <main id="app"></main>
 <footer><div class="wrap">
   <span>공개 자료 조사 기준 (2026-12-14). 수치는 원문으로 최종 확인 필요. 제조사 발표 수치는 별도 표시.</span>
-  <span>항목 구조 참고: Health AI Register</span>
 </div></footer>
 <div class="cmpbar" id="cmpbar"><span id="cmpTxt" style="font-size:13px"></span><button class="btn sm" id="cmpClr">해제</button><button class="btn sm pri" id="cmpGo">비교하기</button></div>
 
@@ -259,8 +258,7 @@ function detail(p){
       ${T.length?`<h2 style="border-top:1px solid var(--line)">진행 · 등록 임상시험</h2><div class="studies">${T.map(x=>`<div class="st"><div class="top"><h3><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.title)} ↗</a></h3><span class="chip vd" style="background:var(--sec);color:var(--fg2)">${esc(x.status||"")}</span></div></div>`).join("")}</div>`:""}
       ${has(e.notes)?`<div class="note">${esc(e.notes)}</div>`:""}`],
     ["gen","일반 정보",null,kv([["제품명",p.product],["제조사",p.vendor],["분야",p.category],["대상부위",g.body_part],["질환/상태",g.disease],["주요 기능",g.task]])],
-    ["reg","허가 · 시장",null,kv([["국내 허가분류",r.kr_status],["식약처 등급",r.mfds],["CE",r.ce],["FDA",r.fda],["기타 해외 허가",r.other],["출시 시기",p.market&&p.market.on_market_since],
-      ["Health AI Register",has(e.hair_url)?`<a href="${esc(e.hair_url)}" target="_blank" rel="noopener">등재 페이지 ↗</a>`:null,has(e.hair_url)]])],
+    ["reg","허가 · 시장",null,kv([["국내 허가분류",r.kr_status],["식약처 등급",r.mfds],["CE",r.ce],["FDA",r.fda],["기타 해외 허가",r.other],["출시 시기",p.market&&p.market.on_market_since]])],
     ["src","출처",src.length||null,`<div class="srcs">${src.length?src.map(s=>`<a href="${esc(s)}" target="_blank" rel="noopener">${esc(s)}</a>`).join(""):'<span class="dash">마이링크 연동 AI 목록</span>'}</div>`],
   ];
   app.innerHTML=`<div class="wrap">

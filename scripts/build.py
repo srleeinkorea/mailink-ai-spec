@@ -60,7 +60,6 @@ def section(title, pairs):
 
 def detail_page(p):
     g, r, e, t, m = (p[k] for k in ("general", "regulatory", "evidence", "technical", "market"))
-    hair = e.get("hair_url")
     src = [f"- {s}" for s in p.get("sources", [])] or ["- 마이허브 마이링크 연동 AI 목록"]
     return "\n".join([
         f"# {p['product']}",
@@ -82,7 +81,6 @@ def detail_page(p):
             ("독립·논문 근거 수", e.get("papers")),
             *[(f"연구: {s['title']}", f"{s.get('venue') or ''} {s.get('year') or ''} — {s.get('result') or ''}")
               for s in e.get("studies") or []],
-            ("Health AI Register", f"[링크]({hair})" if hair else None),
         ]),
         section("Technical", [
             ("입력 형식", t.get("input_format")), ("출력", t.get("output")),
