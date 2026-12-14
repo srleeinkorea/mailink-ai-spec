@@ -173,6 +173,77 @@ footer .wrap{display:flex;gap:12px;flex-wrap:wrap;justify-content:space-between}
 @media (max-width:1000px){.lay{grid-template-columns:1fr}.side{position:static}.pc{grid-template-columns:22px 44px 1fr}.pc .rt{grid-column:2/-1;border-left:0;padding-left:0;border-top:1px solid var(--line);padding-top:10px}.pc .av{width:44px;height:44px}}
 @media (max-width:900px){.kpis{grid-template-columns:repeat(2,1fr)}.dh{grid-template-columns:1fr}}
 @media (max-width:600px){.wrap{padding:0 16px}.kv{grid-template-columns:1fr}.kv dt{border-bottom:0;padding-bottom:0}.kv dd{padding-top:4px}.dh h1{font-size:24px}.search{min-width:0;max-width:none}}
+
+/* ===== 의료 리포트형 테마 ===== */
+:root:not([data-theme="dark"]){
+  --bg:#ffffff;--card:#ffffff;--sec:#f5f7fa;--line:#e5e9ef;--line2:#d3d9e2;
+  --fg:#14213d;--fg2:#3e4a61;--fg3:#7a8499;--na:#a3abba;
+  --pri:#1f3a68;--pri-soft:#eaf0f8;--pri-t:#1f3a68;--acc:#0e8a7d;--shadow:none;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--acc:#4fc1b8}}
+:root[data-theme="dark"]{--acc:#4fc1b8}
+body{font-size:14.5px;line-height:1.65}
+header.top{background:var(--pri);border:0}
+:root[data-theme="dark"] header.top{background:#101826}
+.top .wrap{height:64px}
+.logo{color:#fff;font-size:17px;letter-spacing:-.02em}
+.logo i{background:#fff;color:var(--pri);border-radius:4px}
+.logo small{color:rgba(255,255,255,.65)}
+header.top .btn{background:transparent;border-color:rgba(255,255,255,.3);color:#fff;border-radius:6px}
+header.top .btn:hover{background:rgba(255,255,255,.1)}
+.btn{border-radius:6px}.btn.pri{background:var(--acc);border-color:var(--acc)}
+.ph{padding:40px 0 26px;border-bottom:1px solid var(--line);margin-bottom:24px}
+.ph h1{font-size:28px;font-weight:800;letter-spacing:-.03em}
+.ph p{font-size:14.5px;margin-top:8px}
+.kpis{gap:0;border:1px solid var(--line);border-radius:8px;overflow:hidden;margin-bottom:28px}
+.kpi{border:0;border-radius:0;border-right:1px solid var(--line);padding:18px 22px;background:var(--card)}
+.kpi:last-child{border-right:0}
+.kpi b{font-size:30px;font-weight:800;color:var(--pri)}
+:root[data-theme="dark"] .kpi b{color:var(--fg)}
+.kpi span{font-size:12.5px}
+.side{border-radius:8px;box-shadow:none;border-color:var(--line)}
+.side .hd{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--fg3)}
+.fg h4{color:var(--pri);font-size:12px;font-weight:700}
+:root[data-theme="dark"] .fg h4{color:var(--fg2)}
+.search,.sel{border-radius:6px}
+.search:focus{border-color:var(--acc);box-shadow:0 0 0 3px color-mix(in srgb,var(--acc) 18%,transparent)}
+.cards{gap:0;border-top:2px solid var(--pri)}
+.pc{border:0;border-bottom:1px solid var(--line);border-radius:0;padding:20px 8px;box-shadow:none;background:transparent}
+.pc:hover{background:var(--sec);border-color:var(--line)}
+.pc .av{border-radius:6px;background:var(--pri);color:#fff;font-size:17px}
+.pc h3{font-size:17px}
+.pc .rt{border-left:1px solid var(--line)}
+.mx div{background:transparent;border:1px solid var(--line);border-radius:4px}
+.mx b{color:var(--pri)}
+:root[data-theme="dark"] .mx b{color:var(--fg)}
+.mx .na b{color:var(--na)}
+.tg{border-radius:3px;font-size:11.5px}
+.lv{border-radius:4px}
+.rb span{border-radius:3px}
+.rb span.on{background:var(--pri);border-color:var(--pri);color:#fff}
+.dh{border-bottom:1px solid var(--line);padding-bottom:28px}
+.dh h1{font-size:32px;font-weight:800}
+.evbox{border-radius:8px;box-shadow:none;border-top:3px solid var(--acc)}
+.tabs{background:var(--bg)}
+.tabs a.on{border-bottom-color:var(--acc);color:var(--pri)}
+:root[data-theme="dark"] .tabs a.on{color:var(--fg)}
+.ds{border:0;border-radius:0;box-shadow:none;margin:8px 0 28px;background:transparent}
+.ds>h2{padding:16px 0 10px;border-bottom:2px solid var(--pri);font-size:17px;color:var(--pri)}
+:root[data-theme="dark"] .ds>h2{color:var(--fg);border-color:var(--line2)}
+.kv dt,.kv dd{padding:12px 4px}
+.kv dt{font-weight:600;color:var(--fg2)}
+.studies{padding:6px 0 10px}
+.st{border-radius:0;border:0;border-left:3px solid var(--line2);padding:10px 16px;margin-top:14px;background:var(--sec)}
+.st h3{font-size:15px}
+.note{border-radius:4px;margin:12px 0;border-left:3px solid var(--acc)}
+.srcs{padding:12px 0}
+.tbl{border-radius:8px;box-shadow:none}
+th{background:var(--pri);color:#fff}
+:root[data-theme="dark"] th{background:var(--sec);color:var(--fg2)}
+.ctbl tr.g td{color:var(--acc)}
+footer{background:var(--sec);border-top:1px solid var(--line)}
+.cmpbar{border-radius:8px}
+@media (max-width:900px){.kpi{border-right:0;border-bottom:1px solid var(--line)}}
 </style>
 </head>
 <body>
