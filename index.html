@@ -705,6 +705,7 @@ document.addEventListener("click",e=>{
   const t=e.target;
   if(!t.closest("details.fg")){document.querySelectorAll("details.fg[open]").forEach(x=>x.open=false);st.open=null}
   if(t.dataset.eg){EG=t.dataset.eg;const m=location.hash.match(/^#\/p\/(.+)$/);const p=m&&P.find(x=>x.id===decodeURIComponent(m[1]));if(p){document.getElementById("evList").innerHTML=evGroup(p.evidence.studies||[],p);document.querySelectorAll("[data-eg]").forEach(b=>b.classList.toggle("on",b.dataset.eg===EG))}return}
+  if(t.closest&&t.closest("a.logo")){st.view="card";if(location.hash==="#/"||location.hash===""){rows();scrollTo(0,0)}}
   if(t.dataset.view){st.view=t.dataset.view;rows();return}
   const rsE=t.closest&&t.closest("[data-rs]");if(rsE){const k=rsE.dataset.rs;st.rs=st.rs.k===k?{k,d:-st.rs.d}:{k,d:1};rows();return}
   if(t.id==="rsgrp"){st.grp=t.checked;rows();return}
