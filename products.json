@@ -475,7 +475,12 @@
       "result": "심장 나이가 실제 나이보다 높을수록 주요 심혈관 질환 위험 증가",
       "url": "https://medigatenews.com/news/1571808404"
      }
-    ]
+    ],
+    "metrics": {
+     "other": "AI 심장나이 7세 낮으면 사망 위험 -14%, MACE -27%",
+     "basis": "인하대병원, Frontiers in Cardiovascular Medicine 2023 (AUROC는 원문 확인 필요)",
+     "url": "https://www.frontiersin.org/journals/cardiovascular-medicine/articles/10.3389/fcvm.2023.1137892/full"
+    }
    },
    "technical": {
     "input_format": "12유도 심전도",
@@ -776,7 +781,8 @@
     "notes": "제품명은 CTA이나 공개된 연구는 비조영 CT 기반. 적응증 확인 필요.",
     "metrics": {
      "other": "정확도 +3.6%p (AI 보조)",
-     "basis": "917례 다기관"
+     "basis": "917례 다기관, Sci Rep 2026 · 외부 4개 병원 1,400례 검증 (민감도 수치는 원문 확인 필요)",
+     "url": "https://www.unicornfactory.co.kr/article/2026061115254341846"
     }
    },
    "technical": {
@@ -1252,7 +1258,12 @@
       "url": "https://www.dailymedi.com/news/news_view.php?wr_id=938748"
      }
     ],
-    "notes": "약 100개 의료기관 도입 (2026-07 보도)."
+    "notes": "약 100개 의료기관 도입 (2026-07 보도).",
+    "metrics": {
+     "other": "고위험군 중 7%에서 뇌동맥류 확인 (보도)",
+     "basis": "건보 코호트 약 42만 명 개발, CTA 5,942명 외부 검증 (Sci Rep 2020·2023, AUROC는 원문 확인 필요)",
+     "url": "https://www.dailymedi.com/news/news_view.php?wr_id=938748"
+    }
    },
    "technical": {
     "input_format": "일반 건강검진 데이터 (영상 불필요)",

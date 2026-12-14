@@ -8,7 +8,7 @@
 "309": {auroc: 0.907, other: "인하대 데이터 AUROC 0.940", basis: "허가 시 검증"}
 "686": {auroc: 0.700, other: "심혈관 사망 HR 8.33", basis: "외부 다기관 검증 (AUROC는 경동맥 죽상경화)"}
 "236": {other: "ICC 0.982", basis: "기준 판독 대비, 844명"}
-"456": {other: "정확도 +3.6%p (AI 보조)", basis: "917례 다기관"}
+"456": {other: "정확도 +3.6%p (AI 보조)", basis: "917례 다기관, Sci Rep 2026 · 외부 4개 병원 1,400례 검증 (민감도 수치는 원문 확인 필요)", url: "https://www.unicornfactory.co.kr/article/2026061115254341846"}
 "137": {other: "민감도 +10%p (AI 보조)", basis: "의료진 판독 비교"}
 "941": {other: "PPV 37% (62/167) · 정확도 97% (보도)", basis: "보건소 1,059명 선별 / 정확도는 언론 보도", url: "https://dailymedi.com/news/news_view.php?wr_id=943135"}
 "655": {other: "정확도 ≥90%", basis: "회사 발표, 검증 방식 미공개", vendor: true}
@@ -17,3 +17,5 @@
 "256": {auroc: 0.93, sens: 97, spec: 76, other: "FDA K221592: 민감도 88.9% @ 0.50 FP/scan", basis: "AUROC·민감도·특이도는 제조사 브로슈어 (FDA 수치는 AVIEW Lung Nodule CAD 기준)", url: "https://www.corelinesoft.com/public/brochure/AVIEW LCS_en.pdf", vendor: true}
 "936": {auroc: 0.988, sens: 95.7, spec: 95.6, basis: "Sci Rep 2023, 아밀로이드 PET 408명 (PMOD 대비 동등)", url: "https://www.nature.com/articles/s41598-023-36986-5"}
 "508": {other: "MAE 11.5개월 (판독의 13.1개월)", basis: "서울아산병원 485건, v1.1.0 (2022)", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC9226834"}
+"653": {other: "AI 심장나이 7세 낮으면 사망 위험 -14%, MACE -27%", basis: "인하대병원, Frontiers in Cardiovascular Medicine 2023 (AUROC는 원문 확인 필요)", url: "https://www.frontiersin.org/journals/cardiovascular-medicine/articles/10.3389/fcvm.2023.1137892/full"}
+"656": {other: "고위험군 중 7%에서 뇌동맥류 확인 (보도)", basis: "건보 코호트 약 42만 명 개발, CTA 5,942명 외부 검증 (Sci Rep 2020·2023, AUROC는 원문 확인 필요)", url: "https://www.dailymedi.com/news/news_view.php?wr_id=938748"}
