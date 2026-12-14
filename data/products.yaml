@@ -338,16 +338,6 @@ products:
     market: {on_market_since: null}
     sources: []
 
-  - id: "9009"
-    product: 닥터아이 ADHD
-    vendor: 파이헬스케어
-    category: 신경
-    general: {input_data: null, body_part: null, disease: ADHD, task: null}
-    regulatory: {kr_status: 미인증, mfds: 미인증, ce: null, fda: null}
-    evidence: {papers: null, hair_url: null}
-    technical: {input_format: null, output: null, output_format: null, processing_time: null, population: null, integration: "maiLink 연동 완료 (미인증 제품)"}
-    market: {on_market_since: null}
-    sources: []
 
   - id: "9010"
     product: 닥터아이 Aneurysms
@@ -360,13 +350,3 @@ products:
     market: {on_market_since: null}
     sources: []
 
-  - id: "9011"
-    product: 닥터아이 ECAS
-    vendor: 파이헬스케어
-    category: 심혈관
-    general: {input_data: null, body_part: 경동맥, disease: 경동맥 협착, task: null}
-    regulatory: {kr_status: 미인증, mfds: 미인증, ce: null, fda: null}
-    evidence: {papers: null, hair_url: null}
-    technical: {input_format: null, output: null, output_format: null, processing_time: null, population: null, integration: "maiLink 연동 완료 (미인증 제품)"}
-    market: {on_market_since: null}
-    sources: []

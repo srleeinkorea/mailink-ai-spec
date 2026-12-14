@@ -37,7 +37,7 @@ maiLink 연동 의료 AI 제품의 임상 근거와 기술 사양을 공개 자�
 | 9001 | **Lunit INSIGHT DBT**<br><a href="docs/products/9001.md"><img src="img/9001.webp" width="160" alt="Lunit INSIGHT DBT 제품 이미지"></a> | 루닛 | 인허가 | 유방단층촬영(DBT) | 유방 | 유방암 | 의심 병변 위치 표시 + Abnormality Score | 확인 필요 | 510(k) K231470 (2023-11) · v1.1 K242652 · v1.2 K253796 | 확인 필요 | [보기](docs/products/9001.md) |
 | 854 | **Lunit INSIGHT MMG**<br><a href="docs/products/854.md"><img src="img/854.webp" width="160" alt="Lunit INSIGHT MMG 제품 이미지"></a> | 루닛 | 평가유예 신의료기술 고시 확인 | 유방 촬영 | 유방 | 유방암 | 유방암 검출 (악성 가능성 점수, 병변 분류) | CE 인증 (35개국 이상 허가, 제조사) | 510(k) K211678 (2021) · K260320 (추가) | 확인 필요 | [보기](docs/products/854.md) |
 
-### 심혈관 (6)
+### 심혈관 (5)
 
 | ID | 제품명 | 제조사 | 국내 허가분류 | 입력 데이터 | 대상부위 | 질환/상태 | 주요 기능 | CE | FDA | 처리시간 | 상세 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -46,9 +46,8 @@ maiLink 연동 의료 AI 제품의 임상 근거와 기술 사양을 공개 자�
 | 653 | **SmartECG-CV Risk**<br><a href="docs/products/653.md"><img src="img/653.webp" width="160" alt="SmartECG-CV Risk 제품 이미지"></a> | 딥카디오 | 비의료기기 | 심전도 (ECG) | 심장 | 심혈관질환 | 심혈관질환 위험 예측 | 확인 필요 | 확인 필요 | 확인 필요 | [보기](docs/products/653.md) |
 | 1 | **SmartECG-EF**<br><a href="docs/products/1.md"><img src="img/1.webp" width="160" alt="SmartECG-EF 제품 이미지"></a> | 딥카디오 | 평가유예 신의료기술 홈페이지 등재 | 심전도 (ECG) | 심장 | 심부전, 좌심실수축기능부전 | 심기능 저하 위험 예측 | 확인 필요 | 확인 필요 | 확인 필요 | [보기](docs/products/1.md) |
 | 686 | **XAIMED Retina AI DL-FAS**<br><a href="docs/products/686.md"><img src="img/686.webp" width="160" alt="XAIMED Retina AI DL-FAS 제품 이미지"></a> | 자이메드 | 평가유예 신의료기술 고시 확인 | 안저 사진 | 망막, 안저 | 경동맥 죽상경화증, 관상동맥석회화증 | 확인 필요 | 확인 필요 | 확인 필요 | 확인 필요 | [보기](docs/products/686.md) |
-| 9011 | **닥터아이 ECAS** | 파이헬스케어 | 미인증 | 확인 필요 | 경동맥 | 경동맥 협착 | 확인 필요 | 확인 필요 | 확인 필요 | 확인 필요 | [보기](docs/products/9011.md) |
 
-### 신경 (7)
+### 신경 (6)
 
 | ID | 제품명 | 제조사 | 국내 허가분류 | 입력 데이터 | 대상부위 | 질환/상태 | 주요 기능 | CE | FDA | 처리시간 | 상세 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -57,7 +56,6 @@ maiLink 연동 의료 AI 제품의 임상 근거와 기술 사양을 공개 자�
 | 137 | **Medical Insight-CTA Aneurysm**<br><a href="docs/products/137.md"><img src="img/137.webp" width="160" alt="Medical Insight-CTA Aneurysm 제품 이미지"></a> | 퍼플에이아이 | 인허가 | 뇌 CT, CTA, 뇌CTA 영상 | 확인 필요 | 뇌동맥류 | 비파열 뇌동맥류 검출·위치 표시 | 확인 필요 | 확인 필요 | 확인 필요 | [보기](docs/products/137.md) |
 | 493 | **Medical Insight-ICH**<br><a href="docs/products/493.md"><img src="img/493.webp" width="160" alt="Medical Insight-ICH 제품 이미지"></a> | 퍼플에이아이 | 혁신의료기술 고시 확인 | 뇌 CT | 뇌 | 두개내출혈, 뇌출혈 | 확인 필요 | 확인 필요 | 510(k) K240353 (2024-07) | A few seconds (manufacturer) | [보기](docs/products/493.md) |
 | 456 | **Medical Insight-LVO (Infarct)**<br><a href="docs/products/456.md"><img src="img/456.webp" width="160" alt="Medical Insight-LVO (Infarct) 제품 이미지"></a> | 퍼플에이아이 | 인허가 | 뇌 CT | 확인 필요 | 뇌졸중, 뇌경색 | 확인 필요 | 확인 필요 | 확인 필요 | 확인 필요 | [보기](docs/products/456.md) |
-| 9009 | **닥터아이 ADHD** | 파이헬스케어 | 미인증 | 확인 필요 | 확인 필요 | ADHD | 확인 필요 | 확인 필요 | 확인 필요 | 확인 필요 | [보기](docs/products/9009.md) |
 | 9010 | **닥터아이 Aneurysms**<br><a href="docs/products/9010.md"><img src="img/9010.webp" width="160" alt="닥터아이 Aneurysms 제품 이미지"></a> | 파이헬스케어 | 미인증 | 확인 필요 | 뇌혈관 | 뇌동맥류 | 확인 필요 | 확인 필요 | 확인 필요 | 확인 필요 | [보기](docs/products/9010.md) |
 
 ### 안과 (3)

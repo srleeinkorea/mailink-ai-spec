@@ -2402,47 +2402,6 @@
    }
   },
   {
-   "id": "9011",
-   "product": "닥터아이 ECAS",
-   "vendor": "파이헬스케어",
-   "category": "심혈관",
-   "general": {
-    "input_data": null,
-    "body_part": "경동맥",
-    "disease": "경동맥 협착",
-    "task": null
-   },
-   "regulatory": {
-    "kr_status": "미인증",
-    "mfds": "미인증",
-    "ce": null,
-    "fda": null
-   },
-   "evidence": {
-    "papers": null,
-    "hair_url": null
-   },
-   "technical": {
-    "input_format": null,
-    "output": null,
-    "output_format": null,
-    "processing_time": null,
-    "population": null,
-    "integration": "maiLink 연동 완료 (미인증 제품)"
-   },
-   "market": {
-    "on_market_since": null
-   },
-   "sources": [],
-   "image": {
-    "status": "unavailable",
-    "caption": "공식 제품 소개에서 분석 화면을 확인하지 못했습니다.",
-    "source": "파이헬스케어",
-    "source_url": "https://www.pie-healthcare.com/ecas",
-    "captured_at": "2026-12-14"
-   }
-  },
-  {
    "id": "936",
    "product": "Heuron AD",
    "vendor": "휴런",
@@ -2909,47 +2868,6 @@
     "source": "마이허브 maiLink 공식 소개",
     "source_url": "https://maihub.ai/ko/mailink",
     "asset_url": "https://maihub.ai/static/media/PurpleBI.5aa4551ebb9ca30e3fcc.png",
-    "captured_at": "2026-12-14"
-   }
-  },
-  {
-   "id": "9009",
-   "product": "닥터아이 ADHD",
-   "vendor": "파이헬스케어",
-   "category": "신경",
-   "general": {
-    "input_data": null,
-    "body_part": null,
-    "disease": "ADHD",
-    "task": null
-   },
-   "regulatory": {
-    "kr_status": "미인증",
-    "mfds": "미인증",
-    "ce": null,
-    "fda": null
-   },
-   "evidence": {
-    "papers": null,
-    "hair_url": null
-   },
-   "technical": {
-    "input_format": null,
-    "output": null,
-    "output_format": null,
-    "processing_time": null,
-    "population": null,
-    "integration": "maiLink 연동 완료 (미인증 제품)"
-   },
-   "market": {
-    "on_market_since": null
-   },
-   "sources": [],
-   "image": {
-    "status": "unavailable",
-    "caption": "공식 제품 소개에서 분석 화면을 확인하지 못했습니다.",
-    "source": "파이헬스케어",
-    "source_url": "https://www.pie-healthcare.com/adhd",
     "captured_at": "2026-12-14"
    }
   },
