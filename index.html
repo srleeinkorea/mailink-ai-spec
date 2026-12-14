@@ -414,7 +414,7 @@ const best=p=>{const S=(p.evidence.studies||[]);const d=S.map(dtype).sort((a,b)=
   const f=Math.max(0,...S.filter(x=>dtype(x)!=="VND").map(ftl).filter(Boolean));return{d,f:f||null}};
 const DKo=d=>DT[d][1].replace(/\s*\(.*\)$/,""),DEn=d=>(DT[d][1].match(/\((.*)\)$/)||[])[1]||"";
 const dChip=d=>d?`<span class="dtc d${DT[d][0]}" title="${esc(DEn(d))}">${DKo(d)}</span>`:`<span class="dash">${NA}</span>`;
-const fChip=f=>f?`<span class="ftc" title="Fryback–Thornbury ${f}단계">FT${f} · ${FTL[f]}</span>`:"";
+const fChip=f=>"";
 const M=p=>p.evidence.metrics||{};
 const mx=p=>{const m=M(p),c=(l,v)=>`<div class="${v==null?"na":""}"><small>${l}</small><b>${v==null?"—":v}</b></div>`;
   if(m.type==="reg")return`<div class="mx">${c("MAE",m.mae||null)}${c("RMSE",m.rmse||null)}${c("일치도",m.agree||null)}</div>`;
@@ -605,11 +605,10 @@ function evSum(S){
   return`<div class="esum">
     ${box("한눈에",`<div class="ek"><div><b>${S.length}</b><span>전체 연구·자료</span></div><div><b>${S.filter(s=>!s.vendor&&dtype(s)!=="VND").length}</b><span>논문·공식 자료</span></div><div><b>${S.filter(indep).length}</b><span>독립·외부 검증</span></div><div><b>${yrs.length?Math.min(...yrs)+"–"+Math.max(...yrs):"—"}</b><span>출판 연도</span></div></div>`)}
     ${box("연구 설계별",dc.map(([k,n])=>row(`${DKo(k)}<small class="en">${esc(DEn(k))}</small>`,n,md,"d"+DT[k][0])).join(""))}
-    ${box("효능 단계별 (Fryback–Thornbury)",fc.map(([k,n])=>row("FT"+k+" "+FTL[k],n,mf,"f")).join(""))}
   </div>
-  <div class="egs">정렬 기준 ${[["design","연구 설계"],["ft","효능 단계"],["year","연도"],["src","근거 출처"],["ver","버전"],["table","표로 보기"]].map(([v,t])=>`<button data-eg="${v}" class="${EG===v?"on":""}">${t}</button>`).join("")}</div>`}
+  <div class="egs">정렬 기준 ${[["design","연구 설계"],["year","연도"],["src","근거 출처"],["ver","버전"],["table","표로 보기"]].map(([v,t])=>`<button data-eg="${v}" class="${EG===v?"on":""}">${t}</button>`).join("")}</div>`}
 function evGroup(S,p){
-  if(EG==="table")return`<div class="tbl"><table class="etab"><thead><tr><th>연도</th><th>제목</th><th>학술지·출처</th><th>설계</th><th>효능</th><th>규모</th><th>주요 결과</th></tr></thead><tbody>${[...S].sort((a,b)=>(parseInt(b.year)||0)-(parseInt(a.year)||0)).map(s=>`<tr><td>${esc(s.year||"")}</td><td>${s.url?`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a>`:esc(s.title)}</td><td>${esc(s.venue||"")}</td><td>${dChip(dtype(s))}</td><td>${fChip(ftl(s))}</td><td>${esc(s.n||"")}</td><td class="hl">${esc(s.result||"")}</td></tr>`).join("")}</tbody></table></div>`;
+  if(EG==="table")return`<div class="tbl"><table class="etab"><thead><tr><th>연도</th><th>제목</th><th>학술지·출처</th><th>설계</th><th>규모</th><th>주요 결과</th></tr></thead><tbody>${[...S].sort((a,b)=>(parseInt(b.year)||0)-(parseInt(a.year)||0)).map(s=>`<tr><td>${esc(s.year||"")}</td><td>${s.url?`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a>`:esc(s.title)}</td><td>${esc(s.venue||"")}</td><td>${dChip(dtype(s))}</td><td>${esc(s.n||"")}</td><td class="hl">${esc(s.result||"")}</td></tr>`).join("")}</tbody></table></div>`;
   if(EG==="ver"&&!S.some(s=>s.version))return S.map(study).join("")+`<div class="empty" style="padding:6px 0">이 제품은 버전별 정보가 아직 없습니다.</div>`;
   if(EG==="ver")return byVer(S);
   const key={design:s=>{const d=dtype(s);return[DT[d][0],DT[d][1]]},ft:s=>{const f=dtype(s)==="VND"?null:ftl(s);return f?[7-f,"FT"+f+" · "+FTL[f]]:[9,"효능 단계 미분류"]},
@@ -666,7 +665,7 @@ function study(s){
   const ver=s.version?esc(s.version)+(s.version_detail&&s.version_detail!==s.version?` (${esc(s.version_detail)})`:""):null;
   const row=(k,v)=>v==null||v===""?"":`<dt>${k}</dt><dd>${v}</dd>`;
   return`<div class="st ctc"><div class="top"><h3>${s.url?`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)} ↗</a>`:esc(s.title)}</h3><span class="chip${s.vendor?" vd":""}">${esc(src.split(" · ")[0])}</span></div>
-  <dl class="ctd">${row("학술지·출처",[s.venue,s.year].filter(has).map(esc).join(" · "))}${row("연구 설계",`${dChip(dtype(s))}${has(s.design)?` <span class="ius" style="display:inline">${esc(s.design)}</span>`:""}`)}${row("대상자 수",has(s.n)?esc(s.n):null)}${row("제품 버전",ver)}${row("주요 결과",has(s.result)?esc(s.result):null)}${row("효능 단계",fChip(ftl(s))||null)}${row("자료 구분",esc(src))}${row("원문",s.url?`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.url.replace(/^https?:\/\//,"").slice(0,70))} ↗</a>`:null)}</dl></div>`;
+  <dl class="ctd">${row("학술지·출처",[s.venue,s.year].filter(has).map(esc).join(" · "))}${row("연구 설계",`${dChip(dtype(s))}${has(s.design)?` <span class="ius" style="display:inline">${esc(s.design)}</span>`:""}`)}${row("대상자 수",has(s.n)?esc(s.n):null)}${row("제품 버전",ver)}${row("주요 결과",has(s.result)?esc(s.result):null)}${row("자료 구분",esc(src))}${row("원문",s.url?`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.url.replace(/^https?:\/\//,"").slice(0,70))} ↗</a>`:null)}</dl></div>`;
 }
 function detail(p){
   const g=p.general,t=p.technical,e=p.evidence,r=p.regulatory,l=lvOf(p),S=e.studies||[],T=e.trials||[];
@@ -736,8 +735,6 @@ function about(){
       <div class="note">공식 등급이 아니라 이 사이트에서 정한 분류입니다. 가장 강한 근거 하나를 기준으로 매겼습니다.</div>`)}
     ${ds("연구 설계 위계 (근거 피라미드)",`<div class="pyr">${Object.entries(DT).map(([k,[r,t]],i)=>`<div class="dtc d${r}" style="width:${34+i*12}%">${r}. ${t}</div>`).join("")}</div>
       <div class="note">위로 갈수록 편향이 적은 강한 근거입니다 (Oxford CEBM 근거 수준을 단순화). 연구 카드마다 설계 유형을 표시하고, 제품별로 가장 높은 설계를 보여줍니다.</div>`)}
-    ${ds("진단 효능 6단계 (Fryback–Thornbury)",`<dl class="kv">${Object.entries(FTL).map(([k,v])=>`<dt>${fChip(+k)}</dt><dd>${["AI가 영상·신호를 기술적으로 정확히 측정하는가 (일치도, 오차)","질환을 정확히 판별하는가 (AUROC, 민감도, 특이도)","의료진의 판독·진단 판단을 바꾸는가 (판독자 연구, AI 보조 효과)","치료 방침 결정에 영향을 주는가","환자 예후·결과를 개선하거나 예측하는가 (사망, 심혈관 사건)","비용 효과 등 사회적 가치가 있는가"][k-1]}</dd>`).join("")}</dl>
-      <div class="note">의료 영상 AI 평가에 널리 쓰이는 체계입니다. 단계가 높을수록 실제 임상 가치에 가깝습니다. 연구 설계와 결과 문구를 기준으로 자동 분류했으므로 원문과 다를 수 있습니다.</div>`)}
     ${ds("대표 성능 지표",`<dl class="kv">
       <dt>AUROC</dt><dd>ROC 곡선 아래 면적. 0.5는 무작위, 1.0은 완벽한 판별</dd>
       <dt>SEN (민감도)</dt><dd>실제 질환이 있는 사람 중 AI가 양성으로 맞힌 비율</dd>
