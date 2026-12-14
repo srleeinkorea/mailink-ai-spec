@@ -443,7 +443,7 @@ function rows(){
   const f={id:(a,b)=>+a.id-+b.id,name:c,lv:(a,b)=>lvOf(a).localeCompare(lvOf(b))||nStudies(b)-nStudies(a)||c(a,b),n:(a,b)=>nStudies(a)-nStudies(b)||c(a,b),auc:(a,b)=>(M(a).auroc??-1)-(M(b).auroc??-1)||c(a,b)}[k];
   const L=filtered().sort((a,b)=>f(a,b)*d);
   document.getElementById("cnt").innerHTML=`<b>${L.length}</b>개 제품${L.length<P.length?` / 전체 ${P.length}`:""}`;
-  document.getElementById("vt").innerHTML=[["card","전체 카드"],["clin","임상 연구자 보기"],["tech","기술 보기"]].map(([v,t])=>`<button data-view="${v}" class="${(st.view||"card")===v?"on":""}">${t}</button>`).join("");
+  document.getElementById("vt").innerHTML=[["card","Overview"],["clin","Clinical Research"],["tech","Technical Research"]].map(([v,t])=>`<button data-view="${v}" class="${(st.view||"card")===v?"on":""}">${t}</button>`).join("");
   const R2=document.getElementById("rows");R2.className=(st.view||"card")==="card"?"cards":"vtbl";
   if(st.view==="clin"||st.view==="tech"){R2.innerHTML=L.length?(st.view==="clin"?clinT(L):techT(L)):'<div class="empty">조건에 맞는 제품이 없습니다.</div>';return}
   document.getElementById("rows").innerHTML=L.length?L.map(p=>{const n=nStudies(p),e=p.evidence,g=p.general,R=regs(p);
