@@ -194,7 +194,7 @@ def main():
         m = e.get("metrics") or {}
         p["variants"] = [
             {"name": "Lunit INSIGHT CXR3", "version": "v3.1.8", "level": e.get("level"),
-             "studies": sum(1 for x in (e.get("studies") or []) if not x.get("lunit_list")), "studies_extra": sum(1 for x in (e.get("studies") or []) if x.get("lunit_list")),
+             "studies": sum(1 for x in (e.get("studies") or []) if not (x.get("lunit_list") and x.get("lunit_list")!="초록 확인")), "studies_extra": sum(1 for x in (e.get("studies") or []) if x.get("lunit_list") and x.get("lunit_list")!="초록 확인"),
              "metrics": f"AUROC {m.get('auroc')} · SEN {m.get('sens')} · SPE {m.get('spec')}" if m.get("auroc") else None,
              "basis": m.get("basis"), "findings": "10개 소견 (Clinical Radiology 2022, v3.1.2.0 기준 · 제조사 확인 필요)",
              "note": "공개 임상 근거 대부분이 이 버전(또는 그 이전) 기준"},

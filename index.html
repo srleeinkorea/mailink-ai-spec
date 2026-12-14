@@ -614,7 +614,7 @@ function byVer(S){if(!S.some(s=>s.version))return S.map(study).join("");
   const ord=Object.keys(g).sort((a,b)=>(/미기재|없음/.test(a)-/미기재|없음/.test(b))||b.localeCompare(a));
   return ord.map(k=>`<h4 class="vg">${esc(k)} <span>${g[k].length}건</span></h4>${g[k].map(study).join("")}`).join("")}
 function study(s){
-  const src=s.vendor||dtype(s)==="VND"?"제조사 발표·보도":s.lunit_list?`루닛 게시 논문 목록${s.lunit_list==="초록 확인"?" · 초록 확인":" · 초록 미검토"}`:/FDA|510\(k\)|식약처/.test(s.venue||"")?"규제기관 제출 자료":"동료심사 논문·공식 자료";
+  const src=s.vendor||dtype(s)==="VND"?"제조사 발표·보도":(s.vendor_list||s.lunit_list)?`${s.vendor_list||"루닛"} 게시 논문 목록${s.lunit_list==="초록 확인"?" · 초록 확인":" · 초록 미검토"}`:/FDA|510\(k\)|식약처/.test(s.venue||"")?"규제기관 제출 자료":"동료심사 논문·공식 자료";
   const ver=s.version?esc(s.version)+(s.version_detail&&s.version_detail!==s.version?` (${esc(s.version_detail)})`:""):null;
   const row=(k,v)=>`<dt>${k}</dt><dd>${v==null||v===""?`<span class="dash">${NA}</span>`:v}</dd>`;
   return`<div class="st ctc"><div class="top"><h3>${s.url?`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)} ↗</a>`:esc(s.title)}</h3><span class="chip${s.vendor?" vd":""}">${esc(src.split(" · ")[0])}</span></div>
