@@ -297,6 +297,7 @@ header.top .logo small{display:none}}
 .rest thead tr.grp th.g1{background:#e8f4f2;color:#0f6b63;border-bottom:2px solid var(--acc)}.rest thead tr.grp th.g2{background:#e9eef7;color:var(--pri);border-bottom:2px solid var(--pri)}
 .rest th:first-child,.rest td:first-child{position:sticky;left:0;z-index:1;min-width:200px;box-shadow:1px 0 0 var(--line)}.rest td:first-child{background:var(--card)}.rest thead th:first-child{z-index:3}.rest thead tr.grp th:first-child{background:var(--pri)}
 .rest td.gs{border-left:2px solid var(--line2)}.rest td.w2{min-width:200px}
+.rgb{display:inline-block;font-size:11px;font-weight:700;padding:3px 7px;margin-right:4px;border-radius:4px;border:1px solid var(--line);color:var(--fg3,#aab);background:transparent;text-decoration:line-through;opacity:.55}.rgb.on{background:var(--pri);color:#fff;border-color:var(--pri);text-decoration:none;opacity:1}
 /* ===== 의료 리포트형 테마 ===== */
 :root:not([data-theme="dark"]){
   --bg:#ffffff;--card:#ffffff;--sec:#f5f7fa;--line:#e5e9ef;--line2:#d3d9e2;
@@ -544,7 +545,7 @@ const cell=v=>has(v)?esc(v):`<span class="dash">${NA}</span>`;
 const KO=(a,b)=>String(a).localeCompare(String(b),"ko",{numeric:true,sensitivity:"base"});
 const RS={name:p=>p.product,vendor:p=>p.vendor,auc:p=>M(p).auroc,sens:p=>M(p).sens,spec:p=>M(p).spec,oth:p=>M(p).other,age:p=>p.technical.age,trn:p=>p.technical.training_data,intg:p=>p.technical.integration,trig:p=>p.technical.trigger,rdr:p=>M(p).reader,rt:p=>M(p).time,oc:p=>M(p).outcome,n:p=>nStudies(p)||null,pop:p=>p.technical.population,
   in:p=>p.general.input_data,fmt:p=>p.technical.input_format,out:p=>p.technical.output,ofmt:p=>p.technical.output_format,time:p=>p.technical.processing_time,dep:p=>p.technical.deployment,
-  mfds:p=>p.regulatory.mfds||p.regulatory.kr_status,ce:p=>p.regulatory.ce,fda:p=>p.regulatory.fda};
+  reg:p=>regs(p).length||null,mfds:p=>p.regulatory.mfds||p.regulatory.kr_status,ce:p=>p.regulatory.ce,fda:p=>p.regulatory.fda};
 st.rs=st.rs||{k:"name",d:1};
 function rsSort(L){const g=RS[st.rs.k]||RS.name,d=st.rs.d;return[...L].sort((a,b)=>{const x=g(a),y=g(b),ex=x==null||x==="",ey=y==null||y==="";
   if(ex||ey)return ex-ey||KO(a.product,b.product);const r=typeof x==="number"&&typeof y==="number"?x-y:KO(x,y);return r*d||KO(a.product,b.product)})}
@@ -579,7 +580,7 @@ function resT(L){
    ["t","Processing time","time",p=>p.technical.processing_time,p=>`<td class="hl" style="white-space:nowrap">${cell(p.technical.processing_time)}</td>`],
    ["t","Population","pop",p=>p.technical.population,p=>`<td class="hl">${cell(p.technical.population)}</td>`],
    ["t","Training data","trn",p=>p.technical.training_data,p=>`<td class="hl w2">${cell(p.technical.training_data)}</td>`],
-   ...["MFDS","CE","FDA"].map(x=>["t",x,x.toLowerCase(),p=>R3(p).includes(x)||null,p=>`<td class="hl">${R3(p).includes(x)?`<span class="ok">✓</span> ${esc(rv(p,x)||"")}`:`<span class="dash">—</span>`}</td>`])
+   ["t","Regulatory","reg",p=>R3(p).length||null,p=>`<td style="white-space:nowrap">${["CE","MFDS","FDA"].map(x=>R3(p).includes(x)?`<span class="rgb on" title="${esc(rv(p,x)||"")}">${x}</span>`:`<span class="rgb">${x}</span>`).join("")}</td>`]
   ].filter(c=>L.some(p=>has(c[3](p))));
   const nc=C.filter(c=>c[0]==="c").length,nt=C.length-nc;
   return`<div class="tbl rest"><table><thead><tr class="grp"><th></th>${nc?`<th colspan="${nc}" class="g1">임상 근거</th>`:""}${nt?`<th colspan="${nt}" class="g2">Spec · 허가</th>`:""}</tr><tr>${thNm()}${C.map(c=>th(c[1],c[2])).join("")}</tr></thead><tbody>${L.map(p=>`<tr>${nm(p)}${C.map((c,k)=>k===nc?c[4](p).replace("<td",'<td data-gs="1"'):c[4](p)).join("").replace('data-gs="1" class="','class="gs ').replace('data-gs="1"','class="gs"')}</tr>`).join("")}</tbody></table></div>`}
