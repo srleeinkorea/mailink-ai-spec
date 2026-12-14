@@ -3103,19 +3103,19 @@
    },
    "sources": [],
    "image": {
-    "file": "309.webp",
-    "caption": "마이허브 공식 연동 소개의 제품 화면 예시",
-    "source": "마이허브 maiLink 공식 소개",
-    "source_url": "https://maihub.ai/ko/mailink",
-    "asset_url": "https://maihub.ai/static/media/DeepcardioAF.6fca83b5a5e45dca4f83.png",
+    "file": "309-official.webp",
+    "caption": "SmartECG-AF risk · 제조사 등록 자료의 분석 화면 예시",
+    "source": "딥카디오 제품 자료 · 인천 국산의료기기 교육훈련지원센터 게시",
+    "source_url": "https://kmdet.or.kr/exhibit/?op_idx=23&page_code=2EC789",
+    "asset_url": "https://kmdet.or.kr/data/promo/23/20260805150557_06835503.png",
     "captured_at": "2026-12-14",
     "gallery": [
      {
-      "file": "309.webp",
-      "caption": "마이허브 공식 연동 소개의 제품 화면 예시",
-      "source": "마이허브 maiLink 공식 소개",
-      "source_url": "https://maihub.ai/ko/mailink",
-      "asset_url": "https://maihub.ai/static/media/DeepcardioAF.6fca83b5a5e45dca4f83.png",
+      "file": "309-official.webp",
+      "caption": "SmartECG-AF risk · 제조사 등록 자료의 분석 화면 예시",
+      "source": "딥카디오 제품 자료 · 인천 국산의료기기 교육훈련지원센터 게시",
+      "source_url": "https://kmdet.or.kr/exhibit/?op_idx=23&page_code=2EC789",
+      "asset_url": "https://kmdet.or.kr/data/promo/23/20260805150557_06835503.png",
       "captured_at": "2026-12-14"
      }
     ]
@@ -3185,19 +3185,27 @@
    },
    "sources": [],
    "image": {
-    "file": "653.webp",
-    "caption": "마이허브 공식 연동 소개의 제품 화면 예시",
-    "source": "마이허브 maiLink 공식 소개",
-    "source_url": "https://maihub.ai/ko/mailink",
-    "asset_url": "https://maihub.ai/static/media/DeepcardioCV.42e51e102a0d5cabe2ba.png",
+    "file": "653-official.webp",
+    "caption": "SmartECG-CV Risk · 제조사 등록 제품 소개 이미지 (결과 보고서 아님)",
+    "source": "딥카디오 제품 소개 · 한국디지털헬스산업협회 디지털헬스넷 게시",
+    "source_url": "https://dhnet.kodhia.or.kr/core/?cid=100&dSeq=126",
+    "asset_url": "https://dhnet.kodhia.or.kr/common_api/imageView.html?fTyp=C&file=69e70af2bc66d.png",
     "captured_at": "2026-12-14",
     "gallery": [
      {
-      "file": "653.webp",
-      "caption": "마이허브 공식 연동 소개의 제품 화면 예시",
-      "source": "마이허브 maiLink 공식 소개",
-      "source_url": "https://maihub.ai/ko/mailink",
-      "asset_url": "https://maihub.ai/static/media/DeepcardioCV.42e51e102a0d5cabe2ba.png",
+      "file": "653-official.webp",
+      "caption": "SmartECG-CV Risk · 제조사 등록 제품 소개 이미지 (결과 보고서 아님)",
+      "source": "딥카디오 제품 소개 · 한국디지털헬스산업협회 디지털헬스넷 게시",
+      "source_url": "https://dhnet.kodhia.or.kr/core/?cid=100&dSeq=126",
+      "asset_url": "https://dhnet.kodhia.or.kr/common_api/imageView.html?fTyp=C&file=69e70af2bc66d.png",
+      "captured_at": "2026-12-14"
+     },
+     {
+      "file": "653-research.webp",
+      "caption": "심장나이 추정 연구 도표 · 제품 화면이 아닌 제조사 게시 연구 설명 자료",
+      "source": "딥카디오 공식 보도자료 (원출처: 메디게이트뉴스)",
+      "source_url": "https://www.deepcardio.com/resource/news/40",
+      "asset_url": "https://www.deepcardio.com/resource/news/40",
       "captured_at": "2026-12-14"
      }
     ]
@@ -3294,19 +3302,19 @@
    },
    "sources": [],
    "image": {
-    "file": "1.webp",
-    "caption": "마이허브 공식 연동 소개의 제품 화면 예시",
-    "source": "마이허브 maiLink 공식 소개",
-    "source_url": "https://maihub.ai/ko/mailink",
-    "asset_url": "https://maihub.ai/static/media/DeepcardioEF.421612d55a1ec01c6bf7.png",
+    "file": "1-official.webp",
+    "caption": "SmartECG-EF · 제조사 등록 자료의 분석 화면 예시",
+    "source": "딥카디오 제품 자료 · 인천 국산의료기기 교육훈련지원센터 게시",
+    "source_url": "https://kmdet.or.kr/exhibit/?op_idx=24&page_code=2EC789",
+    "asset_url": "https://kmdet.or.kr/data/promo/24/20260805150845_16520594.png",
     "captured_at": "2026-12-14",
     "gallery": [
      {
-      "file": "1.webp",
-      "caption": "마이허브 공식 연동 소개의 제품 화면 예시",
-      "source": "마이허브 maiLink 공식 소개",
-      "source_url": "https://maihub.ai/ko/mailink",
-      "asset_url": "https://maihub.ai/static/media/DeepcardioEF.421612d55a1ec01c6bf7.png",
+      "file": "1-official.webp",
+      "caption": "SmartECG-EF · 제조사 등록 자료의 분석 화면 예시",
+      "source": "딥카디오 제품 자료 · 인천 국산의료기기 교육훈련지원센터 게시",
+      "source_url": "https://kmdet.or.kr/exhibit/?op_idx=24&page_code=2EC789",
+      "asset_url": "https://kmdet.or.kr/data/promo/24/20260805150845_16520594.png",
       "captured_at": "2026-12-14"
      }
     ]
@@ -3936,19 +3944,27 @@
    },
    "sources": [],
    "image": {
-    "file": "456.webp",
-    "caption": "마이허브 공식 연동 소개의 제품 화면 예시",
-    "source": "마이허브 maiLink 공식 소개",
-    "source_url": "https://maihub.ai/ko/mailink",
-    "asset_url": "https://maihub.ai/static/media/PurpleBI.5aa4551ebb9ca30e3fcc.png",
+    "file": "456-official-analysis.webp",
+    "caption": "뇌경색 병변 분석 예시 · 제조사 현행 Hyper Insight INFARCT 자료의 참고 화면 (maiLink 연동 버전과 동일 여부 미확인)",
+    "source": "퍼플에이아이 공식 카탈로그 · Hyper Insight INFARCT & ASPECTS, 6쪽",
+    "source_url": "https://www.purple-ai.co/brochure/ALL_SOLUTIONS.pdf#page=6",
+    "asset_url": "https://www.purple-ai.co/brochure/ALL_SOLUTIONS.pdf",
     "captured_at": "2026-12-14",
     "gallery": [
      {
-      "file": "456.webp",
-      "caption": "마이허브 공식 연동 소개의 제품 화면 예시",
-      "source": "마이허브 maiLink 공식 소개",
-      "source_url": "https://maihub.ai/ko/mailink",
-      "asset_url": "https://maihub.ai/static/media/PurpleBI.5aa4551ebb9ca30e3fcc.png",
+      "file": "456-official-analysis.webp",
+      "caption": "뇌경색 병변 분석 예시 · 제조사 현행 Hyper Insight INFARCT 자료의 참고 화면 (maiLink 연동 버전과 동일 여부 미확인)",
+      "source": "퍼플에이아이 공식 카탈로그 · Hyper Insight INFARCT & ASPECTS, 6쪽",
+      "source_url": "https://www.purple-ai.co/brochure/ALL_SOLUTIONS.pdf#page=6",
+      "asset_url": "https://www.purple-ai.co/brochure/ALL_SOLUTIONS.pdf",
+      "captured_at": "2026-12-14"
+     },
+     {
+      "file": "456-official-report.webp",
+      "caption": "뇌경색 분석 보고서 예시 · 제조사 현행 Hyper Insight INFARCT 자료의 참고 화면 (maiLink 연동 버전과 동일 여부 미확인)",
+      "source": "퍼플에이아이 공식 카탈로그 · Hyper Insight INFARCT & ASPECTS, 6쪽",
+      "source_url": "https://www.purple-ai.co/brochure/ALL_SOLUTIONS.pdf#page=6",
+      "asset_url": "https://www.purple-ai.co/brochure/ALL_SOLUTIONS.pdf",
       "captured_at": "2026-12-14"
      }
     ]
