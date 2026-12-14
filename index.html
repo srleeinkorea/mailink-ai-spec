@@ -583,7 +583,7 @@ function resT(L){
    ["t","Regulatory","reg",p=>R3(p).length||null,p=>`<td style="white-space:nowrap">${["CE","MFDS","FDA"].map(x=>R3(p).includes(x)?`<span class="rgb on" title="${esc(rv(p,x)||"")}">${x}</span>`:`<span class="rgb">${x}</span>`).join("")}</td>`]
   ].filter(c=>L.some(p=>has(c[3](p))));
   const nc=C.filter(c=>c[0]==="c").length,nt=C.length-nc;
-  return`<div class="tbl rest"><table><thead><tr class="grp"><th></th>${nc?`<th colspan="${nc}" class="g1">임상 근거</th>`:""}${nt?`<th colspan="${nt}" class="g2">Spec · 허가</th>`:""}</tr><tr>${thNm()}${C.map(c=>th(c[1],c[2])).join("")}</tr></thead><tbody>${L.map(p=>`<tr>${nm(p)}${C.map((c,k)=>k===nc?c[4](p).replace("<td",'<td data-gs="1"'):c[4](p)).join("").replace('data-gs="1" class="','class="gs ').replace('data-gs="1"','class="gs"')}</tr>`).join("")}</tbody></table></div>`}
+  return`<div class="tbl rest"><table><thead><tr class="grp"><th></th>${nc?`<th colspan="${nc}" class="g1">Evidence &amp; Research</th>`:""}${nt?`<th colspan="${nt}" class="g2">Spec · 허가</th>`:""}</tr><tr>${thNm()}${C.map(c=>th(c[1],c[2])).join("")}</tr></thead><tbody>${L.map(p=>`<tr>${nm(p)}${C.map((c,k)=>k===nc?c[4](p).replace("<td",'<td data-gs="1"'):c[4](p)).join("").replace('data-gs="1" class="','class="gs ').replace('data-gs="1"','class="gs"')}</tr>`).join("")}</tbody></table></div>`}
 function fmtCell(v){if(!has(v))return`<span class="dash">${NA}</span>`;
   const f=[];[[/DICOM|\.dcm|DCM/i,"DICOM"],[/PNG/i,"PNG"],[/JPE?G/i,"JPEG"],[/RGB/i,"RGB"],[/XML(?!\/이미지 여부)/i,"XML"],[/12유도|심전도/,"12-lead ECG"],[/검진/,"검진 데이터"]].forEach(([r,l])=>{if(r.test(v)&&!f.includes(l))f.push(l)});
   const st=/추정/.test(v)?["est","추정"]:/같은 회사/.test(v)?["est","관련 제품 기준"]:/미공개/.test(v)?["na","형식 미공개"]:/FDA|제신|제허|제인|식약처/.test(v)?["ok","공식 문서"]:/확인 필요/.test(v)?["est","확인 필요"]:null;
@@ -741,7 +741,7 @@ function about(){
       <dt>SEN (민감도)</dt><dd>실제 질환이 있는 사람 중 AI가 양성으로 맞힌 비율</dd>
       <dt>SPE (특이도)</dt><dd>질환이 없는 사람 중 AI가 음성으로 맞힌 비율</dd>
       <dt>MAE · RMSE · 일치도</dt><dd>골연령·골밀도·석회화 점수처럼 수치를 추정하는 제품의 지표. 평균 절대 오차, 제곱근 평균 오차, ICC·kappa 일치도</dd>
-      <dt>기타 지표</dt><dd>HR, PPV, AI 보조 시 판독 정확도 변화 등 제품 특성에 맞는 지표</dd></dl>
+      <dt>기타 지표</dt><dd>HR, MAE, AI 보조 시 판독 정확도 변화 등 제품 특성에 맞는 지표</dd></dl>
       <div class="note">제품마다 연구 대상·기준이 달라 수치를 서로 직접 비교할 수 없습니다. 각 제품 상세 페이지에 지표의 출처 연구를 링크해 두었습니다.</div>`)}
     ${ds("표시 규칙",`<dl class="kv">
       <dt><span class="chip pr">논문·공식 자료</span></dt><dd>동료심사 논문, 규제기관 공개 자료(FDA 510(k) 등)</dd>
