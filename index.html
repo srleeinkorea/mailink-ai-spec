@@ -355,7 +355,7 @@ function modality(p){const t=(p.general.input_data||"")+" "+(p.technical.input_f
   [[/X-?ray|엑스선|방사선/i,"X-ray"],[/유방\s*촬영|mammo/i,"Mammography"],[/CTA/i,"CTA"],[/(^|[^A-Z])CT(?!A)/,"CT"],[/MR/i,"MRI"],[/PET/i,"PET"],[/초음파|ultrasound/i,"Ultrasound"],[/안저|fundus/i,"Fundus photo"],[/심전도|ECG/i,"ECG"],[/검진|건강/,"Health check data"]].forEach(([r,v])=>{if(r.test(t)&&!m.includes(v))m.push(v)});
   return m.join(", ")||null}
 const gi=p=>[["Subspeciality",esc(p.category||NA)],["Modality",esc(modality(p)||NA)],["Disease targeted",has(p.general.disease)?esc(p.general.disease):`<span class="dash">${NA}</span>`]];
-const DT={META:[1,"메타분석·체계적 고찰"],RCT:[2,"무작위 대조시험(RCT)"],PRO:[3,"전향 연구"],RET:[4,"후향·검증 연구"],REG:[5,"규제기관 제출 자료"],VND:[6,"제조사 발표·보도"]};
+const DT={META:[1,"메타분석·체계적 고찰 (Meta-analysis · Systematic review)"],RCT:[2,"무작위 대조시험 (Randomized controlled trial, RCT)"],PRO:[3,"전향 연구 (Prospective study)"],RET:[4,"후향·검증 연구 (Retrospective · Validation study)"],REG:[5,"규제기관 제출 자료 (Regulatory submission)"],VND:[6,"제조사 발표·보도 (Manufacturer data · Press)"]};
 const FTL={1:"기술적 성능",2:"진단 정확도",3:"진단 판단 영향",4:"치료 결정 영향",5:"환자 결과",6:"사회·경제적 효과"};
 const sTxt=s=>[s.title,s.venue,s.design,s.result].filter(Boolean).join(" ");
 function dtype(s){const v=s.venue||"",t=sTxt(s);
@@ -514,7 +514,7 @@ function evGroup(S,p){
   if(EG==="ver")return byVer(S);
   const key={design:s=>{const d=dtype(s);return[DT[d][0],DT[d][1]]},ft:s=>{const f=dtype(s)==="VND"?null:ftl(s);return f?[7-f,"FT"+f+" · "+FTL[f]]:[9,"효능 단계 미분류"]},
     year:s=>{const y=parseInt(s.year);return y?[-y,y+"년"]:[9999,"연도 미상"]},
-    src:s=>s.vendor||dtype(s)==="VND"?[3,"제조사 발표·보도"]:indep(s)?[1,"독립·외부 검증"]:[2,"논문·공식 자료 (제조사 참여 가능)"]}[EG];
+    src:s=>s.vendor||dtype(s)==="VND"?[3,"제조사 발표·보도 (Manufacturer data · Press)"]:indep(s)?[1,"독립·외부 검증"]:[2,"논문·공식 자료 (제조사 참여 가능)"]}[EG];
   const g={};S.forEach(s=>{const [o,l]=key(s);(g[l]=g[l]||{o,a:[]}).a.push(s)});
   return Object.entries(g).sort((a,b)=>a[1].o-b[1].o).map(([l,{a}])=>`<h4 class="vg">${esc(l)} <span>${a.length}건</span></h4>${a.map(study).join("")}`).join("")}
 const CTK={COHORT:"코호트",CASE_CONTROL:"환자-대조군",CASE_ONLY:"증례",CROSS_SECTIONAL:"단면",OTHER:"기타",RETROSPECTIVE:"후향",PROSPECTIVE:"전향",SINGLE_GROUP:"단일군",PARALLEL:"평행군",CROSSOVER:"교차",FACTORIAL:"요인",SEQUENTIAL:"순차",NONE:"눈가림 없음 (공개)",SINGLE:"단일 눈가림",DOUBLE:"이중 눈가림",TRIPLE:"삼중 눈가림",QUADRUPLE:"사중 눈가림",DIAGNOSTIC:"진단",SCREENING:"선별",TREATMENT:"치료",PREVENTION:"예방",HEALTH_SERVICES_RESEARCH:"보건의료 서비스",SUPPORTIVE_CARE:"지지 요법",BASIC_SCIENCE:"기초 과학",ACTUAL:"실제",ESTIMATED:"예정"};
