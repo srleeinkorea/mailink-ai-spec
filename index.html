@@ -142,7 +142,7 @@ footer .wrap{display:flex;gap:12px;flex-wrap:wrap;justify-content:space-between}
 .mx div{background:var(--sec);border-radius:6px;padding:5px 6px;text-align:center}
 .mx small{display:block;font-size:10.5px;color:var(--fg3);font-weight:600;letter-spacing:.03em}
 .mx b{font-size:15px;font-variant-numeric:tabular-nums}
-.mx .na b{color:var(--na);font-weight:500;font-size:13px}
+.mx .na b{color:var(--na);font-weight:500;font-size:11.5px;line-height:22px}
 .mo{font-size:12px;color:var(--fg2)}
 .evbox .mx{margin-top:12px}.evbox .mx b{font-size:18px}
 /* register-style list */
@@ -194,13 +194,13 @@ const CATS=["흉부","유방","심혈관","신경","안과","근골격","검진 
 const LV={A:"다기관·전향/독립 검증",B:"논문·외부 검증",C:"규제자료·소규모 연구",D:"회사 발표·보도 위주",E:"공개 근거 미확인"};
 const NA="확인 필요";
 const M=p=>p.evidence.metrics||{};
-const mx=p=>{const m=M(p),c=(l,v)=>`<div class="${v==null?"na":""}"><small>${l}</small><b>${v==null?"—":v}</b></div>`;
+const mx=p=>{const m=M(p),c=(l,v)=>`<div class="${v==null?"na":""}"><small>${l}</small><b>${v==null?"확인 필요":v}</b></div>`;
   return`<div class="mx">${c("AUROC",m.auroc!=null?m.auroc.toFixed(m.auroc*100%1?3:2):null)}${c("SEN",m.sens!=null?m.sens+"%":null)}${c("SPEC",m.spec!=null?m.spec+"%":null)}</div>`};
 let P=[],st={q:"",cat:"",mod:"",lv:"",sort:["lv",1],pick:[]};
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const has=v=>v!==null&&v!==undefined&&v!==""&&!(Array.isArray(v)&&!v.length);
 const split=v=>has(v)?String(v).split(/,\s*/).filter(Boolean):[];
-const tags=(v,c)=>{const a=split(v);return a.length?`<div class="tags">${a.map(x=>`<span class="tg ${c}">${esc(x)}</span>`).join("")}</div>`:'<span class="dash">—</span>'};
+const tags=(v,c)=>{const a=split(v);return a.length?`<div class="tags">${a.map(x=>`<span class="tg ${c}">${esc(x)}</span>`).join("")}</div>`:`<span class="dash">${NA}</span>`};
 const lvOf=p=>p.evidence.level||"E";
 const lvBadge=l=>`<span class="lv ${l}" title="${esc(LV[l])}">${l}</span>`;
 const nStudies=p=>(p.evidence.studies||[]).length;
@@ -282,8 +282,8 @@ function rows(){
       </div>
       <div class="rt">
         <div class="ev">${lvBadge(lvOf(p))} 근거 ${lvOf(p)} · 연구 ${n}건</div>
-        ${mx(p)}${has(M(p).other)?`<div class="mo">${esc(M(p).other)}${M(p).vendor?" (회사 발표)":""}</div>`:""}
-        <div class="rb">${["MFDS","CE","FDA"].map(x=>`<span class="${R.includes(x)?"on":""}">${x}</span>`).join("")}${has(p.technical.processing_time)?`<span>⏱ ${esc(p.technical.processing_time)}</span>`:""}</div>
+        ${mx(p)}${has(M(p).other)?`<div class="mo">${esc(M(p).other)}${M(p).vendor?" (회사 발표)":""}</div>`:has(M(p).auroc)?"":`<div class="mo dash">성능 지표 ${NA}</div>`}
+        <div class="rb">${["MFDS","CE","FDA"].map(x=>`<span class="${R.includes(x)?"on":""}">${x}</span>`).join("")}<span>⏱ ${has(p.technical.processing_time)?esc(p.technical.processing_time):NA}</span></div>
       </div></article>`}).join(""):'<div class="empty">조건에 맞는 제품이 없습니다.</div>';
 }
 
@@ -323,7 +323,7 @@ function detail(p){
       </div>
       <div class="evbox">
         <div class="t">${lvBadge(l)}<div>근거 수준 ${l}<small>${LV[l]}</small></div></div>
-        <div class="h">${has(e.headline)?esc(e.headline):'<span class="dash">대표 성능 정보 없음</span>'}</div>
+        <div class="h">${has(e.headline)?esc(e.headline):'<span class="dash">대표 성능 확인 필요</span>'}</div>
         ${mx(p)}${has(M(p).other)?`<div class="mo" style="margin-top:6px">${esc(M(p).other)}</div>`:""}${has(M(p).basis)?`<div class="n" style="margin-top:4px">지표 기준: ${M(p).url?`<a href="${esc(M(p).url)}" target="_blank" rel="noopener">${esc(M(p).basis)} ↗</a>`:esc(M(p).basis)}${M(p).vendor?" · 제조사 발표":""}</div>`:""}
         <div class="n">연구·자료 ${S.length}건 (제조사 발표 ${S.filter(s=>s.vendor).length}건)</div>
       </div>
