@@ -675,7 +675,7 @@ function detail(p){
   const secs=[
     ["tech","Spec",null,kv([
       ["Patient population age",t.age],["Input",g.input_data],["Input format",t.input_format],["Output",t.output],["Output format",t.output_format],
-      ["Integration",t.integration],["maiLink 연동 상태",t.mailink_status],["Deployment",t.deployment],["Trigger for analysis",t.trigger],["Processing time",t.processing_time],["Population",t.population],["Training data (학습 데이터)",[t.training_n,t.training_data].filter(has).join(" — ")],
+      ["Integration",t.integration],["Deployment",t.deployment],["Trigger for analysis",t.trigger],["Processing time",t.processing_time],["Population",t.population],["Training data (학습 데이터)",[t.training_n,t.training_data].filter(has).join(" — ")],
       ["주요 기능",feats.length?`<ul>${feats.map(f=>`<li>${esc(f)}</li>`).join("")}</ul>`:null,feats.length>0],
     ])],
     ["ev","Evidence & Research",S.length||null,`${verHead(p)}${S.length?evSum(S):""}<div class="studies" id="evList">${S.length?evGroup(S,p):'<div class="empty" style="padding:8px 0">공개된 연구를 찾지 못했습니다.</div>'}</div>
