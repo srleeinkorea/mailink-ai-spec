@@ -1,5 +1,6 @@
 # maiLink 연동 의료 AI 제품 스펙 데이터
 # - 제품 목록 기준: 마이허브 '마이링크 연동 AI' 관리 화면 (22건, 2026-12-14)
+# - 항목 구조: Health AI Register 제품 페이지의 General / Regulatory / Evidence / Technical / Market 준용
 # - kr_status(국내 허가분류) 값: 인허가 / 혁신의료기술 고시 확인 / 평가유예 신의료기술 고시 확인 /
 #   평가유예 신의료기술 홈페이지 등재 / 비의료기기
 # - 값이 없는 항목은 null → 빌드 시 "확인 필요"로 표시. 값을 채울 때 sources에 근거 URL 기재
@@ -12,7 +13,7 @@ products:
     category: 안과
     general: {input_data: 안저 사진, body_part: 망막, disease: "당뇨병성 망막병증, 황반변성, 녹내장", task: null}
     regulatory: {kr_status: 인허가, mfds: null, ce: null, fda: null}
-    evidence: {papers: null}
+    evidence: {papers: null, hair_url: null}
     technical: {input_format: null, output: null, output_format: null, processing_time: null, population: null}
     market: {on_market_since: null}
     sources: []
@@ -23,7 +24,7 @@ products:
     category: 검진 데이터
     general: {input_data: Other, body_part: 뇌혈관, disease: 뇌동맥류, task: null}
     regulatory: {kr_status: 비의료기기, mfds: 해당 없음, ce: null, fda: null}
-    evidence: {papers: null}
+    evidence: {papers: null, hair_url: null}
     technical: {input_format: null, output: null, output_format: null, processing_time: null, population: null}
     market: {on_market_since: null}
     sources: []
@@ -34,7 +35,7 @@ products:
     category: 심혈관
     general: {input_data: 흉부 CT, body_part: "심장, 관상동맥", disease: "관상동맥질환, 죽상경화증", task: 관상동맥 석회화 검출 및 점수화}
     regulatory: {kr_status: 인허가, mfds: null, ce: null, fda: null}
-    evidence: {papers: null}
+    evidence: {papers: null, hair_url: null}
     technical: {input_format: null, output: 칼슘 점수, output_format: null, processing_time: null, population: null}
     market: {on_market_since: null}
     sources: ["https://maihub.ai/mailink"]
@@ -45,7 +46,7 @@ products:
     category: 흉부
     general: {input_data: 흉부 CT, body_part: 폐, disease: "폐결절, 폐암", task: "결절 검출, 크기·상태 측정, Lung-RADS 분류"}
     regulatory: {kr_status: 평가유예 신의료기술 고시 확인, mfds: null, ce: null, fda: null}
-    evidence: {papers: null}
+    evidence: {papers: null, hair_url: null}
     technical: {input_format: null, output: "결절 수·크기·상태, Lung-RADS", output_format: null, processing_time: null, population: null}
     market: {on_market_since: null}
     sources: ["https://maihub.ai/mailink"]
@@ -56,7 +57,7 @@ products:
     category: 유방
     general: {input_data: 유방 초음파, body_part: null, disease: 유방암, task: 유방암 의심 병변 검출}
     regulatory: {kr_status: 혁신의료기술 고시 확인, mfds: null, ce: null, fda: null}
-    evidence: {papers: null}
+    evidence: {papers: null, hair_url: null}
     technical: {input_format: null, output: null, output_format: null, processing_time: null, population: null}
     market: {on_market_since: null}
     sources: ["https://maihub.ai/mailink"]
@@ -67,7 +68,7 @@ products:
     category: 근골격
     general: {input_data: "척추 CT, 복부 CT", body_part: 척추, disease: null, task: null}
     regulatory: {kr_status: 인허가, mfds: null, ce: null, fda: null}
-    evidence: {papers: null}
+    evidence: {papers: null, hair_url: null}
     technical: {input_format: null, output: null, output_format: null, processing_time: null, population: null}
     market: {on_market_since: null}
     sources: []
@@ -78,7 +79,7 @@ products:
     category: 신경
     general: {input_data: 뇌 MRI, body_part: 뇌, disease: null, task: 뇌 위축 정량분석}
     regulatory: {kr_status: 인허가, mfds: null, ce: null, fda: null}
-    evidence: {papers: null}
+    evidence: {papers: null, hair_url: null}
     technical: {input_format: null, output: null, output_format: null, processing_time: null, population: null}
     market: {on_market_since: null}
     sources: ["https://www.jodaleconomy.com/news/articleView.html?idxno=3088"]
@@ -89,7 +90,7 @@ products:
     category: 신경
     general: {input_data: 뇌 MRI, body_part: "뇌, 나이그로좀, 뉴로멜라닌 영역", disease: 신경퇴행성 파킨슨증, task: 파킨슨병 진단 보조}
     regulatory: {kr_status: 인허가, mfds: null, ce: null, fda: null}
-    evidence: {papers: null}
+    evidence: {papers: null, hair_url: null}
     technical: {input_format: null, output: null, output_format: null, processing_time: null, population: null}
     market: {on_market_since: null}
     sources: []
@@ -100,7 +101,7 @@ products:
     category: 신경
     general: {input_data: 뇌 CT, body_part: null, disease: "뇌졸중, 뇌경색", task: null}
     regulatory: {kr_status: 인허가, mfds: null, ce: null, fda: null}
-    evidence: {papers: null}
+    evidence: {papers: null, hair_url: null}
     technical: {input_format: null, output: null, output_format: null, processing_time: null, population: null}
     market: {on_market_since: null}
     sources: []
@@ -111,7 +112,7 @@ products:
     category: 신경
     general: {input_data: "뇌 CT, CTA, 뇌CTA 영상", body_part: null, disease: 뇌동맥류, task: 비파열 뇌동맥류 검출·위치 표시}
     regulatory: {kr_status: 인허가, mfds: null, ce: null, fda: null}
-    evidence: {papers: null}
+    evidence: {papers: null, hair_url: null}
     technical: {input_format: null, output: null, output_format: null, processing_time: null, population: null}
     market: {on_market_since: null}
     sources: ["https://maihub.ai/mailink"]
@@ -122,7 +123,7 @@ products:
     category: 신경
     general: {input_data: 뇌 CT, body_part: 뇌, disease: "두개내출혈, 뇌출혈", task: null}
     regulatory: {kr_status: 혁신의료기술 고시 확인, mfds: null, ce: null, fda: null}
-    evidence: {papers: null}
+    evidence: {papers: null, hair_url: null}
     technical: {input_format: null, output: null, output_format: null, processing_time: null, population: null}
     market: {on_market_since: null}
     sources: []
@@ -133,7 +134,7 @@ products:
     category: 흉부
     general: {input_data: 흉부 X-ray, body_part: null, disease: null, task: 흉부 X-ray 이상 소견 탐지}
     regulatory: {kr_status: 혁신의료기술 고시 확인, mfds: null, ce: null, fda: null}
-    evidence: {papers: null}
+    evidence: {papers: null, hair_url: null}
     technical: {input_format: null, output: null, output_format: null, processing_time: null, population: null}
     market: {on_market_since: null}
     sources: []
@@ -144,7 +145,7 @@ products:
     category: 유방
     general: {input_data: 유방 촬영, body_part: 유방, disease: 유방암, task: "유방암 검출, 유방 밀도 평가"}
     regulatory: {kr_status: 평가유예 신의료기술 고시 확인, mfds: null, ce: null, fda: null}
-    evidence: {papers: null}
+    evidence: {papers: null, hair_url: null}
     technical: {input_format: null, output: null, output_format: null, processing_time: null, population: null}
     market: {on_market_since: null}
     sources: ["https://maihub.ai/mailink"]
@@ -155,10 +156,11 @@ products:
     category: 근골격
     general: {input_data: 골 X-ray, body_part: 손, disease: "성장장애, 저신장, 고신장, 성조숙/사춘기 지연, 선천성 부신과형성", task: "골연령 판독, 최종 예측 키"}
     regulatory: {kr_status: 인허가, mfds: null, ce: "CE (MDD, Class IIa)", fda: null}
-    evidence: {papers: 3}
+    evidence: {papers: 3, hair_url: "https://www.healthairegister.com/radiology/products/vuno-boneage"}
     technical: {input_format: DICOM, output: "추정 골연령, 맞춤형 리포트", output_format: "DICOM, PDF", processing_time: 3초 미만, population: 19세 미만}
     market: {on_market_since: "2018-05 (VUNO Med-BoneAge 기준)"}
-    sources: []
+    sources:
+      - https://www.healthairegister.com/radiology/products/vuno-boneage
 
   - id: "536"
     product: Pine-DXC
@@ -166,7 +168,7 @@ products:
     category: 근골격
     general: {input_data: 골 X-ray, body_part: 척추, disease: 척추측만증, task: "Cobb's angle 자동 계산, Risser grade 자동 측정"}
     regulatory: {kr_status: 인허가, mfds: 2등급, ce: null, fda: null}
-    evidence: {papers: null}
+    evidence: {papers: null, hair_url: null}
     technical: {input_format: null, output: "Cobb's angle, Risser grade, 시각화 결과", output_format: null, processing_time: 평균 1.09초, population: null}
     market: {on_market_since: null}
     sources: ["https://linkonbiz.com/en/product/10441"]
@@ -177,7 +179,7 @@ products:
     category: 검진 데이터
     general: {input_data: Other, body_part: null, disease: "심장 질환, 뇌졸중, 위암, 대장암, 유방암, 전립선암, 폐암, 당뇨", task: 질환 위험도·발병 확률 예측}
     regulatory: {kr_status: 비의료기기, mfds: 해당 없음, ce: null, fda: null}
-    evidence: {papers: null}
+    evidence: {papers: null, hair_url: null}
     technical: {input_format: null, output: null, output_format: null, processing_time: null, population: null}
     market: {on_market_since: null}
     sources: []
@@ -188,7 +190,7 @@ products:
     category: 심혈관
     general: {input_data: 심전도 (ECG), body_part: 심장, disease: "심방세동, 발작성 심방세동", task: 심방세동 위험 예측}
     regulatory: {kr_status: 혁신의료기술 고시 확인, mfds: null, ce: null, fda: null}
-    evidence: {papers: null}
+    evidence: {papers: null, hair_url: null}
     technical: {input_format: null, output: null, output_format: null, processing_time: null, population: null}
     market: {on_market_since: null}
     sources: []
@@ -199,7 +201,7 @@ products:
     category: 심혈관
     general: {input_data: 심전도 (ECG), body_part: 심장, disease: 심혈관질환, task: 심혈관질환 위험 예측}
     regulatory: {kr_status: 비의료기기, mfds: 해당 없음, ce: null, fda: null}
-    evidence: {papers: null}
+    evidence: {papers: null, hair_url: null}
     technical: {input_format: null, output: null, output_format: null, processing_time: null, population: null}
     market: {on_market_since: null}
     sources: []
@@ -210,7 +212,7 @@ products:
     category: 심혈관
     general: {input_data: 심전도 (ECG), body_part: 심장, disease: "심부전, 좌심실수축기능부전", task: 심기능 저하 위험 예측}
     regulatory: {kr_status: 평가유예 신의료기술 홈페이지 등재, mfds: null, ce: null, fda: null}
-    evidence: {papers: null}
+    evidence: {papers: null, hair_url: null}
     technical: {input_format: null, output: null, output_format: null, processing_time: null, population: null}
     market: {on_market_since: null}
     sources: []
@@ -221,7 +223,7 @@ products:
     category: 근골격
     general: {input_data: 근골격계 초음파, body_part: 고관절, disease: 발달성 고관절 이형성증(DDH), task: 영아 고관절 초음파 선별 분석}
     regulatory: {kr_status: 인허가, mfds: null, ce: null, fda: null}
-    evidence: {papers: null}
+    evidence: {papers: null, hair_url: null}
     technical: {input_format: null, output: null, output_format: null, processing_time: null, population: 영아}
     market: {on_market_since: null}
     sources: []
@@ -232,7 +234,7 @@ products:
     category: 안과
     general: {input_data: 안저 사진, body_part: "망막, 안저, 황반", disease: "황반변성, 당뇨병성 망막병증, 녹내장, 당뇨", task: 3대 실명질환 동시 판독}
     regulatory: {kr_status: 혁신의료기술 고시 확인, mfds: "3등급, 혁신의료기기 지정 제40호", ce: CE 인증, fda: null}
-    evidence: {papers: null}
+    evidence: {papers: null, hair_url: null}
     technical: {input_format: null, output: "질환별 판독 결과, 히트맵, 결과지", output_format: null, processing_time: 3~5초, population: null}
     market: {on_market_since: null}
     sources: ["https://www.aiark.io/default/products/01.php"]
@@ -243,7 +245,7 @@ products:
     category: 심혈관
     general: {input_data: 안저 사진, body_part: "망막, 안저", disease: "경동맥 죽상경화증, 관상동맥석회화증", task: null}
     regulatory: {kr_status: 평가유예 신의료기술 고시 확인, mfds: null, ce: null, fda: null}
-    evidence: {papers: null}
+    evidence: {papers: null, hair_url: null}
     technical: {input_format: null, output: null, output_format: null, processing_time: null, population: null}
     market: {on_market_since: null}
     sources: []

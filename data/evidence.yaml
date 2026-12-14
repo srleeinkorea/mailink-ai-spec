@@ -165,9 +165,9 @@
     level: B
     headline: "동료심사 논문 3편 (Radiology 2024, AJR 2017 등)"
     studies:
-      - {title: "Computerized Bone Age Estimation Using Deep Learning Based Program: Evaluation of the Accuracy and Efficiency", venue: American Journal of Roentgenology, year: 2017, design: 정확도·효율성 평가}
-      - {title: "Comparison of Commercial AI Software Performance for Radiograph Lung Nodule Detection and Bone Age Prediction", venue: Radiology, year: 2024, design: 상용 AI 비교}
-      - {title: "A comparison of two AI-based methods for assessing bone age in Turkish children: BoneXpert and VUNO Med-Bone Age", venue: Diagnostic and Interventional Radiology, year: 2024, design: "외부(튀르키예) 비교"}
+      - {title: "Computerized Bone Age Estimation Using Deep Learning Based Program: Evaluation of the Accuracy and Efficiency", venue: American Journal of Roentgenology, year: 2017, design: 정확도·효율성 평가, url: "https://www.healthairegister.com/radiology/products/vuno-boneage"}
+      - {title: "Comparison of Commercial AI Software Performance for Radiograph Lung Nodule Detection and Bone Age Prediction", venue: Radiology, year: 2024, design: 상용 AI 비교, url: "https://www.healthairegister.com/radiology/products/vuno-boneage"}
+      - {title: "A comparison of two AI-based methods for assessing bone age in Turkish children: BoneXpert and VUNO Med-Bone Age", venue: Diagnostic and Interventional Radiology, year: 2024, design: "외부(튀르키예) 비교", url: "https://www.healthairegister.com/radiology/products/vuno-boneage"}
 
 "655":
   technical:
