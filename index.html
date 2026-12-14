@@ -655,7 +655,7 @@ function varBox(p){const V=p.variants;if(!V)return"";
   <dt>근거 수준</dt><dd>${esc(v.level||NA)}</dd><dt>공개 연구</dt><dd>${v.studies}건 정리${v.studies_extra?` + 루닛 게시 논문 ${v.studies_extra}건 (버전 미기재)`:""}</dd>
   <dt>대표 지표</dt><dd>${v.metrics?esc(v.metrics):`<span class="dash">${NA}</span>`}${v.basis?`<div class="ius">${esc(v.basis)}</div>`:""}</dd>
   <dt>검출 소견</dt><dd>${esc(v.findings||NA)}</dd></dl><p class="vn">${esc(v.note||"")}</p></div>`).join("")}</div></div>`}
-function verHead(p){const e=p.evidence;if(!e.current_version&&!e.version_note)return"";
+function verHead(p){return"";
   return`<div class="note" style="margin-top:12px"><b>연동 버전:</b> ${esc(e.current_version||NA)}${e.version_note?`<br>${esc(e.version_note)}`:""}</div>`}
 function byVer(S){if(!S.some(s=>s.version))return S.map(study).join("");
   const g={};S.forEach(s=>{const k=s.version||"버전 정보 없음";(g[k]=g[k]||[]).push(s)});
