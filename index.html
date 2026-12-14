@@ -454,8 +454,8 @@ function list(){
   rows();
 }
 const regs=p=>{const r=p.regulatory,o=[];if(has(r.mfds)||/허가|인증/.test(r.kr_status||""))o.push("MFDS");if(has(r.ce))o.push("CE");if(has(r.fda))o.push("FDA");return o};
-const FG=[["lv","근거 수준",p=>[lvOf(p)]],["reg","허가",regs]];
-st.f={cat:[],mod:[],lv:[],dt:[],reg:[]};
+const FG=[["vendor","제조사",p=>[p.vendor]],["prod","제품명",p=>[p.product]],["lv","근거 수준",p=>[lvOf(p)]],["reg","허가",regs]];
+st.f={cat:[],mod:[],lv:[],dt:[],reg:[],vendor:[],prod:[]};
 const passF=(p,skip)=>FG.every(([k,,fn])=>k===skip||!st.f[k].length||fn(p).some(v=>st.f[k].includes(v)));
 function filtered(){
   const q=st.q.trim().toLowerCase();
@@ -465,7 +465,7 @@ function side(){
   const q=st.q.trim().toLowerCase(),base=P.filter(p=>!q||[p.product,p.vendor,p.general.disease,p.general.task,p.general.body_part,p.evidence.headline].join(" ").toLowerCase().includes(q));
   const any=FG.some(([k])=>st.f[k].length);
   document.getElementById("side").innerHTML=FG.map(([k,t,fn])=>{
-    const opts=k==="dt"?Object.values(DT).map(x=>x[1]):k==="cat"?CATS:k==="lv"?Object.keys(LV):k==="reg"?["MFDS","CE","FDA"]:[...new Set(P.flatMap(fn))].sort();
+    const opts=k==="dt"?Object.values(DT).map(x=>x[1]):k==="cat"?CATS:k==="lv"?Object.keys(LV):k==="reg"?["MFDS","CE","FDA"]:[...new Set(P.flatMap(fn))].sort((a,b)=>String(a).localeCompare(String(b),"ko"));
     const pool=base.filter(p=>passF(p,k));
     const nsel=st.f[k].length;
     return`<details class="fg" data-g="${k}"${st.open===k?" open":""}><summary class="${nsel?"on":""}">${t}${nsel?` <b>${nsel}</b>`:""} <i>▾</i></summary><div class="pop">${opts.map(o=>{const n=pool.filter(p=>fn(p).includes(o)).length,c=st.f[k].includes(o);
