@@ -1,0 +1,18 @@
+# 식약처 디지털의료기기 제품허가(인증·신고) 대장 ('26.12.14 기준)
+# 출처: https://emedi.mfds.go.kr/brd/view/MNU30115?pageNum=1&ntceSn=3472
+"768": {regulatory: {mfds: "2등급 허가 제허 20-896호 (2020-10-19) · 제허 20-24호 (2020-01-13)"}}
+"854": {regulatory: {mfds: "3등급 허가 제허 19-493호 (2019-07-29)"}}
+"256": {regulatory: {mfds: "3등급 허가 제허 25-184호 (2025-03-25)"}}
+"236": {regulatory: {mfds: "3등급 허가 제허 21-554호 (2021-07-02)"}}
+"309": {regulatory: {mfds: "2등급 허가 제허 24-22호 (2024-01-09), RNN 기반"}}
+"1": {regulatory: {mfds: "3등급 허가 제허 26-3000호 (2026-03-12), Transformer 기반"}}
+"820": {regulatory: {mfds: "3등급 허가 제허 25-368호 (2025-06-02)"}}
+"493": {regulatory: {mfds: "3등급 허가 제허 21-720호 (2021-08-26, Medical Insight+ Brain Hemorrhage)"}}
+"456": {regulatory: {mfds: "3등급 허가 제허 24-61호 (2024-01-23, Medical Insight+ BI) — 허가 사용목적은 비조영 뇌CT"}}
+"137": {regulatory: {mfds: "3등급 허가 제허 25-5호 (2025-07-29, Medical Insight+ BA, 뇌CTA)"}}
+"941": {regulatory: {mfds: "3등급 허가 제허 21-974호 (2021-12-02)"}}
+"531": {regulatory: {mfds: "3등급 허가 제허 26-1호 (2026-01-13), 당뇨망막병증·황반변성·녹내장·망막앞막"}}
+"714": {regulatory: {mfds: "2등급 인증 제인 22-4785호 (2022-10-14)"}}
+"508": {regulatory: {mfds: "2등급 허가 제허 18-360호 (2018-05-16), GP 방식"}}
+"536": {regulatory: {mfds: "2등급 인증 제인 24-1177호 (2024-12-24), 기립 척추 X-ray Cobb각 분석"}}
+"686": {regulatory: {mfds: "허가 제허 24-436호 (2024-07-01)"}}

@@ -112,8 +112,9 @@ def main():
         if studies and p["evidence"].get("papers") is None:
             p["evidence"]["papers"] = sum(1 for s in studies if not s.get("vendor"))
     ex = yaml.safe_load((ROOT / "data" / "extra.yaml").read_text(encoding="utf-8")) or {}
+    mf = yaml.safe_load((ROOT / "data" / "mfds.yaml").read_text(encoding="utf-8")) or {}
     for p in products:
-        for sec, kv in (ex.get(p["id"]) or {}).items():
+        for sec, kv in [*(ex.get(p["id"]) or {}).items(), *(mf.get(p["id"]) or {}).items()]:
             for k, val in (kv or {}).items():
                 if val not in (None, "", []):
                     p.setdefault(sec, {})[k] = val

@@ -13,7 +13,7 @@
    },
    "regulatory": {
     "kr_status": "평가유예 신의료기술 고시 확인",
-    "mfds": null,
+    "mfds": "3등급 허가 제허 25-184호 (2025-03-25)",
     "ce": "CE MDR Class IIb (AVIEW LCS+)",
     "fda": "510(k) K201710 (Class II)"
    },
@@ -92,7 +92,7 @@
    },
    "regulatory": {
     "kr_status": "혁신의료기술 고시 확인",
-    "mfds": null,
+    "mfds": "2등급 허가 제허 20-896호 (2020-10-19) · 제허 20-24호 (2020-01-13)",
     "ce": "CE MDR (CXR4, 2025-05), Class IIa",
     "fda": "510(k) K211733 (CXR Triage, Class II). CXR4는 FDA 미신청"
    },
@@ -305,7 +305,7 @@
    },
    "regulatory": {
     "kr_status": "평가유예 신의료기술 고시 확인",
-    "mfds": null,
+    "mfds": "3등급 허가 제허 19-493호 (2019-07-29)",
     "ce": "CE 인증 (35개국 이상 허가, 제조사)",
     "fda": "510(k) K211678 (2021)"
    },
@@ -401,7 +401,7 @@
    },
    "regulatory": {
     "kr_status": "인허가",
-    "mfds": null,
+    "mfds": "3등급 허가 제허 21-554호 (2021-07-02)",
     "ce": "CE MDR·UKCA (제조사 연혁)",
     "fda": "510(k) 획득 (제조사 연혁)"
    },
@@ -476,7 +476,7 @@
    },
    "regulatory": {
     "kr_status": "혁신의료기술 고시 확인",
-    "mfds": "2등급 심전도분석소프트웨어 (E01020.01, 2024-11), 혁신의료기기 2023-10",
+    "mfds": "2등급 허가 제허 24-22호 (2024-01-09), RNN 기반",
     "ce": null,
     "fda": null
    },
@@ -630,7 +630,7 @@
    },
    "regulatory": {
     "kr_status": "평가유예 신의료기술 홈페이지 등재",
-    "mfds": "식약처 허가 (2026-01-30 보도)",
+    "mfds": "3등급 허가 제허 26-3000호 (2026-03-12), Transformer 기반",
     "ce": null,
     "fda": null
    },
@@ -681,7 +681,7 @@
    },
    "regulatory": {
     "kr_status": "평가유예 신의료기술 고시 확인",
-    "mfds": "식약처 허가 제24-436호 (2024-07-01, 모델 XAIFN2211)",
+    "mfds": "허가 제허 24-436호 (2024-07-01)",
     "ce": null,
     "fda": null
    },
@@ -824,7 +824,7 @@
    },
    "regulatory": {
     "kr_status": "인허가",
-    "mfds": null,
+    "mfds": "3등급 허가 제허 25-368호 (2025-06-02)",
     "ce": "CE (Veuron-Brain-mN1)",
     "fda": "510(k) 획득 (Veuron-Brain-mN1)"
    },
@@ -889,7 +889,7 @@
    },
    "regulatory": {
     "kr_status": "인허가",
-    "mfds": "3등급 (2024-02, 메디컬인사이트플러스 뇌경색)",
+    "mfds": "3등급 허가 제허 24-61호 (2024-01-23, Medical Insight+ BI) — 허가 사용목적은 비조영 뇌CT",
     "ce": null,
     "fda": null
    },
@@ -958,7 +958,7 @@
    },
    "regulatory": {
     "kr_status": "인허가",
-    "mfds": "3등급 (2025-08)",
+    "mfds": "3등급 허가 제허 25-5호 (2025-07-29, Medical Insight+ BA, 뇌CTA)",
     "ce": null,
     "fda": null
    },
@@ -1015,7 +1015,7 @@
    },
    "regulatory": {
     "kr_status": "혁신의료기술 고시 확인",
-    "mfds": "3등급 (2021-08, 메디컬인사이트플러스 뇌출혈)",
+    "mfds": "3등급 허가 제허 21-720호 (2021-08-26, Medical Insight+ Brain Hemorrhage)",
     "ce": null,
     "fda": "510(k) K240353 (2024-07)"
    },
@@ -1089,7 +1089,7 @@
    },
    "regulatory": {
     "kr_status": "혁신의료기술 고시 확인",
-    "mfds": "3등급, 혁신의료기기 지정 제40호",
+    "mfds": "3등급 허가 제허 21-974호 (2021-12-02)",
     "ce": "CE 인증",
     "fda": null
    },
@@ -1150,7 +1150,7 @@
    },
    "regulatory": {
     "kr_status": "인허가",
-    "mfds": null,
+    "mfds": "3등급 허가 제허 26-1호 (2026-01-13), 당뇨망막병증·황반변성·녹내장·망막앞막",
     "ce": null,
     "fda": null
    },
@@ -1187,7 +1187,7 @@
    },
    "regulatory": {
     "kr_status": "인허가",
-    "mfds": null,
+    "mfds": "2등급 인증 제인 22-4785호 (2022-10-14)",
     "ce": null,
     "fda": null,
     "other": "ClariQCT 자체 FDA 기록 없음 (같은 회사 ClariCT.AI·ClariPulmo는 FDA 510(k))"
@@ -1240,7 +1240,7 @@
    },
    "regulatory": {
     "kr_status": "인허가",
-    "mfds": null,
+    "mfds": "2등급 허가 제허 18-360호 (2018-05-16), GP 방식",
     "ce": "CE (MDD, Class IIa)",
     "fda": null
    },
@@ -1330,7 +1330,7 @@
    },
    "regulatory": {
     "kr_status": "인허가",
-    "mfds": "2등급",
+    "mfds": "2등급 인증 제인 24-1177호 (2024-12-24), 기립 척추 X-ray Cobb각 분석",
     "ce": null,
     "fda": null
    },
