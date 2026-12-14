@@ -276,6 +276,10 @@ th.srt{cursor:pointer;user-select:none;white-space:nowrap}th.srt:hover{color:var
 .vgrp{border-top:2px solid var(--pri);padding-top:6px;margin-top:22px}.vgrp h2{font-size:17px;margin:4px 0}.vgrp h2 span{font-size:12px;color:var(--fg3);font-weight:500}
 small.en{display:block;font-size:10.5px;color:var(--fg3);font-weight:400;line-height:1.3}
 .dtc{white-space:normal;max-width:100%;display:inline-block}
+.dh>*,.hero>*,.esum>*,.vgrid>*,.kv>*,.lay>*{min-width:0}
+@media (max-width:700px){body{overflow-x:hidden}main,.wrap{overflow-wrap:anywhere}.tabs{overflow-x:auto;white-space:nowrap;scrollbar-width:none}.tabs::-webkit-scrollbar{display:none}
+.vgrid{grid-template-columns:1fr}.tbl{overflow-x:auto;-webkit-overflow-scrolling:touch}.shot{aspect-ratio:4/3}.vcard dl{grid-template-columns:64px 1fr}.ctd{grid-template-columns:80px 1fr}
+header.top .logo small{display:none}}
 /* ===== 의료 리포트형 테마 ===== */
 :root:not([data-theme="dark"]){
   --bg:#ffffff;--card:#ffffff;--sec:#f5f7fa;--line:#e5e9ef;--line2:#d3d9e2;
