@@ -1179,10 +1179,15 @@
    },
    "technical": {
     "input_format": null,
-    "output": null,
+    "output": "안과 질환 4종 유무",
     "output_format": null,
     "processing_time": null,
     "population": null,
+    "key_features": [
+     "안저카메라 영상 자동 분석",
+     "당뇨망막병증·황반변성·녹내장·망막앞막 4개 질환 유무 표시",
+     "의료인 진단 보조 (식약처 3등급)"
+    ],
     "integration": "maiLink 연동"
    },
    "market": {

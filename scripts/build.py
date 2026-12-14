@@ -144,6 +144,10 @@ def main():
                 if sub.lower() in (st.get("title") or "").lower():
                     st["version"], st["version_detail"] = grp, det
                     break
+    im = yaml.safe_load((ROOT / "data" / "images.yaml").read_text(encoding="utf-8")) or {}
+    for p in products:
+        if p["id"] in im:
+            p["image"] = im[p["id"]]
     mt = yaml.safe_load((ROOT / "data" / "metrics.yaml").read_text(encoding="utf-8")) or {}
     for p in products:
         if p["id"] in mt:

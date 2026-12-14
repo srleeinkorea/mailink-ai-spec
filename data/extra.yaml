@@ -41,3 +41,5 @@
   regulatory: {other: "ClariQCT 자체 FDA 기록 없음 (같은 회사 ClariCT.AI·ClariPulmo는 FDA 510(k))"}
 "655":
   evidence: {headline: "심혈관질환 2년 예측 AUC 남 0.96 / 여 0.90 (PLOS ONE 2019)"}
+"531":
+  technical: {key_features: ["안저카메라 영상 자동 분석", "당뇨망막병증·황반변성·녹내장·망막앞막 4개 질환 유무 표시", "의료인 진단 보조 (식약처 3등급)"], output: "안과 질환 4종 유무"}
