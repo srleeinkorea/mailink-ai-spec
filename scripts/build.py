@@ -217,6 +217,26 @@ def main():
     README.write_text(f"{pre}{START}\n{summary_table(products)}{END}{post}", encoding="utf-8")
 
     import re as _re
+    REG_FIX = {  # 2026-12-14 식약처 대장·사내 인증 현황 대조 결과
+        "893": {"mfds": None, "kr_status": "미인증", "reg_note": "식약처 허가·인증 없음 (사내 인증 현황 X, 식약처 대장에 품목 없음)"},
+        "656": {"mfds": None, "kr_status": "비의료기기", "reg_note": "의료기기 아님 (사내 인증 현황: 의료기기 X)"},
+        "655": {"mfds": None, "kr_status": "비의료기기", "reg_note": "의료기기 아님 (사내 인증 현황: 의료기기 X)"},
+        "653": {"mfds": None, "kr_status": "비의료기기", "reg_note": "의료기기 아님 (사내 인증 현황: 의료기기 X)"},
+        "820": {"mfds": "3등급 허가 제허 21-257호 (2021-04-05, Heuron IPD) · 제허 25-368호 (2025-06-02, Heuron PD)", "fda": None,
+                "reg_note": "FDA 510(k)는 Veuron-Brain-mN1 명칭으로 알려져 있으나 동일 제품 여부 미확인이라 표시하지 않음"},
+        "936": {"mfds": None, "ce": None, "kr_status": "확인 중",
+                "reg_note": "사내 인증 현황은 국내 O이나 식약처 대장에서 'Heuron AD' 품목을 찾지 못함. CE는 제조사 연혁 표기만 있어 표시하지 않음"},
+        "493": {"fda": None, "reg_note": "FDA K240353은 Hyper Insight-ICH (Triage)로 연동 제품과 다른 품목"},
+        "508": {"ce": None, "reg_note": "CE(MDD IIa)는 VUNO Med-BoneAge 시기 인증으로 사내 인증 현황 X. 현재 명의 유효성 미확인이라 표시하지 않음"},
+        "293": {"reg_note": "제허 24-470호는 사내 인증 현황 기준 (보유 식약처 대장 파일에는 없음, 재확인 권장)"},
+        "686": {"reg_note": "제허 24-436호는 사내 인증 현황 기준 (보유 식약처 대장 파일에는 없음, 재확인 권장)"},
+        "9001": {"ce": "CE 인증 (사내 인증 현황 O)"},
+        "9004": {"ce": "CE MDR (사내 인증 현황, UDI-DI 08800045800113)"},
+    }
+    for p in products:
+        fx = REG_FIX.get(str(p.get("id")))
+        if fx:
+            p.setdefault("regulatory", {}).update(fx)
     for p in products:
         t = p.setdefault("technical", {})
         v = t.get("integration") or ""
