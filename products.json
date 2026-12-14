@@ -113,7 +113,13 @@
       "vendor": true
      }
     ],
-    "notes": "논문 상당수는 이전 버전(INSIGHT CXR) 기준. CXR4 전용 독립 검증은 미확인."
+    "notes": "논문 상당수는 이전 버전(INSIGHT CXR) 기준. CXR4 전용 독립 검증은 미확인.",
+    "metrics": {
+     "auroc": 0.84,
+     "sens": 77,
+     "spec": 81,
+     "basis": "전향 연구 4,752건"
+    }
    },
    "technical": {
     "input_format": null,
@@ -258,7 +264,12 @@
       "result": "AUC 0.93 vs 판독의 0.88 (유의차 없음)",
       "url": "https://www.auntminnie.com/clinical-news/womens-imaging/breast/article/15626741/lunit-touts-ai-mammography-studies"
      }
-    ]
+    ],
+    "metrics": {
+     "auroc": 0.93,
+     "other": "암 검출률 4.3/1,000 (AI+판독의 1명)",
+     "basis": "AUC는 판독의 비교 연구, 검출률은 전향 연구"
+    }
    },
    "technical": {
     "input_format": null,
@@ -320,7 +331,11 @@
       "result": "점수 일치도 0.986, 위험 범주 일치도 0.977, 재분류 3.6%",
       "url": "https://link.springer.com/article/10.1007/s12350-022-02940-7"
      }
-    ]
+    ],
+    "metrics": {
+     "other": "ICC 0.982",
+     "basis": "기준 판독 대비, 844명"
+    }
    },
    "technical": {
     "input_format": null,
@@ -389,7 +404,12 @@
       "url": "https://ctv.veeva.com/study/a-prospective-multi-center-randomized-clinical-trial-to-evaluate-the-detection-of-atrial-fibrillat"
      }
     ],
-    "notes": "2024-10 신의료기술 고시 '발작성 심방세동 진단 보조 검사' (사용 기간 2027-11-30까지)."
+    "notes": "2024-10 신의료기술 고시 '발작성 심방세동 진단 보조 검사' (사용 기간 2027-11-30까지).",
+    "metrics": {
+     "auroc": 0.907,
+     "other": "인하대 데이터 AUROC 0.940",
+     "basis": "허가 시 검증"
+    }
    },
    "technical": {
     "input_format": "표준 12유도 심전도 10초",
@@ -546,7 +566,12 @@
       "result": "경동맥 죽상경화 AUROC 0.700, 관상동맥 석회화와 유의한 연관",
       "url": "https://medinform.jmir.org/2026/1/e77335"
      }
-    ]
+    ],
+    "metrics": {
+     "auroc": 0.7,
+     "other": "심혈관 사망 HR 8.33",
+     "basis": "외부 다기관 검증 (AUROC는 경동맥 죽상경화)"
+    }
    },
    "technical": {
     "input_format": null,
@@ -667,7 +692,12 @@
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11369979"
      }
     ],
-    "notes": "초기 개발 검증 AUC 0.95 (Shin et al., 2021). 초기 파킨슨병 코호트 검증은 제한적."
+    "notes": "초기 개발 검증 AUC 0.95 (Shin et al., 2021). 초기 파킨슨병 코호트 검증은 제한적.",
+    "metrics": {
+     "auroc": 0.976,
+     "other": "AUC 좌 0.967 / 우 0.976",
+     "basis": "AJNR 2025"
+    }
    },
    "technical": {
     "input_format": null,
@@ -719,7 +749,11 @@
       "vendor": true
      }
     ],
-    "notes": "제품명은 CTA이나 공개된 연구는 비조영 CT 기반. 적응증 확인 필요."
+    "notes": "제품명은 CTA이나 공개된 연구는 비조영 CT 기반. 적응증 확인 필요.",
+    "metrics": {
+     "other": "정확도 +3.6%p (AI 보조)",
+     "basis": "917례 다기관"
+    }
    },
    "technical": {
     "input_format": "비조영 뇌 CT",
@@ -769,7 +803,11 @@
       "url": "https://www.asiae.co.kr/en/article/2025081908084828169",
       "vendor": true
      }
-    ]
+    ],
+    "metrics": {
+     "other": "민감도 +10%p (AI 보조)",
+     "basis": "의료진 판독 비교"
+    }
    },
    "technical": {
     "input_format": "뇌 CT 혈관조영(CTA)",
@@ -821,7 +859,13 @@
       "result": "민감도 95.45%, 특이도 98.47%, AUC 0.9864",
       "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf24/K240353.pdf"
      }
-    ]
+    ],
+    "metrics": {
+     "auroc": 0.986,
+     "sens": 95.5,
+     "spec": 98.5,
+     "basis": "FDA 제출 자료, 394건"
+    }
    },
    "technical": {
     "input_format": "비조영 뇌 CT (DICOM)",
@@ -873,7 +917,11 @@
       "vendor": true
      }
     ],
-    "notes": "민감도·특이도 공개 수치 미확인. 혁신의료기기 제40호."
+    "notes": "민감도·특이도 공개 수치 미확인. 혁신의료기기 제40호.",
+    "metrics": {
+     "other": "PPV 37% (62/167)",
+     "basis": "보건소 1,059명 선별"
+    }
    },
    "technical": {
     "input_format": null,
@@ -1225,7 +1273,12 @@
       "url": "https://zdnet.co.kr/view/?no=20170109093901",
       "vendor": true
      }
-    ]
+    ],
+    "metrics": {
+     "other": "정확도 ≥90%",
+     "basis": "회사 발표, 검증 방식 미공개",
+     "vendor": true
+    }
    },
    "technical": {
     "input_format": "건강검진 결과 데이터",

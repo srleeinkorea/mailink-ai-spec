@@ -79,6 +79,10 @@ def detail_page(p):
         ]),
         section("Evidence", [
             ("근거 수준", e.get("level")), ("대표 성능", e.get("headline")),
+            ("AUROC", (e.get("metrics") or {}).get("auroc")),
+            ("Sensitivity", f"{e['metrics']['sens']}%" if (e.get("metrics") or {}).get("sens") else None),
+            ("Specificity", f"{e['metrics']['spec']}%" if (e.get("metrics") or {}).get("spec") else None),
+            ("기타 지표", (e.get("metrics") or {}).get("other")),
             ("독립·논문 근거 수", e.get("papers")),
             *[(f"연구: {s['title']}", f"{s.get('venue') or ''} {s.get('year') or ''} — {s.get('result') or ''}")
               for s in e.get("studies") or []],
@@ -107,6 +111,10 @@ def main():
         studies = p["evidence"].get("studies") or []
         if studies and p["evidence"].get("papers") is None:
             p["evidence"]["papers"] = sum(1 for s in studies if not s.get("vendor"))
+    mt = yaml.safe_load((ROOT / "data" / "metrics.yaml").read_text(encoding="utf-8")) or {}
+    for p in products:
+        if p["id"] in mt:
+            p["evidence"]["metrics"] = mt[p["id"]]
     DETAIL_DIR.mkdir(parents=True, exist_ok=True)
     for old in DETAIL_DIR.glob("*.md"):
         old.unlink()
