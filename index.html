@@ -138,6 +138,32 @@ td.num.z{color:var(--na);font-weight:400}
 footer{border-top:1px solid var(--line);background:var(--card);padding:20px 0;color:var(--fg3);font-size:12.5px;margin-top:48px}
 footer .wrap{display:flex;gap:12px;flex-wrap:wrap;justify-content:space-between}
 
+/* register-style list */
+.lay{display:grid;grid-template-columns:250px 1fr;gap:24px;align-items:start}
+.side{position:sticky;top:12px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:6px 0;box-shadow:var(--shadow)}
+.side .hd{display:flex;justify-content:space-between;align-items:center;padding:10px 16px 6px;font-weight:700}
+.side .hd button{border:0;background:none;color:var(--pri-t);cursor:pointer;font-size:12px}
+.fg{border-top:1px solid var(--line);padding:10px 16px 12px}
+.fg h4{margin:0 0 6px;font-size:12px;color:var(--fg3);text-transform:uppercase;letter-spacing:.05em}
+.fo{display:flex;align-items:center;gap:8px;padding:3px 0;font-size:13.5px;cursor:pointer}
+.fo span{flex:1}.fo em{font-style:normal;font-size:12px;color:var(--fg3);font-variant-numeric:tabular-nums}
+.fo.z{opacity:.45}
+.lh{display:flex;align-items:center;gap:10px;margin-bottom:12px;flex-wrap:wrap}
+.lh .count{margin:0;flex:1}
+.cards{display:flex;flex-direction:column;gap:10px}
+.pc{display:grid;grid-template-columns:22px 52px 1fr 220px;gap:16px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;box-shadow:var(--shadow);transition:border-color .15s}
+.pc:hover{border-color:var(--pri)}
+.pc .av{width:52px;height:52px;border-radius:10px;background:var(--pri-soft);color:var(--pri-t);display:grid;place-items:center;font-weight:800;font-size:18px}
+.pc h3{margin:0;font-size:16.5px;letter-spacing:-.02em}.pc h3 a{color:var(--fg)}
+.pc .vn{font-size:13px;color:var(--fg3);margin:1px 0 6px}
+.pc .ds2{font-size:13.5px;color:var(--fg2);margin:0 0 8px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.pc .rt{border-left:1px solid var(--line);padding-left:16px;display:flex;flex-direction:column;gap:6px;font-size:12.5px}
+.pc .rt .ev{display:flex;align-items:center;gap:8px;font-weight:600}
+.pc .rt .hl2{color:var(--fg2);line-height:1.45}
+.rb{display:flex;gap:4px;flex-wrap:wrap}
+.rb span{font-size:11px;font-weight:700;padding:2px 6px;border-radius:4px;border:1px solid var(--line2);color:var(--fg2)}
+.rb span.on{border-color:var(--pri);color:var(--pri-t);background:var(--pri-soft)}
+@media (max-width:1000px){.lay{grid-template-columns:1fr}.side{position:static}.pc{grid-template-columns:22px 44px 1fr}.pc .rt{grid-column:2/-1;border-left:0;padding-left:0;border-top:1px solid var(--line);padding-top:10px}.pc .av{width:44px;height:44px}}
 @media (max-width:900px){.kpis{grid-template-columns:repeat(2,1fr)}.dh{grid-template-columns:1fr}}
 @media (max-width:600px){.wrap{padding:0 16px}.kv{grid-template-columns:1fr}.kv dt{border-bottom:0;padding-bottom:0}.kv dd{padding-top:4px}.dh h1{font-size:24px}.search{min-width:0;max-width:none}}
 </style>
@@ -195,47 +221,60 @@ function list(){
       <div class="kpi"><b>${withMetric}</b><span>성능 지표 공개 확인</span></div>
       <div class="kpi"><b>${cnt("E")}</b><span>공개 근거 미확인</span></div>
     </div>
-    <div class="legend">근거 수준 ${Object.entries(LV).map(([k,v])=>`<span>${lvBadge(k)}${v}</span>`).join("")}</div>
-    <div class="tools">
-      <input class="search" id="q" type="search" placeholder="제품명, 제조사, 질환, 성능 검색" value="${esc(st.q)}">
-      <select class="sel" id="fcat"><option value="">전체 분야</option>${CATS.map(c=>`<option${st.cat===c?" selected":""}>${c}</option>`).join("")}</select>
-      <select class="sel" id="fmod"><option value="">전체 입력 데이터</option>${mods.map(c=>`<option${st.mod===c?" selected":""}>${esc(c)}</option>`).join("")}</select>
-      <select class="sel" id="flv"><option value="">전체 근거 수준</option>${Object.keys(LV).map(c=>`<option value="${c}"${st.lv===c?" selected":""}>${c} · ${LV[c]}</option>`).join("")}</select>
+    <div class="lay">
+      <aside class="side" id="side"></aside>
+      <div>
+        <div class="lh">
+          <input class="search" id="q" type="search" placeholder="제품명, 제조사, 질환, 성능 검색" value="${esc(st.q)}">
+          <div class="count" id="cnt"></div>
+          <select class="sel" id="fsort">${[["lv","근거 수준순"],["n","연구 많은 순"],["name","이름순"],["id","ID순"]].map(([v,t])=>`<option value="${v}"${st.sort[0]===v?" selected":""}>${t}</option>`).join("")}</select>
+        </div>
+        <div class="cards" id="rows"></div>
+      </div>
     </div>
-    <div class="count" id="cnt"></div>
-    <div class="tbl"><table><thead><tr>
-      <th style="width:34px"></th>
-      <th data-sort="id">ID</th><th data-sort="name">제품명</th><th>입력 데이터</th><th>대상부위</th><th>질환/상태</th>
-      <th data-sort="lv">근거</th><th>대표 성능 · 근거</th><th data-sort="n" style="text-align:right">연구</th><th>처리시간</th><th>허가분류</th>
-    </tr></thead><tbody id="rows"></tbody></table><div class="foot" id="foot"></div></div>
   </div>`;
-  const on=(id,k)=>document.getElementById(id).addEventListener(id==="q"?"input":"change",e=>{st[k]=e.target.value;rows()});
-  on("q","q");on("fcat","cat");on("fmod","mod");on("flv","lv");
+  document.getElementById("q").addEventListener("input",e=>{st.q=e.target.value;rows()});
+  document.getElementById("fsort").addEventListener("change",e=>{const k=e.target.value;st.sort=[k,k==="n"?-1:1];rows()});
   rows();
 }
+const regs=p=>{const r=p.regulatory,o=[];if(has(r.mfds)||/허가|인증/.test(r.kr_status||""))o.push("MFDS");if(has(r.ce))o.push("CE");if(has(r.fda))o.push("FDA");return o};
+const FG=[["cat","분야",p=>[p.category]],["mod","입력 데이터",p=>split(p.general.input_data)],["lv","근거 수준",p=>[lvOf(p)]],["reg","허가",regs]];
+st.f={cat:[],mod:[],lv:[],reg:[]};
+const passF=(p,skip)=>FG.every(([k,,fn])=>k===skip||!st.f[k].length||fn(p).some(v=>st.f[k].includes(v)));
 function filtered(){
   const q=st.q.trim().toLowerCase();
-  return P.filter(p=>(!st.cat||p.category===st.cat)&&(!st.mod||split(p.general.input_data).includes(st.mod))&&(!st.lv||lvOf(p)===st.lv)&&
-    (!q||[p.product,p.vendor,p.general.disease,p.general.task,p.general.body_part,p.evidence.headline].join(" ").toLowerCase().includes(q)));
+  return P.filter(p=>passF(p)&&(!q||[p.product,p.vendor,p.general.disease,p.general.task,p.general.body_part,p.evidence.headline].join(" ").toLowerCase().includes(q)));
+}
+function side(){
+  const q=st.q.trim().toLowerCase(),base=P.filter(p=>!q||[p.product,p.vendor,p.general.disease,p.general.task,p.general.body_part,p.evidence.headline].join(" ").toLowerCase().includes(q));
+  const any=FG.some(([k])=>st.f[k].length);
+  document.getElementById("side").innerHTML=`<div class="hd">필터${any?'<button data-clr="1">초기화</button>':""}</div>`+FG.map(([k,t,fn])=>{
+    const opts=k==="cat"?CATS:k==="lv"?Object.keys(LV):k==="reg"?["MFDS","CE","FDA"]:[...new Set(P.flatMap(fn))].sort();
+    const pool=base.filter(p=>passF(p,k));
+    return`<div class="fg"><h4>${t}</h4>${opts.map(o=>{const n=pool.filter(p=>fn(p).includes(o)).length,c=st.f[k].includes(o);
+      return`<label class="fo${n||c?"":" z"}"><input type="checkbox" class="ck" data-f="${k}" value="${esc(o)}"${c?" checked":""}><span>${k==="lv"?lvBadge(o)+" "+LV[o]:esc(o)}</span><em>${n}</em></label>`}).join("")}</div>`}).join("");
 }
 function rows(){
+  side();
   const [k,d]=st.sort,c=(a,b)=>a.product.localeCompare(b.product);
   const f={id:(a,b)=>+a.id-+b.id,name:c,lv:(a,b)=>lvOf(a).localeCompare(lvOf(b))||nStudies(b)-nStudies(a)||c(a,b),n:(a,b)=>nStudies(a)-nStudies(b)||c(a,b)}[k];
   const L=filtered().sort((a,b)=>f(a,b)*d);
-  document.querySelectorAll("th[data-sort]").forEach(th=>{th.innerHTML=th.textContent.replace(/[▲▼↕]/g,"")+`<span class="ar">${th.dataset.sort===k?(d>0?"▲":"▼"):"↕"}</span>`});
-  document.getElementById("cnt").innerHTML=`전체 <b>${L.length}</b>건${L.length<P.length?` / ${P.length}건`:""}`;
-  document.getElementById("foot").textContent=`전체 ${L.length}건`;
-  document.getElementById("rows").innerHTML=L.length?L.map(p=>{const n=nStudies(p),e=p.evidence;
-    return`<tr>
-      <td><input type="checkbox" class="ck" data-pick="${p.id}"${st.pick.includes(p.id)?" checked":""} aria-label="비교 선택"></td>
-      <td class="id">${esc(p.id)}</td>
-      <td class="nm"><a href="#/p/${p.id}">${esc(p.product)}</a><div>${esc(p.vendor)}</div></td>
-      <td>${tags(p.general.input_data,"in")}</td><td>${tags(p.general.body_part,"bp")}</td><td>${tags(p.general.disease,"dz")}</td>
-      <td>${lvBadge(lvOf(p))}</td>
-      <td class="hl">${has(e.headline)?esc(e.headline):'<span class="dash">—</span>'}</td>
-      <td class="num${n?"":" z"}">${n}</td>
-      <td style="white-space:nowrap">${has(p.technical.processing_time)?esc(p.technical.processing_time):'<span class="dash">—</span>'}</td>
-      <td class="kr">${esc(p.regulatory.kr_status||"")}</td></tr>`}).join(""):'<tr><td colspan="11" class="empty">조건에 맞는 제품이 없습니다.</td></tr>';
+  document.getElementById("cnt").innerHTML=`<b>${L.length}</b>개 제품${L.length<P.length?` / 전체 ${P.length}`:""}`;
+  document.getElementById("rows").innerHTML=L.length?L.map(p=>{const n=nStudies(p),e=p.evidence,g=p.general,R=regs(p);
+    return`<article class="pc">
+      <input type="checkbox" class="ck" data-pick="${p.id}"${st.pick.includes(p.id)?" checked":""} aria-label="비교 선택" title="비교에 추가">
+      <div class="av">${esc([...p.product.replace(/^[^A-Za-z가-힣]+/,"")][0]||"?")}</div>
+      <div>
+        <h3><a href="#/p/${p.id}">${esc(p.product)}</a></h3>
+        <div class="vn">${esc(p.vendor)} · ${esc(p.category)}</div>
+        ${has(g.task)?`<p class="ds2">${esc(g.task)}</p>`:""}
+        <div class="tags">${split(g.input_data).map(x=>`<span class="tg in">${esc(x)}</span>`).join("")}${split(g.body_part).map(x=>`<span class="tg bp">${esc(x)}</span>`).join("")}${split(g.disease).map(x=>`<span class="tg dz">${esc(x)}</span>`).join("")}</div>
+      </div>
+      <div class="rt">
+        <div class="ev">${lvBadge(lvOf(p))} 근거 ${lvOf(p)} · 연구 ${n}건</div>
+        <div class="hl2">${has(e.headline)?esc(e.headline):'<span class="dash">대표 성능 정보 없음</span>'}</div>
+        <div class="rb">${["MFDS","CE","FDA"].map(x=>`<span class="${R.includes(x)?"on":""}">${x}</span>`).join("")}${has(p.technical.processing_time)?`<span>⏱ ${esc(p.technical.processing_time)}</span>`:""}</div>
+      </div></article>`}).join(""):'<div class="empty">조건에 맞는 제품이 없습니다.</div>';
 }
 
 /* ---------- detail ---------- */
@@ -304,9 +343,10 @@ function bar(){
   document.getElementById("cmpGo").disabled=n<2;
 }
 
-document.addEventListener("change",e=>{const t=e.target;if(t.dataset.pick){const id=t.dataset.pick;st.pick=t.checked?[...st.pick.filter(x=>x!==id),id].slice(-4):st.pick.filter(x=>x!==id);if(st.pick.length===4&&t.checked)rows();bar()}});
+document.addEventListener("change",e=>{const t=e.target;if(t.dataset.f){const k=t.dataset.f;st.f[k]=t.checked?[...st.f[k],t.value]:st.f[k].filter(x=>x!==t.value);rows();return}if(t.dataset.pick){const id=t.dataset.pick;st.pick=t.checked?[...st.pick.filter(x=>x!==id),id].slice(-4):st.pick.filter(x=>x!==id);if(st.pick.length===4&&t.checked)rows();bar()}});
 document.addEventListener("click",e=>{
   const t=e.target;
+  if(t.dataset.clr){for(const k in st.f)st.f[k]=[];rows();return}
   const th=t.closest("th[data-sort]");if(th){const k=th.dataset.sort;st.sort=[k,st.sort[0]===k?-st.sort[1]:(k==="n"?-1:1)];rows();return}
   const j=t.closest("[data-jump]");if(j){e.preventDefault();document.getElementById("s-"+j.dataset.jump)?.scrollIntoView({behavior:"smooth"});return}
   if(t.id==="cmpGo"){location.hash="#/compare";return}
