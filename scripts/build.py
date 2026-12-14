@@ -217,6 +217,12 @@ def main():
     README.write_text(f"{pre}{START}\n{summary_table(products)}{END}{post}", encoding="utf-8")
 
     import re as _re
+    for p in products:
+        t = p.setdefault("technical", {})
+        v = t.get("input_format") or ""
+        if v and (not _re.search(r"DICOM|DCM|PNG|JPE?G|HL7|XML|CSV|SCP|EDF|BMP|TIFF|MP4|AVI|raw", v, _re.I) or "미공개" in v):
+            t["input_format_note"] = v
+            t["input_format"] = None
     _notes = yaml.safe_load((ROOT / "data" / "study_notes.yaml").read_text(encoding="utf-8")) or {}
     for p in products:
         for s in (p.get("evidence") or {}).get("studies") or []:
