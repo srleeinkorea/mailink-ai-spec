@@ -1,4 +1,6 @@
-# maiLink 연동 의료 AI 제품 스펙 비교표
+# maiLink AI Evidence
+
+maiLink 연동 의료 AI 제품의 임상 근거와 기술 사양을 공개 자료로 정리한 사이트입니다.
 
 마이허브(maihub) 의료 AI 통합 플랫폼 **maiLink** 연동 제품의 스펙 비교표입니다.
 
