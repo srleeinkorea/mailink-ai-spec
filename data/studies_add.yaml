@@ -1,72 +1,694 @@
-# 3차 조사: 임상 근거 보강 (evidence.studies 뒤에 추가). level은 근거 수준 재판정
-"768":
+'768':
   studies:
-    - {title: "Validation study of machine-learning chest radiograph software in primary and emergency medicine", venue: Clinical Radiology, year: 2022, n: "1,960건 (1차 진료 992 · 응급실 968)", design: "독립 외부 검증, 흉부영상 전문의 2인 기준", result: "10개 소견별 AUROC 보고 (v3.1.2.0)", url: "https://www.clinicalradiologyonline.net/article/S0009-9260(22)00492-5/pdf"}
-    - {title: "Impact of AI-assisted CXR analysis in detecting incidental lung nodules and lung cancers in non-respiratory outpatient clinics", venue: "Frontiers / PMC", year: 2024, design: "실사용 단일기관 연구", result: "비호흡기 외래에서 우연 결절·폐암 발견에 AI 기여", url: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11335519/"}
-    - {title: "Comparison of different Lunit INSIGHT CXR software versions when reading chest radiographs for tuberculosis", venue: PLOS Digital Health, year: 2025, design: "독립 버전 비교 (결핵)", result: "v3.9.0.1이 이전 버전보다 일부 성능 유의 향상. WHO 권고 결핵 CAD 3종 중 하나", url: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11999130/"}
-"854":
+  - title: Validation study of machine-learning chest radiograph software in primary and emergency medicine
+    venue: Clinical Radiology
+    year: 2022
+    n: 1,960건 (1차 진료 992 · 응급실 968)
+    design: 독립 외부 검증, 흉부영상 전문의 2인 기준
+    result: 10개 소견별 AUROC 보고 (v3.1.2.0)
+    url: https://www.clinicalradiologyonline.net/article/S0009-9260(22)00492-5/pdf
+  - title: Impact of AI-assisted CXR analysis in detecting incidental lung nodules and lung cancers in non-respiratory outpatient clinics
+    venue: Frontiers / PMC
+    year: 2024
+    design: 실사용 단일기관 연구
+    result: 비호흡기 외래에서 우연 결절·폐암 발견에 AI 기여
+    url: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11335519/
+  - title: Comparison of different Lunit INSIGHT CXR software versions when reading chest radiographs for tuberculosis
+    venue: PLOS Digital Health
+    year: 2025
+    design: 독립 버전 비교 (결핵)
+    result: v3.9.0.1이 이전 버전보다 일부 성능 유의 향상. WHO 권고 결핵 CAD 3종 중 하나
+    url: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11999130/
+  - title: 'Artificial intelligence-assisted chest radiograph interpretation in Role 2 military field hospital settings: a controlled experimental study'
+    venue: Trauma Surgery and Acute Care Open
+    year: 2025
+    design: 설계 확인 필요 (제목만으로 분류 불가)
+    result: 루닛 게시 논문 목록에서 추가 — 초록 미검토, 제품 버전 미기재
+    url: https://www.lunit.io/ko/publication/artificial-intelligence-assisted-chest-radiograph-interpretation-in-role-2-military-field-hospital-settings-a-controlled-experimental-study/
+    lunit_list: true
+  - title: Artificial Intelligence Analysis of Chest Radiographs for Predicting Major Adverse Events in Patients Visiting the Emergency Department With Acute Cardiopulmonary Symptoms
+    venue: Korean Journal of Radiology
+    year: 2025
+    design: 설계 확인 필요 (제목만으로 분류 불가)
+    result: 루닛 게시 논문 목록에서 추가 — 초록 미검토, 제품 버전 미기재
+    url: https://www.lunit.io/ko/publication/artificial-intelligence-analysis-of-chest-radiographs-for-predicting-major-adverse-events-in-patients-visiting-the-emergency-department-with-acute-cardiopulmonary-symptoms/
+    lunit_list: true
+  - title: 'Deep learning for pediatric chest x-ray diagnosis: Repurposing a commercial tool developed for adults'
+    venue: PLOS ONE
+    year: 2025
+    design: 설계 확인 필요 (제목만으로 분류 불가)
+    result: 루닛 게시 논문 목록에서 추가 — 초록 미검토, 제품 버전 미기재
+    url: https://www.lunit.io/ko/publication/deep-learning-for-pediatric-chest-x-ray-diagnosis-repurposing-a-commercial-tool-developed-for-adults/
+    lunit_list: true
+  - title: Comparing the accuracy of computer-aided detection (CAD) software and radiologists from multiple countries for tuberculosis detection in chest X-Rays
+    venue: Scientific Reports
+    year: 2025
+    design: 후향·검증 연구 (제목 기준 자동 분류)
+    result: 루닛 게시 논문 목록에서 추가 — 초록 미검토, 제품 버전 미기재
+    url: https://www.lunit.io/ko/publication/comparing-the-accuracy-of-computer-aided-detection-cad-software-and-radiologists-from-multiple-countries-for-tuberculosis-detection-in-chest-x-rays/
+    lunit_list: true
+  - title: A systematic review and meta-analysis of artificial intelligence software for tuberculosis diagnosis using chest X-ray imaging
+    venue: Journal of Thoracic Disease
+    year: 2025
+    design: 체계적 문헌고찰·메타분석 (제목 기준 자동 분류)
+    result: 루닛 게시 논문 목록에서 추가 — 초록 미검토, 제품 버전 미기재
+    url: https://www.lunit.io/ko/publication/a-systematic-review-and-meta-analysis-of-artificial-intelligence-software-for-tuberculosis-diagnosis-using-chest-x-ray-imaging/
+    lunit_list: true
+  - title: The use of artificial intelligence to aid the diagnosis of lung cancer - A retrospective-cohort study
+    venue: Radiography
+    year: 2025
+    design: 후향·검증 연구 (제목 기준 자동 분류)
+    result: 루닛 게시 논문 목록에서 추가 — 초록 미검토, 제품 버전 미기재
+    url: https://www.lunit.io/ko/publication/the-use-of-artificial-intelligence-to-aid-the-diagnosis-of-lung-cancer-a-retrospective-cohort-study/
+    lunit_list: true
+  - title: 'Impact of Deep Learning-Based Computer-Aided Detection and Electronic Notification System for Pneumothorax on Time to Treatment: Clinical Implementation'
+    venue: Journal of the American College of Radiology
+    year: 2024
+    design: 후향·검증 연구 (제목 기준 자동 분류)
+    result: 루닛 게시 논문 목록에서 추가 — 초록 미검토, 제품 버전 미기재
+    url: https://www.lunit.io/ko/publication/impact-of-deep-learning-based-computer-aided-detection-and-electronic-notification-system-for-pneumothorax-on-time-to-treatment-clinical-implementation/
+    lunit_list: true
+  - title: Optimizing adult-oriented artificial intelligence for pediatric chest radiographs by adjusting operating points
+    venue: Scientific Reports
+    year: 2024
+    design: 설계 확인 필요 (제목만으로 분류 불가)
+    result: 루닛 게시 논문 목록에서 추가 — 초록 미검토, 제품 버전 미기재
+    url: https://www.lunit.io/ko/publication/optimizing-adult-oriented-artificial-intelligence-for-pediatric-chest-radiographs-by-adjusting-operating-points/
+    lunit_list: true
+  - title: 'AI-assisted detection for chest X-rays (AID-CXR): a multi-reader multi-case study protocol'
+    venue: BMJ Open
+    year: 2024
+    design: 후향·검증 연구 (제목 기준 자동 분류)
+    result: 루닛 게시 논문 목록에서 추가 — 초록 미검토, 제품 버전 미기재
+    url: https://www.lunit.io/ko/publication/ai-assisted-detection-for-chest-x-rays-aid-cxr-a-multi-reader-multi-case-study-protocol/
+    lunit_list: true
+  - title: 'Real-World evaluation of an AI triaging system for chest X-rays: A prospective clinical study'
+    venue: European Journal of Radiology
+    year: 2024
+    design: 전향 연구 (제목 기준 자동 분류)
+    result: 루닛 게시 논문 목록에서 추가 — 초록 미검토, 제품 버전 미기재
+    url: https://www.lunit.io/ko/publication/real-world-evaluation-of-an-ai-triaging-system-for-chest-x-rays-a-prospective-clinical-study/
+    lunit_list: true
+  - title: Detection of other pathologies when utilising computer-assisted digital solutions for TB screening
+    venue: International Journal of Tuberculosis and Lung Disease (Open)
+    year: 2024
+    design: 후향·검증 연구 (제목 기준 자동 분류)
+    result: 루닛 게시 논문 목록에서 추가 — 초록 미검토, 제품 버전 미기재
+    url: https://www.lunit.io/ko/publication/detection-of-other-pathologies-when-utilising-computer-assisted-digital-solutions-for-tb-screening/
+    lunit_list: true
+  - title: Factors for increasing positive predictive value of pneumothorax detection on chest radiographs using artificial intelligence
+    venue: Scientific Reports
+    year: 2024
+    design: 후향·검증 연구 (제목 기준 자동 분류)
+    result: 루닛 게시 논문 목록에서 추가 — 초록 미검토, 제품 버전 미기재
+    url: https://www.lunit.io/ko/publication/factors-for-increasing-positive-predictive-value-of-pneumothorax-detection-on-chest-radiographs-using-artificial-intelligence/
+    lunit_list: true
+  - title: 'Computer-aided detection of tuberculosis from chest radiographs in a tuberculosis prevalence survey in South Africa: external validation and modelled impacts of commercially available artificial intelligence software'
+    venue: The Lancet Digital Health
+    year: 2024
+    design: 후향·검증 연구 (제목 기준 자동 분류)
+    result: 루닛 게시 논문 목록에서 추가 — 초록 미검토, 제품 버전 미기재
+    url: https://www.lunit.io/ko/publication/computer-aided-detection-of-tuberculosis-from-chest-radiographs-in-a-tuberculosis-prevalence-survey-in-south-africa-external-validation-and-modelled-impacts-of-commercially-available-artificial-intel/
+    lunit_list: true
+  - title: Performance of AI to exclude normal chest radiographs to reduce radiologists’ workload
+    venue: European Radiology
+    year: 2024
+    design: 후향·검증 연구 (제목 기준 자동 분류)
+    result: 루닛 게시 논문 목록에서 추가 — 초록 미검토, 제품 버전 미기재
+    url: https://www.lunit.io/ko/publication/performance-of-ai-to-exclude-normal-chest-radiographs-to-reduce-radiologists-workload/
+    lunit_list: true
+  - title: Retrospectively assessing evaluation and management of artificial-intelligence detected nodules on uninterpreted chest radiographs in the era of radiologists shortage
+    venue: European Journal of Radiology
+    year: 2024
+    design: 후향·검증 연구 (제목 기준 자동 분류)
+    result: 루닛 게시 논문 목록에서 추가 — 초록 미검토, 제품 버전 미기재
+    url: https://www.lunit.io/ko/publication/retrospectively-assessing-evaluation-and-management-of-artificial-intelligence-detected-nodules-on-uninterpreted-chest-radiographs-in-the-era-of-radiologists-shortage/
+    lunit_list: true
+  - title: Comparison of Commercial AI Software Performance for Radiograph Lung Nodule Detection and Bone Age Prediction
+    venue: European Journal of Radiology
+    year: 2024
+    design: 후향·검증 연구 (제목 기준 자동 분류)
+    result: 루닛 게시 논문 목록에서 추가 — 초록 미검토, 제품 버전 미기재
+    url: https://www.lunit.io/ko/publication/comparison-of-commercial-ai-software-performance-for-radiograph-lung-nodule-detection-and-bone-age-prediction/
+    lunit_list: true
+  - title: Deep Learning for Detection of Pneumothorax and Pleural Effusion on Chest Radiographs Validation Against Computed Tomography, Impact on Resident Reading Time, and Interreader Concordance
+    venue: Journal of Thoracic Imaging
+    year: 2023
+    design: 후향·검증 연구 (제목 기준 자동 분류)
+    result: 루닛 게시 논문 목록에서 추가 — 초록 미검토, 제품 버전 미기재
+    url: https://www.lunit.io/ko/publication/deep-learning-for-detection-of-pneumothorax-and-pleural-effusion-on-chest-radiographs-validation-against-computed-tomography-impact-on-resident-reading-time-and-interreader-concordance/
+    lunit_list: true
+  - title: Deep Learning-Based Computer-Aided Detection System for Preoperative Chest Radiographs to Predict Postoperative Pneumonia
+    venue: Academic Radiology
+    year: 2023
+    design: 후향·검증 연구 (제목 기준 자동 분류)
+    result: 루닛 게시 논문 목록에서 추가 — 초록 미검토, 제품 버전 미기재
+    url: https://www.lunit.io/ko/publication/deep-learning-based-computer-aided-detection-system-for-preoperative-chest-radiographs-to-predict-postoperative-pneumonia/
+    lunit_list: true
+  - title: Performance in prognostic capacity and efficiency of the Thoracic Care Suite GE AI tool applied to chest radiography of patients with COVID-19 pneumonia
+    venue: Radiologia
+    year: 2023
+    design: 후향·검증 연구 (제목 기준 자동 분류)
+    result: 루닛 게시 논문 목록에서 추가 — 초록 미검토, 제품 버전 미기재
+    url: https://www.lunit.io/ko/publication/performance-in-prognostic-capacity-and-efficiency-of-the-thoracic-care-suite-ge-ai-tool-applied-to-chest-radiography-of-patients-with-covid-19-pneumonia/
+    lunit_list: true
+  - title: 'Artificial Intelligence for Assessment of Endotracheal Tube Position on Chest Radiographs: Validation in Patients From Two Institutions'
+    venue: American Journal of Roentgenology
+    year: 2023
+    design: 후향·검증 연구 (제목 기준 자동 분류)
+    result: 루닛 게시 논문 목록에서 추가 — 초록 미검토, 제품 버전 미기재
+    url: https://www.lunit.io/ko/publication/artificial-intelligence-for-assessment-of-endotracheal-tube-position-on-chest-radiographs-validation-in-patients-from-two-institutions/
+    lunit_list: true
+  - title: 'Diagnostic accuracy of three computer-aided detection systems for detecting pulmonary tuberculosis on chest radiography when used for screening: Analysis of an international, multicenter migrants screening study.'
+    venue: PLOS Global Public Health
+    year: 2023
+    design: 후향·검증 연구 (제목 기준 자동 분류)
+    result: 루닛 게시 논문 목록에서 추가 — 초록 미검토, 제품 버전 미기재
+    url: https://www.lunit.io/ko/publication/diagnostic-accuracy-of-three-computer-aided-detection-systems-for-detecting-pulmonary-tuberculosis-on-chest-radiography-when-used-for-screening-analysis-of-an-international-multicenter-migrants-scre/
+    lunit_list: true
+  - title: Effect of Human-AI Interaction on Detection of Malignant Lung Nodules on Chest Radiographs
+    venue: Radiology
+    year: 2023
+    design: 후향·검증 연구 (제목 기준 자동 분류)
+    result: 루닛 게시 논문 목록에서 추가 — 초록 미검토, 제품 버전 미기재
+    url: https://www.lunit.io/ko/publication/effect-of-human-ai-interaction-on-detection-of-malignant-lung-nodules-on-chest-radiographs/
+    lunit_list: true
+  - title: Clinical Implication and Prognostic Value of Artificial-Intelligence-Based Results of Chest Radiographs for Assessing Clinical Outcomes of COVID-19 Patients
+    venue: Diagnostics
+    year: 2023
+    design: 설계 확인 필요 (제목만으로 분류 불가)
+    result: 루닛 게시 논문 목록에서 추가 — 초록 미검토, 제품 버전 미기재
+    url: https://www.lunit.io/ko/publication/clinical-implication-and-prognostic-value-of-artificial-intelligence-based-results-of-chest-radiographs-for-assessing-clinical-outcomes-of-covid-19-patients/
+    lunit_list: true
+  - title: 'Artificial intelligence-based computer aided detection (AI-CAD) in the fight against tuberculosis: Effects of moving health technologies in global health'
+    venue: Social Science & Medicine
+    year: 2023
+    design: 후향·검증 연구 (제목 기준 자동 분류)
+    result: 루닛 게시 논문 목록에서 추가 — 초록 미검토, 제품 버전 미기재
+    url: https://www.lunit.io/ko/publication/artificial-intelligence-based-computer-aided-detection-ai-cad-in-the-fight-against-tuberculosis-effects-of-moving-health-technologies-in-global-health/
+    lunit_list: true
+  - title: The rise of artificial intelligence reading of chest X-rays for enhanced TB diagnosis and elimination
+    venue: The International Journal of Tuberculosis and Lung Disease
+    year: 2023
+    design: 설계 확인 필요 (제목만으로 분류 불가)
+    result: 루닛 게시 논문 목록에서 추가 — 초록 미검토, 제품 버전 미기재
+    url: https://www.lunit.io/ko/publication/the-rise-of-artificial-intelligence-reading-of-chest-x-rays-for-enhanced-tb-diagnosis-and-elimination/
+    lunit_list: true
+  - title: The impact of artificial intelligence on the reading times of radiologists for chest radiographs
+    venue: npj Digital Medicine
+    year: 2023
+    design: 설계 확인 필요 (제목만으로 분류 불가)
+    result: 루닛 게시 논문 목록에서 추가 — 초록 미검토, 제품 버전 미기재
+    url: https://www.lunit.io/ko/publication/the-impact-of-artificial-intelligence-on-the-reading-times-of-radiologists-for-chest-radiographs/
+    lunit_list: true
+  - title: 'Conventional Versus Artificial Intelligence-Assisted Interpretation of Chest Radiographs in Patients With Acute Respiratory Symptoms in Emergency Department: A Pragmatic Randomized Clinical Trial'
+    venue: Korean Journal of Radiology
+    year: 2023
+    design: 무작위 대조시험 (제목 기준 자동 분류)
+    result: 루닛 게시 논문 목록에서 추가 — 초록 미검토, 제품 버전 미기재
+    url: https://www.lunit.io/ko/publication/conventional-versus-artificial-intelligence-assisted-interpretation-of-chest-radiographs-in-patients-with-acute-respiratory-symptoms-in-emergency-department-a-pragmatic-randomized-clinical-trial/
+    lunit_list: true
+  - title: 'Methods of Visualizing the Results of an Artificial-Intelligence- Based Computer-Aided Detection System for Chest Radiographs: Effect on the Diagnostic Performance of Radiologists'
+    venue: Diagnostics
+    year: 2023
+    design: 후향·검증 연구 (제목 기준 자동 분류)
+    result: 루닛 게시 논문 목록에서 추가 — 초록 미검토, 제품 버전 미기재
+    url: https://www.lunit.io/ko/publication/methods-of-visualizing-the-results-of-an-artificial-intelligence-based-computer-aided-detection-system-for-chest-radiographs-effect-on-the-diagnostic-performance-of-radiologists/
+    lunit_list: true
+  - title: Incidentally found resectable lung cancer with the usage of artificial intelligence on chest radiographs
+    venue: PLOS ONE
+    year: 2023
+    design: 설계 확인 필요 (제목만으로 분류 불가)
+    result: 루닛 게시 논문 목록에서 추가 — 초록 미검토, 제품 버전 미기재
+    url: https://www.lunit.io/ko/publication/incidentally-found-resectable-lung-cancer-with-the-usage-of-artificial-intelligence-on-chest-radiographs/
+    lunit_list: true
+  - title: Hospital-wide survey of clinical experience with artificial intelligence applied to daily chest radiographs
+    venue: PLOS ONE
+    year: 2023
+    design: 설계 확인 필요 (제목만으로 분류 불가)
+    result: 루닛 게시 논문 목록에서 추가 — 초록 미검토, 제품 버전 미기재
+    url: https://www.lunit.io/ko/publication/hospital-wide-survey-of-clinical-experience-with-artificial-intelligence-applied-to-daily-chest-radiographs/
+    lunit_list: true
+  - title: 'AI Improves Nodule Detection on Chest Radiographs in a Health Screening Population: A Randomized Controlled Trial'
+    venue: Radiology
+    year: 2023
+    design: 무작위 대조시험 (제목 기준 자동 분류)
+    result: 루닛 게시 논문 목록에서 추가 — 초록 미검토, 제품 버전 미기재
+    url: https://www.lunit.io/ko/publication/ai-improves-nodule-detection-on-chest-radiographs-in-a-health-screening-population-a-randomized-controlled-trial/
+    lunit_list: true
+  - title: 'Evaluation of chest X-ray with automated interpretation algorithms for mass tuberculosis screening in prisons: A cross-sectional study'
+    venue: The Lancet Regional Health - Americas
+    year: 2023
+    design: 후향·검증 연구 (제목 기준 자동 분류)
+    result: 루닛 게시 논문 목록에서 추가 — 초록 미검토, 제품 버전 미기재
+    url: https://www.lunit.io/ko/publication/evaluation-of-chest-x-ray-with-automated-interpretation-algorithms-for-mass-tuberculosis-screening-in-prisons-a-cross-sectional-study/
+    lunit_list: true
+  - title: Economic analysis of different throughput scenarios and implementation strategies of computer-aided detection software as a screening and triage test for pulmonary TB
+    venue: PLOS ONE
+    year: 2022
+    design: 후향·검증 연구 (제목 기준 자동 분류)
+    result: 루닛 게시 논문 목록에서 추가 — 초록 미검토, 제품 버전 미기재
+    url: https://www.lunit.io/ko/publication/economic-analysis-of-different-throughput-scenarios-and-implementation-strategies-of-computer-aided-detection-software-as-a-screening-and-triage-test-for-pulmonary-tb/
+    lunit_list: true
+  - title: Successful Implementation of an Artificial Intelligence-Based Computer-Aided Detection System for Chest Radiography in Daily Clinical Practice
+    venue: Korean Journal of Radiology
+    year: 2022
+    design: 후향·검증 연구 (제목 기준 자동 분류)
+    result: 루닛 게시 논문 목록에서 추가 — 초록 미검토, 제품 버전 미기재
+    url: https://www.lunit.io/ko/publication/successful-implementation-of-an-artificial-intelligence-based-computer-aided-detection-system-for-chest-radiography-in-daily-clinical-practice/
+    lunit_list: true
+  - title: Diagnostic accuracy of a commercially available, deep learning-based chest X-ray interpretation software for detecting culture-confirmed pulmonary tuberculosis
+    venue: International Journal of Infectious Diseases
+    year: 2022
+    design: 후향·검증 연구 (제목 기준 자동 분류)
+    result: 루닛 게시 논문 목록에서 추가 — 초록 미검토, 제품 버전 미기재
+    url: https://www.lunit.io/ko/publication/diagnostic-accuracy-of-a-commercially-available-deep-learning-based-chest-x-ray-interpretation-software-for-detecting-culture-confirmed-pulmonary-tuberculosis/
+    lunit_list: true
+  - title: 'Artificial Intelligence-Based Identification of Normal Chest Radiographs: A Simulation Study in a Multicenter Health Screening Cohort'
+    venue: Korean Journal of Radiology
+    year: 2022
+    design: 후향·검증 연구 (제목 기준 자동 분류)
+    result: 루닛 게시 논문 목록에서 추가 — 초록 미검토, 제품 버전 미기재
+    url: https://www.lunit.io/ko/publication/artificial-intelligence-based-identification-of-normal-chest-radiographs-a-simulation-study-in-a-multicenter-health-screening-cohort/
+    lunit_list: true
+  - title: Association of Artificial Intelligence–Aided Chest Radiograph Interpretation With Reader Performance and Efficiency
+    venue: JAMA Network Open
+    year: 2022
+    design: 후향·검증 연구 (제목 기준 자동 분류)
+    result: 루닛 게시 논문 목록에서 추가 — 초록 미검토, 제품 버전 미기재
+    url: https://www.lunit.io/ko/publication/association-of-artificial-intelligence-aided-chest-radiograph-interpretation-with-reader-performance-and-efficiency/
+    lunit_list: true
+  - title: Diagnostic performance of artificial intelligence approved for adults for the interpretation of pediatric chest radiographs
+    venue: Scientific Reports
+    year: 2022
+    design: 후향·검증 연구 (제목 기준 자동 분류)
+    result: 루닛 게시 논문 목록에서 추가 — 초록 미검토, 제품 버전 미기재
+    url: https://www.lunit.io/ko/publication/diagnostic-performance-of-artificial-intelligence-approved-for-adults-for-the-interpretation-of-pediatric-chest-radiographs/
+    lunit_list: true
+  - title: Artificial intelligence system for identification of false-negative interpretations in chest radiographs
+    venue: European Radiology
+    year: 2022
+    design: 설계 확인 필요 (제목만으로 분류 불가)
+    result: 루닛 게시 논문 목록에서 추가 — 초록 미검토, 제품 버전 미기재
+    url: https://www.lunit.io/ko/publication/artificial-intelligence-system-for-identification-of-false-negative-interpretations-in-chest-radiographs/
+    lunit_list: true
+  - title: 'Deep Learning for Detecting Pneumothorax on Chest Radiographs after Needle Biopsy: Clinical Implementation'
+    venue: Radiology
+    year: 2022
+    design: 설계 확인 필요 (제목만으로 분류 불가)
+    result: 루닛 게시 논문 목록에서 추가 — 초록 미검토, 제품 버전 미기재
+    url: https://www.lunit.io/ko/publication/deep-learning-for-detecting-pneumothorax-on-chest-radiographs-after-needle-biopsy-clinical-implementation/
+    lunit_list: true
+  - title: 'Diagnostic effect of artificial intelligence solution for referable thoracic abnormalities on chest radiography: a multicenter respiratory outpatient diagnostic cohort study'
+    venue: European Radiology
+    year: 2022
+    design: 후향·검증 연구 (제목 기준 자동 분류)
+    result: 루닛 게시 논문 목록에서 추가 — 초록 미검토, 제품 버전 미기재
+    url: https://www.lunit.io/ko/publication/diagnostic-effect-of-artificial-intelligence-solution-for-referable-thoracic-abnormalities-on-chest-radiography-a-multicenter-respiratory-outpatient-diagnostic-cohort-study/
+    lunit_list: true
+  - title: 'Effect of deep learning-based assistive technology use on chest radiograph interpretation by emergency department physicians: a prospective interventional simulation-based study'
+    venue: BMC Medical Informatics and Decision Making
+    year: 2022
+    design: 전향 연구 (제목 기준 자동 분류)
+    result: 루닛 게시 논문 목록에서 추가 — 초록 미검토, 제품 버전 미기재
+    url: https://www.lunit.io/ko/publication/effect-of-deep-learning-based-assistive-technology-use-on-chest-radiograph-interpretation-by-emergency-department-physicians-a-prospective-interventional-simulation-based-study/
+    lunit_list: true
+  - title: 'Chest X-ray Analysis With Deep Learning-Based Software as a Triage Test for Pulmonary Tuberculosis: An Individual Patient Data Meta-Analysis of Diagnostic Accuracy'
+    venue: Clinical Infectious Diseases
+    year: 2022
+    design: 체계적 문헌고찰·메타분석 (제목 기준 자동 분류)
+    result: 루닛 게시 논문 목록에서 추가 — 초록 미검토, 제품 버전 미기재
+    url: https://www.lunit.io/ko/publication/chest-x-ray-analysis-with-deep-learning-based-software-as-a-triage-test-for-pulmonary-tuberculosis-an-individual-patient-data-meta-analysis-of-diagnostic-accuracy/
+    lunit_list: true
+  - title: 'Value of a deep learning-based algorithm for detecting Lung-RADS category 4 nodules on chest radiographs in a health checkup population: estimation of the sample size for a randomized controlled tria'
+    venue: European Radiology
+    year: 2022
+    design: 무작위 대조시험 (제목 기준 자동 분류)
+    result: 루닛 게시 논문 목록에서 추가 — 초록 미검토, 제품 버전 미기재
+    url: https://www.lunit.io/ko/publication/value-of-a-deep-learning-based-algorithm-for-detecting-lung-rads-category-4-nodules-on-chest-radiographs-in-a-health-checkup-population-estimation-of-the-sample-size-for-a-randomized-controlled-tria/
+    lunit_list: true
+  - title: Independent evaluation of 12 artifcial intelligence solutions for the detection of tuberculosis
+    venue: Scientific Reports
+    year: 2021
+    design: 후향·검증 연구 (제목 기준 자동 분류)
+    result: 루닛 게시 논문 목록에서 추가 — 초록 미검토, 제품 버전 미기재
+    url: https://www.lunit.io/ko/publication/independent-evaluation-of-12-artifcial-intelligence-solutions-for-the-detection-of-tuberculosis/
+    lunit_list: true
+  - title: 'Deep learning computer-aided detection system for pneumonia in febrile neutropenia patients: a diagnostic cohort study'
+    venue: BMC Pulmonary Medicine
+    year: 2021
+    design: 후향·검증 연구 (제목 기준 자동 분류)
+    result: 루닛 게시 논문 목록에서 추가 — 초록 미검토, 제품 버전 미기재
+    url: https://www.lunit.io/ko/publication/deep-learning-computer-aided-detection-system-for-pneumonia-in-febrile-neutropenia-patients-a-diagnostic-cohort-study/
+    lunit_list: true
+  - title: Deep Learning for Detection of Pulmonary Metastasis on Chest Radiographs
+    venue: Radiology
+    year: 2021
+    design: 후향·검증 연구 (제목 기준 자동 분류)
+    result: 루닛 게시 논문 목록에서 추가 — 초록 미검토, 제품 버전 미기재
+    url: https://www.lunit.io/ko/publication/deep-learning-for-detection-of-pulmonary-metastasis-on-chest-radiographs/
+    lunit_list: true
+  - title: 'COVID-19 pneumonia on chest X-rays: Performance of a deep learning-based computer-aided detection system'
+    venue: PLOS ONE
+    year: 2021
+    design: 후향·검증 연구 (제목 기준 자동 분류)
+    result: 루닛 게시 논문 목록에서 추가 — 초록 미검토, 제품 버전 미기재
+    url: https://www.lunit.io/ko/publication/covid-19-pneumonia-on-chest-x-rays-performance-of-a-deep-learning-based-computer-aided-detection-system/
+    lunit_list: true
+  - title: 'AI-based improvement in lung cancer detection on chest radiographs: results of a multi-reader study in NLST dataset'
+    venue: European Radiology
+    year: 2021
+    design: 후향·검증 연구 (제목 기준 자동 분류)
+    result: 루닛 게시 논문 목록에서 추가 — 초록 미검토, 제품 버전 미기재
+    url: https://www.lunit.io/ko/publication/ai-based-improvement-in-lung-cancer-detection-on-chest-radiographs-results-of-a-multi-reader-study-in-nlst-dataset/
+    lunit_list: true
+  - title: 'Evaluation of a deep learning-based computer-aided detection algorithm on chest radiographs: Case-control study'
+    venue: Medicine
+    year: 2021
+    design: 후향·검증 연구 (제목 기준 자동 분류)
+    result: 루닛 게시 논문 목록에서 추가 — 초록 미검토, 제품 버전 미기재
+    url: https://www.lunit.io/ko/publication/evaluation-of-a-deep-learning-based-computer-aided-detection-algorithm-on-chest-radiographs-case-control-study/
+    lunit_list: true
+  - title: 'Performance of a deep-learning algorithm for referable thoracic abnormalities on chest radiographs: A multicenter study of a health screening cohort'
+    venue: PLOS ONE
+    year: 2021
+    design: 후향·검증 연구 (제목 기준 자동 분류)
+    result: 루닛 게시 논문 목록에서 추가 — 초록 미검토, 제품 버전 미기재
+    url: https://www.lunit.io/ko/publication/performance-of-a-deep-learning-algorithm-for-referable-thoracic-abnormalities-on-chest-radiographs-a-multicenter-study-of-a-health-screening-cohort/
+    lunit_list: true
+  - title: Extravalidation and reproducibility results of a commercial deep learning-based automatic detection algorithm for pulmonary nodules on chest radiographs at tertiary hospital
+    venue: Journal of Medical Imaging and Radiation Oncology
+    year: 2021
+    design: 후향·검증 연구 (제목 기준 자동 분류)
+    result: 루닛 게시 논문 목록에서 추가 — 초록 미검토, 제품 버전 미기재
+    url: https://www.lunit.io/ko/publication/extravalidation-and-reproducibility-results-of-a-commercial-deep-learning-based-automatic-detection-algorithm-for-pulmonary-nodules-on-chest-radiographs-at-tertiary-hospital/
+    lunit_list: true
+  - title: Development and validation of a deep learning algorithm detecting 10 common abnormalities on chest radiographs
+    venue: European Respiratory Journal
+    year: 2020
+    design: 후향·검증 연구 (제목 기준 자동 분류)
+    result: 루닛 게시 논문 목록에서 추가 — 초록 미검토, 제품 버전 미기재
+    url: https://www.lunit.io/ko/publication/development-and-validation-of-a-deep-learning-algorithm-detecting-10-common-abnormalities-on-chest-radiographs/
+    lunit_list: true
+  - title: 'Deep-learning algorithms for the interpretation of chest radiographs to aid in the triage of COVID-19 patients: A multicenter retrospective study'
+    venue: PLOS ONE
+    year: 2020
+    design: 후향·검증 연구 (제목 기준 자동 분류)
+    result: 루닛 게시 논문 목록에서 추가 — 초록 미검토, 제품 버전 미기재
+    url: https://www.lunit.io/ko/publication/deep-learning-algorithms-for-the-interpretation-of-chest-radiographs-to-aid-in-the-triage-of-covid-19-patients-a-multicenter-retrospective-study/
+    lunit_list: true
+  - title: Implementation of a Deep Learning-Based Computer-Aided Detection System for the Interpretation of Chest Radiographs in Patients Suspected for COVID-19
+    venue: Korean Journal of Radiology
+    year: 2020
+    design: 후향·검증 연구 (제목 기준 자동 분류)
+    result: 루닛 게시 논문 목록에서 추가 — 초록 미검토, 제품 버전 미기재
+    url: https://www.lunit.io/ko/publication/implementation-of-a-deep-learning-based-computer-aided-detection-system-for-the-interpretation-of-chest-radiographs-in-patients-suspected-for-covid-19/
+    lunit_list: true
+  - title: 'Undetected Lung Cancer at Posteroanterior Chest Radiography: Potential Role of a Deep Learning–based Detection Algorithm'
+    venue: 'Radiology: Cardiothoracic Imaging'
+    year: 2020
+    design: 후향·검증 연구 (제목 기준 자동 분류)
+    result: 루닛 게시 논문 목록에서 추가 — 초록 미검토, 제품 버전 미기재
+    url: https://www.lunit.io/ko/publication/undetected-lung-cancer-at-posteroanterior-chest-radiography-potential-role-of-a-deep-learning-based-detection-algorithm/
+    lunit_list: true
+  - title: Validation of a Deep Learning Algorithm for the Detection of Malignant Pulmonary Nodules in Chest Radiographs
+    venue: JAMA Network Open
+    year: 2020
+    design: 후향·검증 연구 (제목 기준 자동 분류)
+    result: 루닛 게시 논문 목록에서 추가 — 초록 미검토, 제품 버전 미기재
+    url: https://www.lunit.io/ko/publication/validation-of-a-deep-learning-algorithm-for-the-detection-of-malignant-pulmonary-nodules-in-chest-radiographs/
+    lunit_list: true
+  - title: Performance of a Deep-learning Algorithm Compared to Radiologic Interpretation for Lung Cancer Detection on Chest Radiographs in a Health Screening Population
+    venue: Radiology
+    year: 2020
+    design: 후향·검증 연구 (제목 기준 자동 분류)
+    result: 루닛 게시 논문 목록에서 추가 — 초록 미검토, 제품 버전 미기재
+    url: https://www.lunit.io/ko/publication/performance-of-a-deep-learning-algorithm-compared-to-radiologic-interpretation-for-lung-cancer-detection-on-chest-radiographs-in-a-health-screening-population/
+    lunit_list: true
+  - title: 'Deep-learning Based Automated Detection Algorithm for Active Pulmonary Tuberculosis on Chest Radiographs: Diagnostic Performance in Systematic Screening of Asymptomatic Individuals'
+    venue: European Radiology
+    year: 2020
+    design: 후향·검증 연구 (제목 기준 자동 분류)
+    result: 루닛 게시 논문 목록에서 추가 — 초록 미검토, 제품 버전 미기재
+    url: https://www.lunit.io/ko/publication/deep-learning-based-automated-detection-algorithm-for-active-pulmonary-tuberculosis-on-chest-radiographs-diagnostic-performance-in-systematic-screening-of-asymptomatic-individuals/
+    lunit_list: true
+  - title: Deep Learning–based Automatic Detection Algorithm for Reducing Overlooked Lung Cancers on Chest Radiographs
+    venue: Radiology
+    year: 2020
+    design: 후향·검증 연구 (제목 기준 자동 분류)
+    result: 루닛 게시 논문 목록에서 추가 — 초록 미검토, 제품 버전 미기재
+    url: https://www.lunit.io/ko/publication/deep-learning-based-automatic-detection-algorithm-for-reducing-overlooked-lung-cancers-on-chest-radiographs/
+    lunit_list: true
+  - title: 'Automated identification of chest radiographs with referable abnormality with deep learning: need for recalibration'
+    venue: European Radiology
+    year: 2020
+    design: 설계 확인 필요 (제목만으로 분류 불가)
+    result: 루닛 게시 논문 목록에서 추가 — 초록 미검토, 제품 버전 미기재
+    url: https://www.lunit.io/ko/publication/automated-identification-of-chest-radiographs-with-referable-abnormality-with-deep-learning-need-for-recalibration/
+    lunit_list: true
+  - title: Clinical Validation of a Deep Learning Algorithm for Detection of Pneumonia on Chest Radiographs in Emergency Department Patients with Acute Febrile Respiratory Illness
+    venue: Journal of Clinical Medicine
+    year: 2020
+    design: 후향·검증 연구 (제목 기준 자동 분류)
+    result: 루닛 게시 논문 목록에서 추가 — 초록 미검토, 제품 버전 미기재
+    url: https://www.lunit.io/ko/publication/clinical-validation-of-a-deep-learning-algorithm-for-detection-of-pneumonia-on-chest-radiographs-in-emergency-department-patients-with-acute-febrile-respiratory-illness/
+    lunit_list: true
+  - title: 'Deep learning algorithm for surveillance of pneumothorax after lung biopsy: a multicenter diagnostic cohort study'
+    venue: European Radiology
+    year: 2020
+    design: 후향·검증 연구 (제목 기준 자동 분류)
+    result: 루닛 게시 논문 목록에서 추가 — 초록 미검토, 제품 버전 미기재
+    url: https://www.lunit.io/ko/publication/deep-learning-algorithm-for-surveillance-of-pneumothorax-after-lung-biopsy-a-multicenter-diagnostic-cohort-study/
+    lunit_list: true
+  - title: Test-retest reproducibility of a deep learning–based automatic detection algorithm for the chest radiograph
+    venue: European Radiology
+    year: 2020
+    design: 후향·검증 연구 (제목 기준 자동 분류)
+    result: 루닛 게시 논문 목록에서 추가 — 초록 미검토, 제품 버전 미기재
+    url: https://www.lunit.io/ko/publication/test-retest-reproducibility-of-a-deep-learning-based-automatic-detection-algorithm-for-the-chest-radiograph/
+    lunit_list: true
+  - title: Deep Learning for Chest Radiograph Diagnosis in the Emergency Department
+    venue: Radiology
+    year: 2019
+    design: 설계 확인 필요 (제목만으로 분류 불가)
+    result: 루닛 게시 논문 목록에서 추가 — 초록 미검토, 제품 버전 미기재
+    url: https://www.lunit.io/ko/publication/deep-learning-for-chest-radiograph-diagnosis-in-the-emergency-department/
+    lunit_list: true
+  - title: 'Using artificial intelligence to read chest radiographs for tuberculosis detection: A multi-site evaluation of the diagnostic accuracy of three deep learning systems'
+    venue: Scientific Reports
+    year: 2019
+    design: 후향·검증 연구 (제목 기준 자동 분류)
+    result: 루닛 게시 논문 목록에서 추가 — 초록 미검토, 제품 버전 미기재
+    url: https://www.lunit.io/ko/publication/using-artificial-intelligence-to-read-chest-radiographs-for-tuberculosis-detection-a-multi-site-evaluation-of-the-diagnostic-accuracy-of-three-deep-learning-systems/
+    lunit_list: true
+  - title: Development and Validation of a Deep Learning–Based Automated Detection Algorithm for Major Thoracic Diseases on Chest Radiographs
+    venue: JAMA Network Open
+    year: 2019
+    design: 후향·검증 연구 (제목 기준 자동 분류)
+    result: 루닛 게시 논문 목록에서 추가 — 초록 미검토, 제품 버전 미기재
+    url: https://www.lunit.io/ko/publication/development-and-validation-of-a-deep-learning-based-automated-detection-algorithm-for-major-thoracic-diseases-on-chest-radiographs/
+    lunit_list: true
+  - title: Development and Validation of a Deep Learning–based Automatic Detection Algorithm for Active Pulmonary Tuberculosis on Chest Radiographs
+    venue: Clinical Infectious Diseases
+    year: 2018
+    design: 후향·검증 연구 (제목 기준 자동 분류)
+    result: 루닛 게시 논문 목록에서 추가 — 초록 미검토, 제품 버전 미기재
+    url: https://www.lunit.io/ko/publication/development-and-validation-of-a-deep-learning-based-automatic-detection-algorithm-for-active-pulmonary-tuberculosis-on-chest-radiographs/
+    lunit_list: true
+  - title: Development and Validation of a Deep Learning–based Automatic Detection Algorithm for Malignant Pulmonary Nodules on Chest Radiographs
+    venue: Radiology
+    year: 2018
+    design: 후향·검증 연구 (제목 기준 자동 분류)
+    result: 루닛 게시 논문 목록에서 추가 — 초록 미검토, 제품 버전 미기재
+    url: https://www.lunit.io/ko/publication/development-and-validation-of-a-deep-learning-based-automatic-detection-algorithm-for-malignant-pulmonary-nodules-on-chest-radiographs/
+    lunit_list: true
+'854':
   studies:
-    - {title: "FDA 510(k) K211678 Standalone Performance Study", venue: FDA 510(k) Summary, year: 2021, n: "선별 유방촬영 2,412건 + 판독 연구 240건", design: "단독 성능 + MRMC 판독 연구", result: "AUROC 0.903, 민감도 85.7%, 특이도 75.6%", url: "https://www.accessdata.fda.gov/cdrh_docs/pdf21/K211678.pdf"}
-"256":
+  - title: FDA 510(k) K211678 Standalone Performance Study
+    venue: FDA 510(k) Summary
+    year: 2021
+    n: 선별 유방촬영 2,412건 + 판독 연구 240건
+    design: 단독 성능 + MRMC 판독 연구
+    result: AUROC 0.903, 민감도 85.7%, 특이도 75.6%
+    url: https://www.accessdata.fda.gov/cdrh_docs/pdf21/K211678.pdf
+'256':
   studies:
-    - {title: "Software with AI-derived algorithms for detecting and analysing lung nodules in CT scans: systematic review and economic evaluation", venue: "NIHR Health Technology Assessment", year: 2025, design: "체계적 문헌고찰 (AVIEW LCS+ 포함)", result: "AI 보조 시 판독 민감도 향상, 근거 질은 제한적", url: "https://doi.org/10.3310/jytw8921"}
-"236":
+  - title: 'Software with AI-derived algorithms for detecting and analysing lung nodules in CT scans: systematic review and economic evaluation'
+    venue: NIHR Health Technology Assessment
+    year: 2025
+    design: 체계적 문헌고찰 (AVIEW LCS+ 포함)
+    result: AI 보조 시 판독 민감도 향상, 근거 질은 제한적
+    url: https://doi.org/10.3310/jytw8921
+'236':
   studies:
-    - {title: "Validation of deep learning-based fully automated CAC scoring using non-ECG-gated chest CT in patients with cancer", venue: Frontiers in Oncology, year: 2022, n: "암 환자 913명", design: "비동기화 흉부 CT, 수동 판독 대비", result: "ICC 0.992, 위험 범주 일치 kappa 0.946", url: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9530804/"}
-"309":
+  - title: Validation of deep learning-based fully automated CAC scoring using non-ECG-gated chest CT in patients with cancer
+    venue: Frontiers in Oncology
+    year: 2022
+    n: 암 환자 913명
+    design: 비동기화 흉부 CT, 수동 판독 대비
+    result: ICC 0.992, 위험 범주 일치 kappa 0.946
+    url: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9530804/
+'309':
   studies:
-    - {title: "A new deep learning algorithm of 12-lead electrocardiogram for identifying atrial fibrillation during sinus rhythm", venue: Scientific Reports, year: 2021, design: "개발·검증 (인하대·딥카디오)", result: "동율동 심전도로 발작성 심방세동 판별 AUROC 0.75~0.79 (리뷰 인용, 원문 확인 필요)", url: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8211689/"}
+  - title: A new deep learning algorithm of 12-lead electrocardiogram for identifying atrial fibrillation during sinus rhythm
+    venue: Scientific Reports
+    year: 2021
+    design: 개발·검증 (인하대·딥카디오)
+    result: 동율동 심전도로 발작성 심방세동 판별 AUROC 0.75~0.79 (리뷰 인용, 원문 확인 필요)
+    url: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8211689/
   trials:
-    - {title: "AIAFib: 다기관 후향 외부 검증 (SmartECG-AF)", status: 프로토콜 발표, url: "https://pure.korea.ac.kr/en/publications/artificial-intelligence-enhanced-12-lead-electrocardiography-for-/"}
-    - {title: "Prospective Validation of AI-based Prediction Algorithm for Paroxysmal AF (NCT05725187)", status: 등록, url: "https://clinicaltrials.gov/study/NCT05725187"}
-"653":
+  - title: 'AIAFib: 다기관 후향 외부 검증 (SmartECG-AF)'
+    status: 프로토콜 발표
+    url: https://pure.korea.ac.kr/en/publications/artificial-intelligence-enhanced-12-lead-electrocardiography-for-/
+  - title: Prospective Validation of AI-based Prediction Algorithm for Paroxysmal AF (NCT05725187)
+    status: 등록
+    url: https://clinicaltrials.gov/study/NCT05725187
+'653':
   studies:
-    - {title: "AI-estimated biological heart age using 12-lead ECG predicts mortality and cardiovascular outcomes", venue: "EP Europace (학회 초록)", year: 2023, design: "후향 코호트", result: "심장나이 MAE 5.8년 (r=0.84). +7세 시 전체 사망 HR 1.62, MACE HR 1.92", url: "https://academic.oup.com/europace/article/25/Supplement_1/euad122.614/7177126"}
-"936":
+  - title: AI-estimated biological heart age using 12-lead ECG predicts mortality and cardiovascular outcomes
+    venue: EP Europace (학회 초록)
+    year: 2023
+    design: 후향 코호트
+    result: 심장나이 MAE 5.8년 (r=0.84). +7세 시 전체 사망 HR 1.62, MACE HR 1.92
+    url: https://academic.oup.com/europace/article/25/Supplement_1/euad122.614/7177126
+'936':
   level: B
   studies:
-    - {title: "Comparison of Heuron and PMOD for amyloid quantification on 18F-flutemetamol PET", venue: Scientific Reports, year: 2023, n: 408명, design: "정량 소프트웨어 비교", result: "AUC 0.988, 민감도 95.7%, 특이도 95.6% (PMOD와 동등)", url: "https://www.nature.com/articles/s41598-023-36986-5"}
-"493":
+  - title: Comparison of Heuron and PMOD for amyloid quantification on 18F-flutemetamol PET
+    venue: Scientific Reports
+    year: 2023
+    n: 408명
+    design: 정량 소프트웨어 비교
+    result: AUC 0.988, 민감도 95.7%, 특이도 95.6% (PMOD와 동등)
+    url: https://www.nature.com/articles/s41598-023-36986-5
+'493':
   level: A
   studies:
-    - {title: "Deep learning based automatic detection algorithm for acute intracranial haemorrhage: a pivotal randomized clinical trial", venue: npj Digital Medicine, year: 2023, design: "확증 무작위 임상시험 (판독 보조)", result: "내부 민감도 98.5%. 외부 검증에서 AI 보조 판독 민감도 0.972로 비보조 대비 유의 향상", url: "https://www.nature.com/articles/s41746-023-00798-8"}
-    - {title: "Improved differentiation of cavernous malformation and acute intraparenchymal hemorrhage on CT using an AI algorithm", venue: Scientific Reports, year: 2024, design: "후향 다판독자 연구", result: "AI 보조 시 정확도 79.9%→86.9%, 민감도 71.4%→81.2%, 특이도 92.6%→95.5%", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC11116413/"}
-"456":
+  - title: 'Deep learning based automatic detection algorithm for acute intracranial haemorrhage: a pivotal randomized clinical trial'
+    venue: npj Digital Medicine
+    year: 2023
+    design: 확증 무작위 임상시험 (판독 보조)
+    result: 내부 민감도 98.5%. 외부 검증에서 AI 보조 판독 민감도 0.972로 비보조 대비 유의 향상
+    url: https://www.nature.com/articles/s41746-023-00798-8
+  - title: Improved differentiation of cavernous malformation and acute intraparenchymal hemorrhage on CT using an AI algorithm
+    venue: Scientific Reports
+    year: 2024
+    design: 후향 다판독자 연구
+    result: AI 보조 시 정확도 79.9%→86.9%, 민감도 71.4%→81.2%, 특이도 92.6%→95.5%
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC11116413/
+'456':
   studies:
-    - {title: "Deep learning algorithm for automatic detection of acute ischemic stroke on noncontrast brain CT", venue: Scientific Reports, year: 2026, design: "단독 성능 + 외부 검증", result: "AUROC 0.814, 정확도 73.8%, 민감도 75.8%, 특이도 72.6% (단독)", url: "https://www.nature.com/articles/s41598-026-55530-9"}
-"293":
+  - title: Deep learning algorithm for automatic detection of acute ischemic stroke on noncontrast brain CT
+    venue: Scientific Reports
+    year: 2026
+    design: 단독 성능 + 외부 검증
+    result: AUROC 0.814, 정확도 73.8%, 민감도 75.8%, 특이도 72.6% (단독)
+    url: https://www.nature.com/articles/s41598-026-55530-9
+'293':
   studies:
-    - {title: "Real-time AI-CAD for breast ultrasound: a prospective, multicenter, multinational study", venue: "ASCO (학회 초록)", year: 2025, n: "75명 (한국 38 · 홍콩 37)", design: "전향 다기관·다국가, 실시간 사용", result: "전문의와 비슷한 성능", url: "https://www.asco.org/abstracts-presentations/252122"}
-    - {title: "Effect of an annotation-free AI system for simultaneous detection and diagnosis on breast ultrasonography: MRMC study", venue: Ultrasonography, year: 2026, design: "다판독자 다증례 연구", result: "다양한 의료인의 진단 성능 유의 향상 (학습 67만 장)", url: "https://www.e-ultrasonography.org/journal/view.php?doi=10.14366%2Fusg.26033"}
-    - {title: "Effect of a real-time AI-assisted ultrasound system on BI-RADS C4 breast lesions based on breast density", venue: Cancers, year: 2026, design: "후향 연구", result: "치밀 유방에서 진단 지표 개선", url: "https://www.mdpi.com/2072-6694/18/3/536"}
+  - title: 'Real-time AI-CAD for breast ultrasound: a prospective, multicenter, multinational study'
+    venue: ASCO (학회 초록)
+    year: 2025
+    n: 75명 (한국 38 · 홍콩 37)
+    design: 전향 다기관·다국가, 실시간 사용
+    result: 전문의와 비슷한 성능
+    url: https://www.asco.org/abstracts-presentations/252122
+  - title: 'Effect of an annotation-free AI system for simultaneous detection and diagnosis on breast ultrasonography: MRMC study'
+    venue: Ultrasonography
+    year: 2026
+    design: 다판독자 다증례 연구
+    result: 다양한 의료인의 진단 성능 유의 향상 (학습 67만 장)
+    url: https://www.e-ultrasonography.org/journal/view.php?doi=10.14366%2Fusg.26033
+  - title: Effect of a real-time AI-assisted ultrasound system on BI-RADS C4 breast lesions based on breast density
+    venue: Cancers
+    year: 2026
+    design: 후향 연구
+    result: 치밀 유방에서 진단 지표 개선
+    url: https://www.mdpi.com/2072-6694/18/3/536
   trials:
-    - {title: "MRMC retrospective study of CadAI-B (NCT06352684)", status: "완료 2025-08", url: "https://clinicaltrials.gov/study/NCT06352684"}
-"508":
+  - title: MRMC retrospective study of CadAI-B (NCT06352684)
+    status: 완료 2025-08
+    url: https://clinicaltrials.gov/study/NCT06352684
+'508':
   studies:
-    - {title: "Bone age assessment using VUNO Med-BoneAge v1.1.0 vs radiologists", venue: "PMC (2022)", year: 2022, n: 485건, design: "후향 단일기관 (서울아산병원)", result: "MAE 11.5개월 (판독의 13.1개월)", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC9226834"}
-    - {title: "Agreement of BoneAge v1.0.3 with reviewers in Korean children", venue: Scientific Reports, year: 2022, design: "후향 코호트", result: "MAE·RMSE로 판독자와 일치도 평가", url: "https://www.nature.com/articles/s41598-022-05282-z"}
-"655":
+  - title: Bone age assessment using VUNO Med-BoneAge v1.1.0 vs radiologists
+    venue: PMC (2022)
+    year: 2022
+    n: 485건
+    design: 후향 단일기관 (서울아산병원)
+    result: MAE 11.5개월 (판독의 13.1개월)
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC9226834
+  - title: Agreement of BoneAge v1.0.3 with reviewers in Korean children
+    venue: Scientific Reports
+    year: 2022
+    design: 후향 코호트
+    result: MAE·RMSE로 판독자와 일치도 평가
+    url: https://www.nature.com/articles/s41598-022-05282-z
+'655':
   level: C
   studies:
-    - {title: "Development and verification of prediction models for preventing cardiovascular diseases", venue: PLOS ONE, year: 2019, design: "건강검진 코호트 개발·검증", result: "2년 심혈관질환 예측 AUC 남 0.96 / 여 0.90, 3~5년 약 0.8", url: "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0222809"}
-"656":
+  - title: Development and verification of prediction models for preventing cardiovascular diseases
+    venue: PLOS ONE
+    year: 2019
+    design: 건강검진 코호트 개발·검증
+    result: 2년 심혈관질환 예측 AUC 남 0.96 / 여 0.90, 3~5년 약 0.8
+    url: https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0222809
+'656':
   studies:
-    - {title: "Prediction of intracranial aneurysm risk using machine learning", venue: Scientific Reports, year: 2020, design: "국가검진 코호트 개발", result: "XGBoost AUROC 0.765", url: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7181629/"}
-    - {title: "Validation of prediction algorithm for risk estimation of intracranial aneurysm development using real-world data", venue: Scientific Reports, year: 2023, design: "화순전남대 검진자 외부 검증", result: "발생 위험 모델이 유병 위험 예측에도 유효", url: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10480195/"}
-"137":
+  - title: Prediction of intracranial aneurysm risk using machine learning
+    venue: Scientific Reports
+    year: 2020
+    design: 국가검진 코호트 개발
+    result: XGBoost AUROC 0.765
+    url: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7181629/
+  - title: Validation of prediction algorithm for risk estimation of intracranial aneurysm development using real-world data
+    venue: Scientific Reports
+    year: 2023
+    design: 화순전남대 검진자 외부 검증
+    result: 발생 위험 모델이 유병 위험 예측에도 유효
+    url: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10480195/
+'137':
   level: C
-"9001":
+'9001':
   studies:
-    - {title: "FDA 510(k) K231470 Standalone & Reader Study", venue: FDA 510(k) Summary, year: 2023, n: "단독 2,202건 · 판독 연구 258건(암 65), 판독의 15명", design: "단독 성능 + MRMC 판독 연구", result: "단독 AUROC 0.928 · 판독의 AUROC 0.897→0.915 (p=0.0498)", url: "https://www.accessdata.fda.gov/cdrh_docs/pdf23/K231470.pdf"}
-    - {title: "FDA 510(k) K253796 (v1.2) Comparative Analysis", venue: FDA 510(k) Summary, year: 2026, n: "258건", design: "단독 성능 vs 판독의 평균", result: "AI AUROC 0.943 vs 판독의 0.898 (p=0.0083), 민감도 91.1% · 특이도 77.6%", url: "https://www.accessdata.fda.gov/cdrh_docs/pdf25/K253796.pdf"}
-"9005":
+  - title: FDA 510(k) K231470 Standalone & Reader Study
+    venue: FDA 510(k) Summary
+    year: 2023
+    n: 단독 2,202건 · 판독 연구 258건(암 65), 판독의 15명
+    design: 단독 성능 + MRMC 판독 연구
+    result: 단독 AUROC 0.928 · 판독의 AUROC 0.897→0.915 (p=0.0498)
+    url: https://www.accessdata.fda.gov/cdrh_docs/pdf23/K231470.pdf
+  - title: FDA 510(k) K253796 (v1.2) Comparative Analysis
+    venue: FDA 510(k) Summary
+    year: 2026
+    n: 258건
+    design: 단독 성능 vs 판독의 평균
+    result: AI AUROC 0.943 vs 판독의 0.898 (p=0.0083), 민감도 91.1% · 특이도 77.6%
+    url: https://www.accessdata.fda.gov/cdrh_docs/pdf25/K253796.pdf
+'9005':
   studies:
-    - {title: "VUNO Med-Fundus AI 12개 소견 검증 (Ophthalmology 게재, 보도 기준)", venue: "보도 (Ophthalmology 원문 미확인)", year: 2020, design: 미확인, result: "내부 AUROC 0.962~0.999, 외부 0.947~0.980", url: "https://www.medicaldevice-network.com/news/vuno-approval-ai-based-screening-device/"}
+  - title: VUNO Med-Fundus AI 12개 소견 검증 (Ophthalmology 게재, 보도 기준)
+    venue: 보도 (Ophthalmology 원문 미확인)
+    year: 2020
+    design: 미확인
+    result: 내부 AUROC 0.962~0.999, 외부 0.947~0.980
+    url: https://www.medicaldevice-network.com/news/vuno-approval-ai-based-screening-device/
   trials:
-    - {title: "NCT07318428 — AI 보조 시 안과의 진단 성능 (DR·AMD·RVO·녹내장) 다기관 연구", url: "https://clinicaltrials.gov/study/NCT07318428"}
-"9006":
+  - title: NCT07318428 — AI 보조 시 안과의 진단 성능 (DR·AMD·RVO·녹내장) 다기관 연구
+    url: https://clinicaltrials.gov/study/NCT07318428
+'9006':
   studies:
-    - {title: "FDA 510(k) K183460 ClariCT.AI", venue: FDA 510(k) Summary, year: 2019, design: "비임상 (팬텀·처리 영상) 성능 시험, 임상 연구 없음", result: "노이즈 저감 동등성 입증", url: "https://www.accessdata.fda.gov/cdrh_docs/pdf18/K183460.pdf"}
-"9007":
+  - title: FDA 510(k) K183460 ClariCT.AI
+    venue: FDA 510(k) Summary
+    year: 2019
+    design: 비임상 (팬텀·처리 영상) 성능 시험, 임상 연구 없음
+    result: 노이즈 저감 동등성 입증
+    url: https://www.accessdata.fda.gov/cdrh_docs/pdf18/K183460.pdf
+'9007':
   studies:
-    - {title: "FDA 510(k) K253775 SwiftMR", venue: FDA 510(k) Summary, year: 2026, design: "후향 임상 영상 성능 시험", result: "데이터셋 90% 이상에서 평균 SNR 40% 이상 향상", url: "https://www.accessdata.fda.gov/cdrh_docs/pdf25/K253775.pdf"}
+  - title: FDA 510(k) K253775 SwiftMR
+    venue: FDA 510(k) Summary
+    year: 2026
+    design: 후향 임상 영상 성능 시험
+    result: 데이터셋 90% 이상에서 평균 SNR 40% 이상 향상
+    url: https://www.accessdata.fda.gov/cdrh_docs/pdf25/K253775.pdf

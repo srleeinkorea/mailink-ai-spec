@@ -165,11 +165,11 @@ def main():
         e = p["evidence"]
         p["product"] = "Lunit INSIGHT CXR"
         e["current_version"] = "CXR3 v3.1.8 · CXR4 v4.0.1 (둘 다 maiLink 배포)"
-        e["version_note"] = "아래 연구는 모두 CXR3 또는 버전 미기재(CXR4 출시 전) 기준. CXR4 전용 독립 검증 논문은 미확인"
+        e["version_note"] = "아래 연구는 CXR3 또는 버전 미기재 기준. 루닛 게시 논문 목록에서 추가한 논문은 초록 미검토 상태이며 설계는 제목 기준 자동 분류. CXR4 전용 독립 검증 논문은 미확인"
         m = e.get("metrics") or {}
         p["variants"] = [
             {"name": "Lunit INSIGHT CXR3", "version": "v3.1.8", "level": e.get("level"),
-             "studies": len(e.get("studies") or []),
+             "studies": sum(1 for x in (e.get("studies") or []) if not x.get("lunit_list")), "studies_extra": sum(1 for x in (e.get("studies") or []) if x.get("lunit_list")),
              "metrics": f"AUROC {m.get('auroc')} · SEN {m.get('sens')} · SPE {m.get('spec')}" if m.get("auroc") else None,
              "basis": m.get("basis"), "findings": "10개 소견 (Clinical Radiology 2022, v3.1.2.0 기준 · 제조사 확인 필요)",
              "note": "공개 임상 근거 대부분이 이 버전(또는 그 이전) 기준"},

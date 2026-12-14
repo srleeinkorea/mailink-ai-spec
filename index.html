@@ -578,7 +578,7 @@ function t0(p){const t=p.technical||{};return[t.input_format,t.output].filter(Bo
 function srcTable(L){return`<div class="tbl"><table><thead><tr><th style="width:110px">구분</th><th>출처</th><th style="width:30%">이 출처에서 가져온 항목</th></tr></thead><tbody>${L.map(x=>`<tr><td><span class="chip">${esc(x.kind)}</span></td><td>${x.url?`<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.label)} ↗</a>`:esc(x.label)}</td><td class="hl">${esc(x.used)}</td></tr>`).join("")}</tbody></table></div>`}
 function varBox(p){const V=p.variants;if(!V)return"";
   return`<div class="vbox"><h3>버전별 구분</h3><div class="vgrid">${V.map(v=>`<div class="vcard"><div class="vt">${esc(v.name)} <span class="vchip">${esc(v.version)}</span></div><dl>
-  <dt>근거 수준</dt><dd>${esc(v.level||NA)}</dd><dt>공개 연구</dt><dd>${v.studies}건</dd>
+  <dt>근거 수준</dt><dd>${esc(v.level||NA)}</dd><dt>공개 연구</dt><dd>${v.studies}건 정리${v.studies_extra?` + 루닛 게시 논문 ${v.studies_extra}건 (버전 미기재)`:""}</dd>
   <dt>대표 지표</dt><dd>${v.metrics?esc(v.metrics):`<span class="dash">${NA}</span>`}${v.basis?`<div class="ius">${esc(v.basis)}</div>`:""}</dd>
   <dt>검출 소견</dt><dd>${esc(v.findings||NA)}</dd></dl><p class="vn">${esc(v.note||"")}</p></div>`).join("")}</div></div>`}
 function verHead(p){const e=p.evidence;if(!e.current_version&&!e.version_note)return"";
@@ -589,7 +589,7 @@ function byVer(S){if(!S.some(s=>s.version))return S.map(study).join("");
   return ord.map(k=>`<h4 class="vg">${esc(k)} <span>${g[k].length}건</span></h4>${g[k].map(study).join("")}`).join("")}
 function study(s){
   const meta=[s.venue,s.year,s.n,s.design].filter(has).map(esc).join(" · ");
-  return`<div class="st"><div class="top"><h3>${s.url?`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)} ↗</a>`:esc(s.title)}</h3>${s.vendor?'<span class="chip vd">제조사 발표</span>':'<span class="chip pr">논문·공식 자료</span>'}</div>
+  return`<div class="st"><div class="top"><h3>${s.url?`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)} ↗</a>`:esc(s.title)}</h3>${s.lunit_list?'<span class="chip" title="제조사(루닛) 홈페이지 논문 목록에서 추가. 초록 미검토">루닛 게시 목록</span>':''}${s.vendor?'<span class="chip vd">제조사 발표</span>':'<span class="chip pr">논문·공식 자료</span>'}</div>
     <div class="chips">${dChip(dtype(s))}${fChip(ftl(s))}${s.version?`<span class="vchip">${esc(s.version_detail||s.version)}</span>`:""}</div>
     ${meta?`<div class="v">${meta}</div>`:""}${has(s.result)?`<div class="r"><b>결과</b> ${esc(s.result)}</div>`:""}</div>`;
 }
