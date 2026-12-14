@@ -456,8 +456,10 @@
      }
     ],
     "metrics": {
-     "other": "ICC 0.982",
-     "basis": "기준 판독 대비, 844명"
+     "type": "reg",
+     "agree": "ICC 0.982",
+     "other": "위험 범주 kappa 0.946 (Frontiers 2022, 913명)",
+     "basis": "기준 판독 대비 844명 (1.5mm)"
     }
    },
    "technical": {
@@ -981,7 +983,7 @@
    "evidence": {
     "papers": 0,
     "hair_url": null,
-    "level": "B",
+    "level": "C",
     "headline": "의료진 민감도 10%p 이상 향상, 3mm 미만 동맥류 +18%p",
     "studies": [
      {
@@ -994,6 +996,7 @@
       "vendor": true
      }
     ],
+    "notes": "근거 수준 C: 공개 자료가 식약처 허가 임상(판독의 민감도 +10%p) 1건뿐이며 동료심사 논문은 미확인",
     "metrics": {
      "other": "민감도 +10%p (AI 보조)",
      "basis": "의료진 판독 비교"
@@ -1229,7 +1232,10 @@
       "url": "https://e-jbm.org/journal/view.php?number=743"
      }
     ],
-    "notes": "같은 회사의 CT 노이즈 저감 제품 ClariCT.AI(FDA K183460)와는 별개 제품."
+    "notes": "같은 회사의 CT 노이즈 저감 제품 ClariCT.AI(FDA K183460)와는 별개 제품.",
+    "metrics": {
+     "type": "reg"
+    }
    },
    "technical": {
     "input_format": "복부·척추 CT (DICOM)",
@@ -1276,7 +1282,8 @@
       "venue": "American Journal of Roentgenology",
       "year": 2017,
       "design": "정확도·효율성 평가",
-      "url": "https://www.healthairegister.com/radiology/products/vuno-boneage",
+      "result": "정확도·판독 효율 평가 (세부 수치 원문 확인 필요)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Computerized+Bone+Age+Estimation+Using+Deep+Learning+Based+Program+Evaluation+of+the+Accuracy+and+Efficiency",
       "version": "개발 초기 버전",
       "version_detail": "2017 출판"
      },
@@ -1285,7 +1292,9 @@
       "venue": "Radiology",
       "year": 2024,
       "design": "상용 AI 비교",
-      "url": "https://www.healthairegister.com/radiology/products/vuno-boneage",
+      "n": "손 X-ray 326명 (네덜란드 7개 병원)",
+      "result": "골연령 AI 2종 RMSE 0.63년·0.57년 vs 판독의 0.68년, 유의차 없음 (제품별 대응은 원문 확인 필요)",
+      "url": "https://doi.org/10.1148/radiol.230981",
       "version": "VUNO Med-BoneAge (버전 미기재)",
       "version_detail": ""
      },
@@ -1294,9 +1303,11 @@
       "venue": "Diagnostic and Interventional Radiology",
       "year": 2024,
       "design": "외부(튀르키예) 비교",
-      "url": "https://www.healthairegister.com/radiology/products/vuno-boneage",
-      "version": "VUNO Med-BoneAge (버전 미기재)",
-      "version_detail": ""
+      "n": "292명 (1~15세)",
+      "result": "수동 GP 판독과 높은 일치. 여아 ICC VUNO 0.990 vs BoneXpert 0.982 (VUNO v1.0.3)",
+      "url": "https://doi.org/10.4274/dir.2024.242790",
+      "version": "VUNO Med-BoneAge v1.0",
+      "version_detail": "v1.0.3"
      },
      {
       "title": "Bone age assessment using VUNO Med-BoneAge v1.1.0 vs radiologists",
@@ -1320,12 +1331,16 @@
       "version_detail": "v1.0.3"
      }
     ],
-    "current_version": "mai:BoneAge (구 VUNO Med-BoneAge)",
-    "version_note": null,
+    "current_version": "mai:BoneAge (구 VUNO Med-BoneAge, 식약처 제허 18-360호를 마이허브가 승계)",
+    "version_note": "아래 연구는 모두 VUNO Med-BoneAge 명칭 시기(v1.0~v1.1) 제품 기준. 마이허브 이관 후 버전에 대한 독립 연구는 아직 없음. CE(MDD IIa)도 VUNO 시기 인증으로, 현재 명의·유효성 확인 필요",
     "metrics": {
-     "other": "MAE 11.5개월 (판독의 13.1개월)",
-     "basis": "서울아산병원 485건, v1.1.0 (2022)",
-     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9226834"
+     "type": "reg",
+     "mae": "11.5개월",
+     "rmse": "0.57~0.63년",
+     "agree": "ICC 0.990",
+     "other": "판독의 MAE 13.1개월 · 판독의 RMSE 0.68년",
+     "basis": "MAE: 서울아산 485건(v1.1.0) · RMSE: Radiology 2024 (2개 AI 중 어느 쪽인지 원문 확인 필요) · ICC: 튀르키예 292명(v1.0.3, 여아)",
+     "url": "https://doi.org/10.1148/radiol.230981"
     }
    },
    "technical": {
@@ -1382,7 +1397,10 @@
       "url": "https://kormedi.com/2904958/",
       "vendor": true
      }
-    ]
+    ],
+    "metrics": {
+     "type": "reg"
+    }
    },
    "technical": {
     "input_format": null,

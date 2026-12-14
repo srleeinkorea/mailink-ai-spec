@@ -7,7 +7,7 @@
 "820": {auroc: 0.976, other: "AUC 좌 0.967 / 우 0.976", basis: "AJNR 2025"}
 "309": {auroc: 0.907, other: "인하대 데이터 AUROC 0.940", basis: "허가 시 검증"}
 "686": {auroc: 0.700, other: "심혈관 사망 HR 8.33", basis: "외부 다기관 검증 (AUROC는 경동맥 죽상경화)"}
-"236": {other: "ICC 0.982", basis: "기준 판독 대비, 844명"}
+"236": {type: reg, agree: "ICC 0.982", other: "위험 범주 kappa 0.946 (Frontiers 2022, 913명)", basis: "기준 판독 대비 844명 (1.5mm)"}
 "456": {auroc: 0.814, sens: 75.8, spec: 72.6, other: "AI 보조 시 판독 정확도 +3.6%p (917례)", basis: "Sci Rep 2026 단독 성능", url: "https://www.nature.com/articles/s41598-026-55530-9"}
 "137": {other: "민감도 +10%p (AI 보조)", basis: "의료진 판독 비교"}
 "941": {other: "PPV 37% (62/167) · 정확도 97% (보도)", basis: "보건소 1,059명 선별 / 정확도는 언론 보도", url: "https://dailymedi.com/news/news_view.php?wr_id=943135"}
@@ -16,6 +16,8 @@
 "293": {auroc: 0.907, sens: 88.1, spec: 77.1, other: "판독의 AUROC 0.766→0.873 (AI 보조)", basis: "FDA K260086 단독 성능, 1,285건 (미국·한국·카자흐스탄)", url: "https://fda.innolitics.com/device/K260086"}
 "256": {auroc: 0.911, sens: 92.3, other: "4-IN-THE-LUNG-RUN: 판독의보다 음성 오분류 적음 · UKLS 민감도 99.8% (제조사 요약)", basis: "HANSE 시험 AI 비교 (최신 독립 연구) / EJC 2024 4-IN-THE-LUNG-RUN", url: "https://www.ejcancer.com/article/S0959-8049(24)01821-5/fulltext"}
 "936": {auroc: 0.988, sens: 95.7, spec: 95.6, basis: "Sci Rep 2023, 아밀로이드 PET 408명 (PMOD 대비 동등)", url: "https://www.nature.com/articles/s41598-023-36986-5"}
-"508": {other: "MAE 11.5개월 (판독의 13.1개월)", basis: "서울아산병원 485건, v1.1.0 (2022)", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC9226834"}
+"508": {type: reg, mae: "11.5개월", rmse: "0.57~0.63년", agree: "ICC 0.990", other: "판독의 MAE 13.1개월 · 판독의 RMSE 0.68년", basis: "MAE: 서울아산 485건(v1.1.0) · RMSE: Radiology 2024 (2개 AI 중 어느 쪽인지 원문 확인 필요) · ICC: 튀르키예 292명(v1.0.3, 여아)", url: "https://doi.org/10.1148/radiol.230981"}
 "653": {other: "심장나이 MAE 5.8년 · +7세 시 사망 HR 1.62, MACE HR 1.92", basis: "Frontiers Cardiovasc Med 2023 (인하대). AUROC는 원문 확인 필요", url: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10133724/"}
 "656": {auroc: 0.765, other: "2023 화순전남대 검진자 외부 검증: 유병 위험 예측에도 유효 · 고위험군 7% 확진(보도)", basis: "Sci Rep 2020 (XGBoost, 발생 예측) + Sci Rep 2023 외부 검증", url: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10480195/"}
+"714": {type: reg}
+"536": {type: reg}

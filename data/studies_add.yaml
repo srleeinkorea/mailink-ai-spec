@@ -53,3 +53,5 @@
   studies:
     - {title: "Prediction of intracranial aneurysm risk using machine learning", venue: Scientific Reports, year: 2020, design: "국가검진 코호트 개발", result: "XGBoost AUROC 0.765", url: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7181629/"}
     - {title: "Validation of prediction algorithm for risk estimation of intracranial aneurysm development using real-world data", venue: Scientific Reports, year: 2023, design: "화순전남대 검진자 외부 검증", result: "발생 위험 모델이 유병 위험 예측에도 유효", url: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10480195/"}
+"137":
+  level: C

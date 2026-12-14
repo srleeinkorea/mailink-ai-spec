@@ -365,7 +365,8 @@ const dChip=d=>d?`<span class="dtc d${DT[d][0]}">${DT[d][1]}</span>`:`<span clas
 const fChip=f=>f?`<span class="ftc" title="Fryback–Thornbury ${f}단계">FT${f} · ${FTL[f]}</span>`:"";
 const M=p=>p.evidence.metrics||{};
 const mx=p=>{const m=M(p),c=(l,v)=>`<div class="${v==null?"na":""}"><small>${l}</small><b>${v==null?"확인 필요":v}</b></div>`;
-  return`<div class="mx">${c("AUROC",m.auroc!=null?m.auroc.toFixed(m.auroc*100%1?3:2):null)}${c("SEN",m.sens!=null?m.sens+"%":null)}${c("SPEC",m.spec!=null?m.spec+"%":null)}</div>`};
+  if(m.type==="reg")return`<div class="mx">${c("MAE",m.mae||null)}${c("RMSE",m.rmse||null)}${c("일치도",m.agree||null)}</div>`;
+  return`<div class="mx">${c("AUROC",m.auroc!=null?m.auroc.toFixed(m.auroc*100%1?3:2):null)}${c("SEN",m.sens!=null?m.sens+"%":null)}${c("SPE",m.spec!=null?m.spec+"%":null)}</div>`};
 let P=[],st={q:"",cat:"",mod:"",lv:"",sort:["lv",1],pick:[]};
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const has=v=>v!==null&&v!==undefined&&v!==""&&!(Array.isArray(v)&&!v.length);
@@ -466,8 +467,8 @@ const pbar=(v,max,lab)=>v==null?`<span class="dash">${NA}</span>`:`<div class="b
 const aucBar=m=>m.auroc==null?`<span class="dash">${NA}</span>`:`<div class="bar a"><i style="width:${Math.max(4,(m.auroc-.5)/.5*100)}%"></i><span>${m.auroc}</span></div>`;
 const nm=p=>`<td class="nm"><input type="checkbox" class="ck" data-pick="${p.id}"${st.pick.includes(p.id)?" checked":""} aria-label="비교 선택"> <a href="#/p/${p.id}">${esc(p.product)}</a><div>${esc(p.vendor)}</div></td>`;
 const cell=v=>has(v)?esc(v):`<span class="dash">${NA}</span>`;
-function clinT(L){return`<div class="tbl"><table><thead><tr><th>제품</th><th>근거</th><th>최고 연구 설계</th><th>최고 효능 단계</th><th>AUROC</th><th>SEN</th><th>SPEC</th><th>기타 지표</th><th style="text-align:right">연구</th><th>대상 인구</th></tr></thead><tbody>${L.map(p=>{const m=M(p),b=best(p);
-  return`<tr>${nm(p)}<td>${lvBadge(lvOf(p))}</td><td>${dChip(b.d)}</td><td>${fChip(b.f)||`<span class="dash">${NA}</span>`}</td><td style="min-width:110px">${aucBar(m)}</td><td style="min-width:90px">${pbar(m.sens,100,m.sens!=null?m.sens+"%":"")}</td><td style="min-width:90px">${pbar(m.spec,100,m.spec!=null?m.spec+"%":"")}</td><td class="hl">${cell(m.other)}</td><td class="num">${nStudies(p)}</td><td class="hl">${cell(p.technical.population)}</td></tr>`}).join("")}</tbody></table></div>`}
+function clinT(L){return`<div class="tbl"><table><thead><tr><th>제품</th><th>근거</th><th>최고 연구 설계</th><th>최고 효능 단계</th><th>AUROC</th><th>SEN</th><th>SPE</th><th>기타 지표</th><th style="text-align:right">연구</th><th>대상 인구</th></tr></thead><tbody>${L.map(p=>{const m=M(p),b=best(p);
+  return`<tr>${nm(p)}<td>${lvBadge(lvOf(p))}</td><td>${dChip(b.d)}</td><td>${fChip(b.f)||`<span class="dash">${NA}</span>`}</td><td style="min-width:110px">${m.type==="reg"?`<span class="dash">해당 없음 (MAE ${esc(m.mae||NA)})</span>`:aucBar(m)}</td><td style="min-width:90px">${pbar(m.sens,100,m.sens!=null?m.sens+"%":"")}</td><td style="min-width:90px">${pbar(m.spec,100,m.spec!=null?m.spec+"%":"")}</td><td class="hl">${cell(m.other)}</td><td class="num">${nStudies(p)}</td><td class="hl">${cell(p.technical.population)}</td></tr>`}).join("")}</tbody></table></div>`}
 function techT(L){return`<div class="tbl"><table><thead><tr><th>제품</th><th>입력 데이터</th><th>입력 형식</th><th>출력</th><th>출력 형식</th><th>처리 시간</th><th>배포</th><th>MFDS</th><th>CE</th><th>FDA</th></tr></thead><tbody>${L.map(p=>{const t=p.technical,r=p.regulatory,R3=regs(p);
   return`<tr>${nm(p)}<td>${tags(p.general.input_data,"in")}</td><td class="hl">${cell(t.input_format)}</td><td class="hl">${cell(t.output)}</td><td class="hl">${cell(t.output_format)}</td><td class="hl" style="white-space:nowrap">${cell(t.processing_time)}</td><td class="hl">${cell(t.deployment)}</td>${["MFDS","CE","FDA"].map(x=>`<td class="hl">${R3.includes(x)?`<span class="ok">✓</span> ${esc((x==="MFDS"?r.mfds||r.kr_status:x==="CE"?r.ce:r.fda)||"")}`:`<span class="dash">—</span>`}</td>`).join("")}</tr>`}).join("")}</tbody></table></div>`}
 /* ---------- detail ---------- */
@@ -580,8 +581,9 @@ function about(){
     ${ds("대표 성능 지표",`<dl class="kv">
       <dt>AUROC</dt><dd>ROC 곡선 아래 면적. 0.5는 무작위, 1.0은 완벽한 판별</dd>
       <dt>SEN (민감도)</dt><dd>실제 질환이 있는 사람 중 AI가 양성으로 맞힌 비율</dd>
-      <dt>SPEC (특이도)</dt><dd>질환이 없는 사람 중 AI가 음성으로 맞힌 비율</dd>
-      <dt>기타 지표</dt><dd>ICC, HR, MAE, PPV, AI 보조 시 판독 정확도 변화 등 제품 특성에 맞는 지표</dd></dl>
+      <dt>SPE (특이도)</dt><dd>질환이 없는 사람 중 AI가 음성으로 맞힌 비율</dd>
+      <dt>MAE · RMSE · 일치도</dt><dd>골연령·골밀도·석회화 점수처럼 수치를 추정하는 제품의 지표. 평균 절대 오차, 제곱근 평균 오차, ICC·kappa 일치도</dd>
+      <dt>기타 지표</dt><dd>HR, PPV, AI 보조 시 판독 정확도 변화 등 제품 특성에 맞는 지표</dd></dl>
       <div class="note">제품마다 연구 대상·기준이 달라 수치를 서로 직접 비교할 수 없습니다. 각 제품 상세 페이지에 지표의 출처 연구를 링크해 두었습니다.</div>`)}
     ${ds("표시 규칙",`<dl class="kv">
       <dt><span class="chip pr">논문·공식 자료</span></dt><dd>동료심사 논문, 규제기관 공개 자료(FDA 510(k) 등)</dd>
