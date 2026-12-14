@@ -15,7 +15,9 @@
     "kr_status": "평가유예 신의료기술 고시 확인",
     "mfds": "3등급 허가 제허 25-184호 (2025-03-25)",
     "ce": "CE MDR Class IIb (AVIEW LCS+)",
-    "fda": "510(k) K201710 (Class II)"
+    "fda": "510(k) K201710 (Class II)",
+    "intended_use": "흉부 CT 영상에서 폐결절의 악성 종양 여부를 표시하여 의사의 진단보조에 사용하는 소프트웨어",
+    "intended_use_src": "식약처 의료기기 대장 (제허25-184호, AVIEW LCS)"
    },
    "evidence": {
     "papers": 2,
@@ -96,7 +98,9 @@
     "kr_status": "혁신의료기술 고시 확인",
     "mfds": "2등급 허가 제허 20-896호 (2020-10-19, Lunit INSIGHT CXR 외 1건) · 제허 20-24호 (2020-01-13, CXR EXT) · 2등급 인증 제인 22-4113호 (2022-02-16, CXR Triage). CXR3·CXR4는 별도 품목으로 대장에 없음 → 기존 허가의 버전 업데이트(변경허가)로 추정, 확인 필요",
     "ce": "CE MDR (CXR4, 2025-05), Class IIa",
-    "fda": "510(k) K211733 (CXR Triage, Class II). CXR4는 FDA 미신청"
+    "fda": "510(k) K211733 (CXR Triage, Class II). CXR4는 FDA 미신청",
+    "intended_use": "흉부 단순촬영 (X-ray) 영상에서 이상부위를 검출하여 판독의의 진단결정을 보조하는데 사용하는 소프트웨어",
+    "intended_use_src": "식약처 의료기기 대장 (제허20-896호, (주)루닛·Lunit INSIGHT CXR 등)"
    },
    "evidence": {
     "papers": 5,
@@ -323,7 +327,9 @@
     "kr_status": "평가유예 신의료기술 고시 확인",
     "mfds": "3등급 허가 제허 19-493호 (2019-07-29)",
     "ce": "CE 인증 (35개국 이상 허가, 제조사)",
-    "fda": "510(k) K211678 (2021)"
+    "fda": "510(k) K211678 (2021)",
+    "intended_use": "유방촬영술 영상(Mammography)에서 유방암 의심 부위를 검출하여 악성 병변으로 의심되는 위치를 표시하고 악성 병변의 존재 가능성을 값으로 나타내어 판독의(Interpreting Physician)의 진단을 보조하는 소프트웨어",
+    "intended_use_src": "식약처 의료기기 대장 (제허19-493호, (주)루닛·Lunit INSIGHT MMG 등)"
    },
    "evidence": {
     "papers": 3,
@@ -419,7 +425,9 @@
     "kr_status": "인허가",
     "mfds": "3등급 허가 제허 21-554호 (2021-07-02)",
     "ce": "CE MDR·UKCA (제조사 연혁)",
-    "fda": "510(k) 획득 (제조사 연혁)"
+    "fda": "510(k) 획득 (제조사 연혁)",
+    "intended_use": "인공지능 기술을 기반으로 CT영상으로부터 관상동맥석회화(calcified coronary lesion)를 동반한 관상동맥죽상경화증(coronary atherosclerosis)의 유무를 검출하여 의료인의 진단결정을 보조하는데 사용하는 소프트웨어",
+    "intended_use_src": "식약처 의료기기 대장 (제허21-554호, AVIEW CAC)"
    },
    "evidence": {
     "papers": 3,
@@ -496,7 +504,9 @@
     "kr_status": "혁신의료기술 고시 확인",
     "mfds": "2등급 허가 제허 24-22호 (2024-01-09), RNN 기반",
     "ce": null,
-    "fda": null
+    "fda": null,
+    "intended_use": "정상동율동을 보이는 12-유도 심전도를 인공지능 알고리즘(RNN)으로 분석하고 발작성 심방세동(Paroxysmal Atrial Fibrillation, PAF)의 잠재 확률을 제시하여 의료인의 진단결정을 보조하는 소프트웨어",
+    "intended_use_src": "식약처 의료기기 대장 (제허24-22호, SmartECG-AFrisk)"
    },
    "evidence": {
     "papers": 1,
@@ -650,7 +660,9 @@
     "kr_status": "평가유예 신의료기술 홈페이지 등재",
     "mfds": "3등급 허가 제허 26-3000호 (2026-03-12), Transformer 기반",
     "ce": null,
-    "fda": null
+    "fda": null,
+    "intended_use": "좌심실 수축기능 저하 심부전이 의심되는 환자의 진단을 보조하기 위해 12유도 심전도 데이터에서 인공지능(Transformer 구조의 딥러닝 모델) 기반으로 좌심실 수축 기능 저하 심부전의 위험도 점수를 표시하여 진단을 보조하는 소프트웨어이다.",
+    "intended_use_src": "식약처 의료기기 대장 (제허26-3000호, SmartECG-EF)"
    },
    "evidence": {
     "papers": 0,
@@ -844,7 +856,9 @@
     "kr_status": "인허가",
     "mfds": "3등급 허가 제허 25-368호 (2025-06-02)",
     "ce": "CE (Veuron-Brain-mN1)",
-    "fda": "510(k) 획득 (Veuron-Brain-mN1)"
+    "fda": "510(k) 획득 (Veuron-Brain-mN1)",
+    "intended_use": "뇌 MR 영상에서 나이그로좀을 자동으로 분석하여 의료인의 신경퇴행성 파킨슨증 진단결정을 보조하는데 사용하고, 뉴로멜라닌 영역에 대한 정량적인 분석 정보를 제공하는 소프트웨어",
+    "intended_use_src": "식약처 의료기기 대장 (제허25-368호, (주)휴런·Heuron PD)"
    },
    "evidence": {
     "papers": 2,
@@ -909,7 +923,9 @@
     "kr_status": "인허가",
     "mfds": "3등급 허가 제허 24-61호 (2024-01-23, Medical Insight+ BI) — 허가 사용목적은 비조영 뇌CT",
     "ce": null,
-    "fda": null
+    "fda": null,
+    "intended_use": "조영제를 사용하지 않은 뇌CT 영상에서 급성 뇌경색으로 의심되는 부위를 검출하여 위치를 표시하고, 해당 부위가 급성 뇌경색으로 판정될 가능성을 확률 값으로 제시하여 의사의 진단 결정을 보조하는 소프트웨어",
+    "intended_use_src": "식약처 의료기기 대장 (제허24-61호, Medical Insight+ BI)"
    },
    "evidence": {
     "papers": 1,
@@ -978,7 +994,9 @@
     "kr_status": "인허가",
     "mfds": "3등급 허가 제허 25-5호 (2025-07-29, Medical Insight+ BA, 뇌CTA)",
     "ce": null,
-    "fda": null
+    "fda": null,
+    "intended_use": "뇌동맥류가 의심되는 환자를 대상으로 뇌CTA 영상을 통해 뇌동맥류의 위치를 표시하고, 해당 부위가 뇌동맥류로 판정될 가능성을 확률 값으로 제시하여 의료인의 뇌동맥류 발생 여부 및 발생위치 진단보조를 위해 사용하는 소프트웨어",
+    "intended_use_src": "식약처 의료기기 대장 (제허25-5호, Medical Insight + BA)"
    },
    "evidence": {
     "papers": 0,
@@ -1036,7 +1054,9 @@
     "kr_status": "혁신의료기술 고시 확인",
     "mfds": "3등급 허가 제허 21-720호 (2021-08-26, Medical Insight+ Brain Hemorrhage)",
     "ce": null,
-    "fda": "510(k) K240353 (2024-07)"
+    "fda": "510(k) K240353 (2024-07)",
+    "intended_use": "조영제를 사용하지 않은 뇌 CT 영상에서 뇌출혈로 의심되는 부위를 검출하여 위치를 표시하고, 해당 부위가 뇌출혈로 판정될 가능성을 확률 값으로 제시하여 의료진의 뇌출혈 발생 여부 및 발생위치 진단을 보조하는 소프트웨어",
+    "intended_use_src": "식약처 의료기기 대장 (제허21-720호, Medical Insight+ Brain Hemorrhage)"
    },
    "evidence": {
     "papers": 3,
@@ -1110,7 +1130,9 @@
     "kr_status": "혁신의료기술 고시 확인",
     "mfds": "3등급 허가 제허 21-974호 (2021-12-02)",
     "ce": "CE 인증",
-    "fda": null
+    "fda": null,
+    "intended_use": "안저 카메라로 촬영한 환자의 안저영상을 바탕으로 병증(녹내장, 나이 관련 황반변성, 당뇨병성 망막병증) 유무를 분석하여 의료인의 진단 결정을 보조하는데 사용하는 소프트웨어",
+    "intended_use_src": "식약처 의료기기 대장 (제허21-974호, (주)아크·Wisky)"
    },
    "evidence": {
     "papers": 0,
@@ -1171,7 +1193,9 @@
     "kr_status": "인허가",
     "mfds": "3등급 허가 제허 26-1호 (2026-01-13), 당뇨망막병증·황반변성·녹내장·망막앞막",
     "ce": null,
-    "fda": null
+    "fda": null,
+    "intended_use": "안저카메라 영상을 분석하여 안과 질환(당뇨망막병증, 황반변성, 녹내장, 망막앞막)의 유무를 표시하여 의료인의 진단보조를 위해 사용하는 소프트웨어",
+    "intended_use_src": "식약처 의료기기 대장 (제허26-1호, 닥터아이 X-EYE)"
    },
    "evidence": {
     "papers": null,
@@ -1214,7 +1238,9 @@
     "mfds": "2등급 인증 제인 22-4785호 (2022-10-14)",
     "ce": null,
     "fda": null,
-    "other": "ClariQCT 자체 FDA 기록 없음 (같은 회사 ClariCT.AI·ClariPulmo는 FDA 510(k))"
+    "other": "ClariQCT 자체 FDA 기록 없음 (같은 회사 ClariCT.AI·ClariPulmo는 FDA 510(k))",
+    "intended_use": "팬텀과 분석 프로그램을 이용하여 CT 영상데이터에서 정량분석법에 따라 척추 소주골의 골밀도를 분석하는 소프트웨어",
+    "intended_use_src": "식약처 의료기기 대장 (제인22-4785호, ClariQCT)"
    },
    "evidence": {
     "papers": 1,
@@ -1269,7 +1295,9 @@
     "kr_status": "인허가",
     "mfds": "2등급 허가 제허 18-360호 (2018-05-16), GP 방식",
     "ce": "CE (MDD, Class IIa)",
-    "fda": null
+    "fda": null,
+    "intended_use": "Greulich-Pyle (GP) 방식의 골연령 모델을 기반으로 환자의 수골 X-ray 영상에 대한 골연령을 분석하여 의료인이 환자의 골연령을 판단하는 것을 지원하기 위한 목적의 소프트웨어",
+    "intended_use_src": "식약처 의료기기 대장 (제허18-360호, 주식회사 마이허브(maihub Corp.)·mai:BoneAge)"
    },
    "evidence": {
     "papers": 5,
@@ -1380,7 +1408,9 @@
     "kr_status": "인허가",
     "mfds": "2등급 인증 제인 24-1177호 (2024-12-24), 기립 척추 X-ray Cobb각 분석",
     "ce": null,
-    "fda": null
+    "fda": null,
+    "intended_use": "정형외과영상분석 소프트웨어로 기립 척추 전후방 X-ray 이미지 내 Cobb’s angle을 분석하는 소프트웨어",
+    "intended_use_src": "식약처 의료기기 대장 (제인24-1177호, Pine-DXC)"
    },
    "evidence": {
     "papers": 0,
