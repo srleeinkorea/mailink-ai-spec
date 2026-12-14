@@ -132,6 +132,18 @@ def main():
             ev_["level"] = add["level"]
         if add.get("studies"):
             ev_["papers"] = sum(1 for s in ev_["studies"] if not s.get("vendor"))
+    vs = yaml.safe_load((ROOT / "data" / "versions.yaml").read_text(encoding="utf-8")) or {}
+    for p in products:
+        v = vs.get(p["id"])
+        if not v:
+            continue
+        p["evidence"]["current_version"] = v.get("current")
+        p["evidence"]["version_note"] = v.get("note")
+        for st in p["evidence"].get("studies") or []:
+            for sub, grp, det in v.get("map") or []:
+                if sub.lower() in (st.get("title") or "").lower():
+                    st["version"], st["version_detail"] = grp, det
+                    break
     mt = yaml.safe_load((ROOT / "data" / "metrics.yaml").read_text(encoding="utf-8")) or {}
     for p in products:
         if p["id"] in mt:

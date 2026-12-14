@@ -1,0 +1,24 @@
+# 연구별 제품 버전. 키: 제품 id → [논문 제목 일부, 버전 그룹, 세부 버전]
+# 연동 버전: maiLink에 연동된 현재 버전
+"768":
+  current: "Lunit INSIGHT CXR4 (v4)"
+  note: "CXR4 전용 독립 검증 논문은 아직 확인되지 않음. 아래 연구는 모두 이전 버전(CXR3 이하) 기준"
+  map:
+    - ["건강검진 코호트", "버전 미기재 (CXR4 이전)", "2021 출판"]
+    - ["1차 판독 전향 검증", "CXR3 (v3.x)", "v3.1"]
+    - ["폐결절 검출 AI 제품 비교", "버전 미기재 (CXR4 이전)", "2024 출판, 데이터는 CXR4 출시 전"]
+    - ["primary and emergency medicine", "CXR3 (v3.x)", "v3.1.2.0"]
+    - ["incidental lung nodules", "버전 미기재 (CXR4 이전)", "2024 출판"]
+    - ["software versions", "CXR3 (v3.x)", "v3.9.0.1 vs 이전 v3 비교"]
+"508":
+  current: "mai:BoneAge (구 VUNO Med-BoneAge)"
+  map:
+    - ["VUNO Med-BoneAge v1.1.0", "VUNO Med-BoneAge v1.1", "v1.1.0"]
+    - ["BoneAge v1.0.3", "VUNO Med-BoneAge v1.0", "v1.0.3"]
+    - ["Computerized Bone Age", "개발 초기 버전", "2017 출판"]
+    - ["Comparison of Commercial AI", "VUNO Med-BoneAge (버전 미기재)", ""]
+    - ["Turkish children", "VUNO Med-BoneAge (버전 미기재)", ""]
+"256":
+  current: "AVIEW LCS"
+  map:
+    - ["Lung Cancer", "버전 미기재", ""]

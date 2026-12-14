@@ -209,6 +209,10 @@ details.fg[open] summary{border-color:var(--pri)}
 .gi{display:grid;grid-template-columns:max-content 1fr;gap:2px 10px;margin:6px 0 0;font-size:13px}
 .gi dt{color:var(--fg3);font-weight:600}
 .gi dd{margin:0;color:var(--fg2)}
+.vg{margin:22px 0 4px;font-size:14px;color:var(--pri);border-bottom:1px solid var(--line);padding-bottom:6px}
+:root[data-theme="dark"] .vg{color:var(--fg)}
+.vg span{font-weight:500;color:var(--fg3);font-size:12px}
+.vchip{font-size:11px;font-weight:700;padding:2px 7px;border-radius:3px;background:var(--sec);color:var(--fg2);border:1px dashed var(--line2)}
 /* ===== 의료 리포트형 테마 ===== */
 :root:not([data-theme="dark"]){
   --bg:#ffffff;--card:#ffffff;--sec:#f5f7fa;--line:#e5e9ef;--line2:#d3d9e2;
@@ -435,10 +439,16 @@ function techT(L){return`<div class="tbl"><table><thead><tr><th>제품</th><th>�
 /* ---------- detail ---------- */
 const OPT=new Set(["출력 형식","분석 트리거","배포 방식","기타 해외 허가","출시 시기","입력 형식","대상 인구"]);
 function kv(rows){rows=rows.filter(([l,v])=>!(OPT.has(l)&&!has(v)));return`<dl class="kv">${rows.map(([l,v,raw])=>`<dt>${l}</dt><dd>${raw?v:val(v)}</dd>`).join("")}</dl>`}
+function verHead(p){const e=p.evidence;if(!e.current_version&&!e.version_note)return"";
+  return`<div class="note" style="margin-top:12px"><b>연동 버전:</b> ${esc(e.current_version||NA)}${e.version_note?`<br>${esc(e.version_note)}`:""}</div>`}
+function byVer(S){if(!S.some(s=>s.version))return S.map(study).join("");
+  const g={};S.forEach(s=>{const k=s.version||"버전 정보 없음";(g[k]=g[k]||[]).push(s)});
+  const ord=Object.keys(g).sort((a,b)=>(/미기재|없음/.test(a)-/미기재|없음/.test(b))||b.localeCompare(a));
+  return ord.map(k=>`<h4 class="vg">${esc(k)} <span>${g[k].length}건</span></h4>${g[k].map(study).join("")}`).join("")}
 function study(s){
   const meta=[s.venue,s.year,s.n,s.design].filter(has).map(esc).join(" · ");
   return`<div class="st"><div class="top"><h3>${s.url?`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)} ↗</a>`:esc(s.title)}</h3>${s.vendor?'<span class="chip vd">제조사 발표</span>':'<span class="chip pr">논문·공식 자료</span>'}</div>
-    <div class="chips">${dChip(dtype(s))}${fChip(ftl(s))}</div>
+    <div class="chips">${dChip(dtype(s))}${fChip(ftl(s))}${s.version?`<span class="vchip">${esc(s.version_detail||s.version)}</span>`:""}</div>
     ${meta?`<div class="v">${meta}</div>`:""}${has(s.result)?`<div class="r"><b>결과</b> ${esc(s.result)}</div>`:""}</div>`;
 }
 function detail(p){
@@ -451,7 +461,7 @@ function detail(p){
       ["처리 시간",t.processing_time],["대상 인구",t.population],["분석 트리거",t.trigger],["배포 방식",t.deployment],["연동 방식",t.integration],
       ["주요 기능",feats.length?`<ul>${feats.map(f=>`<li>${esc(f)}</li>`).join("")}</ul>`:null,feats.length>0],
     ])],
-    ["ev","임상 근거",S.length||null,`<div class="studies">${S.length?S.map(study).join(""):'<div class="empty" style="padding:8px 0">공개된 연구를 찾지 못했습니다.</div>'}</div>
+    ["ev","임상 근거",S.length||null,`${verHead(p)}<div class="studies">${S.length?byVer(S):'<div class="empty" style="padding:8px 0">공개된 연구를 찾지 못했습니다.</div>'}</div>
       ${T.length?`<h2 style="border-top:1px solid var(--line)">진행 · 등록 임상시험</h2><div class="studies">${T.map(x=>`<div class="st"><div class="top"><h3><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.title)} ↗</a></h3><span class="chip vd" style="background:var(--sec);color:var(--fg2)">${esc(x.status||"")}</span></div></div>`).join("")}</div>`:""}
       ${has(e.notes)?`<div class="note">${esc(e.notes)}</div>`:""}`],
     ["gen","일반 정보",null,kv([["Product name",p.product],["Company",p.vendor],["Modality",modality(p)],["Main task",g.task],["Subspeciality",p.category],["Disease targeted",g.disease],["Key features",feats.length?`<ul>${feats.map(f=>`<li>${esc(f)}</li>`).join("")}</ul>`:null,feats.length>0]])],
