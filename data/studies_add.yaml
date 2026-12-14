@@ -50,10 +50,12 @@
   - title: A systematic review and meta-analysis of artificial intelligence software for tuberculosis diagnosis using chest X-ray imaging
     venue: Journal of Thoracic Disease
     year: 2025
-    design: 체계적 문헌고찰·메타분석 (제목 기준 자동 분류)
-    result: 루닛 게시 논문 목록에서 추가 — 초록 미검토, 제품 버전 미기재
-    url: https://www.lunit.io/ko/publication/a-systematic-review-and-meta-analysis-of-artificial-intelligence-software-for-tuberculosis-diagnosis-using-chest-x-ray-imaging/
-    lunit_list: true
+    design: 체계적 문헌고찰·메타분석 (PRISMA-DTA, 21편, 5개 제품 비교) · 독립 연구
+    result: '결핵: Lunit INSIGHT CXR 민감도 90.0% · 특이도 63.0% (qXR 90/64, CAD4TB 91/60). 포함 연구의 Lunit 버전 v3.1.0, v4.9.0'
+    url: https://doi.org/10.21037/jtd-2025-604
+    lunit_list: 초록 확인
+    n: 연구 21편
+    version: CXR3·CXR4 혼재
   - title: The use of artificial intelligence to aid the diagnosis of lung cancer - A retrospective-cohort study
     venue: Radiography
     year: 2025
@@ -85,10 +87,10 @@
   - title: 'Real-World evaluation of an AI triaging system for chest X-rays: A prospective clinical study'
     venue: European Journal of Radiology
     year: 2024
-    design: 전향 연구 (제목 기준 자동 분류)
-    result: 루닛 게시 논문 목록에서 추가 — 초록 미검토, 제품 버전 미기재
+    design: 전향 임상 연구 (판독의 43명)
+    result: ⚠ 제품은 Lunit INSIGHT CXR Triage (연동 CXR과 다른 품목). 정상 분류 민감도 89% · 특이도 93% · AUC 0.91
     url: https://www.lunit.io/ko/publication/real-world-evaluation-of-an-ai-triaging-system-for-chest-x-rays-a-prospective-clinical-study/
-    lunit_list: true
+    lunit_list: 초록 확인
   - title: Detection of other pathologies when utilising computer-assisted digital solutions for TB screening
     venue: International Journal of Tuberculosis and Lung Disease (Open)
     year: 2024
@@ -204,10 +206,11 @@
   - title: 'Conventional Versus Artificial Intelligence-Assisted Interpretation of Chest Radiographs in Patients With Acute Respiratory Symptoms in Emergency Department: A Pragmatic Randomized Clinical Trial'
     venue: Korean Journal of Radiology
     year: 2023
-    design: 무작위 대조시험 (제목 기준 자동 분류)
-    result: 루닛 게시 논문 목록에서 추가 — 초록 미검토, 제품 버전 미기재
-    url: https://www.lunit.io/ko/publication/conventional-versus-artificial-intelligence-assisted-interpretation-of-chest-radiographs-in-patients-with-acute-respiratory-symptoms-in-emergency-department-a-pragmatic-randomized-clinical-trial/
-    lunit_list: true
+    design: 무작위 대조시험 (실용적·공개표지, 단일기관, 서울대병원 응급실)
+    result: 'Lunit INSIGHT CXR v2.0.2.0. 응급의 판독 민감도 67.2% vs 66.0% (P=0.917), 위양성률 19.3% vs 18.5% → AI 보조로 개선 없음. 저자 이해상충: 루닛 연구비·주식옵션'
+    url: https://doi.org/10.3348/kjr.2022.0651
+    lunit_list: 초록 확인
+    n: 3,576명 (AI군 1,761 · 대조군 1,815)
   - title: 'Methods of Visualizing the Results of an Artificial-Intelligence- Based Computer-Aided Detection System for Chest Radiographs: Effect on the Diagnostic Performance of Radiologists'
     venue: Diagnostics
     year: 2023
@@ -232,10 +235,11 @@
   - title: 'AI Improves Nodule Detection on Chest Radiographs in a Health Screening Population: A Randomized Controlled Trial'
     venue: Radiology
     year: 2023
-    design: 무작위 대조시험 (제목 기준 자동 분류)
-    result: 루닛 게시 논문 목록에서 추가 — 초록 미검토, 제품 버전 미기재
-    url: https://www.lunit.io/ko/publication/ai-improves-nodule-detection-on-chest-radiographs-in-a-health-screening-population-a-randomized-controlled-trial/
-    lunit_list: true
+    design: 무작위 대조시험 (실용적·공개표지, 단일기관)
+    result: 조치 필요 결절 검출률 0.59% vs 0.25% (OR 2.4, P=0.008), 악성 결절 8명 vs 0명, 위양성 의뢰율 차이 없음. 초록에 제품명 없음 (상용 AI-CAD)
+    url: https://doi.org/10.1148/radiol.221894
+    lunit_list: 초록 확인
+    n: 건강검진 10,476명 (각 군 5,238)
   - title: 'Evaluation of chest X-ray with automated interpretation algorithms for mass tuberculosis screening in prisons: A cross-sectional study'
     venue: The Lancet Regional Health - Americas
     year: 2023
@@ -309,24 +313,28 @@
   - title: 'Effect of deep learning-based assistive technology use on chest radiograph interpretation by emergency department physicians: a prospective interventional simulation-based study'
     venue: BMC Medical Informatics and Decision Making
     year: 2022
-    design: 전향 연구 (제목 기준 자동 분류)
-    result: 루닛 게시 논문 목록에서 추가 — 초록 미검토, 제품 버전 미기재
-    url: https://www.lunit.io/ko/publication/effect-of-deep-learning-based-assistive-technology-use-on-chest-radiograph-interpretation-by-emergency-department-physicians-a-prospective-interventional-simulation-based-study/
-    lunit_list: true
+    design: 전향 중재 시뮬레이션 연구 (응급의 7명)
+    result: AI 사용 시 판독 성능 AUROC 0.801 차이 보고(P<0.001), 판독자 일치도 κ 0.902. 초록에 제품명 없음
+    url: https://doi.org/10.1186/s12911-021-01679-4
+    lunit_list: 초록 확인
+    n: 388건 (이상 259건)
   - title: 'Chest X-ray Analysis With Deep Learning-Based Software as a Triage Test for Pulmonary Tuberculosis: An Individual Patient Data Meta-Analysis of Diagnostic Accuracy'
     venue: Clinical Infectious Diseases
     year: 2022
-    design: 체계적 문헌고찰·메타분석 (제목 기준 자동 분류)
-    result: 루닛 게시 논문 목록에서 추가 — 초록 미검토, 제품 버전 미기재
-    url: https://www.lunit.io/ko/publication/chest-x-ray-analysis-with-deep-learning-based-software-as-a-triage-test-for-pulmonary-tuberculosis-an-individual-patient-data-meta-analysis-of-diagnostic-accuracy/
-    lunit_list: true
+    design: 개별 환자 자료(IPD) 메타분석 · 독립 연구 (4개 연구, WHO 등)
+    result: 'Lunit INSIGHT v3.1.0.0: 민감도 90% 고정 시 특이도 54.1% (CAD4TB 56.9%, qXR 60.5%). 도말 음성 결핵에서 민감도 −17.2%p'
+    url: https://doi.org/10.1093/cid/ciab639
+    lunit_list: 초록 확인
+    n: 3,727명 (결핵 645명)
+    version: CXR3 (v3.1.0.0)
   - title: 'Value of a deep learning-based algorithm for detecting Lung-RADS category 4 nodules on chest radiographs in a health checkup population: estimation of the sample size for a randomized controlled tria'
     venue: European Radiology
     year: 2022
-    design: 무작위 대조시험 (제목 기준 자동 분류)
-    result: 루닛 게시 논문 목록에서 추가 — 초록 미검토, 제품 버전 미기재
-    url: https://www.lunit.io/ko/publication/value-of-a-deep-learning-based-algorithm-for-detecting-lung-rads-category-4-nodules-on-chest-radiographs-in-a-health-checkup-population-estimation-of-the-sample-size-for-a-randomized-controlled-tria/
-    lunit_list: true
+    design: 후향 판독자 연구 + RCT 표본수 산출 (판독의 4명)
+    result: 판독의 민감도 38.8% → 45.1% (P<0.001), 특이도 94.1% → 92.2% (P=0.22). 초록에 제품명 없음
+    url: https://doi.org/10.1007/s00330-021-08162-8
+    lunit_list: 초록 확인
+    n: 흉부 X-ray 169장 (Lung-RADS 4 결절 118명)
   - title: Independent evaluation of 12 artifcial intelligence solutions for the detection of tuberculosis
     venue: Scientific Reports
     year: 2021
