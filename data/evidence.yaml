@@ -157,9 +157,9 @@
 
 "508":
   technical:
-    trigger: 영상 촬영 직후 자동 분석
+    trigger: Automatically, Right after the image acquisition
     deployment: "클라우드, 하이브리드, 로컬 서버, 가상화(VM·Docker)"
-    integration: "PACS 판독 환경, AI 마켓플레이스, 독립 실행·웹"
+    integration: "Integration in standard reading environment (PACS), Integration via AI marketplace or distribution platform, Stand-alone third party application, Stand-alone webbased"
     key_features: ["골연령 자동 판독", "자동 리포트 생성", "최종 예측 키"]
   evidence:
     level: B

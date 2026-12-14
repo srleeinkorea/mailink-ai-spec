@@ -187,7 +187,8 @@
      "부피 측정 및 추적 비교",
      "Lung-RADS 자동 분류"
     ],
-    "integration": "maiLink 연동"
+    "integration": null,
+    "mailink_status": "연동 완료"
    },
    "market": {
     "on_market_since": null
@@ -1157,7 +1158,8 @@
      "정상 판별(normal flagging) 엔진"
     ],
     "deployment": "Cloud-based, Locally on dedicated hardware",
-    "integration": "maiLink 연동 완료 (CXR3 v3.1.8 · CXR4 v4.0.1)"
+    "integration": null,
+    "mailink_status": "연동 완료 (CXR3 v3.1.8 · CXR4 v4.0.1)"
    },
    "market": {
     "on_market_since": null
@@ -1514,7 +1516,8 @@
     "output_format": null,
     "processing_time": null,
     "population": null,
-    "integration": "maiLink 연동 완료"
+    "integration": null,
+    "mailink_status": "연동 완료"
    },
    "market": {
     "on_market_since": null
@@ -1726,7 +1729,8 @@
      "BI-RADS 제시"
     ],
     "deployment": "Locally on dedicated hardware (on-device)",
-    "integration": "maiLink 연동"
+    "integration": null,
+    "mailink_status": "연동 완료"
    },
    "market": {
     "on_market_since": null
@@ -1934,7 +1938,8 @@
     "output_format": null,
     "processing_time": null,
     "population": "Women (screening)",
-    "integration": "연동 개발 중 · 2026년 5월 예정"
+    "integration": null,
+    "mailink_status": "연동 개발 중 · 2026년 5월 예정"
    },
    "market": {
     "on_market_since": null
@@ -2663,7 +2668,8 @@
      "유방 밀도 평가",
      "판독 우선순위(트리아지) 활용"
     ],
-    "integration": "maiLink 연동"
+    "integration": null,
+    "mailink_status": "연동 완료"
    },
    "market": {
     "on_market_since": null
@@ -2798,7 +2804,8 @@
      "비조영 CT 관상동맥 석회 자동 분할",
      "칼슘 점수·위험 범주 산출"
     ],
-    "integration": "maiLink 연동"
+    "integration": null,
+    "mailink_status": "연동 완료"
    },
    "market": {
     "on_market_since": null
@@ -2966,7 +2973,8 @@
      "정상 동율동 심전도로 발작성 심방세동 위험 예측",
      "기존 검사 흐름 변경 없이 사용"
     ],
-    "integration": "maiLink 연동"
+    "integration": null,
+    "mailink_status": "연동 완료"
    },
    "market": {
     "on_market_since": null
@@ -3037,7 +3045,8 @@
      "심전도 AI 심장 나이 산출",
      "심방세동·심부전·심근경색 위험 예측"
     ],
-    "integration": "maiLink 연동"
+    "integration": null,
+    "mailink_status": "연동 완료"
    },
    "market": {
     "on_market_since": null
@@ -3135,7 +3144,8 @@
      "심전도로 HFrEF 위험 선별",
      "위험 점수 0~100"
     ],
-    "integration": "maiLink 연동"
+    "integration": null,
+    "mailink_status": "연동 완료"
    },
    "market": {
     "on_market_since": null
@@ -3207,7 +3217,8 @@
      "안저 사진으로 경동맥 죽상경화 예측",
      "심혈관 사망 위험 층화"
     ],
-    "integration": "maiLink 연동"
+    "integration": null,
+    "mailink_status": "연동 완료"
    },
    "market": {
     "on_market_since": null
@@ -3283,7 +3294,8 @@
      "뇌 98개 영역 자동 분할",
      "영역별 위축도 정량 분석"
     ],
-    "integration": "연동 개발 전 (유통계약 체결)"
+    "integration": null,
+    "mailink_status": "연동 개발 전"
    },
    "market": {
     "on_market_since": null
@@ -3460,8 +3472,9 @@
      "SWI 나이그로좀-1 자동 분석",
      "신경멜라닌 MRI 정량"
     ],
-    "integration": "연동 개발 전 (유통계약 체결)",
-    "deployment": "Locally on dedicated hardware (server PC with GPU)"
+    "integration": null,
+    "deployment": "Locally on dedicated hardware (server PC with GPU)",
+    "mailink_status": "연동 개발 전"
    },
    "market": {
     "on_market_since": null
@@ -3528,7 +3541,8 @@
      "CTA 뇌동맥류 자동 검출",
      "3mm 미만 소형 동맥류 검출"
     ],
-    "integration": "연동 완료 · 통합 리포트 개발 중 (제조사)"
+    "integration": null,
+    "mailink_status": "연동 완료 · 통합 리포트 개발 중 (제조사)"
    },
    "market": {
     "on_market_since": null
@@ -3615,7 +3629,8 @@
      "응급 판독 우선순위 알림"
     ],
     "deployment": "Cloud-based",
-    "integration": "maiLink 연동"
+    "integration": null,
+    "mailink_status": "연동 완료"
    },
    "market": {
     "on_market_since": null
@@ -3695,7 +3710,8 @@
      "5mL 이하 소형 급성 뇌경색 검출",
      "비조영 CT만으로 분석"
     ],
-    "integration": "maiLink 연동"
+    "integration": null,
+    "mailink_status": "연동 완료"
    },
    "market": {
     "on_market_since": null
@@ -3737,7 +3753,8 @@
     "output_format": null,
     "processing_time": null,
     "population": null,
-    "integration": "maiLink 연동 완료 (미인증 제품)"
+    "integration": null,
+    "mailink_status": "연동 완료 (미인증 제품)"
    },
    "market": {
     "on_market_since": null
@@ -4027,7 +4044,8 @@
     "output_format": null,
     "processing_time": null,
     "population": null,
-    "integration": "maiLink 연동 완료"
+    "integration": null,
+    "mailink_status": "연동 완료"
    },
    "market": {
     "on_market_since": null
@@ -4096,7 +4114,8 @@
      "병변 히트맵 시각화",
      "자체 안저카메라 연동"
     ],
-    "integration": "maiLink 연동"
+    "integration": null,
+    "mailink_status": "연동 완료"
    },
    "market": {
     "on_market_since": null
@@ -4150,7 +4169,8 @@
      "당뇨망막병증·황반변성·녹내장·망막앞막 4개 질환 유무 표시",
      "의료인 진단 보조 (식약처 3등급)"
     ],
-    "integration": "maiLink 연동"
+    "integration": null,
+    "mailink_status": "연동 완료"
    },
    "market": {
     "on_market_since": null
@@ -4218,7 +4238,8 @@
      "일반 CT로 QCT 수준 골밀도 산출",
      "L1/L2 자동 인식·관심영역 설정"
     ],
-    "integration": "maiLink 연동"
+    "integration": null,
+    "mailink_status": "연동 완료"
    },
    "market": {
     "on_market_since": null
@@ -4395,14 +4416,15 @@
     "output_format": "DICOM, PDF",
     "processing_time": "< 3 sec",
     "population": "Patients under 19 years old",
-    "trigger": "영상 촬영 직후 자동 분석",
+    "trigger": "Automatically, Right after the image acquisition",
     "deployment": "Cloud-based, Hybrid solution, Locally on dedicated hardware, Locally virtualized (virtual machine, docker)",
-    "integration": "PACS 판독 환경, AI 마켓플레이스, 독립 실행·웹",
+    "integration": "Integration in standard reading environment (PACS), Integration via AI marketplace or distribution platform, Stand-alone third party application, Stand-alone webbased",
     "key_features": [
      "골연령 자동 판독",
      "자동 리포트 생성",
      "최종 예측 키"
-    ]
+    ],
+    "mailink_status": "연동 완료"
    },
    "market": {
     "on_market_since": "2018-05 (VUNO Med-BoneAge 기준)"
@@ -4446,7 +4468,8 @@
     "output_format": null,
     "processing_time": null,
     "population": null,
-    "integration": "maiLink 연동 완료"
+    "integration": null,
+    "mailink_status": "연동 완료"
    },
    "market": {
     "on_market_since": null
@@ -4511,7 +4534,8 @@
      "Cobb angle 자동 측정",
      "Risser grade 자동 판정"
     ],
-    "integration": "maiLink 연동"
+    "integration": null,
+    "mailink_status": "연동 완료"
    },
    "market": {
     "on_market_since": null
@@ -4562,7 +4586,8 @@
      "영아 고관절 초음파 자동 분석",
      "DDH 선별"
     ],
-    "integration": "maiLink 연동"
+    "integration": null,
+    "mailink_status": "연동 완료"
    },
    "market": {
     "on_market_since": null
@@ -4606,7 +4631,8 @@
     "output_format": null,
     "processing_time": null,
     "population": null,
-    "integration": "maiLink 연동 완료"
+    "integration": null,
+    "mailink_status": "연동 완료"
    },
    "market": {
     "on_market_since": null
@@ -4650,7 +4676,8 @@
     "output_format": null,
     "processing_time": null,
     "population": null,
-    "integration": "maiLink 연동 완료"
+    "integration": null,
+    "mailink_status": "연동 완료"
    },
    "market": {
     "on_market_since": null
@@ -4708,7 +4735,8 @@
     "output_format": "DICOM",
     "processing_time": null,
     "population": null,
-    "integration": "maiLink 연동 완료"
+    "integration": null,
+    "mailink_status": "연동 완료"
    },
    "market": {
     "on_market_since": null
@@ -4769,7 +4797,8 @@
     "output_format": "DICOM",
     "processing_time": null,
     "population": null,
-    "integration": "maiLink 연동 완료"
+    "integration": null,
+    "mailink_status": "연동 완료"
    },
    "market": {
     "on_market_since": null
@@ -4851,7 +4880,8 @@
      "영상검사 전 고위험군 선별",
      "검진 데이터만으로 추정"
     ],
-    "integration": "maiLink 연동"
+    "integration": null,
+    "mailink_status": "연동 완료"
    },
    "market": {
     "on_market_since": null
@@ -4927,7 +4957,8 @@
      "검진 데이터 기반 발병 위험 예측",
      "6대 암 포함 10개 질환"
     ],
-    "integration": "maiLink 연동"
+    "integration": null,
+    "mailink_status": "연동 완료"
    },
    "market": {
     "on_market_since": null

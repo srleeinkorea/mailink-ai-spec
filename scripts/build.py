@@ -214,6 +214,14 @@ def main():
     _, post = rest.split(END, 1)
     README.write_text(f"{pre}{START}\n{summary_table(products)}{END}{post}", encoding="utf-8")
 
+    import re as _re
+    for p in products:
+        t = p.setdefault("technical", {})
+        v = t.get("integration") or ""
+        if "연동" in v:
+            t["mailink_status"] = _re.sub(r"\s*\(유통계약 체결\)", "", v).replace("maiLink 연동", "연동 완료").replace("연동 완료 완료", "연동 완료").strip()
+            t["integration"] = None
+        t.setdefault("mailink_status", "연동 완료")
     (ROOT / "products.json").write_text(
         json.dumps({"products": products}, ensure_ascii=False, indent=1), encoding="utf-8")
 

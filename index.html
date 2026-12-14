@@ -280,7 +280,7 @@ small.en{display:block;font-size:10.5px;color:var(--fg3);font-weight:400;line-he
 @media (max-width:700px){body{overflow-x:hidden}main,.wrap{overflow-wrap:anywhere}.tabs{overflow-x:auto;white-space:nowrap;scrollbar-width:none}.tabs::-webkit-scrollbar{display:none}
 .vgrid{grid-template-columns:1fr}.tbl{overflow-x:auto;-webkit-overflow-scrolling:touch}.shot{aspect-ratio:4/3}.vcard dl{grid-template-columns:64px 1fr}.ctd{grid-template-columns:80px 1fr}
 header.top .logo small{display:none}}
-.rest{overflow-x:auto;max-height:78vh;overflow-y:auto}.rest table{min-width:3100px}
+.rest{overflow-x:auto;max-height:78vh;overflow-y:auto}.rest table{min-width:2600px}
 .rest thead th{position:sticky;top:0;z-index:2;background:var(--card)}.rest thead tr.grp th{top:0;font-size:12px;letter-spacing:.04em}.rest thead tr:nth-child(2) th{top:30px}
 .rest thead tr.grp th.g1{background:#e8f4f2;color:#0f6b63;border-bottom:2px solid var(--acc)}.rest thead tr.grp th.g2{background:#e9eef7;color:var(--pri);border-bottom:2px solid var(--pri)}
 .rest th:first-child,.rest td:first-child{position:sticky;left:0;z-index:1;background:var(--card);min-width:200px;box-shadow:1px 0 0 var(--line)}.rest thead th:first-child{z-index:3}
@@ -491,7 +491,7 @@ function rows(){
       <div class="pc-main${p.image?.file?'':' no-shot'}">
         ${p.image?.file?`<a class="pc-shot" href="#/p/${p.id}" aria-label="${esc(p.product)} 제품 이미지와 상세 보기"><img src="img/${esc(p.image.file)}" alt="${esc(p.product)} 제품 이미지" loading="lazy" decoding="async"></a>`:''}
         <div>
-        <h3><a href="#/p/${p.id}">${esc(p.product)}</a>${/진행|미인증|예정/.test(p.technical.integration||"")?`<span class="ist">${esc((p.technical.integration.match(/연동 진행 중|미인증|배포 예정/)||[""])[0])}</span>`:""}</h3>
+        <h3><a href="#/p/${p.id}">${esc(p.product)}</a>${/개발|미인증|예정/.test(p.technical.mailink_status||"")?`<span class="ist">${esc((p.technical.mailink_status.match(/연동 개발 전|연동 개발 중|미인증|예정/)||[""])[0])}</span>`:""}</h3>
         <div class="vn">${esc(p.vendor)}</div>
         <dl class="gi">${gi(p).map(([k,v])=>`<dt>${k}</dt><dd>${v}</dd>`).join("")}</dl>
 
@@ -531,10 +531,10 @@ function clinT(L){return`<div class="tbl"><table><thead><tr>${thNm()}${th("AUROC
   return`<tr>${nm(p)}<td style="min-width:110px">${m.type==="reg"?`<span class="dash">해당 없음 (MAE ${esc(m.mae||NA)})</span>`:aucBar(m)}</td><td style="min-width:90px">${pbar(m.sens,100,m.sens!=null?m.sens+"%":"")}</td><td style="min-width:90px">${pbar(m.spec,100,m.spec!=null?m.spec+"%":"")}</td><td class="hl">${cell(m.reader)}</td><td class="hl">${cell(m.time)}</td><td class="hl">${cell(m.outcome)}</td><td class="hl">${cell(m.other)}</td></tr>`}).join("")}</tbody></table></div>`}
 function resT(L){
   const CH=[th("AUROC","auc"),th("SEN","sens"),th("SPE","spec"),th("AI 보조 판독 변화","rdr"),th("판독 시간","rt"),th("임상 결과·검출률","oc"),th("기타 지표","oth")];
-  const TH=[th("Patient population age","age"),th("Input","in"),th("Input format","fmt"),th("Output","out"),th("Output format","ofmt"),th("Integration","intg"),th("Deployment","dep"),th("Trigger for analysis","trig"),th("Processing time","time"),th("Population","pop"),th("MFDS","mfds"),th("CE","ce"),th("FDA","fda")];
+  const TH=[th("Input","in"),th("Input format","fmt"),th("Output","out"),th("Output format","ofmt"),th("Deployment","dep"),th("Processing time","time"),th("Population","pop"),th("MFDS","mfds"),th("CE","ce"),th("FDA","fda")];
   return`<div class="tbl rest"><table><thead><tr class="grp"><th></th><th colspan="${CH.length}" class="g1">임상 근거</th><th colspan="${TH.length}" class="g2">기술 사양 · 허가</th></tr><tr>${thNm()}${CH.join("")}${TH.join("")}</tr></thead><tbody>${L.map(p=>{const m=M(p),t=p.technical,r=p.regulatory,R3=regs(p);
   return`<tr>${nm(p)}<td style="min-width:110px">${m.type==="reg"?`<span class="dash">해당 없음 (MAE ${esc(m.mae||NA)})</span>`:aucBar(m)}</td><td style="min-width:90px">${pbar(m.sens,100,m.sens!=null?m.sens+"%":"")}</td><td style="min-width:90px">${pbar(m.spec,100,m.spec!=null?m.spec+"%":"")}</td><td class="hl w2">${cell(m.reader)}</td><td class="hl">${cell(m.time)}</td><td class="hl w2">${cell(m.outcome)}</td><td class="hl w2">${cell(m.other)}</td>
-  <td class="gs hl">${cell(t.age)}</td><td>${tags(p.general.input_data,"in")}</td><td>${fmtCell(t.input_format)}</td><td class="hl w2">${cell(t.output)}</td><td class="hl">${cell(t.output_format)}</td><td class="hl w2">${cell(t.integration)}</td><td>${depCell(t.deployment)}</td><td class="hl">${cell(t.trigger)}</td><td class="hl" style="white-space:nowrap">${cell(t.processing_time)}</td><td class="hl">${cell(t.population)}</td>${["MFDS","CE","FDA"].map(x=>`<td class="hl">${R3.includes(x)?`<span class="ok">✓</span> ${esc((x==="MFDS"?r.mfds||r.kr_status:x==="CE"?r.ce:r.fda)||"")}`:`<span class="dash">—</span>`}</td>`).join("")}</tr>`}).join("")}</tbody></table></div>`}
+  <td class="gs">${tags(p.general.input_data,"in")}</td><td>${fmtCell(t.input_format)}</td><td class="hl w2">${cell(t.output)}</td><td class="hl">${cell(t.output_format)}</td><td>${depCell(t.deployment)}</td><td class="hl" style="white-space:nowrap">${cell(t.processing_time)}</td><td class="hl">${cell(t.population)}</td>${["MFDS","CE","FDA"].map(x=>`<td class="hl">${R3.includes(x)?`<span class="ok">✓</span> ${esc((x==="MFDS"?r.mfds||r.kr_status:x==="CE"?r.ce:r.fda)||"")}`:`<span class="dash">—</span>`}</td>`).join("")}</tr>`}).join("")}</tbody></table></div>`}
 function fmtCell(v){if(!has(v))return`<span class="dash">${NA}</span>`;
   const f=[];[[/DICOM|\.dcm|DCM/i,"DICOM"],[/PNG/i,"PNG"],[/JPE?G/i,"JPEG"],[/RGB/i,"RGB"],[/XML(?!\/이미지 여부)/i,"XML"],[/12유도|심전도/,"12-lead ECG"],[/검진/,"검진 데이터"]].forEach(([r,l])=>{if(r.test(v)&&!f.includes(l))f.push(l)});
   const st=/추정/.test(v)?["est","추정"]:/같은 회사/.test(v)?["est","관련 제품 기준"]:/미공개/.test(v)?["na","형식 미공개"]:/FDA|제신|제허|제인|식약처/.test(v)?["ok","공식 문서"]:/확인 필요/.test(v)?["est","확인 필요"]:null;
@@ -627,7 +627,7 @@ function detail(p){
   const secs=[
     ["tech","기술 스펙",null,kv([
       ["Patient population age",t.age],["Input",g.input_data],["Input format",t.input_format],["Output",t.output],["Output format",t.output_format],
-      ["Integration",t.integration],["Deployment",t.deployment],["Trigger for analysis",t.trigger],["Processing time",t.processing_time],["Population",t.population],
+      ["Integration",t.integration],["maiLink 연동 상태",t.mailink_status],["Deployment",t.deployment],["Trigger for analysis",t.trigger],["Processing time",t.processing_time],["Population",t.population],
       ["주요 기능",feats.length?`<ul>${feats.map(f=>`<li>${esc(f)}</li>`).join("")}</ul>`:null,feats.length>0],
     ])],
     ["ev","임상 근거",S.length||null,`${verHead(p)}${S.length?evSum(S):""}<div class="studies" id="evList">${S.length?evGroup(S,p):'<div class="empty" style="padding:8px 0">공개된 연구를 찾지 못했습니다.</div>'}</div>
