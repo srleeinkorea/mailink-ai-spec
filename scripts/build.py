@@ -3,6 +3,7 @@
 사용법: python scripts/build.py
 """
 import json
+from html import escape
 from collections import Counter
 from pathlib import Path
 
@@ -30,6 +31,29 @@ def sort_key(p):
     return (CATEGORY_ORDER.index(c) if c in CATEGORY_ORDER else 99, p["product"].lower())
 
 
+def product_label(p):
+    label = f"**{cell(p['product'])}**"
+    image = p.get("image") or {}
+    if image.get("file"):
+        label += (f'<br><a href="docs/products/{p["id"]}.md">'
+                  f'<img src="img/{escape(image["file"], quote=True)}" width="160" '
+                  f'alt="{escape(p["product"], quote=True)} 제품 이미지"></a>')
+    return label
+
+
+def product_image(p):
+    image = p.get("image") or {}
+    if not image:
+        return ""
+    lines = ["## 제품 이미지", ""]
+    if image.get("file"):
+        lines += [f'![{p["product"]} 제품 이미지](../../img/{image["file"]})', ""]
+    lines += [image.get("caption") or "제품 화면 예시", ""]
+    if image.get("source_url"):
+        lines += [f'출처: [{image.get("source") or "공식 페이지"}](<{image["source_url"]}>)', ""]
+    return "\n".join(lines)
+
+
 def summary_table(products):
     out = []
     for cat in dict.fromkeys(p["category"] for p in products):
@@ -42,7 +66,7 @@ def summary_table(products):
         for p in items:
             g, r, t = p["general"], p["regulatory"], p["technical"]
             out.append("| " + " | ".join([
-                p["id"], f"**{cell(p['product'])}**", cell(p["vendor"]),
+                p["id"], product_label(p), cell(p["vendor"]),
                 cell(r.get("kr_status")), cell(g.get("input_data")), cell(g.get("body_part")),
                 cell(g.get("disease")), cell(g.get("task")),
                 cell(r.get("ce")), cell(r.get("fda")), cell(t.get("processing_time")),
@@ -69,6 +93,7 @@ def detail_page(p):
         f"- 분야: {v(p['category'])}",
         f"- 마이링크 ID: {p['id']}",
         "",
+        product_image(p),
         section("General", [
             ("입력 데이터", g.get("input_data")), ("대상부위", g.get("body_part")),
             ("질환/상태", g.get("disease")), ("주요 기능", g.get("task")),
