@@ -393,7 +393,7 @@ const LV={A:"다기관·전향/독립 검증",B:"논문·외부 검증",C:"규�
 const NA="—";
 const VURL={"코어라인소프트":"https://corelinesoft.com","루닛":"https://www.lunit.io","뷰노":"https://vuno.co","빔웍스":"https://www.beamworks.co.kr","자이메드":"https://www.ixaimed.com","휴런":"https://iheuron.com","퍼플에이아이":"https://www.purple-ai.co","아크":"https://aiark.io","파이헬스케어":"https://www.pie-healthcare.com","마이허브 (maihub Corp.)":"https://maihub.ai","엠에이아이티":"https://maithealth.com","탈로스":"https://taloscorp.io","셀바스AI":"https://www.selvasai.com"};
 const mfdsNo=p=>{const m=(p.regulatory.mfds||"").match(/(제허|제인|제신|수허|수인|수신)\s*(\d{2}-\d+)\s*호?/);return m?m[1]+m[2]+"호":null};
-const mfdsLink=p=>{const n=mfdsNo(p);return n?`<a href="https://emedi.mfds.go.kr/search/data/MNU20237?itemNoFullname=${encodeURIComponent(n)}&searchYn=true" target="_blank" rel="noopener">식약처 의료기기안심책방에서 ${esc(n)} 보기 ↗</a>`:""};
+const mfdsLink=p=>{const n=mfdsNo(p);return n?`<a href="https://emedi.mfds.go.kr/search/data/MNU20237?itemNoFullname=${encodeURIComponent(n)}&searchYn=true" target="_blank" rel="noopener" title="허가번호가 입력된 검색 화면이 열립니다. 검색 버튼을 누르면 품목 정보가 나옵니다">식약처 의료기기안심책방 ${esc(n)} ↗</a> <span class="dash">(열린 화면에서 검색 클릭)</span>`:""};
 const vLink=v=>VURL[v]?`<a href="${VURL[v]}" target="_blank" rel="noopener" class="vlk">${esc(v)} ↗</a>`:esc(v);
 function modality(p){const t=(p.general.input_data||"")+" "+(p.technical.input_format||"");const m=[];
   [[/X-?ray|엑스선|방사선/i,"X-ray"],[/유방\s*촬영|mammo/i,"Mammography"],[/CTA/i,"CTA"],[/(^|[^A-Z])CT(?!A)/,"CT"],[/MR/i,"MRI"],[/PET/i,"PET"],[/초음파|ultrasound/i,"Ultrasound"],[/안저|fundus/i,"Fundus photo"],[/심전도|ECG/i,"ECG"],[/검진|건강/,"Health check data"]].forEach(([r,v])=>{if(r.test(t)&&!m.includes(v))m.push(v)});
