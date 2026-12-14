@@ -298,6 +298,7 @@ header.top .logo small{display:none}}
 .rest th:first-child,.rest td:first-child{position:sticky;left:0;z-index:1;min-width:200px;box-shadow:1px 0 0 var(--line)}.rest td:first-child{background:var(--card)}.rest thead th:first-child{z-index:3}.rest thead tr.grp th:first-child{background:var(--pri)}
 .rest td.gs{border-left:2px solid var(--line2)}.rest td.w2{min-width:200px}
 .rgb{display:inline-block;font-size:11px;font-weight:700;padding:3px 7px;margin-right:4px;border-radius:4px;border:1px solid var(--line);color:var(--fg3,#aab);background:transparent;text-decoration:line-through;opacity:.55}.rgb.on{background:var(--pri);color:#fff;border-color:var(--pri);text-decoration:none;opacity:1}
+.vlk{color:inherit;text-decoration:none;border-bottom:1px dotted currentColor}.vlk:hover{color:var(--pri)}
 /* ===== 의료 리포트형 테마 ===== */
 :root:not([data-theme="dark"]){
   --bg:#ffffff;--card:#ffffff;--sec:#f5f7fa;--line:#e5e9ef;--line2:#d3d9e2;
@@ -388,6 +389,8 @@ footer{background:var(--sec);border-top:1px solid var(--line)}
 const CATS=["흉부","유방","심혈관","신경","안과","근골격","영상 처리","검진 데이터"];
 const LV={A:"다기관·전향/독립 검증",B:"논문·외부 검증",C:"규제자료·소규모 연구",D:"회사 발표·보도 위주",E:"공개 근거 미확인"};
 const NA="—";
+const VURL={"코어라인소프트":"https://corelinesoft.com","루닛":"https://www.lunit.io","뷰노":"https://vuno.co","빔웍스":"https://www.beamworks.co.kr","자이메드":"https://www.ixaimed.com","휴런":"https://iheuron.com","퍼플에이아이":"https://www.purple-ai.co","아크":"https://aiark.io","파이헬스케어":"https://www.pie-healthcare.com","마이허브 (maihub Corp.)":"https://maihub.ai","엠에이아이티":"https://maithealth.com","탈로스":"https://taloscorp.io","셀바스AI":"https://www.selvasai.com"};
+const vLink=v=>VURL[v]?`<a href="${VURL[v]}" target="_blank" rel="noopener" class="vlk">${esc(v)} ↗</a>`:esc(v);
 function modality(p){const t=(p.general.input_data||"")+" "+(p.technical.input_format||"");const m=[];
   [[/X-?ray|엑스선|방사선/i,"X-ray"],[/유방\s*촬영|mammo/i,"Mammography"],[/CTA/i,"CTA"],[/(^|[^A-Z])CT(?!A)/,"CT"],[/MR/i,"MRI"],[/PET/i,"PET"],[/초음파|ultrasound/i,"Ultrasound"],[/안저|fundus/i,"Fundus photo"],[/심전도|ECG/i,"ECG"],[/검진|건강/,"Health check data"]].forEach(([r,v])=>{if(r.test(t)&&!m.includes(v))m.push(v)});
   return m.join(", ")||null}
@@ -525,7 +528,7 @@ function rows(){
         ${productGallery(p,true)}
         <div>
         <h3><a href="#/p/${p.id}">${esc(p.product)}</a>${/개발|미인증|예정/.test(p.technical.mailink_status||"")?`<span class="ist">${esc((p.technical.mailink_status.match(/연동 개발 전|연동 개발 중|미인증|예정/)||[""])[0])}</span>`:""}</h3>
-        <div class="vn">${esc(p.vendor)}</div>
+        <div class="vn">${vLink(p.vendor)}</div>
         <dl class="gi">${gi(p).map(([k,v])=>`<dt>${k}</dt><dd>${v}</dd>`).join("")}</dl>
 
         </div>
@@ -678,7 +681,7 @@ function detail(p){
     ["ev","Evidence & Research",S.length||null,`${verHead(p)}${S.length?evSum(S):""}<div class="studies" id="evList">${S.length?evGroup(S,p):'<div class="empty" style="padding:8px 0">공개된 연구를 찾지 못했습니다.</div>'}</div>
       ${ctBlock(e.ctgov)}      ${T.length?`<h2 style="border-top:1px solid var(--line)">진행 · 등록 임상시험</h2><div class="studies">${T.map(x=>`<div class="st"><div class="top"><h3><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.title)} ↗</a></h3><span class="chip vd" style="background:var(--sec);color:var(--fg2)">${esc(x.status||"")}</span></div></div>`).join("")}</div>`:""}
       ${has(e.notes)?`<div class="note">${esc(e.notes)}</div>`:""}`],
-    ["gen","일반 정보",null,kv([["Product name",p.product],["Company",p.vendor],["Modality",modality(p)],["Intended use (사용목적)",has(r.intended_use)?`${esc(r.intended_use)}<div class="ius">출처: ${esc(r.intended_use_src||"")}</div>`:null,has(r.intended_use)],["Main task",g.task],["제조사 사이트 확인",has(g.vendor_url)?`<a href="${esc(g.vendor_url)}" target="_blank" rel="noopener">${esc(g.vendor_url.replace(/^https?:\/\//,""))} ↗</a>${g.vendor_note?`<div class="ius">${esc(g.vendor_note)}</div>`:""}<div class="ius">2026-12-14 직접 확인</div>`:null,has(g.vendor_url)],["Subspeciality",p.category],["Disease targeted",g.disease],["Key features",feats.length?`<ul>${feats.map(f=>`<li>${esc(f)}</li>`).join("")}</ul>`:null,feats.length>0]])],
+    ["gen","일반 정보",null,kv([["Product name",p.product],["Company",vLink(p.vendor),true],["Modality",modality(p)],["Intended use (사용목적)",has(r.intended_use)?`${esc(r.intended_use)}<div class="ius">출처: ${esc(r.intended_use_src||"")}</div>`:null,has(r.intended_use)],["Main task",g.task],["제조사 사이트 확인",has(g.vendor_url)?`<a href="${esc(g.vendor_url)}" target="_blank" rel="noopener">${esc(g.vendor_url.replace(/^https?:\/\//,""))} ↗</a>${g.vendor_note?`<div class="ius">${esc(g.vendor_note)}</div>`:""}<div class="ius">2026-12-14 직접 확인</div>`:null,has(g.vendor_url)],["Subspeciality",p.category],["Disease targeted",g.disease],["Key features",feats.length?`<ul>${feats.map(f=>`<li>${esc(f)}</li>`).join("")}</ul>`:null,feats.length>0]])],
     ["reg","허가 · 시장",null,kv([["식약처 사용목적",has(r.intended_use)?`${esc(r.intended_use)}<div class="ius">출처: ${esc(r.intended_use_src||"")}</div>`:null,has(r.intended_use)],["국내 허가분류",r.kr_status],["해외 인증 (동남아·CE)",r.overseas],["식약처 등급",r.mfds],["CE",r.ce],["FDA",r.fda],["기타 해외 허가",r.other],["출시 시기",p.market&&p.market.on_market_since],
       ["Health AI Register",has(e.hair_url)?`<a href="${esc(e.hair_url)}" target="_blank" rel="noopener">등재 페이지 ↗</a>`:null,has(e.hair_url)]])],
     ["src","출처",src.length||null,`<p class="ius" style="margin:0 0 10px">이 페이지의 각 항목이 어디서 왔는지 정리했습니다. 공개 자료에서 찾지 못한 항목은 표시하지 않습니다.</p>${srcTable(src)}`],
@@ -688,7 +691,7 @@ function detail(p){
     <div class="dh">
       <div>
         <div style="font-size:12.5px;color:var(--fg3)">${esc(p.category)} · ID ${esc(p.id)}</div>
-        <h1>${esc(p.product)}</h1><div class="co">${esc(p.vendor)}</div>
+        <h1>${esc(p.product)}</h1><div class="co">${vLink(p.vendor)}</div>
         <div class="meta"></div>
         <p class="lead">${has(g.task)?esc(g.task):""}${has(t.output)?`${has(g.task)?" → ":""}출력: ${esc(t.output)}`:""}</p>
       </div>

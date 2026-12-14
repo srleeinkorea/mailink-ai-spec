@@ -207,7 +207,7 @@ products:
 
   - id: "893"
     product: The A DDH
-    vendor: 엠에이아이이티
+    vendor: 엠에이아이티
     category: 근골격
     general: {input_data: 근골격계 초음파, body_part: 고관절, disease: 발달성 고관절 이형성증(DDH), task: 영아 고관절 초음파 선별 분석}
     regulatory: {kr_status: 인허가, mfds: null, ce: null, fda: null}
