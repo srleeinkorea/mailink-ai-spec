@@ -349,4 +349,3 @@ products:
     technical: {input_format: null, output: null, output_format: null, processing_time: null, population: null, integration: "maiLink 연동 완료 (미인증 제품)"}
     market: {on_market_since: null}
     sources: []
-

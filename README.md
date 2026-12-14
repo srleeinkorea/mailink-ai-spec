@@ -4,7 +4,7 @@ maiLink 연동 의료 AI 제품의 임상 근거와 기술 사양을 공개 자�
 
 마이허브(maihub) 의료 AI 통합 플랫폼 **maiLink** 연동 제품의 스펙 비교표입니다.
 
-- 기준 목록: 마이링크 연동 AI 22건 (2026-12-14)
+- 기준 목록: 마이링크 연동 AI 31건 (2026-12-14)
 - 항목 구조: General / Regulatory / Evidence / Technical / Market
 - 데이터 원본: [`data/products.yaml`](data/products.yaml) — 표와 상세 페이지는 이 파일에서 자동 생성
 - `확인 필요` = 아직 확인되지 않은 값
