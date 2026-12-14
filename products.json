@@ -123,7 +123,7 @@
       "venue": "European Journal of Radiology",
       "year": 2021,
       "design": "후향·검증 연구 (제목 기준 자동 분류)",
-      "result": "코어라인소프트 홈페이지 논문 목록에서 추가 — 초록 미검토",
+      "result": "코어라인소프트 홈페이지 논문 목록에서 추가 — 초록 미확인 (Europe PMC 검색으로 초록을 찾지 못함, 원문 링크 참고)",
       "url": "https://linkinghub.elsevier.com/retrieve/pii/S0720-048X(21)00457-5",
       "vendor_list": "코어라인소프트",
       "version": "버전 미기재",
@@ -370,7 +370,7 @@
       "venue": "Trauma Surgery and Acute Care Open",
       "year": 2025,
       "design": "설계 확인 필요 (제목만으로 분류 불가)",
-      "result": "루닛 게시 논문 목록에서 추가 — 초록 미검토, 제품 버전 미기재",
+      "result": "루닛 게시 논문 목록에서 추가 — 초록 미확인 (Europe PMC 검색으로 초록을 찾지 못함, 원문 링크 참고), 제품 버전 미기재",
       "url": "https://www.lunit.io/ko/publication/artificial-intelligence-assisted-chest-radiograph-interpretation-in-role-2-military-field-hospital-settings-a-controlled-experimental-study/",
       "lunit_list": true
      },
@@ -439,10 +439,13 @@
       "title": "Impact of Deep Learning-Based Computer-Aided Detection and Electronic Notification System for Pneumothorax on Time to Treatment: Clinical Implementation",
       "venue": "Journal of the American College of Radiology",
       "year": 2024,
-      "design": "후향·검증 연구 (제목 기준 자동 분류)",
-      "result": "루닛 게시 논문 목록에서 추가 — 초록 미검토, 제품 버전 미기재",
-      "url": "https://www.lunit.io/ko/publication/impact-of-deep-learning-based-computer-aided-detection-and-electronic-notification-system-for-pneumothorax-on-time-to-treatment-clinical-implementation/",
-      "lunit_list": true
+      "design": "후향 · 단일기관(818병상 종합병원) · 실제 임상 도입 전후 이중차분 분석",
+      "result": "AI+전자알림군에서 산소치료 시작까지 시간 143.8분 단축(P=.035), 흉관삽입·흉부외과 협진 시간은 유의차 없음",
+      "url": "https://doi.org/10.1016/j.jacr.2024.11.009",
+      "lunit_list": "초록 확인",
+      "n": "흉부 X선 603,028건, 환자 140,841명 (기흉 유병률 2.0%)",
+      "plain": "흉부 X선에서 기흉을 찾아주는 AI와, 의심 시 영상의와 주치의에게 동시에 알려주는 알림 시스템을 함께 쓴 효과를 실제 병원에서 살펴본 연구입니다. 흉부 X선 603,028건(환자 140,841명, 기흉 2.0%)을 분석한 결과, 알림까지 받은 의사군은 AI만 쓴 군보다 산소 공급을 143.8분 더 빨리 시작했습니다(95% CI -277.8~-9.9). 반면 흡인·흉관삽입(14.4분)이나 흉부외과 협진(86.3분)까지 걸린 시간은 유의한 차이가 없었습니다.",
+      "expert": "후향·단일기관 관찰연구로 그룹 배정이 무작위가 아니며, 효과는 산소치료에 한정됨. 초록에 제품명이 없어 해당 제품 연구인지 원문 확인 필요."
      },
      {
       "title": "Optimizing adult-oriented artificial intelligence for pediatric chest radiographs by adjusting operating points",
@@ -460,10 +463,13 @@
       "title": "AI-assisted detection for chest X-rays (AID-CXR): a multi-reader multi-case study protocol",
       "venue": "BMJ Open",
       "year": 2024,
-      "design": "후향·검증 연구 (제목 기준 자동 분류)",
-      "result": "루닛 게시 논문 목록에서 추가 — 초록 미검토, 제품 버전 미기재",
-      "url": "https://www.lunit.io/ko/publication/ai-assisted-detection-for-chest-x-rays-aid-cxr-a-multi-reader-multi-case-study-protocol/",
-      "lunit_list": true
+      "design": "연구 프로토콜 · 영국 2개 병원 · 다판독자 다증례(MRMC) 판독자 연구 계획",
+      "result": "결과 없음 — 10개 소견 AUROC 및 AI 보조 유무에 따른 판독 정확도·속도·자신감 비교를 계획",
+      "url": "https://doi.org/10.1136/bmjopen-2023-080554",
+      "lunit_list": "초록 확인",
+      "n": "흉부 X선 500건(후향 수집)",
+      "plain": "영상의학과 의사가 아닌 다양한 의료진이 흉부 X선을 판독할 때 Lunit INSIGHT CXR이 도움이 되는지 확인하려는 연구 계획서입니다. 영국 두 병원의 흉부 X선 500건을 흉부영상 전문의가 정답을 정하고, 결절·경화·기흉 등 10개 소견에 대한 AI 성능과 AI 사용 전후 판독자의 정확도·속도·자신감을 비교할 예정입니다. 2024년 12월 종료 예정이며 아직 결과는 없습니다.",
+      "expert": "프로토콜 논문이라 성능 결과가 없어 근거로 쓸 수 없음. 후향 영상 기반 판독자 연구로 실제 임상 효과는 반영하지 못함."
      },
      {
       "title": "Real-World evaluation of an AI triaging system for chest X-rays: A prospective clinical study",
@@ -492,17 +498,20 @@
       "title": "Factors for increasing positive predictive value of pneumothorax detection on chest radiographs using artificial intelligence",
       "venue": "Scientific Reports",
       "year": 2024,
-      "design": "후향·검증 연구 (제목 기준 자동 분류)",
-      "result": "루닛 게시 논문 목록에서 추가 — 초록 미검토, 제품 버전 미기재",
-      "url": "https://www.lunit.io/ko/publication/factors-for-increasing-positive-predictive-value-of-pneumothorax-detection-on-chest-radiographs-using-artificial-intelligence/",
-      "lunit_list": true
+      "design": "후향 · 단일기관 추정 · AI 양성 판정 기흉 사례의 양성예측도 분석",
+      "result": "기흉 AI 양성예측도 41.1%(진양성 136:위양성 195), PA 촬영(OR 29.8)·높은 이상점수 등이 PPV 상승 요인",
+      "url": "https://doi.org/10.1038/s41598-024-70780-1",
+      "lunit_list": "초록 확인",
+      "n": "흉부 X선 87,658건 중 AI 기흉 양성 308건(환자 283명, 기흉 331건)",
+      "plain": "상용 AI가 기흉이라고 표시한 흉부 X선 중 실제 기흉이 얼마나 되는지 본 연구입니다. 87,658건 중 AI가 기흉으로 판정한 308건을 보니 실제 기흉 비율(양성예측도)은 41.1%였습니다. 서서 찍은 PA 촬영(OR 29.8), 높은 AI 이상점수(OR 1.08), 큰 기흉, 같은 쪽 무기폐(OR 3.5)·소량 흉수(OR 5.3)가 있을 때 정확도가 높았습니다.",
+      "expert": "후향 연구로 AI 양성 사례만 분석해 민감도·위음성은 평가 불가. 초록에 제품명이 없어 해당 제품 연구인지 원문 확인 필요."
      },
      {
       "title": "Computer-aided detection of tuberculosis from chest radiographs in a tuberculosis prevalence survey in South Africa: external validation and modelled impacts of commercially available artificial intelligence software",
       "venue": "The Lancet Digital Health",
       "year": 2024,
       "design": "후향·검증 연구 (제목 기준 자동 분류)",
-      "result": "루닛 게시 논문 목록에서 추가 — 초록 미검토, 제품 버전 미기재",
+      "result": "루닛 게시 논문 목록에서 추가 — 초록 미확인 (Europe PMC 검색으로 초록을 찾지 못함, 원문 링크 참고), 제품 버전 미기재",
       "url": "https://www.lunit.io/ko/publication/computer-aided-detection-of-tuberculosis-from-chest-radiographs-in-a-tuberculosis-prevalence-survey-in-south-africa-external-validation-and-modelled-impacts-of-commercially-available-artificial-intel/",
       "lunit_list": true
      },
@@ -522,35 +531,44 @@
       "title": "Retrospectively assessing evaluation and management of artificial-intelligence detected nodules on uninterpreted chest radiographs in the era of radiologists shortage",
       "venue": "European Journal of Radiology",
       "year": 2024,
-      "design": "후향·검증 연구 (제목 기준 자동 분류)",
-      "result": "루닛 게시 논문 목록에서 추가 — 초록 미검토, 제품 버전 미기재",
-      "url": "https://www.lunit.io/ko/publication/retrospectively-assessing-evaluation-and-management-of-artificial-intelligence-detected-nodules-on-uninterpreted-chest-radiographs-in-the-era-of-radiologists-shortage/",
-      "lunit_list": true
+      "design": "후향 · 단일기관 추정 · 미판독 흉부 X선의 AI 결절에 대한 비영상의학과 의사 대응 평가",
+      "result": "임상의가 AI 결절을 언급하지 않은 경우 35%, 그중 10%가 추가검사 필요; 기록이 전혀 없던 43.5% 중 11.3% 추가검사 필요",
+      "url": "https://doi.org/10.1016/j.ejrad.2023.111241",
+      "lunit_list": "초록 확인",
+      "n": "환자 683명",
+      "plain": "영상의학과 의사 부족으로 공식 판독이 없는 흉부 X선에서 AI가 결절을 찾았을 때, 다른 과 의사들이 어떻게 대응했는지 본 연구입니다. 683명 중 임상의는 56.5%에만 의견을 남겼고, 진짜 결절을 16.5%에서 찾았지만 4.5%는 가짜 결절을 진짜로 판단했습니다. AI 결절을 언급하지 않은 35% 중 10%, 기록이 없던 43.5% 중 11.3%는 추가 검사가 필요했습니다. AI만으로는 공식 판독을 대체하기 부족하다는 결론입니다.",
+      "expert": "후향·단일 환경 연구로 AI 자체 성능보다 업무 흐름 문제를 다룸. 초록에 제품명이 없어 해당 제품 연구인지 원문 확인 필요."
      },
      {
       "title": "Comparison of Commercial AI Software Performance for Radiograph Lung Nodule Detection and Bone Age Prediction",
       "venue": "European Journal of Radiology",
       "year": 2024,
-      "design": "후향·검증 연구 (제목 기준 자동 분류)",
-      "result": "루닛 게시 논문 목록에서 추가 — 초록 미검토, 제품 버전 미기재",
-      "url": "https://www.lunit.io/ko/publication/comparison-of-commercial-ai-software-performance-for-radiograph-lung-nodule-detection-and-bone-age-prediction/",
-      "lunit_list": true
+      "design": "후향 · 네덜란드 7개 병원 · 상용 AI 9종 독립 외부 검증 및 판독자 비교(Project AIR)",
+      "result": "골연령 알고리즘 2종이 기준과 강한 상관(r=0.99); 폐결절 결과 수치는 초록에서 잘림",
+      "url": "https://doi.org/10.1148/radiol.230981",
+      "lunit_list": "초록 확인",
+      "n": "골연령 손 X선 326명; 판독자 연구 손 95건·흉부 140건",
+      "plain": "여러 상용 AI 제품의 X선 판독 성능을 네덜란드 7개 병원 데이터로 독립 비교한 연구입니다. 17개 후보 중 9개 제품을 검증했고, 손 X선 골연령 예측 알고리즘 2종은 전문가 기준과 매우 강하게 일치했습니다(r=0.99). 흉부 X선 폐결절 검출은 CT 기반 기준으로 AUC를 평가하고 사람 판독자 17명과 비교했으나, 초록 내 해당 수치는 잘려 있습니다.",
+      "expert": "후향 연구이며 초록이 잘려 폐결절 성능 확인 불가, 제품별 익명 처리 가능성. 초록에 제품명이 없어 해당 제품 연구인지 원문 확인 필요."
      },
      {
       "title": "Deep Learning for Detection of Pneumothorax and Pleural Effusion on Chest Radiographs Validation Against Computed Tomography, Impact on Resident Reading Time, and Interreader Concordance",
       "venue": "Journal of Thoracic Imaging",
       "year": 2023,
-      "design": "후향·검증 연구 (제목 기준 자동 분류)",
-      "result": "루닛 게시 논문 목록에서 추가 — 초록 미검토, 제품 버전 미기재",
-      "url": "https://www.lunit.io/ko/publication/deep-learning-for-detection-of-pneumothorax-and-pleural-effusion-on-chest-radiographs-validation-against-computed-tomography-impact-on-resident-reading-time-and-interreader-concordance/",
-      "lunit_list": true
+      "design": "후향 · CT를 기준으로 한 판독자 연구(2년차 전공의 3명, 3개월 휴약 후 AI 보조 재판독)",
+      "result": "흉수 AI AUROC 0.82 vs 전공의 0.86으로 비열등; 판독시간 단축 가능",
+      "url": "https://doi.org/10.1097/rti.0000000000000746",
+      "lunit_list": "초록 확인",
+      "n": "대조 96명, 흉수 165명, 기흉 101명",
+      "plain": "Lunit INSIGHT CXR이 흉부 X선에서 흉수와 기흉을 얼마나 잘 찾는지, 24시간 내 찍은 CT를 정답으로 삼아 평가한 연구입니다. 흉수에서 AI의 AUROC는 0.82로 전공의 0.86과 비교해 뒤지지 않았고(비열등), 기흉에서도 2년차 전공의 수준과 비슷했습니다. AI 보조 시 판독 시간과 판독 오류를 줄일 수 있다고 결론지었습니다.",
+      "expert": "후향·소규모이고 비교 대상이 전공의 3명뿐이며, CT 시행 환자로 선택 편향 가능. 초록 일부 수치가 잘림."
      },
      {
       "title": "Deep Learning-Based Computer-Aided Detection System for Preoperative Chest Radiographs to Predict Postoperative Pneumonia",
       "venue": "Academic Radiology",
       "year": 2023,
       "design": "후향·검증 연구 (제목 기준 자동 분류)",
-      "result": "루닛 게시 논문 목록에서 추가 — 초록 미검토, 제품 버전 미기재",
+      "result": "루닛 게시 논문 목록에서 추가 — 초록 미확인 (Europe PMC 검색으로 초록을 찾지 못함, 원문 링크 참고), 제품 버전 미기재",
       "url": "https://www.lunit.io/ko/publication/deep-learning-based-computer-aided-detection-system-for-preoperative-chest-radiographs-to-predict-postoperative-pneumonia/",
       "lunit_list": true
      },
@@ -558,62 +576,79 @@
       "title": "Performance in prognostic capacity and efficiency of the Thoracic Care Suite GE AI tool applied to chest radiography of patients with COVID-19 pneumonia",
       "venue": "Radiologia",
       "year": 2023,
-      "design": "후향·검증 연구 (제목 기준 자동 분류)",
-      "result": "루닛 게시 논문 목록에서 추가 — 초록 미검토, 제품 버전 미기재",
-      "url": "https://www.lunit.io/ko/publication/performance-in-prognostic-capacity-and-efficiency-of-the-thoracic-care-suite-ge-ai-tool-applied-to-chest-radiography-of-patients-with-covid-19-pneumonia/",
-      "lunit_list": true
+      "design": "후향 · 단일기관 추정 · COVID-19 폐렴 외래환자 예후 예측",
+      "result": "하루 0.5 폐야 이상 진행 시 환기 보조 필요 위험 4배 증가; AI 결과 분석에 26초 소요",
+      "url": "https://doi.org/10.1016/j.rxeng.2022.11.007",
+      "lunit_list": "초록 확인",
+      "n": "환자 114명",
+      "plain": "GE Thoracic Care Suite(Lunit INSIGHT CXR 탑재)로 COVID-19 폐렴 환자의 연속 흉부 X선을 분석해 호흡 보조 필요성을 예측할 수 있는지 본 연구입니다. 114명 중 15명(13.2%)이 환기 보조가 필요했고, AI가 측정한 폐렴 범위가 하루 0.5 폐야 이상 늘어나면 위험이 4배 높았습니다. AI 결과 확인에는 영상의 시간 26초면 충분했습니다.",
+      "expert": "후향·소규모(114명) 연구이며 COVID-19 특정 집단에 한정됨, 버전 미기재."
      },
      {
       "title": "Artificial Intelligence for Assessment of Endotracheal Tube Position on Chest Radiographs: Validation in Patients From Two Institutions",
       "venue": "American Journal of Roentgenology",
       "year": 2023,
-      "design": "후향·검증 연구 (제목 기준 자동 분류)",
-      "result": "루닛 게시 논문 목록에서 추가 — 초록 미검토, 제품 버전 미기재",
-      "url": "https://www.lunit.io/ko/publication/artificial-intelligence-for-assessment-of-endotracheal-tube-position-on-chest-radiographs-validation-in-patients-from-two-institutions/",
-      "lunit_list": true
+      "design": "후향 · 2개 기관 · 3개 표본 외부 검증",
+      "result": "기관 삽관 위치 부적절 민감도 72.5~83.7%·특이도 92.0~100%; 위험 위치 민감도 100%·특이도 96.7~100%",
+      "url": "https://doi.org/10.2214/ajr.23.29769",
+      "lunit_list": "초록 확인",
+      "n": "표본 A 539건(505명), B 637건(302명), C 546건(83명)",
+      "plain": "흉부 X선에서 AI가 기관내관의 유무와 위치를 제대로 판단하는지 두 기관 데이터로 확인한 연구입니다. 기관내관 존재 여부는 민감도 99.2~100%, 특이도 94.5~98.7%로 잘 찾았습니다. 위치가 부적절한 경우 민감도 72.5~83.7%, 특이도 92.0~100%였고, 기관분기부 2cm 이내의 위험한 위치는 민감도 100%, 특이도 96.7~100%로 검출했습니다.",
+      "expert": "후향 연구이며 일반적 부적절 위치 민감도는 72.5%까지 낮음. 초록에 제품명이 없어 해당 제품 연구인지 원문 확인 필요."
      },
      {
       "title": "Diagnostic accuracy of three computer-aided detection systems for detecting pulmonary tuberculosis on chest radiography when used for screening: Analysis of an international, multicenter migrants screening study.",
       "venue": "PLOS Global Public Health",
       "year": 2023,
-      "design": "후향·검증 연구 (제목 기준 자동 분류)",
-      "result": "루닛 게시 논문 목록에서 추가 — 초록 미검토, 제품 버전 미기재",
-      "url": "https://www.lunit.io/ko/publication/diagnostic-accuracy-of-three-computer-aided-detection-systems-for-detecting-pulmonary-tuberculosis-on-chest-radiography-when-used-for-screening-analysis-of-an-international-multicenter-migrants-scre/",
-      "lunit_list": true
+      "design": "후향 · 국제 다기관(IOM 미국행 이민자 검진 DB) · CAD 3종 독립 비교",
+      "result": "미생물 기준 AUC Lunit 0.85 > qXR 0.75 > CAD4TB 0.71; 방사선 기준 AUC CAD4TB·Lunit 0.87, qXR 0.81",
+      "url": "https://doi.org/10.1371/journal.pgph.0000402",
+      "lunit_list": "초록 확인",
+      "n": "2,812명(미생물 검사 기준 1,769명)",
+      "plain": "이민자 결핵 검진 흉부 X선에서 AI 3종(CAD4TB v6, Lunit INSIGHT v4.9.0, qXR v2)의 결핵 검출 정확도를 비교한 연구입니다. 균 검사 기준으로 Lunit의 AUC가 0.85로 가장 높았고(qXR 0.75, CAD4TB 0.71), 특이도 70%에서 민감도 81.4%, 민감도 90%에서 특이도 54.5%였습니다. 영상 판독 기준으로는 CAD4TB와 Lunit이 0.87로 같았고 qXR은 0.81이었습니다. 세 AI 모두 전문 영상의(민감도 98.3%, 특이도 13.7%)와 비슷한 정확도를 보였습니다.",
+      "expert": "후향 데이터이며 저위험·정상 X선은 균 검사를 하지 않아 기준 편향 가능. 이민자 집단에 한정된 결과."
      },
      {
       "title": "Effect of Human-AI Interaction on Detection of Malignant Lung Nodules on Chest Radiographs",
       "venue": "Radiology",
       "year": 2023,
-      "design": "후향·검증 연구 (제목 기준 자동 분류)",
-      "result": "루닛 게시 논문 목록에서 추가 — 초록 미검토, 제품 버전 미기재",
-      "url": "https://www.lunit.io/ko/publication/effect-of-human-ai-interaction-on-detection-of-malignant-lung-nodules-on-chest-radiographs/",
-      "lunit_list": true
+      "design": "후향 · 판독자 연구(판독자 30명, 고·저정확도 AI 2종 비교)",
+      "result": "고정확도 AI 사용 시 AUC 0.77→0.82, AUFROC 0.71→0.79 (저정확도 AI는 0.75→0.75, 0.70→0.72)",
+      "url": "https://doi.org/10.1148/radiol.222976",
+      "lunit_list": "초록 확인",
+      "n": "흉부 X선 120건(폐암 60, 대조 60)",
+      "plain": "AI 성능과 판독자 특성이 AI 보조 판독 시 폐암 결절 발견에 어떤 영향을 주는지 본 연구입니다. 흉부영상의 20명과 전공의 10명이 120건을 판독했는데, 정확도 높은 AI를 쓴 그룹은 AUC가 0.77에서 0.82로 올랐지만 정확도 낮은 AI 그룹은 0.75로 변화가 없었습니다. 고정확도 AI 그룹은 AI 제안에 따라 판단을 바꾸는 비율도 67%로 저정확도 그룹(59%)보다 높았고, 판독자 개인 특성은 결과와 관련이 없었습니다.",
+      "expert": "후향·소규모 판독자 연구로 실제 임상 환경과 다름. 초록에 제품명이 없어 해당 제품 연구인지 원문 확인 필요."
      },
      {
       "title": "Clinical Implication and Prognostic Value of Artificial-Intelligence-Based Results of Chest Radiographs for Assessing Clinical Outcomes of COVID-19 Patients",
       "venue": "Diagnostics",
       "year": 2023,
-      "design": "설계 확인 필요 (제목만으로 분류 불가)",
-      "result": "루닛 게시 논문 목록에서 추가 — 초록 미검토, 제품 버전 미기재",
-      "url": "https://www.lunit.io/ko/publication/clinical-implication-and-prognostic-value-of-artificial-intelligence-based-results-of-chest-radiographs-for-assessing-clinical-outcomes-of-covid-19-patients/",
-      "lunit_list": true
+      "design": "후향 · 단일기관 추정 · COVID-19 입원환자 예후 분석",
+      "result": "초기 경화 점수와 마지막 SpO2 연관(추정치 -0.018, p=0.024); 경화 점수 조기 변화가 악화와 연관(OR 1.017)",
+      "url": "https://doi.org/10.3390/diagnostics13122090",
+      "lunit_list": "초록 확인",
+      "n": "환자 228명",
+      "plain": "COVID-19 입원 환자의 흉부 X선을 상용 AI로 분석한 경화·흉수 점수가 치료 결과를 예측하는지 본 연구입니다. 228명 분석 결과 경화 점수는 염증 수치(ESR, CRP) 변화와 관련됐고, 초기 점수는 마지막 산소포화도와 연관됐습니다(p=0.024). 입원 중 경화 점수는 총 산소 공급 기간과도 관련됐고, 초기 점수 변화 정도는 상태 악화와 연관됐습니다(OR 1.017).",
+      "expert": "후향·단일 집단·소규모 연구로 COVID-19 환자에 한정. 초록에 제품명이 없어 해당 제품 연구인지 원문 확인 필요."
      },
      {
       "title": "Artificial intelligence-based computer aided detection (AI-CAD) in the fight against tuberculosis: Effects of moving health technologies in global health",
       "venue": "Social Science & Medicine",
       "year": 2023,
-      "design": "후향·검증 연구 (제목 기준 자동 분류)",
-      "result": "루닛 게시 논문 목록에서 추가 — 초록 미검토, 제품 버전 미기재",
-      "url": "https://www.lunit.io/ko/publication/artificial-intelligence-based-computer-aided-detection-ai-cad-in-the-fight-against-tuberculosis-effects-of-moving-health-technologies-in-global-health/",
-      "lunit_list": true
+      "design": "리뷰·총설(사회과학적 분석, 행위자-연결망 이론)",
+      "result": "AI-CAD가 결핵 퇴치를 순수 기술 문제로 축소해 사회적 결정요인을 소홀히 할 위험을 지적",
+      "url": "https://doi.org/10.1016/j.socscimed.2023.115949",
+      "lunit_list": "초록 확인",
+      "plain": "결핵 검진용 AI 판독 소프트웨어(AI-CAD)가 국제보건에서 어떤 사회·정치적 의미를 갖는지 분석한 사회과학 논문입니다. WHO가 2021년 사용을 권고한 이후 기술 개발·규제·시장 경쟁 등 여러 측면을 살펴보았습니다. 저자들은 AI-CAD가 결핵 대응을 기술 문제로만 좁히고 사회적 요인을 놓치게 할 위험이 있다고 경고합니다.",
+      "expert": "사회과학적 총설로 성능 데이터가 없는 1차 근거가 아님. 초록에 제품명이 없어 해당 제품 연구인지 원문 확인 필요."
      },
      {
       "title": "The rise of artificial intelligence reading of chest X-rays for enhanced TB diagnosis and elimination",
       "venue": "The International Journal of Tuberculosis and Lung Disease",
       "year": 2023,
       "design": "설계 확인 필요 (제목만으로 분류 불가)",
-      "result": "루닛 게시 논문 목록에서 추가 — 초록 미검토, 제품 버전 미기재",
+      "result": "루닛 게시 논문 목록에서 추가 — 초록 미확인 (Europe PMC 검색으로 초록을 찾지 못함, 원문 링크 참고), 제품 버전 미기재",
       "url": "https://www.lunit.io/ko/publication/the-rise-of-artificial-intelligence-reading-of-chest-x-rays-for-enhanced-tb-diagnosis-and-elimination/",
       "lunit_list": true
      },
@@ -621,10 +656,13 @@
       "title": "The impact of artificial intelligence on the reading times of radiologists for chest radiographs",
       "venue": "npj Digital Medicine",
       "year": 2023,
-      "design": "설계 확인 필요 (제목만으로 분류 불가)",
-      "result": "루닛 게시 논문 목록에서 추가 — 초록 미검토, 제품 버전 미기재",
-      "url": "https://www.lunit.io/ko/publication/the-impact-of-artificial-intelligence-on-the-reading-times-of-radiologists-for-chest-radiographs/",
-      "lunit_list": true
+      "design": "전향 · 관찰연구 · 단일기관 추정(영상의 11명, AI 사용/미사용 기간 비교)",
+      "result": "AI 사용 시 전체 판독시간 13.3초 vs 14.8초(p<0.001); 이상 소견 있을 땐 18.6초 vs 18.4초로 차이 없음",
+      "url": "https://doi.org/10.1038/s41746-023-00829-4",
+      "lunit_list": "초록 확인",
+      "n": "흉부 X선 18,680건",
+      "plain": "흉부 X선 판독 시 AI 결과를 볼 수 있을 때 영상의학과 의사의 판독 시간이 달라지는지 본 전향 연구입니다. 영상의 11명이 판독한 18,680건에서 AI를 쓰면 평균 판독시간이 14.8초에서 13.3초로 줄었습니다. AI가 이상 없다고 한 경우 13.1초에서 10.8초로 단축됐지만, 이상을 찾은 경우에는 18.6초 대 18.4초로 차이가 없었고, 이상 점수가 높을수록 판독 시간이 더 늘었습니다.",
+      "expert": "판독자 11명의 단일 환경 연구로 일반화에 한계. 초록에 제품명이 없어 해당 제품 연구인지 원문 확인 필요."
      },
      {
       "title": "Conventional Versus Artificial Intelligence-Assisted Interpretation of Chest Radiographs in Patients With Acute Respiratory Symptoms in Emergency Department: A Pragmatic Randomized Clinical Trial",
@@ -642,17 +680,19 @@
       "title": "Methods of Visualizing the Results of an Artificial-Intelligence- Based Computer-Aided Detection System for Chest Radiographs: Effect on the Diagnostic Performance of Radiologists",
       "venue": "Diagnostics",
       "year": 2023,
-      "design": "후향·검증 연구 (제목 기준 자동 분류)",
-      "result": "루닛 게시 논문 목록에서 추가 — 초록 미검토, 제품 버전 미기재",
-      "url": "https://www.lunit.io/ko/publication/methods-of-visualizing-the-results-of-an-artificial-intelligence-based-computer-aided-detection-system-for-chest-radiographs-effect-on-the-diagnostic-performance-of-radiologists/",
-      "lunit_list": true
+      "design": "후향 · 판독자 연구(수련 영상의 5명, 시각화 방식 3종 비교)",
+      "result": "윤곽선+히트맵 결합 방식이 윤곽선 방식보다 민감도(p=0.007)·정확도(p=0.037) 높음",
+      "url": "https://doi.org/10.3390/diagnostics13061089",
+      "lunit_list": "초록 확인",
+      "plain": "같은 AI라도 결과를 화면에 보여주는 방식(윤곽선, 히트맵, 둘의 결합)에 따라 의사의 판독 정확도가 달라지는지 본 연구입니다. 급성 호흡기 증상 환자의 흉부 X선을 수련 영상의 5명이 판독한 결과, 결합 방식이 윤곽선 방식보다 민감도(p=0.007)와 정확도(p=0.037)가 높았습니다. 병변 검출률도 히트맵(p=0.043)과 결합 방식(p=0.004)이 윤곽선 방식보다 높았습니다.",
+      "expert": "소규모 판독자(수련의 5명) 후향 연구이며 증례 수가 초록에 없음. 초록에 제품명이 없어 해당 제품 연구인지 원문 확인 필요."
      },
      {
       "title": "Incidentally found resectable lung cancer with the usage of artificial intelligence on chest radiographs",
       "venue": "PLOS ONE",
       "year": 2023,
       "design": "설계 확인 필요 (제목만으로 분류 불가)",
-      "result": "루닛 게시 논문 목록에서 추가 — 초록 미검토, 제품 버전 미기재",
+      "result": "루닛 게시 논문 목록에서 추가 — 초록 미확인 (Europe PMC 검색으로 초록을 찾지 못함, 원문 링크 참고), 제품 버전 미기재",
       "url": "https://www.lunit.io/ko/publication/incidentally-found-resectable-lung-cancer-with-the-usage-of-artificial-intelligence-on-chest-radiographs/",
       "lunit_list": true
      },
@@ -660,10 +700,13 @@
       "title": "Hospital-wide survey of clinical experience with artificial intelligence applied to daily chest radiographs",
       "venue": "PLOS ONE",
       "year": 2023,
-      "design": "설계 확인 필요 (제목만으로 분류 불가)",
-      "result": "루닛 게시 논문 목록에서 추가 — 초록 미검토, 제품 버전 미기재",
-      "url": "https://www.lunit.io/ko/publication/hospital-wide-survey-of-clinical-experience-with-artificial-intelligence-applied-to-daily-chest-radiographs/",
-      "lunit_list": true
+      "design": "전향 · 단일기관 · 의사 대상 설문조사",
+      "result": "AI 사용률 영상의 82.5% vs 임상의 45.9%(p=0.008); AI 참고 후 판독 변경 임상의 21%·영상의 16%",
+      "url": "https://doi.org/10.1371/journal.pone.0282123",
+      "lunit_list": "초록 확인",
+      "n": "응답 의사 123명",
+      "plain": "한 병원 의사들이 흉부 X선 AI(버전 2·3)를 실제 쓰면서 어떻게 느꼈는지 조사한 설문 연구입니다. 123명이 응답했으며 AI 사용 비율은 영상의학과 의사 82.5%, 임상의 45.9%였습니다. 응급실에서 가장 유용하고 기흉이 가장 가치 있는 소견으로 꼽혔으며, 임상의 21%·영상의 16%가 AI를 보고 판독을 바꿨고 신뢰도는 64.9%·66.5%였습니다. 사용 후 AI에 더 긍정적이 되었습니다.",
+      "expert": "단일기관 주관적 설문으로 진단 성능 근거가 아님. 초록에 제품명이 없어 해당 제품 연구인지 원문 확인 필요."
      },
      {
       "title": "AI Improves Nodule Detection on Chest Radiographs in a Health Screening Population: A Randomized Controlled Trial",
@@ -682,7 +725,7 @@
       "venue": "The Lancet Regional Health - Americas",
       "year": 2023,
       "design": "후향·검증 연구 (제목 기준 자동 분류)",
-      "result": "루닛 게시 논문 목록에서 추가 — 초록 미검토, 제품 버전 미기재",
+      "result": "루닛 게시 논문 목록에서 추가 — 초록 미확인 (Europe PMC 검색으로 초록을 찾지 못함, 원문 링크 참고), 제품 버전 미기재",
       "url": "https://www.lunit.io/ko/publication/evaluation-of-chest-x-ray-with-automated-interpretation-algorithms-for-mass-tuberculosis-screening-in-prisons-a-cross-sectional-study/",
       "lunit_list": true
      },
@@ -691,7 +734,7 @@
       "venue": "PLOS ONE",
       "year": 2022,
       "design": "후향·검증 연구 (제목 기준 자동 분류)",
-      "result": "루닛 게시 논문 목록에서 추가 — 초록 미검토, 제품 버전 미기재",
+      "result": "루닛 게시 논문 목록에서 추가 — 초록 미확인 (Europe PMC 검색으로 초록을 찾지 못함, 원문 링크 참고), 제품 버전 미기재",
       "url": "https://www.lunit.io/ko/publication/economic-analysis-of-different-throughput-scenarios-and-implementation-strategies-of-computer-aided-detection-software-as-a-screening-and-triage-test-for-pulmonary-tb/",
       "lunit_list": true
      },
@@ -700,7 +743,7 @@
       "venue": "Korean Journal of Radiology",
       "year": 2022,
       "design": "후향·검증 연구 (제목 기준 자동 분류)",
-      "result": "루닛 게시 논문 목록에서 추가 — 초록 미검토, 제품 버전 미기재",
+      "result": "루닛 게시 논문 목록에서 추가 — 초록 미확인 (Europe PMC 검색으로 초록을 찾지 못함, 원문 링크 참고), 제품 버전 미기재",
       "url": "https://www.lunit.io/ko/publication/successful-implementation-of-an-artificial-intelligence-based-computer-aided-detection-system-for-chest-radiography-in-daily-clinical-practice/",
       "lunit_list": true
      },
@@ -781,7 +824,7 @@
       "venue": "European Radiology",
       "year": 2022,
       "design": "후향·검증 연구 (제목 기준 자동 분류)",
-      "result": "루닛 게시 논문 목록에서 추가 — 초록 미검토, 제품 버전 미기재",
+      "result": "루닛 게시 논문 목록에서 추가 — 초록 미확인 (Europe PMC 검색으로 초록을 찾지 못함, 원문 링크 참고), 제품 버전 미기재",
       "url": "https://www.lunit.io/ko/publication/diagnostic-effect-of-artificial-intelligence-solution-for-referable-thoracic-abnormalities-on-chest-radiography-a-multicenter-respiratory-outpatient-diagnostic-cohort-study/",
       "lunit_list": true
      },
@@ -827,7 +870,7 @@
       "venue": "Scientific Reports",
       "year": 2021,
       "design": "후향·검증 연구 (제목 기준 자동 분류)",
-      "result": "루닛 게시 논문 목록에서 추가 — 초록 미검토, 제품 버전 미기재",
+      "result": "루닛 게시 논문 목록에서 추가 — 초록 미확인 (Europe PMC 검색으로 초록을 찾지 못함, 원문 링크 참고), 제품 버전 미기재",
       "url": "https://www.lunit.io/ko/publication/independent-evaluation-of-12-artifcial-intelligence-solutions-for-the-detection-of-tuberculosis/",
       "lunit_list": true
      },
@@ -907,7 +950,7 @@
       "venue": "Journal of Medical Imaging and Radiation Oncology",
       "year": 2021,
       "design": "후향·검증 연구 (제목 기준 자동 분류)",
-      "result": "루닛 게시 논문 목록에서 추가 — 초록 미검토, 제품 버전 미기재",
+      "result": "루닛 게시 논문 목록에서 추가 — 초록 미확인 (Europe PMC 검색으로 초록을 찾지 못함, 원문 링크 참고), 제품 버전 미기재",
       "url": "https://www.lunit.io/ko/publication/extravalidation-and-reproducibility-results-of-a-commercial-deep-learning-based-automatic-detection-algorithm-for-pulmonary-nodules-on-chest-radiographs-at-tertiary-hospital/",
       "lunit_list": true
      },
@@ -999,7 +1042,7 @@
       "venue": "Radiology",
       "year": 2020,
       "design": "후향·검증 연구 (제목 기준 자동 분류)",
-      "result": "루닛 게시 논문 목록에서 추가 — 초록 미검토, 제품 버전 미기재",
+      "result": "루닛 게시 논문 목록에서 추가 — 초록 미확인 (Europe PMC 검색으로 초록을 찾지 못함, 원문 링크 참고), 제품 버전 미기재",
       "url": "https://www.lunit.io/ko/publication/deep-learning-based-automatic-detection-algorithm-for-reducing-overlooked-lung-cancers-on-chest-radiographs/",
       "lunit_list": true
      },
@@ -1068,7 +1111,7 @@
       "venue": "Scientific Reports",
       "year": 2019,
       "design": "후향·검증 연구 (제목 기준 자동 분류)",
-      "result": "루닛 게시 논문 목록에서 추가 — 초록 미검토, 제품 버전 미기재",
+      "result": "루닛 게시 논문 목록에서 추가 — 초록 미확인 (Europe PMC 검색으로 초록을 찾지 못함, 원문 링크 참고), 제품 버전 미기재",
       "url": "https://www.lunit.io/ko/publication/using-artificial-intelligence-to-read-chest-radiographs-for-tuberculosis-detection-a-multi-site-evaluation-of-the-diagnostic-accuracy-of-three-deep-learning-systems/",
       "lunit_list": true
      },
@@ -1089,7 +1132,7 @@
       "venue": "Clinical Infectious Diseases",
       "year": 2018,
       "design": "후향·검증 연구 (제목 기준 자동 분류)",
-      "result": "루닛 게시 논문 목록에서 추가 — 초록 미검토, 제품 버전 미기재",
+      "result": "루닛 게시 논문 목록에서 추가 — 초록 미확인 (Europe PMC 검색으로 초록을 찾지 못함, 원문 링크 참고), 제품 버전 미기재",
       "url": "https://www.lunit.io/ko/publication/development-and-validation-of-a-deep-learning-based-automatic-detection-algorithm-for-active-pulmonary-tuberculosis-on-chest-radiographs/",
       "lunit_list": true
      },
@@ -1098,7 +1141,7 @@
       "venue": "Radiology",
       "year": 2018,
       "design": "후향·검증 연구 (제목 기준 자동 분류)",
-      "result": "루닛 게시 논문 목록에서 추가 — 초록 미검토, 제품 버전 미기재",
+      "result": "루닛 게시 논문 목록에서 추가 — 초록 미확인 (Europe PMC 검색으로 초록을 찾지 못함, 원문 링크 참고), 제품 버전 미기재",
       "url": "https://www.lunit.io/ko/publication/development-and-validation-of-a-deep-learning-based-automatic-detection-algorithm-for-malignant-pulmonary-nodules-on-chest-radiographs/",
       "lunit_list": true
      }
@@ -1433,7 +1476,7 @@
       "venue": "RSNA 2018",
       "year": 2018,
       "design": "후향·검증 연구 (제목 기준 자동 분류)",
-      "result": "뷰노 홈페이지 논문 목록에서 추가 — 초록 미검토",
+      "result": "뷰노 홈페이지 논문 목록에서 추가 — 초록 미확인 (Europe PMC 검색으로 초록을 찾지 못함, 원문 링크 참고)",
       "url": "https://archive.rsna.org/2018/18020389.html",
       "vendor_list": "뷰노"
      },
@@ -1442,7 +1485,7 @@
       "venue": "RSNA 2018",
       "year": 2018,
       "design": "후향·검증 연구 (제목 기준 자동 분류)",
-      "result": "뷰노 홈페이지 논문 목록에서 추가 — 초록 미검토",
+      "result": "뷰노 홈페이지 논문 목록에서 추가 — 초록 미확인 (Europe PMC 검색으로 초록을 찾지 못함, 원문 링크 참고)",
       "url": "https://archive.rsna.org/2018/18019967.html",
       "vendor_list": "뷰노"
      },
@@ -1451,7 +1494,7 @@
       "venue": "NeurIPS 2018 ML4H Workshop",
       "year": 2018,
       "design": "후향·검증 연구 (제목 기준 자동 분류)",
-      "result": "뷰노 홈페이지 논문 목록에서 추가 — 초록 미검토",
+      "result": "뷰노 홈페이지 논문 목록에서 추가 — 초록 미확인 (Europe PMC 검색으로 초록을 찾지 못함, 원문 링크 참고)",
       "url": "https://arxiv.org/pdf/1811.08840",
       "vendor_list": "뷰노"
      },
@@ -1460,7 +1503,7 @@
       "venue": "Scientific Reports",
       "year": 2019,
       "design": "후향·검증 연구 (제목 기준 자동 분류)",
-      "result": "뷰노 홈페이지 논문 목록에서 추가 — 초록 미검토",
+      "result": "뷰노 홈페이지 논문 목록에서 추가 — 초록 미확인 (Europe PMC 검색으로 초록을 찾지 못함, 원문 링크 참고)",
       "url": "https://www.nature.com/articles/s41598-019-55373-7",
       "vendor_list": "뷰노"
      },
@@ -1469,7 +1512,7 @@
       "venue": "RSNA 2019",
       "year": 2019,
       "design": "후향·검증 연구 (제목 기준 자동 분류)",
-      "result": "뷰노 홈페이지 논문 목록에서 추가 — 초록 미검토",
+      "result": "뷰노 홈페이지 논문 목록에서 추가 — 초록 미확인 (Europe PMC 검색으로 초록을 찾지 못함, 원문 링크 참고)",
       "url": "https://archive.rsna.org/2019/19018810.html",
       "vendor_list": "뷰노"
      },
@@ -1478,7 +1521,7 @@
       "venue": "European Radiology",
       "year": 2019,
       "design": "후향·검증 연구 (제목 기준 자동 분류)",
-      "result": "뷰노 홈페이지 논문 목록에서 추가 — 초록 미검토",
+      "result": "뷰노 홈페이지 논문 목록에서 추가 — 초록 미확인 (Europe PMC 검색으로 초록을 찾지 못함, 원문 링크 참고)",
       "url": "https://link.springer.com/article/10.1007/s00330-019-06532-x",
       "vendor_list": "뷰노"
      },
@@ -1487,7 +1530,7 @@
       "venue": "RSNA 2020",
       "year": 2020,
       "design": "후향·검증 연구 (제목 기준 자동 분류)",
-      "result": "뷰노 홈페이지 논문 목록에서 추가 — 초록 미검토",
+      "result": "뷰노 홈페이지 논문 목록에서 추가 — 초록 미확인 (Europe PMC 검색으로 초록을 찾지 못함, 원문 링크 참고)",
       "url": "",
       "vendor_list": "뷰노"
      },
@@ -1496,7 +1539,7 @@
       "venue": "RSNA 2020",
       "year": 2020,
       "design": "후향·검증 연구 (제목 기준 자동 분류)",
-      "result": "뷰노 홈페이지 논문 목록에서 추가 — 초록 미검토",
+      "result": "뷰노 홈페이지 논문 목록에서 추가 — 초록 미확인 (Europe PMC 검색으로 초록을 찾지 못함, 원문 링크 참고)",
       "url": "",
       "vendor_list": "뷰노"
      },
@@ -1505,7 +1548,7 @@
       "venue": "RSNA 2021",
       "year": 2021,
       "design": "후향·검증 연구 (제목 기준 자동 분류)",
-      "result": "뷰노 홈페이지 논문 목록에서 추가 — 초록 미검토",
+      "result": "뷰노 홈페이지 논문 목록에서 추가 — 초록 미확인 (Europe PMC 검색으로 초록을 찾지 못함, 원문 링크 참고)",
       "url": "",
       "vendor_list": "뷰노"
      },
@@ -1540,7 +1583,7 @@
       "venue": "MIDL 2022",
       "year": 2022,
       "design": "후향·검증 연구 (제목 기준 자동 분류)",
-      "result": "뷰노 홈페이지 논문 목록에서 추가 — 초록 미검토",
+      "result": "뷰노 홈페이지 논문 목록에서 추가 — 초록 미확인 (Europe PMC 검색으로 초록을 찾지 못함, 원문 링크 참고)",
       "url": "https://proceedings.mlr.press/v172/kim22a/kim22a.pdf",
       "vendor_list": "뷰노"
      },
@@ -1561,7 +1604,7 @@
       "venue": "RSNA 2024",
       "year": 2024,
       "design": "후향·검증 연구 (제목 기준 자동 분류)",
-      "result": "뷰노 홈페이지 논문 목록에서 추가 — 초록 미검토",
+      "result": "뷰노 홈페이지 논문 목록에서 추가 — 초록 미확인 (Europe PMC 검색으로 초록을 찾지 못함, 원문 링크 참고)",
       "url": "https://vuno.co/publications/155",
       "vendor_list": "뷰노"
      },
@@ -1570,7 +1613,7 @@
       "venue": "Journal of Radiation Industry",
       "year": 2024,
       "design": "후향·검증 연구 (제목 기준 자동 분류)",
-      "result": "뷰노 홈페이지 논문 목록에서 추가 — 초록 미검토",
+      "result": "뷰노 홈페이지 논문 목록에서 추가 — 초록 미확인 (Europe PMC 검색으로 초록을 찾지 못함, 원문 링크 참고)",
       "url": "https://vuno.co/publications/142",
       "vendor_list": "뷰노"
      },
@@ -1579,7 +1622,7 @@
       "venue": "RSNA 2025",
       "year": 2025,
       "design": "후향·검증 연구 (제목 기준 자동 분류)",
-      "result": "뷰노 홈페이지 논문 목록에서 추가 — 초록 미검토",
+      "result": "뷰노 홈페이지 논문 목록에서 추가 — 초록 미확인 (Europe PMC 검색으로 초록을 찾지 못함, 원문 링크 참고)",
       "url": "https://vuno.co/publications/200",
       "vendor_list": "뷰노"
      },
@@ -1588,7 +1631,7 @@
       "venue": "KATRDIC 2025 (한국결핵및호흡기학회)",
       "year": 2025,
       "design": "후향·검증 연구 (제목 기준 자동 분류)",
-      "result": "뷰노 홈페이지 논문 목록에서 추가 — 초록 미검토",
+      "result": "뷰노 홈페이지 논문 목록에서 추가 — 초록 미확인 (Europe PMC 검색으로 초록을 찾지 못함, 원문 링크 참고)",
       "url": "https://vuno.co/publications/194",
       "vendor_list": "뷰노"
      },
@@ -1597,7 +1640,7 @@
       "venue": "ECR 2026",
       "year": 2026,
       "design": "후향·검증 연구 (제목 기준 자동 분류)",
-      "result": "뷰노 홈페이지 논문 목록에서 추가 — 초록 미검토",
+      "result": "뷰노 홈페이지 논문 목록에서 추가 — 초록 미확인 (Europe PMC 검색으로 초록을 찾지 못함, 원문 링크 참고)",
       "url": "https://portal.myesr.org/esr/membership/publicposter/ef48d0f9-348e-443d-8a33-9f3f300e6f65/show",
       "vendor_list": "뷰노"
      },
@@ -1606,7 +1649,7 @@
       "venue": "ECR 2026",
       "year": 2026,
       "design": "후향·검증 연구 (제목 기준 자동 분류)",
-      "result": "뷰노 홈페이지 논문 목록에서 추가 — 초록 미검토",
+      "result": "뷰노 홈페이지 논문 목록에서 추가 — 초록 미확인 (Europe PMC 검색으로 초록을 찾지 못함, 원문 링크 참고)",
       "url": "https://portal.myesr.org/esr/membership/publicposter/a4ffca32-60b0-4603-a549-1f33e3ffff43/show",
       "vendor_list": "뷰노"
      }
@@ -2094,7 +2137,7 @@
       "venue": "Radiology",
       "year": 2025,
       "design": "후향·검증 연구 (제목 기준 자동 분류)",
-      "result": "루닛 홈페이지 논문 목록에서 추가 — 초록 미검토",
+      "result": "루닛 홈페이지 논문 목록에서 추가 — 초록 미확인 (Europe PMC 검색으로 초록을 찾지 못함, 원문 링크 참고)",
       "url": "https://www.lunit.io/ko/publication/ai-to-reduce-the-interval-cancer-rate-of-screening-digitalbreast-tomosynthesis/",
       "vendor_list": "루닛"
      },
@@ -2115,10 +2158,14 @@
       "title": "Impact of AI for Digital Breast Tomosynthesis on Breast Cancer Detection and Interpretation Time",
       "venue": "Radiology: Artificial Intelligence",
       "year": 2024,
-      "design": "후향·검증 연구 (제목 기준 자동 분류)",
-      "result": "루닛 홈페이지 논문 목록에서 추가 — 초록 미검토",
-      "url": "https://www.lunit.io/ko/publication/impact-of-ai-for-digital-breast-tomosynthesis-on-breast-cancer-detection-and-interpretation-time/",
-      "vendor_list": "루닛"
+      "design": "후향 · 미국·한국 14개 기관 개발·검증 + 다기관 판독자 연구(영상의 15명)",
+      "result": "AI 단독 AUC 0.93; AI 보조 시 판독자 AUC 0.90→0.92(P=.003), 판독시간 54.41초→48.52초",
+      "url": "https://doi.org/10.1148/ryai.230318",
+      "vendor_list": "루닛",
+      "n": "판독자 연구 여성 258명(암 65건)",
+      "plain": "유방 단층합성(DBT) 영상에서 유방암을 진단하는 AI를 개발하고 의사에게 도움이 되는지 본 연구입니다. AI 단독 AUC는 0.93이었고, 영상의 15명이 AI를 함께 쓰자 AUC가 0.90에서 0.92로 올랐습니다(P=.003). AI의 특이도는 89.64%로 의사(77.34%)보다 높았고, 판독 시간은 54.41초에서 48.52초로 줄었습니다.",
+      "expert": "개발사 주도 개발·검증 연구로 후향 데이터 기반, 판독자 연구 규모가 작음. 초록에 제품명이 없어 해당 제품 연구인지 원문 확인 필요.",
+      "lunit_list": "초록 확인"
      },
      {
       "title": "Transformer-based Deep Neural Network for Breast Cancer Classification on Digital Breast Tomosynthesis Images",
@@ -2138,7 +2185,7 @@
       "venue": "American Journal of Roentgenology",
       "year": 2021,
       "design": "후향·검증 연구 (제목 기준 자동 분류)",
-      "result": "루닛 홈페이지 논문 목록에서 추가 — 초록 미검토",
+      "result": "루닛 홈페이지 논문 목록에서 추가 — 초록 미확인 (Europe PMC 검색으로 초록을 찾지 못함, 원문 링크 참고)",
       "url": "https://www.lunit.io/ko/publication/mammographic-surveillance-after-breast-conserving-therapy-impact-of-digital-breast-tomosynthesis-and-artificial-intelligence-based-computer-aided-detection/",
       "vendor_list": "루닛"
      },
@@ -2147,7 +2194,7 @@
       "venue": "European Radiology",
       "year": 2021,
       "design": "후향·검증 연구 (제목 기준 자동 분류)",
-      "result": "루닛 홈페이지 논문 목록에서 추가 — 초록 미검토",
+      "result": "루닛 홈페이지 논문 목록에서 추가 — 초록 미확인 (Europe PMC 검색으로 초록을 찾지 못함, 원문 링크 참고)",
       "url": "https://www.lunit.io/ko/publication/application-of-artificial-intelligence-based-computer-assisted-diagnosis-on-synthetic-mammograms-from-breast-tomosynthesis-comparison-with-digital-mammograms/",
       "vendor_list": "루닛"
      }
@@ -2420,10 +2467,14 @@
       "title": "An Exploration of Discrepant Recalls Between AI and Human Readers of Malignant Lesions in Digital Mammography Screening",
       "venue": "Diagnostics",
       "year": 2025,
-      "design": "후향·검증 연구 (제목 기준 자동 분류)",
-      "result": "루닛 홈페이지 논문 목록에서 추가 — 초록 미검토",
-      "url": "https://www.lunit.io/ko/publication/an-exploration-of-discrepant-recalls-between-ai-and-human-readers-of-malignant-lesions-in-digital-mammography-screening/",
-      "vendor_list": "루닛"
+      "design": "후향 · 다기관 데이터셋 기반 판독자 연구(영상의 14명)",
+      "result": "AI AUC 0.903~0.946; AI 놓친 암 중앙 크기 9.0mm vs 사람 놓친 암 21.0mm(p=0.0014)",
+      "url": "https://doi.org/10.3390/diagnostics15121566",
+      "vendor_list": "루닛",
+      "n": "AI·사람 판독 불일치 유방암 26례",
+      "plain": "유방촬영에서 AI와 사람 판독이 엇갈린 실제 유방암 사례를 분석해 어떤 암을 누가 놓치는지 본 연구입니다. AI는 전체 데이터에서 AUC 0.903~0.946로 우수했고, AI가 놓친 암은 중앙 9.0mm로 사람이 놓친 암(21.0mm)보다 작았습니다. 석회화는 사람이 놓친 암의 27%, AI가 놓친 암의 18%에서 보였고, 판독자 간 일치도는 낮거나 보통이었습니다. AI와 사람이 서로 보완적이라는 결론입니다.",
+      "expert": "26례의 소규모 후향 연구로 결론이 잠정적임. 초록에 제품명이 없어 해당 제품 연구인지 원문 확인 필요.",
+      "lunit_list": "초록 확인"
      },
      {
       "title": "AI-supported approaches for mammography single and double reading: A controlled multireader study",
@@ -2468,17 +2519,21 @@
       "title": "Comparative analysis of diagnostic performance in mammography: A reader study on the impact of AI assistance",
       "venue": "PLOS ONE",
       "year": 2025,
-      "design": "후향·검증 연구 (제목 기준 자동 분류)",
-      "result": "루닛 홈페이지 논문 목록에서 추가 — 초록 미검토",
-      "url": "https://www.lunit.io/ko/publication/comparative-analysis-of-diagnostic-performance-in-mammography-a-reader-study-on-the-impact-of-ai-assistance/",
-      "vendor_list": "루닛"
+      "design": "후향 · 말레이시아 단일 3차 기관 · 판독자 연구(4명)",
+      "result": "Lunit INSIGHT MMG 보조 시 모든 판독자군에서 모든 지표 유의하게 향상(세부 수치는 초록에서 잘림)",
+      "url": "https://doi.org/10.1371/journal.pone.0322925",
+      "vendor_list": "루닛",
+      "n": "디지털 유방촬영 434건",
+      "plain": "말레이시아 3차 병원에서 경력이 다른 영상의 4명(일반 영상의 2명, 수련의 2명)이 Lunit INSIGHT MMG를 썼을 때 유방촬영 판독 성능이 좋아지는지 본 연구입니다. 434건에서 AI 보조 시 민감도·특이도·예측도·AUC 등 모든 지표가 유의하게 향상됐고, 특히 경험이 적은 판독자에게 효과가 컸습니다. 판독자 간 일치도도 높아졌습니다.",
+      "expert": "단일기관·판독자 4명의 소규모 후향 연구이며 초록의 세부 수치가 잘려 확인 불가.",
+      "lunit_list": "초록 확인"
      },
      {
       "title": "Human-AI Interaction in the ScreenTrustCAD Trial: Recall Proportion and Positive Predictive Value Related to Screening Mammograms Flagged by AI CAD versus a Human Reader",
       "venue": "Radiology",
       "year": 2025,
       "design": "후향·검증 연구 (제목 기준 자동 분류)",
-      "result": "루닛 홈페이지 논문 목록에서 추가 — 초록 미검토",
+      "result": "루닛 홈페이지 논문 목록에서 추가 — 초록 미확인 (Europe PMC 검색으로 초록을 찾지 못함, 원문 링크 참고)",
       "url": "https://www.lunit.io/ko/publication/human-ai-interaction-in-the-screentrustcad-trial-recall-proportion-and-positive-predictive-value-related-to-screening-mammograms-flagged-by-ai-cad-versus-a-human-reader/",
       "vendor_list": "루닛"
      },
@@ -2512,19 +2567,27 @@
       "title": "Development and validation of dynamic 5-year breast cancer risk model using repeated mammograms",
       "venue": "JCO Clinical Cancer Informatics",
       "year": 2024,
-      "design": "후향·검증 연구 (제목 기준 자동 분류)",
-      "result": "루닛 홈페이지 논문 목록에서 추가 — 초록 미검토",
-      "url": "https://www.lunit.io/ko/publication/development-and-validation-of-dynamic-5-year-breast-cancer-risk-model-using-repeated-mammograms/",
-      "vendor_list": "루닛"
+      "design": "전향 코호트(WashU) 개발 · 외부 검증(Emory) · 미국",
+      "result": "과거 3년 유방촬영 포함 시 5년 위험 AUC 0.80 vs 현재 촬영만 0.74",
+      "url": "https://doi.org/10.1200/cci-24-00200",
+      "vendor_list": "루닛",
+      "n": "개발 10,099명(유방암 478명), 외부 검증 18,360명(유방암 332명)",
+      "plain": "과거 여러 번의 유방촬영 영상을 함께 써서 향후 5년 유방암 위험을 예측하는 모델을 만든 연구입니다. 흑인 여성이 많이 포함된 두 미국 코호트에서, 과거 3년치 영상을 함께 쓰면 외부 검증 AUC가 0.80으로 현재 영상만 쓴 0.74보다 높았습니다. 추가 검진이나 예방이 필요한 고위험 여성을 찾는 데 도움이 될 수 있습니다.",
+      "expert": "자체 개발한 위험 예측 모델 연구로 검출용 제품 평가가 아님. 초록에 제품명이 없어 해당 제품 연구인지 원문 확인 필요.",
+      "lunit_list": "초록 확인"
      },
      {
       "title": "Artificial intelligence–based computer-aided diagnosis for breast cancer detection on digital mammography in Hong Kong",
       "venue": "Hong Kong Medical Journal",
       "year": 2024,
-      "design": "후향·검증 연구 (제목 기준 자동 분류)",
-      "result": "루닛 홈페이지 논문 목록에서 추가 — 초록 미검토",
-      "url": "https://www.lunit.io/ko/publication/artificial-intelligence-based-computer-aided-diagnosis-for-breast-cancer-detection-on-digital-mammography-in-hong-kong/",
-      "vendor_list": "루닛"
+      "design": "후향 · 홍콩 2개 3차 기관 · 유증상 클리닉 환자",
+      "result": "AI 이상점수 중앙값 95.6, 민감도 91.5%, 특이도 96.3%",
+      "url": "https://doi.org/10.12809/hkmj2310920",
+      "vendor_list": "루닛",
+      "n": "환자 398명, 유방암 414건",
+      "plain": "집단 검진이 없는 홍콩에서 증상이 있어 병원을 찾은 환자의 유방촬영에 상용 AI를 적용한 연구입니다. 유방암 414건에서 AI 이상점수 중앙값은 95.6이었고, 민감도 91.5%, 특이도 96.3%를 보였습니다. 만져지는 혹이거나 침윤암, 종괴·구조왜곡 형태일 때 점수가 더 높았습니다.",
+      "expert": "후향 연구이며 유증상 환자 대상이라 검진 환경에 일반화하기 어려움. 초록에 제품명이 없어 해당 제품 연구인지 원문 확인 필요.",
+      "lunit_list": "초록 확인"
      },
      {
       "title": "Deep Learning Algorithms for Breast Cancer Detection in a UK Screening Cohort: As Stand-alone Readers and Combined with Human Readers",
@@ -2542,17 +2605,21 @@
       "title": "Artificial Intelligence Algorithm for Subclinical Breast Cancer Detection",
       "venue": "JAMA Network Open",
       "year": 2024,
-      "design": "후향·검증 연구 (제목 기준 자동 분류)",
-      "result": "루닛 홈페이지 논문 목록에서 추가 — 초록 미검토",
-      "url": "https://www.lunit.io/ko/publication/artificial-intelligence-algorithm-for-subclinical-breast-cancer-detection/",
-      "vendor_list": "루닛"
+      "design": "후향 코호트 · 노르웨이 9개 유방센터 · 3회 연속 검진",
+      "result": "양측 유방 AI 점수 차이 AUC: 검진 발견암 0.63→0.72→0.96, 간격암 0.64→0.65→0.77",
+      "url": "https://doi.org/10.1001/jamanetworkopen.2024.37402",
+      "vendor_list": "루닛",
+      "n": "여성 116,495명(검진 발견암 1,265명, 간격암 342명)",
+      "plain": "Lunit INSIGHT MMG(v1.1.7.2)의 점수가 몇 년 뒤 생길 유방암을 미리 알려줄 수 있는지 노르웨이 검진 자료로 본 연구입니다. 나중에 검진에서 암이 발견된 여성은 양쪽 유방 간 AI 점수 차이가 첫 회 21.3, 둘째 회 30.7, 진단 회 79.0으로 커졌고, 암이 없던 여성은 약 9~10에 머물렀습니다. 점수 차이로 암을 구분하는 AUC는 검진 발견암 0.63·0.72·0.96, 간격암 0.64·0.65·0.77이었습니다. 진단 4~6년 전부터 점수가 높아 고위험 여성 선별에 쓸 수 있다는 결론입니다.",
+      "expert": "후향 연구이며 50~69세 노르웨이 여성에 한정, 조기 회차 AUC는 0.63~0.65로 낮음.",
+      "lunit_list": "초록 확인"
      },
      {
       "title": "Artificial intelligence as an initial reader for double reading in breast cancer screening: a prospective initial study of 32,822 mammograms of the Egyptian population",
       "venue": "Egyptian Journal of Radiology and Nuclear Medicine",
       "year": 2024,
       "design": "전향 연구 (제목 기준 자동 분류)",
-      "result": "루닛 홈페이지 논문 목록에서 추가 — 초록 미검토",
+      "result": "루닛 홈페이지 논문 목록에서 추가 — 초록 미확인 (Europe PMC 검색으로 초록을 찾지 못함, 원문 링크 참고)",
       "url": "https://www.lunit.io/ko/publication/artificial-intelligence-as-an-initial-reader-for-double-reading-in-breast-cancer-screening-a-prospective-initial-study-of-32822-mammograms-of-the-egyptian-population/",
       "vendor_list": "루닛"
      },
@@ -2625,7 +2692,7 @@
       "venue": "Radiology: Artificial Intelligence",
       "year": 2024,
       "design": "후향·검증 연구 (제목 기준 자동 분류)",
-      "result": "루닛 홈페이지 논문 목록에서 추가 — 초록 미검토",
+      "result": "루닛 홈페이지 논문 목록에서 추가 — 초록 미확인 (Europe PMC 검색으로 초록을 찾지 못함, 원문 링크 참고)",
       "url": "https://www.lunit.io/ko/publication/performance-of-an-ai-system-for-breast-cancer-detection-on-screening-mammograms-from-breastscreen-norway/",
       "vendor_list": "루닛"
      },
@@ -2646,37 +2713,53 @@
       "title": "Use of a commercial artificial intelligence-based mammography analysis software for improving breast ultrasound interpretations",
       "venue": "European Radiology",
       "year": 2024,
-      "design": "후향·검증 연구 (제목 기준 자동 분류)",
-      "result": "루닛 홈페이지 논문 목록에서 추가 — 초록 미검토",
-      "url": "https://www.lunit.io/ko/publication/use-of-a-commercial-artificial-intelligence-based-mammography-analysis-software-for-improving-breast-ultrasound-interpretations/",
-      "vendor_list": "루닛"
+      "design": "후향 · 단일기관 추정 · 개발/검증 코호트로 예측모델 구성",
+      "result": "AI 단독 AUROC 0.79; 통합 모델 AUROC 0.85(개발)·0.84(검증)로 비AI 모델(0.79·0.75)보다 우수",
+      "url": "https://doi.org/10.1007/s00330-024-10718-3",
+      "vendor_list": "루닛",
+      "n": "유방 1,109건(촬영 후 초음파 유도 생검)",
+      "plain": "유방촬영 AI 점수가 초음파에서 발견된 병변의 양성·악성 구분에 도움이 되는지 본 연구입니다. AI 점수 단독으로 양성과 암을 AUROC 0.79로 구분했습니다. 임상·영상 정보에 AI 점수를 더한 통합 모델은 개발 코호트 0.85, 검증 코호트 0.84로, AI 없는 모델(0.79, 0.75)보다 좋아 불필요한 생검을 줄일 가능성이 있습니다.",
+      "expert": "후향 연구이며 생검 시행 환자만 포함해 선택 편향 가능. 초록에 제품명이 없어 해당 제품 연구인지 원문 확인 필요.",
+      "lunit_list": "초록 확인"
      },
      {
       "title": "Diagnostic capabilities of artificial intelligence as an additional reader in a breast cancer screening program",
       "venue": "European Radiology",
       "year": 2024,
-      "design": "후향·검증 연구 (제목 기준 자동 분류)",
-      "result": "루닛 홈페이지 논문 목록에서 추가 — 초록 미검토",
-      "url": "https://www.lunit.io/ko/publication/diagnostic-capabilities-of-artificial-intelligence-as-an-additional-reader-in-a-breast-cancer-screening-program/",
-      "vendor_list": "루닛"
+      "design": "후향 · 10년 2인 판독 검진 프로그램 · 단일 프로그램",
+      "result": "AUC 89.6%, 최적 임계값에서 민감도 72.38%·특이도 92.86%; 분류 시나리오로 업무량 69.5% 감소",
+      "url": "https://doi.org/10.1007/s00330-024-10661-3",
+      "vendor_list": "루닛",
+      "n": "유방촬영 22,621건(8,825명) 중 분석 5,136건(4,282명, 유방암 105명)",
+      "plain": "검진 프로그램에서 AI를 추가 판독자로 썼을 때 암을 얼마나 일찍 찾을 수 있는지 본 연구입니다. AI의 AUC는 89.6%였고 민감도 72.38%, 특이도 92.86%였습니다. 검진 발견암의 83.82%, 간격암의 51.72%, 놓친 암의 50%를 찾았고, 24명은 평균 29.92개월 일찍 진단될 수 있었습니다. AI로 저위험을 걸러내는 방식은 업무량을 69.5% 줄일 수 있었습니다.",
+      "expert": "데이터 회수 문제로 전체의 약 4분의 1만 분석된 후향 연구이며 암 105명으로 소규모. 초록에 제품명이 없어 해당 제품 연구인지 원문 확인 필요.",
+      "lunit_list": "초록 확인"
      },
      {
       "title": "Mammography Breast Cancer Screening Triage Using Deep Learning: A UK Retrospective Study",
       "venue": "Radiology",
       "year": 2023,
-      "design": "후향·검증 연구 (제목 기준 자동 분류)",
-      "result": "루닛 홈페이지 논문 목록에서 추가 — 초록 미검토",
-      "url": "https://www.lunit.io/ko/publication/mammography-breast-cancer-screening-triage-using-deep-learning-a-uk-retrospective-study/",
-      "vendor_list": "루닛"
+      "design": "후향 · 영국 2개 검진 기관 · 상용 딥러닝 3종 비교",
+      "result": "정상 분류 시 35.0~55.6% 배제하며 검진 발견암 놓침 0~0.1%; 추가 소환으로 간격암 4.6~8.2% 포착",
+      "url": "https://doi.org/10.1148/radiol.231173",
+      "vendor_list": "루닛",
+      "n": "환자 78,849명(검진 발견암 887, 간격암 439, 다음 회차암 688)",
+      "plain": "유방촬영에서 정상을 AI로 걸러 업무를 줄이거나, 놓칠 수 있는 암을 추가로 표시할 수 있는지 영국 검진 자료로 본 연구입니다. 상용 AI 3종은 정상 걸러내기에서 촬영의 35.0~55.6%를 분류하면서 검진 발견암은 0~1건만 놓쳤습니다. 약 1% 추가 소환 방식으로 간격암의 4.6~8.2%, 다음 회차 암의 5.2~6.1%를 찾을 수 있었고, 두 방식을 합쳐도 특이도는 비열등했습니다.",
+      "expert": "후향 연구이며 제품이 익명(DL-1~3)이라 특정 제품 성능 확인 어려움. 초록에 제품명이 없어 해당 제품 연구인지 원문 확인 필요.",
+      "lunit_list": "초록 확인"
      },
      {
       "title": "Improving mammography interpretation for both novice and experienced readers: a comparative study of two commercial artificial intelligence software",
       "venue": "European Radiology",
       "year": 2023,
-      "design": "후향·검증 연구 (제목 기준 자동 분류)",
-      "result": "루닛 홈페이지 논문 목록에서 추가 — 초록 미검토",
-      "url": "https://www.lunit.io/ko/publication/improving-mammography-interpretation-for-both-novice-and-experienced-readers-a-comparative-study-of-two-commercial-artificial-intelligence-software/",
-      "vendor_list": "루닛"
+      "design": "후향 · 판독자 연구(숙련 2명·초보 2명, 상용 AI 2종 비교)",
+      "result": "초보 판독자 AUROC 0.86→0.90(AI-1, p=0.005)·0.91(AI-2); AI 종류 간 차이 없음",
+      "url": "https://doi.org/10.1007/s00330-023-10422-8",
+      "vendor_list": "루닛",
+      "n": "유방촬영 200건(암 80건)",
+      "plain": "상용 AI 2종이 초보·숙련 영상의의 유방촬영 판독에 도움이 되는지 본 연구입니다. 200건(암 80건)에서 초보 판독자의 평균 AUROC가 0.86에서 AI-1 사용 시 0.90, AI-2 사용 시 0.91로 올랐고, 숙련·초보 모두 민감도가 향상됐습니다. 어떤 AI를 쓰는지에 따른 성능 변화 차이는 없었습니다.",
+      "expert": "판독자 4명·200건의 소규모 연구이며 제품이 익명 처리됨. 초록에 제품명이 없어 해당 제품 연구인지 원문 확인 필요.",
+      "lunit_list": "초록 확인"
      },
      {
       "title": "Population-wide evaluation of artificial intelligence and radiologist assessment of screening mammograms",
@@ -2696,7 +2779,7 @@
       "venue": "British Journal of Radiology",
       "year": 2023,
       "design": "후향·검증 연구 (제목 기준 자동 분류)",
-      "result": "루닛 홈페이지 논문 목록에서 추가 — 초록 미검토",
+      "result": "루닛 홈페이지 논문 목록에서 추가 — 초록 미확인 (Europe PMC 검색으로 초록을 찾지 못함, 원문 링크 참고)",
       "url": "https://www.lunit.io/ko/publication/differences-and-similarities-in-false-interpretations-by-ai-cad-and-radiologists-in-screening-mammography/",
       "vendor_list": "루닛"
      },
@@ -2704,17 +2787,21 @@
       "title": "Artificial intelligence for breast cancer detection in screening mammography in Sweden: a prospective, population-based, paired-reader, non-inferiority study",
       "venue": "The Lancet Digital Health",
       "year": 2023,
-      "design": "전향 연구 (제목 기준 자동 분류)",
-      "result": "루닛 홈페이지 논문 목록에서 추가 — 초록 미검토",
-      "url": "https://www.lunit.io/ko/publication/artificial-intelligence-for-breast-cancer-detection-in-screening-mammography-in-sweden-a-prospective-population-based-paired-reader-non-inferiority-study/",
-      "vendor_list": "루닛"
+      "design": "전향 · 인구기반 · 쌍판독 비열등성 연구(ScreenTrustCAD) · 스웨덴 단일 병원",
+      "result": "영상의 1명+AI 이중판독이 영상의 2명 대비 비열등(261 vs 250건, 상대비 1.04)",
+      "url": "https://doi.org/10.1016/s2589-7500(23)00153-x",
+      "vendor_list": "루닛",
+      "n": "여성 55,581명(검진 발견 유방암 269명)",
+      "plain": "스웨덴 실제 검진 현장에서 AI를 독립 판독자로 쓴 전향 연구입니다. 55,581명 중 영상의 1명+AI 판독은 영상의 2명 판독보다 암을 4% 더 찾으며(261 vs 250건, 상대비 1.04) 뒤지지 않았습니다. AI 단독 판독(246건, 0.98)과 영상의 2명+AI 3중 판독(269건, 1.08)도 비열등했습니다.",
+      "expert": "단일 병원 연구이며 Lunit이 연구비를 지원함. 초록에 제품명이 없어 해당 제품 연구인지 원문 확인 필요.",
+      "lunit_list": "초록 확인"
      },
      {
       "title": "Performance of a Breast Cancer Detection AI Algorithm Using the Personal Performance in Mammographic Screening Scheme",
       "venue": "Radiology",
       "year": 2023,
       "design": "후향·검증 연구 (제목 기준 자동 분류)",
-      "result": "루닛 홈페이지 논문 목록에서 추가 — 초록 미검토",
+      "result": "루닛 홈페이지 논문 목록에서 추가 — 초록 미확인 (Europe PMC 검색으로 초록을 찾지 못함, 원문 링크 참고)",
       "url": "https://www.lunit.io/ko/publication/performance-of-a-breast-cancer-detection-ai-algorithm-using-the-personal-performance-in-mammographic-screening-scheme/",
       "vendor_list": "루닛"
      },
@@ -2723,7 +2810,7 @@
       "venue": "Journal of the Korean Society for Breast Screening",
       "year": 2023,
       "design": "후향·검증 연구 (제목 기준 자동 분류)",
-      "result": "루닛 홈페이지 논문 목록에서 추가 — 초록 미검토",
+      "result": "루닛 홈페이지 논문 목록에서 추가 — 초록 미확인 (Europe PMC 검색으로 초록을 찾지 못함, 원문 링크 참고)",
       "url": "https://www.lunit.io/ko/publication/one-on-one-comparison-between-conventional-cad-and-ai-cad-applied-to-screening-mammography/",
       "vendor_list": "루닛"
      },
@@ -2731,35 +2818,47 @@
       "title": "Consistency of Artificial Intelligence (AI)‑based Diagnostic Support Software in Short‑term Digital Mammography Reimaging After Core Needle Biopsy",
       "venue": "Journal of Digital Imaging",
       "year": 2023,
-      "design": "후향·검증 연구 (제목 기준 자동 분류)",
-      "result": "루닛 홈페이지 논문 목록에서 추가 — 초록 미검토",
-      "url": "https://www.lunit.io/ko/publication/consistency-of-artificial-intelligence-ai%e2%80%91based-diagnostic-support-software-in-short%e2%80%91term-digital-mammography-reimaging-after-core-needle-biopsy/",
-      "vendor_list": "루닛"
+      "design": "후향 · 단일기관 추정 · 생검 전후 연속 촬영 일관성 평가",
+      "result": "AI 점수 악성 91.97·87.13 vs 양성/정상 0.48·0.62(P<0.0001); 연속 촬영 간 점수 차이 없음",
+      "url": "https://doi.org/10.1007/s10278-023-00863-4",
+      "vendor_list": "루닛",
+      "n": "여성 276명, 유방 550건",
+      "plain": "유방 바늘 생검 후 3개월 안에 다시 찍은 유방촬영에서도 AI 점수가 일관되게 나오는지 본 연구입니다. 악성은 첫 촬영 91.97, 두 번째 87.13점이었고 양성/정상은 0.48, 0.62점으로 뚜렷이 구분됐습니다. 두 촬영 간 점수 차이는 유의하지 않았고, 생검 여부에 따른 차이는 아주 작았습니다(-0.25 vs 0.07). 생검 후에도 AI 결과는 비교적 일관적이었습니다.",
+      "expert": "후향·단일 집단(수술 환자) 연구. 초록에 제품명이 없어 해당 제품 연구인지 원문 확인 필요.",
+      "lunit_list": "초록 확인"
      },
      {
       "title": "Effect of artificial intelligence–based computer-aided diagnosis on the screening outcomes of digital mammography: a matched cohort study",
       "venue": "European Radiology",
       "year": 2023,
-      "design": "후향·검증 연구 (제목 기준 자동 분류)",
-      "result": "루닛 홈페이지 논문 목록에서 추가 — 초록 미검토",
-      "url": "https://www.lunit.io/ko/publication/effect-of-artificial-intelligence-based-computer-aided-diagnosis-on-the-screening-outcomes-of-digital-mammography-a-matched-cohort-study/",
-      "vendor_list": "루닛"
+      "design": "후향 · 단일 3차 기관 · 성향점수 매칭 코호트(한국)",
+      "result": "AI 보조 시 특이도 96% vs 91.6% 향상, 암 발견율·민감도는 차이 없음",
+      "url": "https://doi.org/10.1007/s00330-023-09692-z",
+      "vendor_list": "루닛",
+      "n": "여성 3,158명(AI 사용 1,579 vs 미사용 1,579)",
+      "plain": "한국 3차 병원에서 단일 판독 유방촬영 검진에 AI를 보조로 썼을 때 결과가 달라지는지 본 연구입니다. 나이·유방 밀도 등을 맞춘 각 1,579명을 비교한 결과, AI를 쓰면 특이도가 91.6%에서 96%로 올라 불필요한 재검 소환이 줄었습니다. 암 발견율, 민감도, 생검 양성예측도는 차이가 없었습니다.",
+      "expert": "후향·단일기관 연구이며 시기가 달라 기간 효과 가능. 초록에 제품명이 없어 해당 제품 연구인지 원문 확인 필요.",
+      "lunit_list": "초록 확인"
      },
      {
       "title": "Implications for downstream workload based on calibrating an artificial intelligence detection algorithm by standalone-reader or combined-reader sensitivity matching",
       "venue": "International Journal of Tuberculosis and Lung Disease",
       "year": 2023,
-      "design": "후향·검증 연구 (제목 기준 자동 분류)",
-      "result": "루닛 홈페이지 논문 목록에서 추가 — 초록 미검토",
-      "url": "https://www.lunit.io/ko/publication/implications-for-downstream-workload-based-on-calibrating-an-artificial-intelligence-detection-algorithm-by-standalone-reader-or-combined-reader-sensitivity-matching/",
-      "vendor_list": "루닛"
+      "design": "후향 · 스웨덴 스톡홀름 · 사례-대조(Philips 장비)",
+      "result": "판독자1+AI 민감도 82.4%(단독 매칭, 이상판정률 12.6%) vs 78.6%(결합 매칭, 7.0%)",
+      "url": "https://doi.org/10.1117/1.jmi.10.s2.s22405",
+      "vendor_list": "루닛",
+      "n": "유방암 1,684건, 건강 대조 5,024건",
+      "plain": "이중판독에서 AI가 한 명을 대신할 때 AI의 기준점을 어떻게 정하느냐에 따라 업무량이 달라지는지 본 연구입니다. 판독자 1, 2, 둘 합산의 민감도는 69.7%, 75.6%, 78.6%였습니다. AI 단독 성능을 사람과 맞추면 판독자1+AI 민감도 82.4%에 이상 판정률 12.6%로 후속 업무가 거의 두 배가 되었고, 결합 민감도를 맞추면 78.6%에 7.0%로 약 15% 증가에 그쳤습니다.",
+      "expert": "후향 사례-대조 연구로 대조군을 업샘플링했고 단일 장비 제조사에 한정.",
+      "lunit_list": "초록 확인"
      },
      {
       "title": "Use of Artificial Intelligence for Reducing Unnecessary Recalls at Screening Mammography: A Simulation Study",
       "venue": "Korean Journal of Radiology",
       "year": 2022,
       "design": "후향·검증 연구 (제목 기준 자동 분류)",
-      "result": "루닛 홈페이지 논문 목록에서 추가 — 초록 미검토",
+      "result": "루닛 홈페이지 논문 목록에서 추가 — 초록 미확인 (Europe PMC 검색으로 초록을 찾지 못함, 원문 링크 참고)",
       "url": "https://www.lunit.io/ko/publication/use-of-artificial-intelligence-for-reducing-unnecessary-recalls-at-screening-mammography-a-simulation-study/",
       "vendor_list": "루닛"
      },
@@ -2768,7 +2867,7 @@
       "venue": "Acta Radiologica",
       "year": 2022,
       "design": "후향·검증 연구 (제목 기준 자동 분류)",
-      "result": "루닛 홈페이지 논문 목록에서 추가 — 초록 미검토",
+      "result": "루닛 홈페이지 논문 목록에서 추가 — 초록 미확인 (Europe PMC 검색으로 초록을 찾지 못함, 원문 링크 참고)",
       "url": "https://www.lunit.io/ko/publication/artificial-intelligence-assistance-for-women-who-had-spot-compression-view-reducing-recall-rates-for-digital-mammography/",
       "vendor_list": "루닛"
      },
@@ -2777,7 +2876,7 @@
       "venue": "Egyptian Journal of Radiology and Nuclear Medicine",
       "year": 2022,
       "design": "후향·검증 연구 (제목 기준 자동 분류)",
-      "result": "루닛 홈페이지 논문 목록에서 추가 — 초록 미검토",
+      "result": "루닛 홈페이지 논문 목록에서 추가 — 초록 미확인 (Europe PMC 검색으로 초록을 찾지 못함, 원문 링크 참고)",
       "url": "https://www.lunit.io/ko/publication/does-artificial-intelligence-aid-in-the-detection-of-different-types-of-breast-cancer/",
       "vendor_list": "루닛"
      },
@@ -2876,28 +2975,40 @@
       "title": "External Evaluation of 3 Commercial Artificial Intelligence Algorithms for Independent Assessment of Screening Mammograms",
       "venue": "JAMA Oncology",
       "year": 2020,
-      "design": "후향·검증 연구 (제목 기준 자동 분류)",
-      "result": "루닛 홈페이지 논문 목록에서 추가 — 초록 미검토",
-      "url": "https://www.lunit.io/ko/publication/external-evaluation-of-3-commercial-artificial-intelligence-algorithms-for-independent-assessment-of-screening-mammograms/",
-      "vendor_list": "루닛"
+      "design": "후향 · 사례-대조 · 스웨덴 단일 학술병원 · 상용 AI 3종 외부 평가",
+      "result": "AUC AI-1 0.956, AI-2 0.922, AI-3 0.920; 영상의 특이도에서 AI-1 민감도 81.9% vs 1차 판독자 77.4%",
+      "url": "https://doi.org/10.1001/jamaoncol.2020.3321",
+      "vendor_list": "루닛",
+      "n": "여성 8,805명(유방암 739명, 대조 8,066명)",
+      "plain": "상용 유방촬영 AI 3종을 독립 판독자로 외부 평가한 연구입니다. AUC는 AI-1 0.956, AI-2 0.922, AI-3 0.920이었고, 영상의와 같은 특이도(96.6%)에서 민감도는 AI-1 81.9%, AI-2 67.0%, AI-3 67.4%, 1차 판독자 77.4%, 2차 판독자 80.1%였습니다. AI-1과 1차 판독자를 합치면 특이도 93.0%에서 민감도 88.6%로 가장 높았습니다.",
+      "expert": "후향 사례-대조 설계이며 제품이 익명(AI-1~3)으로 표기됨. 초록에 제품명이 없어 해당 제품 연구인지 원문 확인 필요.",
+      "lunit_list": "초록 확인"
      },
      {
       "title": "Changes in cancer detection and false-positive recall in mammography using artificial intelligence: a retrospective, multireader study",
       "venue": "The Lancet Digital Health",
       "year": 2020,
-      "design": "후향·검증 연구 (제목 기준 자동 분류)",
-      "result": "루닛 홈페이지 논문 목록에서 추가 — 초록 미검토",
-      "url": "https://www.lunit.io/ko/publication/changes-in-cancer-detection-and-false-positive-recall-in-mammography-using-artificial-intelligence-a-retrospective-multireader-study/",
-      "vendor_list": "루닛"
+      "design": "후향 · 한국·미국·영국 5개 기관 개발 · 다기관 관찰자 맹검 판독자 연구(영상의 14명)",
+      "result": "AI 단독 AUROC 0.959(한국 0.970·미국 0.953·영국 0.938); 판독자 연구 AI 0.940 vs 영상의 0.810",
+      "url": "https://doi.org/10.1016/s2589-7500(20)30003-0",
+      "vendor_list": "루닛",
+      "n": "개발 170,230건; 판독자 연구 320건(암 160)",
+      "plain": "대규모 유방촬영 데이터로 유방암 진단 AI를 개발하고 영상의에게 도움이 되는지 본 연구입니다. AI 단독 AUROC는 0.959였고 국가별로 한국 0.970, 미국 0.953, 영국 0.938이었습니다. 판독자 연구에서 AI는 0.940으로 AI 없이 판독한 영상의 14명(0.810)보다 높았고, AI 보조 시 영상의 성능이 유의하게 향상됐습니다.",
+      "expert": "개발사(Lunit) 지원 개발 연구로 후향·농축된 판독 세트 사용. 초록에 제품명이 없어 해당 제품 연구인지 원문 확인 필요.",
+      "lunit_list": "초록 확인"
      },
      {
       "title": "Applying Data-driven Imaging Biomarker in Mammography for Breast Cancer Screening: Preliminary Study",
       "venue": "Scientific Reports",
       "year": 2018,
-      "design": "후향·검증 연구 (제목 기준 자동 분류)",
-      "result": "루닛 홈페이지 논문 목록에서 추가 — 초록 미검토",
-      "url": "https://www.lunit.io/ko/publication/applying-data-driven-imaging-biomarker-in-mammography-for-breast-cancer-screening-preliminary-study/",
-      "vendor_list": "루닛"
+      "design": "후향 · 5개 기관 · 알고리즘 개발 예비 연구",
+      "result": "검증/시험 세트 AUC 0.903/0.906, 민감도 75.6%/76.1%, 특이도 90.2%/88.5%",
+      "url": "https://doi.org/10.1038/s41598-018-21215-1",
+      "vendor_list": "루닛",
+      "n": "디지털 유방촬영 29,107건(암 4,339, 정상 24,768)",
+      "plain": "딥러닝으로 유방촬영에서 유방암 확률을 추정하는 영상 바이오마커(DIB-MG)의 가능성을 본 초기 연구입니다. 5개 기관의 29,107건으로 학습했고, 검증·시험 세트에서 AUC 0.903·0.906, 민감도 75.6%·76.1%, 특이도 90.2%·88.5%를 보였습니다. 유방암 검진 도구로서 가능성을 보여주었습니다.",
+      "expert": "초기 개발 단계 예비 연구로 외부 검증이 없음. 초록에 제품명이 없어 해당 제품 연구인지 원문 확인 필요.",
+      "lunit_list": "초록 확인"
      }
     ],
     "metrics": {
@@ -3209,7 +3320,7 @@
       "venue": "European Journal of Nuclear Medicine and Molecular Imaging",
       "year": 2025,
       "design": "후향·검증 연구 (제목 기준 자동 분류)",
-      "result": "코어라인소프트 홈페이지 논문 목록에서 추가 — 초록 미검토",
+      "result": "코어라인소프트 홈페이지 논문 목록에서 추가 — 초록 미확인 (Europe PMC 검색으로 초록을 찾지 못함, 원문 링크 참고)",
       "url": "https://link.springer.com/article/10.1007/s00259-024-06948-8",
       "vendor_list": "코어라인소프트"
      },
@@ -3218,7 +3329,7 @@
       "venue": "Circulation: Cardiovascular Quality and Outcomes",
       "year": 2025,
       "design": "후향·검증 연구 (제목 기준 자동 분류)",
-      "result": "코어라인소프트 홈페이지 논문 목록에서 추가 — 초록 미검토",
+      "result": "코어라인소프트 홈페이지 논문 목록에서 추가 — 초록 미확인 (Europe PMC 검색으로 초록을 찾지 못함, 원문 링크 참고)",
       "url": "https://www.ahajournals.org/doi/10.1161/CIRCOUTCOMES.124.011656",
       "vendor_list": "코어라인소프트"
      },
@@ -3227,7 +3338,7 @@
       "venue": "International Journal of Radiation Oncology, Biology, Physics",
       "year": 2026,
       "design": "후향·검증 연구 (제목 기준 자동 분류)",
-      "result": "코어라인소프트 홈페이지 논문 목록에서 추가 — 초록 미검토",
+      "result": "코어라인소프트 홈페이지 논문 목록에서 추가 — 초록 미확인 (Europe PMC 검색으로 초록을 찾지 못함, 원문 링크 참고)",
       "url": "https://corelinesoft.com/en/publications/coronary-calcium-lung-cancer-radiotherapy-mace/",
       "vendor_list": "코어라인소프트"
      },
@@ -3970,7 +4081,7 @@
       "venue": "European Radiology Experimental",
       "year": 2026,
       "design": "후향·검증 연구 (제목 기준 자동 분류)",
-      "result": "휴런 홈페이지 논문 목록에서 추가 — 초록 미검토",
+      "result": "휴런 홈페이지 논문 목록에서 추가 — 초록 미확인 (Europe PMC 검색으로 초록을 찾지 못함, 원문 링크 참고)",
       "url": "https://iheuron.com/en/contents/resources_publications_detail?no=54",
       "vendor_list": "휴런"
      },
@@ -4004,17 +4115,21 @@
       "title": "Neuromelanin-sensitive MRI for identifying dopamine transporter imaging abnormality risk in idiopathic rapid eye movement sleep behavior disorder",
       "venue": "Brain Imaging and Behavior",
       "year": 2026,
-      "design": "후향·검증 연구 (제목 기준 자동 분류)",
-      "result": "휴런 홈페이지 논문 목록에서 추가 — 초록 미검토",
-      "url": "https://iheuron.com/contents/resources_publications_detail?no=52",
-      "vendor_list": "휴런"
+      "design": "후향+전향 혼합 · 단일기관 추정 · 진단정확도 연구",
+      "result": "DaT 이상 구분 AUC NM 부피 0.73, SNR 0.75",
+      "url": "https://doi.org/10.1007/s11682-026-01176-0",
+      "vendor_list": "휴런",
+      "n": "iRBD 환자 66명, 건강 대조 30명",
+      "plain": "렘수면행동장애 환자에서 신경멜라닌 MRI가 도파민 신경 손상(DaT PET 이상)을 미리 가려낼 수 있는지 본 연구입니다. 환자 66명 중 37명(56.1%)이 PET 이상이었고, 이들은 흑질의 신경멜라닌 지표가 건강인보다 낮았습니다. 특히 연합·변연 영역의 부피와 신호대잡음비가 PET 정상 환자보다 낮았고, 구분 AUC는 0.73·0.75로 보통 수준이었습니다.",
+      "expert": "소규모 연구이며 반자동 템플릿 방법을 사용해 AI 제품 평가가 아님. 초록에 제품명이 없어 해당 제품 연구인지 원문 확인 필요.",
+      "lunit_list": "초록 확인"
      },
      {
       "title": "Neuromelanin imaging outperforms free water imaging in diagnosing early Parkinson’s disease: a comparative MRI study",
       "venue": "npj Parkinson’s Diseas",
       "year": 2026,
       "design": "후향·검증 연구 (제목 기준 자동 분류)",
-      "result": "휴런 홈페이지 논문 목록에서 추가 — 초록 미검토",
+      "result": "휴런 홈페이지 논문 목록에서 추가 — 초록 미확인 (Europe PMC 검색으로 초록을 찾지 못함, 원문 링크 참고)",
       "url": "https://iheuron.com/contents/resources_publications_detail?no=50",
       "vendor_list": "휴런"
      },
@@ -4023,7 +4138,7 @@
       "venue": "Frontiers in Public Health",
       "year": 2025,
       "design": "설계 확인 필요 (제목만으로 분류 불가)",
-      "result": "휴런 홈페이지 논문 목록에서 추가 — 초록 미검토",
+      "result": "휴런 홈페이지 논문 목록에서 추가 — 초록 미확인 (Europe PMC 검색으로 초록을 찾지 못함, 원문 링크 참고)",
       "url": "https://iheuron.com/contents/resources_publications_detail?no=48",
       "vendor_list": "휴런"
      },
@@ -4031,17 +4146,21 @@
       "title": "Effect of Deep Learning-Based Artificial Intelligence on Radiologists’ Performance in Identifying Nigrosome 1 Abnormalities on Susceptibility Map-Weighted Imaging",
       "venue": "Korean Journal of Radiology",
       "year": 2025,
-      "design": "후향·검증 연구 (제목 기준 자동 분류)",
-      "result": "휴런 홈페이지 논문 목록에서 추가 — 초록 미검토",
-      "url": "https://iheuron.com/contents/resources_publications_detail?no=47",
-      "vendor_list": "휴런"
+      "design": "후향 · 진단 사례-대조 · 판독자 교차 연구(영상의 4명)",
+      "result": "AI 보조 시 특이도 0.86→0.94 등 3명에서 향상, Fleiss 카파 0.73→0.87",
+      "url": "https://doi.org/10.3348/kjr.2025.0208",
+      "vendor_list": "휴런",
+      "n": "SMwI 139건(파킨슨병 59명, 건강인 80명)",
+      "plain": "Heuron의 AI(버전 1.0.1.0)가 MRI에서 파킨슨병 관련 흑질 이상(나이그로솜1)을 판독하는 영상의에게 도움이 되는지 본 연구입니다. AI를 쓰면 판독자 3명의 특이도가 0.86→0.94, 0.91→0.97, 0.90→0.97로 올랐고, 판독자 간 일치도도 0.73에서 0.87로 높아졌습니다. 경험이 적은 전공의의 개선 폭(NRI 12.8%)이 숙련자(0.8%)보다 컸습니다.",
+      "expert": "후향·소규모(139건, 판독자 4명) 사례-대조 연구로 실제 임상 유병률을 반영하지 못함. 초록에 제품명 IPD는 명시되지 않아 해당 제품 연구인지 원문 확인 필요.",
+      "lunit_list": "초록 확인"
      },
      {
       "title": "Classification of Parkinson’s disease by deep learning on midbrain MRI",
       "venue": "Frontiers in Aging Neuroscience",
       "year": 2024,
       "design": "후향·검증 연구 (제목 기준 자동 분류)",
-      "result": "휴런 홈페이지 논문 목록에서 추가 — 초록 미검토",
+      "result": "휴런 홈페이지 논문 목록에서 추가 — 초록 미확인 (Europe PMC 검색으로 초록을 찾지 못함, 원문 링크 참고)",
       "url": "https://iheuron.com/contents/resources_publications_detail?no=45",
       "vendor_list": "휴런"
      },
@@ -4049,17 +4168,21 @@
       "title": "Comparison of automated quantification of amyloid deposition between PMOD and Heuron",
       "venue": "Scientific Reports",
       "year": 2023,
-      "design": "후향·검증 연구 (제목 기준 자동 분류)",
-      "result": "휴런 홈페이지 논문 목록에서 추가 — 초록 미검토",
-      "url": "https://iheuron.com/contents/resources_publications_detail?no=43",
-      "vendor_list": "휴런"
+      "design": "후향 · 단일기관 추정 · 소프트웨어 간 비교(아밀로이드 PET)",
+      "result": "Heuron SUVR이 PMOD보다 대부분 높았으나(p<0.001) 상호 대체 가능, 시각 양성 판별 성능 차이 없음(p=0.948)",
+      "url": "https://doi.org/10.1038/s41598-023-36986-5",
+      "vendor_list": "휴런",
+      "n": "환자 408명",
+      "plain": "뇌 아밀로이드 PET 영상의 정량 소프트웨어인 Heuron과 PMOD를 408명 데이터로 비교한 연구입니다. Heuron은 대부분 부위에서 수치(SUVR)가 더 높게 나왔지만, 두 방법은 서로 바꿔 쓸 수 있는 수준이었습니다. 아밀로이드 양성 여부 판별 성능도 차이가 없었습니다(p=0.948).",
+      "expert": "아밀로이드 PET 정량 소프트웨어 연구로 파킨슨병 진단 제품(IPD)과는 다른 기능. 초록에 제품명 IPD가 없어 해당 제품 연구인지 원문 확인 필요.",
+      "lunit_list": "초록 확인"
      },
      {
       "title": "Diagnostic performance of a high-spatial-resolution voxelwise analysis of neuromelanin-sensitive imaging in early-stage idiopathic Parkinson’s disease",
       "venue": "BMC Medical Imaging",
       "year": 2023,
       "design": "후향·검증 연구 (제목 기준 자동 분류)",
-      "result": "휴런 홈페이지 논문 목록에서 추가 — 초록 미검토",
+      "result": "휴런 홈페이지 논문 목록에서 추가 — 초록 미확인 (Europe PMC 검색으로 초록을 찾지 못함, 원문 링크 참고)",
       "url": "https://iheuron.com/contents/resources_publications_detail?no=41",
       "vendor_list": "휴런"
      },
@@ -4067,17 +4190,21 @@
       "title": "Sandwich spatial saturation for neuromelanin-sensitive MRI: Development and multi-center trial",
       "venue": "NeuroImage",
       "year": 2022,
-      "design": "후향·검증 연구 (제목 기준 자동 분류)",
-      "result": "휴런 홈페이지 논문 목록에서 추가 — 초록 미검토",
-      "url": "https://iheuron.com/contents/resources_publications_detail?no=39",
-      "vendor_list": "휴런"
+      "design": "기술 개발 · 다기관·다제조사(3개 벤더) MRI 실험",
+      "result": "sandwichNM 대비율 23.6% vs MT-TSE 20.6%·MT-GRE 17.4%; 벤더 간 편차 대폭 감소",
+      "url": "https://doi.org/10.1016/j.neuroimage.2022.119706",
+      "vendor_list": "휴런",
+      "n": "다제조사 실험 대상자 4명",
+      "plain": "신경멜라닌을 MRI로 더 선명하고 일정하게 보는 새 촬영법(sandwichNM)을 개발한 연구입니다. 대비율이 23.6%로 기존 방법(20.6%, 17.4%)보다 높았습니다. 3개 MRI 제조사에서 평균 대비율 27~28%로 일정했고, 개인별 벤더 간 편차도 0.9~1.5%로 기존 방법(4.0~8.1%)보다 훨씬 작았습니다.",
+      "expert": "MRI 촬영 기법 개발 연구로 AI 진단 성능 근거가 아니며 대상자가 매우 적음. 초록에 제품명이 없어 해당 제품 연구인지 원문 확인 필요.",
+      "lunit_list": "초록 확인"
      },
      {
       "title": "Correlation Between Neuromelanin-Sensitive MRI and 18F-FP-CIT PET in Early-Stage Parkinson’s Disease: Utility of a Voxel-Wise Analysis by Using High-Spatial-Resolution MRI",
       "venue": "Clinical Neurology",
       "year": 2022,
       "design": "후향·검증 연구 (제목 기준 자동 분류)",
-      "result": "휴런 홈페이지 논문 목록에서 추가 — 초록 미검토",
+      "result": "휴런 홈페이지 논문 목록에서 추가 — 초록 미확인 (Europe PMC 검색으로 초록을 찾지 못함, 원문 링크 참고)",
       "url": "https://iheuron.com/contents/resources_publications_detail?no=38",
       "vendor_list": "휴런"
      },
@@ -4085,26 +4212,34 @@
       "title": "A prospective multi-centre study of susceptibility map-weighted MRI for the diagnosis of neurodegenerative parkinsonism",
       "venue": "European Radiology",
       "year": 2022,
-      "design": "전향 연구 (제목 기준 자동 분류)",
-      "result": "휴런 홈페이지 논문 목록에서 추가 — 초록 미검토",
-      "url": "https://iheuron.com/contents/resources_publications_detail?no=37",
-      "vendor_list": "휴런"
+      "design": "전향 · 다기관(10개 병원, 3개 MRI 제조사) · 진단정확도 연구",
+      "result": "환자 단위 민감도 99.4%, 특이도 95.2%, 정확도 97.7%; 판독자 일치도 0.942",
+      "url": "https://doi.org/10.1007/s00330-021-08454-z",
+      "vendor_list": "휴런",
+      "n": "257명(신경퇴행성 파킨슨증 157, 비퇴행성 54, 건강인 46)",
+      "plain": "MRI의 SMwI 촬영으로 신경퇴행성 파킨슨증을 진단하는 성능을 10개 병원에서 도파민 PET와 비교한 전향 연구입니다. 257명에서 사람 판독 기준 민감도 99.4%, 특이도 95.2%, 정확도 97.7%(흑질 단위 97.9%·95.9%·97.1%)였고, PET 결과와 유의한 차이가 없었습니다. 판독자 간 일치도도 0.92~0.94로 높았습니다.",
+      "expert": "AI가 아닌 사람 판독의 SMwI 성능 연구로 제품 자체의 근거는 간접적임. 초록에 제품명이 없어 해당 제품 연구인지 원문 확인 필요.",
+      "lunit_list": "초록 확인"
      },
      {
       "title": "Automated assessment of the substantia nigra on susceptibility map-weighted imaging using deep convolutional neural networks for diagnosis of Idiopathic Parkinson's disease",
       "venue": "Parkinsonism & Related Disorders",
       "year": 2021,
-      "design": "후향·검증 연구 (제목 기준 자동 분류)",
-      "result": "휴런 홈페이지 논문 목록에서 추가 — 초록 미검토",
-      "url": "https://iheuron.com/contents/resources_publications_detail?no=35",
-      "vendor_list": "휴런"
+      "design": "후향 · 내부(단일기관) + 외부(3개 기관) 검증 · 알고리즘 개발",
+      "result": "AUC 내부 0.9534(AI) vs 0.9622(전문의), 외부 0.9208 vs 0.9367로 차이 없음",
+      "url": "https://doi.org/10.1016/j.parkreldis.2021.03.004",
+      "vendor_list": "휴런",
+      "n": "내부 IPD 267명·대조 160명, 외부 IPD 24명·대조 27명",
+      "plain": "MRI(SMwI)에서 나이그로솜1 이상을 자동 판단해 특발성 파킨슨병을 진단하는 딥러닝 알고리즘을 개발한 연구입니다. 도파민 수송체 영상을 기준으로, AI의 AUC는 내부 검증 0.9534, 외부 검증 0.9208로 숙련 신경영상의(0.9622, 0.9367)와 유의한 차이가 없었습니다.",
+      "expert": "후향 연구이며 외부 검증 규모가 작음(51명). 초록에 제품명이 없어 해당 제품 연구인지 원문 확인 필요.",
+      "lunit_list": "초록 확인"
      },
      {
       "title": "Early-stage Parkinson's disease: Abnormal nigrosome 1 and 2 revealed by a voxelwise analysis of neuromelanin-sensitive MRI",
       "venue": "Human Brain Mapping",
       "year": 2021,
       "design": "후향·검증 연구 (제목 기준 자동 분류)",
-      "result": "휴런 홈페이지 논문 목록에서 추가 — 초록 미검토",
+      "result": "휴런 홈페이지 논문 목록에서 추가 — 초록 미확인 (Europe PMC 검색으로 초록을 찾지 못함, 원문 링크 참고)",
       "url": "https://iheuron.com/contents/resources_publications_detail?no=34",
       "vendor_list": "휴런"
      },
@@ -4113,7 +4248,7 @@
       "venue": "Americal Journal of Neuroradiology",
       "year": 2015,
       "design": "후향·검증 연구 (제목 기준 자동 분류)",
-      "result": "휴런 홈페이지 논문 목록에서 추가 — 초록 미검토",
+      "result": "휴런 홈페이지 논문 목록에서 추가 — 초록 미확인 (Europe PMC 검색으로 초록을 찾지 못함, 원문 링크 참고)",
       "url": "https://iheuron.com/contents/resources_publications_detail?no=32",
       "vendor_list": "휴런"
      },
@@ -4122,7 +4257,7 @@
       "venue": "Radiology",
       "year": 2015,
       "design": "후향·검증 연구 (제목 기준 자동 분류)",
-      "result": "휴런 홈페이지 논문 목록에서 추가 — 초록 미검토",
+      "result": "휴런 홈페이지 논문 목록에서 추가 — 초록 미확인 (Europe PMC 검색으로 초록을 찾지 못함, 원문 링크 참고)",
       "url": "https://iheuron.com/contents/resources_publications_detail?no=24",
       "vendor_list": "휴런"
      }
@@ -4838,7 +4973,7 @@
       "venue": "RSNA 2017",
       "year": 2017,
       "design": "후향·검증 연구 (제목 기준 자동 분류)",
-      "result": "뷰노 홈페이지 논문 목록에서 추가 — 초록 미검토",
+      "result": "뷰노 홈페이지 논문 목록에서 추가 — 초록 미확인 (Europe PMC 검색으로 초록을 찾지 못함, 원문 링크 참고)",
       "url": "https://archive.rsna.org/2017/17040815.html",
       "vendor_list": "뷰노"
      },

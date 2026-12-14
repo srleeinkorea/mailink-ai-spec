@@ -218,6 +218,10 @@ def main():
 
     import re as _re
     for p in products:
+        for s in (p.get("evidence") or {}).get("studies") or []:
+            if "초록 미검토" in (s.get("result") or "") and not s.get("plain"):
+                s["result"] = s["result"].replace("초록 미검토", "초록 미확인 (Europe PMC 검색으로 초록을 찾지 못함, 원문 링크 참고)")
+    for p in products:
         t = p.setdefault("technical", {})
         v = t.get("input_format") or ""
         if v and (not _re.search(r"DICOM|DCM|PNG|JPE?G|HL7|XML|CSV|SCP|EDF|BMP|TIFF|MP4|AVI|raw", v, _re.I) or "미공개" in v):
