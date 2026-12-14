@@ -2,6 +2,7 @@
 
 사용법: python scripts/build.py
 """
+import json
 from collections import Counter
 from pathlib import Path
 
@@ -103,6 +104,9 @@ def main():
     pre, rest = text.split(START, 1)
     _, post = rest.split(END, 1)
     README.write_text(f"{pre}{START}\n{summary_table(products)}{END}{post}", encoding="utf-8")
+
+    (ROOT / "products.json").write_text(
+        json.dumps({"products": products}, ensure_ascii=False, indent=1), encoding="utf-8")
 
     print(f"{len(products)} products | " + ", ".join(f"{k} {n}" for k, n in
           Counter(p["regulatory"]["kr_status"] for p in products).most_common()))

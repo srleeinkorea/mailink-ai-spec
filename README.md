@@ -92,3 +92,5 @@ python scripts/build.py
 
 - Health AI Register는 CE 인증 제품 중심 레지스트리로, 본 목록 중 등재 확인 제품은 mai:BoneAge 1건
 - 인허가 등급·성능 값은 각 제조사 공식 자료로 최종 검증 필요
+
+🌐 **사이트:** https://srleeinkorea.github.io/mailink-ai-spec/

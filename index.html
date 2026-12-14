@@ -1,0 +1,335 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>maiLink AI 스펙</title>
+<meta name="description" content="마이허브 maiLink 연동 의료 AI 제품 스펙 비교">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+:root{
+  --bg:#f6f7f9; --surface:#fff; --surface-2:#f1f3f6; --line:#e3e6eb; --line-2:#d3d8df;
+  --text:#14181f; --text-2:#4a5260; --text-3:#7c8492;
+  --accent:#0f6e6a; --accent-soft:#e2f1ef; --accent-text:#0b5653;
+  --na:#a3a9b3;
+  --shadow:0 1px 2px rgba(16,24,40,.04),0 1px 3px rgba(16,24,40,.06);
+  --shadow-lg:0 20px 48px -12px rgba(16,24,40,.22);
+  --b-approved:#e3f0ea; --b-approved-t:#1d6b45;
+  --b-innov:#e6eefb; --b-innov-t:#2453a6;
+  --b-defer:#f6eedf; --b-defer-t:#8a5a12;
+  --b-non:#eeeff2; --b-non-t:#545b66;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0f1216; --surface:#171b21; --surface-2:#1e232a; --line:#282e37; --line-2:#353c47;
+  --text:#e8ebef; --text-2:#b0b7c2; --text-3:#7f8794;
+  --accent:#4fc1b8; --accent-soft:#16302f; --accent-text:#7fd6ce; --na:#5d6470;
+  --shadow:none; --shadow-lg:0 20px 48px -12px rgba(0,0,0,.6);
+  --b-approved:#173226; --b-approved-t:#7fd1a5; --b-innov:#18263d; --b-innov-t:#93b5f0;
+  --b-defer:#33281a; --b-defer-t:#e3b56c; --b-non:#23272e; --b-non-t:#a8afba;
+}}
+:root[data-theme="dark"]{
+  --bg:#0f1216; --surface:#171b21; --surface-2:#1e232a; --line:#282e37; --line-2:#353c47;
+  --text:#e8ebef; --text-2:#b0b7c2; --text-3:#7f8794;
+  --accent:#4fc1b8; --accent-soft:#16302f; --accent-text:#7fd6ce; --na:#5d6470;
+  --shadow:none; --shadow-lg:0 20px 48px -12px rgba(0,0,0,.6);
+  --b-approved:#173226; --b-approved-t:#7fd1a5; --b-innov:#18263d; --b-innov-t:#93b5f0;
+  --b-defer:#33281a; --b-defer-t:#e3b56c; --b-non:#23272e; --b-non-t:#a8afba;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font:15px/1.55 "Pretendard Variable",Pretendard,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;letter-spacing:-.01em;word-break:keep-all}
+a{color:var(--accent-text)}
+button{font:inherit;color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 24px}
+
+/* header */
+header.top{background:var(--surface);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:12px;height:60px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:16px;color:var(--text);text-decoration:none}
+.logo i{width:26px;height:26px;border-radius:7px;background:var(--accent);display:grid;place-items:center;color:#fff;font-style:normal;font-size:13px}
+.top .sp{flex:1}
+.icon-btn{border:1px solid var(--line);background:var(--surface);border-radius:8px;height:34px;padding:0 10px;cursor:pointer;color:var(--text-2)}
+.icon-btn:hover{border-color:var(--line-2);color:var(--text)}
+
+.hero{padding:40px 0 24px}
+.hero h1{margin:0 0 6px;font-size:28px;line-height:1.3;letter-spacing:-.025em}
+.hero p{margin:0;color:var(--text-2)}
+.stats{display:flex;gap:28px;margin-top:22px;flex-wrap:wrap}
+.stat b{display:block;font-size:22px;font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+.stat span{font-size:13px;color:var(--text-3)}
+
+/* layout */
+.layout{display:grid;grid-template-columns:232px 1fr;gap:28px;padding-bottom:80px}
+aside.filters{position:sticky;top:16px;align-self:start}
+.fgroup{margin-bottom:22px}
+.fgroup h3{font-size:12px;font-weight:600;color:var(--text-3);margin:0 0 8px;text-transform:uppercase;letter-spacing:.04em}
+.opt{display:flex;align-items:center;gap:8px;width:100%;padding:6px 8px;border:0;background:none;border-radius:7px;cursor:pointer;text-align:left;font-size:14px;color:var(--text-2)}
+.opt:hover{background:var(--surface-2)}
+.opt .n{margin-left:auto;font-size:12px;color:var(--text-3);font-variant-numeric:tabular-nums}
+.opt .box{width:16px;height:16px;border:1.5px solid var(--line-2);border-radius:4px;flex:none;display:grid;place-items:center}
+.opt[aria-pressed="true"]{color:var(--text);font-weight:600}
+.opt[aria-pressed="true"] .box{background:var(--accent);border-color:var(--accent)}
+.opt[aria-pressed="true"] .box::after{content:"";width:8px;height:4px;border:2px solid #fff;border-top:0;border-right:0;transform:rotate(-45deg) translate(1px,-1px)}
+.clear{font-size:13px;color:var(--text-3);background:none;border:0;cursor:pointer;padding:4px 8px;text-decoration:underline}
+
+.toolbar{display:flex;gap:10px;align-items:center;margin-bottom:16px;flex-wrap:wrap}
+.search{flex:1;min-width:220px;position:relative}
+.search input{width:100%;height:42px;border:1px solid var(--line);background:var(--surface);color:var(--text);border-radius:10px;padding:0 14px 0 38px;font:inherit;outline:none}
+.search input:focus{border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
+.search svg{position:absolute;left:12px;top:12px;color:var(--text-3)}
+.seg{display:flex;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--surface)}
+.seg button{border:0;background:none;padding:0 14px;height:40px;cursor:pointer;color:var(--text-2);font-size:14px}
+.seg button[aria-pressed="true"]{background:var(--surface-2);color:var(--text);font-weight:600}
+.count{font-size:13px;color:var(--text-3);margin:0 0 12px}
+
+/* cards */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px;box-shadow:var(--shadow);cursor:pointer;display:flex;flex-direction:column;gap:12px;text-align:left;transition:border-color .15s,transform .15s;position:relative}
+.card:hover{border-color:var(--line-2);transform:translateY(-1px)}
+.card:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.card .cat{font-size:12px;color:var(--text-3);font-weight:500}
+.card h2{margin:2px 0 0;font-size:17px;line-height:1.35;letter-spacing:-.02em}
+.card .vendor{font-size:13px;color:var(--text-2)}
+.card .desc{font-size:13.5px;color:var(--text-2);line-height:1.5;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:40px}
+.card .desc.na{color:var(--na)}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tag{font-size:12px;padding:3px 8px;border-radius:6px;background:var(--surface-2);color:var(--text-2);white-space:nowrap}
+.card .foot{display:flex;align-items:center;gap:8px;margin-top:auto;padding-top:12px;border-top:1px solid var(--line)}
+.fill{font-size:12px;color:var(--text-3);margin-left:auto;display:flex;align-items:center;gap:6px}
+.fill .bar{width:44px;height:4px;border-radius:2px;background:var(--surface-2);overflow:hidden}
+.fill .bar i{display:block;height:100%;background:var(--accent)}
+.pick{position:absolute;top:14px;right:14px;width:26px;height:26px;border-radius:7px;border:1px solid var(--line);background:var(--surface);cursor:pointer;display:grid;place-items:center;color:var(--text-3);font-size:16px;line-height:1}
+.pick:hover{border-color:var(--accent);color:var(--accent)}
+.pick[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+
+.badge{display:inline-flex;align-items:center;font-size:12px;font-weight:600;padding:3px 8px;border-radius:6px;white-space:nowrap}
+.k-인허가{background:var(--b-approved);color:var(--b-approved-t)}
+.k-혁신{background:var(--b-innov);color:var(--b-innov-t)}
+.k-평가유예{background:var(--b-defer);color:var(--b-defer-t)}
+.k-비의료기기{background:var(--b-non);color:var(--b-non-t)}
+
+/* table view */
+.tbl-wrap{background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:auto;box-shadow:var(--shadow)}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th,td{padding:11px 14px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+thead th{position:sticky;top:0;background:var(--surface-2);font-size:12px;font-weight:600;color:var(--text-3);white-space:nowrap;z-index:1}
+tbody tr{cursor:pointer}
+tbody tr:hover td{background:var(--surface-2)}
+tbody tr:last-child td{border-bottom:0}
+td.name{font-weight:600;white-space:nowrap}
+td.name small{display:block;font-weight:400;color:var(--text-3);font-size:12px}
+td .na,.na{color:var(--na)}
+
+/* drawer */
+.scrim{position:fixed;inset:0;background:rgba(10,14,20,.42);opacity:0;pointer-events:none;transition:opacity .2s;z-index:20}
+.scrim.on{opacity:1;pointer-events:auto}
+.drawer{position:fixed;top:0;right:0;height:100%;width:min(640px,100%);background:var(--surface);box-shadow:var(--shadow-lg);transform:translateX(100%);transition:transform .25s ease;z-index:21;overflow-y:auto}
+.drawer.on{transform:none}
+.d-head{padding:28px 32px 20px;border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--surface);z-index:1}
+.d-head .x{position:absolute;top:18px;right:18px}
+.d-head .cat{font-size:13px;color:var(--text-3)}
+.d-head h2{margin:4px 0 4px;font-size:26px;letter-spacing:-.03em;line-height:1.25}
+.d-head .vendor{color:var(--text-2)}
+.d-head .row{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px;align-items:center}
+.d-body{padding:8px 32px 40px}
+.sec{padding:20px 0;border-bottom:1px solid var(--line)}
+.sec:last-child{border-bottom:0}
+.sec h3{margin:0 0 12px;font-size:13px;font-weight:700;color:var(--accent-text);letter-spacing:.02em}
+dl{margin:0;display:grid;grid-template-columns:150px 1fr;gap:10px 16px;font-size:14px}
+dt{color:var(--text-3)}
+dd{margin:0;color:var(--text)}
+.src a{display:block;font-size:13px;word-break:break-all;margin-bottom:4px}
+
+/* compare bar */
+.cbar{position:fixed;left:50%;bottom:20px;transform:translate(-50%,140%);background:var(--text);color:var(--bg);border-radius:12px;padding:10px 10px 10px 18px;display:flex;align-items:center;gap:14px;box-shadow:var(--shadow-lg);transition:transform .25s;z-index:15;max-width:calc(100% - 32px)}
+.cbar.on{transform:translate(-50%,0)}
+.cbar span{font-size:14px;white-space:nowrap}
+.cbar button{border:0;border-radius:8px;height:34px;padding:0 14px;cursor:pointer;font-weight:600}
+.cbar .go{background:var(--accent);color:#fff}
+.cbar .rst{background:transparent;color:inherit;opacity:.7}
+.cmp-grid{display:grid;gap:0;font-size:13.5px}
+.cmp-grid .h{font-weight:700;font-size:15px;padding:12px;border-bottom:1px solid var(--line)}
+.cmp-grid .h small{display:block;font-weight:400;color:var(--text-3);font-size:12px}
+.cmp-grid .l{color:var(--text-3);padding:10px 12px 10px 0;border-bottom:1px solid var(--line);font-size:13px}
+.cmp-grid .v{padding:10px 12px;border-bottom:1px solid var(--line)}
+.cmp-grid .g{grid-column:1/-1;font-size:12px;font-weight:700;color:var(--accent-text);padding:18px 0 6px}
+.drawer.wide{width:min(1000px,100%)}
+
+.empty{padding:60px 20px;text-align:center;color:var(--text-3)}
+footer{border-top:1px solid var(--line);padding:24px 0 40px;color:var(--text-3);font-size:13px}
+footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
+
+.mf-toggle{display:none}
+@media (max-width:860px){
+  .layout{grid-template-columns:1fr}
+  aside.filters{position:static;display:none;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px}
+  aside.filters.open{display:block}
+  .mf-toggle{display:inline-block}
+}
+@media (max-width:560px){
+  .wrap{padding:0 16px}
+  .hero{padding:28px 0 18px}.hero h1{font-size:22px}
+  .d-head,.d-body{padding-left:20px;padding-right:20px}
+  dl{grid-template-columns:110px 1fr}
+  .seg button{padding:0 10px}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="logo" href="#"><i>m</i>maiLink AI 스펙</a>
+  <div class="sp"></div>
+  <a class="icon-btn" style="display:grid;place-items:center;text-decoration:none" href="https://github.com/srleeinkorea/mailink-ai-spec" target="_blank" rel="noopener">GitHub</a>
+  <button class="icon-btn" id="themeBtn" aria-label="테마 전환">◐</button>
+</div></header>
+
+<main class="wrap">
+  <section class="hero">
+    <h1>maiLink 연동 의료 AI 제품 스펙</h1>
+    <p>마이허브 maiLink에 연동된 의료 AI 제품을 허가·근거·기술 사양 기준으로 비교합니다.</p>
+    <div class="stats" id="stats"></div>
+  </section>
+
+  <div class="layout">
+    <aside class="filters" id="filters"></aside>
+    <section>
+      <div class="toolbar">
+        <label class="search">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <input id="q" type="search" placeholder="제품명, 제조사, 질환, 입력 데이터 검색" autocomplete="off">
+        </label>
+        <button class="icon-btn mf-toggle" id="mfBtn" style="height:42px">필터</button>
+        <div class="seg" role="group" aria-label="보기 방식">
+          <button data-view="card" aria-pressed="true">카드</button>
+          <button data-view="table" aria-pressed="false">표</button>
+        </div>
+      </div>
+      <p class="count" id="count"></p>
+      <div id="list"></div>
+    </section>
+  </div>
+</main>
+
+<footer><div class="wrap">
+  <span>항목 구조는 Health AI Register 제품 페이지를 준용했습니다. 값은 각 제조사 공식 자료로 최종 검증이 필요합니다.</span>
+  <span id="upd"></span>
+</div></footer>
+
+<div class="scrim" id="scrim"></div>
+<div class="drawer" id="drawer" role="dialog" aria-modal="true"></div>
+<div class="cbar" id="cbar"><span id="cbarText"></span><button class="rst" id="cbarReset">해제</button><button class="go" id="cbarGo">비교하기</button></div>
+
+<script>
+const CATS=["흉부","유방","심혈관","신경","안과","근골격","검진 데이터"];
+const KR=["인허가","혁신의료기술 고시 확인","평가유예 신의료기술 고시 확인","평가유예 신의료기술 홈페이지 등재","비의료기기"];
+const FIELDS=[
+  ["General","general",[["입력 데이터","input_data"],["대상부위","body_part"],["질환/상태","disease"],["주요 기능","task"]]],
+  ["Regulatory","regulatory",[["국내 허가분류","kr_status"],["식약처(MFDS) 등급","mfds"],["CE","ce"],["FDA","fda"]]],
+  ["Evidence","evidence",[["동료심사 논문 수","papers"],["Health AI Register","hair_url"]]],
+  ["Technical","technical",[["입력 형식","input_format"],["출력","output"],["출력 형식","output_format"],["처리 시간","processing_time"],["대상 인구","population"]]],
+  ["Market","market",[["출시 시기","on_market_since"]]],
+];
+const NA="확인 필요";
+let P=[], st={q:"",cat:new Set(),kr:new Set(),view:"card",pick:[]};
+try{const v=localStorage.getItem("mls-view");if(v)st.view=v}catch(e){}
+
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const has=v=>v!==null&&v!==undefined&&v!=="";
+const val=v=>has(v)?esc(v):`<span class="na">${NA}</span>`;
+const krClass=k=>!k?"":k.startsWith("인허가")?"k-인허가":k.startsWith("혁신")?"k-혁신":k.startsWith("평가유예")?"k-평가유예":"k-비의료기기";
+const krShort=k=>({"혁신의료기술 고시 확인":"혁신의료기술","평가유예 신의료기술 고시 확인":"평가유예 (고시)","평가유예 신의료기술 홈페이지 등재":"평가유예 (등재)"}[k]||k||NA);
+const badge=k=>`<span class="badge ${krClass(k)}" title="${esc(k||"")}">${esc(krShort(k))}</span>`;
+function fillRate(p){let t=0,f=0;for(const[,k,fs]of FIELDS)for(const[,n]of fs){t++;if(has(p[k][n]))f++}return f/t}
+function fmt(k,v){if(k==="hair_url"&&has(v))return`<a href="${esc(v)}" target="_blank" rel="noopener">등재 페이지 ↗</a>`;return val(v)}
+
+fetch("products.json").then(r=>r.json()).then(d=>{
+  P=d.products.sort((a,b)=>(CATS.indexOf(a.category)-CATS.indexOf(b.category))||a.product.localeCompare(b.product));
+  renderStats();renderFilters();render();route();
+}).catch(()=>{document.getElementById("list").innerHTML='<div class="empty">데이터를 불러오지 못했습니다.</div>'});
+
+function renderStats(){
+  const n=k=>P.filter(p=>p.regulatory.kr_status&&p.regulatory.kr_status.startsWith(k)).length;
+  const vendors=new Set(P.map(p=>p.vendor)).size;
+  document.getElementById("stats").innerHTML=[[P.length,"연동 제품"],[vendors,"제조사"],[n("인허가"),"식약처 인허가"],[n("혁신")+n("평가유예"),"혁신·평가유예 신의료기술"]]
+    .map(([b,s])=>`<div class="stat"><b>${b}</b><span>${s}</span></div>`).join("");
+}
+function renderFilters(){
+  const grp=(title,key,opts)=>`<div class="fgroup"><h3>${title}</h3>${opts.map(o=>{
+    const c=P.filter(p=>(key==="cat"?p.category:p.regulatory.kr_status)===o).length;
+    if(!c)return"";
+    return`<button class="opt" data-f="${key}" data-v="${esc(o)}" aria-pressed="${st[key].has(o)}"><span class="box"></span>${esc(key==="kr"?krShort(o):o)}<span class="n">${c}</span></button>`}).join("")}</div>`;
+  document.getElementById("filters").innerHTML=grp("분야","cat",CATS)+grp("국내 허가분류","kr",KR)+(st.cat.size||st.kr.size?'<button class="clear" id="clr">필터 초기화</button>':"");
+}
+function filtered(){
+  const q=st.q.trim().toLowerCase();
+  return P.filter(p=>(!st.cat.size||st.cat.has(p.category))&&(!st.kr.size||st.kr.has(p.regulatory.kr_status))&&
+    (!q||[p.product,p.vendor,p.category,p.general.input_data,p.general.disease,p.general.task,p.general.body_part].join(" ").toLowerCase().includes(q)));
+}
+function render(){
+  const L=filtered(),el=document.getElementById("list");
+  document.getElementById("count").textContent=`${L.length}개 제품`;
+  document.querySelectorAll(".seg button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.view===st.view));
+  if(!L.length){el.innerHTML='<div class="empty">조건에 맞는 제품이 없습니다.</div>';return}
+  if(st.view==="card"){
+    el.innerHTML=`<div class="grid">${L.map(p=>{const g=p.general,r=Math.round(fillRate(p)*100);
+      const desc=has(g.task)?esc(g.task):has(g.disease)?esc(g.disease):`<span>${NA}</span>`;
+      return`<div class="card" tabindex="0" data-id="${p.id}">
+        <button class="pick" data-pick="${p.id}" aria-pressed="${st.pick.includes(p.id)}" title="비교에 추가">${st.pick.includes(p.id)?"✓":"+"}</button>
+        <div><div class="cat">${esc(p.category)}</div><h2>${esc(p.product)}</h2><div class="vendor">${esc(p.vendor)}</div></div>
+        <div class="desc ${has(g.task)||has(g.disease)?"":"na"}">${desc}</div>
+        <div class="tags">${has(g.input_data)?`<span class="tag">${esc(g.input_data)}</span>`:""}${has(p.regulatory.ce)?'<span class="tag">CE</span>':""}${has(p.regulatory.fda)?'<span class="tag">FDA</span>':""}${has(p.technical.processing_time)?`<span class="tag">⏱ ${esc(p.technical.processing_time)}</span>`:""}</div>
+        <div class="foot">${badge(p.regulatory.kr_status)}<span class="fill" title="스펙 항목 입력률">${r}%<span class="bar"><i style="width:${r}%"></i></span></span></div>
+      </div>`}).join("")}</div>`;
+  }else{
+    el.innerHTML=`<div class="tbl-wrap"><table><thead><tr><th>제품</th><th>분야</th><th>국내 허가분류</th><th>입력 데이터</th><th>질환/상태</th><th>주요 기능</th><th>CE</th><th>FDA</th><th>처리시간</th></tr></thead><tbody>${
+      L.map(p=>`<tr data-id="${p.id}"><td class="name">${esc(p.product)}<small>${esc(p.vendor)}</small></td><td>${esc(p.category)}</td><td>${badge(p.regulatory.kr_status)}</td><td>${val(p.general.input_data)}</td><td>${val(p.general.disease)}</td><td>${val(p.general.task)}</td><td>${val(p.regulatory.ce)}</td><td>${val(p.regulatory.fda)}</td><td>${val(p.technical.processing_time)}</td></tr>`).join("")}</tbody></table></div>`;
+  }
+  renderCbar();
+}
+function renderCbar(){
+  const n=st.pick.length;document.getElementById("cbar").classList.toggle("on",n>0);
+  document.getElementById("cbarText").textContent=n<2?`${n}개 선택 · 2개 이상 선택하면 비교할 수 있어요`:`${n}개 제품 선택됨`;
+  document.getElementById("cbarGo").disabled=n<2;document.getElementById("cbarGo").style.opacity=n<2?.4:1;
+}
+
+const drawer=document.getElementById("drawer"),scrim=document.getElementById("scrim");
+function openDrawer(html,wide){drawer.innerHTML=html;drawer.classList.toggle("wide",!!wide);drawer.classList.add("on");scrim.classList.add("on");drawer.scrollTop=0;document.body.style.overflow="hidden";drawer.querySelector(".x")?.focus()}
+function closeDrawer(){drawer.classList.remove("on");scrim.classList.remove("on");document.body.style.overflow="";if(location.hash)history.replaceState(null,"",location.pathname+location.search)}
+function detail(p){
+  const src=(p.sources||[]).length?p.sources.map(s=>/^https?:/.test(s)?`<a href="${esc(s)}" target="_blank" rel="noopener">${esc(s)}</a>`:`<div>${esc(s)}</div>`).join(""):'<span class="na">마이허브 마이링크 연동 AI 목록</span>';
+  openDrawer(`<div class="d-head"><button class="icon-btn x" data-close aria-label="닫기">✕</button>
+    <div class="cat">${esc(p.category)} · maiLink ID ${esc(p.id)}</div><h2>${esc(p.product)}</h2><div class="vendor">${esc(p.vendor)}</div>
+    <div class="row">${badge(p.regulatory.kr_status)}${has(p.regulatory.ce)?`<span class="tag">${esc(p.regulatory.ce)}</span>`:""}${has(p.evidence.hair_url)?`<a class="tag" href="${esc(p.evidence.hair_url)}" target="_blank" rel="noopener">Health AI Register ↗</a>`:""}</div></div>
+    <div class="d-body">${FIELDS.map(([t,k,fs])=>`<div class="sec"><h3>${t}</h3><dl>${fs.map(([l,n])=>`<dt>${l}</dt><dd>${fmt(n,p[k][n])}</dd>`).join("")}</dl></div>`).join("")}
+    <div class="sec src"><h3>Sources</h3>${src}</div></div>`);
+}
+function compare(){
+  const L=st.pick.map(id=>P.find(p=>p.id===id)).filter(Boolean),cols=`minmax(110px,150px) repeat(${L.length},minmax(150px,1fr))`;
+  let g=`<div></div>${L.map(p=>`<div class="h">${esc(p.product)}<small>${esc(p.vendor)}</small></div>`).join("")}`;
+  for(const[t,k,fs]of FIELDS){g+=`<div class="g">${t}</div>`;for(const[l,n]of fs)g+=`<div class="l">${l}</div>${L.map(p=>`<div class="v">${n==="kr_status"?badge(p[k][n]):fmt(n,p[k][n])}</div>`).join("")}`}
+  openDrawer(`<div class="d-head"><button class="icon-btn x" data-close aria-label="닫기">✕</button><div class="cat">제품 비교</div><h2>${L.length}개 제품 스펙 비교</h2></div>
+    <div class="d-body" style="overflow-x:auto"><div class="cmp-grid" style="grid-template-columns:${cols};min-width:${110+L.length*150}px">${g}</div></div>`,true);
+}
+function route(){const m=location.hash.match(/^#\/p\/(.+)$/);if(m){const p=P.find(x=>x.id===decodeURIComponent(m[1]));if(p)detail(p)}}
+window.addEventListener("hashchange",()=>{if(!location.hash)return closeDrawer();route()});
+
+document.addEventListener("click",e=>{
+  const t=e.target;
+  const pk=t.closest("[data-pick]");if(pk){e.stopPropagation();const id=pk.dataset.pick;st.pick=st.pick.includes(id)?st.pick.filter(x=>x!==id):[...st.pick,id].slice(-4);render();return}
+  const f=t.closest("[data-f]");if(f){const s=st[f.dataset.f],v=f.dataset.v;s.has(v)?s.delete(v):s.add(v);renderFilters();render();return}
+  if(t.id==="clr"){st.cat.clear();st.kr.clear();renderFilters();render();return}
+  const vb=t.closest("[data-view]");if(vb){st.view=vb.dataset.view;try{localStorage.setItem("mls-view",st.view)}catch(e){}render();return}
+  const c=t.closest("[data-id]");if(c&&!drawer.contains(c)){location.hash="#/p/"+encodeURIComponent(c.dataset.id);return}
+  if(t.closest("[data-close]")||t===scrim){closeDrawer();return}
+  if(t.id==="cbarGo"&&st.pick.length>1){compare();return}
+  if(t.id==="cbarReset"){st.pick=[];render();return}
+  if(t.id==="mfBtn"){document.getElementById("filters").classList.toggle("open");return}
+  if(t.id==="themeBtn"){const r=document.documentElement,dark=r.dataset.theme?r.dataset.theme==="dark":matchMedia("(prefers-color-scheme:dark)").matches;r.dataset.theme=dark?"light":"dark";try{localStorage.setItem("mls-theme",r.dataset.theme)}catch(e){}}
+});
+document.addEventListener("keydown",e=>{if(e.key==="Escape"&&drawer.classList.contains("on"))closeDrawer();if(e.key==="Enter"&&e.target.classList?.contains("card"))e.target.click()});
+document.getElementById("q").addEventListener("input",e=>{st.q=e.target.value;render()});
+try{const th=localStorage.getItem("mls-theme");if(th)document.documentElement.dataset.theme=th}catch(e){}
+document.getElementById("upd").textContent="기준: 마이링크 연동 AI 목록 (2026-12-14)";
+</script>
+</body>
+</html>
