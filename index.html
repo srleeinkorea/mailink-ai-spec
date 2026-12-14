@@ -614,10 +614,11 @@ function byVer(S){if(!S.some(s=>s.version))return S.map(study).join("");
   const ord=Object.keys(g).sort((a,b)=>(/미기재|없음/.test(a)-/미기재|없음/.test(b))||b.localeCompare(a));
   return ord.map(k=>`<h4 class="vg">${esc(k)} <span>${g[k].length}건</span></h4>${g[k].map(study).join("")}`).join("")}
 function study(s){
-  const meta=[s.venue,s.year,s.n,s.design].filter(has).map(esc).join(" · ");
-  return`<div class="st"><div class="top"><h3>${s.url?`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)} ↗</a>`:esc(s.title)}</h3>${s.lunit_list?`<span class="chip" title="제조사(루닛) 홈페이지 논문 목록에서 추가${s.lunit_list==="초록 확인"?". 초록 확인 완료":". 초록 미검토"}">루닛 게시 목록${s.lunit_list==="초록 확인"?" · 초록 확인":""}</span>`:''}${s.vendor?'<span class="chip vd">제조사 발표</span>':'<span class="chip pr">논문·공식 자료</span>'}</div>
-    <div class="chips">${dChip(dtype(s))}${fChip(ftl(s))}${s.version?`<span class="vchip">${esc(s.version_detail||s.version)}</span>`:""}</div>
-    ${meta?`<div class="v">${meta}</div>`:""}${has(s.result)?`<div class="r"><b>결과</b> ${esc(s.result)}</div>`:""}</div>`;
+  const src=s.vendor||dtype(s)==="VND"?"제조사 발표·보도":s.lunit_list?`루닛 게시 논문 목록${s.lunit_list==="초록 확인"?" · 초록 확인":" · 초록 미검토"}`:/FDA|510\(k\)|식약처/.test(s.venue||"")?"규제기관 제출 자료":"동료심사 논문·공식 자료";
+  const ver=s.version?esc(s.version)+(s.version_detail&&s.version_detail!==s.version?` (${esc(s.version_detail)})`:""):null;
+  const row=(k,v)=>`<dt>${k}</dt><dd>${v==null||v===""?`<span class="dash">${NA}</span>`:v}</dd>`;
+  return`<div class="st ctc"><div class="top"><h3>${s.url?`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)} ↗</a>`:esc(s.title)}</h3><span class="chip${s.vendor?" vd":""}">${esc(src.split(" · ")[0])}</span></div>
+  <dl class="ctd">${row("학술지·출처",[s.venue,s.year].filter(has).map(esc).join(" · "))}${row("연구 설계",`${dChip(dtype(s))}${has(s.design)?` <span class="ius" style="display:inline">${esc(s.design)}</span>`:""}`)}${row("대상자 수",has(s.n)?esc(s.n):null)}${row("제품 버전",ver)}${row("주요 결과",has(s.result)?esc(s.result):null)}${row("효능 단계",fChip(ftl(s))||null)}${row("자료 구분",esc(src))}${row("원문",s.url?`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.url.replace(/^https?:\/\//,"").slice(0,70))} ↗</a>`:null)}</dl></div>`;
 }
 function detail(p){
   const g=p.general,t=p.technical,e=p.evidence,r=p.regulatory,l=lvOf(p),S=e.studies||[],T=e.trials||[];
