@@ -336,7 +336,7 @@ footer{background:var(--sec);border-top:1px solid var(--line)}
 <main id="app"></main>
 <footer><div class="wrap">
   <span>공개 자료 조사 기준 (2026-12-14). 수치는 원문으로 최종 확인 필요. 제조사 발표 수치는 별도 표시.</span>
-  <span>항목 구조 참고: Health AI Register</span>
+  
 </div></footer>
 <div class="cmpbar" id="cmpbar"><span id="cmpTxt" style="font-size:13px"></span><button class="btn sm" id="cmpClr">해제</button><button class="btn sm pri" id="cmpGo">비교하기</button></div>
 
@@ -584,13 +584,13 @@ function about(){
   app.innerHTML=`<div class="wrap">
     <div class="crumb"><a href="#/">마이링크 연동 AI</a> / 자료 소개</div>
     <div class="ph" style="padding-top:10px"><h1>자료 소개</h1>
-      <p>이 사이트는 마이허브 maiLink에 연동된 AI ${P.length}개 제품의 기술 스펙과 임상 근거를 공개 자료로 정리한 비교표입니다. 항목 구조는 Health AI Register 제품 페이지를 참고했습니다.</p></div>
+      <p>이 사이트는 마이허브 maiLink에 연동된 AI ${P.length}개 제품의 기술 스펙과 임상 근거를 공개 자료로 정리한 비교표입니다.</p></div>
     ${ds("근거 수준 (A~E)",`<dl class="kv">${Object.keys(LVD).map(k=>`<dt>${lvBadge(k)} &nbsp;${k} · ${cnt(k)}개</dt><dd><b>${LVD[k][0]}</b><div style="color:var(--fg3);font-size:13px">${LVD[k][1]}</div></dd>`).join("")}</dl>
       <div class="note">공식 등급이 아니라 이 사이트에서 정한 분류입니다. 가장 강한 근거 하나를 기준으로 매겼습니다.</div>`)}
     ${ds("연구 설계 위계 (근거 피라미드)",`<div class="pyr">${Object.entries(DT).map(([k,[r,t]],i)=>`<div class="dtc d${r}" style="width:${34+i*12}%">${r}. ${t}</div>`).join("")}</div>
       <div class="note">위로 갈수록 편향이 적은 강한 근거입니다 (Oxford CEBM 근거 수준을 단순화). 연구 카드마다 설계 유형을 표시하고, 제품별로 가장 높은 설계를 보여줍니다.</div>`)}
     ${ds("진단 효능 6단계 (Fryback–Thornbury)",`<dl class="kv">${Object.entries(FTL).map(([k,v])=>`<dt>${fChip(+k)}</dt><dd>${["AI가 영상·신호를 기술적으로 정확히 측정하는가 (일치도, 오차)","질환을 정확히 판별하는가 (AUROC, 민감도, 특이도)","의료진의 판독·진단 판단을 바꾸는가 (판독자 연구, AI 보조 효과)","치료 방침 결정에 영향을 주는가","환자 예후·결과를 개선하거나 예측하는가 (사망, 심혈관 사건)","비용 효과 등 사회적 가치가 있는가"][k-1]}</dd>`).join("")}</dl>
-      <div class="note">의료 영상 AI 평가에 널리 쓰이는 체계로, Health AI Register도 이 단계로 연구를 분류합니다. 단계가 높을수록 실제 임상 가치에 가깝습니다. 연구 설계와 결과 문구를 기준으로 자동 분류했으므로 원문과 다를 수 있습니다.</div>`)}
+      <div class="note">의료 영상 AI 평가에 널리 쓰이는 체계입니다. 단계가 높을수록 실제 임상 가치에 가깝습니다. 연구 설계와 결과 문구를 기준으로 자동 분류했으므로 원문과 다를 수 있습니다.</div>`)}
     ${ds("대표 성능 지표",`<dl class="kv">
       <dt>AUROC</dt><dd>ROC 곡선 아래 면적. 0.5는 무작위, 1.0은 완벽한 판별</dd>
       <dt>SEN (민감도)</dt><dd>실제 질환이 있는 사람 중 AI가 양성으로 맞힌 비율</dd>

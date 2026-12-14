@@ -1,6 +1,6 @@
 # maiLink 연동 의료 AI 제품 스펙 비교표
 
-마이허브(maihub) 의료 AI 통합 플랫폼 **maiLink** 연동 제품의 스펙 비교표입니다. [Health AI Register](https://www.healthairegister.com) 제품 페이지 구조를 준용했습니다.
+마이허브(maihub) 의료 AI 통합 플랫폼 **maiLink** 연동 제품의 스펙 비교표입니다.
 
 - 기준 목록: 마이링크 연동 AI 22건 (2026-12-14)
 - 항목 구조: General / Regulatory / Evidence / Technical / Market

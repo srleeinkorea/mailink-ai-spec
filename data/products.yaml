@@ -1,6 +1,5 @@
 # maiLink 연동 의료 AI 제품 스펙 데이터
 # - 제품 목록 기준: 마이허브 '마이링크 연동 AI' 관리 화면 (22건) + 사내 연동 현황표 추가 11건 (2026-12-14)
-# - 항목 구조: Health AI Register 제품 페이지의 General / Regulatory / Evidence / Technical / Market 준용
 # - kr_status(국내 허가분류) 값: 인허가 / 혁신의료기술 고시 확인 / 평가유예 신의료기술 고시 확인 /
 #   평가유예 신의료기술 홈페이지 등재 / 비의료기기
 # - 값이 없는 항목은 null → 빌드 시 "확인 필요"로 표시. 값을 채울 때 sources에 근거 URL 기재
