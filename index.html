@@ -506,17 +506,18 @@ function resView(L){L=rsSort(L);
   const g={};L.forEach(p=>(g[p.vendor]=g[p.vendor]||[]).push(p));
   const ks=Object.keys(g).sort((a,b)=>st.rs.k==="vendor"?KO(a,b)*st.rs.d:KO(a,b));
   return bar+`<div class="rsidx">${ks.map(k=>`<a href="#" data-jumpv="${esc(k)}">${esc(k)} <em>${g[k].length}</em></a>`).join("")}</div>`+ks.map(k=>`<section class="vgrp" id="vg-${esc(k)}"><h2>${esc(k)} <span>${g[k].length}개 제품</span></h2>${one(g[k])}</section>`).join("")}
-function clinT(L){return`<div class="tbl"><table><thead><tr>${thNm()}${th("AUROC","auc")}${th("SEN","sens")}${th("SPE","spec")}${th("기타 지표","oth")}${th("연구","n")}${th("대상 인구","pop")}</tr></thead><tbody>${L.map(p=>{const m=M(p),b=best(p);
-  return`<tr>${nm(p)}<td style="min-width:110px">${m.type==="reg"?`<span class="dash">해당 없음 (MAE ${esc(m.mae||NA)})</span>`:aucBar(m)}</td><td style="min-width:90px">${pbar(m.sens,100,m.sens!=null?m.sens+"%":"")}</td><td style="min-width:90px">${pbar(m.spec,100,m.spec!=null?m.spec+"%":"")}</td><td class="hl">${cell(m.other)}</td><td class="num">${nStudies(p)}</td><td class="hl">${cell(p.technical.population)}</td></tr>`}).join("")}</tbody></table></div>`}
+function depCell(v){if(!has(v))return`<span class="dash">${NA}</span>`;return`<div class="fmt">${v.split(/,\s*(?![^()]*\))/).map(x=>`<span class="ff gray">${esc(x.trim())}</span>`).join("")}</div>`}
+function clinT(L){return`<div class="tbl"><table><thead><tr>${thNm()}${th("AUROC","auc")}${th("SEN","sens")}${th("SPE","spec")}${th("기타 지표","oth")}</tr></thead><tbody>${L.map(p=>{const m=M(p),b=best(p);
+  return`<tr>${nm(p)}<td style="min-width:110px">${m.type==="reg"?`<span class="dash">해당 없음 (MAE ${esc(m.mae||NA)})</span>`:aucBar(m)}</td><td style="min-width:90px">${pbar(m.sens,100,m.sens!=null?m.sens+"%":"")}</td><td style="min-width:90px">${pbar(m.spec,100,m.spec!=null?m.spec+"%":"")}</td><td class="hl">${cell(m.other)}</td></tr>`}).join("")}</tbody></table></div>`}
 function fmtCell(v){if(!has(v))return`<span class="dash">${NA}</span>`;
   const f=[];[[/DICOM|\.dcm|DCM/i,"DICOM"],[/PNG/i,"PNG"],[/JPE?G/i,"JPEG"],[/RGB/i,"RGB"],[/XML(?!\/이미지 여부)/i,"XML"],[/12유도|심전도/,"12-lead ECG"],[/검진/,"검진 데이터"]].forEach(([r,l])=>{if(r.test(v)&&!f.includes(l))f.push(l)});
   const st=/추정/.test(v)?["est","추정"]:/같은 회사/.test(v)?["est","관련 제품 기준"]:/미공개/.test(v)?["na","형식 미공개"]:/FDA|제신|제허|제인|식약처/.test(v)?["ok","공식 문서"]:/확인 필요/.test(v)?["est","확인 필요"]:null;
   const src=(v.match(/FDA K\d+|제[신허인] [\d-]+호/)||[])[0];
   return`<div class="fmt" title="${esc(v)}">${f.length?f.map(x=>`<span class="ff">${x}</span>`).join(""):`<span class="ff gray">${esc(v.split(/[,(]/)[0].trim())}</span>`}</div>${st?`<div class="fst ${st[0]}">${st[1]}${src?` · ${esc(src)}`:""}</div>`:""}`}
-function techT(L){return`<div class="tbl"><table><thead><tr>${thNm()}${th("입력 데이터","in")}${th("입력 형식","fmt")}${th("출력","out")}${th("출력 형식","ofmt")}${th("처리 시간","time")}${th("배포","dep")}${th("MFDS","mfds")}${th("CE","ce")}${th("FDA","fda")}</tr></thead><tbody>${L.map(p=>{const t=p.technical,r=p.regulatory,R3=regs(p);
-  return`<tr>${nm(p)}<td>${tags(p.general.input_data,"in")}</td><td>${fmtCell(t.input_format)}</td><td class="hl">${cell(t.output)}</td><td class="hl">${cell(t.output_format)}</td><td class="hl" style="white-space:nowrap">${cell(t.processing_time)}</td><td class="hl">${cell(t.deployment)}</td>${["MFDS","CE","FDA"].map(x=>`<td class="hl">${R3.includes(x)?`<span class="ok">✓</span> ${esc((x==="MFDS"?r.mfds||r.kr_status:x==="CE"?r.ce:r.fda)||"")}`:`<span class="dash">—</span>`}</td>`).join("")}</tr>`}).join("")}</tbody></table></div>`}
+function techT(L){return`<div class="tbl"><table><thead><tr>${thNm()}${th("입력 데이터","in")}${th("입력 형식","fmt")}${th("출력","out")}${th("출력 형식","ofmt")}${th("Processing time","time")}${th("Deployment","dep")}${th("Population","pop")}${th("MFDS","mfds")}${th("CE","ce")}${th("FDA","fda")}</tr></thead><tbody>${L.map(p=>{const t=p.technical,r=p.regulatory,R3=regs(p);
+  return`<tr>${nm(p)}<td>${tags(p.general.input_data,"in")}</td><td>${fmtCell(t.input_format)}</td><td class="hl">${cell(t.output)}</td><td class="hl">${cell(t.output_format)}</td><td class="hl" style="white-space:nowrap">${cell(t.processing_time)}</td><td>${depCell(t.deployment)}</td><td class="hl">${cell(t.population)}</td>${["MFDS","CE","FDA"].map(x=>`<td class="hl">${R3.includes(x)?`<span class="ok">✓</span> ${esc((x==="MFDS"?r.mfds||r.kr_status:x==="CE"?r.ce:r.fda)||"")}`:`<span class="dash">—</span>`}</td>`).join("")}</tr>`}).join("")}</tbody></table></div>`}
 /* ---------- detail ---------- */
-const OPT=new Set(["출력 형식","분석 트리거","배포 방식","기타 해외 허가","출시 시기","입력 형식","대상 인구"]);
+const OPT=new Set(["출력 형식","분석 트리거","Deployment","기타 해외 허가","출시 시기","입력 형식","Population"]);
 function kv(rows){rows=rows.filter(([l,v])=>!(OPT.has(l)&&!has(v)));return`<dl class="kv">${rows.map(([l,v,raw])=>`<dt>${l}</dt><dd>${raw?v:val(v)}</dd>`).join("")}</dl>`}
 let EG="design";
 const indep=s=>/독립|independent|외부/i.test((s.design||"")+(s.title||""))&&!s.vendor;
@@ -599,7 +600,7 @@ function detail(p){
   const secs=[
     ["tech","기술 스펙",null,kv([
       ["입력 데이터",g.input_data],["입력 형식",t.input_format],["출력",t.output],["출력 형식",t.output_format],
-      ["처리 시간",t.processing_time],["대상 인구",t.population],["분석 트리거",t.trigger],["배포 방식",t.deployment],["연동 방식",t.integration],
+      ["Processing time",t.processing_time],["Population",t.population],["분석 트리거",t.trigger],["Deployment",t.deployment],["연동 방식",t.integration],
       ["주요 기능",feats.length?`<ul>${feats.map(f=>`<li>${esc(f)}</li>`).join("")}</ul>`:null,feats.length>0],
     ])],
     ["ev","임상 근거",S.length||null,`${verHead(p)}${S.length?evSum(S):""}<div class="studies" id="evList">${S.length?evGroup(S,p):'<div class="empty" style="padding:8px 0">공개된 연구를 찾지 못했습니다.</div>'}</div>

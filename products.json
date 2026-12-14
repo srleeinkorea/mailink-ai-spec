@@ -106,7 +106,7 @@
     "output": "결절 수·크기·부피·성장률, Lung-RADS 분류, 리포트",
     "output_format": null,
     "processing_time": null,
-    "population": "성인 (저선량 흉부 CT)",
+    "population": "Adults (low-dose chest CT)",
     "key_features": [
      "고형·아고형 결절 검출",
      "부피 측정 및 추적 비교",
@@ -443,14 +443,14 @@
     "input_format": "DICOM (.dcm), 정면 흉부 X-ray, PACS 자동 수신 (FDA K211733 기준)",
     "output": "흉부 주요 이상 소견 11종 + 결핵 위치 표시, 소견별 abnormality score(0~100)",
     "output_format": "DICOM (Secondary Capture / GSPS, PACS 전송)",
-    "processing_time": "약 15~20초/영상 (독립 연구 평균 15.2초, FDA 자료 ~20초)",
-    "population": "4세 이상",
+    "processing_time": "≈ 15–20 sec",
+    "population": "Patients aged 4 years and older",
     "key_features": [
      "이상 소견 위치 표시(히트맵·윤곽)",
      "소견별 확률 점수",
      "정상 판별(normal flagging) 엔진"
     ],
-    "deployment": "온프레미스 또는 클라우드",
+    "deployment": "Cloud-based, Locally on dedicated hardware",
     "integration": "maiLink 연동 완료 (CXR3 v3.1.8 · CXR4 v4.0.1)"
    },
    "market": {
@@ -834,14 +834,14 @@
     "input_format": "B-mode 초음파 영상 (DICOM/RGB), 동적 영상 지원",
     "output": "CadAI-score(0~100%), BI-RADS 범주, 병변 위치",
     "output_format": null,
-    "processing_time": "프레임당 평균 0.02초 (제조사)",
+    "processing_time": "≈ 0.02 sec / frame",
     "population": null,
     "key_features": [
      "유방 초음파 실시간 병변 분석",
      "악성 가능성 점수",
      "BI-RADS 제시"
     ],
-    "deployment": "온디바이스",
+    "deployment": "Locally on dedicated hardware (on-device)",
     "integration": "maiLink 연동"
    },
    "market": {
@@ -985,7 +985,7 @@
     "output": "병변 위치(히트맵·윤곽선), 병변별 Abnormality Score 0~100, 이전 검사 최대 2회 비교",
     "output_format": null,
     "processing_time": null,
-    "population": "여성 선별검사",
+    "population": "Women (screening)",
     "integration": "연동 개발 중 · 2026년 5월 예정"
    },
    "market": {
@@ -1257,7 +1257,7 @@
     "output": "병변 위치, 병변별 악성 가능성 점수",
     "output_format": null,
     "processing_time": null,
-    "population": "여성 선별 유방촬영",
+    "population": "Women (screening mammography)",
     "key_features": [
      "2D 유방촬영 유방암 의심 병변 검출",
      "유방 밀도 평가",
@@ -1513,8 +1513,8 @@
     "input_format": "표준 12유도 심전도 10초 (파일 형식 XML/이미지 여부 미공개)",
     "output": "발작성 심방세동 위험 점수",
     "output_format": null,
-    "processing_time": "표준 12유도 10초 심전도 입력",
-    "population": "만 30세 이상 발작성 심방세동 의심 환자 (신의료기술 고시)",
+    "processing_time": null,
+    "population": "Adults aged 30+ with suspected paroxysmal AF",
     "key_features": [
      "정상 동율동 심전도로 발작성 심방세동 위험 예측",
      "기존 검사 흐름 변경 없이 사용"
@@ -1682,7 +1682,7 @@
     "input_format": "12유도 심전도 (파일 형식 미공개)",
     "output": "좌심실 수축기능 저하(LVEF<40%) 위험 점수, 50점 기준 고·저위험",
     "output_format": null,
-    "processing_time": "표준 12유도 10초 심전도 입력",
+    "processing_time": null,
     "population": null,
     "key_features": [
      "심전도로 HFrEF 위험 선별",
@@ -2180,13 +2180,13 @@
     "input_format": "비조영 뇌 CT (DICOM)",
     "output": "두개내출혈 의심 알림 (트리아지)",
     "output_format": null,
-    "processing_time": "수 초 (제조사)",
+    "processing_time": "A few seconds (manufacturer)",
     "population": null,
     "key_features": [
      "비조영 뇌 CT 두개내출혈 검출",
      "응급 판독 우선순위 알림"
     ],
-    "deployment": "클라우드",
+    "deployment": "Cloud-based",
     "integration": "maiLink 연동"
    },
    "market": {
@@ -2549,7 +2549,7 @@
     "input_format": "안저 영상, DICOM 규약 전송 (아크 ARK BRIDGE 신고 제신 26-14호 기준)",
     "output": "질환별 판독 결과, 히트맵, 결과지",
     "output_format": null,
-    "processing_time": "3~5초",
+    "processing_time": "3–5 sec",
     "population": null,
     "key_features": [
      "황반변성·녹내장·당뇨망막병증 동시 선별",
@@ -2788,10 +2788,10 @@
     "input_format": "DICOM",
     "output": "추정 골연령, 맞춤형 리포트",
     "output_format": "DICOM, PDF",
-    "processing_time": "3초 미만",
-    "population": "19세 미만",
+    "processing_time": "< 3 sec",
+    "population": "Patients under 19 years old",
     "trigger": "영상 촬영 직후 자동 분석",
-    "deployment": "클라우드, 하이브리드, 로컬 서버, 가상화(VM·Docker)",
+    "deployment": "Cloud-based, Hybrid solution, Locally on dedicated hardware, Locally virtualized (virtual machine, docker)",
     "integration": "PACS 판독 환경, AI 마켓플레이스, 독립 실행·웹",
     "key_features": [
      "골연령 자동 판독",
@@ -2900,7 +2900,7 @@
     "input_format": "기립 척추 전후방 X-ray (DICOM 추정)",
     "output": "Cobb's angle, Risser grade, 시각화 결과",
     "output_format": null,
-    "processing_time": "평균 1.09초",
+    "processing_time": "≈ 1.1 sec",
     "population": null,
     "key_features": [
      "Cobb angle 자동 측정",
@@ -2952,7 +2952,7 @@
     "output": null,
     "output_format": null,
     "processing_time": null,
-    "population": "영아",
+    "population": "Infants",
     "key_features": [
      "영아 고관절 초음파 자동 분석",
      "DDH 선별"
