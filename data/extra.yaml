@@ -71,10 +71,11 @@
     input_format: 뇌 MRI (제조사 사이트, PET 언급 없음)
     output: 뇌 98개 영역 부피·위축도·피질 두께, 나이 대비 위축 분석 리포트
   evidence:
-    headline: 아밀로이드 PET 408명 AUC 0.988 · 민감도 95.7% · 특이도 95.6% (Sci Rep 2023)
+    headline: Heuron AD(MRI) 자체 성능 논문 미확인 · 싱가포르 국립대병원 검증 연구 진행 중 (보도)
+    level: D
   regulatory:
-    fda: 510(k) 획득 (Heuron Beta Amyloid)
     ce: CE (제조사 연혁)
+    fda_note: FDA 510(k)는 Heuron Beta Amyloid(PET 제품)로, Heuron AD와 별개
   general:
     vendor_url: https://iheuron.com/en/contents/neurodegenerative_ad
     vendor_note: MR 영상에서 뇌 98개 영역 분할·위축 정량, 나이 대비 위축 분석, 부피·피질 두께 분석, 리포트. 입력에 PET 언급 없음. MFDS·대만 FDA·HSA 표기

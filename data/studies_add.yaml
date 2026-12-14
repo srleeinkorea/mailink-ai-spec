@@ -993,16 +993,6 @@
     design: 후향 코호트
     result: 심장나이 MAE 5.8년 (r=0.84). +7세 시 전체 사망 HR 1.62, MACE HR 1.92
     url: https://academic.oup.com/europace/article/25/Supplement_1/euad122.614/7177126
-'936':
-  level: B
-  studies:
-  - title: Comparison of Heuron and PMOD for amyloid quantification on 18F-flutemetamol PET
-    venue: Scientific Reports
-    year: 2023
-    n: 408명
-    design: 정량 소프트웨어 비교
-    result: AUC 0.988, 민감도 95.7%, 특이도 95.6% (PMOD와 동등)
-    url: https://www.nature.com/articles/s41598-023-36986-5
 '493':
   level: A
   studies:

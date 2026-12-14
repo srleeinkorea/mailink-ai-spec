@@ -3239,14 +3239,15 @@
     "kr_status": "인허가",
     "mfds": null,
     "ce": "CE (제조사 연혁)",
-    "fda": "510(k) 획득 (Heuron Beta Amyloid)",
-    "other": "대만 TFDA, 싱가포르 HSA 승인 (보도)"
+    "fda": null,
+    "other": "대만 TFDA, 싱가포르 HSA 승인 (보도)",
+    "fda_note": "FDA 510(k)는 Heuron Beta Amyloid(PET 제품)로, Heuron AD와 별개"
    },
    "evidence": {
-    "papers": 1,
+    "papers": 0,
     "hair_url": null,
-    "level": "B",
-    "headline": "아밀로이드 PET 408명 AUC 0.988 · 민감도 95.7% · 특이도 95.6% (Sci Rep 2023)",
+    "level": "D",
+    "headline": "Heuron AD(MRI) 자체 성능 논문 미확인 · 싱가포르 국립대병원 검증 연구 진행 중 (보도)",
     "studies": [
      {
       "title": "퇴행성 뇌질환 정량분석 AI SCIE 논문 게재",
@@ -3265,23 +3266,11 @@
       "result": "진행 중",
       "url": "https://www.dailymedi.com/news/news_view.php?wr_id=911911",
       "vendor": true
-     },
-     {
-      "title": "Comparison of Heuron and PMOD for amyloid quantification on 18F-flutemetamol PET",
-      "venue": "Scientific Reports",
-      "year": 2023,
-      "n": "408명",
-      "design": "정량 소프트웨어 비교",
-      "result": "AUC 0.988, 민감도 95.7%, 특이도 95.6% (PMOD와 동등)",
-      "url": "https://www.nature.com/articles/s41598-023-36986-5"
      }
     ],
     "metrics": {
-     "auroc": 0.988,
-     "basis": "Sci Rep 2023, 아밀로이드 PET 408명 — ⚠ 휴런 사이트상 이 PET 분석은 'Heuron Brain PET' 계열이고, Heuron AD 입력은 MRI. 다른 제품 수치일 가능성 높음",
-     "sens": 95.7,
-     "spec": 95.6,
-     "url": "https://www.nature.com/articles/s41598-023-36986-5"
+     "other": "Heuron AD(MRI) 자체 성능 지표는 공개 자료에서 확인되지 않음. 휴런 아밀로이드 PET 분석 논문(Sci Rep 2023)은 별도 PET 제품 계열이라 제외",
+     "basis": "제조사 사이트·논문 확인 (2026-12-14)"
     }
    },
    "technical": {
