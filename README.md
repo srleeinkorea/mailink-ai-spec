@@ -26,7 +26,7 @@ maiLink 연동 의료 AI 제품의 임상 근거와 기술 사양을 공개 자�
 | ID | 제품명 | 제조사 | 국내 허가분류 | 입력 데이터 | 대상부위 | 질환/상태 | 주요 기능 | CE | FDA | 처리시간 | 상세 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | 256 | **AVIEW LCS**<br><a href="docs/products/256.md"><img src="img/256.webp" width="160" alt="AVIEW LCS 제품 이미지"></a> | 코어라인소프트 | 평가유예 신의료기술 고시 확인 | 흉부 CT | 폐 | 폐결절, 폐암 | 결절 검출, 크기·상태 측정, Lung-RADS 분류 | CE MDR Class IIb (AVIEW LCS+) | 510(k) K201710 (Class II) | 확인 필요 | [보기](docs/products/256.md) |
-| 768 | **Lunit INSIGHT CXR**<br><a href="docs/products/768.md"><img src="img/768.webp" width="160" alt="Lunit INSIGHT CXR 제품 이미지"></a> | 루닛 | 혁신의료기술 고시 확인 | 흉부 X-ray | 흉부 | 11개 주요 흉부 소견 (폐결절, 기흉, 흉수, 경화, 급성 골절 등) + 결핵 선별 지원 | 흉부 X-ray 이상 소견 탐지 | CE MDR (CXR4, 2025-05), Class IIa | 510(k) K211733 (CXR Triage, Class II). CXR4는 FDA 미신청 | ≈ 15–20 sec | [보기](docs/products/768.md) |
+| 768 | **Lunit INSIGHT CXR**<br><a href="docs/products/768.md"><img src="img/768-lunit.webp" width="160" alt="Lunit INSIGHT CXR 제품 이미지"></a> | 루닛 | 혁신의료기술 고시 확인 | 흉부 X-ray | 흉부 | 11개 주요 흉부 소견 (폐결절, 기흉, 흉수, 경화, 급성 골절 등) + 결핵 선별 지원 | 흉부 X-ray 이상 소견 탐지 | CE MDR (CXR4, 2025-05), Class IIa | 510(k) K211733 (CXR Triage, Class II). CXR4는 FDA 미신청 | ≈ 15–20 sec | [보기](docs/products/768.md) |
 | 9004 | **VUNO Med-Chest X-ray**<br><a href="docs/products/9004.md"><img src="img/9004.webp" width="160" alt="VUNO Med-Chest X-ray 제품 이미지"></a> | 뷰노 | 인허가 | 흉부 X-ray | 흉부 | 결절/종괴, 경화, 간질성 음영, 흉막삼출, 기흉 (5종) + 결핵·폐렴 선별 정보 | 이상 부위 검출·표시 | 확인 필요 | 510(k) K241439 | 확인 필요 | [보기](docs/products/9004.md) |
 
 ### 유방 (3)
@@ -51,7 +51,7 @@ maiLink 연동 의료 AI 제품의 임상 근거와 기술 사양을 공개 자�
 
 | ID | 제품명 | 제조사 | 국내 허가분류 | 입력 데이터 | 대상부위 | 질환/상태 | 주요 기능 | CE | FDA | 처리시간 | 상세 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 936 | **Heuron AD**<br><a href="docs/products/936.md"><img src="img/936.webp" width="160" alt="Heuron AD 제품 이미지"></a> | 휴런 | 인허가 | 뇌 MRI | 뇌 | 확인 필요 | 뇌 위축 정량분석 | CE (제조사 연혁) | 510(k) 획득 (Heuron Beta Amyloid) | 확인 필요 | [보기](docs/products/936.md) |
+| 936 | **Heuron AD**<br><a href="docs/products/936.md"><img src="img/936-heuron.webp" width="160" alt="Heuron AD 제품 이미지"></a> | 휴런 | 인허가 | 뇌 MRI | 뇌 | 확인 필요 | 뇌 위축 정량분석 | CE (제조사 연혁) | 510(k) 획득 (Heuron Beta Amyloid) | 확인 필요 | [보기](docs/products/936.md) |
 | 820 | **Heuron IPD**<br><a href="docs/products/820.md"><img src="img/820.webp" width="160" alt="Heuron IPD 제품 이미지"></a> | 휴런 | 인허가 | 뇌 MRI | 뇌, 나이그로좀, 뉴로멜라닌 영역 | 신경퇴행성 파킨슨증 | 파킨슨병 진단 보조 | CE (Veuron-Brain-mN1) | 510(k) 획득 (Veuron-Brain-mN1) | 확인 필요 | [보기](docs/products/820.md) |
 | 137 | **Medical Insight-CTA Aneurysm**<br><a href="docs/products/137.md"><img src="img/137.webp" width="160" alt="Medical Insight-CTA Aneurysm 제품 이미지"></a> | 퍼플에이아이 | 인허가 | 뇌 CT, CTA, 뇌CTA 영상 | 확인 필요 | 뇌동맥류 | 비파열 뇌동맥류 검출·위치 표시 | 확인 필요 | 확인 필요 | 확인 필요 | [보기](docs/products/137.md) |
 | 493 | **Medical Insight-ICH**<br><a href="docs/products/493.md"><img src="img/493.webp" width="160" alt="Medical Insight-ICH 제품 이미지"></a> | 퍼플에이아이 | 혁신의료기술 고시 확인 | 뇌 CT | 뇌 | 두개내출혈, 뇌출혈 | 확인 필요 | 확인 필요 | 510(k) K240353 (2024-07) | A few seconds (manufacturer) | [보기](docs/products/493.md) |
@@ -89,8 +89,8 @@ maiLink 연동 의료 AI 제품의 임상 근거와 기술 사양을 공개 자�
 
 | ID | 제품명 | 제조사 | 국내 허가분류 | 입력 데이터 | 대상부위 | 질환/상태 | 주요 기능 | CE | FDA | 처리시간 | 상세 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 656 | **ANRISK**<br><a href="docs/products/656.md"><img src="img/656.webp" width="160" alt="ANRISK 제품 이미지"></a> | 탈로스 | 비의료기기 | Other | 뇌혈관 | 뇌동맥류 | 확인 필요 | 확인 필요 | 확인 필요 | 확인 필요 | [보기](docs/products/656.md) |
-| 655 | **Selvy Checkup**<br><a href="docs/products/655.md"><img src="img/655.webp" width="160" alt="Selvy Checkup 제품 이미지"></a> | 셀바스AI | 비의료기기 | Other | 확인 필요 | 당뇨, 심장질환, 뇌졸중, 치매, 간암, 위암, 대장암, 유방암, 전립선암, 폐암 (10종) | 질환 위험도·발병 확률 예측 | 확인 필요 | 확인 필요 | 확인 필요 | [보기](docs/products/655.md) |
+| 656 | **ANRISK**<br><a href="docs/products/656.md"><img src="img/656-talos.webp" width="160" alt="ANRISK 제품 이미지"></a> | 탈로스 | 비의료기기 | Other | 뇌혈관 | 뇌동맥류 | 확인 필요 | 확인 필요 | 확인 필요 | 확인 필요 | [보기](docs/products/656.md) |
+| 655 | **Selvy Checkup**<br><a href="docs/products/655.md"><img src="img/655-selvas.webp" width="160" alt="Selvy Checkup 제품 이미지"></a> | 셀바스AI | 비의료기기 | Other | 확인 필요 | 당뇨, 심장질환, 뇌졸중, 치매, 간암, 위암, 대장암, 유방암, 전립선암, 폐암 (10종) | 질환 위험도·발병 확률 예측 | 확인 필요 | 확인 필요 | 확인 필요 | [보기](docs/products/655.md) |
 <!-- TABLE:END -->
 
 ## 업데이트 방법

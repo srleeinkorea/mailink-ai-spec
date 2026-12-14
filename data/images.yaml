@@ -14,11 +14,11 @@
   asset_url: https://corelinesoft.com/wp-content/uploads/2026/06/image-solution-lcs-1.jpg
   captured_at: '2026-12-14'
 '768':
-  file: 768.webp
-  caption: 마이허브 공식 연동 소개의 CXR 분석 화면 예시 · 버전별 화면은 다를 수 있음
-  source: 마이허브 maiLink 공식 소개
-  source_url: https://maihub.ai/ko/mailink
-  asset_url: https://maihub.ai/static/media/LunitCXR.85647c7a72e949e0b19e.png
+  file: 768-lunit.webp
+  caption: Lunit INSIGHT CXR · 이전·현재 영상 비교 화면
+  source: Lunit
+  source_url: https://www.lunit.io/en/ai-radiology-software/insight-cxr/
+  asset_url: https://www.lunit.io/en/wp-content/uploads/2025/09/Current-Prior-Comparison-with-progression-tracking.jpg
   captured_at: '2026-12-14'
 '854':
   file: 854.webp
@@ -141,8 +141,8 @@
   captured_at: '2026-12-14'
 '508':
   file: 508.webp
-  caption: 마이허브 공식 페이지의 골연령 분석 화면 예시
-  source: 마이허브 maiLink 공식 소개
+  caption: mai:BoneAge · 골연령 분석 화면 예시
+  source: 마이허브
   source_url: https://maihub.ai/ko/mailink
   asset_url: https://maihub.ai/static/media/VunoBAI.8e7fc9f5a905a8534019.png
   captured_at: '2026-12-14'
@@ -182,11 +182,11 @@
   asset_url: https://maihub.ai/static/media/BiomedicaOsteo.fc2a62200f8456524e25.png
   captured_at: '2026-12-14'
 '656':
-  file: 656.webp
-  caption: 마이허브 공식 연동 소개의 제품 화면 예시
-  source: 마이허브 maiLink 공식 소개
-  source_url: https://maihub.ai/ko/mailink
-  asset_url: https://maihub.ai/static/media/Talos.0efde8ab34527eb9be9c.png
+  file: 656-talos.webp
+  caption: ANRISK · 건강검진 데이터 분석 화면
+  source: TALOS
+  source_url: https://taloscorp.io/
+  asset_url: https://taloscorp.io/wp-content/uploads/2026/10/iMac-Mockup-Screen_en-2-scaled.png
   captured_at: '2026-12-14'
 '456':
   file: 456.webp
@@ -196,11 +196,11 @@
   asset_url: https://maihub.ai/static/media/PurpleBI.5aa4551ebb9ca30e3fcc.png
   captured_at: '2026-12-14'
 '936':
-  file: 936.webp
-  caption: 마이허브 공식 연동 소개의 제품 화면 예시
-  source: 마이허브 maiLink 공식 소개
-  source_url: https://maihub.ai/ko/mailink
-  asset_url: https://maihub.ai/static/media/HeuronAD.bc4d11074495e713ca9c.png
+  file: 936-heuron.webp
+  caption: Heuron AD · 뇌 위축 분석 리포트 예시
+  source: Heuron
+  source_url: https://www.iheuron.com/en/contents/neurodegenerative_ad
+  asset_url: https://www.iheuron.com/en/images/sub/neurodegenerative_ad_03.png
   captured_at: '2026-12-14'
 '714':
   file: 714.webp
@@ -210,9 +210,9 @@
   asset_url: https://maihub.ai/static/media/ClariCTosteo.f2c3bd9fc0154278f518.png
   captured_at: '2026-12-14'
 '655':
-  file: 655.webp
-  caption: 마이허브 공식 연동 소개의 제품 화면 예시
-  source: 마이허브 maiLink 공식 소개
-  source_url: https://maihub.ai/ko/mailink
-  asset_url: https://maihub.ai/static/media/Selvas.d5c3bae4210ad958e8f1.png
+  file: 655-selvas.webp
+  caption: Selvy Checkup · 질환 발병 위험도 리포트 예시
+  source: SELVAS AI
+  source_url: https://www.selvycheckup.com/
+  asset_url: https://cdn.imweb.me/thumbnail/20230113/3b70dba26e70a.jpg
   captured_at: '2026-12-14'
