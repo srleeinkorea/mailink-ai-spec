@@ -46,11 +46,13 @@ def product_image(p):
     if not image:
         return ""
     lines = ["## 제품 이미지", ""]
-    if image.get("file"):
-        lines += [f'![{p["product"]} 제품 이미지](../../img/{image["file"]})', ""]
-    lines += [image.get("caption") or "제품 화면 예시", ""]
-    if image.get("source_url"):
-        lines += [f'출처: [{image.get("source") or "공식 페이지"}](<{image["source_url"]}>)', ""]
+    gallery = image.get("gallery") or [image]
+    for item in gallery:
+        if item.get("file"):
+            lines += [f'![{p["product"]} 제품 이미지](../../img/{item["file"]})', ""]
+        lines += [item.get("caption") or "제품 화면 예시", ""]
+        if item.get("source_url"):
+            lines += [f'출처: [{item.get("source") or "공식 페이지"}](<{item["source_url"]}>)', ""]
     return "\n".join(lines)
 
 

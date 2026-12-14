@@ -202,7 +202,33 @@
     "source": "Coreline Soft",
     "source_url": "https://corelinesoft.com/en/aview/thoracic/lcs/",
     "asset_url": "https://corelinesoft.com/wp-content/uploads/2026/06/image-solution-lcs-1.jpg",
-    "captured_at": "2026-12-14"
+    "captured_at": "2026-12-14",
+    "gallery": [
+     {
+      "file": "256.webp",
+      "caption": "제조사 공식 페이지의 폐결절 분석 화면 예시",
+      "source": "Coreline Soft",
+      "source_url": "https://corelinesoft.com/en/aview/thoracic/lcs/",
+      "asset_url": "https://corelinesoft.com/wp-content/uploads/2026/06/image-solution-lcs-1.jpg",
+      "captured_at": "2026-12-14"
+     },
+     {
+      "file": "256-g2.webp",
+      "source": "Coreline Soft",
+      "source_url": "https://corelinesoft.com/en/aview/thoracic/lcs/",
+      "asset_url": "https://corelinesoft.com/wp-content/uploads/2026/06/image-solution-lcs-2.jpg",
+      "caption": "AVIEW LCS · 폐결절 분석 결과 예시",
+      "captured_at": "2026-12-14"
+     },
+     {
+      "file": "256-g3.webp",
+      "source": "Coreline Soft",
+      "source_url": "https://corelinesoft.com/en/aview/thoracic/lcs/",
+      "asset_url": "https://corelinesoft.com/wp-content/uploads/2026/07/image-solution-lcs-3-1.jpg",
+      "caption": "AVIEW LCS · 폐결절 추적 비교 예시",
+      "captured_at": "2026-12-14"
+     }
+    ]
    }
   },
   {
@@ -1171,7 +1197,33 @@
     "source": "Lunit",
     "source_url": "https://www.lunit.io/en/ai-radiology-software/insight-cxr/",
     "asset_url": "https://www.lunit.io/en/wp-content/uploads/2025/09/Current-Prior-Comparison-with-progression-tracking.jpg",
-    "captured_at": "2026-12-14"
+    "captured_at": "2026-12-14",
+    "gallery": [
+     {
+      "file": "768-lunit.webp",
+      "caption": "Lunit INSIGHT CXR · 이전·현재 영상 비교 화면",
+      "source": "Lunit",
+      "source_url": "https://www.lunit.io/en/ai-radiology-software/insight-cxr/",
+      "asset_url": "https://www.lunit.io/en/wp-content/uploads/2025/09/Current-Prior-Comparison-with-progression-tracking.jpg",
+      "captured_at": "2026-12-14"
+     },
+     {
+      "file": "768-g2.webp",
+      "source": "Lunit",
+      "source_url": "https://www.lunit.io/en/ai-radiology-software/insight-cxr/",
+      "asset_url": "https://www.lunit.io/wp-content/uploads/2026/05/CXR-Webpage-images_2420x19002-1.jpg",
+      "caption": "Lunit INSIGHT CXR · 이상 소견 표시 예시",
+      "captured_at": "2026-12-14"
+     },
+     {
+      "file": "768-g3.webp",
+      "source": "Lunit",
+      "source_url": "https://www.lunit.io/en/ai-radiology-software/insight-cxr/",
+      "asset_url": "https://www.lunit.io/wp-content/uploads/2026/05/CXR-Webpage-images_2420x1900.jpg",
+      "caption": "Lunit INSIGHT CXR · 정상 영상 선별 예시",
+      "captured_at": "2026-12-14"
+     }
+    ]
    },
    "variants": [
     {
@@ -1530,7 +1582,17 @@
     "source": "VUNO",
     "source_url": "https://vuno.co/en/products/chest-xray",
     "asset_url": "https://vuno.co/images/home/panel-3.png",
-    "captured_at": "2026-12-14"
+    "captured_at": "2026-12-14",
+    "gallery": [
+     {
+      "file": "9004.webp",
+      "caption": "제조사 공식 페이지의 제품 화면 예시",
+      "source": "VUNO",
+      "source_url": "https://vuno.co/en/products/chest-xray",
+      "asset_url": "https://vuno.co/images/home/panel-3.png",
+      "captured_at": "2026-12-14"
+     }
+    ]
    }
   },
   {
@@ -1746,7 +1808,17 @@
     "source": "BeamWorks",
     "source_url": "https://www.beamworks.co.kr/",
     "asset_url": "https://www.beamworks.co.kr/assets/DesktopCadAIBMapOn-CSZGbs4C.png",
-    "captured_at": "2026-12-14"
+    "captured_at": "2026-12-14",
+    "gallery": [
+     {
+      "file": "293.webp",
+      "caption": "제조사 공식 페이지의 제품 화면 예시",
+      "source": "BeamWorks",
+      "source_url": "https://www.beamworks.co.kr/",
+      "asset_url": "https://www.beamworks.co.kr/assets/DesktopCadAIBMapOn-CSZGbs4C.png",
+      "captured_at": "2026-12-14"
+     }
+    ]
    }
   },
   {
@@ -1954,7 +2026,25 @@
     "source": "Lunit",
     "source_url": "https://www.lunit.io/en/breast-cancer-ecosystem/insight-dbt/",
     "asset_url": "https://www.lunit.io/wp-content/uploads/2026/06/Breast-image-in-monitor_2-1-scaled.png",
-    "captured_at": "2026-12-14"
+    "captured_at": "2026-12-14",
+    "gallery": [
+     {
+      "file": "9001.webp",
+      "caption": "제조사 공식 페이지의 DBT 분석 화면 예시",
+      "source": "Lunit",
+      "source_url": "https://www.lunit.io/en/breast-cancer-ecosystem/insight-dbt/",
+      "asset_url": "https://www.lunit.io/wp-content/uploads/2026/06/Breast-image-in-monitor_2-1-scaled.png",
+      "captured_at": "2026-12-14"
+     },
+     {
+      "file": "9001-g2.webp",
+      "source": "Lunit",
+      "source_url": "https://www.lunit.io/en/breast-cancer-ecosystem/insight-dbt/",
+      "asset_url": "https://www.lunit.io/en/wp-content/uploads/2025/09/Interpretable_AI_for_decision_support.jpg",
+      "caption": "Lunit INSIGHT DBT · 의심 소견 표시 예시",
+      "captured_at": "2026-12-14"
+     }
+    ]
    }
   },
   {
@@ -2687,7 +2777,17 @@
     "source": "Lunit",
     "source_url": "https://www.lunit.io/en/breast-cancer-ecosystem/insight-mmg/",
     "asset_url": "https://www.lunit.io/en/wp-content/uploads/2025/09/Insight-MMG-Webpage-Image-4a-1.jpg",
-    "captured_at": "2026-12-14"
+    "captured_at": "2026-12-14",
+    "gallery": [
+     {
+      "file": "854.webp",
+      "caption": "제조사 공식 페이지의 유방촬영 AI 분석 화면 예시",
+      "source": "Lunit",
+      "source_url": "https://www.lunit.io/en/breast-cancer-ecosystem/insight-mmg/",
+      "asset_url": "https://www.lunit.io/en/wp-content/uploads/2025/09/Insight-MMG-Webpage-Image-4a-1.jpg",
+      "captured_at": "2026-12-14"
+     }
+    ]
    }
   },
   {
@@ -2823,7 +2923,25 @@
     "source": "Coreline Soft",
     "source_url": "https://corelinesoft.com/en-us/aview/cardiovascular/cac/",
     "asset_url": "https://corelinesoft.com/wp-content/uploads/2026/06/image-solution-cac-1.jpg",
-    "captured_at": "2026-12-14"
+    "captured_at": "2026-12-14",
+    "gallery": [
+     {
+      "file": "236.webp",
+      "caption": "제조사 공식 페이지의 관상동맥 석회화 분석 화면 예시",
+      "source": "Coreline Soft",
+      "source_url": "https://corelinesoft.com/en-us/aview/cardiovascular/cac/",
+      "asset_url": "https://corelinesoft.com/wp-content/uploads/2026/06/image-solution-cac-1.jpg",
+      "captured_at": "2026-12-14"
+     },
+     {
+      "file": "236-g2.webp",
+      "source": "Coreline Soft",
+      "source_url": "https://corelinesoft.com/en/aview/cardiovascular/cac/",
+      "asset_url": "https://corelinesoft.com/wp-content/uploads/2026/07/image-solution-cac-2-2.jpg",
+      "caption": "AVIEW CAC · 관상동맥 칼슘 점수 분석 예시",
+      "captured_at": "2026-12-14"
+     }
+    ]
    }
   },
   {
@@ -2990,7 +3108,17 @@
     "source": "마이허브 maiLink 공식 소개",
     "source_url": "https://maihub.ai/ko/mailink",
     "asset_url": "https://maihub.ai/static/media/DeepcardioAF.6fca83b5a5e45dca4f83.png",
-    "captured_at": "2026-12-14"
+    "captured_at": "2026-12-14",
+    "gallery": [
+     {
+      "file": "309.webp",
+      "caption": "마이허브 공식 연동 소개의 제품 화면 예시",
+      "source": "마이허브 maiLink 공식 소개",
+      "source_url": "https://maihub.ai/ko/mailink",
+      "asset_url": "https://maihub.ai/static/media/DeepcardioAF.6fca83b5a5e45dca4f83.png",
+      "captured_at": "2026-12-14"
+     }
+    ]
    }
   },
   {
@@ -3062,7 +3190,17 @@
     "source": "마이허브 maiLink 공식 소개",
     "source_url": "https://maihub.ai/ko/mailink",
     "asset_url": "https://maihub.ai/static/media/DeepcardioCV.42e51e102a0d5cabe2ba.png",
-    "captured_at": "2026-12-14"
+    "captured_at": "2026-12-14",
+    "gallery": [
+     {
+      "file": "653.webp",
+      "caption": "마이허브 공식 연동 소개의 제품 화면 예시",
+      "source": "마이허브 maiLink 공식 소개",
+      "source_url": "https://maihub.ai/ko/mailink",
+      "asset_url": "https://maihub.ai/static/media/DeepcardioCV.42e51e102a0d5cabe2ba.png",
+      "captured_at": "2026-12-14"
+     }
+    ]
    }
   },
   {
@@ -3161,7 +3299,17 @@
     "source": "마이허브 maiLink 공식 소개",
     "source_url": "https://maihub.ai/ko/mailink",
     "asset_url": "https://maihub.ai/static/media/DeepcardioEF.421612d55a1ec01c6bf7.png",
-    "captured_at": "2026-12-14"
+    "captured_at": "2026-12-14",
+    "gallery": [
+     {
+      "file": "1.webp",
+      "caption": "마이허브 공식 연동 소개의 제품 화면 예시",
+      "source": "마이허브 maiLink 공식 소개",
+      "source_url": "https://maihub.ai/ko/mailink",
+      "asset_url": "https://maihub.ai/static/media/DeepcardioEF.421612d55a1ec01c6bf7.png",
+      "captured_at": "2026-12-14"
+     }
+    ]
    }
   },
   {
@@ -3234,7 +3382,17 @@
     "source": "XAIMED",
     "source_url": "https://www.ixaimed.com/product",
     "asset_url": "https://static.wixstatic.com/media/ac1fe0_693d7a698afb49bbbac639f8d88829ed~mv2.png/v1/fill/w_756,h_566,al_c,q_90,usm_0.66_1.00_0.01,enc_avif,quality_auto/FUNDUS-CVD%20(TEMP).png",
-    "captured_at": "2026-12-14"
+    "captured_at": "2026-12-14",
+    "gallery": [
+     {
+      "file": "686.webp",
+      "caption": "제조사 공식 페이지의 제품 화면 예시",
+      "source": "XAIMED",
+      "source_url": "https://www.ixaimed.com/product",
+      "asset_url": "https://static.wixstatic.com/media/ac1fe0_693d7a698afb49bbbac639f8d88829ed~mv2.png/v1/fill/w_756,h_566,al_c,q_90,usm_0.66_1.00_0.01,enc_avif,quality_auto/FUNDUS-CVD%20(TEMP).png",
+      "captured_at": "2026-12-14"
+     }
+    ]
    }
   },
   {
@@ -3313,7 +3471,17 @@
     "source": "Heuron",
     "source_url": "https://www.iheuron.com/en/contents/neurodegenerative_ad",
     "asset_url": "https://www.iheuron.com/en/images/sub/neurodegenerative_ad_03.png",
-    "captured_at": "2026-12-14"
+    "captured_at": "2026-12-14",
+    "gallery": [
+     {
+      "file": "936-heuron.webp",
+      "caption": "Heuron AD · 뇌 위축 분석 리포트 예시",
+      "source": "Heuron",
+      "source_url": "https://www.iheuron.com/en/contents/neurodegenerative_ad",
+      "asset_url": "https://www.iheuron.com/en/images/sub/neurodegenerative_ad_03.png",
+      "captured_at": "2026-12-14"
+     }
+    ]
    }
   },
   {
@@ -3490,7 +3658,25 @@
     "source": "Heuron",
     "source_url": "https://www.iheuron.com/en/contents/neurodegenerative_ipd",
     "asset_url": "https://www.iheuron.com/en/images/sub/neurodegenerative_ipd_01.png",
-    "captured_at": "2026-12-14"
+    "captured_at": "2026-12-14",
+    "gallery": [
+     {
+      "file": "820.webp",
+      "caption": "제조사 공식 Heuron IPD 화면 예시 · 사이트의 Heuron PD 표기와 명칭이 다름",
+      "source": "Heuron",
+      "source_url": "https://www.iheuron.com/en/contents/neurodegenerative_ipd",
+      "asset_url": "https://www.iheuron.com/en/images/sub/neurodegenerative_ipd_01.png",
+      "captured_at": "2026-12-14"
+     },
+     {
+      "file": "820-g2.webp",
+      "source": "Heuron",
+      "source_url": "https://www.iheuron.com/en/contents/neurodegenerative_ipd",
+      "asset_url": "https://www.iheuron.com/prototype/img/ipd/report_ipd.png",
+      "caption": "Heuron IPD · 분석 리포트 예시",
+      "captured_at": "2026-12-14"
+     }
+    ]
    }
   },
   {
@@ -3560,7 +3746,17 @@
     "source": "Purple AI",
     "source_url": "https://www.purple-ai.co/solutions/cta-aneurysm",
     "asset_url": "https://www.purple-ai.co/images/Aneurysm/Aneurysm_report_new0806.png",
-    "captured_at": "2026-12-14"
+    "captured_at": "2026-12-14",
+    "gallery": [
+     {
+      "file": "137.webp",
+      "caption": "제조사 공식 페이지의 제품 화면 예시",
+      "source": "Purple AI",
+      "source_url": "https://www.purple-ai.co/solutions/cta-aneurysm",
+      "asset_url": "https://www.purple-ai.co/images/Aneurysm/Aneurysm_report_new0806.png",
+      "captured_at": "2026-12-14"
+     }
+    ]
    }
   },
   {
@@ -3646,7 +3842,25 @@
     "source": "Purple AI",
     "source_url": "https://www.purple-ai.co/solutions/ich",
     "asset_url": "https://www.purple-ai.co/images/Hemorrhage/worklist_FDA.png",
-    "captured_at": "2026-12-14"
+    "captured_at": "2026-12-14",
+    "gallery": [
+     {
+      "file": "493.webp",
+      "caption": "제조사 공식 페이지의 제품 화면 예시",
+      "source": "Purple AI",
+      "source_url": "https://www.purple-ai.co/solutions/ich",
+      "asset_url": "https://www.purple-ai.co/images/Hemorrhage/worklist_FDA.png",
+      "captured_at": "2026-12-14"
+     },
+     {
+      "file": "493-g2.webp",
+      "source": "Purple AI",
+      "source_url": "https://www.purple-ai.co/solutions/ich",
+      "asset_url": "https://www.purple-ai.co/images/Hemorrhage/HemorrhageReport0806.png",
+      "caption": "Medical Insight-ICH · 뇌출혈 분석 리포트 예시",
+      "captured_at": "2026-12-14"
+     }
+    ]
    }
   },
   {
@@ -3727,7 +3941,17 @@
     "source": "마이허브 maiLink 공식 소개",
     "source_url": "https://maihub.ai/ko/mailink",
     "asset_url": "https://maihub.ai/static/media/PurpleBI.5aa4551ebb9ca30e3fcc.png",
-    "captured_at": "2026-12-14"
+    "captured_at": "2026-12-14",
+    "gallery": [
+     {
+      "file": "456.webp",
+      "caption": "마이허브 공식 연동 소개의 제품 화면 예시",
+      "source": "마이허브 maiLink 공식 소개",
+      "source_url": "https://maihub.ai/ko/mailink",
+      "asset_url": "https://maihub.ai/static/media/PurpleBI.5aa4551ebb9ca30e3fcc.png",
+      "captured_at": "2026-12-14"
+     }
+    ]
    }
   },
   {
@@ -3770,7 +3994,25 @@
     "source": "파이헬스케어",
     "source_url": "https://www.pie-healthcare.com/angio",
     "asset_url": "https://i.imgur.com/WnNj783.png",
-    "captured_at": "2026-12-14"
+    "captured_at": "2026-12-14",
+    "gallery": [
+     {
+      "file": "9010.webp",
+      "caption": "제조사 공식 페이지의 제품 화면 예시",
+      "source": "파이헬스케어",
+      "source_url": "https://www.pie-healthcare.com/angio",
+      "asset_url": "https://i.imgur.com/WnNj783.png",
+      "captured_at": "2026-12-14"
+     },
+     {
+      "file": "9010-g2.webp",
+      "source": "파이헬스케어",
+      "source_url": "https://www.pie-healthcare.com/angio",
+      "asset_url": "https://i.imgur.com/Xk9joVI.png",
+      "caption": "닥터아이 X-ANGIO · 태블릿 분석 화면",
+      "captured_at": "2026-12-14"
+     }
+    ]
    }
   },
   {
@@ -4061,7 +4303,17 @@
     "source": "VUNO",
     "source_url": "https://vuno.co/en/products/fundus-ai",
     "asset_url": "https://vuno.co/images/home/panel-4.png",
-    "captured_at": "2026-12-14"
+    "captured_at": "2026-12-14",
+    "gallery": [
+     {
+      "file": "9005.webp",
+      "caption": "제조사 공식 페이지의 제품 화면 예시",
+      "source": "VUNO",
+      "source_url": "https://vuno.co/en/products/fundus-ai",
+      "asset_url": "https://vuno.co/images/home/panel-4.png",
+      "captured_at": "2026-12-14"
+     }
+    ]
    }
   },
   {
@@ -4133,7 +4385,25 @@
     "source": "ARK",
     "source_url": "https://aiark.io/services",
     "asset_url": "https://aiark.io/assets/img/wisky_wisky1.872cfc7f86f4f5a2.png",
-    "captured_at": "2026-12-14"
+    "captured_at": "2026-12-14",
+    "gallery": [
+     {
+      "file": "941.webp",
+      "caption": "제조사 공식 페이지의 제품 화면 예시",
+      "source": "ARK",
+      "source_url": "https://aiark.io/services",
+      "asset_url": "https://aiark.io/assets/img/wisky_wisky1.872cfc7f86f4f5a2.png",
+      "captured_at": "2026-12-14"
+     },
+     {
+      "file": "941-g2.webp",
+      "source": "ARK",
+      "source_url": "https://aiark.io/services",
+      "asset_url": "https://aiark.io/assets/img/oreum-studio.1cef45831a21205f.jpg",
+      "caption": "OREUM 워크스테이션의 WISKY 화면 예시",
+      "captured_at": "2026-12-14"
+     }
+    ]
    }
   },
   {
@@ -4186,7 +4456,25 @@
     "source": "파이헬스케어",
     "source_url": "https://www.pie-healthcare.com/eye",
     "asset_url": "https://i.imgur.com/k2eOaQx.png",
-    "captured_at": "2026-12-14"
+    "captured_at": "2026-12-14",
+    "gallery": [
+     {
+      "file": "531.webp",
+      "caption": "제조사 공식 페이지의 제품 화면 예시",
+      "source": "파이헬스케어",
+      "source_url": "https://www.pie-healthcare.com/eye",
+      "asset_url": "https://i.imgur.com/k2eOaQx.png",
+      "captured_at": "2026-12-14"
+     },
+     {
+      "file": "531-g2.webp",
+      "source": "파이헬스케어",
+      "source_url": "https://www.pie-healthcare.com/eye",
+      "asset_url": "https://i.imgur.com/VYCJlbf.png",
+      "caption": "닥터아이 X-EYE · 분석 히트맵 예시",
+      "captured_at": "2026-12-14"
+     }
+    ]
    }
   },
   {
@@ -4255,7 +4543,17 @@
     "source": "마이허브 maiLink 공식 소개",
     "source_url": "https://maihub.ai/ko/mailink",
     "asset_url": "https://maihub.ai/static/media/ClariCTosteo.f2c3bd9fc0154278f518.png",
-    "captured_at": "2026-12-14"
+    "captured_at": "2026-12-14",
+    "gallery": [
+     {
+      "file": "714.webp",
+      "caption": "마이허브 공식 연동 소개의 제품 화면 예시",
+      "source": "마이허브 maiLink 공식 소개",
+      "source_url": "https://maihub.ai/ko/mailink",
+      "asset_url": "https://maihub.ai/static/media/ClariCTosteo.f2c3bd9fc0154278f518.png",
+      "captured_at": "2026-12-14"
+     }
+    ]
    }
   },
   {
@@ -4442,7 +4740,17 @@
     "source": "마이허브",
     "source_url": "https://maihub.ai/ko/mailink",
     "asset_url": "https://maihub.ai/static/media/VunoBAI.8e7fc9f5a905a8534019.png",
-    "captured_at": "2026-12-14"
+    "captured_at": "2026-12-14",
+    "gallery": [
+     {
+      "file": "508.webp",
+      "caption": "mai:BoneAge · 골연령 분석 화면 예시",
+      "source": "마이허브",
+      "source_url": "https://maihub.ai/ko/mailink",
+      "asset_url": "https://maihub.ai/static/media/VunoBAI.8e7fc9f5a905a8534019.png",
+      "captured_at": "2026-12-14"
+     }
+    ]
    }
   },
   {
@@ -4480,12 +4788,30 @@
    },
    "sources": [],
    "image": {
-    "file": "9008.webp",
-    "caption": "마이허브 공식 연동 소개의 고관절 X-ray 예시 · 제품 분석 화면은 확인 필요",
-    "source": "마이허브 maiLink 공식 소개",
-    "source_url": "https://maihub.ai/ko/mailink",
-    "asset_url": "https://maihub.ai/static/media/BiomedicaOsteo.fc2a62200f8456524e25.png",
-    "captured_at": "2026-12-14"
+    "file": "9008-bio3.webp",
+    "source": "Biomedica",
+    "source_url": "https://www.biomedica.ai/applications/detail/27",
+    "asset_url": "https://www.biomedica.ai/uploads/editor/files/Slide2.jpg",
+    "caption": "Biomedica AIXA · 골다공증 분석 제품 소개",
+    "captured_at": "2026-12-14",
+    "gallery": [
+     {
+      "file": "9008-bio3.webp",
+      "source": "Biomedica",
+      "source_url": "https://www.biomedica.ai/applications/detail/27",
+      "asset_url": "https://www.biomedica.ai/uploads/editor/files/Slide2.jpg",
+      "caption": "Biomedica AIXA · 골다공증 분석 제품 소개",
+      "captured_at": "2026-12-14"
+     },
+     {
+      "file": "9008-bio1.webp",
+      "source": "Biomedica",
+      "source_url": "https://www.biomedica.ai/applications/detail/27",
+      "asset_url": "https://www.biomedica.ai/uploads/editor/files/Website-%20AIXA%20Osteo-9.png",
+      "caption": "Biomedica AIXA · 영상 분석 및 리포트 제공 흐름",
+      "captured_at": "2026-12-14"
+     }
+    ]
    }
   },
   {
@@ -4548,12 +4874,22 @@
     "https://linkonbiz.com/en/product/10441"
    ],
    "image": {
-    "file": "536.webp",
-    "caption": "마이허브 공식 연동 소개의 제품 화면 예시",
-    "source": "마이허브 maiLink 공식 소개",
-    "source_url": "https://maihub.ai/ko/mailink",
-    "asset_url": "https://maihub.ai/static/media/Silla_Pinedx.04912464a6f495f268d9.png",
-    "captured_at": "2026-12-14"
+    "file": "536-silla.webp",
+    "source": "신라시스템 · 제조사 전시 카탈로그",
+    "source_url": "https://pub-mediabox-storage.rxweb-prd.com/exhibitor/document/exh-db14b9a7-0ebf-499e-b6f6-a280ce473ecf/3c549994-4f0a-4297-98b1-2f76112ad82e.pdf",
+    "asset_url": "https://pub-mediabox-storage.rxweb-prd.com/exhibitor/document/exh-db14b9a7-0ebf-499e-b6f6-a280ce473ecf/3c549994-4f0a-4297-98b1-2f76112ad82e.pdf",
+    "caption": "Pine-DXC · 제조사 제품 화면 및 기능 소개",
+    "captured_at": "2026-12-14",
+    "gallery": [
+     {
+      "file": "536-silla.webp",
+      "source": "신라시스템 · 제조사 전시 카탈로그",
+      "source_url": "https://pub-mediabox-storage.rxweb-prd.com/exhibitor/document/exh-db14b9a7-0ebf-499e-b6f6-a280ce473ecf/3c549994-4f0a-4297-98b1-2f76112ad82e.pdf",
+      "asset_url": "https://pub-mediabox-storage.rxweb-prd.com/exhibitor/document/exh-db14b9a7-0ebf-499e-b6f6-a280ce473ecf/3c549994-4f0a-4297-98b1-2f76112ad82e.pdf",
+      "caption": "Pine-DXC · 제조사 제품 화면 및 기능 소개",
+      "captured_at": "2026-12-14"
+     }
+    ]
    }
   },
   {
@@ -4603,7 +4939,17 @@
     "source": "MaiT",
     "source_url": "https://maithealth.com/solution?sw=r",
     "asset_url": "https://maithealth.com/assets/solution_ddh_poster-DKG7xo-E.webp",
-    "captured_at": "2026-12-14"
+    "captured_at": "2026-12-14",
+    "gallery": [
+     {
+      "file": "893.webp",
+      "caption": "제조사 공식 페이지의 제품 화면 예시",
+      "source": "MaiT",
+      "source_url": "https://maithealth.com/solution?sw=r",
+      "asset_url": "https://maithealth.com/assets/solution_ddh_poster-DKG7xo-E.webp",
+      "captured_at": "2026-12-14"
+     }
+    ]
    }
   },
   {
@@ -4648,7 +4994,17 @@
     "source": "MaiT",
     "source_url": "https://maithealth.com/solution?sw=r",
     "asset_url": "https://maithealth.com/assets/solution_fa_poster-DN_aOVi8.webp",
-    "captured_at": "2026-12-14"
+    "captured_at": "2026-12-14",
+    "gallery": [
+     {
+      "file": "9003.webp",
+      "caption": "제조사 공식 페이지의 제품 화면 예시",
+      "source": "MaiT",
+      "source_url": "https://maithealth.com/solution?sw=r",
+      "asset_url": "https://maithealth.com/assets/solution_fa_poster-DN_aOVi8.webp",
+      "captured_at": "2026-12-14"
+     }
+    ]
    }
   },
   {
@@ -4693,7 +5049,17 @@
     "source": "MaiT",
     "source_url": "https://maithealth.com/solution?sw=r",
     "asset_url": "https://maithealth.com/assets/solution_tele_poster-Dfbiw7xf.webp",
-    "captured_at": "2026-12-14"
+    "captured_at": "2026-12-14",
+    "gallery": [
+     {
+      "file": "9002.webp",
+      "caption": "제조사 공식 페이지의 제품 화면 예시",
+      "source": "MaiT",
+      "source_url": "https://maithealth.com/solution?sw=r",
+      "asset_url": "https://maithealth.com/assets/solution_tele_poster-Dfbiw7xf.webp",
+      "captured_at": "2026-12-14"
+     }
+    ]
    }
   },
   {
@@ -4753,7 +5119,25 @@
     "source": "ClariPi",
     "source_url": "https://claripi.com/clarict-ai/",
     "asset_url": "https://claripi.com/wp-content/uploads/2020/12/Picture-2-16.jpg",
-    "captured_at": "2026-12-14"
+    "captured_at": "2026-12-14",
+    "gallery": [
+     {
+      "file": "9006.webp",
+      "caption": "제조사 공식 페이지의 CT 노이즈 저감 결과 예시",
+      "source": "ClariPi",
+      "source_url": "https://claripi.com/clarict-ai/",
+      "asset_url": "https://claripi.com/wp-content/uploads/2020/12/Picture-2-16.jpg",
+      "captured_at": "2026-12-14"
+     },
+     {
+      "file": "9006-g2.webp",
+      "source": "ClariPi",
+      "source_url": "https://claripi.com/clarict-ai/",
+      "asset_url": "https://claripi.com/wp-content/uploads/2020/12/Picture-1-16.jpg",
+      "caption": "ClariCT.AI · 노이즈 저감 전 CT 영상 예시",
+      "captured_at": "2026-12-14"
+     }
+    ]
    }
   },
   {
@@ -4816,7 +5200,41 @@
     "source": "AIRS Medical",
     "source_url": "https://airsmed.com/kr/swiftmr/",
     "asset_url": "https://airsmed.com/wp-content/uploads/2024/04/brain-swift.jpg",
-    "captured_at": "2026-12-14"
+    "captured_at": "2026-12-14",
+    "gallery": [
+     {
+      "file": "9007.webp",
+      "caption": "제조사 공식 페이지의 SwiftMR 뇌 MRI 복원 결과 예시",
+      "source": "AIRS Medical",
+      "source_url": "https://airsmed.com/kr/swiftmr/",
+      "asset_url": "https://airsmed.com/wp-content/uploads/2024/04/brain-swift.jpg",
+      "captured_at": "2026-12-14"
+     },
+     {
+      "file": "9007-g2.webp",
+      "source": "AIRS Medical",
+      "source_url": "https://airsmed.com/kr/swiftmr/",
+      "asset_url": "https://airsmed.com/wp-content/uploads/2024/04/spine-swift.jpg",
+      "caption": "SwiftMR · 척추 MRI 복원 결과 예시",
+      "captured_at": "2026-12-14"
+     },
+     {
+      "file": "9007-g3.webp",
+      "source": "AIRS Medical",
+      "source_url": "https://airsmed.com/kr/swiftmr/",
+      "asset_url": "https://airsmed.com/wp-content/uploads/2024/04/shoulder-swift.jpg",
+      "caption": "SwiftMR · 어깨 MRI 복원 결과 예시",
+      "captured_at": "2026-12-14"
+     },
+     {
+      "file": "9007-g4.webp",
+      "source": "AIRS Medical",
+      "source_url": "https://airsmed.com/kr/swiftmr/",
+      "asset_url": "https://airsmed.com/wp-content/uploads/2024/04/abdomen-swift.jpg",
+      "caption": "SwiftMR · 복부 MRI 복원 결과 예시",
+      "captured_at": "2026-12-14"
+     }
+    ]
    }
   },
   {
@@ -4899,7 +5317,17 @@
     "source": "TALOS",
     "source_url": "https://taloscorp.io/",
     "asset_url": "https://taloscorp.io/wp-content/uploads/2026/10/iMac-Mockup-Screen_en-2-scaled.png",
-    "captured_at": "2026-12-14"
+    "captured_at": "2026-12-14",
+    "gallery": [
+     {
+      "file": "656-talos.webp",
+      "caption": "ANRISK · 건강검진 데이터 분석 화면",
+      "source": "TALOS",
+      "source_url": "https://taloscorp.io/",
+      "asset_url": "https://taloscorp.io/wp-content/uploads/2026/10/iMac-Mockup-Screen_en-2-scaled.png",
+      "captured_at": "2026-12-14"
+     }
+    ]
    }
   },
   {
@@ -4976,7 +5404,25 @@
     "source": "SELVAS AI",
     "source_url": "https://www.selvycheckup.com/",
     "asset_url": "https://cdn.imweb.me/thumbnail/20230113/3b70dba26e70a.jpg",
-    "captured_at": "2026-12-14"
+    "captured_at": "2026-12-14",
+    "gallery": [
+     {
+      "file": "655-selvas.webp",
+      "caption": "Selvy Checkup · 질환 발병 위험도 리포트 예시",
+      "source": "SELVAS AI",
+      "source_url": "https://www.selvycheckup.com/",
+      "asset_url": "https://cdn.imweb.me/thumbnail/20230113/3b70dba26e70a.jpg",
+      "captured_at": "2026-12-14"
+     },
+     {
+      "file": "655-g2.webp",
+      "source": "SELVAS AI",
+      "source_url": "https://www.selvycheckup.com/",
+      "asset_url": "https://cdn.imweb.me/thumbnail/20230116/7189c82ac8eef.jpg",
+      "caption": "Selvy Checkup · 모바일 제품 소개",
+      "captured_at": "2026-12-14"
+     }
+    ]
    }
   }
  ]
