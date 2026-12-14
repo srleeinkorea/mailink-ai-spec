@@ -1591,6 +1591,30 @@
       "source_url": "https://vuno.co/en/products/chest-xray",
       "asset_url": "https://vuno.co/images/home/panel-3.png",
       "captured_at": "2026-12-14"
+     },
+     {
+      "file": "9004-report.webp",
+      "caption": "VUNO Med-Chest X-ray · 공식 카탈로그 AI 분석 보고서 예시",
+      "source": "VUNO 공식 기업 카탈로그, 15쪽",
+      "source_url": "https://vuno.co/api/media/file/VUNO%20Company%20Brochure%20KR-1.pdf#page=15",
+      "asset_url": "https://vuno.co/api/media/file/VUNO%20Company%20Brochure%20KR-1.pdf#page=15",
+      "captured_at": "2026-12-14"
+     },
+     {
+      "file": "9004-statistics.webp",
+      "caption": "VUNO Med-Chest X-ray · 공식 카탈로그 통계 화면",
+      "source": "VUNO 공식 기업 카탈로그, 15쪽",
+      "source_url": "https://vuno.co/api/media/file/VUNO%20Company%20Brochure%20KR-1.pdf#page=15",
+      "asset_url": "https://vuno.co/api/media/file/VUNO%20Company%20Brochure%20KR-1.pdf#page=15",
+      "captured_at": "2026-12-14"
+     },
+     {
+      "file": "9004-case.webp",
+      "caption": "VUNO Med-Chest X-ray · 제조사 카탈로그 결절 분석 사례",
+      "source": "VUNO 공식 기업 카탈로그, 15쪽",
+      "source_url": "https://vuno.co/api/media/file/VUNO%20Company%20Brochure%20KR-1.pdf#page=15",
+      "asset_url": "https://vuno.co/api/media/file/VUNO%20Company%20Brochure%20KR-1.pdf#page=15",
+      "captured_at": "2026-12-14"
      }
     ]
    }
@@ -1817,6 +1841,14 @@
       "source": "BeamWorks",
       "source_url": "https://www.beamworks.co.kr/",
       "asset_url": "https://www.beamworks.co.kr/assets/DesktopCadAIBMapOn-CSZGbs4C.png",
+      "captured_at": "2026-12-14"
+     },
+     {
+      "file": "293-desktop-off.webp",
+      "caption": "CadAI-B · 데스크톱 원본 초음파 확인 화면",
+      "source": "BeamWorks",
+      "source_url": "https://www.beamworks.co.kr/",
+      "asset_url": "https://www.beamworks.co.kr/assets/DesktopCadAIBMapOff-C9qz29at.png",
       "captured_at": "2026-12-14"
      }
     ]
@@ -2787,6 +2819,14 @@
       "source_url": "https://www.lunit.io/en/breast-cancer-ecosystem/insight-mmg/",
       "asset_url": "https://www.lunit.io/en/wp-content/uploads/2025/09/Insight-MMG-Webpage-Image-4a-1.jpg",
       "captured_at": "2026-12-14"
+     },
+     {
+      "file": "854-add1.webp",
+      "caption": "Lunit INSIGHT MMG · 치밀 유방 판독 사례 (제조사 설명 자료)",
+      "source": "Lunit",
+      "source_url": "https://www.lunit.io/en/breast-cancer-ecosystem/insight-mmg/",
+      "asset_url": "https://www.lunit.io/en/wp-content/uploads/2025/09/Insight-MMG-Webpage-Image-4b-1.jpg",
+      "captured_at": "2026-12-14"
      }
     ]
    }
@@ -3118,6 +3158,22 @@
       "source_url": "https://kmdet.or.kr/exhibit/?op_idx=23&page_code=2EC789",
       "asset_url": "https://kmdet.or.kr/data/promo/23/20260805150557_06835503.png",
       "captured_at": "2026-12-14"
+     },
+     {
+      "file": "309-catalog-analysis.webp",
+      "caption": "SmartECG-AF risk · 제조사 카탈로그의 심전도 분석 원리 설명",
+      "source": "딥카디오 SmartECG-AFrisk 카탈로그 · 인천 국산의료기기 교육훈련지원센터 게시",
+      "source_url": "https://kmdet.or.kr/common/promo/promo_file_down.php?op_idx=23",
+      "asset_url": "https://kmdet.or.kr/common/promo/promo_file_down.php?op_idx=23",
+      "captured_at": "2026-12-14"
+     },
+     {
+      "file": "309-catalog-workflow.webp",
+      "caption": "SmartECG-AF risk · 제조사 카탈로그의 도입·검사 흐름 설명",
+      "source": "딥카디오 SmartECG-AFrisk 카탈로그 · 인천 국산의료기기 교육훈련지원센터 게시",
+      "source_url": "https://kmdet.or.kr/common/promo/promo_file_down.php?op_idx=23",
+      "asset_url": "https://kmdet.or.kr/common/promo/promo_file_down.php?op_idx=23",
+      "captured_at": "2026-12-14"
      }
     ]
    }
@@ -3318,6 +3374,22 @@
       "source_url": "https://kmdet.or.kr/exhibit/?op_idx=24&page_code=2EC789",
       "asset_url": "https://kmdet.or.kr/data/promo/24/20260805150845_16520594.png",
       "captured_at": "2026-12-14"
+     },
+     {
+      "file": "1-catalog-clinical.webp",
+      "caption": "SmartECG-EF · 제조사 카탈로그의 진료과별 활용 설명 (제품 화면 아님)",
+      "source": "딥카디오 SmartECG-EF 카탈로그 · 인천 국산의료기기 교육훈련지원센터 게시",
+      "source_url": "https://kmdet.or.kr/common/promo/promo_file_down.php?op_idx=24",
+      "asset_url": "https://kmdet.or.kr/common/promo/promo_file_down.php?op_idx=24",
+      "captured_at": "2026-12-14"
+     },
+     {
+      "file": "1-catalog-workflow.webp",
+      "caption": "SmartECG-EF · 제조사 카탈로그의 도입·검사 흐름 설명",
+      "source": "딥카디오 SmartECG-EF 카탈로그 · 인천 국산의료기기 교육훈련지원센터 게시",
+      "source_url": "https://kmdet.or.kr/common/promo/promo_file_down.php?op_idx=24",
+      "asset_url": "https://kmdet.or.kr/common/promo/promo_file_down.php?op_idx=24",
+      "captured_at": "2026-12-14"
      }
     ]
    }
@@ -3491,6 +3563,14 @@
       "source": "Heuron",
       "source_url": "https://www.iheuron.com/en/contents/neurodegenerative_ad",
       "asset_url": "https://www.iheuron.com/en/images/sub/neurodegenerative_ad_03.png",
+      "captured_at": "2026-12-14"
+     },
+     {
+      "file": "936-add2.webp",
+      "caption": "Heuron AD · 일괄 업로드 화면",
+      "source": "Heuron",
+      "source_url": "https://www.iheuron.com/en/contents/neurodegenerative_ad",
+      "asset_url": "https://www.iheuron.com/en/images/sub/neurodegenerative_ad_02.png",
       "captured_at": "2026-12-14"
      }
     ]
@@ -3768,6 +3848,22 @@
       "source_url": "https://www.purple-ai.co/solutions/cta-aneurysm",
       "asset_url": "https://www.purple-ai.co/images/Aneurysm/Aneurysm_report_new0806.png",
       "captured_at": "2026-12-14"
+     },
+     {
+      "file": "137-analysis.webp",
+      "caption": "동맥류 검출·3D 시각화 · 현행 Hyper Insight CTA ANEURYSM 참고 화면 (연동 버전과 동일 여부 미확인)",
+      "source": "퍼플에이아이 공식 카탈로그, 8쪽",
+      "source_url": "https://www.purple-ai.co/brochure/ALL_SOLUTIONS.pdf#page=8",
+      "asset_url": "https://www.purple-ai.co/brochure/ALL_SOLUTIONS.pdf#page=8",
+      "captured_at": "2026-12-14"
+     },
+     {
+      "file": "137-report.webp",
+      "caption": "동맥류 분석 보고서 · 현행 Hyper Insight CTA ANEURYSM 참고 화면 (연동 버전과 동일 여부 미확인)",
+      "source": "퍼플에이아이 공식 카탈로그, 8쪽",
+      "source_url": "https://www.purple-ai.co/brochure/ALL_SOLUTIONS.pdf#page=8",
+      "asset_url": "https://www.purple-ai.co/brochure/ALL_SOLUTIONS.pdf#page=8",
+      "captured_at": "2026-12-14"
      }
     ]
    }
@@ -3966,6 +4062,14 @@
       "captured_at": "2026-12-14"
      },
      {
+      "file": "456-official-cases.webp",
+      "caption": "소형·미세·후방순환 뇌경색 분석 사례 · 현행 Hyper Insight INFARCT 참고 자료 (연동 버전과 동일 여부 미확인)",
+      "source": "퍼플에이아이 공식 카탈로그 · Hyper Insight INFARCT & ASPECTS, 6쪽",
+      "source_url": "https://www.purple-ai.co/brochure/ALL_SOLUTIONS.pdf#page=6",
+      "asset_url": "https://www.purple-ai.co/brochure/ALL_SOLUTIONS.pdf",
+      "captured_at": "2026-12-14"
+     },
+     {
       "file": "456-official-report.webp",
       "caption": "뇌경색 분석 보고서 예시 · 제조사 현행 Hyper Insight INFARCT 자료의 참고 화면 (maiLink 연동 버전과 동일 여부 미확인)",
       "source": "퍼플에이아이 공식 카탈로그 · Hyper Insight INFARCT & ASPECTS, 6쪽",
@@ -4132,6 +4236,14 @@
       "source_url": "https://www.pie-healthcare.com/eye",
       "asset_url": "https://i.imgur.com/VYCJlbf.png",
       "caption": "닥터아이 X-EYE · 분석 히트맵 예시",
+      "captured_at": "2026-12-14"
+     },
+     {
+      "file": "531-add0.webp",
+      "caption": "닥터아이 X-EYE · 망막전막 병변 표시 예시",
+      "source": "파이헬스케어",
+      "source_url": "https://www.pie-healthcare.com/eye",
+      "asset_url": "https://i.imgur.com/o1Yp35Q.png",
       "captured_at": "2026-12-14"
      }
     ]
@@ -4331,6 +4443,14 @@
       "source_url": "https://maihub.ai/ko/mailink",
       "asset_url": "https://maihub.ai/static/media/VunoBAI.8e7fc9f5a905a8534019.png",
       "captured_at": "2026-12-14"
+     },
+     {
+      "file": "508-report.webp",
+      "caption": "mai:BoneAge · 골연령 분석·성장 보고서 화면 (마이허브 제공)",
+      "source": "마이허브 제공 · 메디파나뉴스 게재",
+      "source_url": "https://www.medipana.com/news/articleView.html?idxno=411822",
+      "asset_url": "https://cdn.medipana.com/news/photo/202605/411822_317145_4140.png",
+      "captured_at": "2026-12-14"
      }
     ]
    }
@@ -4409,6 +4529,14 @@
       "asset_url": "https://pub-mediabox-storage.rxweb-prd.com/exhibitor/document/exh-db14b9a7-0ebf-499e-b6f6-a280ce473ecf/3c549994-4f0a-4297-98b1-2f76112ad82e.pdf",
       "caption": "Pine-DXC · 제조사 제품 화면 및 기능 소개",
       "captured_at": "2026-12-14"
+     },
+     {
+      "file": "536-interface.webp",
+      "caption": "Pine-DXC · 제조사 카탈로그의 분석·추이 화면 구성 예시",
+      "source": "신라시스템 제조사 전시 카탈로그, 2쪽",
+      "source_url": "https://pub-mediabox-storage.rxweb-prd.com/exhibitor/document/exh-db14b9a7-0ebf-499e-b6f6-a280ce473ecf/3c549994-4f0a-4297-98b1-2f76112ad82e.pdf#page=2",
+      "asset_url": "https://pub-mediabox-storage.rxweb-prd.com/exhibitor/document/exh-db14b9a7-0ebf-499e-b6f6-a280ce473ecf/3c549994-4f0a-4297-98b1-2f76112ad82e.pdf#page=2",
+      "captured_at": "2026-12-14"
      }
     ]
    }
@@ -4470,6 +4598,22 @@
       "source_url": "https://maithealth.com/solution?sw=r",
       "asset_url": "https://maithealth.com/assets/solution_ddh_poster-DKG7xo-E.webp",
       "captured_at": "2026-12-14"
+     },
+     {
+      "file": "893-video-12.webp",
+      "caption": "공식 시연 영상 · 초음파 파일 등록",
+      "source": "MaiT",
+      "source_url": "https://maithealth.com/solution?sw=r",
+      "asset_url": "https://maithealth.com/assets/solution_ddh-B-4Va5ZU.mp4",
+      "captured_at": "2026-12-14"
+     },
+     {
+      "file": "893-later-0.5.webp",
+      "caption": "공식 시연 영상 · 초음파 영상 확인",
+      "source": "MaiT",
+      "source_url": "https://maithealth.com/solution?sw=r",
+      "asset_url": "https://maithealth.com/assets/solution_ddh-B-4Va5ZU.mp4",
+      "captured_at": "2026-12-14"
      }
     ]
    }
@@ -4525,6 +4669,22 @@
       "source_url": "https://maithealth.com/solution?sw=r",
       "asset_url": "https://maithealth.com/assets/solution_fa_poster-DN_aOVi8.webp",
       "captured_at": "2026-12-14"
+     },
+     {
+      "file": "9003-video-12.webp",
+      "caption": "공식 시연 영상 · 발목 원본 영상 확인",
+      "source": "MaiT",
+      "source_url": "https://maithealth.com/solution?sw=r",
+      "asset_url": "https://maithealth.com/assets/solution_fa-BegqBW9q.mp4",
+      "captured_at": "2026-12-14"
+     },
+     {
+      "file": "9003-video-20.webp",
+      "caption": "공식 시연 영상 · 측면 족부 측정 결과",
+      "source": "MaiT",
+      "source_url": "https://maithealth.com/solution?sw=r",
+      "asset_url": "https://maithealth.com/assets/solution_fa-BegqBW9q.mp4",
+      "captured_at": "2026-12-14"
      }
     ]
    }
@@ -4579,6 +4739,22 @@
       "source": "MaiT",
       "source_url": "https://maithealth.com/solution?sw=r",
       "asset_url": "https://maithealth.com/assets/solution_tele_poster-Dfbiw7xf.webp",
+      "captured_at": "2026-12-14"
+     },
+     {
+      "file": "9002-video-12.webp",
+      "caption": "공식 시연 영상 · 전하지 영상 등록",
+      "source": "MaiT",
+      "source_url": "https://maithealth.com/solution?sw=r",
+      "asset_url": "https://maithealth.com/assets/solution_tele-CMRtLIls.mp4",
+      "captured_at": "2026-12-14"
+     },
+     {
+      "file": "9002-later-0.9.webp",
+      "caption": "공식 시연 영상 · 무릎 주변 정렬·각도 측정",
+      "source": "MaiT",
+      "source_url": "https://maithealth.com/solution?sw=r",
+      "asset_url": "https://maithealth.com/assets/solution_tele-CMRtLIls.mp4",
       "captured_at": "2026-12-14"
      }
     ]
@@ -4673,6 +4849,14 @@
       "source": "TALOS",
       "source_url": "https://taloscorp.io/",
       "asset_url": "https://taloscorp.io/wp-content/uploads/2026/10/iMac-Mockup-Screen_en-2-scaled.png",
+      "captured_at": "2026-12-14"
+     },
+     {
+      "file": "656-app-report.webp",
+      "caption": "ANRISK 공식 앱 매뉴얼의 분석 이력·위험도 결과 예시 · maiLink 연동 버전과 화면이 다를 수 있음",
+      "source": "TALOS ANRISK App User Guide, 7쪽",
+      "source_url": "https://taloscorp.io/wp-content/uploads/2025/08/ANRISK%C2%AE-App-User-Guide_EN.pdf#page=7",
+      "asset_url": "https://taloscorp.io/wp-content/uploads/2025/08/ANRISK%C2%AE-App-User-Guide_EN.pdf#page=7",
       "captured_at": "2026-12-14"
      }
     ]
