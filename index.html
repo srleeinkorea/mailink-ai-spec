@@ -710,7 +710,7 @@ function detail(p){
         ${has(r.intended_use)?`<div class="kfo"><span>Intended use · 식약처</span>${esc(r.intended_use)}</div>`:""}
         ${has(t.output)?`<div class="kfo"><span>Output</span>${esc(t.output)}</div>`:""}</div>
     </div>
-    ${varBox(p)}
+
     <nav class="tabs" id="tabs">${secs.map(([k,ti,c],i)=>`<a href="#" data-jump="${k}" class="${i?"":"on"}">${ti}${c?`<sup>${c}</sup>`:""}</a>`).join("")}</nav>
     ${secs.map(([k,ti,,body])=>`<section class="ds" id="s-${k}"><h2>${ti}</h2>${body}</section>`).join("")}
     <p style="font-size:13px"><a href="#/">← 목록으로</a></p>
