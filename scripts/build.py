@@ -152,6 +152,24 @@ def main():
     for p in products:
         if p["id"] in mt:
             p["evidence"]["metrics"] = mt[p["id"]]
+    # Lunit INSIGHT CXR: maiLink에 v3.1.8·v4.0.1 둘 다 배포 → 버전별 두 제품으로 분리
+    import copy
+    for i, p in enumerate(list(products)):
+        if p["id"] != "768":
+            continue
+        v3 = copy.deepcopy(p)
+        v3["id"], v3["product"] = "767", "Lunit INSIGHT CXR3"
+        v3["general"]["disease"] = "폐결절, 기흉, 흉수, 경화, 무기폐, 심비대 등 10개 소견"
+        v3["evidence"]["current_version"] = "v3.1.8 (maiLink 배포)"
+        v3["evidence"]["version_note"] = "공개 논문 대부분이 CXR3 또는 버전 미기재(CXR4 출시 전) 기준"
+        v3["technical"]["integration"] = "maiLink 연동 완료 (v3.1.8)"
+        p["evidence"].update({"current_version": "v4.0.1 (maiLink 배포)", "studies": [], "papers": 0,
+            "level": "C", "headline": None, "metrics": None,
+            "version_note": "CXR4 전용 독립 검증 논문 미확인. 이전 버전 근거는 Lunit INSIGHT CXR3 페이지 참고",
+            "notes": "근거 수준 C: CXR4 버전 자체의 공개 검증 연구 미확인 (CXR3 근거는 별도 제품 페이지)"})
+        p["technical"]["integration"] = "maiLink 연동 완료 (v4.0.1)"
+        products.insert(i, v3)
+        break
     DETAIL_DIR.mkdir(parents=True, exist_ok=True)
     for old in DETAIL_DIR.glob("*.md"):
         old.unlink()
