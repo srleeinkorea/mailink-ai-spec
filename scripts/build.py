@@ -78,7 +78,10 @@ def detail_page(p):
             ("CE", r.get("ce")), ("FDA", r.get("fda")),
         ]),
         section("Evidence", [
-            ("동료심사 논문 수", e.get("papers")),
+            ("근거 수준", e.get("level")), ("대표 성능", e.get("headline")),
+            ("독립·논문 근거 수", e.get("papers")),
+            *[(f"연구: {s['title']}", f"{s.get('venue') or ''} {s.get('year') or ''} — {s.get('result') or ''}")
+              for s in e.get("studies") or []],
             ("Health AI Register", f"[링크]({hair})" if hair else None),
         ]),
         section("Technical", [
@@ -94,6 +97,16 @@ def detail_page(p):
 
 def main():
     products = sorted(yaml.safe_load(DATA.read_text(encoding="utf-8"))["products"], key=sort_key)
+    ev = yaml.safe_load((ROOT / "data" / "evidence.yaml").read_text(encoding="utf-8")) or {}
+    for p in products:
+        extra = ev.get(p["id"], {})
+        for sec in ("technical", "regulatory", "evidence"):
+            for k, val in (extra.get(sec) or {}).items():
+                if val not in (None, "", []):
+                    p.setdefault(sec, {})[k] = val
+        studies = p["evidence"].get("studies") or []
+        if studies and p["evidence"].get("papers") is None:
+            p["evidence"]["papers"] = sum(1 for s in studies if not s.get("vendor"))
     DETAIL_DIR.mkdir(parents=True, exist_ok=True)
     for old in DETAIL_DIR.glob("*.md"):
         old.unlink()
