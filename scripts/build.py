@@ -1,0 +1,112 @@
+"""data/products.yaml -> README 비교표 + 제품별 상세 페이지 생성.
+
+사용법: python scripts/build.py
+"""
+from collections import Counter
+from pathlib import Path
+
+import yaml
+
+ROOT = Path(__file__).resolve().parent.parent
+DATA = ROOT / "data" / "products.yaml"
+README = ROOT / "README.md"
+DETAIL_DIR = ROOT / "docs" / "products"
+START, END = "<!-- TABLE:START -->", "<!-- TABLE:END -->"
+NA = "확인 필요"
+CATEGORY_ORDER = ["흉부", "유방", "심혈관", "신경", "안과", "근골격", "검진 데이터"]
+
+
+def v(x):
+    return NA if x in (None, "") else str(x)
+
+
+def cell(x):
+    return v(x).replace("|", "\\|")
+
+
+def sort_key(p):
+    c = p["category"]
+    return (CATEGORY_ORDER.index(c) if c in CATEGORY_ORDER else 99, p["product"].lower())
+
+
+def summary_table(products):
+    out = []
+    for cat in dict.fromkeys(p["category"] for p in products):
+        items = [p for p in products if p["category"] == cat]
+        out.append(f"### {cat} ({len(items)})\n")
+        out.append(
+            "| ID | 제품명 | 제조사 | 국내 허가분류 | 입력 데이터 | 대상부위 | 질환/상태 | 주요 기능 | CE | FDA | 처리시간 | 상세 |\n"
+            "|---|---|---|---|---|---|---|---|---|---|---|---|"
+        )
+        for p in items:
+            g, r, t = p["general"], p["regulatory"], p["technical"]
+            out.append("| " + " | ".join([
+                p["id"], f"**{cell(p['product'])}**", cell(p["vendor"]),
+                cell(r.get("kr_status")), cell(g.get("input_data")), cell(g.get("body_part")),
+                cell(g.get("disease")), cell(g.get("task")),
+                cell(r.get("ce")), cell(r.get("fda")), cell(t.get("processing_time")),
+                f"[보기](docs/products/{p['id']}.md)",
+            ]) + " |")
+        out.append("")
+    return "\n".join(out)
+
+
+def section(title, pairs):
+    lines = [f"## {title}", "", "| 항목 | 값 |", "|---|---|"]
+    lines += [f"| {k} | {cell(val)} |" for k, val in pairs]
+    return "\n".join(lines) + "\n"
+
+
+def detail_page(p):
+    g, r, e, t, m = (p[k] for k in ("general", "regulatory", "evidence", "technical", "market"))
+    hair = e.get("hair_url")
+    src = [f"- {s}" for s in p.get("sources", [])] or ["- 마이허브 마이링크 연동 AI 목록"]
+    return "\n".join([
+        f"# {p['product']}",
+        "",
+        f"- 제조사: {v(p['vendor'])}",
+        f"- 분야: {v(p['category'])}",
+        f"- 마이링크 ID: {p['id']}",
+        "",
+        section("General", [
+            ("입력 데이터", g.get("input_data")), ("대상부위", g.get("body_part")),
+            ("질환/상태", g.get("disease")), ("주요 기능", g.get("task")),
+        ]),
+        section("Regulatory", [
+            ("국내 허가분류", r.get("kr_status")), ("식약처(MFDS) 등급", r.get("mfds")),
+            ("CE", r.get("ce")), ("FDA", r.get("fda")),
+        ]),
+        section("Evidence", [
+            ("동료심사 논문 수", e.get("papers")),
+            ("Health AI Register", f"[링크]({hair})" if hair else None),
+        ]),
+        section("Technical", [
+            ("입력 형식", t.get("input_format")), ("출력", t.get("output")),
+            ("출력 형식", t.get("output_format")), ("처리 시간", t.get("processing_time")),
+            ("대상 인구", t.get("population")),
+        ]),
+        section("Market", [("출시 시기", m.get("on_market_since"))]),
+        "## Sources", "", *src, "",
+        "[← 비교표로 돌아가기](../../README.md)", "",
+    ])
+
+
+def main():
+    products = sorted(yaml.safe_load(DATA.read_text(encoding="utf-8"))["products"], key=sort_key)
+    DETAIL_DIR.mkdir(parents=True, exist_ok=True)
+    for old in DETAIL_DIR.glob("*.md"):
+        old.unlink()
+    for p in products:
+        (DETAIL_DIR / f"{p['id']}.md").write_text(detail_page(p), encoding="utf-8")
+
+    text = README.read_text(encoding="utf-8")
+    pre, rest = text.split(START, 1)
+    _, post = rest.split(END, 1)
+    README.write_text(f"{pre}{START}\n{summary_table(products)}{END}{post}", encoding="utf-8")
+
+    print(f"{len(products)} products | " + ", ".join(f"{k} {n}" for k, n in
+          Counter(p["regulatory"]["kr_status"] for p in products).most_common()))
+
+
+if __name__ == "__main__":
+    main()
