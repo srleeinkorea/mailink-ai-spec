@@ -84,7 +84,7 @@ products:
     sources: ["https://www.jodaleconomy.com/news/articleView.html?idxno=3088"]
 
   - id: "820"
-    product: Heuron PD
+    product: Heuron IPD
     vendor: 휴런
     category: 신경
     general: {input_data: 뇌 MRI, body_part: "뇌, 나이그로좀, 뉴로멜라닌 영역", disease: 신경퇴행성 파킨슨증, task: 파킨슨병 진단 보조}
@@ -95,7 +95,7 @@ products:
     sources: []
 
   - id: "456"
-    product: Hyper Insight CTA Infarct
+    product: Medical Insight-LVO (Infarct)
     vendor: 퍼플에이아이
     category: 신경
     general: {input_data: 뇌 CT, body_part: null, disease: "뇌졸중, 뇌경색", task: null}
@@ -106,7 +106,7 @@ products:
     sources: []
 
   - id: "137"
-    product: Hyper Insight+ CTA Aneurysm
+    product: Medical Insight-CTA Aneurysm
     vendor: 퍼플에이아이
     category: 신경
     general: {input_data: "뇌 CT, CTA, 뇌CTA 영상", body_part: null, disease: 뇌동맥류, task: 비파열 뇌동맥류 검출·위치 표시}
@@ -117,7 +117,7 @@ products:
     sources: ["https://maihub.ai/mailink"]
 
   - id: "493"
-    product: Hyper Insight+ ICH
+    product: Medical Insight-ICH
     vendor: 퍼플에이아이
     category: 신경
     general: {input_data: 뇌 CT, body_part: 뇌, disease: "두개내출혈, 뇌출혈", task: null}

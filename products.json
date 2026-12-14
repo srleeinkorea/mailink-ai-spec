@@ -16,6 +16,7 @@
     "mfds": "3등급 허가 제허 25-184호 (2025-03-25)",
     "ce": "CE MDR Class IIb (AVIEW LCS+)",
     "fda": "510(k) K201710 (Class II)",
+    "overseas": "베트남 250003713/PCBB-HN (2026-01 사내 인증 현황 기준)",
     "intended_use": "흉부 CT 영상에서 폐결절의 악성 종양 여부를 표시하여 의사의 진단보조에 사용하는 소프트웨어",
     "intended_use_src": "식약처 의료기기 대장 (제허25-184호, AVIEW LCS)"
    },
@@ -146,6 +147,7 @@
     "mfds": "2등급 허가 제허 20-896호 (2020-10-19, Lunit INSIGHT CXR 외 1건) · 제허 20-24호 (2020-01-13, CXR EXT) · 2등급 인증 제인 22-4113호 (2022-02-16, CXR Triage). CXR3·CXR4는 별도 품목으로 대장에 없음 → 기존 허가의 버전 업데이트(변경허가)로 추정, 확인 필요",
     "ce": "CE MDR (CXR4, 2025-05), Class IIa",
     "fda": "510(k) K211733 (CXR Triage, Class II). CXR4는 FDA 미신청",
+    "overseas": "말레이시아 MDA GB6297324-171689 · 인도네시아 AKL 21501321150, AKL 21501025324 · 필리핀 CMDR-2024-03175 · 태국 KOR6401476, 66-2-2-2-0011761 · 베트남 240002644/PCBB-HCM, 260000704/PCBB-HCM · 싱가포르 등록 · CE (2026-01 사내 인증 현황 기준)",
     "intended_use": "흉부 단순촬영 (X-ray) 영상에서 이상부위를 검출하여 판독의의 진단결정을 보조하는데 사용하는 소프트웨어",
     "intended_use_src": "식약처 의료기기 대장 (제허20-896호, (주)루닛·Lunit INSIGHT CXR 등)"
    },
@@ -503,7 +505,8 @@
     "kr_status": "인허가",
     "mfds": "2등급 허가 제허 19-551호 (2019-08-20)",
     "ce": null,
-    "fda": null,
+    "fda": "510(k) K241439",
+    "overseas": "말레이시아 MDA GB6602422-84352 · 인도네시아 AKL 21501420248 · 태국 65-2-2-2-0008613, 68-2-2-2-0000153 · 베트남 250001857/PCBB-HCM, 250000458/PCBB-HN · CE MDR (2026-01 사내 인증 현황 기준)",
     "intended_use": "흉부 X-ray 영상에서 정상이 아닌 부위를 검출(윤곽선 및 색상 등으로 표시)하여 영상을 판독하는 의사의 진단 결정을 보조하기 위한 목적의 소프트웨어",
     "intended_use_src": "식약처 의료기기 대장 (제허19-551호, VUNO Med-Chest X-ray)"
    },
@@ -656,9 +659,10 @@
    },
    "regulatory": {
     "kr_status": "혁신의료기술 고시 확인",
-    "mfds": "3등급 (2024-07, 혁신의료기기 2022-12 지정)",
+    "mfds": "3등급 (2024-07, 혁신의료기기 2022-12 지정) · 제허 24-470호",
     "ce": null,
-    "fda": "510(k) K260086 (2026-08, CadAI-B Dx)"
+    "fda": "510(k) K260086 (2026-08, CadAI-B Dx)",
+    "overseas": "말레이시아 MDA 등록 · 인도네시아 AKL 21501620145 · 태국 · 베트남 등록 (2026-01 사내 인증 현황 기준)"
    },
    "evidence": {
     "papers": 5,
@@ -873,6 +877,7 @@
     "mfds": "3등급 허가 제허 23-36호 (2023-01-17)",
     "ce": null,
     "fda": "510(k) K231470 (2023-11) · v1.1 K242652 · v1.2 K253796",
+    "overseas": "태국 68-2-2-2-0002237 · CE (2026-01 사내 인증 현황 기준)",
     "intended_use": "유방단층촬영술(Tomosynthesis)에서 유방암 의심 부위를 검출하여 악성 병변으로 의심되는 위치를 표시하고 악성 병변의 존재 가능성을 Abnormality Score 값으로 나타내어 판독의(Interpreting Physician)의 진단을 보조하는 소프트웨어",
     "intended_use_src": "식약처 의료기기 대장 (제허23-36호, Lunit INSIGHT DBT)"
    },
@@ -981,7 +986,7 @@
     "output_format": null,
     "processing_time": null,
     "population": "여성 선별검사",
-    "integration": "연동 완료 · 26년 1Q 배포 예정"
+    "integration": "연동 개발 중 · 2026년 5월 예정"
    },
    "market": {
     "on_market_since": null
@@ -1013,7 +1018,8 @@
     "kr_status": "평가유예 신의료기술 고시 확인",
     "mfds": "3등급 허가 제허 19-493호 (2019-07-29)",
     "ce": "CE 인증 (35개국 이상 허가, 제조사)",
-    "fda": "510(k) K211678 (2021)",
+    "fda": "510(k) K211678 (2021) · K260320 (추가)",
+    "overseas": "말레이시아 MDA GB5333523-139459 · 인도네시아 AKL 21501321145, AKL 21501024997 · 필리핀 CMDR-2025-04660 · 태국 67-2-2-2-0007673 · 베트남 240002644/PCBB-HCM · 싱가포르 등록 · CE (2026-01 사내 인증 현황 기준)",
     "intended_use": "유방촬영술 영상(Mammography)에서 유방암 의심 부위를 검출하여 악성 병변으로 의심되는 위치를 표시하고 악성 병변의 존재 가능성을 값으로 나타내어 판독의(Interpreting Physician)의 진단을 보조하는 소프트웨어",
     "intended_use_src": "식약처 의료기기 대장 (제허19-493호, (주)루닛·Lunit INSIGHT MMG 등)"
    },
@@ -1289,7 +1295,8 @@
     "kr_status": "인허가",
     "mfds": "3등급 허가 제허 21-554호 (2021-07-02)",
     "ce": "CE MDR·UKCA (제조사 연혁)",
-    "fda": "510(k) 획득 (제조사 연혁)",
+    "fda": "510(k) 획득 (제조사 연혁) · 510(k) K243696",
+    "overseas": "베트남 250003713/PCBB-HN · CE (2026-01 사내 인증 현황 기준)",
     "intended_use": "인공지능 기술을 기반으로 CT영상으로부터 관상동맥석회화(calcified coronary lesion)를 동반한 관상동맥죽상경화증(coronary atherosclerosis)의 유무를 검출하여 의료인의 진단결정을 보조하는데 사용하는 소프트웨어",
     "intended_use_src": "식약처 의료기기 대장 (제허21-554호, AVIEW CAC)"
    },
@@ -1879,7 +1886,7 @@
      "뇌 98개 영역 자동 분할",
      "영역별 위축도 정량 분석"
     ],
-    "integration": "연동 진행 중"
+    "integration": "연동 개발 전 (유통계약 체결)"
    },
    "market": {
     "on_market_since": null
@@ -1898,20 +1905,22 @@
   },
   {
    "id": "820",
-   "product": "Heuron PD",
+   "product": "Heuron IPD",
    "vendor": "휴런",
    "category": "신경",
    "general": {
     "input_data": "뇌 MRI",
     "body_part": "뇌, 나이그로좀, 뉴로멜라닌 영역",
     "disease": "신경퇴행성 파킨슨증",
-    "task": "파킨슨병 진단 보조"
+    "task": "파킨슨병 진단 보조",
+    "vendor_note": "사내 연동 목록 제품명은 Heuron IPD. 표시된 식약처 허가·사용목적은 나이그로좀 분석 품목 기준이며 IPD와 동일 품목인지 확인 필요"
    },
    "regulatory": {
     "kr_status": "인허가",
     "mfds": "3등급 허가 제허 25-368호 (2025-06-02)",
     "ce": "CE (Veuron-Brain-mN1)",
     "fda": "510(k) 획득 (Veuron-Brain-mN1)",
+    "overseas": "CE (2026-01 사내 인증 현황 기준)",
     "intended_use": "뇌 MR 영상에서 나이그로좀을 자동으로 분석하여 의료인의 신경퇴행성 파킨슨증 진단결정을 보조하는데 사용하고, 뉴로멜라닌 영역에 대한 정량적인 분석 정보를 제공하는 소프트웨어",
     "intended_use_src": "식약처 의료기기 대장 (제허25-368호, (주)휴런·Heuron PD)"
    },
@@ -2024,7 +2033,7 @@
      "SWI 나이그로좀-1 자동 분석",
      "신경멜라닌 MRI 정량"
     ],
-    "integration": "연동 진행 중 (사내 현황표: Heuron IPD)"
+    "integration": "연동 개발 전 (유통계약 체결)"
    },
    "market": {
     "on_market_since": null
@@ -2040,87 +2049,8 @@
    }
   },
   {
-   "id": "456",
-   "product": "Hyper Insight CTA Infarct",
-   "vendor": "퍼플에이아이",
-   "category": "신경",
-   "general": {
-    "input_data": "뇌 CT",
-    "body_part": null,
-    "disease": "뇌졸중, 뇌경색",
-    "task": null
-   },
-   "regulatory": {
-    "kr_status": "인허가",
-    "mfds": "3등급 허가 제허 24-61호 (2024-01-23, Medical Insight+ BI) — 허가 사용목적은 비조영 뇌CT",
-    "ce": null,
-    "fda": null,
-    "intended_use": "조영제를 사용하지 않은 뇌CT 영상에서 급성 뇌경색으로 의심되는 부위를 검출하여 위치를 표시하고, 해당 부위가 급성 뇌경색으로 판정될 가능성을 확률 값으로 제시하여 의사의 진단 결정을 보조하는 소프트웨어",
-    "intended_use_src": "식약처 의료기기 대장 (제허24-61호, Medical Insight+ BI)"
-   },
-   "evidence": {
-    "papers": 1,
-    "hair_url": null,
-    "level": "B",
-    "headline": "단독 AUROC 0.814 (Sci Rep 2026) · AI 보조 시 정확도 +3.6%p (917례)",
-    "studies": [
-     {
-      "title": "급성 뇌경색 진단 AI 다기관 판독자 연구",
-      "venue": "Scientific Reports",
-      "year": 2026,
-      "n": "917례, 판독의 9명 (외부 검증 1,400례)",
-      "design": "다기관 MRMC",
-      "result": "AI 보조 시 정확도 +3.6%p (비영상의학과 +5.4%p), AI 단독 민감도가 AI 보조 판독보다 높음",
-      "url": "https://view.asiae.co.kr/en/article/2026061109310083410",
-      "vendor": true
-     },
-     {
-      "title": "Deep learning algorithm for automatic detection of acute ischemic stroke on noncontrast brain CT",
-      "venue": "Scientific Reports",
-      "year": 2026,
-      "design": "단독 성능 + 외부 검증",
-      "result": "AUROC 0.814, 정확도 73.8%, 민감도 75.8%, 특이도 72.6% (단독)",
-      "url": "https://www.nature.com/articles/s41598-026-55530-9"
-     }
-    ],
-    "notes": "제품명은 CTA이나 공개된 연구는 비조영 CT 기반. 적응증 확인 필요.",
-    "metrics": {
-     "auroc": 0.814,
-     "sens": 75.8,
-     "spec": 72.6,
-     "other": "AI 보조 시 판독 정확도 +3.6%p (917례)",
-     "basis": "Sci Rep 2026 단독 성능",
-     "url": "https://www.nature.com/articles/s41598-026-55530-9"
-    }
-   },
-   "technical": {
-    "input_format": "비조영 뇌 CT",
-    "output": "급성 뇌경색 의심 병변 위치 표시",
-    "output_format": null,
-    "processing_time": null,
-    "population": null,
-    "key_features": [
-     "5mL 이하 소형 급성 뇌경색 검출",
-     "비조영 CT만으로 분석"
-    ],
-    "integration": "maiLink 연동"
-   },
-   "market": {
-    "on_market_since": null
-   },
-   "sources": [],
-   "image": {
-    "file": "456.webp",
-    "caption": "마이허브 공식 연동 소개의 제품 화면 예시",
-    "source": "마이허브 maiLink 공식 소개",
-    "source_url": "https://maihub.ai/ko/mailink",
-    "asset_url": "https://maihub.ai/static/media/PurpleBI.5aa4551ebb9ca30e3fcc.png",
-    "captured_at": "2026-12-14"
-   }
-  },
-  {
    "id": "137",
-   "product": "Hyper Insight+ CTA Aneurysm",
+   "product": "Medical Insight-CTA Aneurysm",
    "vendor": "퍼플에이아이",
    "category": "신경",
    "general": {
@@ -2154,6 +2084,7 @@
      }
     ],
     "notes": "근거 수준 C: 공개 자료가 식약처 허가 임상(판독의 민감도 +10%p) 1건뿐이며 동료심사 논문은 미확인",
+    "version_note": "maiLink 연동 제품은 Medical Insight 계열. Hyper Insight(Triage, FDA K240353) 명의 자료는 다른 제품 자료일 수 있음",
     "metrics": {
      "other": "민감도 +10%p (AI 보조)",
      "basis": "의료진 판독 비교"
@@ -2169,7 +2100,7 @@
      "CTA 뇌동맥류 자동 검출",
      "3mm 미만 소형 동맥류 검출"
     ],
-    "integration": "연동 완료 · 통합 리포트 개발 중"
+    "integration": "연동 완료 · 통합 리포트 개발 중 (제조사)"
    },
    "market": {
     "on_market_since": null
@@ -2188,7 +2119,7 @@
   },
   {
    "id": "493",
-   "product": "Hyper Insight+ ICH",
+   "product": "Medical Insight-ICH",
    "vendor": "퍼플에이아이",
    "category": "신경",
    "general": {
@@ -2237,6 +2168,7 @@
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11116413/"
      }
     ],
+    "version_note": "maiLink 연동 제품은 Medical Insight 계열. Hyper Insight(Triage, FDA K240353) 명의 자료는 다른 제품 자료일 수 있음",
     "metrics": {
      "auroc": 0.986,
      "sens": 95.5,
@@ -2267,6 +2199,86 @@
     "source": "Purple AI",
     "source_url": "https://www.purple-ai.co/solutions/ich",
     "asset_url": "https://www.purple-ai.co/images/Hemorrhage/worklist_FDA.png",
+    "captured_at": "2026-12-14"
+   }
+  },
+  {
+   "id": "456",
+   "product": "Medical Insight-LVO (Infarct)",
+   "vendor": "퍼플에이아이",
+   "category": "신경",
+   "general": {
+    "input_data": "뇌 CT",
+    "body_part": null,
+    "disease": "뇌졸중, 뇌경색",
+    "task": null
+   },
+   "regulatory": {
+    "kr_status": "인허가",
+    "mfds": "3등급 허가 제허 24-61호 (2024-01-23, Medical Insight+ BI) — 허가 사용목적은 비조영 뇌CT",
+    "ce": null,
+    "fda": null,
+    "intended_use": "조영제를 사용하지 않은 뇌CT 영상에서 급성 뇌경색으로 의심되는 부위를 검출하여 위치를 표시하고, 해당 부위가 급성 뇌경색으로 판정될 가능성을 확률 값으로 제시하여 의사의 진단 결정을 보조하는 소프트웨어",
+    "intended_use_src": "식약처 의료기기 대장 (제허24-61호, Medical Insight+ BI)"
+   },
+   "evidence": {
+    "papers": 1,
+    "hair_url": null,
+    "level": "B",
+    "headline": "단독 AUROC 0.814 (Sci Rep 2026) · AI 보조 시 정확도 +3.6%p (917례)",
+    "studies": [
+     {
+      "title": "급성 뇌경색 진단 AI 다기관 판독자 연구",
+      "venue": "Scientific Reports",
+      "year": 2026,
+      "n": "917례, 판독의 9명 (외부 검증 1,400례)",
+      "design": "다기관 MRMC",
+      "result": "AI 보조 시 정확도 +3.6%p (비영상의학과 +5.4%p), AI 단독 민감도가 AI 보조 판독보다 높음",
+      "url": "https://view.asiae.co.kr/en/article/2026061109310083410",
+      "vendor": true
+     },
+     {
+      "title": "Deep learning algorithm for automatic detection of acute ischemic stroke on noncontrast brain CT",
+      "venue": "Scientific Reports",
+      "year": 2026,
+      "design": "단독 성능 + 외부 검증",
+      "result": "AUROC 0.814, 정확도 73.8%, 민감도 75.8%, 특이도 72.6% (단독)",
+      "url": "https://www.nature.com/articles/s41598-026-55530-9"
+     }
+    ],
+    "notes": "제품명은 CTA이나 공개된 연구는 비조영 CT 기반. 적응증 확인 필요.",
+    "version_note": "maiLink 연동 제품은 Medical Insight 계열. Hyper Insight(Triage, FDA K240353) 명의 자료는 다른 제품 자료일 수 있음",
+    "metrics": {
+     "auroc": 0.814,
+     "sens": 75.8,
+     "spec": 72.6,
+     "other": "AI 보조 시 판독 정확도 +3.6%p (917례)",
+     "basis": "Sci Rep 2026 단독 성능",
+     "url": "https://www.nature.com/articles/s41598-026-55530-9"
+    }
+   },
+   "technical": {
+    "input_format": "비조영 뇌 CT",
+    "output": "급성 뇌경색 의심 병변 위치 표시",
+    "output_format": null,
+    "processing_time": null,
+    "population": null,
+    "key_features": [
+     "5mL 이하 소형 급성 뇌경색 검출",
+     "비조영 CT만으로 분석"
+    ],
+    "integration": "maiLink 연동"
+   },
+   "market": {
+    "on_market_since": null
+   },
+   "sources": [],
+   "image": {
+    "file": "456.webp",
+    "caption": "마이허브 공식 연동 소개의 제품 화면 예시",
+    "source": "마이허브 maiLink 공식 소개",
+    "source_url": "https://maihub.ai/ko/mailink",
+    "asset_url": "https://maihub.ai/static/media/PurpleBI.5aa4551ebb9ca30e3fcc.png",
     "captured_at": "2026-12-14"
    }
   },
@@ -2371,6 +2383,7 @@
     "mfds": "3등급 허가 제허 20-244호 (2020-04-01)",
     "ce": null,
     "fda": null,
+    "overseas": "말레이시아 MDA GB6181222-88243 · 인도네시아 AKL 21501420247 · 태국 68-2-2-2-0005942 · CE (2026-01 사내 인증 현황 기준)",
     "intended_use": "안저영상의 이상소견을 자동으로 분석하여 정상, 비정상에 대한 결과를 제시하고, 비정상일 경우 이상소견 및 위치를 표시하여 의료진의 진단을 보조하는 소프트웨어 (자동 분석 이상 소견 12가지)",
     "intended_use_src": "식약처 의료기기 대장 (제허20-244호, VUNO Med-Fundus AI)"
    },
@@ -2859,6 +2872,7 @@
     "mfds": "2등급 인증 제인 24-1177호 (2024-12-24), 기립 척추 X-ray Cobb각 분석",
     "ce": null,
     "fda": null,
+    "overseas": "인도네시아 등록 (2026-01 사내 인증 현황 기준)",
     "intended_use": "정형외과영상분석 소프트웨어로 기립 척추 전후방 X-ray 이미지 내 Cobb’s angle을 분석하는 소프트웨어",
     "intended_use_src": "식약처 의료기기 대장 (제인24-1177호, Pine-DXC)"
    },
@@ -3063,7 +3077,8 @@
     "kr_status": "인허가",
     "mfds": "2등급 인증 제인 24-435호 (ClariCT.AI Plus 외, 2024-04-25)",
     "ce": null,
-    "fda": "510(k) K183460 (2019-06) · K212074 (2021-07)"
+    "fda": "510(k) K183460 (2019-06) · K212074 (2021-07)",
+    "overseas": "CE (2026-01 사내 인증 현황 기준)"
    },
    "evidence": {
     "papers": 1,
@@ -3121,6 +3136,7 @@
     "mfds": "1등급 신고 제신 21-240호 (2021-02-24)",
     "ce": null,
     "fda": "510(k) K220416 (2022-05) · K253775 (2026-03)",
+    "overseas": "말레이시아 MDA GB6482823-124945, GB3605423-133302, GB4622425-195329 · 인도네시아 AKL 21501321315 외 3건 · 태국 66-2-2-2-0012093 · CE (2026-01 사내 인증 현황 기준)",
     "intended_use": "의료영상을 저장, 확대, 축소, 조회, 전송 처리하는 장치 및 출력하는 장치에 사용되는 소프트웨어",
     "intended_use_src": "식약처 의료기기 대장 (제신21-240호, SwiftMR)"
    },
