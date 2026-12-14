@@ -174,6 +174,12 @@ footer .wrap{display:flex;gap:12px;flex-wrap:wrap;justify-content:space-between}
 @media (max-width:900px){.kpis{grid-template-columns:repeat(2,1fr)}.dh{grid-template-columns:1fr}}
 @media (max-width:600px){.wrap{padding:0 16px}.kv{grid-template-columns:1fr}.kv dt{border-bottom:0;padding-bottom:0}.kv dd{padding-top:4px}.dh h1{font-size:24px}.search{min-width:0;max-width:none}}
 
+.dtc,.ftc{display:inline-block;font-size:11px;font-weight:700;padding:2px 7px;border-radius:3px;white-space:nowrap}
+.dtc.d1,.dtc.d2{background:var(--lA-bg);color:var(--lA)}.dtc.d3{background:var(--lB-bg);color:var(--lB)}.dtc.d4{background:var(--sec);color:var(--fg2);border:1px solid var(--line2)}.dtc.d5{background:var(--lC-bg);color:var(--lC)}.dtc.d6{background:var(--lD-bg);color:var(--lD)}
+.ftc{background:transparent;border:1px solid var(--acc);color:var(--acc)}
+.chips{display:flex;gap:4px;flex-wrap:wrap;margin-top:6px}
+.pyr{display:flex;flex-direction:column;align-items:center;gap:3px;padding:14px 0}
+.pyr div{text-align:center;font-size:13px;padding:7px 0;border-radius:3px;font-weight:600}
 /* ===== 의료 리포트형 테마 ===== */
 :root:not([data-theme="dark"]){
   --bg:#ffffff;--card:#ffffff;--sec:#f5f7fa;--line:#e5e9ef;--line2:#d3d9e2;
@@ -264,6 +270,28 @@ footer{background:var(--sec);border-top:1px solid var(--line)}
 const CATS=["흉부","유방","심혈관","신경","안과","근골격","검진 데이터"];
 const LV={A:"다기관·전향/독립 검증",B:"논문·외부 검증",C:"규제자료·소규모 연구",D:"회사 발표·보도 위주",E:"공개 근거 미확인"};
 const NA="확인 필요";
+const DT={META:[1,"메타분석·체계적 고찰"],RCT:[2,"무작위 대조시험(RCT)"],PRO:[3,"전향 연구"],RET:[4,"후향·검증 연구"],REG:[5,"규제기관 제출 자료"],VND:[6,"제조사 발표·보도"]};
+const FTL={1:"기술적 성능",2:"진단 정확도",3:"진단 판단 영향",4:"치료 결정 영향",5:"환자 결과",6:"사회·경제적 효과"};
+const sTxt=s=>[s.title,s.venue,s.design,s.result].filter(Boolean).join(" ");
+function dtype(s){const v=s.venue||"",t=sTxt(s);
+  if(/보도|브로슈어|진행 중/.test(v)||s.design==="미확인")return"VND";
+  if(/메타|문헌고찰|systematic review|meta-analysis/i.test(t))return"META";
+  if(/무작위|randomi[sz]ed|RCT/i.test(t))return"RCT";
+  if(/전향|prospective/i.test(t))return"PRO";
+  if(/FDA|식약처|510\(k\)|허가/.test(v))return"REG";
+  return"RET"}
+function ftl(s){const t=sTxt(s);
+  if(/비용|경제|economic|cost/i.test(t))return 6;
+  if(/사망|MACE|HR |예후|outcome|발생|위험 증가|검출률/i.test(t))return 5;
+  if(/치료 결정|management|관리 변경/i.test(t))return 4;
+  if(/판독|reader|MRMC|보조|readers|비전문|전문의와/i.test(t))return 3;
+  if(/AUC|AUROC|민감도|특이도|정확도|sensitivity|specificity|PPV/i.test(t))return 2;
+  if(/ICC|일치|MAE|RMSE|정량|kappa|상관/i.test(t))return 1;
+  return null}
+const best=p=>{const S=(p.evidence.studies||[]);const d=S.map(dtype).sort((a,b)=>DT[a][0]-DT[b][0])[0]||null;
+  const f=Math.max(0,...S.filter(x=>dtype(x)!=="VND").map(ftl).filter(Boolean));return{d,f:f||null}};
+const dChip=d=>d?`<span class="dtc d${DT[d][0]}">${DT[d][1]}</span>`:`<span class="dash">${NA}</span>`;
+const fChip=f=>f?`<span class="ftc" title="Fryback–Thornbury ${f}단계">FT${f} · ${FTL[f]}</span>`:"";
 const M=p=>p.evidence.metrics||{};
 const mx=p=>{const m=M(p),c=(l,v)=>`<div class="${v==null?"na":""}"><small>${l}</small><b>${v==null?"확인 필요":v}</b></div>`;
   return`<div class="mx">${c("AUROC",m.auroc!=null?m.auroc.toFixed(m.auroc*100%1?3:2):null)}${c("SEN",m.sens!=null?m.sens+"%":null)}${c("SPEC",m.spec!=null?m.spec+"%":null)}</div>`};
@@ -320,8 +348,8 @@ function list(){
   rows();
 }
 const regs=p=>{const r=p.regulatory,o=[];if(has(r.mfds)||/허가|인증/.test(r.kr_status||""))o.push("MFDS");if(has(r.ce))o.push("CE");if(has(r.fda))o.push("FDA");return o};
-const FG=[["cat","분야",p=>[p.category]],["mod","입력 데이터",p=>split(p.general.input_data)],["lv","근거 수준",p=>[lvOf(p)]],["reg","허가",regs]];
-st.f={cat:[],mod:[],lv:[],reg:[]};
+const FG=[["cat","분야",p=>[p.category]],["mod","입력 데이터",p=>split(p.general.input_data)],["lv","근거 수준",p=>[lvOf(p)]],["dt","최고 연구 설계",p=>best(p).d?[DT[best(p).d][1]]:[]],["reg","허가",regs]];
+st.f={cat:[],mod:[],lv:[],dt:[],reg:[]};
 const passF=(p,skip)=>FG.every(([k,,fn])=>k===skip||!st.f[k].length||fn(p).some(v=>st.f[k].includes(v)));
 function filtered(){
   const q=st.q.trim().toLowerCase();
@@ -331,7 +359,7 @@ function side(){
   const q=st.q.trim().toLowerCase(),base=P.filter(p=>!q||[p.product,p.vendor,p.general.disease,p.general.task,p.general.body_part,p.evidence.headline].join(" ").toLowerCase().includes(q));
   const any=FG.some(([k])=>st.f[k].length);
   document.getElementById("side").innerHTML=`<div class="hd">필터${any?'<button data-clr="1">초기화</button>':""}</div>`+FG.map(([k,t,fn])=>{
-    const opts=k==="cat"?CATS:k==="lv"?Object.keys(LV):k==="reg"?["MFDS","CE","FDA"]:[...new Set(P.flatMap(fn))].sort();
+    const opts=k==="dt"?Object.values(DT).map(x=>x[1]):k==="cat"?CATS:k==="lv"?Object.keys(LV):k==="reg"?["MFDS","CE","FDA"]:[...new Set(P.flatMap(fn))].sort();
     const pool=base.filter(p=>passF(p,k));
     return`<div class="fg"><h4>${t}</h4>${opts.map(o=>{const n=pool.filter(p=>fn(p).includes(o)).length,c=st.f[k].includes(o);
       return`<label class="fo${n||c?"":" z"}"><input type="checkbox" class="ck" data-f="${k}" value="${esc(o)}"${c?" checked":""}><span>${k==="lv"?lvBadge(o)+" "+LV[o]:esc(o)}</span><em>${n}</em></label>`}).join("")}</div>`}).join("");
@@ -353,7 +381,7 @@ function rows(){
         <div class="tags">${split(g.input_data).map(x=>`<span class="tg in">${esc(x)}</span>`).join("")}${split(g.body_part).map(x=>`<span class="tg bp">${esc(x)}</span>`).join("")}${split(g.disease).map(x=>`<span class="tg dz">${esc(x)}</span>`).join("")}</div>
       </div>
       <div class="rt">
-        <div class="ev">${lvBadge(lvOf(p))} 근거 ${lvOf(p)} · 연구 ${n}건</div>
+        <div class="ev">${lvBadge(lvOf(p))} 근거 ${lvOf(p)} · 연구 ${n}건</div><div class="chips" style="margin:0">${dChip(best(p).d)}${fChip(best(p).f)}</div>
         ${mx(p)}${has(M(p).other)?`<div class="mo">${esc(M(p).other)}${M(p).vendor?" (회사 발표)":""}</div>`:has(M(p).auroc)?"":`<div class="mo dash">성능 지표 ${NA}</div>`}
         <div class="rb">${["MFDS","CE","FDA"].map(x=>`<span class="${R.includes(x)?"on":""}">${x}</span>`).join("")}<span>⏱ ${has(p.technical.processing_time)?esc(p.technical.processing_time):NA}</span></div>
       </div></article>`}).join(""):'<div class="empty">조건에 맞는 제품이 없습니다.</div>';
@@ -365,6 +393,7 @@ function kv(rows){rows=rows.filter(([l,v])=>!(OPT.has(l)&&!has(v)));return`<dl c
 function study(s){
   const meta=[s.venue,s.year,s.n,s.design].filter(has).map(esc).join(" · ");
   return`<div class="st"><div class="top"><h3>${s.url?`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)} ↗</a>`:esc(s.title)}</h3>${s.vendor?'<span class="chip vd">제조사 발표</span>':'<span class="chip pr">논문·공식 자료</span>'}</div>
+    <div class="chips">${dChip(dtype(s))}${fChip(ftl(s))}</div>
     ${meta?`<div class="v">${meta}</div>`:""}${has(s.result)?`<div class="r"><b>결과</b> ${esc(s.result)}</div>`:""}</div>`;
 }
 function detail(p){
@@ -398,6 +427,7 @@ function detail(p){
         <div class="t">${lvBadge(l)}<div>근거 수준 ${l}<small>${LV[l]}</small></div></div>
         <div class="h">${has(e.headline)?esc(e.headline):'<span class="dash">대표 성능 확인 필요</span>'}</div>
         ${mx(p)}${has(M(p).other)?`<div class="mo" style="margin-top:6px">${esc(M(p).other)}</div>`:""}${has(M(p).basis)?`<div class="n" style="margin-top:4px">지표 기준: ${M(p).url?`<a href="${esc(M(p).url)}" target="_blank" rel="noopener">${esc(M(p).basis)} ↗</a>`:esc(M(p).basis)}${M(p).vendor?" · 제조사 발표":""}</div>`:""}
+        <div class="chips" style="margin-top:10px">${dChip(best(p).d)}${fChip(best(p).f)}</div>
         <div class="n">연구·자료 ${S.length}건 (제조사 발표 ${S.filter(s=>s.vendor).length}건)</div>
       </div>
     </div>
@@ -425,6 +455,10 @@ function about(){
       <p>이 사이트는 마이허브 maiLink에 연동된 AI ${P.length}개 제품의 기술 스펙과 임상 근거를 공개 자료로 정리한 비교표입니다. 항목 구조는 Health AI Register 제품 페이지를 참고했습니다.</p></div>
     ${ds("근거 수준 (A~E)",`<dl class="kv">${Object.keys(LVD).map(k=>`<dt>${lvBadge(k)} &nbsp;${k} · ${cnt(k)}개</dt><dd><b>${LVD[k][0]}</b><div style="color:var(--fg3);font-size:13px">${LVD[k][1]}</div></dd>`).join("")}</dl>
       <div class="note">공식 등급이 아니라 이 사이트에서 정한 분류입니다. 가장 강한 근거 하나를 기준으로 매겼습니다.</div>`)}
+    ${ds("연구 설계 위계 (근거 피라미드)",`<div class="pyr">${Object.entries(DT).map(([k,[r,t]],i)=>`<div class="dtc d${r}" style="width:${34+i*12}%">${r}. ${t}</div>`).join("")}</div>
+      <div class="note">위로 갈수록 편향이 적은 강한 근거입니다 (Oxford CEBM 근거 수준을 단순화). 연구 카드마다 설계 유형을 표시하고, 제품별로 가장 높은 설계를 보여줍니다.</div>`)}
+    ${ds("진단 효능 6단계 (Fryback–Thornbury)",`<dl class="kv">${Object.entries(FTL).map(([k,v])=>`<dt>${fChip(+k)}</dt><dd>${["AI가 영상·신호를 기술적으로 정확히 측정하는가 (일치도, 오차)","질환을 정확히 판별하는가 (AUROC, 민감도, 특이도)","의료진의 판독·진단 판단을 바꾸는가 (판독자 연구, AI 보조 효과)","치료 방침 결정에 영향을 주는가","환자 예후·결과를 개선하거나 예측하는가 (사망, 심혈관 사건)","비용 효과 등 사회적 가치가 있는가"][k-1]}</dd>`).join("")}</dl>
+      <div class="note">의료 영상 AI 평가에 널리 쓰이는 체계로, Health AI Register도 이 단계로 연구를 분류합니다. 단계가 높을수록 실제 임상 가치에 가깝습니다. 연구 설계와 결과 문구를 기준으로 자동 분류했으므로 원문과 다를 수 있습니다.</div>`)}
     ${ds("대표 성능 지표",`<dl class="kv">
       <dt>AUROC</dt><dd>ROC 곡선 아래 면적. 0.5는 무작위, 1.0은 완벽한 판별</dd>
       <dt>SEN (민감도)</dt><dd>실제 질환이 있는 사람 중 AI가 양성으로 맞힌 비율</dd>
@@ -448,7 +482,7 @@ function compare(){
   const L=st.pick.map(id=>P.find(p=>p.id===id)).filter(Boolean);
   if(L.length<2){app.innerHTML=`<div class="wrap"><div class="ph"><h1>제품 비교</h1><p>목록에서 2개 이상 선택하세요 (최대 4개).</p></div><a href="#/">← 목록으로</a></div>`;return}
   const R=[["기술 스펙"],["입력 데이터",p=>p.general.input_data],["입력 형식",p=>p.technical.input_format],["출력",p=>p.technical.output],["처리 시간",p=>p.technical.processing_time],["대상 인구",p=>p.technical.population],
-    ["임상 근거"],["근거 수준",p=>lvBadge(lvOf(p))+" "+LV[lvOf(p)],1],["AUROC",p=>M(p).auroc],["Sensitivity",p=>M(p).sens!=null?M(p).sens+"%":null],["Specificity",p=>M(p).spec!=null?M(p).spec+"%":null],["기타 지표",p=>M(p).other],["대표 성능",p=>p.evidence.headline],["연구·자료 수",p=>String(nStudies(p))],
+    ["임상 근거"],["근거 수준",p=>lvBadge(lvOf(p))+" "+LV[lvOf(p)],1],["최고 연구 설계",p=>dChip(best(p).d),1],["최고 효능 단계",p=>fChip(best(p).f)||`<span class="dash">${NA}</span>`,1],["AUROC",p=>M(p).auroc],["Sensitivity",p=>M(p).sens!=null?M(p).sens+"%":null],["Specificity",p=>M(p).spec!=null?M(p).spec+"%":null],["기타 지표",p=>M(p).other],["대표 성능",p=>p.evidence.headline],["연구·자료 수",p=>String(nStudies(p))],
     ["대상"],["대상부위",p=>p.general.body_part],["질환/상태",p=>p.general.disease],["국내 허가분류",p=>p.regulatory.kr_status]];
   app.innerHTML=`<div class="wrap"><div class="crumb"><a href="#/">마이링크 연동 AI</a> / 비교</div><div class="ph" style="padding-top:10px"><h1>${L.length}개 제품 비교</h1></div>
     <div class="tbl ctbl"><table style="min-width:${200+L.length*220}px"><thead><tr><th></th>${L.map(p=>`<th style="text-transform:none;font-size:14px;color:var(--fg)"><a href="#/p/${p.id}">${esc(p.product)}</a><div style="font-weight:400;color:var(--fg3);font-size:12px">${esc(p.vendor)}</div></th>`).join("")}</tr></thead>
