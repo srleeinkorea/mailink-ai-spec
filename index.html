@@ -194,6 +194,18 @@ details.fg[open] summary{border-color:var(--pri)}
 .clr{border:0;background:none;color:var(--acc,var(--pri-t));font-size:13px;cursor:pointer;font-weight:600}
 .act{flex-basis:100%;display:flex;gap:6px;flex-wrap:wrap}
 .actv{border:0;background:var(--pri);color:#fff;border-radius:4px;font-size:12px;padding:3px 8px;cursor:pointer}
+.vt{display:flex;gap:0;margin:0 0 12px;border-bottom:1px solid var(--line)}
+.vt button{border:0;background:none;padding:10px 16px;font-size:14px;font-weight:600;color:var(--fg3);cursor:pointer;border-bottom:2px solid transparent;margin-bottom:-1px}
+.vt button.on{color:var(--pri);border-bottom-color:var(--acc)}
+:root[data-theme="dark"] .vt button.on{color:var(--fg)}
+.vtbl table{min-width:1100px}
+.vtbl td{vertical-align:top}
+.vtbl td.hl{max-width:220px;font-size:12.5px}
+.bar{position:relative;height:20px;background:var(--sec);border-radius:3px;overflow:hidden;min-width:80px}
+.bar i{position:absolute;left:0;top:0;bottom:0;background:color-mix(in srgb,var(--acc) 35%,transparent)}
+.bar.a i{background:color-mix(in srgb,var(--pri) 30%,transparent)}
+.bar span{position:relative;font-size:12px;font-weight:700;padding-left:6px;line-height:20px;font-variant-numeric:tabular-nums}
+.ok{color:var(--acc);font-weight:800}
 /* ===== 의료 리포트형 테마 ===== */
 :root:not([data-theme="dark"]){
   --bg:#ffffff;--card:#ffffff;--sec:#f5f7fa;--line:#e5e9ef;--line2:#d3d9e2;
@@ -353,7 +365,7 @@ function list(){
           <div class="count" id="cnt"></div>
           <select class="sel" id="fsort">${[["lv","근거 수준순"],["auc","AUROC 높은 순"],["n","연구 많은 순"],["name","이름순"],["id","ID순"]].map(([v,t])=>`<option value="${v}"${st.sort[0]===v?" selected":""}>${t}</option>`).join("")}</select>
         </div>
-        <div class="cards" id="rows"></div>
+        <div class="vt" id="vt"></div><div class="cards" id="rows"></div>
       </div>
     </div>
   </div>`;
@@ -385,6 +397,9 @@ function rows(){
   const f={id:(a,b)=>+a.id-+b.id,name:c,lv:(a,b)=>lvOf(a).localeCompare(lvOf(b))||nStudies(b)-nStudies(a)||c(a,b),n:(a,b)=>nStudies(a)-nStudies(b)||c(a,b),auc:(a,b)=>(M(a).auroc??-1)-(M(b).auroc??-1)||c(a,b)}[k];
   const L=filtered().sort((a,b)=>f(a,b)*d);
   document.getElementById("cnt").innerHTML=`<b>${L.length}</b>개 제품${L.length<P.length?` / 전체 ${P.length}`:""}`;
+  document.getElementById("vt").innerHTML=[["card","전체 카드"],["clin","임상 연구자 보기"],["tech","기술 보기"]].map(([v,t])=>`<button data-view="${v}" class="${(st.view||"card")===v?"on":""}">${t}</button>`).join("");
+  const R2=document.getElementById("rows");R2.className=(st.view||"card")==="card"?"cards":"vtbl";
+  if(st.view==="clin"||st.view==="tech"){R2.innerHTML=L.length?(st.view==="clin"?clinT(L):techT(L)):'<div class="empty">조건에 맞는 제품이 없습니다.</div>';return}
   document.getElementById("rows").innerHTML=L.length?L.map(p=>{const n=nStudies(p),e=p.evidence,g=p.general,R=regs(p);
     return`<article class="pc">
       <input type="checkbox" class="ck" data-pick="${p.id}"${st.pick.includes(p.id)?" checked":""} aria-label="비교 선택" title="비교에 추가">
@@ -401,6 +416,15 @@ function rows(){
       </div></article>`}).join(""):'<div class="empty">조건에 맞는 제품이 없습니다.</div>';
 }
 
+/* ---------- perspective tables ---------- */
+const pbar=(v,max,lab)=>v==null?`<span class="dash">${NA}</span>`:`<div class="bar"><i style="width:${Math.max(4,Math.min(100,v/max*100))}%"></i><span>${lab}</span></div>`;
+const aucBar=m=>m.auroc==null?`<span class="dash">${NA}</span>`:`<div class="bar a"><i style="width:${Math.max(4,(m.auroc-.5)/.5*100)}%"></i><span>${m.auroc}</span></div>`;
+const nm=p=>`<td class="nm"><input type="checkbox" class="ck" data-pick="${p.id}"${st.pick.includes(p.id)?" checked":""} aria-label="비교 선택"> <a href="#/p/${p.id}">${esc(p.product)}</a><div>${esc(p.vendor)}</div></td>`;
+const cell=v=>has(v)?esc(v):`<span class="dash">${NA}</span>`;
+function clinT(L){return`<div class="tbl"><table><thead><tr><th>제품</th><th>근거</th><th>최고 연구 설계</th><th>최고 효능 단계</th><th>AUROC</th><th>SEN</th><th>SPEC</th><th>기타 지표</th><th style="text-align:right">연구</th><th>대상 인구</th></tr></thead><tbody>${L.map(p=>{const m=M(p),b=best(p);
+  return`<tr>${nm(p)}<td>${lvBadge(lvOf(p))}</td><td>${dChip(b.d)}</td><td>${fChip(b.f)||`<span class="dash">${NA}</span>`}</td><td style="min-width:110px">${aucBar(m)}</td><td style="min-width:90px">${pbar(m.sens,100,m.sens!=null?m.sens+"%":"")}</td><td style="min-width:90px">${pbar(m.spec,100,m.spec!=null?m.spec+"%":"")}</td><td class="hl">${cell(m.other)}</td><td class="num">${nStudies(p)}</td><td class="hl">${cell(p.technical.population)}</td></tr>`}).join("")}</tbody></table></div>`}
+function techT(L){return`<div class="tbl"><table><thead><tr><th>제품</th><th>입력 데이터</th><th>입력 형식</th><th>출력</th><th>출력 형식</th><th>처리 시간</th><th>배포</th><th>MFDS</th><th>CE</th><th>FDA</th></tr></thead><tbody>${L.map(p=>{const t=p.technical,r=p.regulatory,R3=regs(p);
+  return`<tr>${nm(p)}<td>${tags(p.general.input_data,"in")}</td><td class="hl">${cell(t.input_format)}</td><td class="hl">${cell(t.output)}</td><td class="hl">${cell(t.output_format)}</td><td class="hl" style="white-space:nowrap">${cell(t.processing_time)}</td><td class="hl">${cell(t.deployment)}</td>${["MFDS","CE","FDA"].map(x=>`<td class="hl">${R3.includes(x)?`<span class="ok">✓</span> ${esc((x==="MFDS"?r.mfds||r.kr_status:x==="CE"?r.ce:r.fda)||"")}`:`<span class="dash">—</span>`}</td>`).join("")}</tr>`}).join("")}</tbody></table></div>`}
 /* ---------- detail ---------- */
 const OPT=new Set(["출력 형식","분석 트리거","배포 방식","기타 해외 허가","출시 시기","입력 형식","대상 인구"]);
 function kv(rows){rows=rows.filter(([l,v])=>!(OPT.has(l)&&!has(v)));return`<dl class="kv">${rows.map(([l,v,raw])=>`<dt>${l}</dt><dd>${raw?v:val(v)}</dd>`).join("")}</dl>`}
@@ -513,6 +537,7 @@ document.addEventListener("toggle",e=>{const d=e.target;if(d.matches&&d.matches(
 document.addEventListener("click",e=>{
   const t=e.target;
   if(!t.closest("details.fg")){document.querySelectorAll("details.fg[open]").forEach(x=>x.open=false);st.open=null}
+  if(t.dataset.view){st.view=t.dataset.view;rows();return}
   if(t.dataset.rm){const k=t.dataset.rm;st.f[k]=st.f[k].filter(x=>x!==t.dataset.v);rows();return}
   if(t.dataset.clr){for(const k in st.f)st.f[k]=[];rows();return}
   const th=t.closest("th[data-sort]");if(th){const k=th.dataset.sort;st.sort=[k,st.sort[0]===k?-st.sort[1]:(k==="n"?-1:1)];rows();return}
