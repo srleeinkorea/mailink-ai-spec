@@ -1,5 +1,5 @@
 # maiLink 연동 의료 AI 제품 스펙 데이터
-# - 제품 목록 기준: 마이허브 '마이링크 연동 AI' 관리 화면 (22건, 2026-12-14)
+# - 제품 목록 기준: 마이허브 '마이링크 연동 AI' 관리 화면 (22건) + 사내 연동 현황표 추가 11건 (2026-12-14)
 # - 항목 구조: Health AI Register 제품 페이지의 General / Regulatory / Evidence / Technical / Market 준용
 # - kr_status(국내 허가분류) 값: 인허가 / 혁신의료기술 고시 확인 / 평가유예 신의료기술 고시 확인 /
 #   평가유예 신의료기술 홈페이지 등재 / 비의료기기
@@ -247,5 +247,127 @@ products:
     regulatory: {kr_status: 평가유예 신의료기술 고시 확인, mfds: null, ce: null, fda: null}
     evidence: {papers: null, hair_url: null}
     technical: {input_format: null, output: null, output_format: null, processing_time: null, population: null}
+    market: {on_market_since: null}
+    sources: []
+
+  # ---- 2026-12-14 추가: 사내 연동 현황표 기준 (연동 완료·진행 제품) ----
+  - id: "9001"
+    product: Lunit INSIGHT DBT
+    vendor: 루닛
+    category: 유방
+    general: {input_data: 유방단층촬영(DBT), body_part: 유방, disease: 유방암, task: "의심 병변 위치 표시 + Abnormality Score"}
+    regulatory: {kr_status: 인허가, mfds: "3등급 허가 제허 23-36호 (2023-01-17)", ce: null, fda: "510(k) K231470 (2023-11) · v1.1 K242652 · v1.2 K253796"}
+    evidence: {papers: null, hair_url: null}
+    technical: {input_format: "DBT DICOM (FDA K231470 기준)", output: "병변 위치 표시, Abnormality Score", output_format: null, processing_time: null, population: 여성 선별검사, integration: "연동 완료 · 26년 1Q 배포 예정"}
+    market: {on_market_since: null}
+    sources: []
+
+  - id: "9002"
+    product: The A TELE&EOS
+    vendor: 엠에이아이티
+    category: 근골격
+    general: {input_data: 하지 전장 X-ray, body_part: 하지, disease: "하지 정렬 이상 (O다리·X다리·다리 길이 차이)", task: 하지 정렬 시각화·각도 측정}
+    regulatory: {kr_status: 인허가, mfds: "1등급 신고 제신 26-46호 (2026-04-14)", ce: null, fda: null}
+    evidence: {papers: null, hair_url: null}
+    technical: {input_format: "하지 전장 X-ray DICOM (식약처 신고 제신 26-46호 기준)", output: "하지 정렬 시각화, 각도 정보", output_format: null, processing_time: null, population: null, integration: "maiLink 연동 완료"}
+    market: {on_market_since: null}
+    sources: []
+
+  - id: "9003"
+    product: The A F&A
+    vendor: 엠에이아이티
+    category: 근골격
+    general: {input_data: 발·발목 X-ray, body_part: 발·발목, disease: 발·발목 정렬 이상, task: 발·발목 뼈 시각화·각도 측정}
+    regulatory: {kr_status: 인허가, mfds: "1등급 신고 제신 26-125호 (2026-11-10)", ce: null, fda: null}
+    evidence: {papers: null, hair_url: null}
+    technical: {input_format: "X-ray (DCM, PNG, JPG, JPEG) (식약처 신고 제신 26-125호 기준)", output: "발·발목 뼈 시각화, 각도 정보", output_format: null, processing_time: null, population: null, integration: "maiLink 연동 완료"}
+    market: {on_market_since: null}
+    sources: []
+
+  - id: "9004"
+    product: VUNO Med-Chest X-ray
+    vendor: 뷰노
+    category: 흉부
+    general: {input_data: 흉부 X-ray, body_part: 흉부, disease: 흉부 이상 소견, task: 이상 부위 검출·표시}
+    regulatory: {kr_status: 인허가, mfds: "2등급 허가 제허 19-551호 (2019-08-20)", ce: null, fda: null}
+    evidence: {papers: null, hair_url: null}
+    technical: {input_format: null, output: "이상 부위 윤곽선·색상 표시", output_format: null, processing_time: null, population: null, integration: "maiLink 연동 완료"}
+    market: {on_market_since: null}
+    sources: []
+
+  - id: "9005"
+    product: VUNO Med-Fundus AI
+    vendor: 뷰노
+    category: 안과
+    general: {input_data: 안저 사진, body_part: 망막, disease: "12가지 안저 이상 소견 (출혈, 드루젠, 녹내장성 시신경유두 이상 등)", task: 정상/비정상 판정 + 소견·위치 표시}
+    regulatory: {kr_status: 인허가, mfds: "3등급 허가 제허 20-244호 (2020-04-01)", ce: null, fda: null}
+    evidence: {papers: null, hair_url: null}
+    technical: {input_format: null, output: "정상/비정상, 12개 소견과 위치", output_format: null, processing_time: null, population: null, integration: "maiLink 연동 완료"}
+    market: {on_market_since: null}
+    sources: []
+
+  - id: "9006"
+    product: ClariCT.AI
+    vendor: 클라리파이
+    category: 영상 처리
+    general: {input_data: CT, body_part: "두부·흉부·복부", disease: 해당 없음 (영상 품질 개선), task: 저선량 CT 노이즈 저감}
+    regulatory: {kr_status: 인허가, mfds: "2등급 인증 제인 24-435호 (ClariCT.AI Plus 외, 2024-04-25)", ce: null, fda: "510(k) K183460 (2019-06) · K212074 (2021-07)"}
+    evidence: {papers: null, hair_url: null}
+    technical: {input_format: "CT DICOM", output: 노이즈 저감 CT 영상, output_format: DICOM, processing_time: null, population: null, integration: "maiLink 연동 완료"}
+    market: {on_market_since: null}
+    sources: []
+
+  - id: "9007"
+    product: SwiftMR
+    vendor: 에어스메디컬
+    category: 영상 처리
+    general: {input_data: MRI, body_part: 전신, disease: 해당 없음 (영상 품질 개선), task: MRI 노이즈 저감·선명도 향상 (촬영 시간 단축)}
+    regulatory: {kr_status: 인허가, mfds: "1등급 신고 제신 21-240호 (2021-02-24)", ce: null, fda: "510(k) K220416 (2022-05) · K253775 (2026-03)"}
+    evidence: {papers: null, hair_url: null}
+    technical: {input_format: "MRI DICOM", output: 화질 개선 MR 영상, output_format: DICOM, processing_time: null, population: null, integration: "maiLink 연동 완료"}
+    market: {on_market_since: null}
+    sources: []
+
+  - id: "9008"
+    product: Osteoporosis
+    vendor: 바이오메디카
+    category: 근골격
+    general: {input_data: null, body_part: 뼈, disease: 골다공증, task: null}
+    regulatory: {kr_status: null, mfds: null, ce: null, fda: null}
+    evidence: {papers: null, hair_url: null}
+    technical: {input_format: null, output: null, output_format: null, processing_time: null, population: null, integration: "maiLink 연동 완료"}
+    market: {on_market_since: null}
+    sources: []
+
+  - id: "9009"
+    product: 닥터아이 ADHD
+    vendor: 파이헬스케어
+    category: 신경
+    general: {input_data: null, body_part: null, disease: ADHD, task: null}
+    regulatory: {kr_status: 미인증, mfds: 미인증, ce: null, fda: null}
+    evidence: {papers: null, hair_url: null}
+    technical: {input_format: null, output: null, output_format: null, processing_time: null, population: null, integration: "maiLink 연동 완료 (미인증 제품)"}
+    market: {on_market_since: null}
+    sources: []
+
+  - id: "9010"
+    product: 닥터아이 Aneurysms
+    vendor: 파이헬스케어
+    category: 신경
+    general: {input_data: null, body_part: 뇌혈관, disease: 뇌동맥류, task: null}
+    regulatory: {kr_status: 미인증, mfds: 미인증, ce: null, fda: null}
+    evidence: {papers: null, hair_url: null}
+    technical: {input_format: null, output: null, output_format: null, processing_time: null, population: null, integration: "maiLink 연동 완료 (미인증 제품)"}
+    market: {on_market_since: null}
+    sources: []
+
+  - id: "9011"
+    product: 닥터아이 ECAS
+    vendor: 파이헬스케어
+    category: 심혈관
+    general: {input_data: null, body_part: 경동맥, disease: 경동맥 협착, task: null}
+    regulatory: {kr_status: 미인증, mfds: 미인증, ce: null, fda: null}
+    evidence: {papers: null, hair_url: null}
+    technical: {input_format: null, output: null, output_format: null, processing_time: null, population: null, integration: "maiLink 연동 완료 (미인증 제품)"}
     market: {on_market_since: null}
     sources: []

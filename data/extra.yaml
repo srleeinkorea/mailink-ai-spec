@@ -12,8 +12,10 @@
 "236":
   regulatory: {fda: "510(k) 획득 (제조사 연혁)", ce: "CE MDR·UKCA (제조사 연혁)"}
 "820":
+  technical: {integration: "연동 진행 중 (사내 현황표: Heuron IPD)"}
   regulatory: {fda: "510(k) 획득 (Veuron-Brain-mN1)", ce: "CE (Veuron-Brain-mN1)"}
 "936":
+  technical: {integration: "연동 진행 중"}
   evidence: {headline: "아밀로이드 PET 408명 AUC 0.988 · 민감도 95.7% · 특이도 95.6% (Sci Rep 2023)"}
   regulatory: {fda: "510(k) 획득 (Heuron Beta Amyloid)", ce: "CE (제조사 연혁)"}
 "686":
@@ -30,6 +32,7 @@
   evidence: {headline: "단독 AUROC 0.814 (Sci Rep 2026) · AI 보조 시 정확도 +3.6%p (917례)"}
   regulatory: {mfds: "3등급 (2024-02, 메디컬인사이트플러스 뇌경색)"}
 "137":
+  technical: {integration: "연동 완료 · 통합 리포트 개발 중"}
   evidence: {notes: "근거 수준 C: 공개 자료가 식약처 허가 임상(판독의 민감도 +10%p) 1건뿐이며 동료심사 논문은 미확인"}
   regulatory: {mfds: "3등급 (2025-08)"}
 "309":

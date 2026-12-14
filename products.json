@@ -173,7 +173,7 @@
      }
     ],
     "notes": "논문 상당수는 이전 버전(INSIGHT CXR) 기준. CXR4 전용 독립 검증은 미확인.",
-    "current_version": "Lunit INSIGHT CXR4 (v4)",
+    "current_version": "CXR3 v3.1.8 · CXR4 v4.0.1 (둘 다 배포 중)",
     "version_note": "CXR4 전용 독립 검증 논문은 아직 확인되지 않음. 아래 연구는 모두 이전 버전(CXR3 이하) 기준",
     "metrics": {
      "auroc": 0.84,
@@ -197,6 +197,42 @@
     ],
     "deployment": "온프레미스 또는 클라우드",
     "integration": "maiLink 연동"
+   },
+   "market": {
+    "on_market_since": null
+   },
+   "sources": []
+  },
+  {
+   "id": "9004",
+   "product": "VUNO Med-Chest X-ray",
+   "vendor": "뷰노",
+   "category": "흉부",
+   "general": {
+    "input_data": "흉부 X-ray",
+    "body_part": "흉부",
+    "disease": "흉부 이상 소견",
+    "task": "이상 부위 검출·표시"
+   },
+   "regulatory": {
+    "kr_status": "인허가",
+    "mfds": "2등급 허가 제허 19-551호 (2019-08-20)",
+    "ce": null,
+    "fda": null,
+    "intended_use": "흉부 X-ray 영상에서 정상이 아닌 부위를 검출(윤곽선 및 색상 등으로 표시)하여 영상을 판독하는 의사의 진단 결정을 보조하기 위한 목적의 소프트웨어",
+    "intended_use_src": "식약처 의료기기 대장 (제허19-551호, VUNO Med-Chest X-ray)"
+   },
+   "evidence": {
+    "papers": null,
+    "hair_url": null
+   },
+   "technical": {
+    "input_format": null,
+    "output": "이상 부위 윤곽선·색상 표시",
+    "output_format": null,
+    "processing_time": null,
+    "population": null,
+    "integration": "maiLink 연동 완료"
    },
    "market": {
     "on_market_since": null
@@ -311,6 +347,70 @@
    "sources": [
     "https://maihub.ai/mailink"
    ]
+  },
+  {
+   "id": "9001",
+   "product": "Lunit INSIGHT DBT",
+   "vendor": "루닛",
+   "category": "유방",
+   "general": {
+    "input_data": "유방단층촬영(DBT)",
+    "body_part": "유방",
+    "disease": "유방암",
+    "task": "의심 병변 위치 표시 + Abnormality Score"
+   },
+   "regulatory": {
+    "kr_status": "인허가",
+    "mfds": "3등급 허가 제허 23-36호 (2023-01-17)",
+    "ce": null,
+    "fda": "510(k) K231470 (2023-11) · v1.1 K242652 · v1.2 K253796",
+    "intended_use": "유방단층촬영술(Tomosynthesis)에서 유방암 의심 부위를 검출하여 악성 병변으로 의심되는 위치를 표시하고 악성 병변의 존재 가능성을 Abnormality Score 값으로 나타내어 판독의(Interpreting Physician)의 진단을 보조하는 소프트웨어",
+    "intended_use_src": "식약처 의료기기 대장 (제허23-36호, Lunit INSIGHT DBT)"
+   },
+   "evidence": {
+    "papers": 2,
+    "hair_url": null,
+    "studies": [
+     {
+      "title": "FDA 510(k) K231470 Standalone & Reader Study",
+      "venue": "FDA 510(k) Summary",
+      "year": 2023,
+      "n": "단독 2,202건 · 판독 연구 258건(암 65), 판독의 15명",
+      "design": "단독 성능 + MRMC 판독 연구",
+      "result": "단독 AUROC 0.928 · 판독의 AUROC 0.897→0.915 (p=0.0498)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf23/K231470.pdf"
+     },
+     {
+      "title": "FDA 510(k) K253796 (v1.2) Comparative Analysis",
+      "venue": "FDA 510(k) Summary",
+      "year": 2026,
+      "n": "258건",
+      "design": "단독 성능 vs 판독의 평균",
+      "result": "AI AUROC 0.943 vs 판독의 0.898 (p=0.0083), 민감도 91.1% · 특이도 77.6%",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf25/K253796.pdf"
+     }
+    ],
+    "metrics": {
+     "auroc": 0.943,
+     "sens": 91.1,
+     "spec": 77.6,
+     "other": "v1.0 단독 AUROC 0.928 (2,202건)",
+     "basis": "FDA K253796 (v1.2), 258건",
+     "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf25/K253796.pdf"
+    }
+   },
+   "technical": {
+    "input_format": "DBT DICOM (FDA K231470 기준)",
+    "output": "병변 위치 표시, Abnormality Score",
+    "output_format": null,
+    "processing_time": null,
+    "population": "여성 선별검사",
+    "integration": "연동 완료 · 26년 1Q 배포 예정"
+   },
+   "market": {
+    "on_market_since": null
+   },
+   "sources": []
   },
   {
    "id": "854",
@@ -763,6 +863,40 @@
    "sources": []
   },
   {
+   "id": "9011",
+   "product": "닥터아이 ECAS",
+   "vendor": "파이헬스케어",
+   "category": "심혈관",
+   "general": {
+    "input_data": null,
+    "body_part": "경동맥",
+    "disease": "경동맥 협착",
+    "task": null
+   },
+   "regulatory": {
+    "kr_status": "미인증",
+    "mfds": "미인증",
+    "ce": null,
+    "fda": null
+   },
+   "evidence": {
+    "papers": null,
+    "hair_url": null
+   },
+   "technical": {
+    "input_format": null,
+    "output": null,
+    "output_format": null,
+    "processing_time": null,
+    "population": null,
+    "integration": "maiLink 연동 완료 (미인증 제품)"
+   },
+   "market": {
+    "on_market_since": null
+   },
+   "sources": []
+  },
+  {
    "id": "936",
    "product": "Heuron AD",
    "vendor": "휴런",
@@ -832,7 +966,7 @@
      "뇌 98개 영역 자동 분할",
      "영역별 위축도 정량 분석"
     ],
-    "integration": "maiLink 연동"
+    "integration": "연동 진행 중"
    },
    "market": {
     "on_market_since": null
@@ -901,7 +1035,7 @@
      "SWI 나이그로좀-1 자동 분석",
      "신경멜라닌 MRI 정량"
     ],
-    "integration": "maiLink 연동"
+    "integration": "연동 진행 중 (사내 현황표: Heuron IPD)"
    },
    "market": {
     "on_market_since": null
@@ -1030,7 +1164,7 @@
      "CTA 뇌동맥류 자동 검출",
      "3mm 미만 소형 동맥류 검출"
     ],
-    "integration": "maiLink 연동"
+    "integration": "연동 완료 · 통합 리포트 개발 중"
    },
    "market": {
     "on_market_since": null
@@ -1109,6 +1243,131 @@
     ],
     "deployment": "클라우드",
     "integration": "maiLink 연동"
+   },
+   "market": {
+    "on_market_since": null
+   },
+   "sources": []
+  },
+  {
+   "id": "9009",
+   "product": "닥터아이 ADHD",
+   "vendor": "파이헬스케어",
+   "category": "신경",
+   "general": {
+    "input_data": null,
+    "body_part": null,
+    "disease": "ADHD",
+    "task": null
+   },
+   "regulatory": {
+    "kr_status": "미인증",
+    "mfds": "미인증",
+    "ce": null,
+    "fda": null
+   },
+   "evidence": {
+    "papers": null,
+    "hair_url": null
+   },
+   "technical": {
+    "input_format": null,
+    "output": null,
+    "output_format": null,
+    "processing_time": null,
+    "population": null,
+    "integration": "maiLink 연동 완료 (미인증 제품)"
+   },
+   "market": {
+    "on_market_since": null
+   },
+   "sources": []
+  },
+  {
+   "id": "9010",
+   "product": "닥터아이 Aneurysms",
+   "vendor": "파이헬스케어",
+   "category": "신경",
+   "general": {
+    "input_data": null,
+    "body_part": "뇌혈관",
+    "disease": "뇌동맥류",
+    "task": null
+   },
+   "regulatory": {
+    "kr_status": "미인증",
+    "mfds": "미인증",
+    "ce": null,
+    "fda": null
+   },
+   "evidence": {
+    "papers": null,
+    "hair_url": null
+   },
+   "technical": {
+    "input_format": null,
+    "output": null,
+    "output_format": null,
+    "processing_time": null,
+    "population": null,
+    "integration": "maiLink 연동 완료 (미인증 제품)"
+   },
+   "market": {
+    "on_market_since": null
+   },
+   "sources": []
+  },
+  {
+   "id": "9005",
+   "product": "VUNO Med-Fundus AI",
+   "vendor": "뷰노",
+   "category": "안과",
+   "general": {
+    "input_data": "안저 사진",
+    "body_part": "망막",
+    "disease": "12가지 안저 이상 소견 (출혈, 드루젠, 녹내장성 시신경유두 이상 등)",
+    "task": "정상/비정상 판정 + 소견·위치 표시"
+   },
+   "regulatory": {
+    "kr_status": "인허가",
+    "mfds": "3등급 허가 제허 20-244호 (2020-04-01)",
+    "ce": null,
+    "fda": null,
+    "intended_use": "안저영상의 이상소견을 자동으로 분석하여 정상, 비정상에 대한 결과를 제시하고, 비정상일 경우 이상소견 및 위치를 표시하여 의료진의 진단을 보조하는 소프트웨어 (자동 분석 이상 소견 12가지)",
+    "intended_use_src": "식약처 의료기기 대장 (제허20-244호, VUNO Med-Fundus AI)"
+   },
+   "evidence": {
+    "papers": 1,
+    "hair_url": null,
+    "studies": [
+     {
+      "title": "VUNO Med-Fundus AI 12개 소견 검증 (Ophthalmology 게재, 보도 기준)",
+      "venue": "보도 (Ophthalmology 원문 미확인)",
+      "year": 2020,
+      "design": "미확인",
+      "result": "내부 AUROC 0.962~0.999, 외부 0.947~0.980",
+      "url": "https://www.medicaldevice-network.com/news/vuno-approval-ai-based-screening-device/"
+     }
+    ],
+    "trials": [
+     {
+      "title": "NCT07318428 — AI 보조 시 안과의 진단 성능 (DR·AMD·RVO·녹내장) 다기관 연구",
+      "url": "https://clinicaltrials.gov/study/NCT07318428"
+     }
+    ],
+    "metrics": {
+     "auroc": 0.962,
+     "other": "12개 소견 AUROC 0.962~0.999 (외부 0.947~0.980)",
+     "basis": "보도 기준, 원문 확인 필요"
+    }
+   },
+   "technical": {
+    "input_format": null,
+    "output": "정상/비정상, 12개 소견과 위치",
+    "output_format": null,
+    "processing_time": null,
+    "population": null,
+    "integration": "maiLink 연동 완료"
    },
    "market": {
     "on_market_since": null
@@ -1394,6 +1653,40 @@
    ]
   },
   {
+   "id": "9008",
+   "product": "Osteoporosis",
+   "vendor": "바이오메디카",
+   "category": "근골격",
+   "general": {
+    "input_data": null,
+    "body_part": "뼈",
+    "disease": "골다공증",
+    "task": null
+   },
+   "regulatory": {
+    "kr_status": null,
+    "mfds": null,
+    "ce": null,
+    "fda": null
+   },
+   "evidence": {
+    "papers": null,
+    "hair_url": null
+   },
+   "technical": {
+    "input_format": null,
+    "output": null,
+    "output_format": null,
+    "processing_time": null,
+    "population": null,
+    "integration": "maiLink 연동 완료"
+   },
+   "market": {
+    "on_market_since": null
+   },
+   "sources": []
+  },
+  {
    "id": "536",
    "product": "Pine-DXC",
    "vendor": "신라시스템",
@@ -1486,6 +1779,175 @@
      "DDH 선별"
     ],
     "integration": "maiLink 연동"
+   },
+   "market": {
+    "on_market_since": null
+   },
+   "sources": []
+  },
+  {
+   "id": "9003",
+   "product": "The A F&A",
+   "vendor": "엠에이아이티",
+   "category": "근골격",
+   "general": {
+    "input_data": "발·발목 X-ray",
+    "body_part": "발·발목",
+    "disease": "발·발목 정렬 이상",
+    "task": "발·발목 뼈 시각화·각도 측정"
+   },
+   "regulatory": {
+    "kr_status": "인허가",
+    "mfds": "1등급 신고 제신 26-125호 (2026-11-10)",
+    "ce": null,
+    "fda": null,
+    "intended_use": "의사가 의료기관에서 발 및 발목 X-ray 영상을 촬영한 환자의 발 및 발목 뼈에 대한 정보제공 및 관리를 위해 사용하는 것으로, 범용 X-ray 영상(DCM, PNG, JPG, JPEG)을 통해 인공지능 알고리즘에 따라 발 및 발목 뼈의 시각화, 각도 정보를 제공하는 독립형 디지털의료기기 소프트웨어",
+    "intended_use_src": "식약처 의료기기 대장 (제신26-125호, The A F&A Measure)"
+   },
+   "evidence": {
+    "papers": null,
+    "hair_url": null
+   },
+   "technical": {
+    "input_format": "X-ray (DCM, PNG, JPG, JPEG) (식약처 신고 제신 26-125호 기준)",
+    "output": "발·발목 뼈 시각화, 각도 정보",
+    "output_format": null,
+    "processing_time": null,
+    "population": null,
+    "integration": "maiLink 연동 완료"
+   },
+   "market": {
+    "on_market_since": null
+   },
+   "sources": []
+  },
+  {
+   "id": "9002",
+   "product": "The A TELE&EOS",
+   "vendor": "엠에이아이티",
+   "category": "근골격",
+   "general": {
+    "input_data": "하지 전장 X-ray",
+    "body_part": "하지",
+    "disease": "하지 정렬 이상 (O다리·X다리·다리 길이 차이)",
+    "task": "하지 정렬 시각화·각도 측정"
+   },
+   "regulatory": {
+    "kr_status": "인허가",
+    "mfds": "1등급 신고 제신 26-46호 (2026-04-14)",
+    "ce": null,
+    "fda": null,
+    "intended_use": "의사가 의료기관에서 하지 정렬 이상이 의심되는 환자의 데이터를 관리하기 위해 사용하는 것으로, 하지 전장(Full-length Lower Extremity) X-ray 영상(DICOM)을 통해 인공지능 알고리즘을 활용함으로써, 하지 정렬 시각화, 각도 정보를 제공하는 독립형 디지털의료기기 소프트웨어",
+    "intended_use_src": "식약처 의료기기 대장 (제신26-46호, The A TELE & EOS)"
+   },
+   "evidence": {
+    "papers": null,
+    "hair_url": null
+   },
+   "technical": {
+    "input_format": "하지 전장 X-ray DICOM (식약처 신고 제신 26-46호 기준)",
+    "output": "하지 정렬 시각화, 각도 정보",
+    "output_format": null,
+    "processing_time": null,
+    "population": null,
+    "integration": "maiLink 연동 완료"
+   },
+   "market": {
+    "on_market_since": null
+   },
+   "sources": []
+  },
+  {
+   "id": "9006",
+   "product": "ClariCT.AI",
+   "vendor": "클라리파이",
+   "category": "영상 처리",
+   "general": {
+    "input_data": "CT",
+    "body_part": "두부·흉부·복부",
+    "disease": "해당 없음 (영상 품질 개선)",
+    "task": "저선량 CT 노이즈 저감"
+   },
+   "regulatory": {
+    "kr_status": "인허가",
+    "mfds": "2등급 인증 제인 24-435호 (ClariCT.AI Plus 외, 2024-04-25)",
+    "ce": null,
+    "fda": "510(k) K183460 (2019-06) · K212074 (2021-07)"
+   },
+   "evidence": {
+    "papers": 1,
+    "hair_url": null,
+    "studies": [
+     {
+      "title": "FDA 510(k) K183460 ClariCT.AI",
+      "venue": "FDA 510(k) Summary",
+      "year": 2019,
+      "design": "비임상 (팬텀·처리 영상) 성능 시험, 임상 연구 없음",
+      "result": "노이즈 저감 동등성 입증",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf18/K183460.pdf"
+     }
+    ],
+    "metrics": {
+     "type": "reg"
+    }
+   },
+   "technical": {
+    "input_format": "CT DICOM",
+    "output": "노이즈 저감 CT 영상",
+    "output_format": "DICOM",
+    "processing_time": null,
+    "population": null,
+    "integration": "maiLink 연동 완료"
+   },
+   "market": {
+    "on_market_since": null
+   },
+   "sources": []
+  },
+  {
+   "id": "9007",
+   "product": "SwiftMR",
+   "vendor": "에어스메디컬",
+   "category": "영상 처리",
+   "general": {
+    "input_data": "MRI",
+    "body_part": "전신",
+    "disease": "해당 없음 (영상 품질 개선)",
+    "task": "MRI 노이즈 저감·선명도 향상 (촬영 시간 단축)"
+   },
+   "regulatory": {
+    "kr_status": "인허가",
+    "mfds": "1등급 신고 제신 21-240호 (2021-02-24)",
+    "ce": null,
+    "fda": "510(k) K220416 (2022-05) · K253775 (2026-03)",
+    "intended_use": "의료영상을 저장, 확대, 축소, 조회, 전송 처리하는 장치 및 출력하는 장치에 사용되는 소프트웨어",
+    "intended_use_src": "식약처 의료기기 대장 (제신21-240호, SwiftMR)"
+   },
+   "evidence": {
+    "papers": 1,
+    "hair_url": null,
+    "studies": [
+     {
+      "title": "FDA 510(k) K253775 SwiftMR",
+      "venue": "FDA 510(k) Summary",
+      "year": 2026,
+      "design": "후향 임상 영상 성능 시험",
+      "result": "데이터셋 90% 이상에서 평균 SNR 40% 이상 향상",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf25/K253775.pdf"
+     }
+    ],
+    "metrics": {
+     "type": "reg",
+     "other": "SNR 40% 이상 향상 (90% 이상 데이터)"
+    }
+   },
+   "technical": {
+    "input_format": "MRI DICOM",
+    "output": "화질 개선 MR 영상",
+    "output_format": "DICOM",
+    "processing_time": null,
+    "population": null,
+    "integration": "maiLink 연동 완료"
    },
    "market": {
     "on_market_since": null

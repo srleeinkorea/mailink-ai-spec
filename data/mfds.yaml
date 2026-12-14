@@ -20,3 +20,9 @@
 "893": {technical: {input_format: '범용 초음파 영상 (DCM, PNG, JPEG) — 같은 회사 MaiT-View 신고(제신 26-71호) 기준, 확인 필요'}}
 "653": {technical: {input_format: 12유도 심전도 (파일 형식 미공개)}}
 "936": {technical: {input_format: '뇌 MRI/PET DICOM (추정, 제조사 확인 필요)'}}
+"9001": {regulatory: {intended_use: 유방단층촬영술(Tomosynthesis)에서 유방암 의심 부위를 검출하여 악성 병변으로 의심되는 위치를 표시하고 악성 병변의 존재 가능성을 Abnormality Score 값으로 나타내어 판독의(Interpreting Physician)의 진단을 보조하는 소프트웨어, intended_use_src: '식약처 의료기기 대장 (제허23-36호, Lunit INSIGHT DBT)'}}
+"9002": {regulatory: {intended_use: '의사가 의료기관에서 하지 정렬 이상이 의심되는 환자의 데이터를 관리하기 위해 사용하는 것으로, 하지 전장(Full-length Lower Extremity) X-ray 영상(DICOM)을 통해 인공지능 알고리즘을 활용함으로써, 하지 정렬 시각화, 각도 정보를 제공하는 독립형 디지털의료기기 소프트웨어', intended_use_src: '식약처 의료기기 대장 (제신26-46호, The A TELE & EOS)'}}
+"9003": {regulatory: {intended_use: '의사가 의료기관에서 발 및 발목 X-ray 영상을 촬영한 환자의 발 및 발목 뼈에 대한 정보제공 및 관리를 위해 사용하는 것으로, 범용 X-ray 영상(DCM, PNG, JPG, JPEG)을 통해 인공지능 알고리즘에 따라 발 및 발목 뼈의 시각화, 각도 정보를 제공하는 독립형 디지털의료기기 소프트웨어', intended_use_src: '식약처 의료기기 대장 (제신26-125호, The A F&A Measure)'}}
+"9004": {regulatory: {intended_use: 흉부 X-ray 영상에서 정상이 아닌 부위를 검출(윤곽선 및 색상 등으로 표시)하여 영상을 판독하는 의사의 진단 결정을 보조하기 위한 목적의 소프트웨어, intended_use_src: '식약처 의료기기 대장 (제허19-551호, VUNO Med-Chest X-ray)'}}
+"9005": {regulatory: {intended_use: '안저영상의 이상소견을 자동으로 분석하여 정상, 비정상에 대한 결과를 제시하고, 비정상일 경우 이상소견 및 위치를 표시하여 의료진의 진단을 보조하는 소프트웨어 (자동 분석 이상 소견 12가지)', intended_use_src: '식약처 의료기기 대장 (제허20-244호, VUNO Med-Fundus AI)'}}
+"9007": {regulatory: {intended_use: '의료영상을 저장, 확대, 축소, 조회, 전송 처리하는 장치 및 출력하는 장치에 사용되는 소프트웨어', intended_use_src: '식약처 의료기기 대장 (제신21-240호, SwiftMR)'}}

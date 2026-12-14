@@ -21,3 +21,7 @@
 "656": {auroc: 0.765, other: "2023 화순전남대 검진자 외부 검증: 유병 위험 예측에도 유효 · 고위험군 7% 확진(보도)", basis: "Sci Rep 2020 (XGBoost, 발생 예측) + Sci Rep 2023 외부 검증", url: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10480195/"}
 "714": {type: reg}
 "536": {type: reg}
+"9001": {auroc: 0.943, sens: 91.1, spec: 77.6, other: "v1.0 단독 AUROC 0.928 (2,202건)", basis: "FDA K253796 (v1.2), 258건", url: "https://www.accessdata.fda.gov/cdrh_docs/pdf25/K253796.pdf"}
+"9005": {auroc: 0.962, other: "12개 소견 AUROC 0.962~0.999 (외부 0.947~0.980)", basis: "보도 기준, 원문 확인 필요"}
+"9006": {type: reg}
+"9007": {type: reg, other: "SNR 40% 이상 향상 (90% 이상 데이터)"}

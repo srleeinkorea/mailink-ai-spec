@@ -14,7 +14,7 @@ README = ROOT / "README.md"
 DETAIL_DIR = ROOT / "docs" / "products"
 START, END = "<!-- TABLE:START -->", "<!-- TABLE:END -->"
 NA = "확인 필요"
-CATEGORY_ORDER = ["흉부", "유방", "심혈관", "신경", "안과", "근골격", "검진 데이터"]
+CATEGORY_ORDER = ["흉부", "유방", "심혈관", "신경", "안과", "근골격", "영상 처리", "검진 데이터"]
 
 
 def v(x):
