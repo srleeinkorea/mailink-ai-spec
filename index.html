@@ -180,6 +180,20 @@ footer .wrap{display:flex;gap:12px;flex-wrap:wrap;justify-content:space-between}
 .chips{display:flex;gap:4px;flex-wrap:wrap;margin-top:6px}
 .pyr{display:flex;flex-direction:column;align-items:center;gap:3px;padding:14px 0}
 .pyr div{text-align:center;font-size:13px;padding:7px 0;border-radius:3px;font-weight:600}
+/* 상단 가로 필터 */
+.lay{display:block!important}
+.side{position:relative!important;display:flex!important;flex-wrap:wrap;gap:8px;align-items:center;background:transparent!important;border:0!important;padding:0 0 14px!important;margin-bottom:16px;border-bottom:1px solid var(--line)!important;border-radius:0!important}
+details.fg{position:relative;border:0;padding:0}
+details.fg summary{list-style:none;cursor:pointer;height:34px;display:flex;align-items:center;gap:6px;padding:0 12px;border:1px solid var(--line2);border-radius:6px;font-size:13px;font-weight:600;color:var(--fg2);background:var(--card);user-select:none}
+details.fg summary::-webkit-details-marker{display:none}
+details.fg summary i{font-style:normal;font-size:10px;color:var(--fg3)}
+details.fg summary.on{border-color:var(--pri);color:var(--pri);background:var(--pri-soft)}
+details.fg summary b{background:var(--pri);color:#fff;border-radius:9px;font-size:11px;padding:0 6px;line-height:17px}
+details.fg[open] summary{border-color:var(--pri)}
+.pop{position:absolute;top:40px;left:0;z-index:20;min-width:240px;max-height:340px;overflow:auto;background:var(--card);border:1px solid var(--line2);border-radius:8px;padding:8px 12px;box-shadow:0 12px 32px -8px rgba(20,33,61,.25)}
+.clr{border:0;background:none;color:var(--acc,var(--pri-t));font-size:13px;cursor:pointer;font-weight:600}
+.act{flex-basis:100%;display:flex;gap:6px;flex-wrap:wrap}
+.actv{border:0;background:var(--pri);color:#fff;border-radius:4px;font-size:12px;padding:3px 8px;cursor:pointer}
 /* ===== 의료 리포트형 테마 ===== */
 :root:not([data-theme="dark"]){
   --bg:#ffffff;--card:#ffffff;--sec:#f5f7fa;--line:#e5e9ef;--line2:#d3d9e2;
@@ -332,7 +346,7 @@ function list(){
       <div class="kpi"><b>${cnt("E")}</b><span>공개 근거 미확인</span></div>
     </div>
     <div class="lay">
-      <aside class="side" id="side"></aside>
+      <div class="side" id="side"></div>
       <div>
         <div class="lh">
           <input class="search" id="q" type="search" placeholder="제품명, 제조사, 질환, 성능 검색" value="${esc(st.q)}">
@@ -348,7 +362,7 @@ function list(){
   rows();
 }
 const regs=p=>{const r=p.regulatory,o=[];if(has(r.mfds)||/허가|인증/.test(r.kr_status||""))o.push("MFDS");if(has(r.ce))o.push("CE");if(has(r.fda))o.push("FDA");return o};
-const FG=[["cat","분야",p=>[p.category]],["mod","입력 데이터",p=>split(p.general.input_data)],["lv","근거 수준",p=>[lvOf(p)]],["dt","최고 연구 설계",p=>best(p).d?[DT[best(p).d][1]]:[]],["reg","허가",regs]];
+const FG=[["lv","근거 수준",p=>[lvOf(p)]],["dt","최고 연구 설계",p=>best(p).d?[DT[best(p).d][1]]:[]],["reg","허가",regs]];
 st.f={cat:[],mod:[],lv:[],dt:[],reg:[]};
 const passF=(p,skip)=>FG.every(([k,,fn])=>k===skip||!st.f[k].length||fn(p).some(v=>st.f[k].includes(v)));
 function filtered(){
@@ -358,11 +372,12 @@ function filtered(){
 function side(){
   const q=st.q.trim().toLowerCase(),base=P.filter(p=>!q||[p.product,p.vendor,p.general.disease,p.general.task,p.general.body_part,p.evidence.headline].join(" ").toLowerCase().includes(q));
   const any=FG.some(([k])=>st.f[k].length);
-  document.getElementById("side").innerHTML=`<div class="hd">필터${any?'<button data-clr="1">초기화</button>':""}</div>`+FG.map(([k,t,fn])=>{
+  document.getElementById("side").innerHTML=FG.map(([k,t,fn])=>{
     const opts=k==="dt"?Object.values(DT).map(x=>x[1]):k==="cat"?CATS:k==="lv"?Object.keys(LV):k==="reg"?["MFDS","CE","FDA"]:[...new Set(P.flatMap(fn))].sort();
     const pool=base.filter(p=>passF(p,k));
-    return`<div class="fg"><h4>${t}</h4>${opts.map(o=>{const n=pool.filter(p=>fn(p).includes(o)).length,c=st.f[k].includes(o);
-      return`<label class="fo${n||c?"":" z"}"><input type="checkbox" class="ck" data-f="${k}" value="${esc(o)}"${c?" checked":""}><span>${k==="lv"?lvBadge(o)+" "+LV[o]:esc(o)}</span><em>${n}</em></label>`}).join("")}</div>`}).join("");
+    const nsel=st.f[k].length;
+    return`<details class="fg" data-g="${k}"${st.open===k?" open":""}><summary class="${nsel?"on":""}">${t}${nsel?` <b>${nsel}</b>`:""} <i>▾</i></summary><div class="pop">${opts.map(o=>{const n=pool.filter(p=>fn(p).includes(o)).length,c=st.f[k].includes(o);
+      return`<label class="fo${n||c?"":" z"}"><input type="checkbox" class="ck" data-f="${k}" value="${esc(o)}"${c?" checked":""}><span>${k==="lv"?lvBadge(o)+" "+LV[o]:esc(o)}</span><em>${n}</em></label>`}).join("")}</div></details>`}).join("")+(any?'<button class="clr" data-clr="1">필터 초기화</button>':"")+(any?`<div class="act">${FG.flatMap(([k])=>st.f[k].map(v=>`<button class="actv" data-rm="${k}" data-v="${esc(v)}">${k==="lv"?"근거 "+esc(v):esc(v)} ✕</button>`)).join("")}</div>`:"");
 }
 function rows(){
   side();
@@ -495,8 +510,11 @@ function bar(){
 }
 
 document.addEventListener("change",e=>{const t=e.target;if(t.dataset.f){const k=t.dataset.f;st.f[k]=t.checked?[...st.f[k],t.value]:st.f[k].filter(x=>x!==t.value);rows();return}if(t.dataset.pick){const id=t.dataset.pick;st.pick=t.checked?[...st.pick.filter(x=>x!==id),id].slice(-4):st.pick.filter(x=>x!==id);if(st.pick.length===4&&t.checked)rows();bar()}});
+document.addEventListener("toggle",e=>{const d=e.target;if(d.matches&&d.matches("details.fg")){if(d.open){st.open=d.dataset.g;document.querySelectorAll("details.fg[open]").forEach(x=>{if(x!==d)x.open=false})}else if(st.open===d.dataset.g)st.open=null}},true);
 document.addEventListener("click",e=>{
   const t=e.target;
+  if(!t.closest("details.fg")){document.querySelectorAll("details.fg[open]").forEach(x=>x.open=false);st.open=null}
+  if(t.dataset.rm){const k=t.dataset.rm;st.f[k]=st.f[k].filter(x=>x!==t.dataset.v);rows();return}
   if(t.dataset.clr){for(const k in st.f)st.f[k]=[];rows();return}
   const th=t.closest("th[data-sort]");if(th){const k=th.dataset.sort;st.sort=[k,st.sort[0]===k?-st.sort[1]:(k==="n"?-1:1)];rows();return}
   const j=t.closest("[data-jump]");if(j){e.preventDefault();document.getElementById("s-"+j.dataset.jump)?.scrollIntoView({behavior:"smooth"});return}
