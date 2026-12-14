@@ -1,0 +1,37 @@
+# 2차 조사 보강 (허가·기술 스펙). evidence.yaml과 같은 구조로 병합됨 (뒤에 오는 값이 우선)
+"768":
+  general: {body_part: 흉부, disease: "폐결절, 기흉, 흉수, 경화, 무기폐, 심비대 등 11개 소견"}
+  technical: {processing_time: "약 15~20초/영상 (독립 연구 평균 15.2초, FDA 자료 ~20초)", output_format: "DICOM (Secondary Capture / GSPS, PACS 전송)", deployment: "온프레미스 또는 클라우드"}
+  regulatory: {fda: "510(k) K211733 (CXR Triage, Class II). CXR4는 FDA 미신청", ce: "CE MDR (CXR4, 2025-05), Class IIa"}
+"854":
+  regulatory: {fda: "510(k) K211678 (2021)", ce: "CE 인증 (35개국 이상 허가, 제조사)"}
+  technical: {population: "여성 선별 유방촬영"}
+"256":
+  regulatory: {fda: "510(k) K201710 (Class II)", ce: "CE MDR Class IIb (AVIEW LCS+)"}
+"236":
+  regulatory: {fda: "510(k) 획득 (제조사 연혁)", ce: "CE MDR·UKCA (제조사 연혁)"}
+"820":
+  regulatory: {fda: "510(k) 획득 (Veuron-Brain-mN1)", ce: "CE (Veuron-Brain-mN1)"}
+"936":
+  regulatory: {fda: "510(k) 획득 (Heuron Beta Amyloid)", ce: "CE (제조사 연혁)"}
+"686":
+  regulatory: {mfds: "식약처 허가 제24-436호 (2024-07-01, 모델 XAIFN2211)"}
+"293":
+  general: {body_part: 유방}
+  regulatory: {mfds: "3등급 (2024-07, 혁신의료기기 2022-12 지정)", fda: "510(k) K260086 (2026-08, CadAI-B Dx)"}
+  technical: {input_format: "B-mode 초음파 영상 (DICOM/RGB), 동적 영상 지원", processing_time: "프레임당 평균 0.02초 (제조사)", deployment: "온디바이스"}
+"493":
+  regulatory: {mfds: "3등급 (2021-08, 메디컬인사이트플러스 뇌출혈)"}
+  technical: {processing_time: "수 초 (제조사)", deployment: "클라우드"}
+"456":
+  regulatory: {mfds: "3등급 (2024-02, 메디컬인사이트플러스 뇌경색)"}
+"137":
+  regulatory: {mfds: "3등급 (2025-08)"}
+"309":
+  regulatory: {mfds: "2등급 심전도분석소프트웨어 (E01020.01, 2024-11), 혁신의료기기 2023-10"}
+  technical: {processing_time: "표준 12유도 10초 심전도 입력", population: "만 30세 이상 발작성 심방세동 의심 환자 (신의료기술 고시)"}
+"1":
+  regulatory: {mfds: "식약처 허가 (2026-01-30 보도)"}
+  technical: {processing_time: "표준 12유도 10초 심전도 입력"}
+"714":
+  regulatory: {other: "ClariQCT 자체 FDA 기록 없음 (같은 회사 ClariCT.AI·ClariPulmo는 FDA 510(k))"}

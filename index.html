@@ -287,7 +287,8 @@ function rows(){
 }
 
 /* ---------- detail ---------- */
-function kv(rows){return`<dl class="kv">${rows.map(([l,v,raw])=>`<dt>${l}</dt><dd>${raw?v:val(v)}</dd>`).join("")}</dl>`}
+const OPT=new Set(["출력 형식","분석 트리거","배포 방식","기타 해외 허가","출시 시기","입력 형식","대상 인구"]);
+function kv(rows){rows=rows.filter(([l,v])=>!(OPT.has(l)&&!has(v)));return`<dl class="kv">${rows.map(([l,v,raw])=>`<dt>${l}</dt><dd>${raw?v:val(v)}</dd>`).join("")}</dl>`}
 function study(s){
   const meta=[s.venue,s.year,s.n,s.design].filter(has).map(esc).join(" · ");
   return`<div class="st"><div class="top"><h3>${s.url?`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)} ↗</a>`:esc(s.title)}</h3>${s.vendor?'<span class="chip vd">제조사 발표</span>':'<span class="chip pr">논문·공식 자료</span>'}</div>

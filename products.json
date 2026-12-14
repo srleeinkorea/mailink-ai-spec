@@ -14,8 +14,8 @@
    "regulatory": {
     "kr_status": "평가유예 신의료기술 고시 확인",
     "mfds": null,
-    "ce": "CE Class IIa (NICE DG55 기재)",
-    "fda": null
+    "ce": "CE MDR Class IIb (AVIEW LCS+)",
+    "fda": "510(k) K201710 (Class II)"
    },
    "evidence": {
     "papers": 1,
@@ -61,7 +61,8 @@
      "고형·아고형 결절 검출",
      "부피 측정 및 추적 비교",
      "Lung-RADS 자동 분류"
-    ]
+    ],
+    "integration": "maiLink 연동"
    },
    "market": {
     "on_market_since": null
@@ -77,15 +78,15 @@
    "category": "흉부",
    "general": {
     "input_data": "흉부 X-ray",
-    "body_part": null,
-    "disease": null,
+    "body_part": "흉부",
+    "disease": "폐결절, 기흉, 흉수, 경화, 무기폐, 심비대 등 11개 소견",
     "task": "흉부 X-ray 이상 소견 탐지"
    },
    "regulatory": {
     "kr_status": "혁신의료기술 고시 확인",
     "mfds": null,
-    "ce": null,
-    "fda": null
+    "ce": "CE MDR (CXR4, 2025-05), Class IIa",
+    "fda": "510(k) K211733 (CXR Triage, Class II). CXR4는 FDA 미신청"
    },
    "evidence": {
     "papers": 2,
@@ -131,14 +132,16 @@
    "technical": {
     "input_format": null,
     "output": "흉부 주요 이상 소견 11종 + 결핵 위치 표시, 소견별 abnormality score(0~100)",
-    "output_format": null,
-    "processing_time": null,
+    "output_format": "DICOM (Secondary Capture / GSPS, PACS 전송)",
+    "processing_time": "약 15~20초/영상 (독립 연구 평균 15.2초, FDA 자료 ~20초)",
     "population": "4세 이상",
     "key_features": [
      "이상 소견 위치 표시(히트맵·윤곽)",
      "소견별 확률 점수",
      "정상 판별(normal flagging) 엔진"
-    ]
+    ],
+    "deployment": "온프레미스 또는 클라우드",
+    "integration": "maiLink 연동"
    },
    "market": {
     "on_market_since": null
@@ -152,15 +155,15 @@
    "category": "유방",
    "general": {
     "input_data": "유방 초음파",
-    "body_part": null,
+    "body_part": "유방",
     "disease": "유방암",
     "task": "유방암 의심 병변 검출"
    },
    "regulatory": {
     "kr_status": "혁신의료기술 고시 확인",
-    "mfds": null,
+    "mfds": "3등급 (2024-07, 혁신의료기기 2022-12 지정)",
     "ce": null,
-    "fda": null
+    "fda": "510(k) K260086 (2026-08, CadAI-B Dx)"
    },
    "evidence": {
     "papers": 2,
@@ -204,16 +207,18 @@
     }
    },
    "technical": {
-    "input_format": null,
+    "input_format": "B-mode 초음파 영상 (DICOM/RGB), 동적 영상 지원",
     "output": "CadAI-score(0~100%), BI-RADS 범주, 병변 위치",
     "output_format": null,
-    "processing_time": null,
+    "processing_time": "프레임당 평균 0.02초 (제조사)",
     "population": null,
     "key_features": [
      "유방 초음파 실시간 병변 분석",
      "악성 가능성 점수",
      "BI-RADS 제시"
-    ]
+    ],
+    "deployment": "온디바이스",
+    "integration": "maiLink 연동"
    },
    "market": {
     "on_market_since": null
@@ -236,8 +241,8 @@
    "regulatory": {
     "kr_status": "평가유예 신의료기술 고시 확인",
     "mfds": null,
-    "ce": null,
-    "fda": null
+    "ce": "CE 인증 (35개국 이상 허가, 제조사)",
+    "fda": "510(k) K211678 (2021)"
    },
    "evidence": {
     "papers": 2,
@@ -281,9 +286,12 @@
      }
     ],
     "metrics": {
-     "auroc": 0.93,
-     "other": "암 검출률 4.3/1,000 (AI+판독의 1명)",
-     "basis": "AUC는 판독의 비교 연구, 검출률은 전향 연구"
+     "auroc": 0.903,
+     "sens": 85.7,
+     "spec": 75.6,
+     "other": "AI+판독의 1명 암 검출률 4.3/1,000 · 판독의 비교 AUC 0.93",
+     "basis": "FDA K211678 단독 성능, 선별 유방촬영 2,412건",
+     "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf21/K211678.pdf"
     }
    },
    "technical": {
@@ -291,12 +299,13 @@
     "output": "유방암 의심 병변 위치, 병변별 점수, 유방 밀도",
     "output_format": null,
     "processing_time": null,
-    "population": null,
+    "population": "여성 선별 유방촬영",
     "key_features": [
      "2D 유방촬영 유방암 의심 병변 검출",
      "유방 밀도 평가",
      "판독 우선순위(트리아지) 활용"
-    ]
+    ],
+    "integration": "maiLink 연동"
    },
    "market": {
     "on_market_since": null
@@ -319,8 +328,8 @@
    "regulatory": {
     "kr_status": "인허가",
     "mfds": null,
-    "ce": null,
-    "fda": null
+    "ce": "CE MDR·UKCA (제조사 연혁)",
+    "fda": "510(k) 획득 (제조사 연혁)"
    },
    "evidence": {
     "papers": 2,
@@ -361,7 +370,8 @@
     "key_features": [
      "비조영 CT 관상동맥 석회 자동 분할",
      "칼슘 점수·위험 범주 산출"
-    ]
+    ],
+    "integration": "maiLink 연동"
    },
    "market": {
     "on_market_since": null
@@ -383,7 +393,7 @@
    },
    "regulatory": {
     "kr_status": "혁신의료기술 고시 확인",
-    "mfds": null,
+    "mfds": "2등급 심전도분석소프트웨어 (E01020.01, 2024-11), 혁신의료기기 2023-10",
     "ce": null,
     "fda": null
    },
@@ -430,12 +440,13 @@
     "input_format": "표준 12유도 심전도 10초",
     "output": "발작성 심방세동 위험 점수",
     "output_format": null,
-    "processing_time": null,
-    "population": null,
+    "processing_time": "표준 12유도 10초 심전도 입력",
+    "population": "만 30세 이상 발작성 심방세동 의심 환자 (신의료기술 고시)",
     "key_features": [
      "정상 동율동 심전도로 발작성 심방세동 위험 예측",
      "기존 검사 흐름 변경 없이 사용"
-    ]
+    ],
+    "integration": "maiLink 연동"
    },
    "market": {
     "on_market_since": null
@@ -489,7 +500,8 @@
     "key_features": [
      "심전도 AI 심장 나이 산출",
      "심방세동·심부전·심근경색 위험 예측"
-    ]
+    ],
+    "integration": "maiLink 연동"
    },
    "market": {
     "on_market_since": null
@@ -509,7 +521,7 @@
    },
    "regulatory": {
     "kr_status": "평가유예 신의료기술 홈페이지 등재",
-    "mfds": "식약처 제조허가 (2026-01, 보도)",
+    "mfds": "식약처 허가 (2026-01-30 보도)",
     "ce": null,
     "fda": null
    },
@@ -534,12 +546,13 @@
     "input_format": "12유도 심전도",
     "output": "좌심실 수축기능 저하(LVEF<40%) 위험 점수, 50점 기준 고·저위험",
     "output_format": null,
-    "processing_time": null,
+    "processing_time": "표준 12유도 10초 심전도 입력",
     "population": null,
     "key_features": [
      "심전도로 HFrEF 위험 선별",
      "위험 점수 0~100"
-    ]
+    ],
+    "integration": "maiLink 연동"
    },
    "market": {
     "on_market_since": null
@@ -559,7 +572,7 @@
    },
    "regulatory": {
     "kr_status": "평가유예 신의료기술 고시 확인",
-    "mfds": null,
+    "mfds": "식약처 허가 제24-436호 (2024-07-01, 모델 XAIFN2211)",
     "ce": null,
     "fda": null
    },
@@ -602,7 +615,8 @@
     "key_features": [
      "안저 사진으로 경동맥 죽상경화 예측",
      "심혈관 사망 위험 층화"
-    ]
+    ],
+    "integration": "maiLink 연동"
    },
    "market": {
     "on_market_since": null
@@ -623,8 +637,8 @@
    "regulatory": {
     "kr_status": "인허가",
     "mfds": null,
-    "ce": null,
-    "fda": null,
+    "ce": "CE (제조사 연혁)",
+    "fda": "510(k) 획득 (Heuron Beta Amyloid)",
     "other": "대만 TFDA, 싱가포르 HSA 승인 (보도)"
    },
    "evidence": {
@@ -669,7 +683,8 @@
     "key_features": [
      "뇌 98개 영역 자동 분할",
      "영역별 위축도 정량 분석"
-    ]
+    ],
+    "integration": "maiLink 연동"
    },
    "market": {
     "on_market_since": null
@@ -692,8 +707,8 @@
    "regulatory": {
     "kr_status": "인허가",
     "mfds": null,
-    "ce": null,
-    "fda": null
+    "ce": "CE (Veuron-Brain-mN1)",
+    "fda": "510(k) 획득 (Veuron-Brain-mN1)"
    },
    "evidence": {
     "papers": 2,
@@ -735,7 +750,8 @@
     "key_features": [
      "SWI 나이그로좀-1 자동 분석",
      "신경멜라닌 MRI 정량"
-    ]
+    ],
+    "integration": "maiLink 연동"
    },
    "market": {
     "on_market_since": null
@@ -755,7 +771,7 @@
    },
    "regulatory": {
     "kr_status": "인허가",
-    "mfds": null,
+    "mfds": "3등급 (2024-02, 메디컬인사이트플러스 뇌경색)",
     "ce": null,
     "fda": null
    },
@@ -792,7 +808,8 @@
     "key_features": [
      "5mL 이하 소형 급성 뇌경색 검출",
      "비조영 CT만으로 분석"
-    ]
+    ],
+    "integration": "maiLink 연동"
    },
    "market": {
     "on_market_since": null
@@ -812,7 +829,7 @@
    },
    "regulatory": {
     "kr_status": "인허가",
-    "mfds": "3등급 (2025-08 허가)",
+    "mfds": "3등급 (2025-08)",
     "ce": null,
     "fda": null
    },
@@ -846,7 +863,8 @@
     "key_features": [
      "CTA 뇌동맥류 자동 검출",
      "3mm 미만 소형 동맥류 검출"
-    ]
+    ],
+    "integration": "maiLink 연동"
    },
    "market": {
     "on_market_since": null
@@ -868,7 +886,7 @@
    },
    "regulatory": {
     "kr_status": "혁신의료기술 고시 확인",
-    "mfds": null,
+    "mfds": "3등급 (2021-08, 메디컬인사이트플러스 뇌출혈)",
     "ce": null,
     "fda": "510(k) K240353 (2024-07)"
    },
@@ -899,12 +917,14 @@
     "input_format": "비조영 뇌 CT (DICOM)",
     "output": "두개내출혈 의심 알림 (트리아지)",
     "output_format": null,
-    "processing_time": null,
+    "processing_time": "수 초 (제조사)",
     "population": null,
     "key_features": [
      "비조영 뇌 CT 두개내출혈 검출",
      "응급 판독 우선순위 알림"
-    ]
+    ],
+    "deployment": "클라우드",
+    "integration": "maiLink 연동"
    },
    "market": {
     "on_market_since": null
@@ -962,7 +982,8 @@
      "황반변성·녹내장·당뇨망막병증 동시 선별",
      "병변 히트맵 시각화",
      "자체 안저카메라 연동"
-    ]
+    ],
+    "integration": "maiLink 연동"
    },
    "market": {
     "on_market_since": null
@@ -1000,7 +1021,8 @@
     "output": null,
     "output_format": null,
     "processing_time": null,
-    "population": null
+    "population": null,
+    "integration": "maiLink 연동"
    },
    "market": {
     "on_market_since": null
@@ -1022,7 +1044,8 @@
     "kr_status": "인허가",
     "mfds": null,
     "ce": null,
-    "fda": null
+    "fda": null,
+    "other": "ClariQCT 자체 FDA 기록 없음 (같은 회사 ClariCT.AI·ClariPulmo는 FDA 510(k))"
    },
    "evidence": {
     "papers": 1,
@@ -1051,7 +1074,8 @@
     "key_features": [
      "일반 CT로 QCT 수준 골밀도 산출",
      "L1/L2 자동 인식·관심영역 설정"
-    ]
+    ],
+    "integration": "maiLink 연동"
    },
    "market": {
     "on_market_since": null
@@ -1174,7 +1198,8 @@
     "key_features": [
      "Cobb angle 자동 측정",
      "Risser grade 자동 판정"
-    ]
+    ],
+    "integration": "maiLink 연동"
    },
    "market": {
     "on_market_since": null
@@ -1216,7 +1241,8 @@
     "key_features": [
      "영아 고관절 초음파 자동 분석",
      "DDH 선별"
-    ]
+    ],
+    "integration": "maiLink 연동"
    },
    "market": {
     "on_market_since": null
@@ -1273,7 +1299,8 @@
     "key_features": [
      "영상검사 전 고위험군 선별",
      "검진 데이터만으로 추정"
-    ]
+    ],
+    "integration": "maiLink 연동"
    },
    "market": {
     "on_market_since": null
@@ -1330,7 +1357,8 @@
     "key_features": [
      "검진 데이터 기반 발병 위험 예측",
      "6대 암 포함 10개 질환"
-    ]
+    ],
+    "integration": "maiLink 연동"
    },
    "market": {
     "on_market_since": null

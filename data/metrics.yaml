@@ -2,7 +2,7 @@
 # auroc: 0~1 / sens·spec: % / other: 그 밖의 대표 지표 / basis: 어느 연구 수치인지
 # 값이 없으면 생략 (= 공개 수치 미확인)
 "768": {auroc: 0.84, sens: 77, spec: 81, basis: "전향 연구 4,752건"}
-"854": {auroc: 0.93, other: "암 검출률 4.3/1,000 (AI+판독의 1명)", basis: "AUC는 판독의 비교 연구, 검출률은 전향 연구"}
+"854": {auroc: 0.903, sens: 85.7, spec: 75.6, other: "AI+판독의 1명 암 검출률 4.3/1,000 · 판독의 비교 AUC 0.93", basis: "FDA K211678 단독 성능, 선별 유방촬영 2,412건", url: "https://www.accessdata.fda.gov/cdrh_docs/pdf21/K211678.pdf"}
 "493": {auroc: 0.986, sens: 95.5, spec: 98.5, basis: "FDA 제출 자료, 394건"}
 "820": {auroc: 0.976, other: "AUC 좌 0.967 / 우 0.976", basis: "AJNR 2025"}
 "309": {auroc: 0.907, other: "인하대 데이터 AUROC 0.940", basis: "허가 시 검증"}

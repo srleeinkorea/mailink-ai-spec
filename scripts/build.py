@@ -111,6 +111,15 @@ def main():
         studies = p["evidence"].get("studies") or []
         if studies and p["evidence"].get("papers") is None:
             p["evidence"]["papers"] = sum(1 for s in studies if not s.get("vendor"))
+    ex = yaml.safe_load((ROOT / "data" / "extra.yaml").read_text(encoding="utf-8")) or {}
+    for p in products:
+        for sec, kv in (ex.get(p["id"]) or {}).items():
+            for k, val in (kv or {}).items():
+                if val not in (None, "", []):
+                    p.setdefault(sec, {})[k] = val
+        p.setdefault("technical", {}).setdefault("integration", None)
+        if not p["technical"].get("integration"):
+            p["technical"]["integration"] = "maiLink 연동"
     mt = yaml.safe_load((ROOT / "data" / "metrics.yaml").read_text(encoding="utf-8")) or {}
     for p in products:
         if p["id"] in mt:
