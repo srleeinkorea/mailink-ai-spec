@@ -1184,6 +1184,8 @@
      "정상 판별(normal flagging) 엔진"
     ],
     "deployment": "Cloud-based, Locally on dedicated hardware",
+    "training_n": "흉부 X-ray 89,834장",
+    "training_data": "정상 54,221장(47,917명) + 이상 35,613장(14,102명), 단일기관 2016-11~2017-01 (Hwang et al., JAMA Netw Open 2019, PMID 30901052). 현재 CXR3·CXR4 버전의 학습 데이터는 비공개",
     "integration": null,
     "mailink_status": "연동 완료 (CXR3 v3.1.8 · CXR4 v4.0.1)"
    },
@@ -2794,7 +2796,8 @@
      "유방 밀도 평가",
      "판독 우선순위(트리아지) 활용"
     ],
-    "training_data": "학습 데이터 규모는 공개 요약서에 없음. 단독 성능 평가셋은 알고리즘 개발 데이터·미국 판독자 연구와 독립 (FDA K211678)",
+    "training_data": "한국·미국·영국 5개 기관, 암 36,468 · 양성 59,544 · 정상 74,218건 (개발+검증 합계, Kim et al., Lancet Digit Health 2020, PMID 33334578)",
+    "training_n": "유방촬영 170,230건",
     "integration": null,
     "mailink_status": "연동 완료"
    },
@@ -3452,6 +3455,8 @@
      "안저 사진으로 경동맥 죽상경화 예측",
      "심혈관 사망 위험 층화"
     ],
+    "training_n": "안저 사진 15,408장",
+    "training_data": "서울대병원 건강검진센터 자료 (Chang et al., Am J Ophthalmol 2020, PMID 32222370)",
     "integration": null,
     "mailink_status": "연동 완료"
    },

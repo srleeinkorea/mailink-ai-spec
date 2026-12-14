@@ -394,7 +394,7 @@ const vLink=v=>VURL[v]?`<a href="${VURL[v]}" target="_blank" rel="noopener" clas
 function modality(p){const t=(p.general.input_data||"")+" "+(p.technical.input_format||"");const m=[];
   [[/X-?ray|엑스선|방사선/i,"X-ray"],[/유방\s*촬영|mammo/i,"Mammography"],[/CTA/i,"CTA"],[/(^|[^A-Z])CT(?!A)/,"CT"],[/MR/i,"MRI"],[/PET/i,"PET"],[/초음파|ultrasound/i,"Ultrasound"],[/안저|fundus/i,"Fundus photo"],[/심전도|ECG/i,"ECG"],[/검진|건강/,"Health check data"]].forEach(([r,v])=>{if(r.test(t)&&!m.includes(v))m.push(v)});
   return m.join(", ")||null}
-const gi=p=>[["Subspeciality",esc(p.category||NA)],["Modality",esc(modality(p)||NA)],["Disease targeted",has(p.general.disease)?esc(p.general.disease):`<span class="dash">${NA}</span>`]];
+const gi=p=>[["Subspeciality",esc(p.category||NA)],["Modality",esc(modality(p)||NA)],["Disease targeted",has(p.general.disease)?esc(p.general.disease):`<span class="dash">${NA}</span>`],...(has(p.technical.training_n)?[["Training data",esc(p.technical.training_n)]]:[])];
 const DT={META:[1,"메타분석·체계적 고찰 (Meta-analysis · Systematic review)"],RCT:[2,"무작위 대조시험 (Randomized controlled trial, RCT)"],PRO:[3,"전향 연구 (Prospective study)"],RET:[4,"후향·검증 연구 (Retrospective · Validation study)"],REG:[5,"규제기관 제출 자료 (Regulatory submission)"],VND:[6,"제조사 발표·보도 (Manufacturer data · Press)"]};
 const FTL={1:"기술적 성능",2:"진단 정확도",3:"진단 판단 영향",4:"치료 결정 영향",5:"환자 결과",6:"사회·경제적 효과"};
 const sTxt=s=>[s.title,s.venue,s.design,s.result].filter(Boolean).join(" ");
@@ -579,7 +579,7 @@ function resT(L){
    ["t","Output format","ofmt",p=>p.technical.output_format,p=>`<td class="hl">${cell(p.technical.output_format)}</td>`],
    ["t","Deployment","dep",p=>p.technical.deployment,p=>`<td>${depCell(p.technical.deployment)}</td>`],
    ["t","Population","pop",p=>p.technical.population,p=>`<td class="hl">${cell(p.technical.population)}</td>`],
-   ["t","Training data","trn",p=>p.technical.training_data,p=>`<td class="hl w2">${cell(p.technical.training_data)}</td>`],
+   ["t","Training data","trn",p=>p.technical.training_data,p=>`<td class="hl w2">${has(p.technical.training_n)?`<b>${esc(p.technical.training_n)}</b><br>`:""}${cell(p.technical.training_data)}</td>`],
    ["t","Regulatory","reg",p=>R3(p).length||null,p=>`<td style="white-space:nowrap">${["CE","MFDS","FDA"].map(x=>R3(p).includes(x)?`<span class="rgb on" title="${esc(rv(p,x)||"")}">${x}</span>`:`<span class="rgb">${x}</span>`).join("")}</td>`]
   ].filter(c=>L.some(p=>has(c[3](p))));
   const nc=C.filter(c=>c[0]==="c").length,nt=C.length-nc;
@@ -675,7 +675,7 @@ function detail(p){
   const secs=[
     ["tech","Spec",null,kv([
       ["Patient population age",t.age],["Input",g.input_data],["Input format",t.input_format],["Output",t.output],["Output format",t.output_format],
-      ["Integration",t.integration],["maiLink 연동 상태",t.mailink_status],["Deployment",t.deployment],["Trigger for analysis",t.trigger],["Processing time",t.processing_time],["Population",t.population],["Training data (학습 데이터)",t.training_data],
+      ["Integration",t.integration],["maiLink 연동 상태",t.mailink_status],["Deployment",t.deployment],["Trigger for analysis",t.trigger],["Processing time",t.processing_time],["Population",t.population],["Training data (학습 데이터)",[t.training_n,t.training_data].filter(has).join(" — ")],
       ["주요 기능",feats.length?`<ul>${feats.map(f=>`<li>${esc(f)}</li>`).join("")}</ul>`:null,feats.length>0],
     ])],
     ["ev","Evidence & Research",S.length||null,`${verHead(p)}${S.length?evSum(S):""}<div class="studies" id="evList">${S.length?evGroup(S,p):'<div class="empty" style="padding:8px 0">공개된 연구를 찾지 못했습니다.</div>'}</div>

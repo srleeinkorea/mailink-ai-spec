@@ -11,6 +11,8 @@
     output_format: DICOM (Secondary Capture / GSPS, PACS 전송)
     deployment: Cloud-based, Locally on dedicated hardware
     population: Patients aged 4 years and older
+    training_n: 흉부 X-ray 89,834장
+    training_data: 정상 54,221장(47,917명) + 이상 35,613장(14,102명), 단일기관 2016-11~2017-01 (Hwang et al., JAMA Netw Open 2019, PMID 30901052). 현재 CXR3·CXR4 버전의 학습 데이터는 비공개
   regulatory:
     fda: 510(k) K211733 (CXR Triage, Class II). CXR4는 FDA 미신청
     ce: CE MDR (CXR4, 2025-05), Class IIa
@@ -23,7 +25,8 @@
   technical:
     population: Women (screening mammography)
     output: 병변 위치, 병변별 악성 가능성 점수
-    training_data: 학습 데이터 규모는 공개 요약서에 없음. 단독 성능 평가셋은 알고리즘 개발 데이터·미국 판독자 연구와 독립 (FDA K211678)
+    training_data: 한국·미국·영국 5개 기관, 암 36,468 · 양성 59,544 · 정상 74,218건 (개발+검증 합계, Kim et al., Lancet Digit Health 2020, PMID 33334578)
+    training_n: 유방촬영 170,230건
   general:
     task: 유방암 검출 (악성 가능성 점수, 병변 분류)
     vendor_url: https://www.lunit.io/en/breast-cancer-ecosystem/insight-mmg/
@@ -83,6 +86,9 @@
 '686':
   regulatory:
     mfds: 식약처 허가 제24-436호 (2024-07-01, 모델 XAIFN2211)
+  technical:
+    training_n: 안저 사진 15,408장
+    training_data: 서울대병원 건강검진센터 자료 (Chang et al., Am J Ophthalmol 2020, PMID 32222370)
 '293':
   general:
     body_part: 유방
