@@ -1,7 +1,7 @@
 # 대표 성능 지표 (공개 자료 기준, evidence.yaml의 연구에서 발췌)
 # auroc: 0~1 / sens·spec: % / other: 그 밖의 대표 지표 / basis: 어느 연구 수치인지
 # 값이 없으면 생략 (= 공개 수치 미확인)
-"768": {auroc: 0.84, sens: 77, spec: 81, basis: "전향 연구 4,752건"}
+"768": {auroc: 0.84, sens: 77, spec: 81, other: "같은 연구 후향 판독 비교 AUC 0.94 · 폐결절 제품 비교(Radiology 2024) AUC 0.93", basis: "모스크바 전향 4,752건, 이전 버전 v3.1 기준 (CXR4 자체 수치 아님). 실사용에서 후향 연구보다 낮게 나옴", url: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10138086/"}
 "854": {auroc: 0.903, sens: 85.7, spec: 75.6, other: "AI+판독의 1명 암 검출률 4.3/1,000 · 판독의 비교 AUC 0.93", basis: "FDA K211678 단독 성능, 선별 유방촬영 2,412건", url: "https://www.accessdata.fda.gov/cdrh_docs/pdf21/K211678.pdf"}
 "493": {auroc: 0.986, sens: 95.5, spec: 98.5, basis: "FDA 제출 자료, 394건"}
 "820": {auroc: 0.976, other: "AUC 좌 0.967 / 우 0.976", basis: "AJNR 2025"}
