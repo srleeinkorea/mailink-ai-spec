@@ -152,6 +152,12 @@ def main():
     for p in products:
         if p["id"] in mt:
             p["evidence"]["metrics"] = mt[p["id"]]
+    ct = json.loads((ROOT / "data" / "ctgov.json").read_text(encoding="utf-8"))
+    for p in products:
+        if p["id"] in ct:
+            e = p["evidence"]; got = {t["nct"] for t in ct[p["id"]]}
+            old = [t for t in (e.get("trials") or []) if not any(n in (t.get("title", "") + t.get("url", "")) for n in got)]
+            e["trials"] = old; e["ctgov"] = ct[p["id"]]
     # Lunit INSIGHT CXR: 목록에는 한 제품, 상세 페이지에서 CXR3·CXR4 버전별로 구분
     for p in products:
         if p["id"] != "768":

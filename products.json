@@ -61,7 +61,44 @@
      "other": "4-IN-THE-LUNG-RUN: 판독의보다 음성 오분류 적음 · UKLS 민감도 99.8% (제조사 요약)",
      "basis": "HANSE 시험 AI 비교 (최신 독립 연구) / EJC 2024 4-IN-THE-LUNG-RUN",
      "url": "https://www.ejcancer.com/article/S0959-8049(24)01821-5/fulltext"
-    }
+    },
+    "trials": [],
+    "ctgov": [
+     {
+      "nct": "NCT07766538",
+      "url": "https://clinicaltrials.gov/study/NCT07766538",
+      "title": "Feasibility and Uptake of Low-Dose CT Lung Cancer Screening in Kuwait",
+      "official": "ALIA Kuwait: A Prospective Pilot Feasibility Study of Low-Dose Computed Tomography Screening for Lung Cancer in High-Risk Individuals in Kuwait",
+      "status": "모집 중",
+      "type": "중재연구",
+      "allocation": null,
+      "model": "SINGLE_GROUP",
+      "time": null,
+      "masking": "NONE",
+      "purpose": "SCREENING",
+      "enroll": 590,
+      "enroll_type": "ESTIMATED",
+      "conditions": [
+       "Lung Cancer",
+       "Lung Neoplasms"
+      ],
+      "interventions": [
+       "Low-dose computed tomography (LDCT) lung cancer screening"
+      ],
+      "primary": [
+       "Consent rate (co-primary outcome P1)",
+       "Baseline LDCT scan completion rate (co-primary outcome P2)"
+      ],
+      "sponsor": "Sulaiman Khadadah",
+      "start": "2026-09-01",
+      "end": "2029-08-31",
+      "sites": 1,
+      "countries": [
+       "Kuwait"
+      ],
+      "results": false
+     }
+    ]
    },
    "technical": {
     "input_format": "흉부 CT DICOM (추정, 제조사 확인 필요)",
@@ -91,8 +128,10 @@
    "general": {
     "input_data": "흉부 X-ray",
     "body_part": "흉부",
-    "disease": "폐결절, 기흉, 흉수, 경화, 무기폐, 심비대 등 11개 소견",
-    "task": "흉부 X-ray 이상 소견 탐지"
+    "disease": "11개 주요 흉부 소견 (폐결절, 기흉, 흉수, 경화, 급성 골절 등) + 결핵 선별 지원",
+    "task": "흉부 X-ray 이상 소견 탐지",
+    "vendor_url": "https://www.lunit.io/en/ai-radiology-software/insight-cxr/",
+    "vendor_note": "사이트에 11개 소견 중 무기폐·심비대는 명시 안 됨. 정상 영상 선별(Normal Flagging), 이전 영상 비교·진행 추적 기능 있음. CXR3/CXR4 버전명은 사이트에 없음"
    },
    "regulatory": {
     "kr_status": "혁신의료기술 고시 확인",
@@ -182,7 +221,213 @@
      "other": "같은 연구 후향 판독 비교 AUC 0.94 · 폐결절 제품 비교(Radiology 2024) AUC 0.93",
      "basis": "모스크바 전향 4,752건, 이전 버전 v3.1 기준 (CXR4 자체 수치 아님). 실사용에서 후향 연구보다 낮게 나옴",
      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10138086/"
-    }
+    },
+    "trials": [],
+    "ctgov": [
+     {
+      "nct": "NCT05614232",
+      "url": "https://clinicaltrials.gov/study/NCT05614232",
+      "title": "Study to Evaluate the Effectiveness of the Device in Detection of Abnormal Findings on Chest X-ray",
+      "official": "Single-Center, Retrospective, Pivotal Study to Evaluate the Effectiveness of Investigational Device (Lunit INSIGHT CXR) in Detection of Abnormal Findings on Chest Radiographs",
+      "status": "완료",
+      "type": "관찰연구",
+      "allocation": null,
+      "model": "COHORT",
+      "time": "RETROSPECTIVE",
+      "masking": null,
+      "purpose": null,
+      "enroll": 700,
+      "enroll_type": "ACTUAL",
+      "conditions": [
+       "Pulmonary Disease"
+      ],
+      "interventions": [
+       "Chest X-ray"
+      ],
+      "primary": [
+       "the effectiveness of the investigational device"
+      ],
+      "sponsor": "Lunit Inc.",
+      "start": "2020-02-11",
+      "end": "2020-07-01",
+      "sites": 1,
+      "countries": [
+       "South Korea"
+      ],
+      "results": false
+     },
+     {
+      "nct": "NCT05619029",
+      "url": "https://clinicaltrials.gov/study/NCT05619029",
+      "title": "Study to Evaluate the Effectiveness of the Device in Detection of Abnormal Findings on X-ray",
+      "official": "Retrospective, Observer-blinded, Pivotal Study to Evaluate the Effectiveness of the Investigational Device (Lunit INSIGHT CXR) in Detection of Abnormal Findings on Chest Radiographs",
+      "status": "완료",
+      "type": "관찰연구",
+      "allocation": null,
+      "model": "COHORT",
+      "time": "RETROSPECTIVE",
+      "masking": null,
+      "purpose": null,
+      "enroll": 1111,
+      "enroll_type": "ACTUAL",
+      "conditions": [
+       "Pulmonary Disease"
+      ],
+      "interventions": [
+       "X-ray"
+      ],
+      "primary": [
+       "Area Under the Receiver Operating Characteristic Curve (ROC AUC) of the investigational device in detection of overall target radiologic findings"
+      ],
+      "sponsor": "Lunit Inc.",
+      "start": "2021-06-02",
+      "end": "2021-09-15",
+      "sites": 1,
+      "countries": [
+       "South Korea"
+      ],
+      "results": false
+     },
+     {
+      "nct": "NCT06075836",
+      "url": "https://clinicaltrials.gov/study/NCT06075836",
+      "title": "AI Assisted Detection of Chest X-Rays",
+      "official": "Utility of an AI-based CXR Interpretation Tool in Assisting Diagnostic Accuracy, Speed, and Confidence of Healthcare Professionals: a Study Using 500 Retrospectively Collected Inpatient and Emergency Department CXRs From Two UK Hospital Trusts",
+      "status": "완료",
+      "type": "관찰연구",
+      "allocation": null,
+      "model": "COHORT",
+      "time": "RETROSPECTIVE",
+      "masking": null,
+      "purpose": null,
+      "enroll": 33,
+      "enroll_type": "ACTUAL",
+      "conditions": [
+       "Pulmonary Nodules, Solitary",
+       "Pulmonary Nodules, Multiple",
+       "Pulmonary Consolidation",
+       "Pneumothorax",
+       "Pneumothorax; Acute",
+       "Atelectasis",
+       "Pulmonary Calcification",
+       "Cardiomegaly",
+       "Fibrosis Lung",
+       "Pleural Effusion",
+       "Pleural Effusions, Chronic",
+       "Pneumoperitoneum"
+      ],
+      "interventions": [
+       "Cases reading",
+       "Ground truthing"
+      ],
+      "primary": [
+       "Performance of AI algorithm: sensitivity",
+       "Performance of AI algorithm: specificity",
+       "Performance of AI algorithm: Area under the ROC Curve (AU ROC)"
+      ],
+      "sponsor": "Oxford University Hospitals NHS Trust",
+      "start": "2023-10-31",
+      "end": "2025-06-01",
+      "sites": 1,
+      "countries": [
+       "United Kingdom"
+      ],
+      "results": false
+     },
+     {
+      "nct": "NCT06401434",
+      "url": "https://clinicaltrials.gov/study/NCT06401434",
+      "title": "Evaluation of CAD-based Triage for CXR Interpretation During TB Screening",
+      "official": "EVALUATE: Estimating the Value-Add of Lunit Software's Use to Accelerate TB Elimination",
+      "status": "완료",
+      "type": "중재연구",
+      "allocation": "무작위 배정",
+      "model": "PARALLEL",
+      "time": null,
+      "masking": "NONE",
+      "purpose": "SCREENING",
+      "enroll": 23835,
+      "enroll_type": "ACTUAL",
+      "conditions": [
+       "Tuberculosis"
+      ],
+      "interventions": [
+       "On-site radiologist",
+       "CAD-based triage (with INSIGHT CXR software)"
+      ],
+      "primary": [
+       "Chest X-ray abnormality rate"
+      ],
+      "sponsor": "Freundeskreis Für Internationale Tuberkulosehilfe e.V",
+      "start": "2024-05-29",
+      "end": "2025-04-20",
+      "sites": 3,
+      "countries": [
+       "Vietnam"
+      ],
+      "results": false
+     },
+     {
+      "nct": "NCT05489471",
+      "url": "https://clinicaltrials.gov/study/NCT05489471",
+      "title": "A Study to Assess the Impact of an Artificial Intelligence (AI) System on Chest X-ray Reporting",
+      "official": "A Prospective Study to Assess the Impact of an Artificial Intelligence System on Reporting of Chest X-rays, Evaluate the Ability of AI Driven Worklists to Improve Reporting Times and Improve Same Day CT Pathway for Suspected Lung Cancer",
+      "status": "상태 불명",
+      "type": "관찰연구",
+      "allocation": null,
+      "model": "CASE_ONLY",
+      "time": "PROSPECTIVE",
+      "masking": null,
+      "purpose": null,
+      "enroll": 20000,
+      "enroll_type": "ESTIMATED",
+      "conditions": [
+       "Artificial Intelligence"
+      ],
+      "interventions": [
+       "Artificial intelligence review"
+      ],
+      "primary": [
+       "Radiologist performance review"
+      ],
+      "sponsor": "Hull University Teaching Hospitals NHS Trust",
+      "start": "2023-05",
+      "end": "2023-07",
+      "sites": 0,
+      "countries": [],
+      "results": false
+     },
+     {
+      "nct": "NCT06777056",
+      "url": "https://clinicaltrials.gov/study/NCT06777056",
+      "title": "AI in the Identification of Lung Contusions Through Chest Radiological Examination in Blunt Thoracic Trauma",
+      "official": "Artificial Intelligence in the Identification of Lung Contusions Through Chest Radiological Examination in Blunt Thoracic Trauma",
+      "status": "모집 중",
+      "type": "관찰연구",
+      "allocation": null,
+      "model": "COHORT",
+      "time": "OTHER",
+      "masking": null,
+      "purpose": null,
+      "enroll": 135,
+      "enroll_type": "ESTIMATED",
+      "conditions": [
+       "Lung Contusion"
+      ],
+      "interventions": [],
+      "primary": [
+       "Sensitivity of lung contusion detection on chest X-rays, with LUNIT software"
+      ],
+      "sponsor": "IRCCS Azienda Ospedaliero-Universitaria di Bologna",
+      "start": "2024-12-15",
+      "end": "2025-06-15",
+      "sites": 1,
+      "countries": [
+       "Italy"
+      ],
+      "results": false
+     }
+    ]
    },
    "technical": {
     "input_format": "DICOM (.dcm), 정면 흉부 X-ray, PACS 자동 수신 (FDA K211733 기준)",
@@ -233,8 +478,10 @@
    "general": {
     "input_data": "흉부 X-ray",
     "body_part": "흉부",
-    "disease": "흉부 이상 소견",
-    "task": "이상 부위 검출·표시"
+    "disease": "결절/종괴, 경화, 간질성 음영, 흉막삼출, 기흉 (5종) + 결핵·폐렴 선별 정보",
+    "task": "이상 부위 검출·표시",
+    "vendor_url": "https://vuno.co/products/chest-xray",
+    "vendor_note": "선택 기능: 심흉곽비(CTR). CE-MDR, 혁신의료기기 지정 표기"
    },
    "regulatory": {
     "kr_status": "인허가",
@@ -246,11 +493,122 @@
    },
    "evidence": {
     "papers": null,
-    "hair_url": null
+    "hair_url": null,
+    "trials": [],
+    "ctgov": [
+     {
+      "nct": "NCT07686562",
+      "url": "https://clinicaltrials.gov/study/NCT07686562",
+      "title": "Artificial Intelligence (AI) Detection of Incidental Interstitial Opacity on Chest Radiography",
+      "official": "Evaluating the Real-World Performance of Artificial Intelligence (AI)-Based Detection for Interstitial Lung Disease in Chest X-Ray Images",
+      "status": "완료",
+      "type": "관찰연구",
+      "allocation": null,
+      "model": "COHORT",
+      "time": "RETROSPECTIVE",
+      "masking": null,
+      "purpose": null,
+      "enroll": 1293,
+      "enroll_type": "ACTUAL",
+      "conditions": [
+       "Lung Disease, Interstitial",
+       "Idiopathic Pulmonary Fibrosis (IPF)",
+       "Incidental Findings",
+       "Interstitial Lung Disease (ILD)",
+       "Chest X-ray for Clinical Evaluation"
+      ],
+      "interventions": [
+       "VUNO Med®-Chest X-ray™"
+      ],
+      "primary": [
+       "Positive predictive value (PPV) of AI-detected interstitial opacity"
+      ],
+      "sponsor": "Chung-Ang University Hospital",
+      "start": "2022-02-01",
+      "end": "2024-12-31",
+      "sites": 1,
+      "countries": [
+       "South Korea"
+      ],
+      "results": false
+     },
+     {
+      "nct": "NCT07712952",
+      "url": "https://clinicaltrials.gov/study/NCT07712952",
+      "title": "Validation of AI-Based Detection of Idiopathic Pulmonary Fibrosis in Serial Chest Radiographs: A Retrospective Longitudinal Study",
+      "official": "Retrospective Evaluation of AI-Based Early Detection of Reticular Opacity in Longitudinal Chest Radiograph Sequences in Patients With Idiopathic Pulmonary Fibrosis",
+      "status": "완료",
+      "type": "관찰연구",
+      "allocation": null,
+      "model": "COHORT",
+      "time": "RETROSPECTIVE",
+      "masking": null,
+      "purpose": null,
+      "enroll": 175,
+      "enroll_type": "ACTUAL",
+      "conditions": [
+       "Idiopathic Pulmonary Fibrosis",
+       "Interstitial Lung Disease"
+      ],
+      "interventions": [
+       "VUNO Med-Chest X-ray"
+      ],
+      "primary": [
+       "Paired lead-time difference (radiologist first-mention date minus AI first-detection date, days)"
+      ],
+      "sponsor": "Chung-Ang University Hospital",
+      "start": "2025-04-30",
+      "end": "2025-04-30",
+      "sites": 1,
+      "countries": [
+       "South Korea"
+      ],
+      "results": false
+     },
+     {
+      "nct": "NCT07981246",
+      "url": "https://clinicaltrials.gov/study/NCT07981246",
+      "title": "AI Assistance for Detecting Chest X-ray Abnormalities in Emergency Department Patients",
+      "official": "Effect of AI-Assisted Interpretation of Chest Radiographs on Detection Rate of Thoracic Abnormalities in Emergency Department Patients: A Prospective Pragmatic Randomized Controlled Trial",
+      "status": "모집 전",
+      "type": "중재연구",
+      "allocation": "무작위 배정",
+      "model": "PARALLEL",
+      "time": null,
+      "masking": "SINGLE",
+      "purpose": "DIAGNOSTIC",
+      "enroll": 8872,
+      "enroll_type": "ESTIMATED",
+      "conditions": [
+       "Lung Diseases",
+       "Solitary Pulmonary Nodule",
+       "Lung Diseases, Interstitial",
+       "Pneumothorax",
+       "Tuberculosis, Pulmonary",
+       "Pulmonary Consolidation",
+       "Pneumonia",
+       "Consolidation"
+      ],
+      "interventions": [
+       "VUNO Med®-Chest X-ray™"
+      ],
+      "primary": [
+       "Composite Findings Detection Rate"
+      ],
+      "sponsor": "Chung-Ang University Hospital",
+      "start": "2026-11-23",
+      "end": "2028-05",
+      "sites": 1,
+      "countries": [
+       "South Korea"
+      ],
+      "results": false
+     }
+    ]
    },
    "technical": {
-    "input_format": null,
-    "output": "이상 부위 윤곽선·색상 표시",
+    "input_format": "DICOM 흉부 X-ray, PACS 연동 (제조사 사이트)",
+    "output": "소견별 존재 확률(%)·위치, 윤곽선·색상 표시",
     "output_format": null,
     "processing_time": null,
     "population": null,
@@ -333,11 +691,6 @@
       "title": "CadAI-B MRMC 후향 연구 (주평가: AULROC)",
       "status": "완료",
       "url": "https://ctv.veeva.com/study/multi-reader-multi-case-retrospective-study-to-evaluate-effectiveness-of-cadai-b-for-breast"
-     },
-     {
-      "title": "MRMC retrospective study of CadAI-B (NCT06352684)",
-      "status": "완료 2025-08",
-      "url": "https://clinicaltrials.gov/study/NCT06352684"
      }
     ],
     "metrics": {
@@ -347,7 +700,107 @@
      "other": "판독의 AUROC 0.766→0.873 (AI 보조)",
      "basis": "FDA K260086 단독 성능, 1,285건 (미국·한국·카자흐스탄)",
      "url": "https://fda.innolitics.com/device/K260086"
-    }
+    },
+    "ctgov": [
+     {
+      "nct": "NCT06352684",
+      "url": "https://clinicaltrials.gov/study/NCT06352684",
+      "title": "Effectiveness of CadAI-B for Breast",
+      "official": "Multi-Reader Multi-Case, Retrospective Study to Evaluate Effectiveness of CadAI-B for Breast",
+      "status": "완료",
+      "type": "관찰연구",
+      "allocation": null,
+      "model": "COHORT",
+      "time": "RETROSPECTIVE",
+      "masking": null,
+      "purpose": null,
+      "enroll": 1000,
+      "enroll_type": "ACTUAL",
+      "conditions": [
+       "Breast Cancer"
+      ],
+      "interventions": [
+       "CadAI-B for Breast"
+      ],
+      "primary": [
+       "Area Under the LROC Curve"
+      ],
+      "sponsor": "BeamWorks Inc.",
+      "start": "2023-11-24",
+      "end": "2025-08-21",
+      "sites": 1,
+      "countries": [
+       "South Korea"
+      ],
+      "results": false
+     },
+     {
+      "nct": "NCT07287111",
+      "url": "https://clinicaltrials.gov/study/NCT07287111",
+      "title": "Effectiveness of CadAI-B Dx for Decision Support in Breast Ultrasound",
+      "official": "Multi-Reader Multi-Case, Cross-Over, Retrospective Study to Evaluate the Effectiveness of CadAI-B Dx for Decision Support in Breast Ultrasound",
+      "status": "완료",
+      "type": "중재연구",
+      "allocation": "무작위 배정",
+      "model": "CROSSOVER",
+      "time": null,
+      "masking": "QUADRUPLE",
+      "purpose": "DIAGNOSTIC",
+      "enroll": 797,
+      "enroll_type": "ACTUAL",
+      "conditions": [
+       "Breast Cancer",
+       "Breast Neoplasms"
+      ],
+      "interventions": [
+       "CadAI-B Dx"
+      ],
+      "primary": [
+       "Area Under the Localization Receiver Operating Characteristic (LROC) Curve (AULROC)"
+      ],
+      "sponsor": "BeamWorks Inc.",
+      "start": "2025-08-30",
+      "end": "2026-07-28",
+      "sites": 1,
+      "countries": [
+       "South Korea"
+      ],
+      "results": false
+     },
+     {
+      "nct": "NCT06622967",
+      "url": "https://clinicaltrials.gov/study/NCT06622967",
+      "title": "KNUCH CadAI-B-1(KCB-1)",
+      "official": "Multinational Clinical Trial of Real-time Artificial Intelligence System (CadAI-B) for Breast Ultrasound: Prospective Clinical Validation Study",
+      "status": "상태 불명",
+      "type": "중재연구",
+      "allocation": null,
+      "model": "SINGLE_GROUP",
+      "time": null,
+      "masking": "NONE",
+      "purpose": "DIAGNOSTIC",
+      "enroll": 100,
+      "enroll_type": "ESTIMATED",
+      "conditions": [
+       "Breast Neoplasm",
+       "Female"
+      ],
+      "interventions": [
+       "CadAI-B"
+      ],
+      "primary": [
+       "Lesion and Per-patient Diagnostic Performance"
+      ],
+      "sponsor": "JeeYeon Lee",
+      "start": "2024-09-15",
+      "end": "2024-12-31",
+      "sites": 1,
+      "countries": [
+       "South Korea"
+      ],
+      "results": false
+     }
+    ]
    },
    "technical": {
     "input_format": "B-mode 초음파 영상 (DICOM/RGB), 동적 영상 지원",
@@ -379,7 +832,9 @@
     "input_data": "유방단층촬영(DBT)",
     "body_part": "유방",
     "disease": "유방암",
-    "task": "의심 병변 위치 표시 + Abnormality Score"
+    "task": "의심 병변 위치 표시 + Abnormality Score",
+    "vendor_url": "https://www.lunit.io/en/breast-cancer-ecosystem/insight-dbt/",
+    "vendor_note": "종괴(구조 왜곡·비대칭 포함)와 석회화 구분. 현재 검사와 이전 검사 최대 2회 점수 비교 표시"
    },
    "regulatory": {
     "kr_status": "인허가",
@@ -419,11 +874,78 @@
      "other": "v1.0 단독 AUROC 0.928 (2,202건)",
      "basis": "FDA K253796 (v1.2), 258건",
      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf25/K253796.pdf"
-    }
+    },
+    "trials": [],
+    "ctgov": [
+     {
+      "nct": "NCT05716958",
+      "url": "https://clinicaltrials.gov/study/NCT05716958",
+      "title": "Multi-Reader, Multi-Case, Cross-Over, Retrospective Study to Evaluate Effectiveness of Lunit INSIGHT DBT",
+      "official": "Multi-Reader, Multi-Case, Cross-Over, Retrospective, Superiority, Pivotal Study to Evaluate Effectiveness of Lunit INSIGHT DBT in the Assistance of Detection and Diagnosis of Breast Cancer During 3D Mammography Interpretation",
+      "status": "완료",
+      "type": "관찰연구",
+      "allocation": null,
+      "model": "COHORT",
+      "time": "RETROSPECTIVE",
+      "masking": null,
+      "purpose": null,
+      "enroll": 262,
+      "enroll_type": "ACTUAL",
+      "conditions": [
+       "Breast Cancer"
+      ],
+      "interventions": [
+       "Digital Breast Tomosynthesis"
+      ],
+      "primary": [
+       "Effectiveness of Lunit INSIGHT DBT"
+      ],
+      "sponsor": "Lunit Inc.",
+      "start": "2022-03-22",
+      "end": "2023-02-28",
+      "sites": 1,
+      "countries": [
+       "United States"
+      ],
+      "results": false
+     },
+     {
+      "nct": "NCT06059300",
+      "url": "https://clinicaltrials.gov/study/NCT06059300",
+      "title": "Digital Breast Tomosynthesis for the Dutch National Breast Cancer Screening Program",
+      "official": "Digital Breast Tomosynthesis for the Dutch National Breast Cancer Screening Program",
+      "status": "진행 중 (모집 종료)",
+      "type": "중재연구",
+      "allocation": null,
+      "model": "SINGLE_GROUP",
+      "time": null,
+      "masking": "NONE",
+      "purpose": "SCREENING",
+      "enroll": 18200,
+      "enroll_type": "ESTIMATED",
+      "conditions": [
+       "Breast Cancer Screening"
+      ],
+      "interventions": [
+       "Digital Breast Tomosynthesis"
+      ],
+      "primary": [
+       "The effect of DBT screening on breast cancers diagnosed at an advanced stage at screening or in between rounds of screening. (detection rate of stage II+ cancers per 1000 screens and interval cancer rate per 1000 screens)"
+      ],
+      "sponsor": "Radboud University Medical Center",
+      "start": "2023-07-17",
+      "end": "2028-07-01",
+      "sites": 1,
+      "countries": [
+       "Netherlands"
+      ],
+      "results": false
+     }
+    ]
    },
    "technical": {
     "input_format": "DBT DICOM (FDA K231470 기준)",
-    "output": "병변 위치 표시, Abnormality Score",
+    "output": "병변 위치(히트맵·윤곽선), 병변별 Abnormality Score 0~100, 이전 검사 최대 2회 비교",
     "output_format": null,
     "processing_time": null,
     "population": "여성 선별검사",
@@ -443,7 +965,9 @@
     "input_data": "유방 촬영",
     "body_part": "유방",
     "disease": "유방암",
-    "task": "유방암 검출, 유방 밀도 평가"
+    "task": "유방암 검출 (악성 가능성 점수, 병변 분류)",
+    "vendor_url": "https://www.lunit.io/en/breast-cancer-ecosystem/insight-mmg/",
+    "vendor_note": "유방 밀도 평가는 이 제품이 아닌 별도 제품(Volpara Scorecard)으로 안내됨. 점수는 중증도가 아닌 악성 가능성"
    },
    "regulatory": {
     "kr_status": "평가유예 신의료기술 고시 확인",
@@ -510,11 +1034,181 @@
      "other": "AI+판독의 1명 암 검출률 4.3/1,000 · 판독의 비교 AUC 0.93",
      "basis": "FDA K211678 단독 성능, 선별 유방촬영 2,412건",
      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf21/K211678.pdf"
-    }
+    },
+    "trials": [],
+    "ctgov": [
+     {
+      "nct": "NCT05615298",
+      "url": "https://clinicaltrials.gov/study/NCT05615298",
+      "title": "Study to Evaluate Effectiveness of Investigational Device in the Assistance of Detection and Diagnosis of Breast Cancer",
+      "official": "Multi-reader, Multi-case, Observer-blind, Retrospective, Pivotal Study to Evaluate Effectiveness of Investigational Device in the Assistance of Detection and Diagnosis of Breast Cancer During Screening Mammography Interpretation",
+      "status": "완료",
+      "type": "관찰연구",
+      "allocation": null,
+      "model": "COHORT",
+      "time": "RETROSPECTIVE",
+      "masking": null,
+      "purpose": null,
+      "enroll": 240,
+      "enroll_type": "ACTUAL",
+      "conditions": [
+       "Breast Cancer"
+      ],
+      "interventions": [
+       "Mammography"
+      ],
+      "primary": [
+       "Patient-level FBR (forced BI-RADS) area under the Receiver Operating Characteristic (ROC) curve"
+      ],
+      "sponsor": "Lunit Inc.",
+      "start": "2020-06-15",
+      "end": "2021-01-13",
+      "sites": 1,
+      "countries": [
+       "United States"
+      ],
+      "results": false
+     },
+     {
+      "nct": "NCT05024591",
+      "url": "https://clinicaltrials.gov/study/NCT05024591",
+      "title": "Artificial Intelligence for breaST canceR scrEening in mAMmography (AI-STREAM)",
+      "official": "Artificial Intelligence for breaST canceR scrEening in mAMmography (AI-STREAM): A Prospective, Multicenter Cohort Study",
+      "status": "상태 불명",
+      "type": "관찰연구",
+      "allocation": null,
+      "model": "COHORT",
+      "time": "PROSPECTIVE",
+      "masking": null,
+      "purpose": null,
+      "enroll": 25008,
+      "enroll_type": "ACTUAL",
+      "conditions": [
+       "Breast Cancer"
+      ],
+      "interventions": [
+       "Lunit INSIGHT MMG CADe/x for medical imaging"
+      ],
+      "primary": [
+       "• Diagnostic accuracy with difference between breast radiologists with and without AI-based CADe/x"
+      ],
+      "sponsor": "Kyung Hee University Hospital at Gangdong",
+      "start": "2021-02-01",
+      "end": "2024-12-31",
+      "sites": 5,
+      "countries": [
+       "South Korea"
+      ],
+      "results": false
+     },
+     {
+      "nct": "NCT04778670",
+      "url": "https://clinicaltrials.gov/study/NCT04778670",
+      "title": "Artificial Intelligence in Large-scale Breast Cancer Screening",
+      "official": "Artificial Intelligence in a Population-based Breast Cancer Screening - the Prospective Clinical Trial ScreenTrust CAD",
+      "status": "상태 불명",
+      "type": "중재연구",
+      "allocation": "비무작위",
+      "model": "SINGLE_GROUP",
+      "time": null,
+      "masking": "TRIPLE",
+      "purpose": "DIAGNOSTIC",
+      "enroll": 55579,
+      "enroll_type": "ACTUAL",
+      "conditions": [
+       "Breast Neoplasm Female"
+      ],
+      "interventions": [
+       "AI CAD",
+       "Radiologist reading"
+      ],
+      "primary": [
+       "Incident breast cancer",
+       "Incident breast cancer",
+       "Incident breast cancer"
+      ],
+      "sponsor": "Karolinska University Hospital",
+      "start": "2021-04-01",
+      "end": "2024-12",
+      "sites": 1,
+      "countries": [
+       "Sweden"
+      ],
+      "results": false
+     },
+     {
+      "nct": "NCT06232070",
+      "url": "https://clinicaltrials.gov/study/NCT06232070",
+      "title": "Real World Evaluation of Lunit INSIGHT MMG Technology",
+      "official": "Real World Evaluation of Lunit INSIGHT MMG Technology in a Population of Women With Breast Symptoms Referred to a \"One-stop\" Breast Clinic",
+      "status": "상태 불명",
+      "type": "관찰연구",
+      "allocation": null,
+      "model": "COHORT",
+      "time": "PROSPECTIVE",
+      "masking": null,
+      "purpose": null,
+      "enroll": 5500,
+      "enroll_type": "ESTIMATED",
+      "conditions": [
+       "Breast Cancer",
+       "Breast Diseases"
+      ],
+      "interventions": [
+       "Lunit INSIGHT MMG"
+      ],
+      "primary": [
+       "Sensitivity, specificity and cost effectiveness of Lunit INSIGHT MMG",
+       "Acceptability of Lunit INSIGHT MMG to patients and NHS workforce",
+       "Cost Effectiveness of introducing Lunit INSIGHT MMG"
+      ],
+      "sponsor": "Lunit Inc.",
+      "start": "2024-02",
+      "end": "2024-11",
+      "sites": 1,
+      "countries": [
+       "United Kingdom"
+      ],
+      "results": false
+     },
+     {
+      "nct": "NCT07879937",
+      "url": "https://clinicaltrials.gov/study/NCT07879937",
+      "title": "Artificial Intelligence Integration in Breast Cancer Screening: The ANIHTA Study",
+      "official": "Introducing Artificial Intelligence in Personalised Breast Screening Programs: a Health Technology Assessment",
+      "status": "모집 전",
+      "type": "관찰연구",
+      "allocation": null,
+      "model": "COHORT",
+      "time": "OTHER",
+      "masking": null,
+      "purpose": null,
+      "enroll": 200075,
+      "enroll_type": "ESTIMATED",
+      "conditions": [
+       "Breast Neoplasms"
+      ],
+      "interventions": [
+       "Artificial intelligence-based software for mammography",
+       "Discrete Choice Experiment on AI-Supported Breast Cancer Screening"
+      ],
+      "primary": [
+       "Cancer Detection Rate"
+      ],
+      "sponsor": "Fondazione Policlinico Universitario Agostino Gemelli IRCCS",
+      "start": "2026-11-01",
+      "end": "2029-10-31",
+      "sites": 1,
+      "countries": [
+       "Italy"
+      ],
+      "results": false
+     }
+    ]
    },
    "technical": {
     "input_format": "DICOM 유방촬영 4뷰 (CC·MLO) (FDA K211678 기준)",
-    "output": "유방암 의심 병변 위치, 병변별 점수, 유방 밀도",
+    "output": "병변 위치, 병변별 악성 가능성 점수",
     "output_format": null,
     "processing_time": null,
     "population": "여성 선별 유방촬영",
@@ -685,7 +1379,72 @@
      "auroc": 0.907,
      "other": "인하대 데이터 AUROC 0.940",
      "basis": "허가 시 검증"
-    }
+    },
+    "ctgov": [
+     {
+      "nct": "NCT07173673",
+      "url": "https://clinicaltrials.gov/study/NCT07173673",
+      "title": "A Prospective, Multi-center, Randomized Clinical Trial to Evaluate the Detection of Atrial Fibrillation Using Artificial Intelligence-Enhanced Electrocardiography (SmartECG-AFrisk) Compared With Usual Care in Patients With Suspected Atrial Fibrillation: DEEP-AF",
+      "official": "A Prospective, Multi-center, Randomized Clinical Trial to Evaluate the Detection of Atrial Fibrillation Using Artificial Intelligence-Enhanced Electrocardiography (SmartECG-AFrisk) Compared With Usual Care in Patients With Suspected Atrial Fibrillation: DEEP-AF",
+      "status": "모집 전",
+      "type": "중재연구",
+      "allocation": "무작위 배정",
+      "model": "PARALLEL",
+      "time": null,
+      "masking": "NONE",
+      "purpose": "DIAGNOSTIC",
+      "enroll": 1230,
+      "enroll_type": "ESTIMATED",
+      "conditions": [
+       "Atrial Fibrillation"
+      ],
+      "interventions": [
+       "Usual Care (General Practice)",
+       "AI-ECG Guided Care (SmartECG-AFrisk)"
+      ],
+      "primary": [
+       "New diagnosis of atrial fibrillation within 6 months. (confirmed by ECG, Holter, or patch ECG)"
+      ],
+      "sponsor": "Yonsei University",
+      "start": "2025-11",
+      "end": "2027-11-30",
+      "sites": 1,
+      "countries": [
+       "South Korea"
+      ],
+      "results": false
+     },
+     {
+      "nct": "NCT07347691",
+      "url": "https://clinicaltrials.gov/study/NCT07347691",
+      "title": "AI-Based Prediction of Atrial Fibrillation in ESUS Patients With ICM",
+      "official": "Predicting Atrial Fibrillation in Patients With Post-implantable Cardiac Monitor Implementation : A Prospective, Long-term Follow-up Study Using Comprehensive AI ECG Analysis : Multicenter Prospective Study",
+      "status": "모집 중",
+      "type": "관찰연구",
+      "allocation": null,
+      "model": "COHORT",
+      "time": "PROSPECTIVE",
+      "masking": null,
+      "purpose": null,
+      "enroll": 92,
+      "enroll_type": "ESTIMATED",
+      "conditions": [
+       "Embolic Stroke of Undetermined Source"
+      ],
+      "interventions": [],
+      "primary": [
+       "Incidence of Atrial Fibrillation (Time-to-Event)"
+      ],
+      "sponsor": "Inha University Hospital",
+      "start": "2025-11-19",
+      "end": "2028-05",
+      "sites": 5,
+      "countries": [
+       "South Korea"
+      ],
+      "results": false
+     }
+    ]
    },
    "technical": {
     "input_format": "표준 12유도 심전도 10초 (파일 형식 XML/이미지 여부 미공개)",
@@ -800,6 +1559,43 @@
       "result": "성능 수치 미공개",
       "url": "https://www.medigatenews.com/news/1281593610",
       "vendor": true
+     }
+    ],
+    "trials": [],
+    "ctgov": [
+     {
+      "nct": "NCT07844434",
+      "url": "https://clinicaltrials.gov/study/NCT07844434",
+      "title": "AI-Based Cardiac Analysis Using 12-Lead and 1-Lead ECG",
+      "official": "Prospective Observational Comparative Pilot Study to Evaluate Performance of an AI-based Cardiac Disease Analysis Algorithm Using Standard 12-lead ECG and Single-lead ECG Data",
+      "status": "모집 중",
+      "type": "관찰연구",
+      "allocation": null,
+      "model": "COHORT",
+      "time": "PROSPECTIVE",
+      "masking": null,
+      "purpose": null,
+      "enroll": 300,
+      "enroll_type": "ESTIMATED",
+      "conditions": [
+       "Heart Failure",
+       "Atrial Fibrillation (AF)",
+       "Electrocardiogram"
+      ],
+      "interventions": [
+       "SmartECG-EF"
+      ],
+      "primary": [
+       "Correlation and Agreement between 12-Lead and 1-Lead AI Scores"
+      ],
+      "sponsor": "Inha University Hospital",
+      "start": "2026-11-10",
+      "end": "2028-03-30",
+      "sites": 1,
+      "countries": [
+       "South Korea"
+      ],
+      "results": false
      }
     ]
    },
@@ -1045,7 +1841,75 @@
      "auroc": 0.976,
      "other": "AUC 좌 0.967 / 우 0.976",
      "basis": "AJNR 2025"
-    }
+    },
+    "trials": [],
+    "ctgov": [
+     {
+      "nct": "NCT04334902",
+      "url": "https://clinicaltrials.gov/study/NCT04334902",
+      "title": "Evaluation of Clinical Decision Support System-mPDia for Neurodegenerative Parkinsonism Using MRI Images",
+      "official": "An Open Label, Multicenter, Retrospective, Pivotal Trial to Evaluate the Efficacy of Clinical Decision Support System-mPDia for Neurodegenerative Parkinsonism Using MRI Images",
+      "status": "완료",
+      "type": "관찰연구",
+      "allocation": null,
+      "model": "CASE_CONTROL",
+      "time": "RETROSPECTIVE",
+      "masking": null,
+      "purpose": null,
+      "enroll": 221,
+      "enroll_type": "ACTUAL",
+      "conditions": [
+       "Diagnoses Disease"
+      ],
+      "interventions": [
+       "mPDia"
+      ],
+      "primary": [
+       "Sensitivity of mPDia for the Diagnosis of Neurodegenerative Parkinsonism",
+       "Specificity of mPDia for the Diagnosis of Neurodegenerative Parkinsonism"
+      ],
+      "sponsor": "Heuron Inc.",
+      "start": "2020-03-13",
+      "end": "2020-10-30",
+      "sites": 10,
+      "countries": [
+       "South Korea"
+      ],
+      "results": true
+     },
+     {
+      "nct": "NCT05513794",
+      "url": "https://clinicaltrials.gov/study/NCT05513794",
+      "title": "Prospective Study for Neuromelanin Image Analysis",
+      "official": "Prospective Data Collect Study for Development of Neurimelanin Image Analysis System",
+      "status": "완료",
+      "type": "중재연구",
+      "allocation": "비무작위",
+      "model": "PARALLEL",
+      "time": null,
+      "masking": "NONE",
+      "purpose": "DIAGNOSTIC",
+      "enroll": 220,
+      "enroll_type": "ACTUAL",
+      "conditions": [
+       "Parkinson Disease"
+      ],
+      "interventions": [
+       "MRI Imaging"
+      ],
+      "primary": [
+       "Differences in Neuromelanin Volume by Age"
+      ],
+      "sponsor": "Heuron Inc.",
+      "start": "2022-11-02",
+      "end": "2024-07-02",
+      "sites": 3,
+      "countries": [
+       "South Korea"
+      ],
+      "results": false
+     }
+    ]
    },
    "technical": {
     "input_format": "뇌 MRI DICOM, SMwI/신경멜라닌 시퀀스 (추정, 제조사 확인 필요)",
@@ -1348,7 +2212,9 @@
     "input_data": "안저 사진",
     "body_part": "망막",
     "disease": "12가지 안저 이상 소견 (출혈, 드루젠, 녹내장성 시신경유두 이상 등)",
-    "task": "정상/비정상 판정 + 소견·위치 표시"
+    "task": "정상/비정상 판정 + 소견·위치 표시",
+    "vendor_url": "https://vuno.co/products/fundus-ai",
+    "vendor_note": "12개 소견 일치. 사용 환경에 따라 민감도 조정 가능"
    },
    "regulatory": {
     "kr_status": "인허가",
@@ -1371,17 +2237,86 @@
       "url": "https://www.medicaldevice-network.com/news/vuno-approval-ai-based-screening-device/"
      }
     ],
-    "trials": [
-     {
-      "title": "NCT07318428 — AI 보조 시 안과의 진단 성능 (DR·AMD·RVO·녹내장) 다기관 연구",
-      "url": "https://clinicaltrials.gov/study/NCT07318428"
-     }
-    ],
+    "trials": [],
     "metrics": {
      "auroc": 0.962,
      "other": "12개 소견 AUROC 0.962~0.999 (외부 0.947~0.980)",
      "basis": "보도 기준, 원문 확인 필요"
-    }
+    },
+    "ctgov": [
+     {
+      "nct": "NCT07318428",
+      "url": "https://clinicaltrials.gov/study/NCT07318428",
+      "title": "AI-Assisted Detection of Posterior Segment Diseases: DR, AMD, RVO, and Glaucoma",
+      "official": "A Multicenter Clinical Study to Validate the Performance Improvement of Fundus Photography Reading Software",
+      "status": "완료",
+      "type": "중재연구",
+      "allocation": "비무작위",
+      "model": "SEQUENTIAL",
+      "time": null,
+      "masking": "NONE",
+      "purpose": "DIAGNOSTIC",
+      "enroll": 10,
+      "enroll_type": "ACTUAL",
+      "conditions": [
+       "Diabetic Retinopathy",
+       "Age Related Macular Degeneration",
+       "Retinal Vein Occlusion",
+       "Glaucoma",
+       "Glaucoma Suspect"
+      ],
+      "interventions": [
+       "VUNO Med-Fundus AI"
+      ],
+      "primary": [
+       "Performance of readers with and without AI assistance: Sensitivity",
+       "Performance of readers with and without AI assistance: Specificity",
+       "Reading time per image"
+      ],
+      "sponsor": "Inje University",
+      "start": "2026-02-20",
+      "end": "2026-05-22",
+      "sites": 5,
+      "countries": [
+       "South Korea"
+      ],
+      "results": false
+     },
+     {
+      "nct": "NCT07378956",
+      "url": "https://clinicaltrials.gov/study/NCT07378956",
+      "title": "Clinical Efficacy of Implementing an AI-SaMD for Funduscopy Analysis in Patients With Diabetes Mellitus",
+      "official": "Clinical Efficacy of Implementing an AI-Driven Software as a Medical Device (SaMD) for Funduscopy Analysis in Patients With Diabetes Mellitus: A Randomized Controlled Trial Protocol",
+      "status": "모집 중",
+      "type": "중재연구",
+      "allocation": "무작위 배정",
+      "model": "PARALLEL",
+      "time": null,
+      "masking": "NONE",
+      "purpose": "SCREENING",
+      "enroll": 340,
+      "enroll_type": "ESTIMATED",
+      "conditions": [
+       "Diabetic Retinopathy (DR)",
+       "Diabete Mellitus",
+       "Fundus Photography"
+      ],
+      "interventions": [
+       "VUNO Med®-Fundus AI™"
+      ],
+      "primary": [
+       "True Referral Rate"
+      ],
+      "sponsor": "VUNO Inc.",
+      "start": "2026-04-07",
+      "end": "2027-08-31",
+      "sites": 1,
+      "countries": [
+       "South Korea"
+      ],
+      "results": false
+     }
+    ]
    },
    "technical": {
     "input_format": null,
@@ -1512,7 +2447,9 @@
     "input_data": "척추 CT, 복부 CT",
     "body_part": "척추",
     "disease": null,
-    "task": null
+    "task": null,
+    "vendor_url": "https://claripi.com/",
+    "vendor_note": "제조사 사이트 제품 메뉴에 ClariQCT 없음. 가장 가까운 제품은 ClariOsteo (척추 압박골절·골밀도). 제품명 확인 필요"
    },
    "regulatory": {
     "kr_status": "인허가",
@@ -1888,7 +2825,9 @@
     "input_data": "CT",
     "body_part": "두부·흉부·복부",
     "disease": "해당 없음 (영상 품질 개선)",
-    "task": "저선량 CT 노이즈 저감"
+    "task": "저선량 CT 노이즈 저감",
+    "vendor_url": "https://claripi.com/clarict-ai/",
+    "vendor_note": "모든 CT·PACS 호환, 실시간 처리 (제조사 표현, 수치 없음). 폐·척추·복부·심장·뇌·골반 예시"
    },
    "regulatory": {
     "kr_status": "인허가",
@@ -1935,7 +2874,9 @@
     "input_data": "MRI",
     "body_part": "전신",
     "disease": "해당 없음 (영상 품질 개선)",
-    "task": "MRI 노이즈 저감·선명도 향상 (촬영 시간 단축)"
+    "task": "MRI 화질 개선, 촬영 시간 최대 50% 단축 (제조사 표기)",
+    "vendor_url": "https://airsmed.com/en",
+    "vendor_note": "Siemens·GE·Philips·Canon 전 기종 호환 (제조사 표기)"
    },
    "regulatory": {
     "kr_status": "인허가",
@@ -2058,8 +2999,10 @@
    "general": {
     "input_data": "Other",
     "body_part": null,
-    "disease": "심장 질환, 뇌졸중, 위암, 대장암, 유방암, 전립선암, 폐암, 당뇨",
-    "task": "질환 위험도·발병 확률 예측"
+    "disease": "당뇨, 심장질환, 뇌졸중, 치매, 간암, 위암, 대장암, 유방암, 전립선암, 폐암 (10종)",
+    "task": "질환 위험도·발병 확률 예측",
+    "vendor_url": "https://www.selvycheckup.com/",
+    "vendor_note": "제조사 표기 예측 정확도 93% (자체 평가). API·구축·임대 형태로 제공"
    },
    "regulatory": {
     "kr_status": "비의료기기",
@@ -2100,7 +3043,7 @@
     }
    },
    "technical": {
-    "input_format": "건강검진 결과 데이터",
+    "input_format": "건강검진 결과 + 간단한 문진 (제조사 사이트)",
     "output": "주요 질환 10종 향후 4년 발병 위험도",
     "output_format": null,
     "processing_time": null,

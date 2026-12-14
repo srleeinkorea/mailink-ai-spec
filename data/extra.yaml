@@ -1,49 +1,142 @@
-# 2차 조사 보강 (허가·기술 스펙). evidence.yaml과 같은 구조로 병합됨 (뒤에 오는 값이 우선)
-"768":
-  evidence: {headline: "전향 4,752건 AUC 0.84 · 민감도 77% · 특이도 81% (v3.1, 실사용) / 후향 AUC 0.94"}
-  general: {body_part: 흉부, disease: "폐결절, 기흉, 흉수, 경화, 무기폐, 심비대 등 11개 소견"}
-  technical: {processing_time: "약 15~20초/영상 (독립 연구 평균 15.2초, FDA 자료 ~20초)", output_format: "DICOM (Secondary Capture / GSPS, PACS 전송)", deployment: "온프레미스 또는 클라우드"}
-  regulatory: {fda: "510(k) K211733 (CXR Triage, Class II). CXR4는 FDA 미신청", ce: "CE MDR (CXR4, 2025-05), Class IIa"}
-"854":
-  regulatory: {fda: "510(k) K211678 (2021)", ce: "CE 인증 (35개국 이상 허가, 제조사)"}
-  technical: {population: "여성 선별 유방촬영"}
-"256":
-  regulatory: {fda: "510(k) K201710 (Class II)", ce: "CE MDR Class IIb (AVIEW LCS+)"}
-"236":
-  regulatory: {fda: "510(k) 획득 (제조사 연혁)", ce: "CE MDR·UKCA (제조사 연혁)"}
-"820":
-  technical: {integration: "연동 진행 중 (사내 현황표: Heuron IPD)"}
-  regulatory: {fda: "510(k) 획득 (Veuron-Brain-mN1)", ce: "CE (Veuron-Brain-mN1)"}
-"936":
-  technical: {integration: "연동 진행 중"}
-  evidence: {headline: "아밀로이드 PET 408명 AUC 0.988 · 민감도 95.7% · 특이도 95.6% (Sci Rep 2023)"}
-  regulatory: {fda: "510(k) 획득 (Heuron Beta Amyloid)", ce: "CE (제조사 연혁)"}
-"686":
-  regulatory: {mfds: "식약처 허가 제24-436호 (2024-07-01, 모델 XAIFN2211)"}
-"293":
-  general: {body_part: 유방}
-  regulatory: {mfds: "3등급 (2024-07, 혁신의료기기 2022-12 지정)", fda: "510(k) K260086 (2026-08, CadAI-B Dx)"}
-  technical: {input_format: "B-mode 초음파 영상 (DICOM/RGB), 동적 영상 지원", processing_time: "프레임당 평균 0.02초 (제조사)", deployment: "온디바이스"}
-"493":
-  evidence: {headline: "확증 RCT (npj Digit Med 2023) · FDA 394건 민감도 95.5% · 특이도 98.5%"}
-  regulatory: {mfds: "3등급 (2021-08, 메디컬인사이트플러스 뇌출혈)"}
-  technical: {processing_time: "수 초 (제조사)", deployment: "클라우드"}
-"456":
-  evidence: {headline: "단독 AUROC 0.814 (Sci Rep 2026) · AI 보조 시 정확도 +3.6%p (917례)"}
-  regulatory: {mfds: "3등급 (2024-02, 메디컬인사이트플러스 뇌경색)"}
-"137":
-  technical: {integration: "연동 완료 · 통합 리포트 개발 중"}
-  evidence: {notes: "근거 수준 C: 공개 자료가 식약처 허가 임상(판독의 민감도 +10%p) 1건뿐이며 동료심사 논문은 미확인"}
-  regulatory: {mfds: "3등급 (2025-08)"}
-"309":
-  regulatory: {mfds: "2등급 심전도분석소프트웨어 (E01020.01, 2024-11), 혁신의료기기 2023-10"}
-  technical: {processing_time: "표준 12유도 10초 심전도 입력", population: "만 30세 이상 발작성 심방세동 의심 환자 (신의료기술 고시)"}
-"1":
-  regulatory: {mfds: "식약처 허가 (2026-01-30 보도)"}
-  technical: {processing_time: "표준 12유도 10초 심전도 입력"}
-"714":
-  regulatory: {other: "ClariQCT 자체 FDA 기록 없음 (같은 회사 ClariCT.AI·ClariPulmo는 FDA 510(k))"}
-"655":
-  evidence: {headline: "심혈관질환 2년 예측 AUC 남 0.96 / 여 0.90 (PLOS ONE 2019)"}
-"531":
-  technical: {key_features: ["안저카메라 영상 자동 분석", "당뇨망막병증·황반변성·녹내장·망막앞막 4개 질환 유무 표시", "의료인 진단 보조 (식약처 3등급)"], output: "안과 질환 4종 유무"}
+# 기술·허가 보강 + 제조사 공식 사이트 확인 반영 (2026-12-14)
+'768':
+  evidence:
+    headline: 전향 4,752건 AUC 0.84 · 민감도 77% · 특이도 81% (v3.1, 실사용) / 후향 AUC 0.94
+  general:
+    body_part: 흉부
+    disease: 11개 주요 흉부 소견 (폐결절, 기흉, 흉수, 경화, 급성 골절 등) + 결핵 선별 지원
+    vendor_url: https://www.lunit.io/en/ai-radiology-software/insight-cxr/
+    vendor_note: 사이트에 11개 소견 중 무기폐·심비대는 명시 안 됨. 정상 영상 선별(Normal Flagging), 이전 영상 비교·진행 추적 기능 있음. CXR3/CXR4 버전명은 사이트에 없음
+  technical:
+    processing_time: 약 15~20초/영상 (독립 연구 평균 15.2초, FDA 자료 ~20초)
+    output_format: DICOM (Secondary Capture / GSPS, PACS 전송)
+    deployment: 온프레미스 또는 클라우드
+  regulatory:
+    fda: 510(k) K211733 (CXR Triage, Class II). CXR4는 FDA 미신청
+    ce: CE MDR (CXR4, 2025-05), Class IIa
+'854':
+  regulatory:
+    fda: 510(k) K211678 (2021)
+    ce: CE 인증 (35개국 이상 허가, 제조사)
+  technical:
+    population: 여성 선별 유방촬영
+    output: 병변 위치, 병변별 악성 가능성 점수
+  general:
+    task: 유방암 검출 (악성 가능성 점수, 병변 분류)
+    vendor_url: https://www.lunit.io/en/breast-cancer-ecosystem/insight-mmg/
+    vendor_note: 유방 밀도 평가는 이 제품이 아닌 별도 제품(Volpara Scorecard)으로 안내됨. 점수는 중증도가 아닌 악성 가능성
+'256':
+  regulatory:
+    fda: 510(k) K201710 (Class II)
+    ce: CE MDR Class IIb (AVIEW LCS+)
+'236':
+  regulatory:
+    fda: 510(k) 획득 (제조사 연혁)
+    ce: CE MDR·UKCA (제조사 연혁)
+'820':
+  technical:
+    integration: '연동 진행 중 (사내 현황표: Heuron IPD)'
+  regulatory:
+    fda: 510(k) 획득 (Veuron-Brain-mN1)
+    ce: CE (Veuron-Brain-mN1)
+'936':
+  technical:
+    integration: 연동 진행 중
+  evidence:
+    headline: 아밀로이드 PET 408명 AUC 0.988 · 민감도 95.7% · 특이도 95.6% (Sci Rep 2023)
+  regulatory:
+    fda: 510(k) 획득 (Heuron Beta Amyloid)
+    ce: CE (제조사 연혁)
+'686':
+  regulatory:
+    mfds: 식약처 허가 제24-436호 (2024-07-01, 모델 XAIFN2211)
+'293':
+  general:
+    body_part: 유방
+  regulatory:
+    mfds: 3등급 (2024-07, 혁신의료기기 2022-12 지정)
+    fda: 510(k) K260086 (2026-08, CadAI-B Dx)
+  technical:
+    input_format: B-mode 초음파 영상 (DICOM/RGB), 동적 영상 지원
+    processing_time: 프레임당 평균 0.02초 (제조사)
+    deployment: 온디바이스
+'493':
+  evidence:
+    headline: 확증 RCT (npj Digit Med 2023) · FDA 394건 민감도 95.5% · 특이도 98.5%
+  regulatory:
+    mfds: 3등급 (2021-08, 메디컬인사이트플러스 뇌출혈)
+  technical:
+    processing_time: 수 초 (제조사)
+    deployment: 클라우드
+'456':
+  evidence:
+    headline: 단독 AUROC 0.814 (Sci Rep 2026) · AI 보조 시 정확도 +3.6%p (917례)
+  regulatory:
+    mfds: 3등급 (2024-02, 메디컬인사이트플러스 뇌경색)
+'137':
+  technical:
+    integration: 연동 완료 · 통합 리포트 개발 중
+  evidence:
+    notes: '근거 수준 C: 공개 자료가 식약처 허가 임상(판독의 민감도 +10%p) 1건뿐이며 동료심사 논문은 미확인'
+  regulatory:
+    mfds: 3등급 (2025-08)
+'309':
+  regulatory:
+    mfds: 2등급 심전도분석소프트웨어 (E01020.01, 2024-11), 혁신의료기기 2023-10
+  technical:
+    processing_time: 표준 12유도 10초 심전도 입력
+    population: 만 30세 이상 발작성 심방세동 의심 환자 (신의료기술 고시)
+'1':
+  regulatory:
+    mfds: 식약처 허가 (2026-01-30 보도)
+  technical:
+    processing_time: 표준 12유도 10초 심전도 입력
+'714':
+  regulatory:
+    other: ClariQCT 자체 FDA 기록 없음 (같은 회사 ClariCT.AI·ClariPulmo는 FDA 510(k))
+  general:
+    vendor_url: https://claripi.com/
+    vendor_note: 제조사 사이트 제품 메뉴에 ClariQCT 없음. 가장 가까운 제품은 ClariOsteo (척추 압박골절·골밀도). 제품명 확인 필요
+'655':
+  evidence:
+    headline: 심혈관질환 2년 예측 AUC 남 0.96 / 여 0.90 (PLOS ONE 2019)
+  general:
+    disease: 당뇨, 심장질환, 뇌졸중, 치매, 간암, 위암, 대장암, 유방암, 전립선암, 폐암 (10종)
+    vendor_url: https://www.selvycheckup.com/
+    vendor_note: 제조사 표기 예측 정확도 93% (자체 평가). API·구축·임대 형태로 제공
+  technical:
+    input_format: 건강검진 결과 + 간단한 문진 (제조사 사이트)
+'531':
+  technical:
+    key_features:
+    - 안저카메라 영상 자동 분석
+    - 당뇨망막병증·황반변성·녹내장·망막앞막 4개 질환 유무 표시
+    - 의료인 진단 보조 (식약처 3등급)
+    output: 안과 질환 4종 유무
+'9001':
+  general:
+    vendor_url: https://www.lunit.io/en/breast-cancer-ecosystem/insight-dbt/
+    vendor_note: 종괴(구조 왜곡·비대칭 포함)와 석회화 구분. 현재 검사와 이전 검사 최대 2회 점수 비교 표시
+  technical:
+    output: 병변 위치(히트맵·윤곽선), 병변별 Abnormality Score 0~100, 이전 검사 최대 2회 비교
+'9004':
+  general:
+    disease: 결절/종괴, 경화, 간질성 음영, 흉막삼출, 기흉 (5종) + 결핵·폐렴 선별 정보
+    vendor_url: https://vuno.co/products/chest-xray
+    vendor_note: '선택 기능: 심흉곽비(CTR). CE-MDR, 혁신의료기기 지정 표기'
+  technical:
+    input_format: DICOM 흉부 X-ray, PACS 연동 (제조사 사이트)
+    output: 소견별 존재 확률(%)·위치, 윤곽선·색상 표시
+'9005':
+  general:
+    vendor_url: https://vuno.co/products/fundus-ai
+    vendor_note: 12개 소견 일치. 사용 환경에 따라 민감도 조정 가능
+'9006':
+  general:
+    vendor_url: https://claripi.com/clarict-ai/
+    vendor_note: 모든 CT·PACS 호환, 실시간 처리 (제조사 표현, 수치 없음). 폐·척추·복부·심장·뇌·골반 예시
+'9007':
+  general:
+    task: MRI 화질 개선, 촬영 시간 최대 50% 단축 (제조사 표기)
+    vendor_url: https://airsmed.com/en
+    vendor_note: Siemens·GE·Philips·Canon 전 기종 호환 (제조사 표기)

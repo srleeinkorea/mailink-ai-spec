@@ -259,6 +259,8 @@ details.fg[open] summary{border-color:var(--pri)}
 .vcard{border:1px solid var(--line);border-left:4px solid var(--pri);border-radius:6px;padding:12px 14px;background:#fff}
 .vcard .vt{font-weight:700;margin-bottom:6px}.vcard dl{display:grid;grid-template-columns:72px 1fr;gap:4px 8px;margin:0;font-size:13px}
 .vcard dt{color:var(--fg3)}.vcard dd{margin:0}.vn{font-size:12px;color:var(--fg2);margin:8px 0 0}
+.ctd{display:grid;grid-template-columns:96px 1fr;gap:4px 10px;margin:0;font-size:13px}.ctd dt{color:var(--fg3)}.ctd dd{margin:0}
+.vth{font-size:15px;margin:18px 0 8px;color:var(--pri)}.vth:first-child{margin-top:0}
 /* ===== 의료 리포트형 테마 ===== */
 :root:not([data-theme="dark"]){
   --bg:#ffffff;--card:#ffffff;--sec:#f5f7fa;--line:#e5e9ef;--line2:#d3d9e2;
@@ -455,9 +457,9 @@ function rows(){
   const f={id:(a,b)=>+a.id-+b.id,name:c,lv:(a,b)=>lvOf(a).localeCompare(lvOf(b))||nStudies(b)-nStudies(a)||c(a,b),n:(a,b)=>nStudies(a)-nStudies(b)||c(a,b),auc:(a,b)=>(M(a).auroc??-1)-(M(b).auroc??-1)||c(a,b)}[k];
   const L=filtered().sort((a,b)=>f(a,b)*d);
   document.getElementById("cnt").innerHTML=`<b>${L.length}</b>개 제품${L.length<P.length?` / 전체 ${P.length}`:""}`;
-  document.getElementById("vt").innerHTML=[["card","Overview"],["clin","Clinical Research"],["tech","Technical Research"]].map(([v,t])=>`<button data-view="${v}" class="${(st.view||"card")===v?"on":""}">${t}</button>`).join("");
+  document.getElementById("vt").innerHTML=[["card","Overview"],["res","Research"]].map(([v,t])=>`<button data-view="${v}" class="${(st.view||"card")===v?"on":""}">${t}</button>`).join("");
   const R2=document.getElementById("rows");R2.className=(st.view||"card")==="card"?"cards":"vtbl";
-  if(st.view==="clin"||st.view==="tech"){R2.innerHTML=L.length?(st.view==="clin"?clinT(L):techT(L)):'<div class="empty">조건에 맞는 제품이 없습니다.</div>';return}
+  if(st.view==="res"){R2.innerHTML=L.length?`<h3 class="vth">임상 근거</h3>${clinT(L)}<h3 class="vth">기술 사양</h3>${techT(L)}`:'<div class="empty">조건에 맞는 제품이 없습니다.</div>';return}
   document.getElementById("rows").innerHTML=L.length?L.map(p=>{const n=nStudies(p),e=p.evidence,g=p.general,R=regs(p);
     return`<article class="pc">
       <input type="checkbox" class="ck" data-pick="${p.id}"${st.pick.includes(p.id)?" checked":""} aria-label="비교 선택" title="비교에 추가">
@@ -515,6 +517,22 @@ function evGroup(S,p){
     src:s=>s.vendor||dtype(s)==="VND"?[3,"제조사 발표·보도"]:indep(s)?[1,"독립·외부 검증"]:[2,"논문·공식 자료 (제조사 참여 가능)"]}[EG];
   const g={};S.forEach(s=>{const [o,l]=key(s);(g[l]=g[l]||{o,a:[]}).a.push(s)});
   return Object.entries(g).sort((a,b)=>a[1].o-b[1].o).map(([l,{a}])=>`<h4 class="vg">${esc(l)} <span>${a.length}건</span></h4>${a.map(study).join("")}`).join("")}
+const CTK={COHORT:"코호트",CASE_CONTROL:"환자-대조군",CASE_ONLY:"증례",CROSS_SECTIONAL:"단면",OTHER:"기타",RETROSPECTIVE:"후향",PROSPECTIVE:"전향",SINGLE_GROUP:"단일군",PARALLEL:"평행군",CROSSOVER:"교차",FACTORIAL:"요인",SEQUENTIAL:"순차",NONE:"눈가림 없음 (공개)",SINGLE:"단일 눈가림",DOUBLE:"이중 눈가림",TRIPLE:"삼중 눈가림",QUADRUPLE:"사중 눈가림",DIAGNOSTIC:"진단",SCREENING:"선별",TREATMENT:"치료",PREVENTION:"예방",HEALTH_SERVICES_RESEARCH:"보건의료 서비스",SUPPORTIVE_CARE:"지지 요법",BASIC_SCIENCE:"기초 과학",ACTUAL:"실제",ESTIMATED:"예정"};
+const ck=v=>v?(CTK[v]||v):null;
+function ctBlock(L){if(!L||!L.length)return"";
+  return`<h2 style="border-top:1px solid var(--line)">ClinicalTrials.gov 등록 임상 <span class="ius">${L.length}건 · 2026-12-14 조회</span></h2><div class="studies">${L.map(t=>{
+  const des=[t.type,ck(t.allocation),ck(t.model),ck(t.time),ck(t.masking),t.purpose?ck(t.purpose)+" 목적":null].filter(Boolean).join(" · ");
+  return`<div class="st ctc"><div class="top"><h3><a href="${esc(t.url)}" target="_blank" rel="noopener">${esc(t.title)} ↗</a></h3><span class="chip">${esc(t.status)}</span></div>
+  ${t.official?`<p class="ius" style="margin:2px 0 8px">${esc(t.official)}</p>`:""}
+  <dl class="ctd"><dt>NCT 번호</dt><dd>${esc(t.nct)}${t.results?' <span class="chip">결과 등록됨</span>':""}</dd>
+  <dt>연구 설계</dt><dd>${esc(des||NA)}</dd>
+  <dt>대상자 수</dt><dd>${t.enroll!=null?`${t.enroll.toLocaleString()}명 (${ck(t.enroll_type)})`:NA}</dd>
+  <dt>대상 질환</dt><dd>${esc(t.conditions.join(", ")||NA)}</dd>
+  <dt>중재</dt><dd>${esc(t.interventions.join(", ")||NA)}</dd>
+  <dt>주요 평가변수</dt><dd>${t.primary.length?t.primary.map(esc).join("<br>"):NA}</dd>
+  <dt>의뢰자</dt><dd>${esc(t.sponsor||NA)}</dd>
+  <dt>기간</dt><dd>${esc(t.start||"?")} ~ ${esc(t.end||"?")}</dd>
+  <dt>기관</dt><dd>${t.sites?`${t.sites}곳 (${esc(t.countries.join(", "))})`:NA}</dd></dl></div>`}).join("")}</div>`}
 function varBox(p){const V=p.variants;if(!V)return"";
   return`<div class="vbox"><h3>버전별 구분</h3><div class="vgrid">${V.map(v=>`<div class="vcard"><div class="vt">${esc(v.name)} <span class="vchip">${esc(v.version)}</span></div><dl>
   <dt>근거 수준</dt><dd>${esc(v.level||NA)}</dd><dt>공개 연구</dt><dd>${v.studies}건</dd>
@@ -543,9 +561,9 @@ function detail(p){
       ["주요 기능",feats.length?`<ul>${feats.map(f=>`<li>${esc(f)}</li>`).join("")}</ul>`:null,feats.length>0],
     ])],
     ["ev","임상 근거",S.length||null,`${verHead(p)}${S.length?evSum(S):""}<div class="studies" id="evList">${S.length?evGroup(S,p):'<div class="empty" style="padding:8px 0">공개된 연구를 찾지 못했습니다.</div>'}</div>
-      ${T.length?`<h2 style="border-top:1px solid var(--line)">진행 · 등록 임상시험</h2><div class="studies">${T.map(x=>`<div class="st"><div class="top"><h3><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.title)} ↗</a></h3><span class="chip vd" style="background:var(--sec);color:var(--fg2)">${esc(x.status||"")}</span></div></div>`).join("")}</div>`:""}
+      ${ctBlock(e.ctgov)}      ${T.length?`<h2 style="border-top:1px solid var(--line)">진행 · 등록 임상시험</h2><div class="studies">${T.map(x=>`<div class="st"><div class="top"><h3><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.title)} ↗</a></h3><span class="chip vd" style="background:var(--sec);color:var(--fg2)">${esc(x.status||"")}</span></div></div>`).join("")}</div>`:""}
       ${has(e.notes)?`<div class="note">${esc(e.notes)}</div>`:""}`],
-    ["gen","일반 정보",null,kv([["Product name",p.product],["Company",p.vendor],["Modality",modality(p)],["Intended use (사용목적)",has(r.intended_use)?`${esc(r.intended_use)}<div class="ius">출처: ${esc(r.intended_use_src||"")}</div>`:null,has(r.intended_use)],["Main task",g.task],["Subspeciality",p.category],["Disease targeted",g.disease],["Key features",feats.length?`<ul>${feats.map(f=>`<li>${esc(f)}</li>`).join("")}</ul>`:null,feats.length>0]])],
+    ["gen","일반 정보",null,kv([["Product name",p.product],["Company",p.vendor],["Modality",modality(p)],["Intended use (사용목적)",has(r.intended_use)?`${esc(r.intended_use)}<div class="ius">출처: ${esc(r.intended_use_src||"")}</div>`:null,has(r.intended_use)],["Main task",g.task],["제조사 사이트 확인",has(g.vendor_url)?`<a href="${esc(g.vendor_url)}" target="_blank" rel="noopener">${esc(g.vendor_url.replace(/^https?:\/\//,""))} ↗</a>${g.vendor_note?`<div class="ius">${esc(g.vendor_note)}</div>`:""}<div class="ius">2026-12-14 직접 확인</div>`:null,has(g.vendor_url)],["Subspeciality",p.category],["Disease targeted",g.disease],["Key features",feats.length?`<ul>${feats.map(f=>`<li>${esc(f)}</li>`).join("")}</ul>`:null,feats.length>0]])],
     ["reg","허가 · 시장",null,kv([["식약처 사용목적",has(r.intended_use)?`${esc(r.intended_use)}<div class="ius">출처: ${esc(r.intended_use_src||"")}</div>`:null,has(r.intended_use)],["국내 허가분류",r.kr_status],["식약처 등급",r.mfds],["CE",r.ce],["FDA",r.fda],["기타 해외 허가",r.other],["출시 시기",p.market&&p.market.on_market_since],
       ["Health AI Register",has(e.hair_url)?`<a href="${esc(e.hair_url)}" target="_blank" rel="noopener">등재 페이지 ↗</a>`:null,has(e.hair_url)]])],
     ["src","출처",src.length||null,`<div class="srcs">${src.length?src.map(s=>`<a href="${esc(s)}" target="_blank" rel="noopener">${esc(s)}</a>`).join(""):'<span class="dash">마이링크 연동 AI 목록</span>'}</div>`],
