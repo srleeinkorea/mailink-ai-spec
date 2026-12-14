@@ -233,6 +233,10 @@ details.fg[open] summary{border-color:var(--pri)}
 .hero{display:grid;grid-template-columns:1.25fr 1fr;gap:24px;margin:22px 0 8px}
 .shot{margin:0;border:1px solid var(--line);border-radius:8px;overflow:hidden;background:var(--sec);aspect-ratio:16/10;display:flex;flex-direction:column}
 .shot img{width:100%;flex:1;object-fit:contain;background:#000;min-height:0}
+.shot .shot-open{display:flex;flex:1;min-height:0;background:#000}
+.shot .shot-open:focus-visible{outline:3px solid var(--pri);outline-offset:-3px}
+.shot figcaption a{text-decoration:underline}
+.noimg span{padding:0 14px;text-align:center}
 .shot figcaption{font-size:12px;color:var(--fg3);padding:6px 10px;background:var(--card);border-top:1px solid var(--line)}
 .noimg{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;color:var(--fg3);background:repeating-linear-gradient(45deg,var(--sec),var(--sec) 10px,var(--card) 10px,var(--card) 20px)}
 .noimg b{font-size:22px;color:var(--pri);letter-spacing:.02em}
@@ -603,7 +607,7 @@ function detail(p){
       </div>
     </div>
     <div class="hero">
-      <figure class="shot">${p.image?`<img src="img/${esc(p.image.file)}" alt="${esc(p.product)} 화면" loading="lazy"><figcaption>${esc(p.image.caption||"")}${p.image.source?` · 출처: ${esc(p.image.source)}`:""}</figcaption>`:`<div class="noimg"><b>${esc(modality(p)||"")}</b><span>제품 화면 이미지 준비 중</span></div>`}</figure>
+      <figure class="shot">${p.image?.file?`<a class="shot-open" href="img/${esc(p.image.file)}" target="_blank" rel="noopener" aria-label="${esc(p.product)} 이미지 크게 보기"><img src="img/${esc(p.image.file)}" alt="${esc(p.product)} · ${esc(p.image.caption||'제품 화면 예시')}" loading="lazy" decoding="async"></a>`:`<div class="noimg"><b>${esc(modality(p)||"")}</b><span>${esc(p.image?.caption||'제품 화면 이미지 준비 중')}</span></div>`}${p.image?`<figcaption>${p.image.file?esc(p.image.caption||'제품 화면 예시'):''}${p.image.source_url?` · 출처: <a href="${esc(p.image.source_url)}" target="_blank" rel="noopener">${esc(p.image.source||'공식 페이지')} ↗</a>`:''}</figcaption>`:''}</figure>
       <div class="kf"><h3>Key features</h3>${feats.length?`<ul>${feats.map(f=>`<li>${esc(f)}</li>`).join("")}</ul>`:`<p class="dash">${NA}</p>`}
         ${has(r.intended_use)?`<div class="kfo"><span>Intended use · 식약처</span>${esc(r.intended_use)}</div>`:""}
         ${has(t.output)?`<div class="kfo"><span>Output</span>${esc(t.output)}</div>`:""}</div>
