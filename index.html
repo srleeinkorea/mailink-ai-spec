@@ -392,6 +392,8 @@ const CATS=["흉부","유방","심혈관","신경","안과","근골격","영상 
 const LV={A:"다기관·전향/독립 검증",B:"논문·외부 검증",C:"규제자료·소규모 연구",D:"회사 발표·보도 위주",E:"공개 근거 미확인"};
 const NA="—";
 const VURL={"코어라인소프트":"https://corelinesoft.com","루닛":"https://www.lunit.io","뷰노":"https://vuno.co","빔웍스":"https://www.beamworks.co.kr","자이메드":"https://www.ixaimed.com","휴런":"https://iheuron.com","퍼플에이아이":"https://www.purple-ai.co","아크":"https://aiark.io","파이헬스케어":"https://www.pie-healthcare.com","마이허브 (maihub Corp.)":"https://maihub.ai","엠에이아이티":"https://maithealth.com","탈로스":"https://taloscorp.io","셀바스AI":"https://www.selvasai.com"};
+const mfdsNo=p=>{const m=(p.regulatory.mfds||"").match(/(제허|제인|제신|수허|수인|수신)\s*(\d{2}-\d+)\s*호?/);return m?m[1]+m[2]+"호":null};
+const mfdsLink=p=>{const n=mfdsNo(p);return n?`<a href="https://emedi.mfds.go.kr/search/data/MNU20237?itemNoFullname=${encodeURIComponent(n)}&searchYn=true" target="_blank" rel="noopener">식약처 의료기기안심책방에서 ${esc(n)} 보기 ↗</a>`:""};
 const vLink=v=>VURL[v]?`<a href="${VURL[v]}" target="_blank" rel="noopener" class="vlk">${esc(v)} ↗</a>`:esc(v);
 function modality(p){const t=(p.general.input_data||"")+" "+(p.technical.input_format||"");const m=[];
   [[/X-?ray|엑스선|방사선/i,"X-ray"],[/유방\s*촬영|mammo/i,"Mammography"],[/CTA/i,"CTA"],[/(^|[^A-Z])CT(?!A)/,"CT"],[/MR/i,"MRI"],[/PET/i,"PET"],[/초음파|ultrasound/i,"Ultrasound"],[/안저|fundus/i,"Fundus photo"],[/심전도|ECG/i,"ECG"],[/검진|건강/,"Health check data"]].forEach(([r,v])=>{if(r.test(t)&&!m.includes(v))m.push(v)});
@@ -668,7 +670,7 @@ function study(s){
   const ver=s.version?esc(s.version)+(s.version_detail&&s.version_detail!==s.version?` (${esc(s.version_detail)})`:""):null;
   const row=(k,v)=>v==null||v===""?"":`<dt>${k}</dt><dd>${v}</dd>`;
   return`<div class="st ctc"><div class="top"><h3>${s.url?`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)} ↗</a>`:esc(s.title)}</h3><span class="chip${s.vendor?" vd":""}">${esc(src.split(" · ")[0])}</span></div>
-  <dl class="ctd">${row("학술지·출처",[s.venue,s.year].filter(has).map(esc).join(" · "))}${row("연구 설계",`${dChip(dtype(s))}${has(s.design)?` <span class="ius" style="display:inline">${esc(s.design)}</span>`:""}`)}${row("대상자 수",has(s.n)?esc(s.n):null)}${row("제품 버전",ver)}${row("주요 결과",has(s.result)?esc(s.result):null)}${row("쉬운 설명",has(s.plain)?esc(s.plain):null)}${row("전문가 관점",has(s.expert)?`<span class="exn">${esc(s.expert)}</span>`:null)}${row("자료 구분",esc(src))}${row("원문",s.url?`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.url.replace(/^https?:\/\//,"").slice(0,70))} ↗</a>`:null)}</dl></div>`;
+  <dl class="ctd">${row("학술지·출처",[s.venue,s.year].filter(has).map(esc).join(" · "))}${row("연구 설계",`${dChip(dtype(s))}${has(s.design)?` <span class="ius" style="display:inline">${esc(s.design)}</span>`:""}`)}${row("대상자 수",has(s.n)?esc(s.n):null)}${row("제품 버전",ver)}${has(s.plain)?"":row("주요 결과",has(s.result)?esc(s.result):null)}${row("논문 요약",has(s.plain)?esc(s.plain):null)}${row("한계",has(s.expert)?`<span class="exn">${esc(s.expert)}</span>`:null)}${row("자료 구분",esc(src))}${row("원문",s.url?`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.url.replace(/^https?:\/\//,"").slice(0,70))} ↗</a>`:null)}</dl></div>`;
 }
 function detail(p){
   const g=p.general,t=p.technical,e=p.evidence,r=p.regulatory,l=lvOf(p),S=e.studies||[],T=e.trials||[];
@@ -676,7 +678,7 @@ function detail(p){
   const src=srcList(p,S);
   const secs=[
     ["tech","Spec",null,`<h4 class="sph">기본 사양</h4>${kv([
-      ["사용목적",has(r.intended_use)?`${esc(r.intended_use)}<div class="ius">출처: ${esc(r.intended_use_src||"")}</div>`:null,has(r.intended_use)],
+      ["사용목적",has(r.intended_use)?`${esc(r.intended_use)}<div class="ius">출처: ${esc(r.intended_use_src||"")}${mfdsLink(p)?" · "+mfdsLink(p):""}</div>`:null,has(r.intended_use)],
       ["대상 질환·소견",g.disease],["적용 대상",[t.age,t.population].filter(has).join(" · ")],
       ["입력 데이터",[modality(p),g.input_data].filter(has).filter((x,i,a)=>!(i===0&&a[1]&&String(a[1]).includes(x))).join(" · ")],
       ["분석 기능",g.task],["출력 결과",t.output],["처리 시간",t.processing_time]])}
@@ -685,7 +687,7 @@ function detail(p){
     ["ev","Evidence & Research",S.length||null,`${verHead(p)}${S.length?evSum(S):""}<div class="studies" id="evList">${S.length?evGroup(S,p):'<div class="empty" style="padding:8px 0">공개된 연구를 찾지 못했습니다.</div>'}</div>
       ${ctBlock(e.ctgov)}      ${T.length?`<h2 style="border-top:1px solid var(--line)">진행 · 등록 임상시험</h2><div class="studies">${T.map(x=>`<div class="st"><div class="top"><h3><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.title)} ↗</a></h3><span class="chip vd" style="background:var(--sec);color:var(--fg2)">${esc(x.status||"")}</span></div></div>`).join("")}</div>`:""}
       ${has(e.notes)?`<div class="note">${esc(e.notes)}</div>`:""}`],
-    ["reg","허가 · 시장",null,kv([["국내 허가분류",r.kr_status],["해외 인증 (동남아·CE)",r.overseas],["식약처 등급",r.mfds],["CE",r.ce],["FDA",r.fda],["허가 확인 메모",[r.reg_note,r.fda_note].filter(has).join(" · ")],["기타 해외 허가",r.other],["출시 시기",p.market&&p.market.on_market_since],
+    ["reg","허가 · 시장",null,kv([["국내 허가분류",r.kr_status],["해외 인증 (동남아·CE)",r.overseas],["식약처 등급",has(r.mfds)?`${esc(r.mfds)}${mfdsLink(p)?`<div class="ius">${mfdsLink(p)}</div>`:""}`:null,has(r.mfds)],["CE",r.ce],["FDA",r.fda],["허가 확인 메모",[r.reg_note,r.fda_note].filter(has).join(" · ")],["기타 해외 허가",r.other],["출시 시기",p.market&&p.market.on_market_since],
       ["Health AI Register",has(e.hair_url)?`<a href="${esc(e.hair_url)}" target="_blank" rel="noopener">등재 페이지 ↗</a>`:null,has(e.hair_url)]])],
     ["src","출처",src.length||null,`<p class="ius" style="margin:0 0 10px">이 페이지의 각 항목이 어디서 왔는지 정리했습니다. 공개 자료에서 찾지 못한 항목은 표시하지 않습니다.</p>${has(g.vendor_url)?`<div class="note" style="margin:0 0 12px"><b>제조사 사이트 확인 (2026-12-14)</b> <a href="${esc(g.vendor_url)}" target="_blank" rel="noopener">${esc(g.vendor_url.replace(/^https?:\/\//,""))} ↗</a>${has(g.vendor_note)?`<br>${esc(g.vendor_note)}`:""}${has(t.input_format_note)?`<br>입력 형식 메모: ${esc(t.input_format_note)}`:""}</div>`:has(t.input_format_note)?`<div class="note" style="margin:0 0 12px">입력 형식 메모: ${esc(t.input_format_note)}</div>`:""}${srcTable(src)}`],
   ];
