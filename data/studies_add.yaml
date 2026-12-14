@@ -1499,3 +1499,101 @@
     result: 휴런 홈페이지 논문 목록에서 추가 — 초록 미검토
     url: https://iheuron.com/en/contents/resources_publications_detail?no=49
     vendor_list: 휴런
+  - title: Neuromelanin-sensitive MRI for identifying dopamine transporter imaging abnormality risk in idiopathic rapid eye movement sleep behavior disorder
+    venue: Brain Imaging and Behavior
+    year: 2026
+    design: 후향·검증 연구 (제목 기준 자동 분류)
+    result: 휴런 홈페이지 논문 목록에서 추가 — 초록 미검토
+    url: https://iheuron.com/contents/resources_publications_detail?no=52
+    vendor_list: 휴런
+  - title: 'Neuromelanin imaging outperforms free water imaging in diagnosing early Parkinson’s disease: a comparative MRI study'
+    venue: npj Parkinson’s Diseas
+    year: 2026
+    design: 후향·검증 연구 (제목 기준 자동 분류)
+    result: 휴런 홈페이지 논문 목록에서 추가 — 초록 미검토
+    url: https://iheuron.com/contents/resources_publications_detail?no=50
+    vendor_list: 휴런
+  - title: 'Economic value of AI-based MRI triage for Parkinson’s disease: a cost-benefit study in South Korea and the United States'
+    venue: Frontiers in Public Health
+    year: 2025
+    design: 설계 확인 필요 (제목만으로 분류 불가)
+    result: 휴런 홈페이지 논문 목록에서 추가 — 초록 미검토
+    url: https://iheuron.com/contents/resources_publications_detail?no=48
+    vendor_list: 휴런
+  - title: Effect of Deep Learning-Based Artificial Intelligence on Radiologists’ Performance in Identifying Nigrosome 1 Abnormalities on Susceptibility Map-Weighted Imaging
+    venue: Korean Journal of Radiology
+    year: 2025
+    design: 후향·검증 연구 (제목 기준 자동 분류)
+    result: 휴런 홈페이지 논문 목록에서 추가 — 초록 미검토
+    url: https://iheuron.com/contents/resources_publications_detail?no=47
+    vendor_list: 휴런
+  - title: Classification of Parkinson’s disease by deep learning on midbrain MRI
+    venue: Frontiers in Aging Neuroscience
+    year: 2024
+    design: 후향·검증 연구 (제목 기준 자동 분류)
+    result: 휴런 홈페이지 논문 목록에서 추가 — 초록 미검토
+    url: https://iheuron.com/contents/resources_publications_detail?no=45
+    vendor_list: 휴런
+  - title: Comparison of automated quantification of amyloid deposition between PMOD and Heuron
+    venue: Scientific Reports
+    year: 2023
+    design: 후향·검증 연구 (제목 기준 자동 분류)
+    result: 휴런 홈페이지 논문 목록에서 추가 — 초록 미검토
+    url: https://iheuron.com/contents/resources_publications_detail?no=43
+    vendor_list: 휴런
+  - title: Diagnostic performance of a high-spatial-resolution voxelwise analysis of neuromelanin-sensitive imaging in early-stage idiopathic Parkinson’s disease
+    venue: BMC Medical Imaging
+    year: 2023
+    design: 후향·검증 연구 (제목 기준 자동 분류)
+    result: 휴런 홈페이지 논문 목록에서 추가 — 초록 미검토
+    url: https://iheuron.com/contents/resources_publications_detail?no=41
+    vendor_list: 휴런
+  - title: 'Sandwich spatial saturation for neuromelanin-sensitive MRI: Development and multi-center trial'
+    venue: NeuroImage
+    year: 2022
+    design: 후향·검증 연구 (제목 기준 자동 분류)
+    result: 휴런 홈페이지 논문 목록에서 추가 — 초록 미검토
+    url: https://iheuron.com/contents/resources_publications_detail?no=39
+    vendor_list: 휴런
+  - title: 'Correlation Between Neuromelanin-Sensitive MRI and 18F-FP-CIT PET in Early-Stage Parkinson’s Disease: Utility of a Voxel-Wise Analysis by Using High-Spatial-Resolution MRI'
+    venue: Clinical Neurology
+    year: 2022
+    design: 후향·검증 연구 (제목 기준 자동 분류)
+    result: 휴런 홈페이지 논문 목록에서 추가 — 초록 미검토
+    url: https://iheuron.com/contents/resources_publications_detail?no=38
+    vendor_list: 휴런
+  - title: A prospective multi-centre study of susceptibility map-weighted MRI for the diagnosis of neurodegenerative parkinsonism
+    venue: European Radiology
+    year: 2022
+    design: 전향 연구 (제목 기준 자동 분류)
+    result: 휴런 홈페이지 논문 목록에서 추가 — 초록 미검토
+    url: https://iheuron.com/contents/resources_publications_detail?no=37
+    vendor_list: 휴런
+  - title: Automated assessment of the substantia nigra on susceptibility map-weighted imaging using deep convolutional neural networks for diagnosis of Idiopathic Parkinson's disease
+    venue: Parkinsonism & Related Disorders
+    year: 2021
+    design: 후향·검증 연구 (제목 기준 자동 분류)
+    result: 휴런 홈페이지 논문 목록에서 추가 — 초록 미검토
+    url: https://iheuron.com/contents/resources_publications_detail?no=35
+    vendor_list: 휴런
+  - title: 'Early-stage Parkinson''s disease: Abnormal nigrosome 1 and 2 revealed by a voxelwise analysis of neuromelanin-sensitive MRI'
+    venue: Human Brain Mapping
+    year: 2021
+    design: 후향·검증 연구 (제목 기준 자동 분류)
+    result: 휴런 홈페이지 논문 목록에서 추가 — 초록 미검토
+    url: https://iheuron.com/contents/resources_publications_detail?no=34
+    vendor_list: 휴런
+  - title: 'Nigrosome 1 Detection at 3T MRI for the Diagnosis of Early-Stage Idiopathic Parkinson Disease: Assessment of Diagnostic Accuracy and Agreement on Imaging Asymmetry and Clinical Laterality'
+    venue: Americal Journal of Neuroradiology
+    year: 2015
+    design: 후향·검증 연구 (제목 기준 자동 분류)
+    result: 휴런 홈페이지 논문 목록에서 추가 — 초록 미검토
+    url: https://iheuron.com/contents/resources_publications_detail?no=32
+    vendor_list: 휴런
+  - title: 'Drug-induced Parkinsonism versus Idiopathic Parkinson Disease: Utility of Nigrosome 1 with 3-T Imaging'
+    venue: Radiology
+    year: 2015
+    design: 후향·검증 연구 (제목 기준 자동 분류)
+    result: 휴런 홈페이지 논문 목록에서 추가 — 초록 미검토
+    url: https://iheuron.com/contents/resources_publications_detail?no=24
+    vendor_list: 휴런
