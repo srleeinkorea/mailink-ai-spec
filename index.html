@@ -158,7 +158,7 @@ footer .wrap{display:flex;gap:12px;flex-wrap:wrap;justify-content:space-between}
 .lh{display:flex;align-items:center;gap:10px;margin-bottom:12px;flex-wrap:wrap}
 .lh .count{margin:0;flex:1}
 .cards{display:flex;flex-direction:column;gap:10px}
-.pc{display:grid;grid-template-columns:22px 52px 1fr 220px;gap:16px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;box-shadow:var(--shadow);transition:border-color .15s}
+.pc{display:grid;grid-template-columns:22px 1fr 240px;gap:16px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;box-shadow:var(--shadow);transition:border-color .15s}
 .pc:hover{border-color:var(--pri)}
 .pc .av{width:52px;height:52px;border-radius:10px;background:var(--pri-soft);color:var(--pri-t);display:grid;place-items:center;font-weight:800;font-size:18px}
 .pc h3{margin:0;font-size:16.5px;letter-spacing:-.02em}.pc h3 a{color:var(--fg)}
@@ -170,7 +170,7 @@ footer .wrap{display:flex;gap:12px;flex-wrap:wrap;justify-content:space-between}
 .rb{display:flex;gap:4px;flex-wrap:wrap}
 .rb span{font-size:11px;font-weight:700;padding:2px 6px;border-radius:4px;border:1px solid var(--line2);color:var(--fg2)}
 .rb span.on{border-color:var(--pri);color:var(--pri-t);background:var(--pri-soft)}
-@media (max-width:1000px){.lay{grid-template-columns:1fr}.side{position:static}.pc{grid-template-columns:22px 44px 1fr}.pc .rt{grid-column:2/-1;border-left:0;padding-left:0;border-top:1px solid var(--line);padding-top:10px}.pc .av{width:44px;height:44px}}
+@media (max-width:1000px){.lay{grid-template-columns:1fr}.side{position:static}.pc{grid-template-columns:22px 1fr}.pc .rt{grid-column:2/-1;border-left:0;padding-left:0;border-top:1px solid var(--line);padding-top:10px}.pc .av{width:44px;height:44px}}
 @media (max-width:900px){.kpis{grid-template-columns:repeat(2,1fr)}.dh{grid-template-columns:1fr}}
 @media (max-width:600px){.wrap{padding:0 16px}.kv{grid-template-columns:1fr}.kv dt{border-bottom:0;padding-bottom:0}.kv dd{padding-top:4px}.dh h1{font-size:24px}.search{min-width:0;max-width:none}}
 
@@ -388,7 +388,6 @@ function rows(){
   document.getElementById("rows").innerHTML=L.length?L.map(p=>{const n=nStudies(p),e=p.evidence,g=p.general,R=regs(p);
     return`<article class="pc">
       <input type="checkbox" class="ck" data-pick="${p.id}"${st.pick.includes(p.id)?" checked":""} aria-label="비교 선택" title="비교에 추가">
-      <div class="av">${esc([...p.product.replace(/^[^A-Za-z가-힣]+/,"")][0]||"?")}</div>
       <div>
         <h3><a href="#/p/${p.id}">${esc(p.product)}</a></h3>
         <div class="vn">${esc(p.vendor)} · ${esc(p.category)}</div>
