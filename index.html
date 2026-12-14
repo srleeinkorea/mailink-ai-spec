@@ -418,7 +418,7 @@ const fChip=f=>"";
 const M=p=>p.evidence.metrics||{};
 const mx=p=>{const m=M(p),c=(l,v)=>`<div class="${v==null?"na":""}"><small>${l}</small><b>${v==null?"—":v}</b></div>`;
   if(m.type==="reg")return`<div class="mx">${c("MAE",m.mae||null)}${c("RMSE",m.rmse||null)}${c("일치도",m.agree||null)}</div>`;
-  return`<div class="mx">${c("AUC",m.auroc!=null?m.auroc.toFixed(m.auroc*100%1?3:2):null)}${c("SEN",m.sens!=null?m.sens+"%":null)}${c("SPE",m.spec!=null?m.spec+"%":null)}${m.ppv!=null?c("PPV",m.ppv+"%"):""}${m.npv!=null?c("NPV",m.npv+"%"):""}</div>`};
+  return`<div class="mx">${c("AUC",m.auroc!=null?m.auroc.toFixed(m.auroc*100%1?3:2):null)}${c("SEN",m.sens!=null?m.sens+"%":null)}${c("SPE",m.spec!=null?m.spec+"%":null)}</div>`};
 let P=[],st={q:"",cat:"",mod:"",lv:"",sort:["lv",1],pick:[]};
 const galleryPosition={};
 const productImages=p=>p.image?.gallery?.length?p.image.gallery:(p.image?.file?[p.image]:[]);
@@ -543,7 +543,7 @@ const aucBar=m=>m.auroc==null?`<span class="dash">${NA}</span>`:`<div class="bar
 const nm=p=>`<td class="nm"><input type="checkbox" class="ck" data-pick="${p.id}"${st.pick.includes(p.id)?" checked":""} aria-label="비교 선택"> <a href="#/p/${p.id}">${esc(p.product)}</a><div>${esc(p.vendor)}</div></td>`;
 const cell=v=>has(v)?esc(v):`<span class="dash">${NA}</span>`;
 const KO=(a,b)=>String(a).localeCompare(String(b),"ko",{numeric:true,sensitivity:"base"});
-const RS={name:p=>p.product,vendor:p=>p.vendor,auc:p=>M(p).auroc,sens:p=>M(p).sens,spec:p=>M(p).spec,oth:p=>M(p).other,ppv:p=>M(p).ppv,npv:p=>M(p).npv,age:p=>p.technical.age,trn:p=>p.technical.training_data,intg:p=>p.technical.integration,trig:p=>p.technical.trigger,rdr:p=>M(p).reader,rt:p=>M(p).time,oc:p=>M(p).outcome,n:p=>nStudies(p)||null,pop:p=>p.technical.population,
+const RS={name:p=>p.product,vendor:p=>p.vendor,auc:p=>M(p).auroc,sens:p=>M(p).sens,spec:p=>M(p).spec,oth:p=>M(p).other,age:p=>p.technical.age,trn:p=>p.technical.training_data,intg:p=>p.technical.integration,trig:p=>p.technical.trigger,rdr:p=>M(p).reader,rt:p=>M(p).time,oc:p=>M(p).outcome,n:p=>nStudies(p)||null,pop:p=>p.technical.population,
   in:p=>p.general.input_data,fmt:p=>p.technical.input_format,out:p=>p.technical.output,ofmt:p=>p.technical.output_format,time:p=>p.technical.processing_time,dep:p=>p.technical.deployment,
   reg:p=>regs(p).length||null,mfds:p=>p.regulatory.mfds||p.regulatory.kr_status,ce:p=>p.regulatory.ce,fda:p=>p.regulatory.fda};
 st.rs=st.rs||{k:"name",d:1};
@@ -568,8 +568,6 @@ function resT(L){
    ["c","AUC","auc",p=>1,p=>{const m=M(p);return`<td style="min-width:110px">${m.type==="reg"?`<span class="dash">해당 없음 (MAE ${esc(m.mae||NA)})</span>`:aucBar(m)}</td>`}],
    ["c","SEN","sens",p=>1,p=>`<td style="min-width:90px">${pbar(M(p).sens,100,M(p).sens!=null?M(p).sens+"%":"")}</td>`],
    ["c","SPE","spec",p=>1,p=>`<td style="min-width:90px">${pbar(M(p).spec,100,M(p).spec!=null?M(p).spec+"%":"")}</td>`],
-   ["c","PPV","ppv",p=>1,p=>`<td style="min-width:80px">${pbar(M(p).ppv,100,M(p).ppv!=null?M(p).ppv+"%":"")}</td>`],
-   ["c","NPV","npv",p=>1,p=>`<td style="min-width:80px">${pbar(M(p).npv,100,M(p).npv!=null?M(p).npv+"%":"")}</td>`],
    ["c","Processing time","time",p=>1,p=>`<td class="hl" style="white-space:nowrap">${cell(p.technical.processing_time)}</td>`],
    ["c","기타 지표","oth",p=>[M(p).reader,M(p).time,M(p).outcome,M(p).other].some(has)||null,p=>`<td class="hl w2">${cell([M(p).reader&&"AI 보조 판독: "+M(p).reader,M(p).time&&"판독 시간: "+M(p).time,M(p).outcome&&"임상 결과: "+M(p).outcome,M(p).other].filter(has).join(" · "))}</td>`],
    ["t","Input","in",p=>p.general.input_data,p=>`<td>${tags(p.general.input_data,"in")}</td>`],
