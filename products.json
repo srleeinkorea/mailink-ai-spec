@@ -1517,6 +1517,7 @@
     "processing_time": null,
     "population": null,
     "integration": null,
+    "training_data": "한국·인도 4개 기관(영상센터·데이터 제공사·병원), 13개 이상 장비 제조사(GE·Philips·Fuji·Canon·Samsung·Siemens 등). 테스트셋은 학습셋과 다른 국가 자료로 독립 (FDA K241439)",
     "mailink_status": "연동 완료"
    },
    "market": {
@@ -1729,6 +1730,7 @@
      "BI-RADS 제시"
     ],
     "deployment": "Locally on dedicated hardware (on-device)",
+    "training_data": "유방 초음파 영상과 영상의학·병리 보고서 등 대규모 데이터베이스로 학습 (규모 미기재, FDA K260086)",
     "integration": null,
     "mailink_status": "연동 완료"
    },
@@ -1939,6 +1941,7 @@
     "processing_time": null,
     "population": "Women (screening)",
     "integration": null,
+    "training_data": "학습 데이터 규모는 공개 요약서에 없음. 임상 검증 테스트셋은 학습·튜닝·보정 데이터와 완전히 독립 (FDA K253796, K231470)",
     "mailink_status": "연동 개발 중 · 2026년 5월 예정"
    },
    "market": {
@@ -2668,6 +2671,7 @@
      "유방 밀도 평가",
      "판독 우선순위(트리아지) 활용"
     ],
+    "training_data": "학습 데이터 규모는 공개 요약서에 없음. 단독 성능 평가셋은 알고리즘 개발 데이터·미국 판독자 연구와 독립 (FDA K211678)",
     "integration": null,
     "mailink_status": "연동 완료"
    },
@@ -4736,6 +4740,7 @@
     "processing_time": null,
     "population": null,
     "integration": null,
+    "training_data": "사전 학습된 딥러닝 노이즈 저감 모델. 학습 데이터 규모는 공개 요약서에 없음 (FDA K183460)",
     "mailink_status": "연동 완료"
    },
    "market": {
@@ -4798,6 +4803,7 @@
     "processing_time": null,
     "population": null,
     "integration": null,
+    "training_data": "학습 데이터 규모는 공개 요약서에 없음. 검증셋에 학습셋에 없는 기관 데이터 포함 (FDA K253775)",
     "mailink_status": "연동 완료"
    },
    "market": {
