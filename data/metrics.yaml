@@ -10,5 +10,10 @@
 "236": {other: "ICC 0.982", basis: "기준 판독 대비, 844명"}
 "456": {other: "정확도 +3.6%p (AI 보조)", basis: "917례 다기관"}
 "137": {other: "민감도 +10%p (AI 보조)", basis: "의료진 판독 비교"}
-"941": {other: "PPV 37% (62/167)", basis: "보건소 1,059명 선별"}
+"941": {other: "PPV 37% (62/167) · 정확도 97% (보도)", basis: "보건소 1,059명 선별 / 정확도는 언론 보도", url: "https://dailymedi.com/news/news_view.php?wr_id=943135"}
 "655": {other: "정확도 ≥90%", basis: "회사 발표, 검증 방식 미공개", vendor: true}
+# --- 2026-12-14 추가 조사 ---
+"293": {auroc: 0.907, sens: 88.1, spec: 77.1, other: "판독의 AUROC 0.766→0.873 (AI 보조)", basis: "FDA K260086 단독 성능, 1,285건 (미국·한국·카자흐스탄)", url: "https://fda.innolitics.com/device/K260086"}
+"256": {auroc: 0.93, sens: 97, spec: 76, other: "FDA K221592: 민감도 88.9% @ 0.50 FP/scan", basis: "AUROC·민감도·특이도는 제조사 브로슈어 (FDA 수치는 AVIEW Lung Nodule CAD 기준)", url: "https://www.corelinesoft.com/public/brochure/AVIEW LCS_en.pdf", vendor: true}
+"936": {auroc: 0.988, sens: 95.7, spec: 95.6, basis: "Sci Rep 2023, 아밀로이드 PET 408명 (PMOD 대비 동등)", url: "https://www.nature.com/articles/s41598-023-36986-5"}
+"508": {other: "MAE 11.5개월 (판독의 13.1개월)", basis: "서울아산병원 485건, v1.1.0 (2022)", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC9226834"}

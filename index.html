@@ -324,7 +324,7 @@ function detail(p){
       <div class="evbox">
         <div class="t">${lvBadge(l)}<div>근거 수준 ${l}<small>${LV[l]}</small></div></div>
         <div class="h">${has(e.headline)?esc(e.headline):'<span class="dash">대표 성능 정보 없음</span>'}</div>
-        ${mx(p)}${has(M(p).other)?`<div class="mo" style="margin-top:6px">${esc(M(p).other)}</div>`:""}${has(M(p).basis)?`<div class="n" style="margin-top:4px">지표 기준: ${esc(M(p).basis)}</div>`:""}
+        ${mx(p)}${has(M(p).other)?`<div class="mo" style="margin-top:6px">${esc(M(p).other)}</div>`:""}${has(M(p).basis)?`<div class="n" style="margin-top:4px">지표 기준: ${M(p).url?`<a href="${esc(M(p).url)}" target="_blank" rel="noopener">${esc(M(p).basis)} ↗</a>`:esc(M(p).basis)}${M(p).vendor?" · 제조사 발표":""}</div>`:""}
         <div class="n">연구·자료 ${S.length}건 (제조사 발표 ${S.filter(s=>s.vendor).length}건)</div>
       </div>
     </div>

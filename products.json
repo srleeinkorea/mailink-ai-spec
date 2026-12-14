@@ -42,7 +42,16 @@
       "vendor": true
      }
     ],
-    "notes": "영국 NICE DG55 폐결절 AI 평가 대상 제품."
+    "notes": "영국 NICE DG55 폐결절 AI 평가 대상 제품.",
+    "metrics": {
+     "auroc": 0.93,
+     "sens": 97,
+     "spec": 76,
+     "other": "FDA K221592: 민감도 88.9% @ 0.50 FP/scan",
+     "basis": "AUROC·민감도·특이도는 제조사 브로슈어 (FDA 수치는 AVIEW Lung Nodule CAD 기준)",
+     "url": "https://www.corelinesoft.com/public/brochure/AVIEW LCS_en.pdf",
+     "vendor": true
+    }
    },
    "technical": {
     "input_format": null,
@@ -186,7 +195,15 @@
       "status": "완료",
       "url": "https://ctv.veeva.com/study/multi-reader-multi-case-retrospective-study-to-evaluate-effectiveness-of-cadai-b-for-breast"
      }
-    ]
+    ],
+    "metrics": {
+     "auroc": 0.907,
+     "sens": 88.1,
+     "spec": 77.1,
+     "other": "판독의 AUROC 0.766→0.873 (AI 보조)",
+     "basis": "FDA K260086 단독 성능, 1,285건 (미국·한국·카자흐스탄)",
+     "url": "https://fda.innolitics.com/device/K260086"
+    }
    },
    "technical": {
     "input_format": null,
@@ -631,7 +648,14 @@
       "url": "https://www.dailymedi.com/news/news_view.php?wr_id=911911",
       "vendor": true
      }
-    ]
+    ],
+    "metrics": {
+     "auroc": 0.988,
+     "sens": 95.7,
+     "spec": 95.6,
+     "basis": "Sci Rep 2023, 아밀로이드 PET 408명 (PMOD 대비 동등)",
+     "url": "https://www.nature.com/articles/s41598-023-36986-5"
+    }
    },
    "technical": {
     "input_format": null,
@@ -919,8 +943,9 @@
     ],
     "notes": "민감도·특이도 공개 수치 미확인. 혁신의료기기 제40호.",
     "metrics": {
-     "other": "PPV 37% (62/167)",
-     "basis": "보건소 1,059명 선별"
+     "other": "PPV 37% (62/167) · 정확도 97% (보도)",
+     "basis": "보건소 1,059명 선별 / 정확도는 언론 보도",
+     "url": "https://dailymedi.com/news/news_view.php?wr_id=943135"
     }
    },
    "technical": {
@@ -1073,7 +1098,12 @@
       "design": "외부(튀르키예) 비교",
       "url": "https://www.healthairegister.com/radiology/products/vuno-boneage"
      }
-    ]
+    ],
+    "metrics": {
+     "other": "MAE 11.5개월 (판독의 13.1개월)",
+     "basis": "서울아산병원 485건, v1.1.0 (2022)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9226834"
+    }
    },
    "technical": {
     "input_format": "DICOM",
