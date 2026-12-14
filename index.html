@@ -274,6 +274,8 @@ th.srt{cursor:pointer;user-select:none;white-space:nowrap}th.srt:hover{color:var
 .rsbar{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;font-size:12.5px;color:var(--fg3);margin:0 0 10px}.rsbar label{color:var(--fg);font-weight:600;cursor:pointer}
 .rsidx{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 14px}.rsidx a{font-size:12.5px;padding:3px 9px;border:1px solid var(--line);border-radius:14px;text-decoration:none}.rsidx a em{font-style:normal;color:var(--fg3)}
 .vgrp{border-top:2px solid var(--pri);padding-top:6px;margin-top:22px}.vgrp h2{font-size:17px;margin:4px 0}.vgrp h2 span{font-size:12px;color:var(--fg3);font-weight:500}
+small.en{display:block;font-size:10.5px;color:var(--fg3);font-weight:400;line-height:1.3}
+.dtc{white-space:normal;max-width:100%;display:inline-block}
 /* ===== 의료 리포트형 테마 ===== */
 :root:not([data-theme="dark"]){
   --bg:#ffffff;--card:#ffffff;--sec:#f5f7fa;--line:#e5e9ef;--line2:#d3d9e2;
@@ -388,7 +390,8 @@ function ftl(s){const t=sTxt(s);
   return null}
 const best=p=>{const S=(p.evidence.studies||[]);const d=S.map(dtype).sort((a,b)=>DT[a][0]-DT[b][0])[0]||null;
   const f=Math.max(0,...S.filter(x=>dtype(x)!=="VND").map(ftl).filter(Boolean));return{d,f:f||null}};
-const dChip=d=>d?`<span class="dtc d${DT[d][0]}">${DT[d][1]}</span>`:`<span class="dash">${NA}</span>`;
+const DKo=d=>DT[d][1].replace(/\s*\(.*\)$/,""),DEn=d=>(DT[d][1].match(/\((.*)\)$/)||[])[1]||"";
+const dChip=d=>d?`<span class="dtc d${DT[d][0]}" title="${esc(DEn(d))}">${DKo(d)}</span>`:`<span class="dash">${NA}</span>`;
 const fChip=f=>f?`<span class="ftc" title="Fryback–Thornbury ${f}단계">FT${f} · ${FTL[f]}</span>`:"";
 const M=p=>p.evidence.metrics||{};
 const mx=p=>{const m=M(p),c=(l,v)=>`<div class="${v==null?"na":""}"><small>${l}</small><b>${v==null?"확인 필요":v}</b></div>`;
@@ -538,7 +541,7 @@ function evSum(S){
   const md=Math.max(1,...dc.map(x=>x[1])),mf=Math.max(1,...fc.map(x=>x[1]));
   return`<div class="esum">
     ${box("한눈에",`<div class="ek"><div><b>${S.length}</b><span>전체 연구·자료</span></div><div><b>${S.filter(s=>!s.vendor&&dtype(s)!=="VND").length}</b><span>논문·공식 자료</span></div><div><b>${S.filter(indep).length}</b><span>독립·외부 검증</span></div><div><b>${yrs.length?Math.min(...yrs)+"–"+Math.max(...yrs):"—"}</b><span>출판 연도</span></div></div>`)}
-    ${box("연구 설계별",dc.map(([k,n])=>row(DT[k][1],n,md,"d"+DT[k][0])).join(""))}
+    ${box("연구 설계별",dc.map(([k,n])=>row(`${DKo(k)}<small class="en">${esc(DEn(k))}</small>`,n,md,"d"+DT[k][0])).join(""))}
     ${box("효능 단계별 (Fryback–Thornbury)",fc.map(([k,n])=>row("FT"+k+" "+FTL[k],n,mf,"f")).join(""))}
   </div>
   <div class="egs">정렬 기준 ${[["design","연구 설계"],["ft","효능 단계"],["year","연도"],["src","근거 출처"],["ver","버전"],["table","표로 보기"]].map(([v,t])=>`<button data-eg="${v}" class="${EG===v?"on":""}">${t}</button>`).join("")}</div>`}
