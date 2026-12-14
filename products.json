@@ -3955,67 +3955,6 @@
    }
   },
   {
-   "id": "9010",
-   "product": "닥터아이 Aneurysms",
-   "vendor": "파이헬스케어",
-   "category": "신경",
-   "general": {
-    "input_data": null,
-    "body_part": "뇌혈관",
-    "disease": "뇌동맥류",
-    "task": null
-   },
-   "regulatory": {
-    "kr_status": "미인증",
-    "mfds": "미인증",
-    "ce": null,
-    "fda": null
-   },
-   "evidence": {
-    "papers": null,
-    "hair_url": null
-   },
-   "technical": {
-    "input_format": null,
-    "output": null,
-    "output_format": null,
-    "processing_time": null,
-    "population": null,
-    "integration": null,
-    "mailink_status": "연동 완료 (미인증 제품)"
-   },
-   "market": {
-    "on_market_since": null
-   },
-   "sources": [],
-   "image": {
-    "file": "9010.webp",
-    "caption": "제조사 공식 페이지의 제품 화면 예시",
-    "source": "파이헬스케어",
-    "source_url": "https://www.pie-healthcare.com/angio",
-    "asset_url": "https://i.imgur.com/WnNj783.png",
-    "captured_at": "2026-12-14",
-    "gallery": [
-     {
-      "file": "9010.webp",
-      "caption": "제조사 공식 페이지의 제품 화면 예시",
-      "source": "파이헬스케어",
-      "source_url": "https://www.pie-healthcare.com/angio",
-      "asset_url": "https://i.imgur.com/WnNj783.png",
-      "captured_at": "2026-12-14"
-     },
-     {
-      "file": "9010-g2.webp",
-      "source": "파이헬스케어",
-      "source_url": "https://www.pie-healthcare.com/angio",
-      "asset_url": "https://i.imgur.com/Xk9joVI.png",
-      "caption": "닥터아이 X-ANGIO · 태블릿 분석 화면",
-      "captured_at": "2026-12-14"
-     }
-    ]
-   }
-  },
-  {
    "id": "941",
    "product": "Wisky",
    "vendor": "아크",

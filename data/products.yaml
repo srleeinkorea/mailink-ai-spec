@@ -282,14 +282,3 @@ products:
     technical: {input_format: null, output: "이상 부위 윤곽선·색상 표시", output_format: null, processing_time: null, population: null, integration: "maiLink 연동 완료"}
     market: {on_market_since: null}
     sources: []
-
-  - id: "9010"
-    product: 닥터아이 Aneurysms
-    vendor: 파이헬스케어
-    category: 신경
-    general: {input_data: null, body_part: 뇌혈관, disease: 뇌동맥류, task: null}
-    regulatory: {kr_status: 미인증, mfds: 미인증, ce: null, fda: null}
-    evidence: {papers: null, hair_url: null}
-    technical: {input_format: null, output: null, output_format: null, processing_time: null, population: null, integration: "maiLink 연동 완료 (미인증 제품)"}
-    market: {on_market_since: null}
-    sources: []
