@@ -217,6 +217,14 @@ def main():
     README.write_text(f"{pre}{START}\n{summary_table(products)}{END}{post}", encoding="utf-8")
 
     import re as _re
+    _notes = yaml.safe_load((ROOT / "data" / "study_notes.yaml").read_text(encoding="utf-8")) or {}
+    for p in products:
+        for s in (p.get("evidence") or {}).get("studies") or []:
+            for k, v in _notes.items():
+                pid, t = k.split("|", 1)
+                if pid == str(p.get("id")) and (s.get("title") or "").startswith(t):
+                    s.update(v)
+                    break
     REG_FIX = {  # 2026-12-14 식약처 대장·사내 인증 현황 대조 결과
         "893": {"mfds": None, "kr_status": "미인증", "reg_note": "식약처 허가·인증 없음 (사내 인증 현황 X, 식약처 대장에 품목 없음)"},
         "656": {"mfds": None, "kr_status": "비의료기기", "reg_note": "의료기기 아님 (사내 인증 현황: 의료기기 X)"},

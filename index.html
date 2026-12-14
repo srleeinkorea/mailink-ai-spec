@@ -299,6 +299,7 @@ header.top .logo small{display:none}}
 .rest td.gs{border-left:2px solid var(--line2)}.rest td.w2{min-width:200px}
 .rgb{display:inline-block;font-size:11px;font-weight:700;padding:3px 7px;margin-right:4px;border-radius:4px;border:1px solid var(--line);color:var(--fg3,#aab);background:transparent;text-decoration:line-through;opacity:.55}.rgb.on{background:var(--pri);color:#fff;border-color:var(--pri);text-decoration:none;opacity:1}
 .vlk{color:inherit;text-decoration:none;border-bottom:1px dotted currentColor}.vlk:hover{color:var(--pri)}
+.exn{color:var(--fg2)}
 /* ===== 의료 리포트형 테마 ===== */
 :root:not([data-theme="dark"]){
   --bg:#ffffff;--card:#ffffff;--sec:#f5f7fa;--line:#e5e9ef;--line2:#d3d9e2;
@@ -666,7 +667,7 @@ function study(s){
   const ver=s.version?esc(s.version)+(s.version_detail&&s.version_detail!==s.version?` (${esc(s.version_detail)})`:""):null;
   const row=(k,v)=>v==null||v===""?"":`<dt>${k}</dt><dd>${v}</dd>`;
   return`<div class="st ctc"><div class="top"><h3>${s.url?`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)} ↗</a>`:esc(s.title)}</h3><span class="chip${s.vendor?" vd":""}">${esc(src.split(" · ")[0])}</span></div>
-  <dl class="ctd">${row("학술지·출처",[s.venue,s.year].filter(has).map(esc).join(" · "))}${row("연구 설계",`${dChip(dtype(s))}${has(s.design)?` <span class="ius" style="display:inline">${esc(s.design)}</span>`:""}`)}${row("대상자 수",has(s.n)?esc(s.n):null)}${row("제품 버전",ver)}${row("주요 결과",has(s.result)?esc(s.result):null)}${row("자료 구분",esc(src))}${row("원문",s.url?`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.url.replace(/^https?:\/\//,"").slice(0,70))} ↗</a>`:null)}</dl></div>`;
+  <dl class="ctd">${row("학술지·출처",[s.venue,s.year].filter(has).map(esc).join(" · "))}${row("연구 설계",`${dChip(dtype(s))}${has(s.design)?` <span class="ius" style="display:inline">${esc(s.design)}</span>`:""}`)}${row("대상자 수",has(s.n)?esc(s.n):null)}${row("제품 버전",ver)}${row("주요 결과",has(s.result)?esc(s.result):null)}${row("쉬운 설명",has(s.plain)?esc(s.plain):null)}${row("전문가 관점",has(s.expert)?`<span class="exn">${esc(s.expert)}</span>`:null)}${row("자료 구분",esc(src))}${row("원문",s.url?`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.url.replace(/^https?:\/\//,"").slice(0,70))} ↗</a>`:null)}</dl></div>`;
 }
 function detail(p){
   const g=p.general,t=p.technical,e=p.evidence,r=p.regulatory,l=lvOf(p),S=e.studies||[],T=e.trials||[];
@@ -674,15 +675,15 @@ function detail(p){
   const src=srcList(p,S);
   const secs=[
     ["tech","Spec",null,kv([
+      ["Product name",p.product],["Company",vLink(p.vendor),true],["Modality",modality(p)],["Intended use (사용목적)",has(r.intended_use)?`${esc(r.intended_use)}<div class="ius">출처: ${esc(r.intended_use_src||"")}</div>`:null,has(r.intended_use)],["Main task",g.task],["제조사 사이트 확인",has(g.vendor_url)?`<a href="${esc(g.vendor_url)}" target="_blank" rel="noopener">${esc(g.vendor_url.replace(/^https?:\/\//,""))} ↗</a>${g.vendor_note?`<div class="ius">${esc(g.vendor_note)}</div>`:""}<div class="ius">2026-12-14 직접 확인</div>`:null,has(g.vendor_url)],["Subspeciality",p.category],["Disease targeted",g.disease],
       ["Patient population age",t.age],["Input",g.input_data],["Input format",t.input_format],["Output",t.output],["Output format",t.output_format],
       ["Integration",t.integration],["Deployment",t.deployment],["Trigger for analysis",t.trigger],["Processing time",t.processing_time],["Population",t.population],["Training data (학습 데이터)",[t.training_n,t.training_data].filter(has).join(" — ")],
-      ["주요 기능",feats.length?`<ul>${feats.map(f=>`<li>${esc(f)}</li>`).join("")}</ul>`:null,feats.length>0],
+      ["Key features",feats.length?`<ul>${feats.map(f=>`<li>${esc(f)}</li>`).join("")}</ul>`:null,feats.length>0],
     ])],
     ["ev","Evidence & Research",S.length||null,`${verHead(p)}${S.length?evSum(S):""}<div class="studies" id="evList">${S.length?evGroup(S,p):'<div class="empty" style="padding:8px 0">공개된 연구를 찾지 못했습니다.</div>'}</div>
       ${ctBlock(e.ctgov)}      ${T.length?`<h2 style="border-top:1px solid var(--line)">진행 · 등록 임상시험</h2><div class="studies">${T.map(x=>`<div class="st"><div class="top"><h3><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.title)} ↗</a></h3><span class="chip vd" style="background:var(--sec);color:var(--fg2)">${esc(x.status||"")}</span></div></div>`).join("")}</div>`:""}
       ${has(e.notes)?`<div class="note">${esc(e.notes)}</div>`:""}`],
-    ["gen","일반 정보",null,kv([["Product name",p.product],["Company",vLink(p.vendor),true],["Modality",modality(p)],["Intended use (사용목적)",has(r.intended_use)?`${esc(r.intended_use)}<div class="ius">출처: ${esc(r.intended_use_src||"")}</div>`:null,has(r.intended_use)],["Main task",g.task],["제조사 사이트 확인",has(g.vendor_url)?`<a href="${esc(g.vendor_url)}" target="_blank" rel="noopener">${esc(g.vendor_url.replace(/^https?:\/\//,""))} ↗</a>${g.vendor_note?`<div class="ius">${esc(g.vendor_note)}</div>`:""}<div class="ius">2026-12-14 직접 확인</div>`:null,has(g.vendor_url)],["Subspeciality",p.category],["Disease targeted",g.disease],["Key features",feats.length?`<ul>${feats.map(f=>`<li>${esc(f)}</li>`).join("")}</ul>`:null,feats.length>0]])],
-    ["reg","허가 · 시장",null,kv([["식약처 사용목적",has(r.intended_use)?`${esc(r.intended_use)}<div class="ius">출처: ${esc(r.intended_use_src||"")}</div>`:null,has(r.intended_use)],["국내 허가분류",r.kr_status],["해외 인증 (동남아·CE)",r.overseas],["식약처 등급",r.mfds],["CE",r.ce],["FDA",r.fda],["허가 확인 메모",[r.reg_note,r.fda_note].filter(has).join(" · ")],["기타 해외 허가",r.other],["출시 시기",p.market&&p.market.on_market_since],
+    ["reg","허가 · 시장",null,kv([["국내 허가분류",r.kr_status],["해외 인증 (동남아·CE)",r.overseas],["식약처 등급",r.mfds],["CE",r.ce],["FDA",r.fda],["허가 확인 메모",[r.reg_note,r.fda_note].filter(has).join(" · ")],["기타 해외 허가",r.other],["출시 시기",p.market&&p.market.on_market_since],
       ["Health AI Register",has(e.hair_url)?`<a href="${esc(e.hair_url)}" target="_blank" rel="noopener">등재 페이지 ↗</a>`:null,has(e.hair_url)]])],
     ["src","출처",src.length||null,`<p class="ius" style="margin:0 0 10px">이 페이지의 각 항목이 어디서 왔는지 정리했습니다. 공개 자료에서 찾지 못한 항목은 표시하지 않습니다.</p>${srcTable(src)}`],
   ];
