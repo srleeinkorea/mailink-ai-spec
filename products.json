@@ -290,7 +290,6 @@
     },
     "deployment": "Cloud-based, Hybrid solution, Locally on dedicated hardware, Locally virtualized (virtual machine, docker)",
     "trigger": "Automatically (right after the image acquisition), On demand",
-    "training_asof": "공개 데이터(LUNA16) · 2025년 논문 기준",
     "algorithm_easy": "폐 CT에서 결절(작은 혹)을 찾으면, 크기와 모양을 \"예/아니오\" 질문에 차례로 대입해 Lung-RADS 위험 등급을 자동으로 정합니다."
    },
    "market": {
@@ -2282,7 +2281,6 @@
      "deployment": "CXR4 문서는 Azure 기반 클라우드로 기재"
     },
     "trigger": "Automatically (DICOM Gateway 수신 시)",
-    "training_asof": "2026-12 확인한 허가사항 기준 · 수집 기간 미기재",
     "algorithm_easy": "수많은 흉부 X-ray를 보고 배운 AI가 새 사진에서 이상해 보이는 곳을 찾아 표시하고, 이상일 가능성을 점수로 알려 줍니다."
    },
    "market": {
@@ -2922,7 +2920,6 @@
      "결핵·폐렴 선별 정보 제공",
      "심흉곽비(CTR) 선택 기능"
     ],
-    "training_asof": "2025년 신의료기술평가보고서 기준 · 수집 기간 미기재",
     "algorithm_easy": "사진을 보기 좋게 다듬은 뒤, 이상한 부위를 색칠하듯 구분하고 정상인지 비정상인지 나눕니다. 마지막에 결과를 정리해 보여 줍니다."
    },
    "market": {
@@ -3801,7 +3798,7 @@
      "병변별 Abnormality Score 0~100",
      "이전 검사 최대 2회 점수 비교"
     ],
-    "training_asof": "개발 논문은 2010~2021년 수집 · 18만 장의 수집 기간은 미기재",
+    "training_asof": "2010~2021년 수집 (개발 논문 기준)",
     "algorithm_easy": "여러 장으로 나누어 찍은 유방 영상을 AI가 살펴보고 암이 의심되는 위치를 표시합니다. 세부 구조는 공개되지 않았습니다."
    },
    "market": {
@@ -4900,7 +4897,6 @@
      "mfds_perf": "허가를 위한 최소 기준이며 실제 성능값이 아님"
     },
     "deployment": "Cloud-based, On-premise",
-    "training_asof": "2026-12 확인한 허가사항 기준 · 수집 기간 미기재",
     "algorithm_easy": "유방촬영 사진에 암이 의심되는 병변이 있는지 판단하고, 어느 위치가 의심스러운지 사진의 점 하나하나 단위로 짚어 줍니다."
    },
    "market": {
@@ -5169,7 +5165,6 @@
      "deployment": "유럽 연구의 사용 환경 기준 (J Nucl Cardiol 2023)"
     },
     "deployment": "Cloud-based",
-    "training_asof": "2021년 논문 기준 · 수집 기간 미확인",
     "algorithm_easy": "AI가 심장 CT에서 심장 혈관을 찾아내면, 그 안에서 일정 밝기보다 하얀 부분을 석회(굳은 칼슘)로 보고 양을 점수로 계산합니다."
    },
    "market": {
@@ -5820,7 +5815,6 @@
     "limits": {
      "training": "SmartECG 제품군 전체 수치(보도). EF 전용 규모는 미공개"
     },
-    "training_asof": "2025-11 보도 기준",
     "algorithm_easy": "심전도 파형 전체의 흐름을 한꺼번에 살펴, 심장이 피를 짜내는 힘이 약해졌을 가능성을 계산합니다."
    },
    "market": {
@@ -5988,7 +5982,6 @@
      "population": "개발 연구 대상 기준",
      "mfds_perf": "허가를 위한 최소 기준이며 실제 성능값이 아님"
     },
-    "training_asof": "2020년 논문 기준 · 수집 기간 미확인",
     "algorithm_easy": "눈 안쪽(안저) 사진에서 혈관 모양 같은 특징을 뽑아 심혈관 위험을 0~100점으로 나타냅니다."
    },
    "market": {
@@ -6126,7 +6119,6 @@
      "src": "식약처 허가사항 '성능' (Heuron AD, 모델 AD-ADC01 · 마이허브 제공 자료)"
     },
     "deployment": "On-premise (고객 보유 하드웨어에 설치)",
-    "training_asof": "2026-12 제공받은 허가사항 기준 · 수집 기간 미기재",
     "algorithm_easy": "뇌 MRI를 부위별로 나누어 부피와 두께를 재고, 정상인 평균과 비교해 뇌가 얼마나 줄었는지 숫자로 보여 줍니다."
    },
    "market": {
@@ -6776,8 +6768,7 @@
     "training_n": "뇌 CT 혈관조영(CTA)",
     "limits": {
      "training": "영상 종류만 확인. 학습 건수 미공개. 872건은 확증 임상 규모이며 학습 데이터가 아님"
-    },
-    "training_asof": "2025-07 허가 기준"
+    }
    },
    "market": {
     "on_market_since": null
@@ -7189,7 +7180,6 @@
      "deployment": "허가 문서(제허 21-720호) 기준",
      "mfds_perf": "허가를 위한 최소 기준이며 실제 성능값이 아님"
     },
-    "training_asof": "2021-08 허가 기준 · 수집 기간 미기재",
     "algorithm_easy": "뇌 CT에서 먼저 뇌 영역을 나누고, 출혈처럼 보이는 곳을 골라낸 다음, 실제 출혈로 볼 수 있는지 최종 판단합니다."
    },
    "market": {
@@ -7641,7 +7631,6 @@
      "v": "정확도 0.85 이상 (3개 질환 공통) · 민감도/특이도: 황반변성 0.75/0.87, 당뇨망막병증 0.81/0.81, 녹내장 0.70/0.75 이상",
      "src": "식약처 허가사항 '성능' (제허 21-974호)"
     },
-    "training_asof": "2021-12 허가 기준 · 수집 기간 미기재",
     "algorithm_easy": "눈 안쪽 사진을 단계별로 점수화해 녹내장·황반변성·당뇨망막병증인지 정상인지 구분합니다. 점수 0.5를 기준으로 나눕니다."
    },
    "market": {
@@ -7805,7 +7794,6 @@
      "url": "https://doi.org/10.1609/aaai.v40i47.41470"
     },
     "deployment": "Cloud-based (SaaS)",
-    "training_asof": "2026-12 확인한 홈페이지 기준",
     "algorithm_easy": "눈 안쪽 사진 한 장으로 여러 질환을 동시에 확인하고, AI가 어느 부위를 보고 판단했는지 색으로 표시합니다."
    },
    "market": {
@@ -8244,7 +8232,6 @@
      "mfds_perf": "허가를 위한 최소 기준이며 실제 성능값이 아님"
     },
     "deployment": "On-premise (내부망 서버)",
-    "training_asof": "2024년 인증 기준 · 수집 기간 미기재",
     "algorithm_easy": "척추 X-ray에서 척추뼈를 하나씩 찾은 뒤, 가장 많이 기운 뼈들 사이의 각도(Cobb angle)를 재서 척추가 휜 정도를 알려 줍니다."
    },
    "market": {
@@ -8428,7 +8415,6 @@
      "training": "논문에 쓰인 모델 기준. 제조사 홈페이지는 42,000장으로 표기해 제품의 최종 규모는 확인 필요",
      "algorithm": "논문 모델 기준. 현재 제품 버전과 같은지 미확인"
     },
-    "training_asof": "2026년 논문 기준 · 수집 기간 미기재",
     "algorithm": {
      "v": "Mask R-CNN (FPN-ResNet101) 기반 기준점 6개 검출 → α각·β각·골두 피복률 계산",
      "src": "논문 (Diagnostics 2026)",
@@ -8561,7 +8547,6 @@
      "발·발목 정렬 각도 자동 분석",
      "평발·요족·무지외반증 관련 지표 제공"
     ],
-    "training_asof": "2026-12 확인한 홈페이지 기준",
     "mfds_names": {
      "제품명": "The A F&A Measure",
      "모델명": "The A F&A Measure 1.0",
@@ -9152,7 +9137,6 @@
      "항목별 측정선과 계산 방식 확인",
      "교정 절골술 시뮬레이션 (HTO·DFO·FVO·SMO, 제조사 시연 화면 기준)"
     ],
-    "training_asof": "2026-12 확인한 홈페이지 기준",
     "algorithm_easy": "다리 전체 X-ray에서 뼈 모양을 하나씩 오려 내듯 구분하고, 관절 중심 같은 기준점을 찍습니다. 그 점들을 이은 선으로 각도와 길이를 계산합니다."
    },
    "market": {
@@ -9532,7 +9516,7 @@
     "limits": {
      "training": "보도 수치. 심혈관질환 논문 모델의 학습 규모는 288,992명"
     },
-    "training_asof": "2017-01 보도 기준 · 심혈관 모델은 2002~2006년 검진 자료",
+    "training_asof": "2002~2006년 검진 자료 (심혈관 모델 기준)",
     "algorithm_easy": "여러 해의 건강검진 수치가 어떻게 변해 왔는지 보고 앞으로 병이 생길 가능성을 예측합니다."
    },
    "market": {

@@ -477,10 +477,13 @@ function openMfds(p){let m=document.getElementById("mfdsM");if(!m){m=document.cr
   m.innerHTML=`<div class="mh"><b id="mfdsT">${esc(p.product)} · 식약처 조회 결과</b><button type="button" data-close aria-label="닫기">×</button></div><div class="mb">${p.regulatory.mfds_lookup.map(x=>`<section><h4>${esc(x.no)}${x.exp==="예"?' <span class="lmi">수출용</span>':""}</h4><dl>${row("제품명",x.name)}${row("모델명",x.model)}${row("업체명",x.co)}${row("품목명",x.item)}${row("분류번호",x.code)}${row("등급",x.grade+"등급")}${row("허가·신고일",x.date)}${row("상태",x.now?`디지털의료기기로 전환 (현재 번호 ${x.now})`:"정상")}${row("수출용 여부",x.exp)}${row("심사 자료",x.rev)}${row("소프트웨어 버전",x.ver)}${row("사용목적",x.use||p.regulatory.intended_use)}</dl><a href="${mfdsUrl(x.no)}" target="_blank" rel="noopener">${/^D/.test(x.no)?`식약처 대장 게시판에서 확인 ↗`:`식약처 원본 화면 열기 ↗`}</a></section>`).join("")}<p class="ius">2026-12-15 식약처 의료기기안심책방과 디지털의료기기 대장('26.12.14 기준)에서 조회한 값입니다. 식약처가 다른 사이트 안에 화면을 띄우는 것을 막아 두어 내용을 옮겨 표시했습니다.</p></div>`;m.showModal();m.querySelector("[data-close]").focus()}
 const vLink=v=>VURL[v]?`<a href="${VURL[v]}" target="_blank" rel="noopener" class="vlk">${esc(v)} ↗</a>`:esc(v);
 function modality(p){const t=(p.general.input_data||"")+" "+(p.technical.input_format||"");const m=[];
-  [[/X-?ray|엑스선|방사선/i,"X-ray"],[/유방\s*촬영|mammo/i,"Mammography"],[/CTA/i,"CTA"],[/(^|[^A-Z])CT(?!A)/,"CT"],[/MR/i,"MRI"],[/PET/i,"PET"],[/초음파|ultrasound/i,"Ultrasound"],[/안저|fundus/i,"Fundus photo"],[/심전도|ECG/i,"ECG"],[/검진|건강/,"Health check data"]].forEach(([r,v])=>{if(r.test(t)&&!m.includes(v))m.push(v)});
+  [[/X-?ray|엑스선|방사선/i,"X-ray"],[/유방\s*촬영|mammo/i,"Mammography"],[/DBT|유방단층/i,"DBT"],[/CTA/i,"CTA"],[/(^|[^A-Z])CT(?!A)/,"CT"],[/MR/i,"MRI"],[/PET/i,"PET"],[/초음파|ultrasound/i,"Ultrasound"],[/안저|fundus/i,"Fundus photo"],[/심전도|ECG/i,"ECG"],[/검진|건강/,"Health check data"]].forEach(([r,v])=>{if(r.test(t)&&!m.includes(v))m.push(v)});
   return m.join(", ")||null}
+/* 묶어 보기용 대표 모달리티. 제품마다 하나만 배정해 중복 집계를 막는다 */
+const MG={"X-ray":"X-ray",Mammography:"유방촬영 (MMG·DBT)",DBT:"유방촬영 (MMG·DBT)",CTA:"CT (CTA 포함)",CT:"CT (CTA 포함)",MRI:"MRI",PET:"PET",Ultrasound:"초음파","Fundus photo":"안저 사진",ECG:"심전도","Health check data":"검진 데이터"};
+const modGroup=p=>MG[(modality(p)||"").split(", ")[0]]||(p.category==="검진 데이터"?"검진 데이터":"기타");
 const useT=p=>has(p.regulatory.intended_use)?`<span class="use" title="${esc(p.regulatory.intended_use)}">${esc(p.regulatory.intended_use)}</span>`:has(p.general.task)?`<span class="use">${esc(p.general.task)}</span> <span class="lmi">${/비해당/.test(p.regulatory.kr_status||"")?"의료기기 비해당 · 주요 기능 기준":"식약처 문구 미확인 · 주요 기능 기준"}</span>`:`<span class="dash">${NA}</span>`;
-const gi=p=>[["사용목적",useT(p)],["Subspeciality",esc(p.category||NA)],["Modality",esc(modality(p)||NA)],["Disease targeted",has(p.general.disease)?esc(p.general.disease):`<span class="dash">${NA}</span>`],["Training data",`<div class="trl"><span>${has(p.technical.training_n)?esc(p.technical.training_n):`<span class="dash">${NA}</span>`}</span>${has(p.technical.training_asof)?`<span class="lmi"><b>시점</b> ${esc(p.technical.training_asof)}</span>`:""}${has((p.technical.limits||{}).training)?`<span class="lmi"><b>한계점</b> ${esc(p.technical.limits.training)}</span>`:""}</div>`]];
+const gi=p=>[["사용목적",useT(p)],["Subspeciality",esc(p.category||NA)],["Modality",esc(modality(p)||NA)],["Disease targeted",has(p.general.disease)?esc(p.general.disease):`<span class="dash">${NA}</span>`],["Training data",`<div class="trl"><span>${has(p.technical.training_n)?esc(p.technical.training_n):`<span class="dash">${NA}</span>`}</span>${has(p.technical.training_asof)?`<span class="lmi"><b>수집 기간</b> ${esc(p.technical.training_asof)}</span>`:""}${has((p.technical.limits||{}).training)?`<span class="lmi"><b>한계점</b> ${esc(p.technical.limits.training)}</span>`:""}</div>`]];
 const DT={META:[1,"메타분석·체계적 고찰 (Meta-analysis · Systematic review)"],RCT:[2,"무작위 대조시험 (Randomized controlled trial, RCT)"],PRO:[3,"전향 연구 (Prospective study)"],RET:[4,"후향·검증 연구 (Retrospective · Validation study)"],REG:[5,"규제기관 제출 자료 (Regulatory submission)"],VND:[6,"제조사 발표·보도 (Manufacturer data · Press)"]};
 const FTL={1:"기술적 성능",2:"진단 정확도",3:"진단 판단 영향",4:"치료 결정 영향",5:"환자 결과",6:"사회·경제적 효과"};
 const sTxt=s=>[s.title,s.venue,s.design,s.result].filter(Boolean).join(" ");
@@ -708,7 +711,7 @@ function rows(){
         ${mx(p)}${aucLine(p)||(has(M(p).other)?`<div class="mo">${esc(M(p).other)}${M(p).vendor?" (회사 발표)":""}</div>`:has(M(p).auroc)?"":`<div class="mo dash">성능 지표 ${NA}</div>`)}
         <div class="rb">${["MFDS","CE","FDA"].map(x=>`<span class="${R.includes(x)?"on":""}">${x}</span>`).join("")}<span>⏱ ${has(p.technical.processing_time)?esc(p.technical.processing_time):NA}</span></div>
       </div></article>`};
-  const OG={part:["분야별",p=>p.category||"기타"],lv:["근거 수준별",p=>lvOf(p)+" · "+LV[lvOf(p)]],vendor:["제조사별",p=>p.vendor]};
+  const OG={part:["분야별",p=>p.category||"기타"],mod:["모달리티별",modGroup],lv:["근거 수준별",p=>lvOf(p)+" · "+LV[lvOf(p)]],vendor:["제조사별",p=>p.vendor]};
   const gk=st.og||"",gf=OG[gk];
   let html=`<div class="ogb"><span>묶어 보기</span>${[["","전체 목록"],...Object.entries(OG).map(([k,v])=>[k,v[0]])].map(([k,t])=>`<button data-og="${k}" class="${gk===k?"on":""}">${t}</button>`).join("")}</div>`;
   if(!L.length){document.getElementById("rows").innerHTML=html+'<div class="empty">조건에 맞는 제품이 없습니다.</div>';return}
@@ -762,7 +765,7 @@ function resT(L){
     ["입력 → 출력",p=>{const a=[p.general.input_data,p.technical.input_format].filter(has).join(" · "),b=p.technical.output;return (a||b)?`${sm("입력",a)}${sm("출력",b)}`:`<span class="dash">${NA}</span>`},"12%"],
     ["알고리즘",p=>{const a=[].concat(p.technical.algorithm||[]).filter(x=>x&&has(x.v));return a.length?`<div>${a.map(x=>gls(x.v)).join("<br>")}</div>${algoEasy(p)}`:cell(null)},"8%"],
     ["학습 데이터",p=>{const t=p.technical,L=(t.training_src||[]).filter(x=>has(x.v));const extra=!L.length&&has(t.training_n)?[{v:t.training_n,src:"자료"}]:[];const A=[...L,...extra];return A.length?A.map(x=>`<div class="tdx"><b>${esc(x.v)}</b><div class="ius">${x.url?`<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.src)} ↗</a>`:esc(x.src)}</div></div>`).join(""):`<span class="dash">${NA}</span>`},"12%"],
-    ["시점 · 한계점",p=>`${has(p.technical.training_asof)?`<div style="margin-bottom:6px"><b>${esc(p.technical.training_asof)}</b></div>`:""}${cell((p.technical.limits||{}).training)}`,"10%"],
+    ["수집 기간 · 한계점",p=>`${has(p.technical.training_asof)?`<div style="margin-bottom:6px"><b>${esc(p.technical.training_asof)}</b></div>`:""}${cell((p.technical.limits||{}).training)}`,"10%"],
     ["성능",perfCell,"14%"]];
   return`<div class="tbl sp2"><table><colgroup><col style="width:30px">${C.map(c=>`<col style="width:${c[2]}">`).join("")}</colgroup><thead><tr><th></th>${C.map(c=>`<th>${c[0]}</th>`).join("")}</tr></thead><tbody>${L.map(p=>`<tr><td class="ckc"><input type="checkbox" class="ck" data-pick="${p.id}"${st.pick.includes(p.id)?" checked":""} aria-label="비교 선택"></td>${C.map(c=>`<td>${c[1](p)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`}
 function fmtCell(v){if(!has(v))return`<span class="dash">${NA}</span>`;
@@ -938,7 +941,7 @@ function detail(p){
       ["사용목적",has(r.intended_use)?`${esc(r.intended_use)}<div class="ius">출처: ${esc(r.intended_use_src||"")}${mfdsLink(p)?" · "+mfdsLink(p):""}</div>`:null,has(r.intended_use)],
       ["대상 질환·소견",g.disease],["적용 대상",[t.age,t.population].filter(has).join(" · "),0,LM.population],
       ["입력 데이터",[modality(p),g.input_data].filter(has).filter((x,i,a)=>!(i===0&&a[1]&&String(a[1]).includes(x))).join(" · ")],
-      ["분석 기능",g.task],["알고리즘",algoV(p),1,LM.algorithm],["출력 결과",t.output,0,LM.output],["처리 시간",t.processing_time,0,LM.processing_time],["식약처 허가 성능 기준",mfdsPerf(p),1,LM.mfds_perf],["학습 데이터",srcV(t.training_src),1,[has(t.training_asof)?`시점: ${t.training_asof}`:"",LM.training].filter(has).join("\n")]])}
+      ["분석 기능",g.task],["알고리즘",algoV(p),1,LM.algorithm],["출력 결과",t.output,0,LM.output],["처리 시간",t.processing_time,0,LM.processing_time],["식약처 허가 성능 기준",mfdsPerf(p),1,LM.mfds_perf],["학습 데이터",srcV(t.training_src),1,[has(t.training_asof)?`수집 기간: ${t.training_asof}`:"",LM.training].filter(has).join("\n")]])}
     <h4 class="sph">인증·허가</h4>${kv([["식약처 구분",r.kr_status],["식약처 등급·번호",has(r.mfds)?`${esc(r.mfds)}${mfdsLink(p)?`<div class="ius">${mfdsLink(p)}</div>`:""}`:null,has(r.mfds)],["CE",r.ce],["FDA",r.fda],["해외 인증 (동남아·CE)",r.overseas],["신의료기술·급여 단계",r.hta,0,r.hta_note]])}
     ${sceneBox(p)}${outItems(t.output_items)}
     ${[t.input_format,t.output_format,t.deployment,t.integration,t.trigger].some(has)?`<h4 class="sph">연동·운영 사양</h4>${kv([["입력 형식",t.input_format],["출력 형식",t.output_format],["배포 방식",t.deployment,0,LM.deployment],["연동 방식",t.integration],["분석 시작 조건",t.trigger,0,LM.trigger]])}`:""}
@@ -1022,7 +1025,7 @@ function about(){
 function compare(){
   const L=st.pick.map(id=>P.find(p=>p.id===id)).filter(Boolean);
   if(L.length<2){app.innerHTML=`<div class="wrap"><div class="ph"><h1>제품 비교</h1><p>목록에서 2개 이상 선택하세요 (최대 4개).</p></div><a href="#/">← 목록으로</a></div>`;return}
-  const R=[["Spec"],["입력 데이터",p=>p.general.input_data],["입력 형식",p=>p.technical.input_format],["출력",p=>p.technical.output],["처리 시간",p=>p.technical.processing_time],["대상 인구",p=>p.technical.population],["학습 데이터",p=>p.technical.training_n],["학습 데이터 시점",p=>p.technical.training_asof],["학습 데이터 한계점",p=>(p.technical.limits||{}).training],
+  const R=[["Spec"],["입력 데이터",p=>p.general.input_data],["입력 형식",p=>p.technical.input_format],["출력",p=>p.technical.output],["처리 시간",p=>p.technical.processing_time],["대상 인구",p=>p.technical.population],["학습 데이터",p=>p.technical.training_n],...(L.some(p=>has(p.technical.training_asof))?[["학습 데이터 수집 기간",p=>p.technical.training_asof]]:[]),["학습 데이터 한계점",p=>(p.technical.limits||{}).training],
     ["임상 근거"],["근거 수준",p=>lvBadge(lvOf(p))+" "+LV[lvOf(p)],1],["AUROC",p=>M(p).auroc],["Sensitivity",p=>M(p).sens!=null?M(p).sens+"%":null],["Specificity",p=>M(p).spec!=null?M(p).spec+"%":null],["기타 지표",p=>M(p).other],["대표 성능",p=>p.evidence.headline],["연구·자료 수",p=>String(nStudies(p))],
     ["대상"],["대상부위",p=>p.general.body_part],["질환/상태",p=>p.general.disease],["식약처 허가 구분",p=>p.regulatory.kr_status],["신의료기술·급여 단계",p=>p.regulatory.hta]];
   app.innerHTML=`<div class="wrap"><div class="crumb"><a href="#/">마이링크 연동 AI</a> / 비교</div><div class="ph" style="padding-top:10px"><h1>${L.length}개 제품 비교</h1></div>

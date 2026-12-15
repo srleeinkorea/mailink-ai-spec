@@ -161,7 +161,6 @@
       mfds_perf:
         v: 'CXR3: AUROC 0.85 이상 · 민감도·특이도 0.7 이상 / CXR4: AUROC 0.85 초과 · 민감도·특이도 0.7 초과 · 정상 소견 탐지 민감도 0.95 이상'
         src: 식약처 허가사항 '성능' (제허 20-896호)
-      training_asof: 2026-12 확인한 허가사항 기준 · 수집 기간 미기재
       algorithm_easy: 수많은 흉부 X-ray를 보고 배운 AI가 새 사진에서 이상해 보이는 곳을 찾아 표시하고, 이상일 가능성을 점수로 알려 줍니다.
 '820':
   remove:
@@ -425,7 +424,6 @@
         training: 암·정상 구성은 초기 개발 논문(170,230건)만 공개
         mfds_perf: 허가를 위한 최소 기준이며 실제 성능값이 아님
       deployment: Cloud-based, On-premise
-      training_asof: 2026-12 확인한 허가사항 기준 · 수집 기간 미기재
       algorithm_easy: 유방촬영 사진에 암이 의심되는 병변이 있는지 판단하고, 어느 위치가 의심스러운지 사진의 점 하나하나 단위로 짚어 줍니다.
   append_overseas: 캐나다 Health Canada (Sectra Amplifier Marketplace 표기)
 '456':
@@ -552,7 +550,6 @@
       - 5개 이상 소견 검출 및 존재 확률(%) 제시
       - 결핵·폐렴 선별 정보 제공
       - 심흉곽비(CTR) 선택 기능
-      training_asof: 2025년 신의료기술평가보고서 기준 · 수집 기간 미기재
       algorithm_easy: 사진을 보기 좋게 다듬은 뒤, 이상한 부위를 색칠하듯 구분하고 정상인지 비정상인지 나눕니다. 마지막에 결과를 정리해 보여 줍니다.
     evidence:
       headline: AI 보조 시 AUC 0.93→0.98 · 민감도 80%→89% (Radiology 2021, 228장)
@@ -689,7 +686,7 @@
       - DBT 유방암 의심 병변 위치 표시
       - 병변별 Abnormality Score 0~100
       - 이전 검사 최대 2회 점수 비교
-      training_asof: 개발 논문은 2010~2021년 수집 · 18만 장의 수집 기간은 미기재
+      training_asof: 2010~2021년 수집 (개발 논문 기준)
       algorithm_easy: 여러 장으로 나누어 찍은 유방 영상을 AI가 살펴보고 암이 의심되는 위치를 표시합니다. 세부 구조는 공개되지 않았습니다.
   append_overseas: 캐나다 Health Canada (Sectra Amplifier Marketplace 표기)
 '236':
@@ -735,7 +732,6 @@
         deployment: 유럽 연구의 사용 환경 기준 (J Nucl Cardiol 2023)
       processing_time: 57 sec (41–80 sec)
       deployment: Cloud-based
-      training_asof: 2021년 논문 기준 · 수집 기간 미확인
       algorithm_easy: AI가 심장 CT에서 심장 혈관을 찾아내면, 그 안에서 일정 밝기보다 하얀 부분을 석회(굳은 칼슘)로 보고 양을 점수로 계산합니다.
   append_overseas: 캐나다 Health Canada (Sectra Amplifier Marketplace 표기)
 '256':
@@ -780,7 +776,6 @@
       processing_time: 1–10 min
       deployment: Cloud-based, Hybrid solution, Locally on dedicated hardware, Locally virtualized (virtual machine, docker)
       trigger: Automatically (right after the image acquisition), On demand
-      training_asof: 공개 데이터(LUNA16) · 2025년 논문 기준
       algorithm_easy: 폐 CT에서 결절(작은 혹)을 찾으면, 크기와 모양을 "예/아니오" 질문에 차례로 대입해 Lung-RADS 위험 등급을 자동으로 정합니다.
   append_overseas: 캐나다 Health Canada (Sectra Amplifier Marketplace 표기)
 '309':
@@ -898,7 +893,6 @@
       key_features:
       - 비조영 뇌 CT 뇌출혈 의심 부위 검출
       - 뇌출혈 위치와 판정 확률 표시
-      training_asof: 2021-08 허가 기준 · 수집 기간 미기재
       algorithm_easy: 뇌 CT에서 먼저 뇌 영역을 나누고, 출혈처럼 보이는 곳을 골라낸 다음, 실제 출혈로 볼 수 있는지 최종 판단합니다.
     general:
       task: 비조영 뇌 CT 뇌출혈 의심 부위 검출·확률 제시
@@ -944,7 +938,6 @@
         mfds_perf: 허가를 위한 최소 기준이며 실제 성능값이 아님
       output: DL-FAS 점수(0~100), 경동맥 죽상경화·관상동맥 석회화 위험(높음/낮음)
       population: 건강검진 성인 (30–80세)
-      training_asof: 2020년 논문 기준 · 수집 기간 미확인
       algorithm_easy: 눈 안쪽(안저) 사진에서 혈관 모양 같은 특징을 뽑아 심혈관 위험을 0~100점으로 나타냅니다.
     general:
       task: 안저 영상 기반 경동맥 죽상경화·관상동맥 석회화 위험 예측
@@ -979,7 +972,6 @@
       - v: 안저 영상 약 100만 장 (서울대병원 협업)
         src: 제조사 홈페이지
         url: https://pie-healthcare.com/
-      training_asof: 2026-12 확인한 홈페이지 기준
       algorithm_easy: 눈 안쪽 사진 한 장으로 여러 질환을 동시에 확인하고, AI가 어느 부위를 보고 판단했는지 색으로 표시합니다.
 '655':
   update:
@@ -1003,7 +995,7 @@
         url: https://doi.org/10.1371/journal.pone.0222809
       limits:
         training: 보도 수치. 심혈관질환 논문 모델의 학습 규모는 288,992명
-      training_asof: 2017-01 보도 기준 · 심혈관 모델은 2002~2006년 검진 자료
+      training_asof: 2002~2006년 검진 자료 (심혈관 모델 기준)
       algorithm_easy: 여러 해의 건강검진 수치가 어떻게 변해 왔는지 보고 앞으로 병이 생길 가능성을 예측합니다.
     general:
       body_part: 전신 (10개 질환)
@@ -1039,7 +1031,6 @@
       - 뇌 영역 자동 분할
       - 부피·대뇌피질 두께 정량 측정
       - 정상인 데이터베이스와 비교한 위축지수 표시
-      training_asof: 2026-12 제공받은 허가사항 기준 · 수집 기간 미기재
       algorithm_easy: 뇌 MRI를 부위별로 나누어 부피와 두께를 재고, 정상인 평균과 비교해 뇌가 얼마나 줄었는지 숫자로 보여 줍니다.
     general:
       disease: 알츠하이머병 등 퇴행성 뇌질환 관련 뇌 위축
@@ -1061,7 +1052,6 @@
       mfds_perf:
         v: '정확도 0.85 이상 (3개 질환 공통) · 민감도/특이도: 황반변성 0.75/0.87, 당뇨망막병증 0.81/0.81, 녹내장 0.70/0.75 이상'
         src: 식약처 허가사항 '성능' (제허 21-974호)
-      training_asof: 2021-12 허가 기준 · 수집 기간 미기재
       algorithm_easy: 눈 안쪽 사진을 단계별로 점수화해 녹내장·황반변성·당뇨망막병증인지 정상인지 구분합니다. 점수 0.5를 기준으로 나눕니다.
 '1':
   set:
@@ -1074,7 +1064,6 @@
       - v: 심전도 임상 데이터 4만 6천 건 이상
         src: 보도자료 (머니투데이)
         url: https://www.mt.co.kr/tech/2025/11/25/2025111007453426455
-      training_asof: 2025-11 보도 기준
       algorithm_easy: 심전도 파형 전체의 흐름을 한꺼번에 살펴, 심장이 피를 짜내는 힘이 약해졌을 가능성을 계산합니다.
     regulatory:
       hta_note: NECA 신의료기술평가보고서 목록에서 해당 보고서를 찾지 못함 (2026-12-15 검색)
@@ -1088,7 +1077,6 @@
       - v: 뇌 CT 혈관조영(CTA)
         src: 식약처 허가 사용목적 (D 제허 25-5호)
       population: 뇌동맥류 의심 환자
-      training_asof: 2025-07 허가 기준
     general:
       body_part: 뇌혈관
     evidence:
@@ -1118,7 +1106,6 @@
         mfds_perf: 허가를 위한 최소 기준이며 실제 성능값이 아님
       input_format: PNG, JPG, DICOM 기립 척추 전후방 X-ray (식약처 제인 24-1177호)
       deployment: On-premise (내부망 서버)
-      training_asof: 2024년 인증 기준 · 수집 기간 미기재
       algorithm_easy: 척추 X-ray에서 척추뼈를 하나씩 찾은 뒤, 가장 많이 기운 뼈들 사이의 각도(Cobb angle)를 재서 척추가 휜 정도를 알려 줍니다.
 '893':
   set:
@@ -1133,7 +1120,6 @@
       - Graf 방법 기반 골성 비구각 자동 측정
       - 촬영 품질(Scan Quality) 표시
       - DDH 선별 보조
-      training_asof: 2026년 논문 기준 · 수집 기간 미기재
       algorithm:
         v: Mask R-CNN (FPN-ResNet101) 기반 기준점 6개 검출 → α각·β각·골두 피복률 계산
         src: 논문 (Diagnostics 2026)
@@ -1210,7 +1196,6 @@
       key_features:
       - 발·발목 정렬 각도 자동 분석
       - 평발·요족·무지외반증 관련 지표 제공
-      training_asof: 2026-12 확인한 홈페이지 기준
       mfds_names:
         제품명: The A F&A Measure
         모델명: The A F&A Measure 1.0
@@ -1250,7 +1235,6 @@
       - 다리 길이 차이와 무릎 관절염 등급 제공
       - 항목별 측정선과 계산 방식 확인
       - 교정 절골술 시뮬레이션 (HTO·DFO·FVO·SMO, 제조사 시연 화면 기준)
-      training_asof: 2026-12 확인한 홈페이지 기준
       algorithm_easy: 다리 전체 X-ray에서 뼈 모양을 하나씩 오려 내듯 구분하고, 관절 중심 같은 기준점을 찍습니다. 그 점들을 이은 선으로 각도와 길이를 계산합니다.
   add:
   - title: The Comparison of Lower Extremity Length and Angle between Computed Radiography-Based Teleoroentgenogram and EOS Imaging System
