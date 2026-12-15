@@ -213,6 +213,7 @@ details.fg[open] summary{border-color:var(--pri)}
 .ok{color:var(--acc);font-weight:800}
 .gi{display:grid;grid-template-columns:max-content 1fr;gap:2px 10px;margin:6px 0 0;font-size:13px}
 .lmr{display:grid;grid-template-columns:minmax(0,1fr) minmax(180px,34%);gap:6px 16px;align-items:start}.lmb{font-size:12px;line-height:1.5;color:var(--fg2);background:var(--sec);border-radius:6px;padding:6px 9px}.lmb b{display:block;font-size:11px;color:var(--fg3)}.trl{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:center}.trl .lmi{font-size:11.5px;line-height:1.45;color:var(--fg2);background:var(--sec);border-radius:6px;padding:3px 8px}@media(max-width:720px){.lmr{grid-template-columns:minmax(0,1fr)}}
+.gi .use{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden;line-height:1.5}.gi dd>.lmi{display:inline-block;font-size:11.5px;line-height:1.45;color:var(--fg2);background:var(--sec);border-radius:6px;padding:2px 8px;margin-top:3px}
 .gi dt{color:var(--fg3);font-weight:600}
 .gi dd{margin:0;color:var(--fg2)}
 .vg{margin:22px 0 4px;font-size:14px;color:var(--pri);border-bottom:1px solid var(--line);padding-bottom:6px}
@@ -472,7 +473,8 @@ const vLink=v=>VURL[v]?`<a href="${VURL[v]}" target="_blank" rel="noopener" clas
 function modality(p){const t=(p.general.input_data||"")+" "+(p.technical.input_format||"");const m=[];
   [[/X-?ray|엑스선|방사선/i,"X-ray"],[/유방\s*촬영|mammo/i,"Mammography"],[/CTA/i,"CTA"],[/(^|[^A-Z])CT(?!A)/,"CT"],[/MR/i,"MRI"],[/PET/i,"PET"],[/초음파|ultrasound/i,"Ultrasound"],[/안저|fundus/i,"Fundus photo"],[/심전도|ECG/i,"ECG"],[/검진|건강/,"Health check data"]].forEach(([r,v])=>{if(r.test(t)&&!m.includes(v))m.push(v)});
   return m.join(", ")||null}
-const gi=p=>[["Subspeciality",esc(p.category||NA)],["Modality",esc(modality(p)||NA)],["Disease targeted",has(p.general.disease)?esc(p.general.disease):`<span class="dash">${NA}</span>`],["Training data",`<div class="trl"><span>${has(p.technical.training_n)?esc(p.technical.training_n):`<span class="dash">${NA}</span>`}</span>${has((p.technical.limits||{}).training)?`<span class="lmi"><b>한계점</b> ${esc(p.technical.limits.training)}</span>`:""}</div>`]];
+const useT=p=>has(p.regulatory.intended_use)?`<span class="use" title="${esc(p.regulatory.intended_use)}">${esc(p.regulatory.intended_use)}</span>`:has(p.general.task)?`<span class="use">${esc(p.general.task)}</span> <span class="lmi">${/비해당/.test(p.regulatory.kr_status||"")?"의료기기 비해당 · 주요 기능 기준":"식약처 문구 미확인 · 주요 기능 기준"}</span>`:`<span class="dash">${NA}</span>`;
+const gi=p=>[["사용목적",useT(p)],["Subspeciality",esc(p.category||NA)],["Modality",esc(modality(p)||NA)],["Disease targeted",has(p.general.disease)?esc(p.general.disease):`<span class="dash">${NA}</span>`],["Training data",`<div class="trl"><span>${has(p.technical.training_n)?esc(p.technical.training_n):`<span class="dash">${NA}</span>`}</span>${has((p.technical.limits||{}).training)?`<span class="lmi"><b>한계점</b> ${esc(p.technical.limits.training)}</span>`:""}</div>`]];
 const DT={META:[1,"메타분석·체계적 고찰 (Meta-analysis · Systematic review)"],RCT:[2,"무작위 대조시험 (Randomized controlled trial, RCT)"],PRO:[3,"전향 연구 (Prospective study)"],RET:[4,"후향·검증 연구 (Retrospective · Validation study)"],REG:[5,"규제기관 제출 자료 (Regulatory submission)"],VND:[6,"제조사 발표·보도 (Manufacturer data · Press)"]};
 const FTL={1:"기술적 성능",2:"진단 정확도",3:"진단 판단 영향",4:"치료 결정 영향",5:"환자 결과",6:"사회·경제적 효과"};
 const sTxt=s=>[s.title,s.venue,s.design,s.result].filter(Boolean).join(" ");
@@ -879,6 +881,7 @@ function detail(p){
         <div style="font-size:12.5px;color:var(--fg3)">${esc(p.category)} · ID ${esc(p.id)}</div>
         <h1>${esc(p.product)}</h1><div class="co">${vLink(p.vendor)}</div>
         <div class="meta"></div>
+        ${has(r.intended_use)?`<p class="lead"><b>사용목적</b> ${esc(r.intended_use)}</p>`:""}
         <p class="lead">${has(g.task)?esc(g.task):""}${has(t.output)?`${has(g.task)?" → ":""}출력: ${esc(t.output)}`:""}</p>
       </div>
       <div class="evbox">
