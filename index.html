@@ -416,13 +416,13 @@ footer{background:var(--sec);border-top:1px solid var(--line)}
 @media (max-width:900px){.kpi{border-right:0;border-bottom:1px solid var(--line)}}
 
 /* ---- hero redesign 2026-12-15 ---- */
-.hero{background:radial-gradient(1200px 400px at 85% -10%,rgba(79,193,184,.28),transparent 60%),linear-gradient(135deg,#0d1b2e 0%,#132a46 55%,#0f3a4a 100%);color:#fff;padding:44px 0 34px;margin-bottom:26px}
-.hero .hx{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:40px;align-items:end}
+.hb{background:radial-gradient(1200px 400px at 85% -10%,rgba(79,193,184,.28),transparent 60%),linear-gradient(135deg,#0d1b2e 0%,#132a46 55%,#0f3a4a 100%);color:#fff;padding:44px 0 34px;margin:0 0 26px}
+.hb .hx{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:40px;align-items:end}
 .eyebrow{font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:#7fd6ce;font-weight:700;margin-bottom:12px}
-.hero h1{margin:0;font-size:34px;line-height:1.22;letter-spacing:-.03em;font-weight:800}
-.hero h1 span{color:#a9c4e4;font-weight:600;font-size:24px}
-.hero p{color:#c3cfdd;font-size:14px;max-width:640px;margin:14px 0 18px}
-.hero p a{color:#7fd6ce}
+.hb h1{margin:0;font-size:34px;line-height:1.22;letter-spacing:-.03em;font-weight:800}
+.hb h1 span{color:#a9c4e4;font-weight:600;font-size:24px}
+.hb p{color:#c3cfdd;font-size:14px;max-width:640px;margin:14px 0 18px}
+.hb p a{color:#7fd6ce}
 .hcat{display:flex;flex-wrap:wrap;gap:6px}
 .hcat button{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);color:#e8eef6;border-radius:999px;padding:5px 12px;font-size:12.5px;cursor:pointer}
 .hcat button:hover{background:rgba(255,255,255,.16)}.hcat em{font-style:normal;color:#7fd6ce;margin-left:3px;font-weight:700}
@@ -434,11 +434,11 @@ footer{background:var(--sec);border-top:1px solid var(--line)}
 .hleg{display:grid;grid-template-columns:1fr 1fr;gap:6px 14px;font-size:12px;color:#c3cfdd}
 .hleg span{display:flex;align-items:center;gap:7px;cursor:pointer}.hleg span:hover{color:#fff}.hleg em{font-style:normal;margin-left:auto;font-weight:700;color:#fff}
 .hleg .lv{width:18px;height:18px;font-size:11px}
-.hero .kpis.hk{margin:28px 0 0;border:1px solid rgba(255,255,255,.14);border-radius:12px;background:rgba(255,255,255,.04)}
-.hero .kpis.hk .kpi{background:transparent;border:0;border-right:1px solid rgba(255,255,255,.12);box-shadow:none;padding:16px 20px}
-.hero .kpis.hk .kpi:last-child{border-right:0}
-.hero .kpis.hk b{font-size:28px;color:#fff}.hero .kpis.hk span{color:#9fb0c4;font-size:12.5px}.hero .kpis.hk small{display:block;color:#7fd6ce;font-size:11.5px}
-@media (max-width:900px){.hero .hx{grid-template-columns:1fr}.hero h1{font-size:26px}}
+.hb .kpis.hk{margin:28px 0 0;border:1px solid rgba(255,255,255,.14);border-radius:12px;background:rgba(255,255,255,.04)}
+.hb .kpis.hk .kpi{background:transparent;border:0;border-right:1px solid rgba(255,255,255,.12);box-shadow:none;padding:16px 20px}
+.hb .kpis.hk .kpi:last-child{border-right:0}
+.hb .kpis.hk b{font-size:28px;color:#fff}.hb .kpis.hk span{color:#9fb0c4;font-size:12.5px}.hb .kpis.hk small{display:block;color:#7fd6ce;font-size:11.5px}
+@media (max-width:900px){.hb .hx{grid-template-columns:1fr}.hb h1{font-size:26px}}
 .pc{transition:box-shadow .15s,transform .15s}.pc:hover{box-shadow:0 6px 22px rgba(16,24,40,.08);position:relative;z-index:1}
 </style>
 </head>
@@ -614,7 +614,7 @@ function list(){
   const withMetric=P.filter(p=>/AUC|민감도|ICC|HR|정확도|%p/.test(p.evidence.headline||"")).length;
   const nS=P.reduce((a,p)=>a+(p.evidence.studies||[]).length,0),nB=P.reduce((a,p)=>a+(p.evidence.studies||[]).filter(s=>s.doi).length,0);
   const nPdf=P.filter(p=>p.technical.perf_pdf).length,cats={};P.forEach(p=>{const c=p.category||"기타";cats[c]=(cats[c]||0)+1});
-  app.innerHTML=`<section class="hero"><div class="wrap">
+  app.innerHTML=`<section class="hb"><div class="wrap">
     <div class="hx"><div>
       <div class="eyebrow">maiLink Clinical Evidence Intelligence</div>
       <h1>마이링크 연동 의료 AI<br><span>Spec · 인허가 · 임상 근거</span></h1>
@@ -914,7 +914,7 @@ function about(){
       <dt>AUROC</dt><dd>ROC 곡선 아래 면적. 0.5는 무작위, 1.0은 완벽한 판별</dd>
       <dt>SEN (민감도)</dt><dd>실제 질환이 있는 사람 중 AI가 양성으로 맞힌 비율</dd>
       <dt>SPE (특이도)</dt><dd>질환이 없는 사람 중 AI가 음성으로 맞힌 비율</dd>
-      <dt>MAE · RMSE · 일치도</dt><dd>골연령·골밀도·석회화 점수처럼 수치를 추정하는 제품의 지표. 평균 절대 오차, 제곱근 평균 오차, ICC·kappa 일치도</dd>
+      <dt>MAE · RMSE · 일치도(Agreement)</dt><dd>골연령·골밀도·석회화 점수 등 수치를 추정하는 제품의 성능지표<ul style="margin:6px 0 0;padding-left:18px;color:var(--fg2)"><li><b>MAE</b>: 예측값이 기준값과 평균적으로 얼마나 차이 나는지 나타내는 지표. 낮을수록 우수</li><li><b>RMSE</b>: 큰 오차에 가중치를 두어 평가하는 오차 지표. 낮을수록 우수</li><li><b>ICC</b>: 연속형 측정값의 일치도. 1에 가까울수록 우수</li><li><b>Kappa</b>: 등급·범주 판정의 일치도. 1에 가까울수록 우수</li></ul></dd>
       <dt>기타 지표</dt><dd>HR, MAE, AI 보조 시 판독 정확도 변화 등 제품 특성에 맞는 지표</dd></dl>
       <div class="note">제품마다 연구 대상·기준이 달라 수치를 서로 직접 비교할 수 없습니다. 각 제품 상세 페이지에 지표의 출처 연구를 링크해 두었습니다.</div>`)}
     ${ds("표시 규칙",`<dl class="kv">
