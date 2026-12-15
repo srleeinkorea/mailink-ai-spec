@@ -309,6 +309,7 @@ header.top .logo small{display:none}}
 .pdfb{margin-top:6px;font-size:11.5px;padding:3px 9px;border:1px solid var(--pri);color:var(--pri);background:#fff;border-radius:6px;cursor:pointer}.pdfb:hover{background:var(--pri);color:#fff}
 #pdfm{position:fixed;inset:0;background:rgba(0,0,0,.55);z-index:999;display:none;align-items:center;justify-content:center}#pdfm.on{display:flex}#pdfm .bx{background:#fff;width:min(960px,94vw);height:90vh;border-radius:10px;display:flex;flex-direction:column;overflow:hidden}#pdfm .hd{display:flex;justify-content:space-between;align-items:center;padding:10px 14px;background:var(--pri);color:#fff;font-weight:700;font-size:14px}#pdfm .hd a{color:#fff;font-weight:400;font-size:12px;margin-right:12px}#pdfm .hd button{background:none;border:0;color:#fff;font-size:20px;cursor:pointer}#pdfm iframe{flex:1;border:0;width:100%}
 .arr{display:grid;grid-template-columns:42px 40px 1fr 40px 30px;align-items:center;gap:5px;font-size:11.5px;margin:4px 0}.arn{font-weight:700;color:var(--fg2);font-size:10.5px}.arl{text-align:center;color:var(--pri);font-weight:600}.arr em{font-style:normal;color:var(--fg2);font-size:10.5px;text-align:right}.arg{margin:8px 0 2px;padding:7px 9px;border:1px solid var(--line);border-radius:8px;background:var(--card)}.arh{display:flex;justify-content:space-between;font-size:11px;color:var(--fg2);margin-bottom:5px}.arh em{font-style:normal}.arb{position:relative;height:6px;background:#e7ebf2;border-radius:3px}.arb i{position:absolute;top:0;height:6px;border-radius:3px;background:linear-gradient(90deg,#9fb6d9,var(--pri))}.arx{display:flex;justify-content:space-between;font-size:9.5px;color:var(--fg2);opacity:.6;margin-top:1px}.arv{display:flex;justify-content:space-between;font-size:12.5px;margin-top:4px;color:var(--pri)}
+.rtf{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 4px;padding:8px 10px;background:#f4f7fb;border-radius:8px}.rtf button{font-size:12px;padding:4px 11px;border:1px solid var(--line);background:#fff;border-radius:14px;cursor:pointer}.rtf button em{font-style:normal;color:var(--fg2);margin-left:2px}.rtf button.on{background:var(--pri);color:#fff;border-color:var(--pri)}.rtf button.on em{color:#dfe7f3}
 .dfl{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}.df{font-size:11.5px;padding:1px 7px;border-radius:10px;border:1px solid var(--line);font-weight:600}.df.o{background:#e6f4ea;color:#1e7b34;border-color:#b7dfc1}.df.x{background:#fbeaea;color:#b3261e;border-color:#efc3c0}.df.u{color:var(--fg2);opacity:.7}
 .rest thead th{position:sticky;top:0;z-index:2}.rest thead tr.grp th{top:0;font-size:12px;letter-spacing:.04em}.rest thead tr:nth-child(2) th{top:30px}
 .rest thead tr.grp th.g1{background:#e8f4f2;color:#0f6b63;border-bottom:2px solid var(--acc)}.rest thead tr.grp th.g2{background:#e9eef7;color:var(--pri);border-bottom:2px solid var(--pri)}
@@ -626,7 +627,7 @@ function techT(L){return`<div class="tbl"><table><thead><tr>${thNm()}${th("입�
 const OPT=new Set(["Output format","Trigger for analysis","Deployment","기타 해외 허가","출시 시기","Input format","Population","Patient population age","Integration"]);
 const srcV=o=>{if(!o)return null;const L=Array.isArray(o)?o:[o];return L.filter(x=>x&&has(x.v)).map(x=>`<div class="sv">${esc(x.v)}<div class="ius">출처: ${x.url?`<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.src)} ↗</a>`:esc(x.src)}</div></div>`).join("")||null};
 function kv(rows){rows=rows.filter(([l,v])=>has(v)&&v!==false);return`<dl class="kv">${rows.map(([l,v,raw])=>`<dt>${l}</dt><dd>${raw?v:val(v)}</dd>`).join("")}</dl>`}
-let EG="design";
+let EG="design",RTF="";
 const indep=s=>/독립|independent|외부/i.test((s.design||"")+(s.title||""))&&!s.vendor;
 function evSum(S){
   const dc=Object.keys(RT).map(k=>[k,S.filter(s=>rtype(s)===k).length]);
@@ -641,6 +642,7 @@ function evSum(S){
   </div>
   <div class="egs">정렬 기준 ${[["design","연구 유형"],["year","연도"],["src","근거 출처"],["ver","버전"],["table","표로 보기"]].map(([v,t])=>`<button data-eg="${v}" class="${EG===v?"on":""}">${t}</button>`).join("")}</div>`}
 function evGroup(S,p){
+  let pre="";if(EG==="design"){const cnt=k=>S.filter(x=>rtype(x)===k).length;pre=`<div class="rtf">${[["","전체",S.length],...Object.keys(RT).map(k=>[k,RT[k][1],cnt(k)])].filter(x=>x[2]||!x[0]).map(([k,l,n])=>`<button data-rtf="${k}" class="${RTF===k?"on":""}">${l} <em>${n}</em></button>`).join("")}</div>`;if(RTF)S=S.filter(x=>rtype(x)===RTF)}
   if(EG==="table")return`<div class="tbl"><table class="etab"><thead><tr><th>연도</th><th>제목</th><th>학술지·출처</th><th>설계</th><th>규모</th><th>주요 결과</th></tr></thead><tbody>${[...S].sort((a,b)=>(parseInt(b.year)||0)-(parseInt(a.year)||0)).map(s=>`<tr><td>${esc(s.year||"")}</td><td>${s.url?`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a>`:esc(s.title)}</td><td>${esc(s.venue||"")}</td><td>${dChip(dtype(s))}</td><td>${esc(s.n||"")}</td><td class="hl">${esc(s.result||"")}</td></tr>`).join("")}</tbody></table></div>`;
   if(EG==="ver"&&!S.some(s=>s.version))return S.map(study).join("")+`<div class="empty" style="padding:6px 0">이 제품은 버전별 정보가 아직 없습니다.</div>`;
   if(EG==="ver")return byVer(S);
@@ -648,7 +650,7 @@ function evGroup(S,p){
     year:s=>{const y=parseInt(s.year);return y?[-y,y+"년"]:[9999,"연도 미상"]},
     src:s=>s.vendor||dtype(s)==="VND"?[3,"제조사 발표·보도 (Manufacturer data · Press)"]:indep(s)?[1,"독립·외부 검증"]:[2,"논문·공식 자료 (제조사 참여 가능)"]}[EG];
   const g={};S.forEach(s=>{const [o,l]=key(s);(g[l]=g[l]||{o,a:[]}).a.push(s)});
-  return Object.entries(g).sort((a,b)=>a[1].o-b[1].o).map(([l,{a}])=>`<h4 class="vg">${esc(l)} <span>${a.length}건</span>${EG==="design"?`<small class="rtd">${esc((Object.values(RT).find(x=>x[1]===l)||[])[2]||"")}</small>`:""}</h4>${a.map(study).join("")}`).join("")}
+  return pre+Object.entries(g).sort((a,b)=>a[1].o-b[1].o).map(([l,{a}])=>`<h4 class="vg">${esc(l)} <span>${a.length}건</span>${EG==="design"?`<small class="rtd">${esc((Object.values(RT).find(x=>x[1]===l)||[])[2]||"")}</small>`:""}</h4>${a.map(study).join("")}`).join("")}
 const CTK={COHORT:"코호트",CASE_CONTROL:"환자-대조군",CASE_ONLY:"증례",CROSS_SECTIONAL:"단면",OTHER:"기타",RETROSPECTIVE:"후향",PROSPECTIVE:"전향",SINGLE_GROUP:"단일군",PARALLEL:"평행군",CROSSOVER:"교차",FACTORIAL:"요인",SEQUENTIAL:"순차",NONE:"눈가림 없음 (공개)",SINGLE:"단일 눈가림",DOUBLE:"이중 눈가림",TRIPLE:"삼중 눈가림",QUADRUPLE:"사중 눈가림",DIAGNOSTIC:"진단",SCREENING:"선별",TREATMENT:"치료",PREVENTION:"예방",HEALTH_SERVICES_RESEARCH:"보건의료 서비스",SUPPORTIVE_CARE:"지지 요법",BASIC_SCIENCE:"기초 과학",ACTUAL:"실제",ESTIMATED:"예정"};
 const ck=v=>v?(CTK[v]||v):null;
 function ctBlock(L){if(!L||!L.length)return"";
@@ -821,6 +823,7 @@ document.addEventListener("click",e=>{
   const t=e.target;
   const galleryButton=t.closest('[data-gallery-step]');if(galleryButton){e.preventDefault();moveProductGallery(galleryButton.closest('[data-gallery]'),Number(galleryButton.dataset.galleryStep));return}
   if(!t.closest("details.fg")){document.querySelectorAll("details.fg[open]").forEach(x=>x.open=false);st.open=null}
+  if(t.dataset.rtf!==undefined){RTF=t.dataset.rtf;t.dataset.eg="design"}
   if(t.dataset.eg){EG=t.dataset.eg;const m=location.hash.match(/^#\/p\/(.+)$/);const p=m&&P.find(x=>x.id===decodeURIComponent(m[1]));if(p){document.getElementById("evList").innerHTML=evGroup(p.evidence.studies||[],p);document.querySelectorAll("[data-eg]").forEach(b=>b.classList.toggle("on",b.dataset.eg===EG))}return}
   if(t.closest&&t.closest("a.logo")){st.view="card";if(location.hash==="#/"||location.hash===""){rows();scrollTo(0,0)}}
   if(t.dataset.view){st.view=t.dataset.view;rows();return}
