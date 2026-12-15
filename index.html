@@ -376,6 +376,8 @@ header.top .btn:hover{background:rgba(255,255,255,.1)}
 .search,.sel{border-radius:6px}
 .search:focus{border-color:var(--acc);box-shadow:0 0 0 3px color-mix(in srgb,var(--acc) 18%,transparent)}
 .cards{gap:0;border-top:2px solid var(--pri)}
+.ogb{display:flex;flex-wrap:wrap;align-items:center;gap:6px;padding:10px 0 4px}.ogb span{font-size:13px;color:var(--fg2);margin-right:4px}.ogb button{font-size:13px;padding:5px 12px;border:1px solid var(--line);background:#fff;border-radius:16px;cursor:pointer}.ogb button.on{background:var(--pri);color:#fff;border-color:var(--pri)}
+.ogh{font-size:15px;margin:18px 0 6px;padding-bottom:6px;border-bottom:1px solid var(--line)}.ogh em{font-style:normal;font-weight:400;color:var(--fg3);font-size:13px;margin-left:4px}
 .pc{border:0;border-bottom:1px solid var(--line);border-radius:0;padding:20px 8px;box-shadow:none;background:transparent}
 .pc:hover{background:var(--sec);border-color:var(--line)}
 .pc .av{border-radius:6px;background:var(--pri);color:#fff;font-size:17px}
@@ -636,7 +638,7 @@ function rows(){
   document.getElementById("vt").innerHTML=[["card","Overview"],["res","Spec"]].map(([v,t])=>`<button data-view="${v}" class="${(st.view||"card")===v?"on":""}">${t}</button>`).join("");
   const R2=document.getElementById("rows");R2.className=(st.view||"card")==="card"?"cards":"vtbl";
   if(st.view==="res"){R2.innerHTML=L.length?resView(L):'<div class="empty">조건에 맞는 제품이 없습니다.</div>';return}
-  document.getElementById("rows").innerHTML=L.length?L.map(p=>{const n=nStudies(p),e=p.evidence,g=p.general,R=regs(p);
+  const card=p=>{const n=nStudies(p),e=p.evidence,g=p.general,R=regs(p);
     return`<article class="pc">
       <input type="checkbox" class="ck" data-pick="${p.id}"${st.pick.includes(p.id)?" checked":""} aria-label="비교 선택" title="비교에 추가">
       <div class="pc-main${p.image?.file?'':' no-shot'}">
@@ -652,7 +654,18 @@ function rows(){
         <div class="ev">${lvBadge(lvOf(p))} 근거 ${lvOf(p)} · 연구 ${n}건</div><div class="chips" style="margin:0">${dChip(best(p).d)}${fChip(best(p).f)}</div>
         ${mx(p)}${aucLine(p)||(has(M(p).other)?`<div class="mo">${esc(M(p).other)}${M(p).vendor?" (회사 발표)":""}</div>`:has(M(p).auroc)?"":`<div class="mo dash">성능 지표 ${NA}</div>`)}
         <div class="rb">${["MFDS","CE","FDA"].map(x=>`<span class="${R.includes(x)?"on":""}">${x}</span>`).join("")}<span>⏱ ${has(p.technical.processing_time)?esc(p.technical.processing_time):NA}</span></div>
-      </div></article>`}).join(""):'<div class="empty">조건에 맞는 제품이 없습니다.</div>';
+      </div></article>`};
+  const OG={part:["부위별",p=>p.general.body_part||"기타"],lv:["근거 수준별",p=>lvOf(p)+" · "+LV[lvOf(p)]],reg:["허가 분류별",p=>p.regulatory.kr_status||"확인 중"],vendor:["제조사별",p=>p.vendor]};
+  const gk=st.og||"",gf=OG[gk];
+  let html=`<div class="ogb"><span>묶어 보기</span>${[["","전체 목록"],...Object.entries(OG).map(([k,v])=>[k,v[0]])].map(([k,t])=>`<button data-og="${k}" class="${gk===k?"on":""}">${t}</button>`).join("")}</div>`;
+  if(!L.length){document.getElementById("rows").innerHTML=html+'<div class="empty">조건에 맞는 제품이 없습니다.</div>';return}
+  if(!gf){document.getElementById("rows").innerHTML=html+L.map(card).join("");return}
+  const G={};L.forEach(p=>{const k=gf[1](p);(G[k]=G[k]||[]).push(p)});
+  const keys=Object.keys(G).sort((x,y)=>gk==="lv"?x.localeCompare(y):G[y].length-G[x].length||KO(x,y));
+  const sel=keys.includes(st.ogv)?st.ogv:"";
+  html+=`<div class="rtf"><button data-ogv="" class="${sel?"":"on"}">전체 <em>${L.length}</em></button>${keys.map(k=>`<button data-ogv="${esc(k)}" class="${sel===k?"on":""}">${esc(k)} <em>${G[k].length}</em></button>`).join("")}</div>`;
+  html+=(sel?[sel]:keys).map(k=>`<h3 class="ogh">${esc(k)} <em>${G[k].length}개</em></h3>${G[k].map(card).join("")}`).join("");
+  document.getElementById("rows").innerHTML=html;
 }
 
 /* ---------- perspective tables ---------- */
@@ -910,6 +923,7 @@ document.addEventListener("click",e=>{
   if(t.dataset.eg){EG=t.dataset.eg;const m=location.hash.match(/^#\/p\/(.+)$/);const p=m&&P.find(x=>x.id===decodeURIComponent(m[1]));if(p){document.getElementById("evList").innerHTML=evGroup(p.evidence.studies||[],p);document.querySelectorAll("[data-eg]").forEach(b=>b.classList.toggle("on",b.dataset.eg===EG))}return}
   if(t.closest&&t.closest("a.logo")){st.view="card";if(location.hash==="#/"||location.hash===""){rows();scrollTo(0,0)}}
   if(t.dataset.view){st.view=t.dataset.view;rows();return}
+  {const b=t.closest&&t.closest("[data-og],[data-ogv]");if(b){if(b.dataset.og!==undefined){st.og=b.dataset.og;st.ogv=""}else st.ogv=b.dataset.ogv;rows();return}}
   const rsE=t.closest&&t.closest("[data-rs]");if(rsE){const k=rsE.dataset.rs;st.rs=st.rs.k===k?{k,d:-st.rs.d}:{k,d:1};rows();return}
   if(t.id==="rsgrp"){st.grp=t.checked;rows();return}
   if(t.dataset.jumpv){e.preventDefault();document.getElementById("vg-"+t.dataset.jumpv)?.scrollIntoView({behavior:"smooth"});return}
