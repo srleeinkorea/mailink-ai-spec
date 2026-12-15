@@ -565,7 +565,7 @@ const has=v=>v!==null&&v!==undefined&&v!==""&&!(typeof v==="string"&&/^(확인 �
 const split=v=>has(v)?String(v).split(/,\s*/).filter(Boolean):[];
 const tags=(v,c)=>{const a=split(v);return a.length?`<div class="tags">${a.map(x=>`<span class="tg ${c}">${esc(x)}</span>`).join("")}</div>`:`<span class="dash">${NA}</span>`};
 const lvOf=p=>p.evidence.level||"E";
-const lvBadge=l=>`<span class="lv ${l}" title="${esc(LV[l])}">${l}</span>`;
+const lvBadge=l=>`<span class="lv ${l}" title="근거 수준 ${l} (사이트 자체 분류): ${esc(LV[l])}">${l}</span>`;
 const nStudies=p=>(p.evidence.studies||[]).length;
 const val=v=>has(v)?esc(v):`<span class="dash">${NA}</span>`;
 try{const t=localStorage.getItem("mls-theme");if(t)document.documentElement.dataset.theme=t}catch(e){}
@@ -859,17 +859,17 @@ function detail(p){
 /* ---------- about ---------- */
 function about(){
   const cnt=l=>P.filter(p=>lvOf(p)===l).length;
-  const LVD={A:["다기관·전향 연구 또는 독립 연구팀 검증이 여러 건","예: 전향 다기관 연구, 제조사와 무관한 연구진의 외부 검증"],
-    B:["동료심사 논문 또는 외부·다기관 검증이 있음","예: 학술지 논문, 외부 병원 데이터 검증"],
-    C:["규제기관 제출 자료 또는 소규모·단일기관 연구","예: FDA 510(k) 요약 성능, 파일럿 연구"],
-    D:["제조사 발표·언론 보도 위주","수치는 있으나 연구 설계·규모를 확인하기 어려움"],
-    E:["공개 근거를 찾지 못함","공개 논문·규제 자료 모두 미확인"]};
+  const LVD={A:["해당 제품을 직접 쓴 전향 연구·RCT 또는 독립 연구진의 외부 검증이 여러 건","판단 기준: 제품명이 명시된 동료심사 논문 중 전향·무작위 설계이거나, 제조사와 무관한 연구진이 외부 데이터로 검증한 연구가 2건 이상"],
+    B:["해당 제품을 쓴 동료심사 논문 또는 외부·다기관 검증이 있음","판단 기준: 후향 연구 위주이나 학술지 논문 1건 이상 (외부 병원 데이터 검증 포함)"],
+    C:["규제기관 제출 자료 또는 소규모·단일기관 연구만 있음","판단 기준: FDA 510(k) 요약 성능, 식약처 허가 성능 자료, 파일럿·학회 초록 수준"],
+    D:["제조사 발표·언론 보도 위주","판단 기준: 수치는 있으나 연구 설계·규모·참조표준을 확인할 수 없음"],
+    E:["공개 근거를 찾지 못함","판단 기준: 공개 논문·규제 자료 모두 미확인 (근거가 없다는 뜻이 아니라 공개 자료를 찾지 못했다는 뜻)"]};
   const ds=(t,b)=>`<section class="ds"><h2>${t}</h2>${b}</section>`;
   app.innerHTML=`<div class="wrap">
     <div class="crumb"><a href="#/">마이링크 연동 AI</a> / 자료 소개</div>
     <div class="ph" style="padding-top:10px"><h1>자료 소개</h1>
       <p>이 사이트는 마이허브 maiLink에 연동된 AI ${P.length}개 제품의 Spec과 임상 근거를 공개 자료로 정리한 비교표입니다.</p></div>
-    ${ds("근거 수준 (A~E)",`<dl class="kv">${Object.keys(LVD).map(k=>`<dt>${lvBadge(k)} &nbsp;${k} · ${cnt(k)}개</dt><dd><b>${LVD[k][0]}</b><div style="color:var(--fg3);font-size:13px">${LVD[k][1]}</div></dd>`).join("")}</dl>
+    ${ds("근거 수준 (A~E, 사이트 자체 분류)",`<p style="color:var(--fg2);font-size:14px;margin:0 0 12px">공식 임상 근거 평가체계가 아니라 이 사이트의 자체 분류입니다. 논문 한 편의 설계 수준이 아니라 <b>제품 하나에 공개된 근거 전체</b>를 요약합니다. 논문별 설계(전향·다기관·무작위배정·눈가림·대조군·외부검증)는 각 논문 카드의 O/X 체크로 따로 보여 줍니다.</p><dl class="kv">${Object.keys(LVD).map(k=>`<dt>${lvBadge(k)} &nbsp;${k} · ${cnt(k)}개</dt><dd><b>${LVD[k][0]}</b><div style="color:var(--fg3);font-size:13px">${LVD[k][1]}</div></dd>`).join("")}</dl>
       <div class="note">공식 등급이 아니라 이 사이트에서 정한 분류입니다. 가장 강한 근거 하나를 기준으로 매겼습니다.</div>`)}
     ${ds("연구 설계 위계 (근거 피라미드)",`<div class="pyr">${Object.entries(DT).map(([k,[r,t]],i)=>`<div class="dtc d${r}" style="width:${34+i*12}%">${r}. ${t}</div>`).join("")}</div>
       <div class="note">위로 갈수록 편향이 적은 강한 근거입니다 (Oxford CEBM 근거 수준을 단순화). 연구 카드마다 설계 유형을 표시하고, 제품별로 가장 높은 설계를 보여줍니다.</div>`)}
