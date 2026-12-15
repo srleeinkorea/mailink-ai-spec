@@ -132,6 +132,18 @@
     regulatory:
       ce: CE MDR (CXR 2022-11, CXR4 2025-05 · 제조사). Class IIa는 유통사 Incepto 표기 · Sectra Amplifier Marketplace 제품 페이지 CE 표기
       fda: 연동 제품(CXR)은 FDA 미허가. 별도 품목 CXR Triage만 510(k) K211733 (2021-11-10)
+    technical:
+      training_n: 흉부 X-ray 약 22만 장 (v3.1.4 이상) · 약 100만 장 (허가 문서의 별도 항목)
+      training_data: 초기 개발 논문은 정상 54,221장(47,917명) + 이상 35,613장(14,102명), 단일기관
+      training_src:
+      - v: 흉부 X-ray 약 16만 장 (v3.1.2·3.1.3) / 약 22만 장 (v3.1.4 이상)
+        src: 식약처 허가사항 '성능' (제허 20-896호)
+      - v: 흉부 X-ray 약 100만 장 (같은 문서의 별도 항목으로 적용 버전 표기 없음. CXR4 해당 여부는 제조사 확인 필요. 제조사 홈페이지도 100만 장 표기)
+        src: 식약처 허가사항 '성능' (제허 20-896호) · 제조사 홈페이지
+        url: https://www.lunit.io/insight-cxr
+      - v: 흉부 X-ray 89,834장 (정상 54,221 + 이상 35,613, 단일기관) — 초기 버전 개발 논문
+        src: 논문 (Hwang et al., JAMA Netw Open 2019)
+        url: https://doi.org/10.1001/jamanetworkopen.2019.1095
 '820':
   remove:
   - title: 중뇌 MRI 딥러닝 파킨슨병 분류 비교 (Welton et al., 싱가포르)
@@ -205,6 +217,14 @@
     regulatory:
       ce: Veuron-Brain-mN1 명의 CE만 확인. Heuron IPD와 동일 제품 여부 미확인
       reg_note: FDA K203279(2022-07-12)는 Veuron-Brain-mN1(SMWI 영상 재구성·시각화 소프트웨어)로, 파킨슨병 진단보조 기능의 허가가 아니라 표시하지 않음. CE도 같은 명의라 동일 기준 적용
+    technical:
+      training_n: 뇌 MRI 350명 · 11,200장 (2개 기관)
+      training_src:
+      - v: 350명 (정상 168 · 파킨슨증 182), 영상 11,200장 (정상 5,413 · 파킨슨증 5,787), 가천대 길병원·삼성서울병원, 2014-11~2018-08
+        src: 식약처 허가사항 '성능' (제허 21-257호)
+      - v: 450명 (파킨슨병 210 · 대조 240), 2022-11~2023-05 — 2025년 연구의 학습 데이터
+        src: 논문 (AJNR 2025)
+        url: https://doi.org/10.3174/ajnr.a8585
 '508':
   remove:
   - title: Bone age assessment using VUNO Med-BoneAge v1.1.0 vs radiologists
@@ -235,6 +255,8 @@
       url: https://doi.org/10.1038/s41598-022-05282-z
     evidence:
       headline: 판독자 3명 대비 MAE 7.2~10.1개월 (Sci Rep 2022, 474명)
+    technical:
+      training_n: 손 X-ray 18,940장 (서울아산병원)
 '854':
   remove:
   - title: AI의 이중판독 1인 대체 실제 도입 연구 (스웨덴)
@@ -337,6 +359,15 @@
     regulatory:
       ce: CE MDR (2022-11, 최초 CE 2020 · 제조사) · Sectra Amplifier Marketplace CE 표기. 등급은 인증서 확인 필요
       fda: 510(k) K211678 (2021-11-17) · K260320 (v1.1.10)
+    technical:
+      training_n: 유방촬영 약 21만 장 (다기관)
+      training_data: '개발 논문 구성: 암 36,468 · 양성 59,544 · 정상 74,218건 (개발+검증 합계)'
+      training_src:
+      - v: 유방촬영 약 21만 장 (다중 기관, 4-view)
+        src: 식약처 허가사항 '성능' (제허 19-493호)
+      - v: 유방촬영 170,230건 (한국·미국·영국 5개 기관, 개발+검증 합계) — 초기 개발 논문
+        src: 논문 (Kim et al., Lancet Digit Health 2020)
+        url: https://doi.org/10.1016/s2589-7500(20)30003-0
   append_overseas: 캐나다 Health Canada (Sectra Amplifier Marketplace 표기)
 '456':
   remove:
@@ -351,10 +382,25 @@
   set:
     evidence:
       notes: 식약처 사용목적은 비조영 뇌CT의 급성 뇌경색 의심 부위 검출입니다. 제품명에 LVO가 있으나 대혈관폐색 검출 근거는 확인되지 않았습니다.
+    technical:
+      training_n: 뇌 CT 71,534장 · 1,972명 (2개 기관)
+      training_data: 판독자 시험 917례와 외부 검증 1,400명은 학습 데이터와 별도
+      training_src:
+      - v: 비조영 뇌 CT 71,534장 · 1,972명 (급성 뇌경색 882 · 대조 1,090), 2개 기관, 2011~2017·2020~2021
+        src: 논문 (Sci Rep 2026)
+        url: https://doi.org/10.1038/s41598-026-55530-9
 '656':
   remove:
   - title: 건강검진 데이터 기반 뇌동맥류 위험 예측 모델 개발·검증
     reason: 2020·2023년 논문 2편을 합친 항목. 개별 논문이 이미 등록
+  set:
+    technical:
+      training_n: 건강보험공단 299,088명 (동맥류 682명)
+      training_data: 외부 검증은 화순전남대병원 검진자 5,942명 (Sci Rep 2023)
+      training_src:
+      - v: 건강보험공단 표본 코호트 427,269명 중 학습 299,088명(동맥류 682) · 시험 128,181명(동맥류 292)
+        src: 논문 (Sci Rep 2020)
+        url: https://doi.org/10.1038/s41598-020-63906-8
 '9004':
   update:
     ? 'Added Value of Deep Learning–based Detection System for Multiple Major Findings on Chest Radiographs: A Randomized Crossover Study'
@@ -374,6 +420,8 @@
     regulatory:
       ce: CE MDR (사내 인증 현황, UDI-DI 08800045800113). 최초 CE Class IIa 2020-06 (제조사 발표)
       fda: 별도 품목 VUNO Med-Chest X-ray Triage · CXR Link Triage 510(k) K241439 (2024-11-15, 기흉·흉막삼출 우선순위 지정)
+    technical:
+      training_n: 흉부 X-ray 약 120,000장 (6개 기관)
 '293':
   update:
     Effect of a real-time AI-assisted ultrasound system on BI-RADS C4 breast lesions based on breast density:
@@ -407,6 +455,17 @@
     url: https://doi.org/10.1002/jum.70439
     plain: 생검 대상 641건에서 AI만으로 생검을 미루면 암을 30% 넘게 놓쳤습니다. 유방촬영에 이상이 없는 경우로 한정하면 놓친 암 없이 생검을 43.5% 줄일 수 있었습니다.
     expert: 악성이 26건뿐인 단일기관 후향 연구입니다. AI 단독 사용은 안전하지 않다는 결과를 함께 표시해야 합니다.
+  set:
+    technical:
+      training_n: 유방 초음파 67만 장 이상 (정지·동영상)
+      training_data: 기관별 구성과 양성·악성 비율은 공개되지 않음
+      training_src:
+      - v: 유방 초음파 영상 67만 장 이상 (정지영상·동영상 포함). 보정에는 별도 데이터 사용 (CadAI-B for Breast)
+        src: 논문 (Ultrasonography 2026)
+        url: https://doi.org/10.14366/usg.26033
+      - v: 유방 초음파 영상 + 판독·병리 정보 대규모 DB (건수 미기재)
+        src: FDA 510(k) K260086
+        url: https://www.accessdata.fda.gov/cdrh_docs/pdf26/K260086.pdf
 '9001':
   update:
     AI to Reduce the Interval Cancer Rate of Screening DigitalBreast Tomosynthesis:
@@ -450,6 +509,18 @@
     regulatory:
       ce: CE MDR (제조사 EU 고지) · Sectra Amplifier Marketplace CE 표기. 등급은 인증서 확인 필요
       fda: 510(k) K231470 (2023-11) · v1.1 K242652 · v1.2 K253796 (2026-03-26)
+    technical:
+      training_n: 유방단층촬영(DBT) 약 18만 장 (다기관)
+      training_data: 임상 검증 데이터는 학습·튜닝·보정 데이터와 독립 (FDA K231470, K253796)
+      training_src:
+      - v: 유방단층촬영(DBT) 약 18만 장 (다중 기관)
+        src: 식약처 허가사항 '성능' (제허 19-493호 문서의 Lunit INSIGHT DBT 항목)
+      - v: 미국·한국 14개 기관에서 2010~2021년 수집한 DBT로 개발·검증 (건수 미기재)
+        src: '논문 (Radiology: AI 2024)'
+        url: https://doi.org/10.1148/ryai.230318
+      - v: v1.1에서 학습 데이터 확장 (건수 미기재)
+        src: FDA 510(k) K242652
+        url: https://www.accessdata.fda.gov/cdrh_docs/pdf24/K242652.pdf
   append_overseas: 캐나다 Health Canada (Sectra Amplifier Marketplace 표기)
 '236':
   update:
@@ -478,6 +549,12 @@
     regulatory:
       ce: CE (Sectra Amplifier Marketplace 표기 · 제조사 연혁 CE MDR). 등급은 인증서 확인 필요
       fda: 510(k) K233211 (2024-03-29) · K243696 (2025-02-14)
+    technical:
+      training_n: 관상동맥 CT 혈관조영(CCTA) 100명
+      training_src:
+      - v: 관상동맥 CT 혈관조영(CCTA) 100명, 3개 제조사·6개 장비. 영상의학과 전문의가 확인한 표지로 비조영 CT 분할 모델 개발 (연구용 AVIEW CAC, 판매 버전의 추가 학습 여부는 미공개)
+        src: 논문 (Korean J Radiol 2021)
+        url: https://doi.org/10.3348/kjr.2021.0148
   append_overseas: 캐나다 Health Canada (Sectra Amplifier Marketplace 표기)
 '256':
   update:
@@ -505,6 +582,8 @@
     regulatory:
       ce: CE MDR Class IIb (AVIEW LCS+ 기준) · Sectra Amplifier Marketplace에 AVIEW LCS CE 표기
       fda: 510(k) K193220 (2020-05-05) · K201710 (영상 분석 소프트웨어, 제품코드 LLZ). 결절 CAD는 AVIEW Lung Nodule CAD K251203 (2025-12-03)으로 별도
+    technical:
+      training_n: 흉부 CT 888건 (결절 1,186개, 공개 데이터 LUNA16)
   append_overseas: 캐나다 Health Canada (Sectra Amplifier Marketplace 표기)
 '309':
   update:
@@ -531,6 +610,16 @@
       basis: 허가 성능 (언론 보도, 원문 미공개)
       vendor: true
       url: https://www.mt.co.kr/tech/2025/11/25/2025111007453426455
+    technical:
+      training_n: 심전도 1,677건 (426명, 초기 모델)
+      training_data: 허가 제품에 쓰인 최종 학습 데이터 규모는 공개되지 않음
+      training_src:
+      - v: 학습 1,677건(426명), 검증 238건(60명), 시험 497건(124명), 외부 검증 1,291건 — 초기 모델, 인하대병원
+        src: 논문 (Sci Rep 2021)
+        url: https://doi.org/10.1038/s41598-021-92172-5
+      - v: '심전도 7,976건: 발작성 심방세동 785명 3,591건 + 건강인 1,583명 4,385건 — 후속 모델(TS-ECG), 학습·시험 합계'
+        src: 논문 (IEEE Access 2024)
+        url: https://doi.org/10.1109/ACCESS.2024.3502629
 '653':
   update:
     심전도 AI 심장 나이와 심혈관 질환 위험:
@@ -547,6 +636,12 @@
     metrics:
       other: 심장나이 MAE 5.8년 · 6세 이상 많을 때 사망 HR 1.60, MACE HR 1.91
       basis: Frontiers Cardiovasc Med 2023 (관련 모델 논문, 제품 동일성 확인 필요)
+    technical:
+      training_n: 심전도 425,051건 (관련 모델, 학습+검증)
+      training_src:
+      - v: 12유도 심전도 425,051건으로 학습·검증, 별도 97,058건으로 시험 (심장나이 모델, 제품과 동일 모델인지 확인 필요)
+        src: 논문 (Front Cardiovasc Med 2023)
+        url: https://doi.org/10.3389/fcvm.2023.1137892
 '493':
   update:
     FDA 510(k) 성능 시험 (K240353):
@@ -572,6 +667,14 @@
       url: https://doi.org/10.1038/s41746-023-00798-8
     evidence:
       headline: 외부 검증 49,841명 AUROC 0.992 · AI 보조 시 정확도 94.7%→97.0% (npj Digit Med 2023)
+    technical:
+      training_n: 뇌 CT 1,208명 + 공개 데이터 약 70만 장
+      training_src:
+      - v: 아주대병원 1,208명 (뇌출혈 808 · 정상 400) + 공개 데이터 약 70만 슬라이스. 시험 303명은 별도
+        src: 식약처 허가사항 '성능' (제허 21-720호)
+      - v: 뇌 CT 104,666장 · 3,010명 (뇌출혈 2,010 · 정상 1,000), 서울대병원·아주대병원
+        src: 논문 (npj Digit Med 2023)
+        url: https://doi.org/10.1038/s41746-023-00798-8
 '686':
   update:
     안저 사진 딥러닝 죽상경화 점수(DL-FAS) 개발:
@@ -593,6 +696,8 @@
       basis: JMIR Med Inform 2026, 외부 검증 108,982명
       url: https://doi.org/10.2196/77335
       other: 개발 논문 AUROC 0.713·민감도 89.1%·특이도 40.4% · 심혈관 사망 HR 8.33은 예후 지표
+    technical:
+      training_n: 안저 사진 15,408장 (서울대병원)
 '531':
   update:
     'REMEDIS: A Clinical AI Framework for Retinal Disease Diagnosis with Explainable Fundus Image Analysis':
@@ -602,6 +707,8 @@
       headline: 다기관 전향 평가 평균 AUC 0.94 초과 (AAAI 2026, 제품 동일성 확인 필요)
     general:
       disease: 당뇨병성 망막병증, 황반변성, 녹내장, 망막앞막
+    technical:
+      training_n: 안저 영상 약 100만 장 (제조사 발표)
 '655':
   update:
     Development and verification of prediction models for preventing cardiovascular diseases:
@@ -613,6 +720,15 @@
       headline: 심혈관질환 2년 예측 AUC 남 0.96 / 여 0.94 (PLOS ONE 2019, 본문은 여 0.90)
     metrics:
       other: 심혈관질환 2년 예측 AUROC 남 0.96 / 여 0.94 (초록, 본문은 여 0.90) — 10개 질환 대표 성능 아님 · 제조사 정확도 93%는 정의·근거 미확인
+    technical:
+      training_n: 건강보험공단 51만 명 (보도)
+      training_src:
+      - v: 건강보험공단 51만 명의 2년간 검진 기록
+        src: 보도자료 (ZDNet 2017)
+        url: https://zdnet.co.kr/view/?no=20170109093901
+      - v: 학습 288,992명 · 시험 72,247명 (심혈관질환 모델)
+        src: 논문 (PLOS ONE 2019)
+        url: https://doi.org/10.1371/journal.pone.0222809
 '936':
   set:
     regulatory:
@@ -620,7 +736,39 @@
       kr_status: 확인 중
       reg_note: 기존 연결 번호 제인 23-5191호(Veuron-Brain-pAb3, 모델 AD-AWC03)는 FDA K231642·GUDID에서 아밀로이드 PET 정량 소프트웨어로 확인되는 품목. 뇌 MRI 위축 분석인 Heuron AD의 인증번호로 볼 수 없어 표시하지 않음. 제조사에 품목명·인증번호 확인 필요
       fda_note: FDA K231642(2023-10-13)도 같은 PET 제품이며 Heuron AD와 별개
+    technical:
+      training_n: 공개 자료 없음 (제조사 확인 필요)
 '941':
   set:
     regulatory:
       ce: 제조사 CE 표기. 공개 인증 자료는 미확인 (등급·인증서 확인 필요)
+    technical:
+      training_n: 안저 영상 약 7만 장 (2,300명, 부산대병원)
+      training_data: 안과 전문의가 같은 영상을 3회 표지하고, 질환별 전문의 3명의 판정이 모두 일치한 영상만 사용
+      training_src:
+      - v: '부산대병원 2,300명 안저 영상 약 7만 장 수집. 질환별 학습: 황반변성 43,519안(질환 11,026) · 당뇨망막병증 52,020안(질환 19,527) · 녹내장 36,163안(질환 3,670), 정상 32,493안 공통'
+        src: 식약처 허가사항 '성능' (제허 21-974호)
+'1':
+  set:
+    technical:
+      training_n: 심전도 4만 6천 건 이상 (SmartECG 제품군 전체, 보도)
+'137':
+  set:
+    technical:
+      training_n: 공개 자료 없음 (제조사 확인 필요)
+'536':
+  set:
+    technical:
+      training_n: 기립 척추 X-ray 약 500장 (1개 기관)
+'893':
+  set:
+    technical:
+      training_n: 고관절 초음파 4만 2천 장 (제조사 발표)
+'9003':
+  set:
+    technical:
+      training_n: 공개 자료 없음 (제조사 확인 필요)
+'9002':
+  set:
+    technical:
+      training_n: 공개 자료 없음 (제조사 확인 필요)

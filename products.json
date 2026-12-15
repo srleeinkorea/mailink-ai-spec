@@ -261,7 +261,8 @@
       "url": "https://link.springer.com/article/10.1007/s00330-025-11949-8"
      }
     ],
-    "mailink_status": "연동 완료"
+    "mailink_status": "연동 완료",
+    "training_n": "흉부 CT 888건 (결절 1,186개, 공개 데이터 LUNA16)"
    },
    "market": {
     "on_market_since": null
@@ -1599,8 +1600,8 @@
      "정상 판별(normal flagging) 엔진"
     ],
     "deployment": "Cloud-based, Locally on dedicated hardware",
-    "training_n": "흉부 X-ray 89,834장",
-    "training_data": "정상 54,221장(47,917명) + 이상 35,613장(14,102명), 단일기관 2016-11~2017-01 (Hwang et al., JAMA Netw Open 2019, PMID 30901052). 현재 CXR3·CXR4 버전의 학습 데이터는 비공개",
+    "training_n": "흉부 X-ray 약 22만 장 (v3.1.4 이상) · 약 100만 장 (허가 문서의 별도 항목)",
+    "training_data": "초기 개발 논문은 정상 54,221장(47,917명) + 이상 35,613장(14,102명), 단일기관",
     "integration": null,
     "mfds_perf": {
      "v": "AUROC 0.85 이상 · 민감도 0.7 이상 · 특이도 0.7 이상 (v3.1.x 기준)",
@@ -1616,14 +1617,14 @@
       "src": "식약처 허가사항 '성능' (제허 20-896호)"
      },
      {
-      "v": "흉부 X-ray 89,834장 (정상 54,221 + 이상 35,613, 단일기관) — 초기 버전 개발 논문",
-      "src": "논문 (Hwang et al., JAMA Netw Open 2019)",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/30901052/"
+      "v": "흉부 X-ray 약 100만 장 (같은 문서의 별도 항목으로 적용 버전 표기 없음. CXR4 해당 여부는 제조사 확인 필요. 제조사 홈페이지도 100만 장 표기)",
+      "src": "식약처 허가사항 '성능' (제허 20-896호) · 제조사 홈페이지",
+      "url": "https://www.lunit.io/insight-cxr"
      },
      {
-      "v": "흉부 X-ray 약 100만 장 (원문: validated on a training dataset of 1 million images)",
-      "src": "제조사 홈페이지",
-      "url": "https://www.lunit.io/insight-cxr"
+      "v": "흉부 X-ray 89,834장 (정상 54,221 + 이상 35,613, 단일기관) — 초기 버전 개발 논문",
+      "src": "논문 (Hwang et al., JAMA Netw Open 2019)",
+      "url": "https://doi.org/10.1001/jamanetworkopen.2019.1095"
      }
     ],
     "mfds_names": {
@@ -2086,7 +2087,8 @@
      "제품명": "VUNO Med - Chest X-ray, VUNO Med-CXR Link"
     },
     "perf_pdf": "mfds/9004_19-551.pdf",
-    "mailink_status": "연동 완료"
+    "mailink_status": "연동 완료",
+    "training_n": "흉부 X-ray 약 120,000장 (6개 기관)"
    },
    "market": {
     "on_market_since": null
@@ -2378,7 +2380,7 @@
      "BI-RADS 제시"
     ],
     "deployment": "Locally on dedicated hardware (on-device)",
-    "training_data": "유방 초음파 영상과 영상의학·병리 보고서 등 대규모 데이터베이스로 학습 (규모 미기재, FDA K260086)",
+    "training_data": "기관별 구성과 양성·악성 비율은 공개되지 않음",
     "integration": null,
     "algorithm": {
      "v": "AI/ML 알고리즘 (구조 미기재)",
@@ -2387,7 +2389,12 @@
     },
     "training_src": [
      {
-      "v": "유방 초음파 영상 + 판독·병리 메타데이터 대규모 DB (건수 미기재)",
+      "v": "유방 초음파 영상 67만 장 이상 (정지영상·동영상 포함). 보정에는 별도 데이터 사용 (CadAI-B for Breast)",
+      "src": "논문 (Ultrasonography 2026)",
+      "url": "https://doi.org/10.14366/usg.26033"
+     },
+     {
+      "v": "유방 초음파 영상 + 판독·병리 정보 대규모 DB (건수 미기재)",
       "src": "FDA 510(k) K260086",
       "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf26/K260086.pdf"
      }
@@ -2398,7 +2405,8 @@
      "모델명": "CadAI-B",
      "제품명": "CadAI-B for Breast"
     },
-    "mailink_status": "연동 완료"
+    "mailink_status": "연동 완료",
+    "training_n": "유방 초음파 67만 장 이상 (정지·동영상)"
    },
    "market": {
     "on_market_since": null
@@ -2682,7 +2690,7 @@
     "processing_time": null,
     "population": "Women (screening)",
     "integration": null,
-    "training_data": "학습 데이터 규모는 공개 요약서에 없음. 임상 검증 테스트셋은 학습·튜닝·보정 데이터와 완전히 독립 (FDA K253796, K231470)",
+    "training_data": "임상 검증 데이터는 학습·튜닝·보정 데이터와 독립 (FDA K231470, K253796)",
     "mfds_perf": {
      "v": "— (제허 23-36호 성능 문서 미확보. 기존 표기 AUROC>0.9 등은 Lunit INSIGHT MMG 제허 19-493호 문서 값이라 삭제)",
      "src": "2026-12-15 재검증"
@@ -2694,14 +2702,18 @@
     },
     "training_src": [
      {
-      "v": "V1.1에서 학습 데이터 확장 (건수 미기재)",
-      "src": "FDA 510(k) K242652",
-      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf24/K242652.pdf"
+      "v": "유방단층촬영(DBT) 약 18만 장 (다중 기관)",
+      "src": "식약처 허가사항 '성능' (제허 19-493호 문서의 Lunit INSIGHT DBT 항목)"
      },
      {
-      "v": "미국·한국 14개 기관 DBT 검사(2010-2021)로 개발·검증, 건수는 미공개 (2차 자료: 2개국 약 160,000건) (건수 미공개)",
-      "src": "논문 (Radiology: AI 2024, ryai.230318) / FDA 510(k) K231470",
-      "url": "https://pubs.rsna.org/doi/full/10.1148/ryai.230318"
+      "v": "미국·한국 14개 기관에서 2010~2021년 수집한 DBT로 개발·검증 (건수 미기재)",
+      "src": "논문 (Radiology: AI 2024)",
+      "url": "https://doi.org/10.1148/ryai.230318"
+     },
+     {
+      "v": "v1.1에서 학습 데이터 확장 (건수 미기재)",
+      "src": "FDA 510(k) K242652",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf24/K242652.pdf"
      }
     ],
     "mfds_names": {
@@ -2710,7 +2722,8 @@
      "모델명": "Lunit INSIGHT DBT",
      "제품명": "Lunit INSIGHT DBT"
     },
-    "mailink_status": "연동 개발 중 · 2026년 5월 예정"
+    "mailink_status": "연동 개발 중 · 2026년 5월 예정",
+    "training_n": "유방단층촬영(DBT) 약 18만 장 (다기관)"
    },
    "market": {
     "on_market_since": null
@@ -3742,8 +3755,8 @@
      "유방 밀도 평가",
      "판독 우선순위(트리아지) 활용"
     ],
-    "training_data": "한국·미국·영국 5개 기관, 암 36,468 · 양성 59,544 · 정상 74,218건 (개발+검증 합계, Kim et al., Lancet Digit Health 2020, PMID 33334578)",
-    "training_n": "유방촬영 170,230건",
+    "training_data": "개발 논문 구성: 암 36,468 · 양성 59,544 · 정상 74,218건 (개발+검증 합계)",
+    "training_n": "유방촬영 약 21만 장 (다기관)",
     "integration": null,
     "mfds_perf": {
      "v": "AUROC > 0.9 · LROC FOM > 0.7 · 민감도 > 0.7 · 특이도 > 0.7 (MMG) / DBT: AUROC > 0.9 · 민감도·특이도 > 0.7",
@@ -3755,14 +3768,13 @@
     },
     "training_src": [
      {
-      "v": "유방촬영 170,230건 (한국·미국·영국 5개 기관, 개발+검증 합계)",
-      "src": "논문 (Kim et al., Lancet Digit Health 2020)",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/33334578/"
+      "v": "유방촬영 약 21만 장 (다중 기관, 4-view)",
+      "src": "식약처 허가사항 '성능' (제허 19-493호)"
      },
      {
-      "v": "생검 확진 유방암·양성·정상 유방촬영 대규모 DB (건수 미기재)",
-      "src": "FDA 510(k) K211678",
-      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf21/K211678.pdf"
+      "v": "유방촬영 170,230건 (한국·미국·영국 5개 기관, 개발+검증 합계) — 초기 개발 논문",
+      "src": "논문 (Kim et al., Lancet Digit Health 2020)",
+      "url": "https://doi.org/10.1016/s2589-7500(20)30003-0"
      }
     ],
     "mfds_names": {
@@ -3991,12 +4003,13 @@
     },
     "training_src": [
      {
-      "v": "다기종·다벤더 비조영 심장 CT로 3D U-Net 개발 (건수 미공개)",
-      "src": "논문 (JACC: Cardiovascular Imaging 2021)",
-      "url": "https://www.jacc.org/doi/10.1016/j.jcmg.2021.07.012"
+      "v": "관상동맥 CT 혈관조영(CCTA) 100명, 3개 제조사·6개 장비. 영상의학과 전문의가 확인한 표지로 비조영 CT 분할 모델 개발 (연구용 AVIEW CAC, 판매 버전의 추가 학습 여부는 미공개)",
+      "src": "논문 (Korean J Radiol 2021)",
+      "url": "https://doi.org/10.3348/kjr.2021.0148"
      }
     ],
-    "mailink_status": "연동 완료"
+    "mailink_status": "연동 완료",
+    "training_n": "관상동맥 CT 혈관조영(CCTA) 100명"
    },
    "market": {
     "on_market_since": null
@@ -4222,12 +4235,19 @@
     "perf_pdf": "mfds/309_24-22.pdf",
     "training_src": [
      {
-      "v": "국내 1개 기관(인하대병원) 정상동율동 12유도 ECG 2,412건 중 학습 1,677건(426명), 검증 238건(60명), 테스트 497건(124명) (선행 개발 논문)",
-      "src": "논문 (Sci Rep 2021, Baek et al.)",
-      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8211689/fullTextXML"
+      "v": "학습 1,677건(426명), 검증 238건(60명), 시험 497건(124명), 외부 검증 1,291건 — 초기 모델, 인하대병원",
+      "src": "논문 (Sci Rep 2021)",
+      "url": "https://doi.org/10.1038/s41598-021-92172-5"
+     },
+     {
+      "v": "심전도 7,976건: 발작성 심방세동 785명 3,591건 + 건강인 1,583명 4,385건 — 후속 모델(TS-ECG), 학습·시험 합계",
+      "src": "논문 (IEEE Access 2024)",
+      "url": "https://doi.org/10.1109/ACCESS.2024.3502629"
      }
     ],
-    "mailink_status": "연동 완료"
+    "mailink_status": "연동 완료",
+    "training_n": "심전도 1,677건 (426명, 초기 모델)",
+    "training_data": "허가 제품에 쓰인 최종 학습 데이터 규모는 공개되지 않음"
    },
    "market": {
     "on_market_since": null
@@ -4338,12 +4358,13 @@
     "input_format_note": "12유도 심전도 (파일 형식 미공개)",
     "training_src": [
      {
-      "v": "12유도 ECG 425,051건으로 학습·검증, 별도 97,058건으로 홀드아웃 테스트 (심장나이 추정) (관련 모델(심장나이) 논문, 제품 직접 수치인지 불확실)",
-      "src": "학회초록 (Europace 2023 Suppl, AI-estimated biological heart age)",
-      "url": "https://academic.oup.com/europace/article/25/Supplement_1/euad122.614/7177126"
+      "v": "12유도 심전도 425,051건으로 학습·검증, 별도 97,058건으로 시험 (심장나이 모델, 제품과 동일 모델인지 확인 필요)",
+      "src": "논문 (Front Cardiovasc Med 2023)",
+      "url": "https://doi.org/10.3389/fcvm.2023.1137892"
      }
     ],
-    "mailink_status": "연동 완료"
+    "mailink_status": "연동 완료",
+    "training_n": "심전도 425,051건 (관련 모델, 학습+검증)"
    },
    "market": {
     "on_market_since": null
@@ -4481,7 +4502,8 @@
      "v": "Transformer 구조의 딥러닝 모델 (12유도 심전도)",
      "src": "식약처 의료기기안심책방 '디지털의료기기 제조품목허가(인증·신고) 대장' (2026-11-09 기준) 사용목적"
     },
-    "mailink_status": "연동 완료"
+    "mailink_status": "연동 완료",
+    "training_n": "심전도 4만 6천 건 이상 (SmartECG 제품군 전체, 보도)"
    },
    "market": {
     "on_market_since": null
@@ -4591,7 +4613,7 @@
      "안저 사진으로 경동맥 죽상경화 예측",
      "심혈관 사망 위험 층화"
     ],
-    "training_n": "안저 사진 15,408장",
+    "training_n": "안저 사진 15,408장 (서울대병원)",
     "training_data": "서울대병원 건강검진센터 자료 (Chang et al., Am J Ophthalmol 2020, PMID 32222370)",
     "integration": null,
     "mfds_perf": {
@@ -4724,7 +4746,8 @@
       "url": "https://www.iheuron.com/contents/neurodegenerative_ad"
      }
     ],
-    "mailink_status": "연동 개발 전"
+    "mailink_status": "연동 개발 전",
+    "training_n": "공개 자료 없음 (제조사 확인 필요)"
    },
    "market": {
     "on_market_since": null
@@ -5175,8 +5198,13 @@
     },
     "training_src": [
      {
-      "v": "국내 2개 기관(가천대 길병원·삼성서울병원) 350명 (정상 168·파킨슨증 182), 영상 11,200장, 2014~2018 수집",
+      "v": "350명 (정상 168 · 파킨슨증 182), 영상 11,200장 (정상 5,413 · 파킨슨증 5,787), 가천대 길병원·삼성서울병원, 2014-11~2018-08",
       "src": "식약처 허가사항 '성능' (제허 21-257호)"
+     },
+     {
+      "v": "450명 (파킨슨병 210 · 대조 240), 2022-11~2023-05 — 2025년 연구의 학습 데이터",
+      "src": "논문 (AJNR 2025)",
+      "url": "https://doi.org/10.3174/ajnr.a8585"
      }
     ],
     "mfds_names": {
@@ -5186,7 +5214,8 @@
      "제품명": "Heuron IPD · Heuron PD"
     },
     "perf_pdf": "mfds/820_21-257.pdf",
-    "mailink_status": "연동 개발 전"
+    "mailink_status": "연동 개발 전",
+    "training_n": "뇌 MRI 350명 · 11,200장 (2개 기관)"
    },
    "market": {
     "on_market_since": null
@@ -5304,7 +5333,8 @@
      "모델명": "SKH-BCA-001",
      "등급": "3"
     },
-    "mailink_status": "연동 완료 · 통합 리포트 개발 중 (제조사)"
+    "mailink_status": "연동 완료 · 통합 리포트 개발 중 (제조사)",
+    "training_n": "공개 자료 없음 (제조사 확인 필요)"
    },
    "market": {
     "on_market_since": null
@@ -5450,8 +5480,13 @@
     },
     "training_src": [
      {
-      "v": "아주대병원 1,208명 (뇌출혈 808·정상 400) + 공개 데이터 약 70만 슬라이스, 테스트 303명",
+      "v": "아주대병원 1,208명 (뇌출혈 808 · 정상 400) + 공개 데이터 약 70만 슬라이스. 시험 303명은 별도",
       "src": "식약처 허가사항 '성능' (제허 21-720호)"
+     },
+     {
+      "v": "뇌 CT 104,666장 · 3,010명 (뇌출혈 2,010 · 정상 1,000), 서울대병원·아주대병원",
+      "src": "논문 (npj Digit Med 2023)",
+      "url": "https://doi.org/10.1038/s41746-023-00798-8"
      }
     ],
     "mfds_names": {
@@ -5461,7 +5496,8 @@
      "제품명": "Medical Insight+ Brain Hemorrhage"
     },
     "perf_pdf": "mfds/493_21-720.pdf",
-    "mailink_status": "연동 완료"
+    "mailink_status": "연동 완료",
+    "training_n": "뇌 CT 1,208명 + 공개 데이터 약 70만 장"
    },
    "market": {
     "on_market_since": null
@@ -5576,11 +5612,14 @@
     "perf_pdf": "mfds/456_24-61.pdf",
     "training_src": [
      {
-      "v": "학습 데이터 규모 공개 자료 없음 — 확인 범위: 제조사 홈페이지·보도·논문·FDA/식약처 공개 문서 (2026-12-15). 제조사 문의 필요 · 참고: Sci Rep 2026 917례는 검증(임상시험) 데이터",
-      "src": "조사 결과"
+      "v": "비조영 뇌 CT 71,534장 · 1,972명 (급성 뇌경색 882 · 대조 1,090), 2개 기관, 2011~2017·2020~2021",
+      "src": "논문 (Sci Rep 2026)",
+      "url": "https://doi.org/10.1038/s41598-026-55530-9"
      }
     ],
-    "mailink_status": "연동 완료"
+    "mailink_status": "연동 완료",
+    "training_n": "뇌 CT 71,534장 · 1,972명 (2개 기관)",
+    "training_data": "판독자 시험 917례와 외부 검증 1,400명은 학습 데이터와 별도"
    },
    "market": {
     "on_market_since": null
@@ -5685,7 +5724,7 @@
     },
     "training_src": [
      {
-      "v": "부산대병원 환자 2,300명, 안저 영상 약 7만 장 (Kowa Nonmyd 7)",
+      "v": "부산대병원 2,300명 안저 영상 약 7만 장 수집. 질환별 학습: 황반변성 43,519안(질환 11,026) · 당뇨망막병증 52,020안(질환 19,527) · 녹내장 36,163안(질환 3,670), 정상 32,493안 공통",
       "src": "식약처 허가사항 '성능' (제허 21-974호)"
      }
     ],
@@ -5696,7 +5735,9 @@
      "제품명": "Wisky"
     },
     "perf_pdf": "mfds/941_21-974.pdf",
-    "mailink_status": "연동 완료"
+    "mailink_status": "연동 완료",
+    "training_n": "안저 영상 약 7만 장 (2,300명, 부산대병원)",
+    "training_data": "안과 전문의가 같은 영상을 3회 표지하고, 질환별 전문의 3명의 판정이 모두 일치한 영상만 사용"
    },
    "market": {
     "on_market_since": null
@@ -5818,7 +5859,8 @@
      "모델명": "DOCTOR EYE X-EYE",
      "등급": "3"
     },
-    "mailink_status": "연동 완료"
+    "mailink_status": "연동 완료",
+    "training_n": "안저 영상 약 100만 장 (제조사 발표)"
    },
    "market": {
     "on_market_since": null
@@ -6066,7 +6108,8 @@
       "url": "https://www.auntminnie.com/imaging-informatics/artificial-intelligence/article/15618278/ai-algorithm-speeds-up-assessment-of-bone-age"
      }
     ],
-    "mailink_status": "연동 완료"
+    "mailink_status": "연동 완료",
+    "training_n": "손 X-ray 18,940장 (서울아산병원)"
    },
    "market": {
     "on_market_since": "2018-05 (VUNO Med-BoneAge 기준)"
@@ -6176,7 +6219,8 @@
      "제품명": "Pine-DXC"
     },
     "perf_pdf": "mfds/536_24-1177.pdf",
-    "mailink_status": "연동 완료"
+    "mailink_status": "연동 완료",
+    "training_n": "기립 척추 X-ray 약 500장 (1개 기관)"
    },
    "market": {
     "on_market_since": null
@@ -6233,11 +6277,12 @@
     "hta": null
    },
    "evidence": {
-    "papers": null,
+    "papers": 0,
     "hair_url": null,
     "level": "E",
     "headline": "공개 검증 자료 미확인",
-    "notes": "베타 테스트 단계 공지 확인. 허가·성능 자료는 제조사 확인 필요."
+    "notes": "베타 테스트 단계 공지 확인. 허가·성능 자료는 제조사 확인 필요.",
+    "studies": []
    },
    "technical": {
     "input_format": "범용 초음파 영상 (DCM, PNG, JPEG) — 같은 회사 MaiT-View 신고(제신 26-71호) 기준, 확인 필요",
@@ -6249,7 +6294,7 @@
      "영아 고관절 초음파 자동 분석",
      "DDH 선별"
     ],
-    "training_n": "고관절 초음파 4만 2천 장",
+    "training_n": "고관절 초음파 4만 2천 장 (제조사 발표)",
     "training_data": "국내 아동 환자, 다양한 초음파 기기로 수집한 데이터셋 4만 2천 장 (출처: 제조사 홈페이지 https://maithealth.com, 2026-12-15 확인)",
     "integration": null,
     "training_src": [
@@ -6327,8 +6372,9 @@
     "hta": null
    },
    "evidence": {
-    "papers": null,
-    "hair_url": null
+    "papers": 0,
+    "hair_url": null,
+    "studies": []
    },
    "technical": {
     "input_format": "X-ray (DCM, PNG, JPG, JPEG) (식약처 신고 제신 26-125호 기준)",
@@ -6344,7 +6390,8 @@
       "url": "https://maithealth.com/solution"
      }
     ],
-    "mailink_status": "연동 완료"
+    "mailink_status": "연동 완료",
+    "training_n": "공개 자료 없음 (제조사 확인 필요)"
    },
    "market": {
     "on_market_since": null
@@ -6407,8 +6454,9 @@
     "hta": null
    },
    "evidence": {
-    "papers": null,
-    "hair_url": null
+    "papers": 0,
+    "hair_url": null,
+    "studies": []
    },
    "technical": {
     "input_format": "하지 전장 X-ray DICOM (식약처 신고 제신 26-46호 기준)",
@@ -6433,7 +6481,8 @@
      "v": "Detectron2 기반 Mask R-CNN 인스턴스 분할 + HRNet 키포인트 검출",
      "src": "식약처 의료기기안심책방 '디지털의료기기 제조품목허가(인증·신고) 대장' (2026-11-09 기준) 사용목적"
     },
-    "mailink_status": "연동 완료"
+    "mailink_status": "연동 완료",
+    "training_n": "공개 자료 없음 (제조사 확인 필요)"
    },
    "market": {
     "on_market_since": null
@@ -6548,12 +6597,14 @@
     "input_format_note": "일반 건강검진 데이터 (영상 불필요)",
     "training_src": [
      {
-      "v": "국민건강보험공단 표본 코호트 약 42만 명, 외부검증 화순전남대병원 5,942명",
-      "src": "보도자료 (데일리메디)",
-      "url": "https://www.dailymedi.com/news/news_view.php?wr_id=938748"
+      "v": "건강보험공단 표본 코호트 427,269명 중 학습 299,088명(동맥류 682) · 시험 128,181명(동맥류 292)",
+      "src": "논문 (Sci Rep 2020)",
+      "url": "https://doi.org/10.1038/s41598-020-63906-8"
      }
     ],
-    "mailink_status": "연동 완료"
+    "mailink_status": "연동 완료",
+    "training_n": "건강보험공단 299,088명 (동맥류 682명)",
+    "training_data": "외부 검증은 화순전남대병원 검진자 5,942명 (Sci Rep 2023)"
    },
    "market": {
     "on_market_since": null
@@ -6664,12 +6715,18 @@
     },
     "training_src": [
      {
-      "v": "국민건강보험공단 51만 명 2년간 검진 기록",
-      "src": "보도자료 (ZDNet)",
+      "v": "건강보험공단 51만 명의 2년간 검진 기록",
+      "src": "보도자료 (ZDNet 2017)",
       "url": "https://zdnet.co.kr/view/?no=20170109093901"
+     },
+     {
+      "v": "학습 288,992명 · 시험 72,247명 (심혈관질환 모델)",
+      "src": "논문 (PLOS ONE 2019)",
+      "url": "https://doi.org/10.1371/journal.pone.0222809"
      }
     ],
-    "mailink_status": "연동 완료"
+    "mailink_status": "연동 완료",
+    "training_n": "건강보험공단 51만 명 (보도)"
    },
    "market": {
     "on_market_since": null
