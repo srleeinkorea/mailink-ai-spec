@@ -227,6 +227,13 @@
      "v": "결정 트리(Decision tree) 기반 Lung-RADS 자동 분류 (결절 검출은 AVIEW LungCAD 제허 20-484호 연동)",
      "src": "식약처 허가사항 '작용원리' (제허 25-184호)"
     },
+    "mfds_names": {
+     "품목명": "3등급 의료영상 검출·진단보조 소프트웨어",
+     "등급": "3",
+     "모델명": "AVIEW LCS",
+     "제품명": "AVIEW LCS"
+    },
+    "perf_pdf": "mfds/256_25-184.pdf",
     "mailink_status": "연동 완료"
    },
    "market": {
@@ -1408,6 +1415,13 @@
       "url": "https://www.lunit.io/insight-cxr"
      }
     ],
+    "mfds_names": {
+     "품목명": "2등급의료영상검출·진단보조소프트웨어",
+     "등급": "2",
+     "모델명": "Lunit INSIGHT CXR",
+     "제품명": "Lunit INSIGHT CXR (CXR3 v3.1.x · CXR4 v4.0.x 포함)"
+    },
+    "perf_pdf": "mfds/768_20-896.pdf",
     "mailink_status": "연동 완료 (CXR3 v3.1.8 · CXR4 v4.0.1)"
    },
    "market": {
@@ -1818,6 +1832,13 @@
       "src": "식약처 허가사항 '성능' (제허 19-551호)"
      }
     ],
+    "mfds_names": {
+     "품목명": "2등급의료영상검출·진단보조소프트웨어",
+     "등급": "2",
+     "모델명": "VN-M-02",
+     "제품명": "VUNO Med - Chest X-ray, VUNO Med-CXR Link"
+    },
+    "perf_pdf": "mfds/9004_19-551.pdf",
     "mailink_status": "연동 완료"
    },
    "market": {
@@ -2089,6 +2110,12 @@
       "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf26/K260086.pdf"
      }
     ],
+    "mfds_names": {
+     "품목명": "유방암 영상 검출·진단보조 소프트웨어",
+     "등급": "3",
+     "모델명": "CadAI-B",
+     "제품명": "CadAI-B for Breast"
+    },
     "mailink_status": "연동 완료"
    },
    "market": {
@@ -2352,6 +2379,13 @@
       "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf24/K242652.pdf"
      }
     ],
+    "mfds_names": {
+     "품목명": "유방암영상검출·진단보조소프트웨어",
+     "등급": "3",
+     "모델명": "Lunit INSIGHT DBT",
+     "제품명": "Lunit INSIGHT DBT"
+    },
+    "perf_pdf": "mfds/854_19-493.pdf",
     "mailink_status": "연동 개발 중 · 2026년 5월 예정"
    },
    "market": {
@@ -3289,6 +3323,13 @@
       "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf21/K211678.pdf"
      }
     ],
+    "mfds_names": {
+     "품목명": "유방암영상검출·진단보조소프트웨어",
+     "등급": "3",
+     "모델명": "Lunit INSIGHT MMG",
+     "제품명": "Lunit INSIGHT MMG (v1.1.x 등)"
+    },
+    "perf_pdf": "mfds/854_19-493.pdf",
     "mailink_status": "연동 완료"
    },
    "market": {
@@ -3460,6 +3501,12 @@
     "algorithm": {
      "v": "Deep CNN 기반 관상동맥 분할 + 130 HU 석회화 추출 → Agatston·Volume·Mass score",
      "src": "식약처 허가사항 '작용원리' (제허 21-554호)"
+    },
+    "mfds_names": {
+     "품목명": "심혈관영상검출·진단보조소프트웨어",
+     "등급": "3",
+     "모델명": "AVIEW CAC",
+     "제품명": "AVIEW CAC"
     },
     "mailink_status": "연동 완료"
    },
@@ -3663,6 +3710,13 @@
      "v": "Deep Neural Network (8리드 심전도, 지도학습)",
      "src": "식약처 허가사항 '작용원리' (제허 24-22호)"
     },
+    "mfds_names": {
+     "품목명": "심전도 분석 소프트웨어",
+     "등급": "2",
+     "모델명": "SmartECG-AF",
+     "제품명": "SmartECG-AFrisk"
+    },
+    "perf_pdf": "mfds/309_24-22.pdf",
     "mailink_status": "연동 완료"
    },
    "market": {
@@ -4015,6 +4069,13 @@
       "url": "https://m.etnews.com/20240703000120"
      }
     ],
+    "mfds_names": {
+     "품목명": "심혈관 위험 평가 소프트웨어",
+     "등급": "3",
+     "모델명": "XAIFN2211",
+     "제품명": "XAIMED Retina AI DL-FAS"
+    },
+    "perf_pdf": "mfds/686_24-436.pdf",
     "mailink_status": "연동 완료"
    },
    "market": {
@@ -4483,6 +4544,13 @@
       "src": "식약처 허가사항 '성능' (제허 21-257호)"
      }
     ],
+    "mfds_names": {
+     "품목명": "뇌영상검출·진단보조소프트웨어",
+     "등급": "3",
+     "모델명": "H-PD-D01 (IPD) · PD-PNX01 (PD)",
+     "제품명": "Heuron IPD · Heuron PD"
+    },
+    "perf_pdf": "mfds/820_21-257.pdf",
     "mailink_status": "연동 개발 전"
    },
    "market": {
@@ -4707,6 +4775,13 @@
       "src": "식약처 허가사항 '성능' (제허 21-720호)"
      }
     ],
+    "mfds_names": {
+     "품목명": "뇌영상검출·진단보조소프트웨어",
+     "등급": "3",
+     "모델명": "SKH-BCH-001",
+     "제품명": "Medical Insight+ Brain Hemorrhage"
+    },
+    "perf_pdf": "mfds/493_21-720.pdf",
     "mailink_status": "연동 완료"
    },
    "market": {
@@ -4819,6 +4894,13 @@
      "v": "CNN 기반 (특징 추출 → 환자 단위 판별 → 슬라이스 위치 검출)",
      "src": "식약처 허가사항 '작용원리' (제허 24-61호)"
     },
+    "mfds_names": {
+     "품목명": "뇌 영상 검출·진단보조 소프트웨어",
+     "등급": "3",
+     "모델명": "SKH-BCI-001",
+     "제품명": "Medical Insight+ BI"
+    },
+    "perf_pdf": "mfds/456_24-61.pdf",
     "mailink_status": "연동 완료"
    },
    "market": {
@@ -4927,6 +5009,13 @@
       "src": "식약처 허가사항 '성능' (제허 21-974호)"
      }
     ],
+    "mfds_names": {
+     "품목명": "안과영상검출·진단보조소프트웨어",
+     "등급": "3",
+     "모델명": "Wisky",
+     "제품명": "Wisky"
+    },
+    "perf_pdf": "mfds/941_21-974.pdf",
     "mailink_status": "연동 완료"
    },
    "market": {
@@ -5255,6 +5344,13 @@
      "v": "Deep CNN (Greulich-Pyle 참조표준 학습)",
      "src": "식약처 허가사항 '작용원리' (제허 18-360호)"
     },
+    "mfds_names": {
+     "품목명": "의료영상 분석 소프트웨어",
+     "등급": "2",
+     "모델명": "VN-M-01",
+     "제품명": "mai:BoneAge"
+    },
+    "perf_pdf": "mfds/508_18-360.pdf",
     "mailink_status": "연동 완료"
    },
    "market": {
@@ -5357,6 +5453,13 @@
       "src": "식약처 허가사항 '성능' (제인 24-1177호)"
      }
     ],
+    "mfds_names": {
+     "품목명": "정형외과 영상 분석소프트웨어",
+     "등급": "2",
+     "모델명": "PDC-01",
+     "제품명": "Pine-DXC"
+    },
+    "perf_pdf": "mfds/536_24-1177.pdf",
     "mailink_status": "연동 완료"
    },
    "market": {
