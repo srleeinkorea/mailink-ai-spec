@@ -433,7 +433,7 @@ const best=p=>{const S=(p.evidence.studies||[]);const d=S.map(dtype).sort((a,b)=
 const DKo=d=>DT[d][1].replace(/\s*\(.*\)$/,""),DEn=d=>(DT[d][1].match(/\((.*)\)$/)||[])[1]||"";
 const RT={CLN:[1,"Clinical research","사람(환자·판독의)을 대상으로 실제 진료·검진·판독 환경에서 진행한 연구"],TEC:[2,"Technical research","딥러닝 모델 개발·성능 검증 등 기술적 우수성을 평가한 연구 (주로 기존 영상 데이터)"],OTH:[3,"기타 자료","리뷰·총설, 규제기관 제출 자료, 제조사 발표·보도"]};
 const rtype=s=>{const d=dtype(s),t=[s.design,s.title,s.plain].filter(Boolean).join(" ");
- if(d==="VND"||d==="REG"||/리뷰|총설|\breview\b|narrative|perspective|editorial/i.test((s.design||"")+" "+(s.title||""))&&!/systematic|체계적|메타|meta-analysis/i.test((s.design||"")+(s.title||"")))return"OTH";
+ if(s.vendor||d==="VND"||d==="REG"||/리뷰|총설|\breview\b|narrative|perspective|editorial/i.test((s.design||"")+" "+(s.title||""))&&!/systematic|체계적|메타|meta-analysis/i.test((s.design||"")+(s.title||"")))return"OTH";
  if(d==="RCT"||d==="PRO"||d==="META")return"CLN";
  if(/판독자|판독의|reader|실제\s*(임상|진료|도입|환경)|real-?world|도입\s*(전후|후)|before.{0,10}after|workflow|진료\s*흐름|turnaround|환자\s*결과|outcome|생존|사망|재원|implementation|clinical (practice|deployment|use)/i.test(t))return"CLN";
  return"TEC"};
