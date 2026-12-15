@@ -89,6 +89,10 @@
     모델명: AVIEW LCS
     제품명: AVIEW LCS
   perf_pdf: mfds/256_25-184.pdf
+  training_src:
+  - v: 공개 데이터 LUNA16 흉부 CT 888건 (결절 1,186개)로 결절 검출 모델 학습 (논문 Methods 기재, AVIEW LCS v1.1.39.14 사용 연구)
+    src: 논문 (European Radiology 2025)
+    url: https://link.springer.com/article/10.1007/s00330-025-11949-8
 '236':
   algorithm:
     v: Deep CNN 기반 관상동맥 분할 + 130 HU 석회화 추출 → Agatston·Volume·Mass score
@@ -98,6 +102,10 @@
     등급: '3'
     모델명: AVIEW CAC
     제품명: AVIEW CAC
+  training_src:
+  - v: 다기종·다벤더 비조영 심장 CT로 3D U-Net 개발 (건수 미공개)
+    src: '논문 (JACC: Cardiovascular Imaging 2021)'
+    url: https://www.jacc.org/doi/10.1016/j.jcmg.2021.07.012
 '293':
   algorithm:
     v: AI/ML 알고리즘 (구조 미기재)
@@ -196,6 +204,9 @@
     모델명: SKH-BCI-001
     제품명: Medical Insight+ BI
   perf_pdf: mfds/456_24-61.pdf
+  training_src:
+  - v: '학습 데이터 규모 공개 자료 없음 — 확인 범위: 제조사 홈페이지·보도·논문·FDA/식약처 공개 문서 (2026-12-15). 제조사 문의 필요 · 참고: Sci Rep 2026 917례는 검증(임상시험) 데이터'
+    src: 조사 결과
 '941':
   algorithm:
     v: Section 1~4 가중치 기반 분류 알고리즘 (GLC·AMD·DR vs 정상, 0.5 기준)
@@ -267,8 +278,31 @@
     등급: '2'
     모델명: AD-AWC03
     제품명: Veuorn-Brain-pAb3
+  training_src:
+  - v: '학습 데이터 규모 공개 자료 없음 — 확인 범위: 제조사 홈페이지·보도·논문·FDA/식약처 공개 문서 (2026-12-15). 제조사 문의 필요 · 참고: 휴런 홈페이지의 단일기관 411건·758건 표기는 ELVO·ASPECTS 제품 것'
+    src: 제조사 홈페이지 확인
+    url: https://www.iheuron.com/contents/neurodegenerative_ad
 '653':
   training_src:
   - v: 12유도 ECG 425,051건으로 학습·검증, 별도 97,058건으로 홀드아웃 테스트 (심장나이 추정) (관련 모델(심장나이) 논문, 제품 직접 수치인지 불확실)
     src: 학회초록 (Europace 2023 Suppl, AI-estimated biological heart age)
     url: https://academic.oup.com/europace/article/25/Supplement_1/euad122.614/7177126
+'531':
+  training_src:
+  - v: 안저 영상 약 100만 장, 서울대병원 협업 (제조사 주장, 독립 검증 없음)
+    src: 제조사 홈페이지
+    url: https://pie-healthcare.com/
+'137':
+  training_src:
+  - v: '학습 데이터 규모 공개 자료 없음 — 확인 범위: 제조사 홈페이지·보도·논문·FDA/식약처 공개 문서 (2026-12-15). 제조사 문의 필요 · 참고: 보도된 뇌CT 10만 장은 뇌출혈 제품 수치'
+    src: 조사 결과
+'9002':
+  training_src:
+  - v: '학습 데이터 규모 공개 자료 없음 — 확인 범위: 제조사 홈페이지·보도·논문·FDA/식약처 공개 문서 (2026-12-15). 제조사 문의 필요 · 제조사 홈페이지 Training Dataset 항목은 데이터 종류(영상·처방·임상정보)만 표기'
+    src: 제조사 홈페이지
+    url: https://maithealth.com/solution
+'9003':
+  training_src:
+  - v: '학습 데이터 규모 공개 자료 없음 — 확인 범위: 제조사 홈페이지·보도·논문·FDA/식약처 공개 문서 (2026-12-15). 제조사 문의 필요 · 제조사 홈페이지 Training Dataset 항목은 데이터 종류(영상·처방·임상정보)만 표기'
+    src: 제조사 홈페이지
+    url: https://maithealth.com/solution
