@@ -1464,6 +1464,22 @@
       "asset_url": "https://www.lunit.io/wp-content/uploads/2026/05/CXR-Webpage-images_2420x1900.jpg",
       "caption": "Lunit INSIGHT CXR · 정상 영상 선별 예시",
       "captured_at": "2026-12-14"
+     },
+     {
+      "remote_url": "https://www.lunit.io/wp-content/uploads/2026/05/CXR-Webpage-image-5_May-26-1.jpg",
+      "source": "Lunit",
+      "source_url": "https://www.lunit.io/en/ai-radiology-software/insight-cxr/",
+      "asset_url": "https://www.lunit.io/wp-content/uploads/2026/05/CXR-Webpage-image-5_May-26-1.jpg",
+      "caption": "Lunit INSIGHT CXR · 판독 업무량 관련 제조사 설명 자료 (제품 UI 아님)",
+      "captured_at": "2026-12-15"
+     },
+     {
+      "remote_url": "https://www.lunit.io/en/wp-content/uploads/2025/09/CXR-Webpage-image-6-1.jpg",
+      "source": "Lunit",
+      "source_url": "https://www.lunit.io/en/ai-radiology-software/insight-cxr/",
+      "asset_url": "https://www.lunit.io/en/wp-content/uploads/2025/09/CXR-Webpage-image-6-1.jpg",
+      "caption": "Lunit INSIGHT CXR · 임상 판독 성능 비교 자료 (제품 UI 아님)",
+      "captured_at": "2026-12-15"
      }
     ]
    },
@@ -2152,6 +2168,14 @@
       "source_url": "https://www.beamworks.co.kr/",
       "asset_url": "https://www.beamworks.co.kr/assets/DesktopCadAIBMapOff-C9qz29at.png",
       "captured_at": "2026-12-14"
+     },
+     {
+      "remote_url": "https://beamworks.co.kr/assets/CadAIBackgroundPortrait-DMNtxk69.png",
+      "source": "BeamWorks",
+      "source_url": "https://beamworks.co.kr/",
+      "asset_url": "https://beamworks.co.kr/assets/CadAIBackgroundPortrait-DMNtxk69.png",
+      "caption": "CadAI-B · 세로형 유방 초음파 AI 판독 화면 예시",
+      "captured_at": "2026-12-15"
      }
     ]
    }
@@ -2425,6 +2449,22 @@
       "asset_url": "https://www.lunit.io/en/wp-content/uploads/2025/09/Interpretable_AI_for_decision_support.jpg",
       "caption": "Lunit INSIGHT DBT · 의심 소견 표시 예시",
       "captured_at": "2026-12-14"
+     },
+     {
+      "remote_url": "https://www.lunit.io/en/wp-content/uploads/2025/09/Earlier-detection-of-interval-cancers.jpg",
+      "source": "Lunit",
+      "source_url": "https://www.lunit.io/en/breast-cancer-ecosystem/insight-dbt/",
+      "asset_url": "https://www.lunit.io/en/wp-content/uploads/2025/09/Earlier-detection-of-interval-cancers.jpg",
+      "caption": "Lunit INSIGHT DBT · 간격암 조기 발견 판독 사례",
+      "captured_at": "2026-12-15"
+     },
+     {
+      "remote_url": "https://www.lunit.io/en/wp-content/uploads/2025/09/Consistent_High_Performance_across_breast_types.jpg",
+      "source": "Lunit",
+      "source_url": "https://www.lunit.io/en/breast-cancer-ecosystem/insight-dbt/",
+      "asset_url": "https://www.lunit.io/en/wp-content/uploads/2025/09/Consistent_High_Performance_across_breast_types.jpg",
+      "caption": "Lunit INSIGHT DBT · 유방 유형별 성능 설명 자료 (제품 UI 아님)",
+      "captured_at": "2026-12-15"
      }
     ]
    }
@@ -3376,6 +3416,22 @@
       "source_url": "https://www.lunit.io/en/breast-cancer-ecosystem/insight-mmg/",
       "asset_url": "https://www.lunit.io/en/wp-content/uploads/2025/09/Insight-MMG-Webpage-Image-4b-1.jpg",
       "captured_at": "2026-12-14"
+     },
+     {
+      "remote_url": "https://www.lunit.io/en/wp-content/uploads/2025/09/AI_performance.jpg",
+      "source": "Lunit",
+      "source_url": "https://www.lunit.io/en/breast-cancer-ecosystem/insight-mmg/",
+      "asset_url": "https://www.lunit.io/en/wp-content/uploads/2025/09/AI_performance.jpg",
+      "caption": "Lunit INSIGHT MMG · AI 판독 성능 설명 자료 (제품 UI 아님)",
+      "captured_at": "2026-12-15"
+     },
+     {
+      "remote_url": "https://www.lunit.io/en/wp-content/uploads/2025/10/Insight-MMG-Webpage-Image-3.jpg",
+      "source": "Lunit",
+      "source_url": "https://www.lunit.io/en/breast-cancer-ecosystem/insight-mmg/",
+      "asset_url": "https://www.lunit.io/en/wp-content/uploads/2025/10/Insight-MMG-Webpage-Image-3.jpg",
+      "caption": "Lunit INSIGHT MMG · 유방 밀도별 판독 성능 설명 자료 (제품 UI 아님)",
+      "captured_at": "2026-12-15"
      }
     ]
    }
@@ -3554,6 +3610,14 @@
       "asset_url": "https://corelinesoft.com/wp-content/uploads/2026/07/image-solution-cac-2-2.jpg",
       "caption": "AVIEW CAC · 관상동맥 칼슘 점수 분석 예시",
       "captured_at": "2026-12-14"
+     },
+     {
+      "remote_url": "https://corelinesoft.com/wp-content/uploads/2026/06/image-solution-cac-3-2.jpg",
+      "source": "Coreline Soft",
+      "source_url": "https://corelinesoft.com/aview/cardiovascular/cac/",
+      "asset_url": "https://corelinesoft.com/wp-content/uploads/2026/06/image-solution-cac-3-2.jpg",
+      "caption": "AVIEW CAC · 제조사 공식 제품 페이지 추가 이미지 (원본 접속 상태 미확인)",
+      "captured_at": "2026-12-15"
      }
     ]
    }
@@ -4237,6 +4301,38 @@
       "source_url": "https://www.iheuron.com/en/contents/neurodegenerative_ad",
       "asset_url": "https://www.iheuron.com/en/images/sub/neurodegenerative_ad_02.png",
       "captured_at": "2026-12-14"
+     },
+     {
+      "remote_url": "https://www.iheuron.com/prototype/img/ad/1/119.png",
+      "source": "Heuron",
+      "source_url": "https://www.iheuron.com/en/contents/neurodegenerative_ad",
+      "asset_url": "https://www.iheuron.com/prototype/img/ad/1/119.png",
+      "caption": "Heuron AD · 관상면 뇌 MRI 영역 분할 예시 (공식 데모)",
+      "captured_at": "2026-12-15"
+     },
+     {
+      "remote_url": "https://www.iheuron.com/prototype/img/ad/2/119.png",
+      "source": "Heuron",
+      "source_url": "https://www.iheuron.com/en/contents/neurodegenerative_ad",
+      "asset_url": "https://www.iheuron.com/prototype/img/ad/2/119.png",
+      "caption": "Heuron AD · 축상면 뇌 MRI 영역 분할 예시 (공식 데모)",
+      "captured_at": "2026-12-15"
+     },
+     {
+      "remote_url": "https://www.iheuron.com/prototype/img/ad/3/119.png",
+      "source": "Heuron",
+      "source_url": "https://www.iheuron.com/en/contents/neurodegenerative_ad",
+      "asset_url": "https://www.iheuron.com/prototype/img/ad/3/119.png",
+      "caption": "Heuron AD · 시상면 뇌 MRI 영역 분할 예시 (공식 데모)",
+      "captured_at": "2026-12-15"
+     },
+     {
+      "remote_url": "https://www.iheuron.com/prototype/img/ad/04.png",
+      "source": "Heuron",
+      "source_url": "https://www.iheuron.com/en/contents/neurodegenerative_ad",
+      "asset_url": "https://www.iheuron.com/prototype/img/ad/04.png",
+      "caption": "Heuron AD · 뇌 영역 3D 시각화 예시 (공식 데모)",
+      "captured_at": "2026-12-15"
      }
     ]
    }
@@ -4617,6 +4713,22 @@
       "asset_url": "https://www.iheuron.com/prototype/img/ipd/report_ipd.png",
       "caption": "Heuron IPD · 분석 리포트 예시",
       "captured_at": "2026-12-14"
+     },
+     {
+      "remote_url": "https://www.iheuron.com/en/images/sub/neurodegenerative_ipd_02_origin.png",
+      "source": "Heuron",
+      "source_url": "https://www.iheuron.com/en/contents/neurodegenerative_ipd",
+      "asset_url": "https://www.iheuron.com/en/images/sub/neurodegenerative_ipd_02_origin.png",
+      "caption": "Heuron IPD · MRI 기반 흑질 분석 영상 예시",
+      "captured_at": "2026-12-15"
+     },
+     {
+      "remote_url": "https://www.iheuron.com/images/sub/neurodegenerative_ipd_05.png",
+      "source": "Heuron",
+      "source_url": "https://www.iheuron.com/en/contents/neurodegenerative_ipd",
+      "asset_url": "https://www.iheuron.com/images/sub/neurodegenerative_ipd_05.png",
+      "caption": "Heuron IPD · 제조사 공개 임상 성능 설명 자료 (제품 UI 아님)",
+      "captured_at": "2026-12-15"
      }
     ]
    }
@@ -5085,6 +5197,14 @@
       "asset_url": "https://aiark.io/assets/img/oreum-studio.1cef45831a21205f.jpg",
       "caption": "OREUM 워크스테이션의 WISKY 화면 예시",
       "captured_at": "2026-12-14"
+     },
+     {
+      "remote_url": "https://aiark.io/assets/img/wisky-eye-analysis.b86ef2da36bd88bd.png",
+      "source": "ARK",
+      "source_url": "https://aiark.io/wisky",
+      "asset_url": "https://aiark.io/assets/img/wisky-eye-analysis.b86ef2da36bd88bd.png",
+      "caption": "WISKY · 안저 병변 검출 및 히트맵 분석 예시",
+      "captured_at": "2026-12-15"
      }
     ]
    }
