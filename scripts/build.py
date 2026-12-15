@@ -266,6 +266,24 @@ def main():
         "9001": {"ce": "CE 인증 (사내 인증 현황 O)"},
         "9004": {"fda": "510(k) K241439 — 허가 제품명 VUNO Med-Chest X-ray Triage · VUNO Med-CXR Link Triage (판독 우선순위 지정 기능, 국내 제품의 전체 검출 기능과 다름)", "ce": "CE MDR (사내 인증 현황, UDI-DI 08800045800113)"},
     }
+    _bib = yaml.safe_load((ROOT / "data" / "biblio.yaml").read_text(encoding="utf-8")) or {}
+    for p in products:
+        ev = p.get("evidence") or {}
+        keep = []
+        for st_ in ev.get("studies") or []:
+            fx = None
+            for k, v in _bib.items():
+                pid, t = k.split("|", 1)
+                if pid == str(p.get("id")) and (st_.get("title") or "").startswith(t):
+                    fx = v; break
+            if fx and fx.get("duplicate_of"):
+                continue
+            if fx:
+                for kk in ("doi", "pmid", "venue", "year"):
+                    if fx.get(kk): st_[kk] = fx[kk]
+                st_["biblio_checked"] = "2026-12-15"
+            keep.append(st_)
+        if ev.get("studies") is not None: ev["studies"] = keep
     LEVEL_FIX = {  # 2026-12-15 사이트 자체 기준(A~E) 재적용
         "493": "B",   # 확증 RCT 1건 (A는 2건 이상 요구)
         "9004": "B", "9001": "B",  # 동료심사 논문 있음 (등급 누락 보정)
