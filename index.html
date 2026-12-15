@@ -690,7 +690,7 @@ function resT(L){
   const N=p=>p.technical.mfds_names||{},tn=p=>{const t=p.technical;return has(t.training_n)?t.training_n:(t.training_src&&t.training_src[0]&&t.training_src[0].v)||null};
   const sm=(l,v)=>has(v)?`<div class="sm"><i>${l}</i>${esc(v)}</div>`:"";
   const C=[["제품",p=>`<a href="#/p/${p.id}"><b>${esc(N(p).제품명||p.product)}</b></a><div class="vnd">${vLink(p.vendor)}</div>`,"15%"],
-    ["식약처 품목",p=>{const g=has(N(p).등급)?N(p).등급+"등급":((p.regulatory.mfds||"").match(/(\d)등급/)||[])[1];return (sm("모델",N(p).모델명)+sm("분류",N(p).품목명)+sm("등급",g&&!/등급$/.test(g)?g+"등급":g))||`<span class="dash">${NA}</span>`},"14%"],
+    ["허가 정보",p=>{const g=has(N(p).등급)?N(p).등급+"등급":((p.regulatory.mfds||"").match(/(\d)등급/)||[])[1];return (sm("모델",N(p).모델명)+sm("분류",N(p).품목명)+sm("등급",g&&!/등급$/.test(g)?g+"등급":g))||`<span class="dash">${NA}</span>`},"14%"],
     ["사용목적",p=>cell(p.regulatory.intended_use),"14%"],
     ["입력 → 출력",p=>{const a=[p.general.input_data,p.technical.input_format].filter(has).join(" · "),b=p.technical.output;return (a||b)?`${sm("입력",a)}${sm("출력",b)}`:`<span class="dash">${NA}</span>`},"16%"],
     ["알고리즘",p=>cell(p.technical.algorithm&&p.technical.algorithm.v),"11%"],
