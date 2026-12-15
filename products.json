@@ -3877,11 +3877,12 @@
    },
    "regulatory": {
     "kr_status": "평가유예 신의료기술 홈페이지 등재",
-    "mfds": "3등급 허가 제허 26-3000호 (2026-03-12), Transformer 기반",
+    "mfds": null,
     "ce": null,
     "fda": null,
     "intended_use": "좌심실 수축기능 저하 심부전이 의심되는 환자의 진단을 보조하기 위해 12유도 심전도 데이터에서 인공지능(Transformer 구조의 딥러닝 모델) 기반으로 좌심실 수축 기능 저하 심부전의 위험도 점수를 표시하여 진단을 보조하는 소프트웨어이다.",
-    "intended_use_src": "식약처 의료기기 대장 (제허26-3000호, SmartECG-EF)"
+    "intended_use_src": "식약처 의료기기 대장 (제허26-3000호, SmartECG-EF)",
+    "reg_note": "기존 표기 제허 26-3000호는 의료기기안심책방에 없음. 딥카디오 등록 품목은 SmartECG-AFrisk(제허 24-22)·DC-AF-0001(제인 23-4134)뿐 (2026-12-15 확인)"
    },
    "evidence": {
     "papers": 0,
@@ -4613,12 +4614,13 @@
     "task": "비파열 뇌동맥류 검출·위치 표시"
    },
    "regulatory": {
-    "kr_status": "인허가",
-    "mfds": "3등급 허가 제허 25-5호 (2025-07-29, Medical Insight+ BA, 뇌CTA)",
+    "kr_status": "확인 중",
+    "mfds": null,
     "ce": null,
     "fda": null,
     "intended_use": "뇌동맥류가 의심되는 환자를 대상으로 뇌CTA 영상을 통해 뇌동맥류의 위치를 표시하고, 해당 부위가 뇌동맥류로 판정될 가능성을 확률 값으로 제시하여 의료인의 뇌동맥류 발생 여부 및 발생위치 진단보조를 위해 사용하는 소프트웨어",
-    "intended_use_src": "식약처 의료기기 대장 (제허25-5호, Medical Insight + BA)"
+    "intended_use_src": "식약처 의료기기 대장 (제허25-5호, Medical Insight + BA)",
+    "reg_note": "기존 표기 제허 25-5호(Medical Insight+ BA)는 의료기기안심책방 검색 시 다른 업체(래피젠) 체외진단 품목. 퍼플에이아이 등록 품목(ICH 제허 21-720·BI 제허 24-61·Mobile 제신 23-621)에 동맥류 품목 없음 (2026-12-15 확인)"
    },
    "evidence": {
     "papers": 0,
@@ -5080,12 +5082,13 @@
     "task": null
    },
    "regulatory": {
-    "kr_status": "인허가",
-    "mfds": "3등급 허가 제허 26-1호 (2026-01-13), 당뇨망막병증·황반변성·녹내장·망막앞막",
+    "kr_status": "확인 중",
+    "mfds": null,
     "ce": null,
     "fda": null,
     "intended_use": "안저카메라 영상을 분석하여 안과 질환(당뇨망막병증, 황반변성, 녹내장, 망막앞막)의 유무를 표시하여 의료인의 진단보조를 위해 사용하는 소프트웨어",
-    "intended_use_src": "식약처 의료기기 대장 (제허26-1호, 닥터아이 X-EYE)"
+    "intended_use_src": "식약처 의료기기 대장 (제허26-1호, 닥터아이 X-EYE)",
+    "reg_note": "기존 표기 제허 26-1호는 의료기기안심책방 검색 시 다른 업체 품목(조직 수복용 생체 재료). 파이헬스케어 업체명 검색 결과 없음 (2026-12-15 확인)"
    },
    "evidence": {
     "papers": null,
