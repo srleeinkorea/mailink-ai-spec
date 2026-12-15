@@ -55,10 +55,10 @@ def apply(products):
                 r["overseas"] = " · ".join(x for x in (r.get("overseas"), fx["append_overseas"]) if x)
         for s in studies:
             if "초록 미확인" in (s.get("result") or ""):
-                s["result"] = "요약 미작성. 원문 링크 참고"
+                s["result"] = "공개된 초록이 없어 결과 미기재"
         if ev.get("studies") is not None:
             ev["papers"] = sum(1 for s in studies if not s.get("vendor") and not s.get("bg"))
         for v in p.get("variants") or []:
             if v["name"].endswith("CXR3"):
-                todo = sum(1 for s in studies if "요약 미작성" in (s.get("result") or ""))
+                todo = sum(1 for s in studies if "결과 미기재" in (s.get("result") or ""))
                 v["studies"], v["studies_extra"] = len(studies) - todo, todo

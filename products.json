@@ -58,12 +58,13 @@
       "venue": "NIHR Health Technology Assessment",
       "year": 2025,
       "design": "체계적 문헌고찰 (AVIEW LCS+ 포함)",
-      "result": "AI 보조 시 판독 민감도 향상, 근거 질은 제한적",
+      "result": "포함 연구 27편 모두 편향 위험 높음. AI 보조 시 판독 민감도 향상, 24편이 후향 자료",
       "url": "https://doi.org/10.3310/jytw8921",
-      "plain": "영국 NIHR이 CT 폐결절 AI 제품 연구들을 모아 평가한 체계적 문헌고찰입니다(AVIEW LCS+ 포함). AI 보조 시 판독 민감도가 높아졌지만, 근거의 질은 제한적이라고 결론냈습니다.",
+      "plain": null,
       "expert": "포함 연구 대부분이 후향·소규모이고 제품별 근거가 고르지 않습니다. 환자 결과나 비용 효과 근거는 부족합니다.",
       "doi": "10.3310/jytw8921",
-      "biblio_checked": "2026-12-15"
+      "biblio_checked": "2026-12-15",
+      "n": "연구 27편"
      },
      {
       "title": "Histological proven AI performance in the UKLS CT lung cancer screening study: Potential for workload reduction",
@@ -227,10 +228,10 @@
     ]
    },
    "technical": {
-    "input_format": null,
+    "input_format": "DICOM 흉부 CT (식약처 제허 25-184호)",
     "output": "결절 검출·크기 측정, Lung-RADS 기준 악성 의심/음성, 결절 변화 비교·VDT(체적 배가 시간)",
     "output_format": "Report, Secondary Capture, GSPS (PACS 전송)",
-    "processing_time": null,
+    "processing_time": "1–10 min",
     "population": "Adults (low-dose chest CT)",
     "key_features": [
      "고형·아고형 결절 검출",
@@ -262,7 +263,16 @@
      }
     ],
     "mailink_status": "연동 완료",
-    "training_n": "흉부 CT 888건 (결절 1,186개, 공개 데이터 LUNA16)"
+    "training_n": "흉부 CT 888건 (결절 1,186개, LUNA16)",
+    "limits": {
+     "training": "결절 검출 모델 기준. 제품 전체의 학습 규모는 미공개",
+     "processing_time": "AVIEW LCS+ 기준. 업체 제공 정보 (Grand Challenge AI for Radiology)",
+     "deployment": "AVIEW LCS+ 기준. 업체 제공 정보 (Grand Challenge AI for Radiology)",
+     "trigger": "AVIEW LCS+ 기준. 업체 제공 정보 (Grand Challenge AI for Radiology)",
+     "mfds_perf": "허가를 위한 최소 기준이며 실제 성능값이 아님"
+    },
+    "deployment": "Cloud-based, Hybrid solution, Locally on dedicated hardware, Locally virtualized (virtual machine, docker)",
+    "trigger": "Automatically (right after the image acquisition), On demand"
    },
    "market": {
     "on_market_since": null
@@ -358,40 +368,43 @@
       "version": "CXR3 (v3.x)",
       "version_detail": "v3.1.2.0",
       "plain": "영국 1차 진료 992건과 응급실 968건, 총 1,960건으로 흉부영상 전문의 2명의 판정을 기준으로 외부 검증했습니다. 10개 소견별 AUROC를 보고했습니다(v3.1.2.0).",
-      "expert": "소견마다 증례 수가 적은 항목이 있어 신뢰구간이 넓을 수 있습니다. 이전 버전 기준입니다.",
+      "expert": "소견마다 증례 수가 적은 항목이 있어 신뢰구간이 넓을 수 있습니다. 이전 버전 기준입니다. 본문에서 제품 확인: Lunit INSIGHT CXR v3.1.2.0.",
       "doi": "10.1016/j.crad.2022.08.129",
       "pmid": "36171164",
-      "biblio_checked": "2026-12-15"
+      "biblio_checked": "2026-12-15",
+      "product_used": "Lunit INSIGHT CXR v3.1.2.0"
      },
      {
       "title": "Impact of AI-assisted CXR analysis in detecting incidental lung nodules and lung cancers in non-respiratory outpatient clinics",
       "venue": "Frontiers in Medicine",
       "year": 2024,
       "design": "실사용 단일기관 연구",
-      "result": "비호흡기 외래에서 우연 결절·폐암 발견에 AI 기여",
+      "result": "CT 시행 512명 중 366명(71.5%)에서 실제 결절, 폐암 36명(7.0%) 확인",
       "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11335519/",
       "version": "버전 미기재 (CXR4 이전)",
       "version_detail": "2024 출판",
-      "plain": "호흡기 증상이 없는 외래 환자의 흉부 X-ray에서 AI가 우연히 폐결절과 폐암을 찾아낸 사례를 분석했습니다.",
+      "plain": null,
       "expert": "단일기관이고 대조군이 없어 AI 때문에 더 발견됐는지(효과 크기)를 알 수 없습니다.",
       "doi": "10.3389/fmed.2024.1449537",
       "pmid": "39170040",
-      "biblio_checked": "2026-12-15"
+      "biblio_checked": "2026-12-15",
+      "n": "AI 결절 검출 1,615명 (비호흡기 외래 40,191건 중)"
      },
      {
       "title": "Comparison of different Lunit INSIGHT CXR software versions when reading chest radiographs for tuberculosis",
       "venue": "PLOS Digital Health",
       "year": 2025,
       "design": "독립 버전 비교 (결핵)",
-      "result": "v3.9.0.1이 이전 버전보다 일부 성능 유의 향상. WHO 권고 결핵 CAD 3종 중 하나",
+      "result": "AUC v3.1.0.0 0.76 → v3.9.0.1 0.78(p=0.029). 기준점을 다시 맞추면 민감도·특이도 차이 없음",
       "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11999130/",
       "version": "CXR3 (v3.x)",
       "version_detail": "v3.9.0.1 vs 이전 v3 비교",
-      "plain": "결핵 판독에서 루닛 CXR 버전별 성능을 독립적으로 비교했습니다. v3.9.0.1이 이전 버전보다 일부 지표에서 유의하게 좋았습니다. WHO가 권고한 결핵 CAD 3종 중 하나입니다.",
+      "plain": null,
       "expert": "결핵에 한정된 결과입니다. CXR4(v4.x) 이후 버전은 포함되지 않았습니다.",
       "doi": "10.1371/journal.pdig.0000813",
       "pmid": "40233023",
-      "biblio_checked": "2026-12-15"
+      "biblio_checked": "2026-12-15",
+      "n": "2,708명 (결핵 10.3%)"
      },
      {
       "title": "Artificial intelligence-assisted chest radiograph interpretation in Role 2 military field hospital settings: a controlled experimental study",
@@ -790,6 +803,7 @@
       "expert": "소규모 판독자(수련의 5명) 후향 연구이며 증례 수가 초록에 없음. 본문에서 제품 확인: Lunit INSIGHT CXR v2.0.3.0.",
       "doi": "10.3390/diagnostics13061089",
       "biblio_checked": "2026-12-15",
+      "n": "흉부 X-ray 249건, 수련 영상의 5명",
       "product_used": "Lunit INSIGHT CXR v2.0.3.0"
      },
      {
@@ -1600,11 +1614,11 @@
      "정상 판별(normal flagging) 엔진"
     ],
     "deployment": "Cloud-based, Locally on dedicated hardware",
-    "training_n": "흉부 X-ray 약 22만 장 (v3.1.4 이상) · 약 100만 장 (허가 문서의 별도 항목)",
+    "training_n": "흉부 X-ray · CXR4 약 100만 장 · CXR3 약 22만 장",
     "training_data": "초기 개발 논문은 정상 54,221장(47,917명) + 이상 35,613장(14,102명), 단일기관",
     "integration": null,
     "mfds_perf": {
-     "v": "AUROC 0.85 이상 · 민감도 0.7 이상 · 특이도 0.7 이상 (v3.1.x 기준)",
+     "v": "CXR3: AUROC 0.85 이상 · 민감도·특이도 0.7 이상 / CXR4: AUROC 0.85 초과 · 민감도·특이도 0.7 초과 · 정상 소견 탐지 민감도 0.95 이상",
      "src": "식약처 허가사항 '성능' (제허 20-896호)"
     },
     "algorithm": {
@@ -1613,13 +1627,12 @@
     },
     "training_src": [
      {
-      "v": "흉부 X-ray 약 16만 장 (v3.1.2·3.1.3) / 약 22만 장 (v3.1.4 이상)",
+      "v": "CXR4 (v4.0.x): 흉부 X-ray 약 100만 장",
       "src": "식약처 허가사항 '성능' (제허 20-896호)"
      },
      {
-      "v": "흉부 X-ray 약 100만 장 (같은 문서의 별도 항목으로 적용 버전 표기 없음. CXR4 해당 여부는 제조사 확인 필요. 제조사 홈페이지도 100만 장 표기)",
-      "src": "식약처 허가사항 '성능' (제허 20-896호) · 제조사 홈페이지",
-      "url": "https://www.lunit.io/insight-cxr"
+      "v": "CXR3: v3.1.4 이상 약 22만 장 / v3.1.2·3.1.3 약 16만 장",
+      "src": "식약처 허가사항 '성능' (제허 20-896호)"
      },
      {
       "v": "흉부 X-ray 89,834장 (정상 54,221 + 이상 35,613, 단일기관) — 초기 버전 개발 논문",
@@ -1634,7 +1647,13 @@
      "제품명": "Lunit INSIGHT CXR (CXR3 v3.1.x · CXR4 v4.0.x 포함)"
     },
     "perf_pdf": "mfds/768_20-896.pdf",
-    "mailink_status": "연동 완료 (CXR3 v3.1.8 · CXR4 v4.0.1)"
+    "mailink_status": "연동 완료 (CXR3 v3.1.8 · CXR4 v4.0.1)",
+    "limits": {
+     "training": "기관·질환 구성 미공개. v3.1.2~3.1.3은 약 16만 장",
+     "mfds_perf": "허가를 위한 최소 기준이며 실제 성능값이 아님",
+     "deployment": "CXR4 문서는 Azure 기반 클라우드로 기재"
+    },
+    "trigger": "Automatically (DICOM Gateway 수신 시)"
    },
    "market": {
     "on_market_since": null
@@ -1738,35 +1757,47 @@
     "hta": null
    },
    "evidence": {
-    "papers": 18,
+    "papers": 15,
     "hair_url": null,
     "studies": [
      {
       "title": "Deep Learning-Based Computer-Aided Detection System for Multiclass Multiple Lesions on Chest Radiographs: Observers’ Performance Study",
       "venue": "RSNA 2018",
       "year": 2018,
-      "design": "후향·검증 연구 (제목 기준 자동 분류)",
-      "result": "요약 미작성. 원문 링크 참고",
+      "design": "후향 · 판독자 연구 (2주 간격, 학회 초록)",
+      "result": "결절 검출 FOM 0.916→0.942, 판독 시간 91.5분→79.1분. 간질성 음영은 0.922→0.900으로 감소",
       "url": "https://archive.rsna.org/2018/18020389.html",
-      "vendor_list": "뷰노"
+      "vendor_list": "뷰노",
+      "n": "학습 17,917장, 시험 200장, 판독자 9명",
+      "expert": "학회 초록이며 시험 영상이 200장으로 적습니다.",
+      "plain": null,
+      "lunit_list": "초록 확인"
      },
      {
       "title": "Deep Learning-Based Automatic Chest PA Screening System for Various Devices and Hospitals",
       "venue": "RSNA 2018",
       "year": 2018,
-      "design": "후향·검증 연구 (제목 기준 자동 분류)",
-      "result": "요약 미작성. 원문 링크 참고",
+      "design": "후향 · 한 병원에서 학습, 다른 병원에서 시험 (학회 초록)",
+      "result": "AUC 0.99, 민감도 97.6%, 특이도 97.9%",
       "url": "https://archive.rsna.org/2018/18019967.html",
-      "vendor_list": "뷰노"
+      "vendor_list": "뷰노",
+      "n": "흉부 X-ray 18,869장 (2개 병원)",
+      "expert": "학회 초록이며 제품 버전이 적혀 있지 않습니다.",
+      "plain": null,
+      "lunit_list": "초록 확인"
      },
      {
       "title": "Integrating Reinforcement Learning to Self Training for Pulmonary Nodule Segmentation in Chest X-rays",
       "venue": "NeurIPS 2018 ML4H Workshop",
       "year": 2018,
-      "design": "후향·검증 연구 (제목 기준 자동 분류)",
-      "result": "요약 미작성. 원문 링크 참고",
+      "design": "기술 연구 · 준지도학습",
+      "result": "표지 데이터 50%만으로 일반 U-Net과 같은 결절 분할 성능",
       "url": "https://arxiv.org/pdf/1811.08840",
-      "vendor_list": "뷰노"
+      "vendor_list": "뷰노",
+      "bg": "연구용 모델",
+      "doi": "10.48550/arXiv.1811.08840",
+      "plain": null,
+      "lunit_list": "초록 확인"
      },
      {
       "title": "Short-term Reproducibility of Pulmonary Nodule and Mass Detection in Chest Radiographs: Comparison among Radiologists and Four Different Computer-Aided Detections with Convolutional Neural Net",
@@ -1787,10 +1818,14 @@
       "title": "Evaluation of the Performance of Deep Learning Models Trained on a Combination of Major Abnormal Patterns on Chest Radiographs for Major Chest Diseases at International Multi-Centers",
       "venue": "RSNA 2019",
       "year": 2019,
-      "design": "후향·검증 연구 (제목 기준 자동 분류)",
-      "result": "요약 미작성. 원문 링크 참고",
+      "design": "후향 · 공개 데이터 시험 (학회 초록)",
+      "result": "3개 소견 모두 학습 시 AUC 결핵 0.79, 폐렴 0.82",
       "url": "https://archive.rsna.org/2019/19018810.html",
-      "vendor_list": "뷰노"
+      "vendor_list": "뷰노",
+      "n": "학습 8,786장, 시험 1,089장",
+      "bg": "연구용 모델",
+      "plain": null,
+      "lunit_list": "초록 확인"
      },
      {
       "title": "Deep Learning-based Detection System for Multiclass Lesions on Chest Radiographs: Comparison with Observer Readings",
@@ -1811,7 +1846,7 @@
       "venue": "RSNA 2020",
       "year": 2020,
       "design": "후향·검증 연구 (제목 기준 자동 분류)",
-      "result": "요약 미작성. 원문 링크 참고",
+      "result": "공개된 초록이 없어 결과 미기재",
       "url": "",
       "vendor_list": "뷰노"
      },
@@ -1820,7 +1855,7 @@
       "venue": "RSNA 2020",
       "year": 2020,
       "design": "후향·검증 연구 (제목 기준 자동 분류)",
-      "result": "요약 미작성. 원문 링크 참고",
+      "result": "공개된 초록이 없어 결과 미기재",
       "url": "",
       "vendor_list": "뷰노"
      },
@@ -1829,7 +1864,7 @@
       "venue": "RSNA 2021",
       "year": 2021,
       "design": "후향·검증 연구 (제목 기준 자동 분류)",
-      "result": "요약 미작성. 원문 링크 참고",
+      "result": "공개된 초록이 없어 결과 미기재",
       "url": "",
       "vendor_list": "뷰노"
      },
@@ -1868,10 +1903,13 @@
       "title": "PILLET-GAN: Pixel-Level Lesion Traversal Generative Adversarial Network for Pneumonia Localization",
       "venue": "MIDL 2022",
       "year": 2022,
-      "design": "후향·검증 연구 (제목 기준 자동 분류)",
-      "result": "요약 미작성. 원문 링크 참고",
+      "design": "기술 연구 · 공개 데이터(RSNA 폐렴)",
+      "result": "폐렴 부위 표시에서 비교 모델보다 우수 (수치는 초록에 없음)",
       "url": "https://proceedings.mlr.press/v172/kim22a/kim22a.pdf",
-      "vendor_list": "뷰노"
+      "vendor_list": "뷰노",
+      "bg": "연구용 모델",
+      "plain": null,
+      "lunit_list": "초록 확인"
      },
      {
       "title": "Utilizing Synthetic Nodules for Improving Nodule Detection in Chest Radiographs",
@@ -1892,7 +1930,7 @@
       "venue": "RSNA 2024",
       "year": 2024,
       "design": "후향·검증 연구 (제목 기준 자동 분류)",
-      "result": "요약 미작성. 원문 링크 참고",
+      "result": "공개된 초록이 없어 결과 미기재",
       "url": "https://vuno.co/publications/155",
       "vendor_list": "뷰노"
      },
@@ -1901,7 +1939,7 @@
       "venue": "Journal of Radiation Industry",
       "year": 2024,
       "design": "후향·검증 연구 (제목 기준 자동 분류)",
-      "result": "요약 미작성. 원문 링크 참고",
+      "result": "공개된 초록이 없어 결과 미기재",
       "url": "https://vuno.co/publications/142",
       "vendor_list": "뷰노"
      },
@@ -1909,17 +1947,21 @@
       "title": "Comparison of the Accuracy of Artificial Intelligence Software for the Detection of Pneumothorax on Chest Radiographs",
       "venue": "RSNA 2025",
       "year": 2025,
-      "design": "후향·검증 연구 (제목 기준 자동 분류)",
-      "result": "요약 미작성. 원문 링크 참고",
+      "design": "후향 · 독립 비교 (영국 옥스퍼드, 학회 발표)",
+      "result": "전체 제품 범위: 정확도 79.5~93.9%, 민감도 54.3~92.5%. 제품별 수치는 공개되지 않음",
       "url": "https://vuno.co/publications/200",
-      "vendor_list": "뷰노"
+      "vendor_list": "뷰노",
+      "n": "흉부 X-ray 394건, 상용 AI 9종",
+      "expert": "VUNO 제품의 개별 성능은 확인할 수 없습니다.",
+      "plain": null,
+      "lunit_list": "초록 확인"
      },
      {
       "title": "Real-World Performance of AI-Based Chest X-Ray Analysis for Incidental Detection of Interstitial Lung Disease: A Retrospective Study",
       "venue": "KATRDIC 2025 (한국결핵및호흡기학회)",
       "year": 2025,
       "design": "후향·검증 연구 (제목 기준 자동 분류)",
-      "result": "요약 미작성. 원문 링크 참고",
+      "result": "공개된 초록이 없어 결과 미기재",
       "url": "https://vuno.co/publications/194",
       "vendor_list": "뷰노"
      },
@@ -1928,7 +1970,7 @@
       "venue": "ECR 2026",
       "year": 2026,
       "design": "후향·검증 연구 (제목 기준 자동 분류)",
-      "result": "요약 미작성. 원문 링크 참고",
+      "result": "공개된 초록이 없어 결과 미기재",
       "url": "https://portal.myesr.org/esr/membership/publicposter/ef48d0f9-348e-443d-8a33-9f3f300e6f65/show",
       "vendor_list": "뷰노"
      },
@@ -1937,13 +1979,16 @@
       "venue": "ECR 2026",
       "year": 2026,
       "design": "후향·검증 연구 (제목 기준 자동 분류)",
-      "result": "요약 미작성. 원문 링크 참고",
+      "result": "공개된 초록이 없어 결과 미기재",
       "url": "https://portal.myesr.org/esr/membership/publicposter/a4ffca32-60b0-4603-a549-1f33e3ffff43/show",
       "vendor_list": "뷰노"
      }
     ],
     "metrics": {
-     "time": "의료진 판독 시간 18.85초→9.44초 (제조사 사이트, 원본 연구 미확인 · AI 처리시간 아님)"
+     "time": "의료진 판독 시간 18.85초→9.44초 (제조사 사이트, 원본 연구 미확인 · AI 처리시간 아님)",
+     "reader": "AUC 0.93→0.98, 민감도 80%→89%, 특이도 89.3%→96.6% (판독자 6명)",
+     "basis": "Radiology 2021, 228장",
+     "url": "https://doi.org/10.1148/radiol.2021202818"
     },
     "trials": [],
     "ctgov": [
@@ -2056,14 +2101,15 @@
       "results": false
      }
     ],
-    "level": "B"
+    "level": "B",
+    "headline": "AI 보조 시 AUC 0.93→0.98 · 민감도 80%→89% (Radiology 2021, 228장)"
    },
    "technical": {
     "input_format": "DICOM 흉부 X-ray, PACS 연동 (제조사 사이트)",
     "output": "소견별 존재 확률(%)·위치, 윤곽선·색상 표시",
     "output_format": null,
-    "processing_time": null,
-    "population": null,
+    "processing_time": "< 10 sec",
+    "population": "만 19세 이상 성인",
     "integration": null,
     "training_data": "한국·인도 4개 기관(영상센터·데이터 제공사·병원), 13개 이상 장비 제조사(GE·Philips·Fuji·Canon·Samsung·Siemens 등). 테스트셋은 학습셋과 다른 국가 자료로 독립 (FDA K241439)",
     "mfds_perf": {
@@ -2088,7 +2134,18 @@
     },
     "perf_pdf": "mfds/9004_19-551.pdf",
     "mailink_status": "연동 완료",
-    "training_n": "흉부 X-ray 약 120,000장 (6개 기관)"
+    "training_n": "흉부 X-ray 약 120,000장 (6개 기관)",
+    "limits": {
+     "training": "질환별 구성 미공개",
+     "processing_time": "FDA 허가 Triage 품목의 값 (평균 7.86초). 국내 제품의 측정값은 미공개",
+     "population": "국내 확증 임상 대상 기준",
+     "mfds_perf": "허가를 위한 최소 기준이며 실제 성능값이 아님"
+    },
+    "key_features": [
+     "5개 이상 소견 검출 및 존재 확률(%) 제시",
+     "결핵·폐렴 선별 정보 제공",
+     "심흉곽비(CTR) 선택 기능"
+    ]
    },
    "market": {
     "on_market_since": null
@@ -2158,22 +2215,11 @@
     "hta": "혁신의료기술 고시 확인"
    },
    "evidence": {
-    "papers": 7,
+    "papers": 6,
     "hair_url": null,
     "level": "B",
     "headline": "판독의 15명·1,000영상 연구: 비전문 판독의 민감도·정확도 향상",
     "studies": [
-     {
-      "title": "유방 초음파 AI 보조 판독 연구",
-      "venue": "Ultrasonography",
-      "year": null,
-      "n": "1,000영상, 판독의 15명",
-      "design": "판독자 연구",
-      "result": "비전임 영상의학과 의사 민감도·정확도 유의 향상, 특이도는 감소",
-      "url": "https://synapse.koreamed.org/articles/1516096725",
-      "plain": "유방 초음파 1,000영상을 판독의 15명이 AI 보조 유무로 판독했습니다. 비전임 영상의학과 의사의 민감도와 정확도는 유의하게 높아졌지만 특이도는 감소했습니다.",
-      "expert": "특이도 감소는 불필요한 조직검사 증가로 이어질 수 있습니다. 후향 판독자 연구입니다."
-     },
      {
       "title": "유방 초음파 AI 파일럿 연구 (연세대)",
       "venue": "연세대 기관저장소",
@@ -2200,13 +2246,14 @@
       "title": "Effect of an annotation-free AI system for simultaneous detection and diagnosis on breast ultrasonography: MRMC study",
       "venue": "Ultrasonography",
       "year": 2026,
-      "design": "다판독자 다증례 연구",
-      "result": "다양한 의료인의 진단 성능 유의 향상 (학습 67만 장)",
+      "design": "후향 · 다판독자 연구 (2주 휴약)",
+      "result": "AI 보조 시 AULROC 0.864→0.910, 민감도 85.3%→95.0%, 정확도 82.3%→85.7%. 내과계 의사·방사선사의 특이도는 감소",
       "url": "https://www.e-ultrasonography.org/journal/view.php?doi=10.14366%2Fusg.26033",
-      "plain": "여러 의료인이 같은 유방 초음파를 AI 보조 유무로 판독한 다판독자 연구로, AI 보조 시 진단 성능이 유의하게 향상됐습니다.",
+      "plain": null,
       "expert": "후향 판독 실험입니다. 학습 67만 장은 제조사 측 정보입니다. 본문에서 제품 확인: CadAI-B for Breast.",
       "doi": "10.14366/usg.26033",
       "biblio_checked": "2026-12-15",
+      "n": "영상 1,000장, 판독자 15명",
       "product_used": "CadAI-B for Breast"
      },
      {
@@ -2373,7 +2420,7 @@
     "output": "CadAI-score(0~100%), BI-RADS 범주, 병변 위치",
     "output_format": null,
     "processing_time": "≈ 0.02 sec / frame",
-    "population": null,
+    "population": "성인 여성",
     "key_features": [
      "유방 초음파 실시간 병변 분석",
      "악성 가능성 점수",
@@ -2406,7 +2453,11 @@
      "제품명": "CadAI-B for Breast"
     },
     "mailink_status": "연동 완료",
-    "training_n": "유방 초음파 67만 장 이상 (정지·동영상)"
+    "training_n": "유방 초음파 67만 장 이상",
+    "limits": {
+     "training": "기관별·악성/양성 구성 미공개",
+     "population": "판독자 연구 대상(19~89세) 기준"
+    }
    },
    "market": {
     "on_market_since": null
@@ -2692,8 +2743,8 @@
     "integration": null,
     "training_data": "임상 검증 데이터는 학습·튜닝·보정 데이터와 독립 (FDA K231470, K253796)",
     "mfds_perf": {
-     "v": "— (제허 23-36호 성능 문서 미확보. 기존 표기 AUROC>0.9 등은 Lunit INSIGHT MMG 제허 19-493호 문서 값이라 삭제)",
-     "src": "2026-12-15 재검증"
+     "v": "AUROC 0.9 초과 · 민감도 0.7 초과 · 특이도 0.7 초과",
+     "src": "식약처 허가사항 '성능' (제허 19-493호 문서의 Lunit INSIGHT DBT 항목)"
     },
     "algorithm": {
      "v": "딥러닝 기반 (구조 세부는 제허 23-36호 문서 확인 필요)",
@@ -2723,7 +2774,18 @@
      "제품명": "Lunit INSIGHT DBT"
     },
     "mailink_status": "연동 개발 중 · 2026년 5월 예정",
-    "training_n": "유방단층촬영(DBT) 약 18만 장 (다기관)"
+    "training_n": "유방단층촬영(DBT) 약 18만 장 (다기관)",
+    "limits": {
+     "training": "암·정상 구성 미공개",
+     "deployment": "MMG·DBT 공통 허가 문서(제허 19-493호) 기준",
+     "mfds_perf": "허가를 위한 최소 기준이며 실제 성능값이 아님. DBT 자체 허가(제허 23-36호) 문서는 미확보"
+    },
+    "deployment": "Cloud-based, On-premise",
+    "key_features": [
+     "DBT 유방암 의심 병변 위치 표시",
+     "병변별 Abnormality Score 0~100",
+     "이전 검사 최대 2회 점수 비교"
+    ]
    },
    "market": {
     "on_market_since": null
@@ -3049,14 +3111,15 @@
       "venue": "Radiology",
       "year": 2024,
       "design": "후향 · 외부 검증 · 영국 2개 기관 · 상용 AI 3종 비교",
-      "result": "단독 판독·인간 결합 판독 성능 비교 (초록 수치 대부분 누락, DL-3 민감도 58.9% 일부만 제시)",
+      "result": "단독 민감도 DL-1 64.8%·DL-2 56.7%·DL-3 58.9% vs 판독자 62.8%. 특이도 92.8~97.9% vs 96.5%",
       "url": "https://doi.org/10.1148/radiol.233147",
       "vendor_list": "루닛",
-      "plain": "영국 2개 기관의 2017년 연속 유방촬영 자료로 상용 딥러닝 알고리즘 3종을 단독 판독자 및 인간 판독자와 결합한 경우로 외부 검증했습니다. 단일 판독자 수준의 특이도 기준을 적용해 민감도와 특이도를 비교했습니다. 초록의 결과 수치가 대부분 잘려 있어 구체적 성능은 원문 확인이 필요합니다.",
-      "expert": "후향 연구이며 초록 결과가 누락되었고 알고리즘이 익명 처리되었습니다. 초록에 제품명이 없어 해당 제품 연구인지 원문 확인 필요.",
+      "plain": null,
+      "expert": "초록에서 제품명이 익명(DL-1~3)이라 루닛 수치를 특정할 수 없습니다.",
       "lunit_list": "초록 확인",
       "doi": "10.1148/radiol.233147",
-      "biblio_checked": "2026-12-15"
+      "biblio_checked": "2026-12-15",
+      "n": "26,722건 (검진암 332 · 간격암 174 · 다음 회차암 254)"
      },
      {
       "title": "Artificial Intelligence Algorithm for Subclinical Breast Cancer Detection",
@@ -3077,10 +3140,14 @@
       "title": "Artificial intelligence as an initial reader for double reading in breast cancer screening: a prospective initial study of 32,822 mammograms of the Egyptian population",
       "venue": "Egyptian Journal of Radiology and Nuclear Medicine",
       "year": 2024,
-      "design": "전향 연구 (제목 기준 자동 분류)",
-      "result": "요약 미작성. 원문 링크 참고",
+      "design": "전향 · 이집트 단일 검진센터 · 쌍판독 비교",
+      "result": "암 검출 영상의 1명+AI 1,324건 vs 영상의 2명 1,293건 (상대비 1.02)",
       "url": "https://www.lunit.io/ko/publication/artificial-intelligence-as-an-initial-reader-for-double-reading-in-breast-cancer-screening-a-prospective-initial-study-of-32822-mammograms-of-the-egyptian-population/",
-      "vendor_list": "루닛"
+      "vendor_list": "루닛",
+      "doi": "10.1186/s43055-024-01353-5",
+      "n": "검진 유방촬영 32,822건",
+      "lunit_list": "초록 확인",
+      "plain": null
      },
      {
       "title": "AI-integrated Screening to Replace Double Reading of Mammograms: A Population-wide Accuracy and Feasibility Study",
@@ -3315,7 +3382,7 @@
       "venue": "Journal of the Korean Society for Breast Screening",
       "year": 2023,
       "design": "후향·검증 연구 (제목 기준 자동 분류)",
-      "result": "요약 미작성. 원문 링크 참고",
+      "result": "공개된 초록이 없어 결과 미기재",
       "url": "https://www.lunit.io/ko/publication/one-on-one-comparison-between-conventional-cad-and-ai-cad-applied-to-screening-mammography/",
       "vendor_list": "루닛"
      },
@@ -3784,7 +3851,12 @@
      "제품명": "Lunit INSIGHT MMG (v1.1.x 등)"
     },
     "perf_pdf": "mfds/854_19-493.pdf",
-    "mailink_status": "연동 완료"
+    "mailink_status": "연동 완료",
+    "limits": {
+     "training": "암·정상 구성은 초기 개발 논문(170,230건)만 공개",
+     "mfds_perf": "허가를 위한 최소 기준이며 실제 성능값이 아님"
+    },
+    "deployment": "Cloud-based, On-premise"
    },
    "market": {
     "on_market_since": null
@@ -3951,11 +4023,15 @@
       "title": "Coronary Artery Calcifications and Major Adverse Cardiac Events after Radiation Therapy for Locally-Advanced Non-Small Cell Lung Cancer",
       "venue": "International Journal of Radiation Oncology, Biology, Physics",
       "year": 2026,
-      "design": "후향·검증 연구 (제목 기준 자동 분류)",
-      "result": "요약 미작성. 원문 링크 참고",
+      "design": "후향 · 미국 듀크대 (ASTRO 2026 학회 초록)",
+      "result": "전체 분석에서 석회화 300점 이상과 MACE 연관은 유의하지 않음(HR 1.98, p=0.073). 얇은 절편 CT에서만 유의(HR 2.60, p=0.032)",
       "url": "https://corelinesoft.com/en/publications/coronary-calcium-lung-cancer-radiotherapy-mace/",
       "vendor_list": "코어라인소프트",
-      "doi": "10.1016/j.ijrobp.2026.06.469"
+      "doi": "10.1016/j.ijrobp.2026.06.469",
+      "n": "275명 (전체 320명 중 석회화 평가 가능)",
+      "expert": "학회 초록이며 MACE가 27건으로 적습니다.",
+      "plain": null,
+      "lunit_list": "초록 확인"
      },
      {
       "title": "Prognostication and clinical opportunities with AI for coronary artery calcium: a scoping review",
@@ -3983,7 +4059,7 @@
     "input_format": null,
     "output": "관상동맥 칼슘 점수(Agatston·질량 점수), 위험 평가 관련 수치",
     "output_format": null,
-    "processing_time": null,
+    "processing_time": "57 sec (41–80 sec)",
     "population": null,
     "key_features": [
      "비조영 CT 관상동맥 석회 자동 분할",
@@ -4003,13 +4079,19 @@
     },
     "training_src": [
      {
-      "v": "관상동맥 CT 혈관조영(CCTA) 100명, 3개 제조사·6개 장비. 영상의학과 전문의가 확인한 표지로 비조영 CT 분할 모델 개발 (연구용 AVIEW CAC, 판매 버전의 추가 학습 여부는 미공개)",
+      "v": "관상동맥 CT 혈관조영(CCTA) 100명, 3개 제조사·6개 장비. 영상의학과 전문의가 표지 확인",
       "src": "논문 (Korean J Radiol 2021)",
       "url": "https://doi.org/10.3348/kjr.2021.0148"
      }
     ],
     "mailink_status": "연동 완료",
-    "training_n": "관상동맥 CT 혈관조영(CCTA) 100명"
+    "training_n": "관상동맥 CT 혈관조영(CCTA) 100명",
+    "limits": {
+     "training": "연구용 버전 기준. 판매 버전의 추가 학습 여부 미공개",
+     "processing_time": "연구용 버전을 일반 PC에서 측정한 값 (KJR 2021)",
+     "deployment": "유럽 연구의 사용 환경 기준 (J Nucl Cardiol 2023)"
+    },
+    "deployment": "Cloud-based"
    },
    "market": {
     "on_market_since": null
@@ -4246,8 +4328,12 @@
      }
     ],
     "mailink_status": "연동 완료",
-    "training_n": "심전도 1,677건 (426명, 초기 모델)",
-    "training_data": "허가 제품에 쓰인 최종 학습 데이터 규모는 공개되지 않음"
+    "training_n": "심전도 1,677건 (426명)",
+    "training_data": "허가 제품에 쓰인 최종 학습 데이터 규모는 공개되지 않음",
+    "limits": {
+     "training": "2021년 초기 모델 기준. 허가 제품의 최종 학습 규모 미공개",
+     "mfds_perf": "허가를 위한 최소 기준이며 실제 성능값이 아님"
+    }
    },
    "market": {
     "on_market_since": null
@@ -4358,13 +4444,22 @@
     "input_format_note": "12유도 심전도 (파일 형식 미공개)",
     "training_src": [
      {
-      "v": "12유도 심전도 425,051건으로 학습·검증, 별도 97,058건으로 시험 (심장나이 모델, 제품과 동일 모델인지 확인 필요)",
+      "v": "12유도 심전도 425,051건으로 학습·검증, 별도 97,058건으로 시험",
       "src": "논문 (Front Cardiovasc Med 2023)",
       "url": "https://doi.org/10.3389/fcvm.2023.1137892"
      }
     ],
     "mailink_status": "연동 완료",
-    "training_n": "심전도 425,051건 (관련 모델, 학습+검증)"
+    "training_n": "심전도 425,051건",
+    "limits": {
+     "training": "심장나이 논문 모델의 학습+검증 합계. 제품과 같은 모델인지 미확인",
+     "algorithm": "논문 모델 기준. 제품 적용 구조는 미공개"
+    },
+    "algorithm": {
+     "v": "심층신경망 (12유도 심전도 원신호로 심장나이 추정)",
+     "src": "논문 (Front Cardiovasc Med 2023)",
+     "url": "https://doi.org/10.3389/fcvm.2023.1137892"
+    }
    },
    "market": {
     "on_market_since": null
@@ -4479,7 +4574,7 @@
     "output": "좌심실 수축기능 저하(LVEF<40%) 위험 점수, 50점 기준 고·저위험",
     "output_format": null,
     "processing_time": null,
-    "population": null,
+    "population": "좌심실 수축기능 저하 심부전 의심 환자",
     "key_features": [
      "심전도로 HFrEF 위험 선별",
      "위험 점수 0~100"
@@ -4488,7 +4583,7 @@
     "input_format_note": "12유도 심전도 (파일 형식 미공개)",
     "training_src": [
      {
-      "v": "심전도 임상 데이터 4만6천 건 이상 (SmartECG 제품군 전체 수치, EF 전용 아님)",
+      "v": "심전도 임상 데이터 4만 6천 건 이상",
       "src": "보도자료 (머니투데이)",
       "url": "https://www.mt.co.kr/tech/2025/11/25/2025111007453426455"
      }
@@ -4503,7 +4598,10 @@
      "src": "식약처 의료기기안심책방 '디지털의료기기 제조품목허가(인증·신고) 대장' (2026-11-09 기준) 사용목적"
     },
     "mailink_status": "연동 완료",
-    "training_n": "심전도 4만 6천 건 이상 (SmartECG 제품군 전체, 보도)"
+    "training_n": "심전도 4만 6천 건 이상",
+    "limits": {
+     "training": "SmartECG 제품군 전체 수치(보도). EF 전용 규모는 미공개"
+    }
    },
    "market": {
     "on_market_since": null
@@ -4553,7 +4651,7 @@
     "input_data": "안저 사진",
     "body_part": "망막, 안저",
     "disease": "경동맥 죽상경화증, 관상동맥석회화증",
-    "task": null
+    "task": "안저 영상 기반 경동맥 죽상경화·관상동맥 석회화 위험 예측"
    },
    "regulatory": {
     "kr_status": "허가",
@@ -4605,10 +4703,10 @@
    },
    "technical": {
     "input_format": "안저 영상, DICOM 규약 전송 (ARK BRIDGE 신고 제신 26-14호에 상호운용기기로 명시)",
-    "output": "DL-FAS 점수 (0~1), 심혈관 위험 범주",
+    "output": "DL-FAS 점수(0~100), 경동맥 죽상경화·관상동맥 석회화 위험(높음/낮음)",
     "output_format": null,
     "processing_time": null,
-    "population": null,
+    "population": "건강검진 성인 (30–80세)",
     "key_features": [
      "안저 사진으로 경동맥 죽상경화 예측",
      "심혈관 사망 위험 층화"
@@ -4638,7 +4736,12 @@
      "제품명": "XAIMED Retina AI DL-FAS"
     },
     "perf_pdf": "mfds/686_24-436.pdf",
-    "mailink_status": "연동 완료"
+    "mailink_status": "연동 완료",
+    "limits": {
+     "training": "단일기관 개발 논문 기준. 허가 버전의 추가 학습 여부 미공개",
+     "population": "개발 연구 대상 기준",
+     "mfds_perf": "허가를 위한 최소 기준이며 실제 성능값이 아님"
+    }
    },
    "market": {
     "on_market_since": null
@@ -4671,7 +4774,7 @@
    "general": {
     "input_data": "뇌 MRI",
     "body_part": "뇌",
-    "disease": null,
+    "disease": "알츠하이머병 등 퇴행성 뇌질환 관련 뇌 위축",
     "task": "뇌 위축 정량분석",
     "vendor_url": "https://iheuron.com/en/contents/neurodegenerative_ad",
     "vendor_note": "MR 영상에서 뇌 98개 영역 분할·위축 정량, 나이 대비 위축 분석, 부피·피질 두께 분석, 리포트. 입력에 PET 언급 없음. MFDS·대만 FDA·HSA 표기"
@@ -4734,20 +4837,20 @@
     "integration": null,
     "input_format_note": "뇌 MRI (제조사 사이트, PET 언급 없음)",
     "mfds_names": {
-     "품목명": "뇌 영상 분석 소프트웨어",
-     "등급": "2",
-     "모델명": "AD-AWC03",
-     "제품명": "Veuorn-Brain-pAb3"
+     "제품명": "Heuron AD"
     },
     "training_src": [
      {
-      "v": "학습 데이터 규모 공개 자료 없음 — 확인 범위: 제조사 홈페이지·보도·논문·FDA/식약처 공개 문서 (2026-12-15). 제조사 문의 필요 · 참고: 휴런 홈페이지의 단일기관 411건·758건 표기는 ELVO·ASPECTS 제품 것",
-      "src": "제조사 홈페이지 확인",
+      "v": "3D 뇌 MRI (98개 영역 자동 분할)",
+      "src": "제조사 홈페이지",
       "url": "https://www.iheuron.com/contents/neurodegenerative_ad"
      }
     ],
     "mailink_status": "연동 개발 전",
-    "training_n": "공개 자료 없음 (제조사 확인 필요)"
+    "training_n": "3D 뇌 MRI",
+    "limits": {
+     "training": "영상 종류만 확인. 학습 건수·기관 미공개"
+    }
    },
    "market": {
     "on_market_since": null
@@ -4867,6 +4970,7 @@
       "vendor_list": "휴런",
       "doi": "10.1186/s41747-026-00832-w",
       "pmid": "43034231",
+      "n": "180명 (퇴행성 84 · 비퇴행성 96), 영상의 4명",
       "plain": null,
       "lunit_list": "초록 확인"
      },
@@ -5014,12 +5118,14 @@
       "title": "Correlation Between Neuromelanin-Sensitive MRI and 18F-FP-CIT PET in Early-Stage Parkinson’s Disease: Utility of a Voxel-Wise Analysis by Using High-Spatial-Resolution MRI",
       "venue": "Journal of Clinical Neurology",
       "year": 2023,
-      "design": "후향·검증 연구 (제목 기준 자동 분류)",
-      "result": "요약 미작성. 원문 링크 참고",
+      "design": "후향 · 상관 분석",
+      "result": "신경멜라닌 MRI 대비율과 도파민 운반체 PET 섭취가 유의하게 상관",
       "url": "https://iheuron.com/contents/resources_publications_detail?no=38",
       "vendor_list": "휴런",
       "bg": "영상기법 연구 (AI 제품 성능 아님)",
-      "doi": "10.3988/jcn.2022.0147"
+      "doi": "10.3988/jcn.2022.0147",
+      "plain": null,
+      "lunit_list": "초록 확인"
      },
      {
       "title": "A prospective multi-centre study of susceptibility map-weighted MRI for the diagnosis of neurodegenerative parkinsonism",
@@ -5176,7 +5282,7 @@
     ]
    },
    "technical": {
-    "input_format": null,
+    "input_format": "DICOM 3D 뇌 MRI (식약처 제허 21-257호)",
     "output": "나이그로좀 영역 시각화, 도파민 신경세포 변성 유무, 흑질 고신호 정량",
     "output_format": null,
     "processing_time": null,
@@ -5215,7 +5321,11 @@
     },
     "perf_pdf": "mfds/820_21-257.pdf",
     "mailink_status": "연동 개발 전",
-    "training_n": "뇌 MRI 350명 · 11,200장 (2개 기관)"
+    "training_n": "뇌 MRI 350명 · 11,200장 (2개 기관)",
+    "limits": {
+     "training": "2014~2018년 국내 2개 기관 자료에 한정",
+     "mfds_perf": "허가를 위한 최소 기준이며 실제 성능값이 아님"
+    }
    },
    "market": {
     "on_market_since": null
@@ -5271,7 +5381,7 @@
    "category": "신경",
    "general": {
     "input_data": "뇌 CT, CTA, 뇌CTA 영상",
-    "body_part": null,
+    "body_part": "뇌혈관",
     "disease": "뇌동맥류",
     "task": "비파열 뇌동맥류 검출·위치 표시"
    },
@@ -5289,25 +5399,31 @@
     "papers": 0,
     "hair_url": null,
     "level": "C",
-    "headline": "의료진 민감도 10%p 이상 향상, 3mm 미만 동맥류 +18%p",
+    "headline": "확증 임상 872건 단독 AUC 0.858 · 3mm 미만 민감도 74.6% (제조사 공개)",
     "studies": [
      {
       "title": "뇌동맥류 AI 확증 임상시험 (서울대병원·아주대병원)",
       "venue": "식약처 허가 임상",
       "year": 2025,
-      "design": "다기관 · AI 보조 판독 비교",
-      "result": "의료진 민감도 10%p 이상 향상, 3mm 미만 소형 동맥류 약 18%p 향상",
-      "url": "https://www.asiae.co.kr/en/article/2025081908084828169",
+      "design": "다기관(2개 병원) · 무작위 교차 판독 연구",
+      "result": "단독 AUC 0.8575. 3mm 미만 민감도 74.57%, 10mm 이상 100%. AI 보조 시 비영상의학과 의사 민감도 +22.28%p",
+      "url": "https://www.purple-ai.co",
       "vendor": true,
-      "plain": "서울대병원·아주대병원 허가 임상에서 AI 보조 시 의료진 민감도가 10%p 이상, 3mm 미만 소형 동맥류는 약 18%p 높아졌습니다.",
-      "expert": "허가 임상 결과로 논문이 공개되지 않았고 대상 수 등 세부 정보가 없습니다."
+      "plain": "뇌동맥류 AI를 872건으로 평가했습니다. 단독 AUC는 0.8575, 3mm 미만 동맥류 민감도는 74.57%였습니다.",
+      "expert": "제조사 홈페이지 공개 수치이며 동료심사 논문은 확인되지 않았습니다.",
+      "n": "872건",
+      "dt": "VND"
      }
     ],
     "notes": "근거 수준 C: 공개 자료가 식약처 허가 임상(판독의 민감도 +10%p) 1건뿐이며 동료심사 논문은 미확인",
     "version_note": "maiLink 연동 제품은 Medical Insight 계열. Hyper Insight(Triage, FDA K240353) 명의 자료는 다른 제품 자료일 수 있음",
     "metrics": {
-     "other": "민감도 +10%p (AI 보조)",
-     "basis": "의료진 판독 비교"
+     "other": "3mm 미만 민감도 74.57% · 10mm 이상 100%",
+     "basis": "확증 임상 872건",
+     "auroc": 0.858,
+     "reader": "비영상의학과 의사 민감도 +22.28%p",
+     "url": "https://www.purple-ai.co",
+     "vendor": true
     }
    },
    "technical": {
@@ -5315,7 +5431,7 @@
     "output": "뇌동맥류 의심 부위 위치 표시",
     "output_format": null,
     "processing_time": null,
-    "population": null,
+    "population": "뇌동맥류 의심 환자",
     "key_features": [
      "CTA 뇌동맥류 자동 검출",
      "3mm 미만 소형 동맥류 검출"
@@ -5324,8 +5440,8 @@
     "input_format_note": "뇌 CT 혈관조영(CTA)",
     "training_src": [
      {
-      "v": "학습 데이터 규모 공개 자료 없음 — 확인 범위: 제조사 홈페이지·보도·논문·FDA/식약처 공개 문서 (2026-12-15). 제조사 문의 필요 · 참고: 보도된 뇌CT 10만 장은 뇌출혈 제품 수치",
-      "src": "조사 결과"
+      "v": "뇌 CT 혈관조영(CTA)",
+      "src": "식약처 허가 사용목적 (D 제허 25-5호)"
      }
     ],
     "mfds_names": {
@@ -5334,7 +5450,10 @@
      "등급": "3"
     },
     "mailink_status": "연동 완료 · 통합 리포트 개발 중 (제조사)",
-    "training_n": "공개 자료 없음 (제조사 확인 필요)"
+    "training_n": "뇌 CT 혈관조영(CTA)",
+    "limits": {
+     "training": "영상 종류만 확인. 학습 건수 미공개. 872건은 확증 임상 규모이며 학습 데이터가 아님"
+    }
    },
    "market": {
     "on_market_since": null
@@ -5386,7 +5505,7 @@
     "input_data": "뇌 CT",
     "body_part": "뇌",
     "disease": "두개내출혈, 뇌출혈",
-    "task": null
+    "task": "비조영 뇌 CT 뇌출혈 의심 부위 검출·확률 제시"
    },
    "regulatory": {
     "kr_status": "허가",
@@ -5445,6 +5564,21 @@
       "biblio_checked": "2026-12-15",
       "n": "288명(해면상혈관종 173, 뇌내출혈 115), 판독자 6명",
       "product_used": "Medical Insight+ Brain Hemorrhage"
+     },
+     {
+      "title": "Impact of a computed tomography-based artificial intelligence software on radiologists' workflow for detecting acute intracranial hemorrhage",
+      "venue": "Diagnostic and Interventional Radiology",
+      "year": 2025,
+      "n": "뇌 CT 956건",
+      "design": "후향 · 단일기관 도입 전후 비교 (Hyper Insight-ICH v2.0.1)",
+      "result": "뇌출혈 판독 순서 중앙값 7.25→1.5번째로 단축(P<0.001). 정확도·민감도·특이도 차이 없음",
+      "doi": "10.4274/dir.2025.253301",
+      "pmid": "40622194",
+      "url": "https://doi.org/10.4274/dir.2025.253301",
+      "bg": "같은 제조사의 다른 품목 (Hyper Insight-ICH)",
+      "plain": "AI 도입 후 뇌출혈 환자의 CT를 더 먼저 읽게 됐습니다(중앙값 7.25번째→1.5번째). 판독 정확도는 변하지 않았습니다.",
+      "expert": "연동 제품이 아닌 Hyper Insight-ICH를 사용한 연구입니다.",
+      "biblio_checked": "2026-12-15"
      }
     ],
     "version_note": "maiLink 연동 제품은 Medical Insight 계열. Hyper Insight(Triage, FDA K240353) 명의 자료는 다른 제품 자료일 수 있음",
@@ -5460,15 +5594,15 @@
    },
    "technical": {
     "input_format": "비조영 뇌 CT (DICOM)",
-    "output": "두개내출혈 의심 알림 (트리아지)",
+    "output": "뇌출혈 의심 부위 위치, 뇌출혈 판정 확률",
     "output_format": null,
-    "processing_time": "A few seconds (manufacturer)",
+    "processing_time": "슬라이스당 1초 이내",
     "population": null,
     "key_features": [
-     "비조영 뇌 CT 두개내출혈 검출",
-     "응급 판독 우선순위 알림"
+     "비조영 뇌 CT 뇌출혈 의심 부위 검출",
+     "뇌출혈 위치와 판정 확률 표시"
     ],
-    "deployment": "Cloud-based",
+    "deployment": "On-premise (병원 내 설치, PACS 연동)",
     "integration": null,
     "mfds_perf": {
      "v": "AUC 0.9 이상 · 환자 단위 민감도 85% 이상 · 특이도 85% 이상 · 슬라이스당 1초 이내",
@@ -5497,7 +5631,13 @@
     },
     "perf_pdf": "mfds/493_21-720.pdf",
     "mailink_status": "연동 완료",
-    "training_n": "뇌 CT 1,208명 + 공개 데이터 약 70만 장"
+    "training_n": "뇌 CT 1,208명 + 공개 데이터 약 70만 장",
+    "limits": {
+     "training": "공개 데이터의 출처·구성 미기재",
+     "processing_time": "허가 기준값. 제조사 발표 평균 16.39초는 다른 품목(Hyper Insight-ICH) 기준",
+     "deployment": "허가 문서(제허 21-720호) 기준",
+     "mfds_perf": "허가를 위한 최소 기준이며 실제 성능값이 아님"
+    }
    },
    "market": {
     "on_market_since": null
@@ -5537,9 +5677,9 @@
    "category": "신경",
    "general": {
     "input_data": "뇌 CT",
-    "body_part": null,
+    "body_part": "뇌",
     "disease": "뇌졸중, 뇌경색",
-    "task": null
+    "task": "비조영 뇌 CT 급성 뇌경색 의심 부위 검출·확률 제시"
    },
    "regulatory": {
     "kr_status": "허가",
@@ -5584,11 +5724,11 @@
     }
    },
    "technical": {
-    "input_format": null,
+    "input_format": "DICOM 비조영 뇌 CT (식약처 제허 24-61호)",
     "output": "급성 뇌경색 의심 병변 위치 표시",
     "output_format": null,
-    "processing_time": null,
-    "population": null,
+    "processing_time": "슬라이스당 1초 이내",
+    "population": "급성 뇌경색 의심 환자",
     "key_features": [
      "5mL 이하 소형 급성 뇌경색 검출",
      "비조영 CT만으로 분석"
@@ -5619,7 +5759,12 @@
     ],
     "mailink_status": "연동 완료",
     "training_n": "뇌 CT 71,534장 · 1,972명 (2개 기관)",
-    "training_data": "판독자 시험 917례와 외부 검증 1,400명은 학습 데이터와 별도"
+    "training_data": "판독자 시험 917례와 외부 검증 1,400명은 학습 데이터와 별도",
+    "limits": {
+     "training": "두꺼운 절편 영상이 많아 얇은 절편에서 소형 병변 민감도가 낮음(논문 기재)",
+     "processing_time": "허가 기준값. 연구에서 PACS 결과 확인까지 평균 65.5초 추가 소요",
+     "mfds_perf": "허가를 위한 최소 기준이며 실제 성능값이 아님"
+    }
    },
    "market": {
     "on_market_since": null
@@ -5737,7 +5882,17 @@
     "perf_pdf": "mfds/941_21-974.pdf",
     "mailink_status": "연동 완료",
     "training_n": "안저 영상 약 7만 장 (2,300명, 부산대병원)",
-    "training_data": "안과 전문의가 같은 영상을 3회 표지하고, 질환별 전문의 3명의 판정이 모두 일치한 영상만 사용"
+    "training_data": "안과 전문의가 같은 영상을 3회 표지하고, 질환별 전문의 3명의 판정이 모두 일치한 영상만 사용",
+    "limits": {
+     "training": "단일기관·단일 안저카메라(Kowa) 자료",
+     "mfds_perf": "허가를 위한 최소 기준이며 실제 성능값이 아님",
+     "deployment": "허가 문서(제허 21-974호) 기준"
+    },
+    "deployment": "Web-based (분석 서버)",
+    "mfds_perf": {
+     "v": "정확도 0.85 이상 (3개 질환 공통) · 민감도/특이도: 황반변성 0.75/0.87, 당뇨망막병증 0.81/0.81, 녹내장 0.70/0.75 이상",
+     "src": "식약처 허가사항 '성능' (제허 21-974호)"
+    }
    },
    "market": {
     "on_market_since": null
@@ -5789,7 +5944,7 @@
     "input_data": "안저 사진",
     "body_part": "망막",
     "disease": "당뇨병성 망막병증, 황반변성, 녹내장, 망막앞막",
-    "task": null
+    "task": "안저 영상 기반 4개 안질환 유무 판별"
    },
    "regulatory": {
     "kr_status": "허가",
@@ -5849,7 +6004,7 @@
     "input_format_note": "안저카메라 영상 (형식 미공개)",
     "training_src": [
      {
-      "v": "안저 영상 약 100만 장, 서울대병원 협업 (제조사 주장, 독립 검증 없음)",
+      "v": "안저 영상 약 100만 장 (서울대병원 협업)",
       "src": "제조사 홈페이지",
       "url": "https://pie-healthcare.com/"
      }
@@ -5860,7 +6015,18 @@
      "등급": "3"
     },
     "mailink_status": "연동 완료",
-    "training_n": "안저 영상 약 100만 장 (제조사 발표)"
+    "training_n": "안저 영상 약 100만 장",
+    "limits": {
+     "training": "제조사 발표. 독립 검증 없음",
+     "algorithm": "REMEDIS 논문 기준. 제품과 같은 시스템인지 미확인",
+     "deployment": "REMEDIS 논문 기준. 제품과 같은 시스템인지 미확인"
+    },
+    "algorithm": {
+     "v": "Swin-Large 기반 다중 질환 분류 + Grad-CAM 시각화",
+     "src": "논문 (AAAI 2026, REMEDIS)",
+     "url": "https://doi.org/10.1609/aaai.v40i47.41470"
+    },
+    "deployment": "Cloud-based (SaaS)"
    },
    "market": {
     "on_market_since": null
@@ -5978,10 +6144,14 @@
       "title": "A Comparative Study of Automatic Hand Bone Age Assessment Systems",
       "venue": "RSNA 2017",
       "year": 2017,
-      "design": "후향·검증 연구 (제목 기준 자동 분류)",
-      "result": "요약 미작성. 원문 링크 참고",
+      "design": "후향 · 단일기관 개발 연구 (학회 초록)",
+      "result": "판독의와 평균 차이 −0.01년, RMSE 0.94년 (남 1.15 · 여 0.77)",
       "url": "https://archive.rsna.org/2017/17040815.html",
-      "vendor_list": "뷰노"
+      "vendor_list": "뷰노",
+      "n": "손 X-ray 18,940장 (학습 90%·검증 10%)",
+      "expert": "초기 모델의 내부 검증 결과입니다.",
+      "plain": null,
+      "lunit_list": "초록 확인"
      },
      {
       "title": "Re-Assessment of Applicability of Greulich and Pyle-Based Bone Age to Korean Children Using Manual and Deep Learning-Based Automated Method",
@@ -6103,13 +6273,17 @@
     "perf_pdf": "mfds/508_18-360.pdf",
     "training_src": [
      {
-      "v": "국내 1개 기관(서울아산병원) 좌측 수부 X-ray 18,940장으로 학습 (선행 개발 연구(VUNO 시기), 2차 기사 인용)",
-      "src": "논문 (AJR 2017, Kim et al.) 소개 기사(AuntMinnie)",
-      "url": "https://www.auntminnie.com/imaging-informatics/artificial-intelligence/article/15618278/ai-algorithm-speeds-up-assessment-of-bone-age"
+      "v": "서울아산병원 좌측 손 X-ray 18,940장 (2012~2015년, 학습 90%·검증 10%)",
+      "src": "학회 초록 (RSNA 2017)",
+      "url": "https://archive.rsna.org/2017/17040815.html"
      }
     ],
     "mailink_status": "연동 완료",
-    "training_n": "손 X-ray 18,940장 (서울아산병원)"
+    "training_n": "손 X-ray 18,940장 (서울아산병원)",
+    "limits": {
+     "training": "단일기관 초기 모델 기준. 이 중 90%를 학습에 사용",
+     "mfds_perf": "허가를 위한 최소 기준이며 실제 성능값이 아님"
+    }
    },
    "market": {
     "on_market_since": "2018-05 (VUNO Med-BoneAge 기준)"
@@ -6188,7 +6362,7 @@
     }
    },
    "technical": {
-    "input_format": "기립 척추 전후방 X-ray (DICOM 추정)",
+    "input_format": "PNG, JPG, DICOM 기립 척추 전후방 X-ray (식약처 제인 24-1177호)",
     "output": "Cobb's angle, Risser grade, 시각화 결과",
     "output_format": null,
     "processing_time": "≈ 1.1 sec",
@@ -6220,7 +6394,12 @@
     },
     "perf_pdf": "mfds/536_24-1177.pdf",
     "mailink_status": "연동 완료",
-    "training_n": "기립 척추 X-ray 약 500장 (1개 기관)"
+    "training_n": "기립 척추 X-ray 약 500장 (1개 기관)",
+    "limits": {
+     "training": "단일기관 소규모 자료",
+     "mfds_perf": "허가를 위한 최소 기준이며 실제 성능값이 아님"
+    },
+    "deployment": "On-premise (내부망 서버)"
    },
    "market": {
     "on_market_since": null
@@ -6285,16 +6464,17 @@
     "studies": []
    },
    "technical": {
-    "input_format": "범용 초음파 영상 (DCM, PNG, JPEG) — 같은 회사 MaiT-View 신고(제신 26-71호) 기준, 확인 필요",
-    "output": null,
+    "input_format": "DICOM, PNG, JPEG 초음파 영상 (식약처 D 제신 26-71호, MaiT-View)",
+    "output": "고관절 α각·β각, 대퇴골두 피복률(containment)",
     "output_format": null,
     "processing_time": null,
     "population": "영아",
     "key_features": [
-     "영아 고관절 초음파 자동 분석",
-     "DDH 선별"
+     "Graf 방법 기반 골성 비구각 자동 측정",
+     "촬영 품질(Scan Quality) 표시",
+     "DDH 선별 보조"
     ],
-    "training_n": "고관절 초음파 4만 2천 장 (제조사 발표)",
+    "training_n": "고관절 초음파 42,000장",
     "training_data": "국내 아동 환자, 다양한 초음파 기기로 수집한 데이터셋 4만 2천 장 (출처: 제조사 홈페이지 https://maithealth.com, 2026-12-15 확인)",
     "integration": null,
     "training_src": [
@@ -6309,7 +6489,10 @@
      "모델명": "MaiT-View 1.0",
      "등급": "1"
     },
-    "mailink_status": "연동 완료"
+    "mailink_status": "연동 완료",
+    "limits": {
+     "training": "제조사 발표. 기관 수·이상 소견 비율 미공개"
+    }
    },
    "market": {
     "on_market_since": null
@@ -6377,7 +6560,7 @@
     "studies": []
    },
    "technical": {
-    "input_format": "X-ray (DCM, PNG, JPG, JPEG) (식약처 신고 제신 26-125호 기준)",
+    "input_format": "DICOM, PNG, JPG X-ray (제조사 체험판 기준)",
     "output": "발·발목 뼈 시각화, 각도 정보",
     "output_format": null,
     "processing_time": null,
@@ -6385,13 +6568,21 @@
     "integration": null,
     "training_src": [
      {
-      "v": "학습 데이터 규모 공개 자료 없음 — 확인 범위: 제조사 홈페이지·보도·논문·FDA/식약처 공개 문서 (2026-12-15). 제조사 문의 필요 · 제조사 홈페이지 Training Dataset 항목은 데이터 종류(영상·처방·임상정보)만 표기",
+      "v": "발·발목 X-ray",
       "src": "제조사 홈페이지",
       "url": "https://maithealth.com/solution"
      }
     ],
     "mailink_status": "연동 완료",
-    "training_n": "공개 자료 없음 (제조사 확인 필요)"
+    "training_n": "발·발목 X-ray",
+    "limits": {
+     "training": "영상 종류만 확인. 학습 장수 미공개. 제조사의 X-ray 49,511장은 회사 전체 실적이며 학습 규모가 아님",
+     "key_features": "제조사 설명 기준"
+    },
+    "key_features": [
+     "발·발목 정렬 각도 자동 분석",
+     "평발·요족·무지외반증 관련 지표 제공"
+    ]
    },
    "market": {
     "on_market_since": null
@@ -6460,14 +6651,14 @@
    },
    "technical": {
     "input_format": "하지 전장 X-ray DICOM (식약처 신고 제신 26-46호 기준)",
-    "output": "하지 정렬 시각화, 각도 정보",
+    "output": "HKA·MAD 등 하지 정렬 지표, 다리 길이, 무릎 관절염(KL) 등급",
     "output_format": null,
     "processing_time": null,
     "population": null,
     "integration": null,
     "training_src": [
      {
-      "v": "학습 데이터 규모 공개 자료 없음 — 확인 범위: 제조사 홈페이지·보도·논문·FDA/식약처 공개 문서 (2026-12-15). 제조사 문의 필요 · 제조사 홈페이지 Training Dataset 항목은 데이터 종류(영상·처방·임상정보)만 표기",
+      "v": "하지 전장 X-ray(Teleoroentgenogram)·EOS 영상",
       "src": "제조사 홈페이지",
       "url": "https://maithealth.com/solution"
      }
@@ -6482,7 +6673,15 @@
      "src": "식약처 의료기기안심책방 '디지털의료기기 제조품목허가(인증·신고) 대장' (2026-11-09 기준) 사용목적"
     },
     "mailink_status": "연동 완료",
-    "training_n": "공개 자료 없음 (제조사 확인 필요)"
+    "training_n": "하지 전장 X-ray·EOS",
+    "limits": {
+     "training": "영상 종류만 확인. 학습 장수 미공개. 제조사의 X-ray 49,511장은 회사 전체 실적이며 학습 규모가 아님",
+     "output": "제조사 체험판 표시 항목 기준"
+    },
+    "key_features": [
+     "하지 정렬 각도 자동 분석",
+     "다리 길이 차이·O다리·X다리 지표 제공"
+    ]
    },
    "market": {
     "on_market_since": null
@@ -6532,7 +6731,7 @@
     "input_data": "Other",
     "body_part": "뇌혈관",
     "disease": "뇌동맥류",
-    "task": null
+    "task": "검진 자료 기반 뇌동맥류 발생 위험 예측"
    },
    "regulatory": {
     "kr_status": "의료기기 비해당",
@@ -6559,20 +6758,22 @@
       "expert": "선별 보조 수준의 성능입니다.",
       "doi": "10.1038/s41598-020-63906-8",
       "pmid": "32332844",
-      "biblio_checked": "2026-12-15"
+      "biblio_checked": "2026-12-15",
+      "n": "427,269명 (학습 299,088 · 시험 128,181)"
      },
      {
       "title": "Validation of prediction algorithm for risk estimation of intracranial aneurysm development using real-world data",
       "venue": "Scientific Reports",
       "year": 2023,
       "design": "화순전남대 검진자 외부 검증",
-      "result": "발생 위험 모델이 유병 위험 예측에도 유효",
+      "result": "위험군별 유병률 0.18%(최저)~6.44%(최고), 최저 대비 최고 위험군 오즈비 38.5",
       "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10480195/",
-      "plain": "화순전남대 검진자 자료 외부 검증에서, 발생 위험 모델이 유병 위험 예측에도 유효했습니다.",
+      "plain": null,
       "expert": "원래 목적(발생 예측)과 다른 용도(유병 예측)에 적용한 결과입니다.",
       "doi": "10.1038/s41598-023-41986-6",
       "pmid": "37670075",
-      "biblio_checked": "2026-12-15"
+      "biblio_checked": "2026-12-15",
+      "n": "검진 5,942건"
      }
     ],
     "notes": "약 100개 의료기관 도입 (2026-07 보도).",
@@ -6588,7 +6789,7 @@
     "output": "뇌동맥류 위험 점수 0~100, 5개 위험군",
     "output_format": null,
     "processing_time": null,
-    "population": null,
+    "population": "일반 건강검진 수검자",
     "key_features": [
      "영상검사 전 고위험군 선별",
      "검진 데이터만으로 추정"
@@ -6603,8 +6804,17 @@
      }
     ],
     "mailink_status": "연동 완료",
-    "training_n": "건강보험공단 299,088명 (동맥류 682명)",
-    "training_data": "외부 검증은 화순전남대병원 검진자 5,942명 (Sci Rep 2023)"
+    "training_n": "검진 자료 299,088명 (동맥류 682명)",
+    "training_data": "외부 검증은 화순전남대병원 검진자 5,942명 (Sci Rep 2023)",
+    "limits": {
+     "training": "국내 검진 인구 자료. 동맥류 비율 0.2%로 불균형",
+     "algorithm": "논문에서 비교한 모델 중 대표 성능 모델 기준. 현재 제품 구조는 미공개"
+    },
+    "algorithm": {
+     "v": "XGBoost (검진 변수 21개)",
+     "src": "논문 (Sci Rep 2020)",
+     "url": "https://doi.org/10.1038/s41598-020-63906-8"
+    }
    },
    "market": {
     "on_market_since": null
@@ -6644,7 +6854,7 @@
    "category": "검진 데이터",
    "general": {
     "input_data": "Other",
-    "body_part": null,
+    "body_part": "전신 (10개 질환)",
     "disease": "당뇨, 심장질환, 뇌졸중, 치매, 간암, 위암, 대장암, 유방암, 전립선암, 폐암 (10종)",
     "task": "질환 위험도·발병 확률 예측",
     "vendor_url": "https://www.selvycheckup.com/",
@@ -6726,7 +6936,10 @@
      }
     ],
     "mailink_status": "연동 완료",
-    "training_n": "건강보험공단 51만 명 (보도)"
+    "training_n": "검진 자료 51만 명",
+    "limits": {
+     "training": "보도 수치. 심혈관질환 논문 모델의 학습 규모는 288,992명"
+    }
    },
    "market": {
     "on_market_since": null

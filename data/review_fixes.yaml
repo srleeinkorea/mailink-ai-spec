@@ -110,6 +110,7 @@
       confirmed: Lunit INSIGHT CXR v3
     ? 'Methods of Visualizing the Results of an Artificial-Intelligence- Based Computer-Aided Detection System for Chest Radiographs: Effect on the Diagnostic Performance of Radiologists'
     : confirmed: Lunit INSIGHT CXR v2.0.3.0
+      n: 흉부 X-ray 249건, 수련 영상의 5명
     Hospital-wide survey of clinical experience with artificial intelligence applied to daily chest radiographs:
       confirmed: Lunit INSIGHT CXR v2·v3
     ? Diagnostic performance of artificial intelligence approved for adults for the interpretation of pediatric chest radiographs
@@ -124,6 +125,14 @@
     : confirmed: Lunit INSIGHT CXR CXR 2
     ? Clinical Validation of a Deep Learning Algorithm for Detection of Pneumonia on Chest Radiographs in Emergency Department Patients with Acute Febrile Respiratory Illness
     : confirmed: Lunit INSIGHT CXR v4.7.2
+    Validation study of machine-learning chest radiograph software in primary and emergency medicine:
+      confirmed: Lunit INSIGHT CXR v3.1.2.0
+    ? Impact of AI-assisted CXR analysis in detecting incidental lung nodules and lung cancers in non-respiratory outpatient clinics
+    : n: AI 결절 검출 1,615명 (비호흡기 외래 40,191건 중)
+      result: CT 시행 512명 중 366명(71.5%)에서 실제 결절, 폐암 36명(7.0%) 확인
+    Comparison of different Lunit INSIGHT CXR software versions when reading chest radiographs for tuberculosis:
+      n: 2,708명 (결핵 10.3%)
+      result: AUC v3.1.0.0 0.76 → v3.9.0.1 0.78(p=0.029). 기준점을 다시 맞추면 민감도·특이도 차이 없음
   set:
     evidence:
       version_note: 연구마다 사용 버전이 다릅니다(v1~v4.9). CXR4(v4.0.1) 전용 독립 검증 논문은 미확인
@@ -133,17 +142,24 @@
       ce: CE MDR (CXR 2022-11, CXR4 2025-05 · 제조사). Class IIa는 유통사 Incepto 표기 · Sectra Amplifier Marketplace 제품 페이지 CE 표기
       fda: 연동 제품(CXR)은 FDA 미허가. 별도 품목 CXR Triage만 510(k) K211733 (2021-11-10)
     technical:
-      training_n: 흉부 X-ray 약 22만 장 (v3.1.4 이상) · 약 100만 장 (허가 문서의 별도 항목)
+      training_n: 흉부 X-ray · CXR4 약 100만 장 · CXR3 약 22만 장
       training_data: 초기 개발 논문은 정상 54,221장(47,917명) + 이상 35,613장(14,102명), 단일기관
       training_src:
-      - v: 흉부 X-ray 약 16만 장 (v3.1.2·3.1.3) / 약 22만 장 (v3.1.4 이상)
+      - v: 'CXR4 (v4.0.x): 흉부 X-ray 약 100만 장'
         src: 식약처 허가사항 '성능' (제허 20-896호)
-      - v: 흉부 X-ray 약 100만 장 (같은 문서의 별도 항목으로 적용 버전 표기 없음. CXR4 해당 여부는 제조사 확인 필요. 제조사 홈페이지도 100만 장 표기)
-        src: 식약처 허가사항 '성능' (제허 20-896호) · 제조사 홈페이지
-        url: https://www.lunit.io/insight-cxr
+      - v: 'CXR3: v3.1.4 이상 약 22만 장 / v3.1.2·3.1.3 약 16만 장'
+        src: 식약처 허가사항 '성능' (제허 20-896호)
       - v: 흉부 X-ray 89,834장 (정상 54,221 + 이상 35,613, 단일기관) — 초기 버전 개발 논문
         src: 논문 (Hwang et al., JAMA Netw Open 2019)
         url: https://doi.org/10.1001/jamanetworkopen.2019.1095
+      limits:
+        training: 기관·질환 구성 미공개. v3.1.2~3.1.3은 약 16만 장
+        mfds_perf: 허가를 위한 최소 기준이며 실제 성능값이 아님
+        deployment: CXR4 문서는 Azure 기반 클라우드로 기재
+      trigger: Automatically (DICOM Gateway 수신 시)
+      mfds_perf:
+        v: 'CXR3: AUROC 0.85 이상 · 민감도·특이도 0.7 이상 / CXR4: AUROC 0.85 초과 · 민감도·특이도 0.7 초과 · 정상 소견 탐지 민감도 0.95 이상'
+        src: 식약처 허가사항 '성능' (제허 20-896호)
 '820':
   remove:
   - title: 중뇌 MRI 딥러닝 파킨슨병 분류 비교 (Welton et al., 싱가포르)
@@ -162,6 +178,7 @@
       pmid: '43034231'
       design: 후향 · 판독자 연구(영상의 4명) · DAT SPECT 시행 환자 (Heuron IPD v1.0.1.9)
       result: 정확도 육안 80% → AI 보조 87%, 판독자 일치도 κ 0.65→0.86
+      n: 180명 (퇴행성 84 · 비퇴행성 96), 영상의 4명
     'Economic value of AI-based MRI triage for Parkinson’s disease: a cost-benefit study in South Korea and the United States':
       design: 비용-편익 분석 (한국·미국, Heuron 소속 저자 참여)
       result: AI 도입률 30% 가정 시 1년 순편익 한국 930만 달러·미국 7,600만 달러. 실제 절감이 아닌 모형 추정
@@ -191,6 +208,8 @@
       venue: Journal of Clinical Neurology
       year: 2023
       doi: 10.3988/jcn.2022.0147
+      design: 후향 · 상관 분석
+      result: 신경멜라닌 MRI 대비율과 도파민 운반체 PET 섭취가 유의하게 상관
     A prospective multi-centre study of susceptibility map-weighted MRI for the diagnosis of neurodegenerative parkinsonism:
       bg: 영상기법 연구 (AI 제품 성능 아님)
     'Early-stage Parkinson''s disease: Abnormal nigrosome 1 and 2 revealed by a voxelwise analysis of neuromelanin-sensitive MRI':
@@ -225,6 +244,10 @@
       - v: 450명 (파킨슨병 210 · 대조 240), 2022-11~2023-05 — 2025년 연구의 학습 데이터
         src: 논문 (AJNR 2025)
         url: https://doi.org/10.3174/ajnr.a8585
+      limits:
+        training: 2014~2018년 국내 2개 기관 자료에 한정
+        mfds_perf: 허가를 위한 최소 기준이며 실제 성능값이 아님
+      input_format: DICOM 3D 뇌 MRI (식약처 제허 21-257호)
 '508':
   remove:
   - title: Bone age assessment using VUNO Med-BoneAge v1.1.0 vs radiologists
@@ -246,6 +269,11 @@
     'External validation of deep learning-based bone-age software: a preliminary study with real world data':
       result: 판독자 3명과의 차이 MAE 7.2·7.9·10.1개월, RMSE 10.1·10.8·13.1개월. 실제 나이 대비 MAE는 AI 11.1개월
       confirmed: BoneAge (VUNO)
+    A Comparative Study of Automatic Hand Bone Age Assessment Systems:
+      n: 손 X-ray 18,940장 (학습 90%·검증 10%)
+      design: 후향 · 단일기관 개발 연구 (학회 초록)
+      result: 판독의와 평균 차이 −0.01년, RMSE 0.94년 (남 1.15 · 여 0.77)
+      expert: 초기 모델의 내부 검증 결과입니다.
   set:
     metrics:
       mae: 7.2~10.1개월
@@ -257,6 +285,13 @@
       headline: 판독자 3명 대비 MAE 7.2~10.1개월 (Sci Rep 2022, 474명)
     technical:
       training_n: 손 X-ray 18,940장 (서울아산병원)
+      limits:
+        training: 단일기관 초기 모델 기준. 이 중 90%를 학습에 사용
+        mfds_perf: 허가를 위한 최소 기준이며 실제 성능값이 아님
+      training_src:
+      - v: 서울아산병원 좌측 손 X-ray 18,940장 (2012~2015년, 학습 90%·검증 10%)
+        src: 학회 초록 (RSNA 2017)
+        url: https://archive.rsna.org/2017/17040815.html
 '854':
   remove:
   - title: AI의 이중판독 1인 대체 실제 도입 연구 (스웨덴)
@@ -349,6 +384,16 @@
       confirmed: Lunit INSIGHT MMG 버전 미기재
     ? Diagnostic Performance of Artificial Intelligence-Based Computer-Aided Diagnosis for Breast Microcalcification on Mammography
     : confirmed: Lunit INSIGHT MMG 버전 미기재
+    ? 'Artificial intelligence as an initial reader for double reading in breast cancer screening: a prospective initial study of 32,822 mammograms of the Egyptian population'
+    : doi: 10.1186/s43055-024-01353-5
+      n: 검진 유방촬영 32,822건
+      design: 전향 · 이집트 단일 검진센터 · 쌍판독 비교
+      result: 암 검출 영상의 1명+AI 1,324건 vs 영상의 2명 1,293건 (상대비 1.02)
+      lunit_list: 초록 확인
+    ? 'Deep Learning Algorithms for Breast Cancer Detection in a UK Screening Cohort: As Stand-alone Readers and Combined with Human Readers'
+    : n: 26,722건 (검진암 332 · 간격암 174 · 다음 회차암 254)
+      result: 단독 민감도 DL-1 64.8%·DL-2 56.7%·DL-3 58.9% vs 판독자 62.8%. 특이도 92.8~97.9% vs 96.5%
+      expert: 초록에서 제품명이 익명(DL-1~3)이라 루닛 수치를 특정할 수 없습니다.
   set:
     evidence:
       headline: '영상의 1명+AI, 영상의 2명 대비 비열등: 암 검출 261 vs 250건/55,581명 (4.7 vs 4.5/1,000, ScreenTrustCAD)'
@@ -368,6 +413,10 @@
       - v: 유방촬영 170,230건 (한국·미국·영국 5개 기관, 개발+검증 합계) — 초기 개발 논문
         src: 논문 (Kim et al., Lancet Digit Health 2020)
         url: https://doi.org/10.1016/s2589-7500(20)30003-0
+      limits:
+        training: 암·정상 구성은 초기 개발 논문(170,230건)만 공개
+        mfds_perf: 허가를 위한 최소 기준이며 실제 성능값이 아님
+      deployment: Cloud-based, On-premise
   append_overseas: 캐나다 Health Canada (Sectra Amplifier Marketplace 표기)
 '456':
   remove:
@@ -389,18 +438,44 @@
       - v: 비조영 뇌 CT 71,534장 · 1,972명 (급성 뇌경색 882 · 대조 1,090), 2개 기관, 2011~2017·2020~2021
         src: 논문 (Sci Rep 2026)
         url: https://doi.org/10.1038/s41598-026-55530-9
+      limits:
+        training: 두꺼운 절편 영상이 많아 얇은 절편에서 소형 병변 민감도가 낮음(논문 기재)
+        processing_time: 허가 기준값. 연구에서 PACS 결과 확인까지 평균 65.5초 추가 소요
+        mfds_perf: 허가를 위한 최소 기준이며 실제 성능값이 아님
+      input_format: DICOM 비조영 뇌 CT (식약처 제허 24-61호)
+      processing_time: 슬라이스당 1초 이내
+      population: 급성 뇌경색 의심 환자
+    general:
+      body_part: 뇌
+      task: 비조영 뇌 CT 급성 뇌경색 의심 부위 검출·확률 제시
 '656':
   remove:
   - title: 건강검진 데이터 기반 뇌동맥류 위험 예측 모델 개발·검증
     reason: 2020·2023년 논문 2편을 합친 항목. 개별 논문이 이미 등록
   set:
     technical:
-      training_n: 건강보험공단 299,088명 (동맥류 682명)
+      training_n: 검진 자료 299,088명 (동맥류 682명)
       training_data: 외부 검증은 화순전남대병원 검진자 5,942명 (Sci Rep 2023)
       training_src:
       - v: 건강보험공단 표본 코호트 427,269명 중 학습 299,088명(동맥류 682) · 시험 128,181명(동맥류 292)
         src: 논문 (Sci Rep 2020)
         url: https://doi.org/10.1038/s41598-020-63906-8
+      limits:
+        training: 국내 검진 인구 자료. 동맥류 비율 0.2%로 불균형
+        algorithm: 논문에서 비교한 모델 중 대표 성능 모델 기준. 현재 제품 구조는 미공개
+      algorithm:
+        v: XGBoost (검진 변수 21개)
+        src: 논문 (Sci Rep 2020)
+        url: https://doi.org/10.1038/s41598-020-63906-8
+      population: 일반 건강검진 수검자
+    general:
+      task: 검진 자료 기반 뇌동맥류 발생 위험 예측
+  update:
+    Prediction of intracranial aneurysm risk using machine learning:
+      n: 427,269명 (학습 299,088 · 시험 128,181)
+    Validation of prediction algorithm for risk estimation of intracranial aneurysm development using real-world data:
+      n: 검진 5,942건
+      result: 위험군별 유병률 0.18%(최저)~6.44%(최고), 최저 대비 최고 위험군 오즈비 38.5
 '9004':
   update:
     ? 'Added Value of Deep Learning–based Detection System for Multiple Major Findings on Chest Radiographs: A Randomized Crossover Study'
@@ -416,12 +491,58 @@
       n: 개발용 포함 15,809장, 시험 200장(정상 100·이상 100)
       design: 후향 · 2개 병원 · 판독자 9명 비교
       result: 영상 분류 AUROC 0.985 vs 판독자 0.958(p=0.001), 위양성 0.11 vs 0.19. 제품명은 초록에 없음
+    ? 'Deep Learning-Based Computer-Aided Detection System for Multiclass Multiple Lesions on Chest Radiographs: Observers’ Performance Study'
+    : n: 학습 17,917장, 시험 200장, 판독자 9명
+      design: 후향 · 판독자 연구 (2주 간격, 학회 초록)
+      result: 결절 검출 FOM 0.916→0.942, 판독 시간 91.5분→79.1분. 간질성 음영은 0.922→0.900으로 감소
+      expert: 학회 초록이며 시험 영상이 200장으로 적습니다.
+    Deep Learning-Based Automatic Chest PA Screening System for Various Devices and Hospitals:
+      n: 흉부 X-ray 18,869장 (2개 병원)
+      design: 후향 · 한 병원에서 학습, 다른 병원에서 시험 (학회 초록)
+      result: AUC 0.99, 민감도 97.6%, 특이도 97.9%
+      expert: 학회 초록이며 제품 버전이 적혀 있지 않습니다.
+    Integrating Reinforcement Learning to Self Training for Pulmonary Nodule Segmentation in Chest X-rays:
+      design: 기술 연구 · 준지도학습
+      result: 표지 데이터 50%만으로 일반 U-Net과 같은 결절 분할 성능
+      bg: 연구용 모델
+      doi: 10.48550/arXiv.1811.08840
+    ? Evaluation of the Performance of Deep Learning Models Trained on a Combination of Major Abnormal Patterns on Chest Radiographs for Major Chest Diseases at International Multi-Centers
+    : n: 학습 8,786장, 시험 1,089장
+      design: 후향 · 공개 데이터 시험 (학회 초록)
+      result: 3개 소견 모두 학습 시 AUC 결핵 0.79, 폐렴 0.82
+      bg: 연구용 모델
+    'PILLET-GAN: Pixel-Level Lesion Traversal Generative Adversarial Network for Pneumonia Localization':
+      design: 기술 연구 · 공개 데이터(RSNA 폐렴)
+      result: 폐렴 부위 표시에서 비교 모델보다 우수 (수치는 초록에 없음)
+      bg: 연구용 모델
+    Comparison of the Accuracy of Artificial Intelligence Software for the Detection of Pneumothorax on Chest Radiographs:
+      n: 흉부 X-ray 394건, 상용 AI 9종
+      design: 후향 · 독립 비교 (영국 옥스퍼드, 학회 발표)
+      result: '전체 제품 범위: 정확도 79.5~93.9%, 민감도 54.3~92.5%. 제품별 수치는 공개되지 않음'
+      expert: VUNO 제품의 개별 성능은 확인할 수 없습니다.
   set:
     regulatory:
       ce: CE MDR (사내 인증 현황, UDI-DI 08800045800113). 최초 CE Class IIa 2020-06 (제조사 발표)
       fda: 별도 품목 VUNO Med-Chest X-ray Triage · CXR Link Triage 510(k) K241439 (2024-11-15, 기흉·흉막삼출 우선순위 지정)
     technical:
       training_n: 흉부 X-ray 약 120,000장 (6개 기관)
+      limits:
+        training: 질환별 구성 미공개
+        processing_time: FDA 허가 Triage 품목의 값 (평균 7.86초). 국내 제품의 측정값은 미공개
+        population: 국내 확증 임상 대상 기준
+        mfds_perf: 허가를 위한 최소 기준이며 실제 성능값이 아님
+      processing_time: < 10 sec
+      population: 만 19세 이상 성인
+      key_features:
+      - 5개 이상 소견 검출 및 존재 확률(%) 제시
+      - 결핵·폐렴 선별 정보 제공
+      - 심흉곽비(CTR) 선택 기능
+    evidence:
+      headline: AI 보조 시 AUC 0.93→0.98 · 민감도 80%→89% (Radiology 2021, 228장)
+    metrics:
+      reader: AUC 0.93→0.98, 민감도 80%→89%, 특이도 89.3%→96.6% (판독자 6명)
+      basis: Radiology 2021, 228장
+      url: https://doi.org/10.1148/radiol.2021202818
 '293':
   update:
     Effect of a real-time AI-assisted ultrasound system on BI-RADS C4 breast lesions based on breast density:
@@ -432,6 +553,9 @@
       result: 전체 민감도 81.3%·특이도 53.8%. 치밀도 D군 민감도 92.3%·특이도 61.5%
     'Effect of an annotation-free AI system for simultaneous detection and diagnosis on breast ultrasonography: MRMC study':
       confirmed: CadAI-B for Breast
+      n: 영상 1,000장, 판독자 15명
+      design: 후향 · 다판독자 연구 (2주 휴약)
+      result: AI 보조 시 AULROC 0.864→0.910, 민감도 85.3%→95.0%, 정확도 82.3%→85.7%. 내과계 의사·방사선사의 특이도는 감소
   add:
   - title: 'Efficacy of a Real-Time Artificial Intelligence Ultrasound System With Computer-Aided Detection and Diagnosis for Breast Cancer: A Feasibility Study'
     venue: Journal of Breast Cancer
@@ -457,7 +581,7 @@
     expert: 악성이 26건뿐인 단일기관 후향 연구입니다. AI 단독 사용은 안전하지 않다는 결과를 함께 표시해야 합니다.
   set:
     technical:
-      training_n: 유방 초음파 67만 장 이상 (정지·동영상)
+      training_n: 유방 초음파 67만 장 이상
       training_data: 기관별 구성과 양성·악성 비율은 공개되지 않음
       training_src:
       - v: 유방 초음파 영상 67만 장 이상 (정지영상·동영상 포함). 보정에는 별도 데이터 사용 (CadAI-B for Breast)
@@ -466,6 +590,13 @@
       - v: 유방 초음파 영상 + 판독·병리 정보 대규모 DB (건수 미기재)
         src: FDA 510(k) K260086
         url: https://www.accessdata.fda.gov/cdrh_docs/pdf26/K260086.pdf
+      limits:
+        training: 기관별·악성/양성 구성 미공개
+        population: 판독자 연구 대상(19~89세) 기준
+      population: 성인 여성
+  remove:
+  - title: 유방 초음파 AI 보조 판독 연구
+    reason: 같은 논문(Ultrasonography 2026, 10.14366/usg.26033) 중복
 '9001':
   update:
     AI to Reduce the Interval Cancer Rate of Screening DigitalBreast Tomosynthesis:
@@ -521,6 +652,18 @@
       - v: v1.1에서 학습 데이터 확장 (건수 미기재)
         src: FDA 510(k) K242652
         url: https://www.accessdata.fda.gov/cdrh_docs/pdf24/K242652.pdf
+      limits:
+        training: 암·정상 구성 미공개
+        deployment: MMG·DBT 공통 허가 문서(제허 19-493호) 기준
+        mfds_perf: 허가를 위한 최소 기준이며 실제 성능값이 아님. DBT 자체 허가(제허 23-36호) 문서는 미확보
+      deployment: Cloud-based, On-premise
+      mfds_perf:
+        v: AUROC 0.9 초과 · 민감도 0.7 초과 · 특이도 0.7 초과
+        src: 식약처 허가사항 '성능' (제허 19-493호 문서의 Lunit INSIGHT DBT 항목)
+      key_features:
+      - DBT 유방암 의심 병변 위치 표시
+      - 병변별 Abnormality Score 0~100
+      - 이전 검사 최대 2회 점수 비교
   append_overseas: 캐나다 Health Canada (Sectra Amplifier Marketplace 표기)
 '236':
   update:
@@ -543,6 +686,10 @@
     Coronary Artery Calcifications and Major Adverse Cardiac Events after Radiation Therapy for Locally-Advanced lung cancer:
       title: Coronary Artery Calcifications and Major Adverse Cardiac Events after Radiation Therapy for Locally-Advanced Non-Small Cell Lung Cancer
       doi: 10.1016/j.ijrobp.2026.06.469
+      n: 275명 (전체 320명 중 석회화 평가 가능)
+      design: 후향 · 미국 듀크대 (ASTRO 2026 학회 초록)
+      result: 전체 분석에서 석회화 300점 이상과 MACE 연관은 유의하지 않음(HR 1.98, p=0.073). 얇은 절편 CT에서만 유의(HR 2.60, p=0.032)
+      expert: 학회 초록이며 MACE가 27건으로 적습니다.
     Coronary calcium score and emphysema extent on different CT radiation dose protocols in lung cancer screening:
       confirmed: AVIEW (Coreline Soft)
   set:
@@ -552,9 +699,15 @@
     technical:
       training_n: 관상동맥 CT 혈관조영(CCTA) 100명
       training_src:
-      - v: 관상동맥 CT 혈관조영(CCTA) 100명, 3개 제조사·6개 장비. 영상의학과 전문의가 확인한 표지로 비조영 CT 분할 모델 개발 (연구용 AVIEW CAC, 판매 버전의 추가 학습 여부는 미공개)
+      - v: 관상동맥 CT 혈관조영(CCTA) 100명, 3개 제조사·6개 장비. 영상의학과 전문의가 표지 확인
         src: 논문 (Korean J Radiol 2021)
         url: https://doi.org/10.3348/kjr.2021.0148
+      limits:
+        training: 연구용 버전 기준. 판매 버전의 추가 학습 여부 미공개
+        processing_time: 연구용 버전을 일반 PC에서 측정한 값 (KJR 2021)
+        deployment: 유럽 연구의 사용 환경 기준 (J Nucl Cardiol 2023)
+      processing_time: 57 sec (41–80 sec)
+      deployment: Cloud-based
   append_overseas: 캐나다 Health Canada (Sectra Amplifier Marketplace 표기)
 '256':
   update:
@@ -578,12 +731,25 @@
       n: 비소세포폐암 544명
       design: 후향 · 예후 분석(측정법 비교)
       result: 축상·다평면·3D 측정 간 예후 성능 차이 없음(C-index 0.66~0.67). 결절 검출 성능 연구가 아님
+    ? 'Software with AI-derived algorithms for detecting and analysing lung nodules in CT scans: systematic review and economic evaluation'
+    : n: 연구 27편
+      result: 포함 연구 27편 모두 편향 위험 높음. AI 보조 시 판독 민감도 향상, 24편이 후향 자료
   set:
     regulatory:
       ce: CE MDR Class IIb (AVIEW LCS+ 기준) · Sectra Amplifier Marketplace에 AVIEW LCS CE 표기
       fda: 510(k) K193220 (2020-05-05) · K201710 (영상 분석 소프트웨어, 제품코드 LLZ). 결절 CAD는 AVIEW Lung Nodule CAD K251203 (2025-12-03)으로 별도
     technical:
-      training_n: 흉부 CT 888건 (결절 1,186개, 공개 데이터 LUNA16)
+      training_n: 흉부 CT 888건 (결절 1,186개, LUNA16)
+      limits:
+        training: 결절 검출 모델 기준. 제품 전체의 학습 규모는 미공개
+        processing_time: AVIEW LCS+ 기준. 업체 제공 정보 (Grand Challenge AI for Radiology)
+        deployment: AVIEW LCS+ 기준. 업체 제공 정보 (Grand Challenge AI for Radiology)
+        trigger: AVIEW LCS+ 기준. 업체 제공 정보 (Grand Challenge AI for Radiology)
+        mfds_perf: 허가를 위한 최소 기준이며 실제 성능값이 아님
+      input_format: DICOM 흉부 CT (식약처 제허 25-184호)
+      processing_time: 1–10 min
+      deployment: Cloud-based, Hybrid solution, Locally on dedicated hardware, Locally virtualized (virtual machine, docker)
+      trigger: Automatically (right after the image acquisition), On demand
   append_overseas: 캐나다 Health Canada (Sectra Amplifier Marketplace 표기)
 '309':
   update:
@@ -611,7 +777,7 @@
       vendor: true
       url: https://www.mt.co.kr/tech/2025/11/25/2025111007453426455
     technical:
-      training_n: 심전도 1,677건 (426명, 초기 모델)
+      training_n: 심전도 1,677건 (426명)
       training_data: 허가 제품에 쓰인 최종 학습 데이터 규모는 공개되지 않음
       training_src:
       - v: 학습 1,677건(426명), 검증 238건(60명), 시험 497건(124명), 외부 검증 1,291건 — 초기 모델, 인하대병원
@@ -620,6 +786,9 @@
       - v: '심전도 7,976건: 발작성 심방세동 785명 3,591건 + 건강인 1,583명 4,385건 — 후속 모델(TS-ECG), 학습·시험 합계'
         src: 논문 (IEEE Access 2024)
         url: https://doi.org/10.1109/ACCESS.2024.3502629
+      limits:
+        training: 2021년 초기 모델 기준. 허가 제품의 최종 학습 규모 미공개
+        mfds_perf: 허가를 위한 최소 기준이며 실제 성능값이 아님
 '653':
   update:
     심전도 AI 심장 나이와 심혈관 질환 위험:
@@ -637,9 +806,16 @@
       other: 심장나이 MAE 5.8년 · 6세 이상 많을 때 사망 HR 1.60, MACE HR 1.91
       basis: Frontiers Cardiovasc Med 2023 (관련 모델 논문, 제품 동일성 확인 필요)
     technical:
-      training_n: 심전도 425,051건 (관련 모델, 학습+검증)
+      training_n: 심전도 425,051건
       training_src:
-      - v: 12유도 심전도 425,051건으로 학습·검증, 별도 97,058건으로 시험 (심장나이 모델, 제품과 동일 모델인지 확인 필요)
+      - v: 12유도 심전도 425,051건으로 학습·검증, 별도 97,058건으로 시험
+        src: 논문 (Front Cardiovasc Med 2023)
+        url: https://doi.org/10.3389/fcvm.2023.1137892
+      limits:
+        training: 심장나이 논문 모델의 학습+검증 합계. 제품과 같은 모델인지 미확인
+        algorithm: 논문 모델 기준. 제품 적용 구조는 미공개
+      algorithm:
+        v: 심층신경망 (12유도 심전도 원신호로 심장나이 추정)
         src: 논문 (Front Cardiovasc Med 2023)
         url: https://doi.org/10.3389/fcvm.2023.1137892
 '493':
@@ -675,6 +851,32 @@
       - v: 뇌 CT 104,666장 · 3,010명 (뇌출혈 2,010 · 정상 1,000), 서울대병원·아주대병원
         src: 논문 (npj Digit Med 2023)
         url: https://doi.org/10.1038/s41746-023-00798-8
+      limits:
+        training: 공개 데이터의 출처·구성 미기재
+        processing_time: 허가 기준값. 제조사 발표 평균 16.39초는 다른 품목(Hyper Insight-ICH) 기준
+        deployment: 허가 문서(제허 21-720호) 기준
+        mfds_perf: 허가를 위한 최소 기준이며 실제 성능값이 아님
+      output: 뇌출혈 의심 부위 위치, 뇌출혈 판정 확률
+      processing_time: 슬라이스당 1초 이내
+      deployment: On-premise (병원 내 설치, PACS 연동)
+      key_features:
+      - 비조영 뇌 CT 뇌출혈 의심 부위 검출
+      - 뇌출혈 위치와 판정 확률 표시
+    general:
+      task: 비조영 뇌 CT 뇌출혈 의심 부위 검출·확률 제시
+  add:
+  - title: Impact of a computed tomography-based artificial intelligence software on radiologists' workflow for detecting acute intracranial hemorrhage
+    venue: Diagnostic and Interventional Radiology
+    year: 2025
+    n: 뇌 CT 956건
+    design: 후향 · 단일기관 도입 전후 비교 (Hyper Insight-ICH v2.0.1)
+    result: 뇌출혈 판독 순서 중앙값 7.25→1.5번째로 단축(P<0.001). 정확도·민감도·특이도 차이 없음
+    doi: 10.4274/dir.2025.253301
+    pmid: '40622194'
+    url: https://doi.org/10.4274/dir.2025.253301
+    bg: 같은 제조사의 다른 품목 (Hyper Insight-ICH)
+    plain: AI 도입 후 뇌출혈 환자의 CT를 더 먼저 읽게 됐습니다(중앙값 7.25번째→1.5번째). 판독 정확도는 변하지 않았습니다.
+    expert: 연동 제품이 아닌 Hyper Insight-ICH를 사용한 연구입니다.
 '686':
   update:
     안저 사진 딥러닝 죽상경화 점수(DL-FAS) 개발:
@@ -698,6 +900,14 @@
       other: 개발 논문 AUROC 0.713·민감도 89.1%·특이도 40.4% · 심혈관 사망 HR 8.33은 예후 지표
     technical:
       training_n: 안저 사진 15,408장 (서울대병원)
+      limits:
+        training: 단일기관 개발 논문 기준. 허가 버전의 추가 학습 여부 미공개
+        population: 개발 연구 대상 기준
+        mfds_perf: 허가를 위한 최소 기준이며 실제 성능값이 아님
+      output: DL-FAS 점수(0~100), 경동맥 죽상경화·관상동맥 석회화 위험(높음/낮음)
+      population: 건강검진 성인 (30–80세)
+    general:
+      task: 안저 영상 기반 경동맥 죽상경화·관상동맥 석회화 위험 예측
 '531':
   update:
     'REMEDIS: A Clinical AI Framework for Retinal Disease Diagnosis with Explainable Fundus Image Analysis':
@@ -707,8 +917,22 @@
       headline: 다기관 전향 평가 평균 AUC 0.94 초과 (AAAI 2026, 제품 동일성 확인 필요)
     general:
       disease: 당뇨병성 망막병증, 황반변성, 녹내장, 망막앞막
+      task: 안저 영상 기반 4개 안질환 유무 판별
     technical:
-      training_n: 안저 영상 약 100만 장 (제조사 발표)
+      training_n: 안저 영상 약 100만 장
+      limits:
+        training: 제조사 발표. 독립 검증 없음
+        algorithm: REMEDIS 논문 기준. 제품과 같은 시스템인지 미확인
+        deployment: REMEDIS 논문 기준. 제품과 같은 시스템인지 미확인
+      algorithm:
+        v: Swin-Large 기반 다중 질환 분류 + Grad-CAM 시각화
+        src: 논문 (AAAI 2026, REMEDIS)
+        url: https://doi.org/10.1609/aaai.v40i47.41470
+      deployment: Cloud-based (SaaS)
+      training_src:
+      - v: 안저 영상 약 100만 장 (서울대병원 협업)
+        src: 제조사 홈페이지
+        url: https://pie-healthcare.com/
 '655':
   update:
     Development and verification of prediction models for preventing cardiovascular diseases:
@@ -721,7 +945,7 @@
     metrics:
       other: 심혈관질환 2년 예측 AUROC 남 0.96 / 여 0.94 (초록, 본문은 여 0.90) — 10개 질환 대표 성능 아님 · 제조사 정확도 93%는 정의·근거 미확인
     technical:
-      training_n: 건강보험공단 51만 명 (보도)
+      training_n: 검진 자료 51만 명
       training_src:
       - v: 건강보험공단 51만 명의 2년간 검진 기록
         src: 보도자료 (ZDNet 2017)
@@ -729,6 +953,10 @@
       - v: 학습 288,992명 · 시험 72,247명 (심혈관질환 모델)
         src: 논문 (PLOS ONE 2019)
         url: https://doi.org/10.1371/journal.pone.0222809
+      limits:
+        training: 보도 수치. 심혈관질환 논문 모델의 학습 규모는 288,992명
+    general:
+      body_part: 전신 (10개 질환)
 '936':
   set:
     regulatory:
@@ -737,7 +965,17 @@
       reg_note: 기존 연결 번호 제인 23-5191호(Veuron-Brain-pAb3, 모델 AD-AWC03)는 FDA K231642·GUDID에서 아밀로이드 PET 정량 소프트웨어로 확인되는 품목. 뇌 MRI 위축 분석인 Heuron AD의 인증번호로 볼 수 없어 표시하지 않음. 제조사에 품목명·인증번호 확인 필요
       fda_note: FDA K231642(2023-10-13)도 같은 PET 제품이며 Heuron AD와 별개
     technical:
-      training_n: 공개 자료 없음 (제조사 확인 필요)
+      training_n: 3D 뇌 MRI
+      limits:
+        training: 영상 종류만 확인. 학습 건수·기관 미공개
+      training_src:
+      - v: 3D 뇌 MRI (98개 영역 자동 분할)
+        src: 제조사 홈페이지
+        url: https://www.iheuron.com/contents/neurodegenerative_ad
+      mfds_names:
+        제품명: Heuron AD
+    general:
+      disease: 알츠하이머병 등 퇴행성 뇌질환 관련 뇌 위축
 '941':
   set:
     regulatory:
@@ -748,27 +986,103 @@
       training_src:
       - v: '부산대병원 2,300명 안저 영상 약 7만 장 수집. 질환별 학습: 황반변성 43,519안(질환 11,026) · 당뇨망막병증 52,020안(질환 19,527) · 녹내장 36,163안(질환 3,670), 정상 32,493안 공통'
         src: 식약처 허가사항 '성능' (제허 21-974호)
+      limits:
+        training: 단일기관·단일 안저카메라(Kowa) 자료
+        mfds_perf: 허가를 위한 최소 기준이며 실제 성능값이 아님
+        deployment: 허가 문서(제허 21-974호) 기준
+      deployment: Web-based (분석 서버)
+      mfds_perf:
+        v: '정확도 0.85 이상 (3개 질환 공통) · 민감도/특이도: 황반변성 0.75/0.87, 당뇨망막병증 0.81/0.81, 녹내장 0.70/0.75 이상'
+        src: 식약처 허가사항 '성능' (제허 21-974호)
 '1':
   set:
     technical:
-      training_n: 심전도 4만 6천 건 이상 (SmartECG 제품군 전체, 보도)
+      training_n: 심전도 4만 6천 건 이상
+      limits:
+        training: SmartECG 제품군 전체 수치(보도). EF 전용 규모는 미공개
+      population: 좌심실 수축기능 저하 심부전 의심 환자
+      training_src:
+      - v: 심전도 임상 데이터 4만 6천 건 이상
+        src: 보도자료 (머니투데이)
+        url: https://www.mt.co.kr/tech/2025/11/25/2025111007453426455
 '137':
   set:
     technical:
-      training_n: 공개 자료 없음 (제조사 확인 필요)
+      training_n: 뇌 CT 혈관조영(CTA)
+      limits:
+        training: 영상 종류만 확인. 학습 건수 미공개. 872건은 확증 임상 규모이며 학습 데이터가 아님
+      training_src:
+      - v: 뇌 CT 혈관조영(CTA)
+        src: 식약처 허가 사용목적 (D 제허 25-5호)
+      population: 뇌동맥류 의심 환자
+    general:
+      body_part: 뇌혈관
+    evidence:
+      headline: 확증 임상 872건 단독 AUC 0.858 · 3mm 미만 민감도 74.6% (제조사 공개)
+    metrics:
+      auroc: 0.858
+      reader: 비영상의학과 의사 민감도 +22.28%p
+      other: 3mm 미만 민감도 74.57% · 10mm 이상 100%
+      basis: 확증 임상 872건
+      url: https://www.purple-ai.co
+      vendor: true
+  update:
+    뇌동맥류 AI 확증 임상시험 (서울대병원·아주대병원):
+      n: 872건
+      design: 다기관(2개 병원) · 무작위 교차 판독 연구
+      result: 단독 AUC 0.8575. 3mm 미만 민감도 74.57%, 10mm 이상 100%. AI 보조 시 비영상의학과 의사 민감도 +22.28%p
+      plain: 뇌동맥류 AI를 872건으로 평가했습니다. 단독 AUC는 0.8575, 3mm 미만 동맥류 민감도는 74.57%였습니다.
+      expert: 제조사 홈페이지 공개 수치이며 동료심사 논문은 확인되지 않았습니다.
+      dt: VND
+      url: https://www.purple-ai.co
 '536':
   set:
     technical:
       training_n: 기립 척추 X-ray 약 500장 (1개 기관)
+      limits:
+        training: 단일기관 소규모 자료
+        mfds_perf: 허가를 위한 최소 기준이며 실제 성능값이 아님
+      input_format: PNG, JPG, DICOM 기립 척추 전후방 X-ray (식약처 제인 24-1177호)
+      deployment: On-premise (내부망 서버)
 '893':
   set:
     technical:
-      training_n: 고관절 초음파 4만 2천 장 (제조사 발표)
+      training_n: 고관절 초음파 42,000장
+      limits:
+        training: 제조사 발표. 기관 수·이상 소견 비율 미공개
+      input_format: DICOM, PNG, JPEG 초음파 영상 (식약처 D 제신 26-71호, MaiT-View)
+      output: 고관절 α각·β각, 대퇴골두 피복률(containment)
+      key_features:
+      - Graf 방법 기반 골성 비구각 자동 측정
+      - 촬영 품질(Scan Quality) 표시
+      - DDH 선별 보조
 '9003':
   set:
     technical:
-      training_n: 공개 자료 없음 (제조사 확인 필요)
+      training_n: 발·발목 X-ray
+      limits:
+        training: 영상 종류만 확인. 학습 장수 미공개. 제조사의 X-ray 49,511장은 회사 전체 실적이며 학습 규모가 아님
+        key_features: 제조사 설명 기준
+      training_src:
+      - v: 발·발목 X-ray
+        src: 제조사 홈페이지
+        url: https://maithealth.com/solution
+      input_format: DICOM, PNG, JPG X-ray (제조사 체험판 기준)
+      key_features:
+      - 발·발목 정렬 각도 자동 분석
+      - 평발·요족·무지외반증 관련 지표 제공
 '9002':
   set:
     technical:
-      training_n: 공개 자료 없음 (제조사 확인 필요)
+      training_n: 하지 전장 X-ray·EOS
+      limits:
+        training: 영상 종류만 확인. 학습 장수 미공개. 제조사의 X-ray 49,511장은 회사 전체 실적이며 학습 규모가 아님
+        output: 제조사 체험판 표시 항목 기준
+      training_src:
+      - v: 하지 전장 X-ray(Teleoroentgenogram)·EOS 영상
+        src: 제조사 홈페이지
+        url: https://maithealth.com/solution
+      output: HKA·MAD 등 하지 정렬 지표, 다리 길이, 무릎 관절염(KL) 등급
+      key_features:
+      - 하지 정렬 각도 자동 분석
+      - 다리 길이 차이·O다리·X다리 지표 제공

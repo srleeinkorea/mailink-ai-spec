@@ -25,9 +25,9 @@ maiLink 연동 의료 AI 제품의 임상 근거와 기술 사양을 공개 자�
 
 | ID | 제품명 | 제조사 | 식약처 허가 | 신의료기술·급여 | 입력 데이터 | 대상부위 | 질환/상태 | 주요 기능 | CE | FDA | 처리시간 | 상세 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 256 | **AVIEW LCS**<br><a href="docs/products/256.md"><img src="img/256.webp" width="160" alt="AVIEW LCS 제품 이미지"></a> | 코어라인소프트 | 허가 | 평가유예 신의료기술 고시 확인 | 흉부 CT | 폐 | 폐결절, 폐암 | 결절 검출, 크기·상태 측정, Lung-RADS 분류 | CE MDR Class IIb (AVIEW LCS+ 기준) · Sectra Amplifier Marketplace에 AVIEW LCS CE 표기 | 510(k) K193220 (2020-05-05) · K201710 (영상 분석 소프트웨어, 제품코드 LLZ). 결절 CAD는 AVIEW Lung Nodule CAD K251203 (2025-12-03)으로 별도 | 확인 필요 | [보기](docs/products/256.md) |
+| 256 | **AVIEW LCS**<br><a href="docs/products/256.md"><img src="img/256.webp" width="160" alt="AVIEW LCS 제품 이미지"></a> | 코어라인소프트 | 허가 | 평가유예 신의료기술 고시 확인 | 흉부 CT | 폐 | 폐결절, 폐암 | 결절 검출, 크기·상태 측정, Lung-RADS 분류 | CE MDR Class IIb (AVIEW LCS+ 기준) · Sectra Amplifier Marketplace에 AVIEW LCS CE 표기 | 510(k) K193220 (2020-05-05) · K201710 (영상 분석 소프트웨어, 제품코드 LLZ). 결절 CAD는 AVIEW Lung Nodule CAD K251203 (2025-12-03)으로 별도 | 1–10 min | [보기](docs/products/256.md) |
 | 768 | **Lunit INSIGHT CXR**<br><a href="docs/products/768.md"><img src="img/768-lunit.webp" width="160" alt="Lunit INSIGHT CXR 제품 이미지"></a> | 루닛 | 허가 | 혁신의료기술 고시 확인 | 흉부 X-ray | 흉부 | 11개 주요 흉부 소견 (폐결절, 기흉, 흉수, 경화, 급성 골절 등) + 결핵 선별 지원 | 흉부 X-ray 이상 소견 탐지 | CE MDR (CXR 2022-11, CXR4 2025-05 · 제조사). Class IIa는 유통사 Incepto 표기 · Sectra Amplifier Marketplace 제품 페이지 CE 표기 | 연동 제품(CXR)은 FDA 미허가. 별도 품목 CXR Triage만 510(k) K211733 (2021-11-10) | ≈ 15–20 sec | [보기](docs/products/768.md) |
-| 9004 | **VUNO Med-Chest X-ray**<br><a href="docs/products/9004.md"><img src="img/9004.webp" width="160" alt="VUNO Med-Chest X-ray 제품 이미지"></a> | 뷰노 | 허가 | 확인 필요 | 흉부 X-ray | 흉부 | 결절/종괴, 경화, 간질성 음영, 흉막삼출, 기흉 (5종) + 결핵·폐렴 선별 정보 | 이상 부위 검출·표시 | CE MDR (사내 인증 현황, UDI-DI 08800045800113). 최초 CE Class IIa 2020-06 (제조사 발표) | 별도 품목 VUNO Med-Chest X-ray Triage · CXR Link Triage 510(k) K241439 (2024-11-15, 기흉·흉막삼출 우선순위 지정) | 확인 필요 | [보기](docs/products/9004.md) |
+| 9004 | **VUNO Med-Chest X-ray**<br><a href="docs/products/9004.md"><img src="img/9004.webp" width="160" alt="VUNO Med-Chest X-ray 제품 이미지"></a> | 뷰노 | 허가 | 확인 필요 | 흉부 X-ray | 흉부 | 결절/종괴, 경화, 간질성 음영, 흉막삼출, 기흉 (5종) + 결핵·폐렴 선별 정보 | 이상 부위 검출·표시 | CE MDR (사내 인증 현황, UDI-DI 08800045800113). 최초 CE Class IIa 2020-06 (제조사 발표) | 별도 품목 VUNO Med-Chest X-ray Triage · CXR Link Triage 510(k) K241439 (2024-11-15, 기흉·흉막삼출 우선순위 지정) | < 10 sec | [보기](docs/products/9004.md) |
 
 ### 유방 (3)
 
@@ -41,28 +41,28 @@ maiLink 연동 의료 AI 제품의 임상 근거와 기술 사양을 공개 자�
 
 | ID | 제품명 | 제조사 | 식약처 허가 | 신의료기술·급여 | 입력 데이터 | 대상부위 | 질환/상태 | 주요 기능 | CE | FDA | 처리시간 | 상세 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 236 | **AVIEW CAC**<br><a href="docs/products/236.md"><img src="img/236.webp" width="160" alt="AVIEW CAC 제품 이미지"></a> | 코어라인소프트 | 허가 | 확인 필요 | 흉부 CT | 심장, 관상동맥 | 관상동맥질환, 죽상경화증 | 관상동맥 석회화 검출 및 점수화 | CE (Sectra Amplifier Marketplace 표기 · 제조사 연혁 CE MDR). 등급은 인증서 확인 필요 | 510(k) K233211 (2024-03-29) · K243696 (2025-02-14) | 확인 필요 | [보기](docs/products/236.md) |
+| 236 | **AVIEW CAC**<br><a href="docs/products/236.md"><img src="img/236.webp" width="160" alt="AVIEW CAC 제품 이미지"></a> | 코어라인소프트 | 허가 | 확인 필요 | 흉부 CT | 심장, 관상동맥 | 관상동맥질환, 죽상경화증 | 관상동맥 석회화 검출 및 점수화 | CE (Sectra Amplifier Marketplace 표기 · 제조사 연혁 CE MDR). 등급은 인증서 확인 필요 | 510(k) K233211 (2024-03-29) · K243696 (2025-02-14) | 57 sec (41–80 sec) | [보기](docs/products/236.md) |
 | 309 | **SmartECG-AFrisk**<br><a href="docs/products/309.md"><img src="img/309-official.webp" width="160" alt="SmartECG-AFrisk 제품 이미지"></a> | 딥카디오 | 허가 | 혁신의료기술 고시 확인 | 심전도 (ECG) | 심장 | 심방세동, 발작성 심방세동 | 심방세동 위험 예측 | 확인 필요 | 확인 필요 | 확인 필요 | [보기](docs/products/309.md) |
 | 653 | **SmartECG-CV Risk**<br><a href="docs/products/653.md"><img src="img/653-official.webp" width="160" alt="SmartECG-CV Risk 제품 이미지"></a> | 딥카디오 | 의료기기 비해당 | 확인 필요 | 심전도 (ECG) | 심장 | 심혈관질환 | 심혈관질환 위험 예측 | 확인 필요 | 확인 필요 | 확인 필요 | [보기](docs/products/653.md) |
 | 1 | **SmartECG-EF**<br><a href="docs/products/1.md"><img src="img/1-official.webp" width="160" alt="SmartECG-EF 제품 이미지"></a> | 딥카디오 | 허가 | 평가유예 신의료기술 홈페이지 등재 | 심전도 (ECG) | 심장 | 심부전, 좌심실수축기능부전 | 심기능 저하 위험 예측 | 확인 필요 | 확인 필요 | 확인 필요 | [보기](docs/products/1.md) |
-| 686 | **XAIMED Retina AI DL-FAS**<br><a href="docs/products/686.md"><img src="img/686.webp" width="160" alt="XAIMED Retina AI DL-FAS 제품 이미지"></a> | 자이메드 | 허가 | 평가유예 신의료기술 고시 확인 | 안저 사진 | 망막, 안저 | 경동맥 죽상경화증, 관상동맥석회화증 | 확인 필요 | 확인 필요 | 확인 필요 | 확인 필요 | [보기](docs/products/686.md) |
+| 686 | **XAIMED Retina AI DL-FAS**<br><a href="docs/products/686.md"><img src="img/686.webp" width="160" alt="XAIMED Retina AI DL-FAS 제품 이미지"></a> | 자이메드 | 허가 | 평가유예 신의료기술 고시 확인 | 안저 사진 | 망막, 안저 | 경동맥 죽상경화증, 관상동맥석회화증 | 안저 영상 기반 경동맥 죽상경화·관상동맥 석회화 위험 예측 | 확인 필요 | 확인 필요 | 확인 필요 | [보기](docs/products/686.md) |
 
 ### 신경 (5)
 
 | ID | 제품명 | 제조사 | 식약처 허가 | 신의료기술·급여 | 입력 데이터 | 대상부위 | 질환/상태 | 주요 기능 | CE | FDA | 처리시간 | 상세 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 936 | **Heuron AD**<br><a href="docs/products/936.md"><img src="img/936-heuron.webp" width="160" alt="Heuron AD 제품 이미지"></a> | 휴런 | 확인 중 | 확인 필요 | 뇌 MRI | 뇌 | 확인 필요 | 뇌 위축 정량분석 | 확인 필요 | 확인 필요 | 확인 필요 | [보기](docs/products/936.md) |
+| 936 | **Heuron AD**<br><a href="docs/products/936.md"><img src="img/936-heuron.webp" width="160" alt="Heuron AD 제품 이미지"></a> | 휴런 | 확인 중 | 확인 필요 | 뇌 MRI | 뇌 | 알츠하이머병 등 퇴행성 뇌질환 관련 뇌 위축 | 뇌 위축 정량분석 | 확인 필요 | 확인 필요 | 확인 필요 | [보기](docs/products/936.md) |
 | 820 | **Heuron IPD**<br><a href="docs/products/820.md"><img src="img/820.webp" width="160" alt="Heuron IPD 제품 이미지"></a> | 휴런 | 허가 | 확인 필요 | 뇌 MRI | 뇌, 나이그로좀, 뉴로멜라닌 영역 | 신경퇴행성 파킨슨증 | 파킨슨병 진단 보조 | Veuron-Brain-mN1 명의 CE만 확인. Heuron IPD와 동일 제품 여부 미확인 | 확인 필요 | 확인 필요 | [보기](docs/products/820.md) |
-| 137 | **Medical Insight-CTA Aneurysm**<br><a href="docs/products/137.md"><img src="img/137.webp" width="160" alt="Medical Insight-CTA Aneurysm 제품 이미지"></a> | 퍼플에이아이 | 허가 | 확인 필요 | 뇌 CT, CTA, 뇌CTA 영상 | 확인 필요 | 뇌동맥류 | 비파열 뇌동맥류 검출·위치 표시 | 확인 필요 | 확인 필요 | 확인 필요 | [보기](docs/products/137.md) |
-| 493 | **Medical Insight-ICH**<br><a href="docs/products/493.md"><img src="img/493.webp" width="160" alt="Medical Insight-ICH 제품 이미지"></a> | 퍼플에이아이 | 허가 | 혁신의료기술 고시 확인 | 뇌 CT | 뇌 | 두개내출혈, 뇌출혈 | 확인 필요 | 확인 필요 | 확인 필요 | A few seconds (manufacturer) | [보기](docs/products/493.md) |
-| 456 | **Medical Insight-LVO (Infarct)**<br><a href="docs/products/456.md"><img src="img/456-official-analysis.webp" width="160" alt="Medical Insight-LVO (Infarct) 제품 이미지"></a> | 퍼플에이아이 | 허가 | 확인 필요 | 뇌 CT | 확인 필요 | 뇌졸중, 뇌경색 | 확인 필요 | 확인 필요 | 확인 필요 | 확인 필요 | [보기](docs/products/456.md) |
+| 137 | **Medical Insight-CTA Aneurysm**<br><a href="docs/products/137.md"><img src="img/137.webp" width="160" alt="Medical Insight-CTA Aneurysm 제품 이미지"></a> | 퍼플에이아이 | 허가 | 확인 필요 | 뇌 CT, CTA, 뇌CTA 영상 | 뇌혈관 | 뇌동맥류 | 비파열 뇌동맥류 검출·위치 표시 | 확인 필요 | 확인 필요 | 확인 필요 | [보기](docs/products/137.md) |
+| 493 | **Medical Insight-ICH**<br><a href="docs/products/493.md"><img src="img/493.webp" width="160" alt="Medical Insight-ICH 제품 이미지"></a> | 퍼플에이아이 | 허가 | 혁신의료기술 고시 확인 | 뇌 CT | 뇌 | 두개내출혈, 뇌출혈 | 비조영 뇌 CT 뇌출혈 의심 부위 검출·확률 제시 | 확인 필요 | 확인 필요 | 슬라이스당 1초 이내 | [보기](docs/products/493.md) |
+| 456 | **Medical Insight-LVO (Infarct)**<br><a href="docs/products/456.md"><img src="img/456-official-analysis.webp" width="160" alt="Medical Insight-LVO (Infarct) 제품 이미지"></a> | 퍼플에이아이 | 허가 | 확인 필요 | 뇌 CT | 뇌 | 뇌졸중, 뇌경색 | 비조영 뇌 CT 급성 뇌경색 의심 부위 검출·확률 제시 | 확인 필요 | 확인 필요 | 슬라이스당 1초 이내 | [보기](docs/products/456.md) |
 
 ### 안과 (2)
 
 | ID | 제품명 | 제조사 | 식약처 허가 | 신의료기술·급여 | 입력 데이터 | 대상부위 | 질환/상태 | 주요 기능 | CE | FDA | 처리시간 | 상세 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 941 | **Wisky**<br><a href="docs/products/941.md"><img src="img/941.webp" width="160" alt="Wisky 제품 이미지"></a> | 아크 | 허가 | 혁신의료기술 고시 확인 | 안저 사진 | 망막, 안저, 황반 | 황반변성, 당뇨병성 망막병증, 녹내장, 당뇨 | 3대 실명질환 동시 판독 | 제조사 CE 표기. 공개 인증 자료는 미확인 (등급·인증서 확인 필요) | 확인 필요 | 3–5 sec | [보기](docs/products/941.md) |
-| 531 | **닥터아이 X-EYE**<br><a href="docs/products/531.md"><img src="img/531.webp" width="160" alt="닥터아이 X-EYE 제품 이미지"></a> | 파이헬스케어 | 허가 | 확인 필요 | 안저 사진 | 망막 | 당뇨병성 망막병증, 황반변성, 녹내장, 망막앞막 | 확인 필요 | 확인 필요 | 확인 필요 | 확인 필요 | [보기](docs/products/531.md) |
+| 531 | **닥터아이 X-EYE**<br><a href="docs/products/531.md"><img src="img/531.webp" width="160" alt="닥터아이 X-EYE 제품 이미지"></a> | 파이헬스케어 | 허가 | 확인 필요 | 안저 사진 | 망막 | 당뇨병성 망막병증, 황반변성, 녹내장, 망막앞막 | 안저 영상 기반 4개 안질환 유무 판별 | 확인 필요 | 확인 필요 | 확인 필요 | [보기](docs/products/531.md) |
 
 ### 근골격 (5)
 
@@ -78,8 +78,8 @@ maiLink 연동 의료 AI 제품의 임상 근거와 기술 사양을 공개 자�
 
 | ID | 제품명 | 제조사 | 식약처 허가 | 신의료기술·급여 | 입력 데이터 | 대상부위 | 질환/상태 | 주요 기능 | CE | FDA | 처리시간 | 상세 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 656 | **ANRISK**<br><a href="docs/products/656.md"><img src="img/656-talos.webp" width="160" alt="ANRISK 제품 이미지"></a> | 탈로스 | 의료기기 비해당 | 확인 필요 | Other | 뇌혈관 | 뇌동맥류 | 확인 필요 | 확인 필요 | 확인 필요 | 확인 필요 | [보기](docs/products/656.md) |
-| 655 | **Selvy Checkup**<br><a href="docs/products/655.md"><img src="img/655-selvas.webp" width="160" alt="Selvy Checkup 제품 이미지"></a> | 셀바스AI | 의료기기 비해당 | 확인 필요 | Other | 확인 필요 | 당뇨, 심장질환, 뇌졸중, 치매, 간암, 위암, 대장암, 유방암, 전립선암, 폐암 (10종) | 질환 위험도·발병 확률 예측 | 확인 필요 | 확인 필요 | 확인 필요 | [보기](docs/products/655.md) |
+| 656 | **ANRISK**<br><a href="docs/products/656.md"><img src="img/656-talos.webp" width="160" alt="ANRISK 제품 이미지"></a> | 탈로스 | 의료기기 비해당 | 확인 필요 | Other | 뇌혈관 | 뇌동맥류 | 검진 자료 기반 뇌동맥류 발생 위험 예측 | 확인 필요 | 확인 필요 | 확인 필요 | [보기](docs/products/656.md) |
+| 655 | **Selvy Checkup**<br><a href="docs/products/655.md"><img src="img/655-selvas.webp" width="160" alt="Selvy Checkup 제품 이미지"></a> | 셀바스AI | 의료기기 비해당 | 확인 필요 | Other | 전신 (10개 질환) | 당뇨, 심장질환, 뇌졸중, 치매, 간암, 위암, 대장암, 유방암, 전립선암, 폐암 (10종) | 질환 위험도·발병 확률 예측 | 확인 필요 | 확인 필요 | 확인 필요 | [보기](docs/products/655.md) |
 <!-- TABLE:END -->
 
 ## 업데이트 방법
