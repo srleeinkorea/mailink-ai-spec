@@ -19,8 +19,7 @@
     headline: "전향 4,752건 AUC 0.84 · 민감도 77% · 특이도 81%"
     studies:
       - {title: "건강검진 코호트 흉부 X-ray 이상 소견 검출 다기관 평가", venue: PLoS ONE, year: 2021, design: "다기관 후향 · 독립 연구팀", result: "CT 기준 AUC 0.771 (민감도 69.6%, 특이도 74.0%), X-ray 기준 AUC 0.872", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC7894861"}
-      - {title: "AI 기반 흉부 X-ray 1차 판독 전향 검증 (러시아)", venue: 학술지 (DOAJ), year: 2023, n: "4,752건", design: 전향, result: "AUC 0.84, 민감도 77%, 특이도 81% (후향 평가보다 낮음)", url: "https://doaj.org/article/f6c380f1a88b4eea8dc933d343769728"}
-      - {title: "폐결절 검출 AI 제품 비교 (Radboud)", venue: Radiology, year: 2024, design: "다제품·판독의 비교", result: "AUC 0.93, 민감도 89%, 특이도 80% (판독의 평균 AUC 0.81)", url: "https://prnewswire.com/news-releases/lunit-insight-cxr-excels-in-lung-nodule-detection---exceptional-performance-in-head-to-head-study-published-in-radiology-302036747.html", vendor: true}
+      - {title: "AI 기반 흉부 X-ray 1차 판독 전향 검증 (러시아)", venue: Diagnostics, year: 2023, n: "4,752건", design: 전향, result: "AUC 0.84, 민감도 77%, 특이도 81% (후향 평가보다 낮음)", url: "https://doaj.org/article/f6c380f1a88b4eea8dc933d343769728"}
     notes: "논문 상당수는 이전 버전(INSIGHT CXR) 기준. CXR4 전용 독립 검증은 미확인."
 
 "854":
@@ -47,7 +46,6 @@
     headline: "초저선량 CT 283건에서 영상의학과 전문의 5명과 비교 (Lung Cancer 2022)"
     studies:
       - {title: "초저선량 CT 폐암검진 AI 단독 판독 평가 (Oudkerk et al.)", venue: Lung Cancer, year: 2022, n: "283건", design: "후향 · 판독의 5명 비교", result: "AI 단독 판독자 가능성 평가", url: "https://www.nice.org.uk/guidance/DG55/documents/overview"}
-      - {title: "4-IN-THE-LUNG-RUN 데이터 기반 1차 판독 연구", venue: European Journal of Cancer, year: null, design: 다기관 검진 데이터, result: "100mm³ 초과 결절 누락이 판독의보다 적음", url: "https://www.auntminnie.com/clinical-news/ct/article/15711427/coreline-soft-coreline-soft-touts-clinical-results-for-aview-lcs", vendor: true}
     notes: "영국 NICE DG55 폐결절 AI 평가 대상 제품."
 
 "236":

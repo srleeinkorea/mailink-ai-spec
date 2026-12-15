@@ -127,11 +127,12 @@
     url: https://www.lunit.io/ko/publication/retrospectively-assessing-evaluation-and-management-of-artificial-intelligence-detected-nodules-on-uninterpreted-chest-radiographs-in-the-era-of-radiologists-shortage/
     lunit_list: true
   - title: Comparison of Commercial AI Software Performance for Radiograph Lung Nodule Detection and Bone Age Prediction
-    venue: European Journal of Radiology
+    venue: Radiology
     year: 2024
-    design: 후향·검증 연구 (제목 기준 자동 분류)
-    result: 루닛 게시 논문 목록에서 추가 — 초록 미검토, 제품 버전 미기재
-    url: https://www.lunit.io/ko/publication/comparison-of-commercial-ai-software-performance-for-radiograph-lung-nodule-detection-and-bone-age-prediction/
+    pmid: '38193833'
+    design: 후향 · 네덜란드 7개 병원 · 상용 AI 9종 독립 비교 (Project AIR)
+    result: '폐결절 검출 제품 비교 포함. 제조사 보도 기준 Lunit AUC 0.93·민감도 89%·특이도 80% (원문 표 확인 필요)'
+    url: https://doi.org/10.1148/radiol.230981
     lunit_list: true
   - title: Deep Learning for Detection of Pneumothorax and Pleural Effusion on Chest Radiographs Validation Against Computed Tomography, Impact on Resident Reading Time, and Interreader Concordance
     venue: Journal of Thoracic Imaging
@@ -871,6 +872,13 @@
     vendor_list: 루닛
 '256':
   studies:
+  - title: Comparison of AI software tools for automated detection, quantification and categorization of pulmonary nodules in the HANSE LCS trial
+    venue: Scientific Reports
+    year: 2024
+    n: 946건
+    design: 후향 · 독일 HANSE 폐암검진 · AVIEW v2.5 vs Siemens 프로토타입
+    result: 'Lung-RADS 최종 판독 일치율 AVIEW 75% vs 비교 프로그램 55% (AVIEW가 초기 판독에 쓰여 편향 가능), 두 프로그램 간 κ 0.45'
+    url: https://doi.org/10.1038/s41598-024-78568-z
   - title: 'Software with AI-derived algorithms for detecting and analysing lung nodules in CT scans: systematic review and economic evaluation'
     venue: NIHR Health Technology Assessment
     year: 2025
