@@ -302,6 +302,7 @@ header.top .logo small{display:none}}
 .rest .clp.open{display:block;-webkit-line-clamp:unset}
 .rest .clp:not(.open):hover{color:var(--pri)}
 .rest .rgb{margin-right:3px}
+.dfl{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}.df{font-size:11.5px;padding:1px 7px;border-radius:10px;border:1px solid var(--line);font-weight:600}.df.o{background:#e6f4ea;color:#1e7b34;border-color:#b7dfc1}.df.x{background:#fbeaea;color:#b3261e;border-color:#efc3c0}.df.u{color:var(--fg2);opacity:.7}
 .rest thead th{position:sticky;top:0;z-index:2}.rest thead tr.grp th{top:0;font-size:12px;letter-spacing:.04em}.rest thead tr:nth-child(2) th{top:30px}
 .rest thead tr.grp th.g1{background:#e8f4f2;color:#0f6b63;border-bottom:2px solid var(--acc)}.rest thead tr.grp th.g2{background:#e9eef7;color:var(--pri);border-bottom:2px solid var(--pri)}
 .rest th:first-child,.rest td:first-child{position:sticky;left:0;z-index:1;min-width:200px;box-shadow:1px 0 0 var(--line)}.rest td:first-child{background:var(--card)}.rest thead th:first-child{z-index:3}.rest thead tr.grp th:first-child{background:var(--pri)}
@@ -674,12 +675,20 @@ function byVer(S){if(!S.some(s=>s.version))return S.map(study).join("");
   const g={};S.forEach(s=>{const k=s.version||"버전 정보 없음";(g[k]=g[k]||[]).push(s)});
   const ord=Object.keys(g).sort((a,b)=>(/미기재|없음/.test(a)-/미기재|없음/.test(b))||b.localeCompare(a));
   return ord.map(k=>`<h4 class="vg">${esc(k)} <span>${g[k].length}건</span></h4>${g[k].map(study).join("")}`).join("")}
+const DFL=[["다기관",/다기관|multi-?(cent|site|institution)|\d+\s*개\s*(기관|병원|국)|multinational|다국가/i,/단일\s*기관|single[- ]?(cent|site|institution)/i],
+ ["전향",/전향|prospective/i,/후향|retrospective/i],
+ ["무작위배정",/무작위|randomi[sz]ed|\bRCT\b/i,/비무작위|non-?randomi/i],
+ ["눈가림",/눈가림|맹검|blind/i,/공개\s*라벨|open-?label|비맹검|unblind/i],
+ ["대조군",/대조|비교군|control|versus|\bvs\.?\b|판독의\s*단독/i,/대조군\s*(없|부재)|single-?arm|단일군/i],
+ ["외부 검증",/외부\s*검증|독립\s*검증|external|independent/i,/내부\s*검증만|internal validation only/i]];
+const dFlags=s=>{const t=[s.design,s.title,s.plain,s.result,s.expert].filter(Boolean).join(" ");if(/리뷰|총설|review|메타분석|meta-analysis/i.test(s.design||""))return"";
+ return`<div class="dfl">${DFL.map(([l,p,n])=>{const v=n.test(t)?"x":p.test(t)?"o":"u";return`<span class="df ${v}" title="${v==="o"?"해당":v==="x"?"해당 안 됨":"초록·정보에서 확인 안 됨"}">${v==="o"?"O":v==="x"?"X":"–"} ${l}</span>`}).join("")}</div>`};
 function study(s){
   const src=s.vendor||dtype(s)==="VND"?"제조사 발표·보도":(s.vendor_list||s.lunit_list)?`${s.vendor_list||"루닛"} 게시 논문 목록${s.lunit_list==="초록 확인"?" · 초록 확인":" · 초록 미확인"}`:/FDA|510\(k\)|식약처/.test(s.venue||"")?"규제기관 제출 자료":"동료심사 논문·공식 자료";
   const ver=s.version?esc(s.version)+(s.version_detail&&s.version_detail!==s.version?` (${esc(s.version_detail)})`:""):null;
   const row=(k,v)=>v==null||v===""?"":`<dt>${k}</dt><dd>${v}</dd>`;
   return`<div class="st ctc"><div class="top"><h3>${s.url?`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)} ↗</a>`:esc(s.title)}</h3><span class="chip${s.vendor?" vd":""}">${esc(src.split(" · ")[0])}</span></div>
-  <dl class="ctd">${row("학술지·출처",[s.venue,s.year].filter(has).map(esc).join(" · "))}${row("연구 설계",`${dChip(dtype(s))}${has(s.design)?` <span class="ius" style="display:inline">${esc(s.design)}</span>`:""}`)}${row("대상자 수",has(s.n)?esc(s.n):null)}${row("제품 버전",ver)}${has(s.plain)?"":row("주요 결과",has(s.result)?esc(s.result):null)}${row("논문 요약",has(s.plain)?esc(s.plain):null)}${row("한계",has(s.expert)?`<span class="exn">${esc(s.expert)}</span>`:null)}${row("자료 구분",esc(src))}${row("원문",s.url?`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.url.replace(/^https?:\/\//,"").slice(0,70))} ↗</a>`:null)}</dl></div>`;
+  <dl class="ctd">${row("학술지·출처",[s.venue,s.year].filter(has).map(esc).join(" · "))}${row("연구 설계",`${dChip(dtype(s))}${has(s.design)?` <span class="ius" style="display:inline">${esc(s.design)}</span>`:""}${dFlags(s)}`)}${row("대상자 수",has(s.n)?esc(s.n):null)}${row("제품 버전",ver)}${has(s.plain)?"":row("주요 결과",has(s.result)?esc(s.result):null)}${row("논문 요약",has(s.plain)?esc(s.plain):null)}${row("한계",has(s.expert)?`<span class="exn">${esc(s.expert)}</span>`:null)}${row("자료 구분",esc(src))}${row("원문",s.url?`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.url.replace(/^https?:\/\//,"").slice(0,70))} ↗</a>`:null)}</dl></div>`;
 }
 function detail(p){
   const g=p.general,t=p.technical,e=p.evidence,r=p.regulatory,l=lvOf(p),S=e.studies||[],T=e.trials||[];
