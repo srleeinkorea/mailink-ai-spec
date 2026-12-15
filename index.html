@@ -655,7 +655,7 @@ function rows(){
         ${mx(p)}${aucLine(p)||(has(M(p).other)?`<div class="mo">${esc(M(p).other)}${M(p).vendor?" (회사 발표)":""}</div>`:has(M(p).auroc)?"":`<div class="mo dash">성능 지표 ${NA}</div>`)}
         <div class="rb">${["MFDS","CE","FDA"].map(x=>`<span class="${R.includes(x)?"on":""}">${x}</span>`).join("")}<span>⏱ ${has(p.technical.processing_time)?esc(p.technical.processing_time):NA}</span></div>
       </div></article>`};
-  const OG={part:["부위별",p=>p.general.body_part||"기타"],lv:["근거 수준별",p=>lvOf(p)+" · "+LV[lvOf(p)]],reg:["허가 분류별",p=>p.regulatory.kr_status||"확인 중"],vendor:["제조사별",p=>p.vendor]};
+  const OG={part:["분야별",p=>p.category||"기타"],lv:["근거 수준별",p=>lvOf(p)+" · "+LV[lvOf(p)]],reg:["허가 분류별",p=>p.regulatory.kr_status||"확인 중"],vendor:["제조사별",p=>p.vendor]};
   const gk=st.og||"",gf=OG[gk];
   let html=`<div class="ogb"><span>묶어 보기</span>${[["","전체 목록"],...Object.entries(OG).map(([k,v])=>[k,v[0]])].map(([k,t])=>`<button data-og="${k}" class="${gk===k?"on":""}">${t}</button>`).join("")}</div>`;
   if(!L.length){document.getElementById("rows").innerHTML=html+'<div class="empty">조건에 맞는 제품이 없습니다.</div>';return}
