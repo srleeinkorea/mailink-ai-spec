@@ -1,0 +1,143 @@
+# 신의료기술평가보고서 PV-2023-13 별첨 1 '신청자 제출 관련 문헌 50편' 중 기존 카드와 일치하는 논문: 번호, PDF 쪽, 제목
+'768':
+- ref: 1
+  page: 28
+  title: Development and Validation of a Deep Learning–based Automatic Detection Algorithm for Malignant Pulmonary Nodules on Chest Radiographs
+- ref: 2
+  page: 28
+  title: Development and Validation of a Deep Learning–based Automatic Detection Algorithm for Active Pulmonary Tuberculosis on Chest Radiographs
+- ref: 3
+  page: 28
+  title: Development and Validation of a Deep Learning–Based Automated Detection Algorithm for Major Thoracic Diseases on Chest Radiographs
+- ref: 4
+  page: 28
+  title: Deep Learning for Chest Radiograph Diagnosis in the Emergency Department
+- ref: 5
+  page: 28
+  title: Test-retest reproducibility of a deep learning–based automatic detection algorithm for the chest radiograph
+- ref: 6
+  page: 28
+  title: 'Deep learning algorithm for surveillance of pneumothorax after lung biopsy: a multicenter diagnostic cohort study'
+- ref: 7
+  page: 28
+  title: Clinical Validation of a Deep Learning Algorithm for Detection of Pneumonia on Chest Radiographs in Emergency Department Patients with Acute Febrile Respiratory Illness
+- ref: 8
+  page: 28
+  title: 'Automated identification of chest radiographs with referable abnormality with deep learning: need for recalibration'
+- ref: 9
+  page: 28
+  title: Deep Learning–based Automatic Detection Algorithm for Reducing Overlooked Lung Cancers on Chest Radiographs
+- ref: 10
+  page: 28
+  title: Implementation of a Deep Learning-Based Computer-Aided Detection System for the Interpretation of Chest Radiographs in Patients Suspected for COVID-19
+- ref: 11
+  page: 28
+  title: Performance of a Deep-learning Algorithm Compared to Radiologic Interpretation for Lung Cancer Detection on Chest Radiographs in a Health Screening Population
+- ref: 12
+  page: 28
+  title: 'Deep-learning Based Automated Detection Algorithm for Active Pulmonary Tuberculosis on Chest Radiographs: Diagnostic Performance in Systematic Screening of Asymptomatic Individuals'
+- ref: 13
+  page: 28
+  title: Validation of a Deep Learning Algorithm for the Detection of Malignant Pulmonary Nodules in Chest Radiographs
+- ref: 14
+  page: 28
+  title: 'Deep-learning algorithms for the interpretation of chest radiographs to aid in the triage of COVID-19 patients: A multicenter retrospective study'
+- ref: 15
+  page: 28
+  title: 'Undetected Lung Cancer at Posteroanterior Chest Radiography: Potential Role of a Deep Learning–based Detection Algorithm'
+- ref: 16
+  page: 29
+  title: Development and validation of a deep learning algorithm detecting 10 common abnormalities on chest radiographs
+- ref: 17
+  page: 29
+  title: 'Performance of a deep-learning algorithm for referable thoracic abnormalities on chest radiographs: A multicenter study of a health screening cohort'
+- ref: 18
+  page: 29
+  title: 'AI-based improvement in lung cancer detection on chest radiographs: results of a multi-reader study in NLST dataset'
+- ref: 19
+  page: 29
+  title: 'COVID-19 pneumonia on chest X-rays: Performance of a deep learning-based computer-aided detection system'
+- ref: 20
+  page: 29
+  title: Deep Learning for Detection of Pulmonary Metastasis on Chest Radiographs
+- ref: 21
+  page: 29
+  title: 'Using artificial intelligence to read chest radiographs for tuberculosis detection: A multi-site evaluation of the diagnostic accuracy of three deep learning systems'
+- ref: 22
+  page: 29
+  title: 'Deep learning computer-aided detection system for pneumonia in febrile neutropenia patients: a diagnostic cohort study'
+- ref: 23
+  page: 29
+  title: Independent evaluation of 12 artificial intelligence solutions for the detection of tuberculosis
+- ref: 24
+  page: 29
+  title: 'Evaluation of a deep learning-based computer-aided detection algorithm on chest radiographs: Case-control study'
+- ref: 25
+  page: 29
+  title: 'Diagnostic effect of artificial intelligence solution for referable thoracic abnormalities on chest radiography: a multicenter respiratory outpatient diagnostic cohort study'
+- ref: 26
+  page: 29
+  title: 'Effect of deep learning-based assistive technology use on chest radiograph interpretation by emergency department physicians: a prospective interventional simulation-based study'
+- ref: 27
+  page: 29
+  title: Extravalidation and reproducibility results of a commercial deep learning-based automatic detection algorithm for pulmonary nodules on chest radiographs at tertiary hospital
+- ref: 28
+  page: 29
+  title: 'Deep Learning for Detecting Pneumothorax on Chest Radiographs after Needle Biopsy: Clinical Implementation'
+- ref: 29
+  page: 29
+  title: 'Value of a deep learning-based algorithm for detecting Lung-RADS category 4 nodules on chest radiographs in a health checkup population: estimation of the sample size for a randomized controlled tria'
+- ref: 30
+  page: 29
+  title: Successful Implementation of an Artificial Intelligence-Based Computer-Aided Detection System for Chest Radiography in Daily Clinical Practice
+- ref: 32
+  page: 30
+  title: Artificial intelligence system for identification of false-negative interpretations in chest radiographs
+- ref: 34
+  page: 30
+  title: Association of Artificial Intelligence–Aided Chest Radiograph Interpretation With Reader Performance and Efficiency
+- ref: 35
+  page: 30
+  title: Validation study of machine-learning chest radiograph software in primary and emergency medicine
+- ref: 36
+  page: 30
+  title: 'Artificial Intelligence-Based Identification of Normal Chest Radiographs: A Simulation Study in a Multicenter Health Screening Cohort'
+- ref: 37
+  page: 30
+  title: 'Evaluation of chest X-ray with automated interpretation algorithms for mass tuberculosis screening in prisons: A cross-sectional study'
+- ref: 38
+  page: 30
+  title: Economic analysis of different throughput scenarios and implementation strategies of computer-aided detection software as a screening and triage test for pulmonary TB
+- ref: 40
+  page: 30
+  title: 'AI Improves Nodule Detection on Chest Radiographs in a Health Screening Population: A Randomized Controlled Trial'
+- ref: 41
+  page: 30
+  title: Hospital-wide survey of clinical experience with artificial intelligence applied to daily chest radiographs
+- ref: 42
+  page: 30
+  title: Incidentally found resectable lung cancer with the usage of artificial intelligence on chest radiographs
+- ref: 43
+  page: 30
+  title: 'Methods of Visualizing the Results of an Artificial-Intelligence- Based Computer-Aided Detection System for Chest Radiographs: Effect on the Diagnostic Performance of Radiologists'
+- ref: 44
+  page: 30
+  title: Deep Learning-Based Computer-Aided Detection System for Preoperative Chest Radiographs to Predict Postoperative Pneumonia
+- ref: 45
+  page: 30
+  title: Diagnostic performance of artificial intelligence approved for adults for the interpretation of pediatric chest radiographs
+- ref: 46
+  page: 30
+  title: The rise of artificial intelligence reading of chest X-rays for enhanced TB diagnosis and elimination
+- ref: 47
+  page: 30
+  title: The impact of artificial intelligence on the reading times of radiologists for chest radiographs
+- ref: 48
+  page: 31
+  title: Clinical Implication and Prognostic Value of Artificial-Intelligence-Based Results of Chest Radiographs for Assessing Clinical Outcomes of COVID-19 Patients
+- ref: 49
+  page: 31
+  title: Effect of Human-AI Interaction on Detection of Malignant Lung Nodules on Chest Radiographs
+- ref: 50
+  page: 31
+  title: 'Artificial intelligence-based computer aided detection (AI-CAD) in the fight against tuberculosis: Effects of moving health technologies in global health'

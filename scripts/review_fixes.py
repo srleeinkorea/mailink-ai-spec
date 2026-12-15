@@ -4,6 +4,8 @@ from pathlib import Path
 
 import yaml
 
+import hta_studies
+
 ROOT = Path(__file__).resolve().parent.parent
 NO_NAME = re.compile(r"초록에 제품명이? 없[^.]*\.?\s*")
 
@@ -53,6 +55,9 @@ def apply(products):
             if fx.get("append_overseas"):
                 r = p.setdefault("regulatory", {})
                 r["overseas"] = " · ".join(x for x in (r.get("overseas"), fx["append_overseas"]) if x)
+        studies = hta_studies.merge(p["id"], ev, studies)
+        if studies:
+            ev["studies"] = studies
         for s in studies:
             if "초록 미확인" in (s.get("result") or ""):
                 s["result"] = "공개된 초록이 없어 결과 미기재"

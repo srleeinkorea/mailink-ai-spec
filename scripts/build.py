@@ -181,6 +181,10 @@ def main():
     for p in products:
         if p["id"] in oi:
             p["technical"]["output_items"] = oi[p["id"]]
+    ml = yaml.safe_load((ROOT / "data" / "mfds_lookup.yaml").read_text(encoding="utf-8")) or {}
+    for p in products:
+        if p["id"] in ml["products"]:
+            p["regulatory"]["mfds_lookup"] = [ml["records"][k] for k in ml["products"][p["id"]]]
     nr = yaml.safe_load((ROOT / "data" / "neca_reports.yaml").read_text(encoding="utf-8")) or {}
     for p in products:
         if p["id"] in nr:
