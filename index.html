@@ -414,6 +414,32 @@ th{background:var(--pri);color:#fff}
 footer{background:var(--sec);border-top:1px solid var(--line)}
 .cmpbar{border-radius:8px}
 @media (max-width:900px){.kpi{border-right:0;border-bottom:1px solid var(--line)}}
+
+/* ---- hero redesign 2026-12-15 ---- */
+.hero{background:radial-gradient(1200px 400px at 85% -10%,rgba(79,193,184,.28),transparent 60%),linear-gradient(135deg,#0d1b2e 0%,#132a46 55%,#0f3a4a 100%);color:#fff;padding:44px 0 34px;margin-bottom:26px}
+.hero .hx{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:40px;align-items:end}
+.eyebrow{font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:#7fd6ce;font-weight:700;margin-bottom:12px}
+.hero h1{margin:0;font-size:34px;line-height:1.22;letter-spacing:-.03em;font-weight:800}
+.hero h1 span{color:#a9c4e4;font-weight:600;font-size:24px}
+.hero p{color:#c3cfdd;font-size:14px;max-width:640px;margin:14px 0 18px}
+.hero p a{color:#7fd6ce}
+.hcat{display:flex;flex-wrap:wrap;gap:6px}
+.hcat button{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);color:#e8eef6;border-radius:999px;padding:5px 12px;font-size:12.5px;cursor:pointer}
+.hcat button:hover{background:rgba(255,255,255,.16)}.hcat em{font-style:normal;color:#7fd6ce;margin-left:3px;font-weight:700}
+.hlv{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:18px 18px 14px;backdrop-filter:blur(6px)}
+.hlt{font-size:13px;font-weight:700;margin-bottom:10px}.hlt small{font-weight:400;color:#9fb0c4;margin-left:6px;font-size:11.5px}
+.hbar{display:flex;height:12px;border-radius:6px;overflow:hidden;gap:2px;margin-bottom:12px}
+.hbar i{cursor:pointer;transition:filter .15s}.hbar i:hover{filter:brightness(1.25)}
+.hbar .A{background:#3fbf7f}.hbar .B{background:#5b8def}.hbar .C{background:#e2b93b}.hbar .D{background:#e8894a}.hbar .E{background:#7d8594}
+.hleg{display:grid;grid-template-columns:1fr 1fr;gap:6px 14px;font-size:12px;color:#c3cfdd}
+.hleg span{display:flex;align-items:center;gap:7px;cursor:pointer}.hleg span:hover{color:#fff}.hleg em{font-style:normal;margin-left:auto;font-weight:700;color:#fff}
+.hleg .lv{width:18px;height:18px;font-size:11px}
+.hero .kpis.hk{margin:28px 0 0;border:1px solid rgba(255,255,255,.14);border-radius:12px;background:rgba(255,255,255,.04)}
+.hero .kpis.hk .kpi{background:transparent;border:0;border-right:1px solid rgba(255,255,255,.12);box-shadow:none;padding:16px 20px}
+.hero .kpis.hk .kpi:last-child{border-right:0}
+.hero .kpis.hk b{font-size:28px;color:#fff}.hero .kpis.hk span{color:#9fb0c4;font-size:12.5px}.hero .kpis.hk small{display:block;color:#7fd6ce;font-size:11.5px}
+@media (max-width:900px){.hero .hx{grid-template-columns:1fr}.hero h1{font-size:26px}}
+.pc{transition:box-shadow .15s,transform .15s}.pc:hover{box-shadow:0 6px 22px rgba(16,24,40,.08);position:relative;z-index:1}
 </style>
 </head>
 <body>
@@ -586,15 +612,26 @@ function list(){
   const cnt=l=>P.filter(p=>lvOf(p)===l).length;
   const mods=[...new Set(P.flatMap(p=>split(p.general.input_data)))].sort();
   const withMetric=P.filter(p=>/AUC|민감도|ICC|HR|정확도|%p/.test(p.evidence.headline||"")).length;
-  app.innerHTML=`<div class="wrap">
-    <div class="ph"><h1>마이링크 연동 AI · Spec과 임상 근거</h1>
-      <p>마이링크에 연동된 AI 제품별로 입력·출력 사양과, 공개된 임상 근거(논문, 검증 규모, 성능 지표)를 정리했습니다. 제품을 누르면 상세 스펙과 연구 목록을 볼 수 있습니다. <a href="#/about">근거 수준·지표 기준 보기 →</a></p></div>
-    <div class="kpis">
-      <div class="kpi"><b>${P.length}</b><span>연동 제품</span></div>
-      <div class="kpi"><b>${cnt("A")+cnt("B")}</b><span>근거 수준 A·B (논문·외부 검증)</span></div>
-      <div class="kpi"><b>${withMetric}</b><span>성능 지표 공개 확인</span></div>
-      <div class="kpi"><b>${cnt("E")}</b><span>공개 근거 미확인</span></div>
+  const nS=P.reduce((a,p)=>a+(p.evidence.studies||[]).length,0),nB=P.reduce((a,p)=>a+(p.evidence.studies||[]).filter(s=>s.doi).length,0);
+  const nPdf=P.filter(p=>p.technical.perf_pdf).length,cats={};P.forEach(p=>{const c=p.category||"기타";cats[c]=(cats[c]||0)+1});
+  app.innerHTML=`<section class="hero"><div class="wrap">
+    <div class="hx"><div>
+      <div class="eyebrow">maiLink Clinical Evidence Intelligence</div>
+      <h1>마이링크 연동 의료 AI<br><span>Spec · 인허가 · 임상 근거</span></h1>
+      <p>마이링크에 연동된 의료 AI ${P.length}종의 허가 사양, 학습 데이터, 성능 지표와 임상 연구를 원 출처 기준으로 검증해 정리했습니다. 모든 수치에는 출처가 연결되어 있습니다. <a href="#/about">근거 수준·지표 기준 →</a></p>
+      <div class="hcat">${Object.entries(cats).sort((a,b)=>b[1]-a[1]).map(([c,n])=>`<button data-hcat="${esc(c)}">${esc(c)} <em>${n}</em></button>`).join("")}</div>
     </div>
+    <div class="hlv"><div class="hlt">근거 수준 분포 <small>사이트 자체 분류 · 클릭하면 묶어 보기</small></div>
+      <div class="hbar">${["A","B","C","D","E"].map(l=>cnt(l)?`<i class="${l}" style="flex:${cnt(l)}" data-hlv="${l}" title="${l} · ${esc(LV[l])}: ${cnt(l)}개"></i>`:"").join("")}</div>
+      <div class="hleg">${["A","B","C","D","E"].map(l=>`<span data-hlv="${l}"><b class="lv ${l}">${l}</b>${esc(LV[l])} <em>${cnt(l)}</em></span>`).join("")}</div>
+    </div></div>
+    <div class="kpis hk">
+      <div class="kpi"><b>${P.length}</b><span>연동 제품</span></div>
+      <div class="kpi"><b>${nS}</b><span>등록 연구·근거 자료 <small>DOI 확인 ${nB}편</small></span></div>
+      <div class="kpi"><b>${cnt("A")+cnt("B")}</b><span>근거 수준 A·B</span></div>
+      <div class="kpi"><b>${nPdf}</b><span>식약처 허가 성능 문서 열람</span></div>
+    </div>
+  </div></section><div class="wrap">
     <div class="lay">
       <div class="side" id="side"></div>
       <div>
@@ -923,6 +960,7 @@ document.addEventListener("click",e=>{
   if(t.dataset.eg){EG=t.dataset.eg;const m=location.hash.match(/^#\/p\/(.+)$/);const p=m&&P.find(x=>x.id===decodeURIComponent(m[1]));if(p){document.getElementById("evList").innerHTML=evGroup(p.evidence.studies||[],p);document.querySelectorAll("[data-eg]").forEach(b=>b.classList.toggle("on",b.dataset.eg===EG))}return}
   if(t.closest&&t.closest("a.logo")){st.view="card";if(location.hash==="#/"||location.hash===""){rows();scrollTo(0,0)}}
   if(t.dataset.view){st.view=t.dataset.view;rows();return}
+  {const h=t.closest&&t.closest("[data-hlv],[data-hcat]");if(h){st.view="card";if(h.dataset.hlv){st.og="lv";st.ogv=[h.dataset.hlv+" · "+LV[h.dataset.hlv]]}else{st.og="part";st.ogv=[h.dataset.hcat]}rows();document.getElementById("rows").scrollIntoView({behavior:"smooth"});return}}
   {const b=t.closest&&t.closest("[data-og],[data-ogv]");if(b){if(b.dataset.og!==undefined){st.og=b.dataset.og;st.ogv=[]}else{const v=b.dataset.ogv,a=st.ogv||[];st.ogv=v===""?[]:a.includes(v)?a.filter(x=>x!==v):[...a,v]}rows();return}}
   const rsE=t.closest&&t.closest("[data-rs]");if(rsE){const k=rsE.dataset.rs;st.rs=st.rs.k===k?{k,d:-st.rs.d}:{k,d:1};rows();return}
   if(t.id==="rsgrp"){st.grp=t.checked;rows();return}
