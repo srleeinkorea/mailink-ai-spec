@@ -319,6 +319,11 @@ def main():
             t["mailink_status"] = _re.sub(r"\s*\(유통계약 체결\)", "", v).replace("maiLink 연동", "연동 완료").replace("연동 완료 완료", "연동 완료").strip()
             t["integration"] = None
         t.setdefault("mailink_status", "연동 완료")
+    import review_fixes
+    review_fixes.apply(products)
+    for p in products:  # README·상세 문서를 최종 값으로 다시 생성
+        (DETAIL_DIR / f"{p['id']}.md").write_text(detail_page(p), encoding="utf-8")
+    README.write_text(f"{pre}{START}\n{summary_table(products)}{END}{post}", encoding="utf-8")
     (ROOT / "products.json").write_text(
         json.dumps({"products": products}, ensure_ascii=False, indent=1), encoding="utf-8")
 
