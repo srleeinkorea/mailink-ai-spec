@@ -51,6 +51,9 @@
   - v: V1.1에서 학습 데이터 확장 (건수 미기재)
     src: FDA 510(k) K242652
     url: https://www.accessdata.fda.gov/cdrh_docs/pdf24/K242652.pdf
+  - v: '미국·한국 14개 기관 DBT 검사(2010-2021)로 개발·검증, 건수는 미공개 (2차 자료: 2개국 약 160,000건) (건수 미공개)'
+    src: '논문 (Radiology: AI 2024, ryai.230318) / FDA 510(k) K231470'
+    url: https://pubs.rsna.org/doi/full/10.1148/ryai.230318
   mfds_names:
     품목명: 유방암영상검출·진단보조소프트웨어
     등급: '3'
@@ -122,6 +125,10 @@
     모델명: SmartECG-AF
     제품명: SmartECG-AFrisk
   perf_pdf: mfds/309_24-22.pdf
+  training_src:
+  - v: 국내 1개 기관(인하대병원) 정상동율동 12유도 ECG 2,412건 중 학습 1,677건(426명), 검증 238건(60명), 테스트 497건(124명) (선행 개발 논문)
+    src: 논문 (Sci Rep 2021, Baek et al.)
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8211689/fullTextXML
 '1':
   training_src:
   - v: 심전도 임상 데이터 4만6천 건 이상 (SmartECG 제품군 전체 수치, EF 전용 아님)
@@ -215,6 +222,10 @@
     모델명: VN-M-01
     제품명: mai:BoneAge
   perf_pdf: mfds/508_18-360.pdf
+  training_src:
+  - v: 국내 1개 기관(서울아산병원) 좌측 수부 X-ray 18,940장으로 학습 (선행 개발 연구(VUNO 시기), 2차 기사 인용)
+    src: 논문 (AJR 2017, Kim et al.) 소개 기사(AuntMinnie)
+    url: https://www.auntminnie.com/imaging-informatics/artificial-intelligence/article/15618278/ai-algorithm-speeds-up-assessment-of-bone-age
 '536':
   mfds_perf:
     v: 전문의 대비 Cobb angle MAE 2.0도 이하 · RMSE 3.0도 이하
@@ -256,3 +267,8 @@
     등급: '2'
     모델명: AD-AWC03
     제품명: Veuorn-Brain-pAb3
+'653':
+  training_src:
+  - v: 12유도 ECG 425,051건으로 학습·검증, 별도 97,058건으로 홀드아웃 테스트 (심장나이 추정) (관련 모델(심장나이) 논문, 제품 직접 수치인지 불확실)
+    src: 학회초록 (Europace 2023 Suppl, AI-estimated biological heart age)
+    url: https://academic.oup.com/europace/article/25/Supplement_1/euad122.614/7177126
