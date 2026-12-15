@@ -219,6 +219,14 @@
     ],
     "integration": null,
     "input_format_note": "흉부 CT (제조사 사이트, 파일 형식은 사이트에 없음)",
+    "mfds_perf": {
+     "v": "Lung-RADS 3 이상 분류 민감도 0.84 초과 · 특이도 0.7 초과",
+     "src": "식약처 허가사항 '성능' (제허 25-184호)"
+    },
+    "algorithm": {
+     "v": "결정 트리(Decision tree) 기반 Lung-RADS 자동 분류 (결절 검출은 AVIEW LungCAD 제허 20-484호 연동)",
+     "src": "식약처 허가사항 '작용원리' (제허 25-184호)"
+    },
     "mailink_status": "연동 완료"
    },
    "market": {
@@ -1381,6 +1389,25 @@
     "training_n": "흉부 X-ray 89,834장",
     "training_data": "정상 54,221장(47,917명) + 이상 35,613장(14,102명), 단일기관 2016-11~2017-01 (Hwang et al., JAMA Netw Open 2019, PMID 30901052). 현재 CXR3·CXR4 버전의 학습 데이터는 비공개",
     "integration": null,
+    "mfds_perf": {
+     "v": "AUROC 0.85 이상 · 민감도 0.7 이상 · 특이도 0.7 이상 (v3.1.x 기준)",
+     "src": "식약처 허가사항 '성능' (제허 20-896호)"
+    },
+    "algorithm": {
+     "v": "Deep CNN (합성곱신경망) 기반 딥러닝",
+     "src": "식약처 허가사항 '작용원리' (제허 20-896호)"
+    },
+    "training_src": [
+     {
+      "v": "흉부 X-ray 약 16만 장 (v3.1.2·3.1.3) / 약 22만 장 (v3.1.4 이상)",
+      "src": "식약처 허가사항 '성능' (제허 20-896호)"
+     },
+     {
+      "v": "흉부 X-ray 약 100만 장 (원문: validated on a training dataset of 1 million images)",
+      "src": "제조사 홈페이지",
+      "url": "https://www.lunit.io/insight-cxr"
+     }
+    ],
     "mailink_status": "연동 완료 (CXR3 v3.1.8 · CXR4 v4.0.1)"
    },
    "market": {
@@ -1777,6 +1804,20 @@
     "population": null,
     "integration": null,
     "training_data": "한국·인도 4개 기관(영상센터·데이터 제공사·병원), 13개 이상 장비 제조사(GE·Philips·Fuji·Canon·Samsung·Siemens 등). 테스트셋은 학습셋과 다른 국가 자료로 독립 (FDA K241439)",
+    "mfds_perf": {
+     "v": "민감도 80% 이상 · 위양성 영상 1건당 1.5개 이하",
+     "src": "식약처 허가사항 '성능' (제허 19-551호)"
+    },
+    "algorithm": {
+     "v": "CNN 기반 딥러닝 (전처리 → 병변 분할·비정상 분류 → 후처리)",
+     "src": "식약처 허가사항 '작용원리' (제허 19-551호)"
+    },
+    "training_src": [
+     {
+      "v": "6개 기관 흉부 X-ray 약 120,000장",
+      "src": "식약처 허가사항 '성능' (제허 19-551호)"
+     }
+    ],
     "mailink_status": "연동 완료"
    },
    "market": {
@@ -2036,6 +2077,18 @@
     "deployment": "Locally on dedicated hardware (on-device)",
     "training_data": "유방 초음파 영상과 영상의학·병리 보고서 등 대규모 데이터베이스로 학습 (규모 미기재, FDA K260086)",
     "integration": null,
+    "algorithm": {
+     "v": "AI/ML 알고리즘 (구조 미기재)",
+     "src": "FDA 510(k) K260086",
+     "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf26/K260086.pdf"
+    },
+    "training_src": [
+     {
+      "v": "유방 초음파 영상 + 판독·병리 메타데이터 대규모 DB (건수 미기재)",
+      "src": "FDA 510(k) K260086",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf26/K260086.pdf"
+     }
+    ],
     "mailink_status": "연동 완료"
    },
    "market": {
@@ -2284,6 +2337,21 @@
     "population": "Women (screening)",
     "integration": null,
     "training_data": "학습 데이터 규모는 공개 요약서에 없음. 임상 검증 테스트셋은 학습·튜닝·보정 데이터와 완전히 독립 (FDA K253796, K231470)",
+    "mfds_perf": {
+     "v": "AUROC > 0.9 · 민감도 > 0.7 · 특이도 > 0.7",
+     "src": "식약처 허가사항 '성능' (제허 19-493호, Lunit INSIGHT DBT 모델)"
+    },
+    "algorithm": {
+     "v": "Deep CNN 기반 딥러닝 (유방단층촬영 입력)",
+     "src": "식약처 허가사항 '작용원리' (제허 19-493호)"
+    },
+    "training_src": [
+     {
+      "v": "V1.1에서 학습 데이터 확장 (건수 미기재)",
+      "src": "FDA 510(k) K242652",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf24/K242652.pdf"
+     }
+    ],
     "mailink_status": "연동 개발 중 · 2026년 5월 예정"
    },
    "market": {
@@ -3206,6 +3274,21 @@
     "training_data": "한국·미국·영국 5개 기관, 암 36,468 · 양성 59,544 · 정상 74,218건 (개발+검증 합계, Kim et al., Lancet Digit Health 2020, PMID 33334578)",
     "training_n": "유방촬영 170,230건",
     "integration": null,
+    "mfds_perf": {
+     "v": "AUROC > 0.9 · LROC FOM > 0.7 · 민감도 > 0.7 · 특이도 > 0.7 (MMG) / DBT: AUROC > 0.9 · 민감도·특이도 > 0.7",
+     "src": "식약처 허가사항 '성능' (제허 19-493호)"
+    },
+    "algorithm": {
+     "v": "Deep CNN 기반 딥러닝 (병변 유무 + 픽셀 단위 위치 추론)",
+     "src": "식약처 허가사항 '작용원리' (제허 19-493호)"
+    },
+    "training_src": [
+     {
+      "v": "생검 확진 유방암·양성·정상 유방촬영 대규모 DB (건수 미기재)",
+      "src": "FDA 510(k) K211678",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf21/K211678.pdf"
+     }
+    ],
     "mailink_status": "연동 완료"
    },
    "market": {
@@ -3374,6 +3457,10 @@
     ],
     "integration": null,
     "input_format_note": "흉부 CT (non-ECG-gated 포함, 제조사 사이트 근거 섹션). 파일 형식은 사이트에 없음",
+    "algorithm": {
+     "v": "Deep CNN 기반 관상동맥 분할 + 130 HU 석회화 추출 → Agatston·Volume·Mass score",
+     "src": "식약처 허가사항 '작용원리' (제허 21-554호)"
+    },
     "mailink_status": "연동 완료"
    },
    "market": {
@@ -3568,6 +3655,14 @@
     ],
     "integration": null,
     "input_format_note": "표준 12유도 심전도 10초 (파일 형식 XML/이미지 여부 미공개)",
+    "mfds_perf": {
+     "v": "발작성 심방세동 AUC 0.85 이상",
+     "src": "식약처 허가사항 '성능' (제허 24-22호)"
+    },
+    "algorithm": {
+     "v": "Deep Neural Network (8리드 심전도, 지도학습)",
+     "src": "식약처 허가사항 '작용원리' (제허 24-22호)"
+    },
     "mailink_status": "연동 완료"
    },
    "market": {
@@ -3792,6 +3887,13 @@
     ],
     "integration": null,
     "input_format_note": "12유도 심전도 (파일 형식 미공개)",
+    "training_src": [
+     {
+      "v": "심전도 임상 데이터 4만6천 건 이상 (SmartECG 제품군 전체 수치, EF 전용 아님)",
+      "src": "보도자료 (머니투데이)",
+      "url": "https://www.mt.co.kr/tech/2025/11/25/2025111007453426455"
+     }
+    ],
     "mailink_status": "연동 완료"
    },
    "market": {
@@ -3898,6 +4000,21 @@
     "training_n": "안저 사진 15,408장",
     "training_data": "서울대병원 건강검진센터 자료 (Chang et al., Am J Ophthalmol 2020, PMID 32222370)",
     "integration": null,
+    "mfds_perf": {
+     "v": "경동맥 죽상경화증 AUC 0.70 초과 · 관상동맥석회화증 AUC 0.81 초과",
+     "src": "식약처 허가사항 '성능' (제허 24-436호)"
+    },
+    "algorithm": {
+     "v": "CNN 기반 딥러닝 (특징 추출 + 분류 모듈 → DL-FAS 0~100)",
+     "src": "식약처 허가사항 '작용원리' (제허 24-436호)"
+    },
+    "training_src": [
+     {
+      "v": "서울대병원 12년 축적 안저 사진 15,408장",
+      "src": "보도자료 (전자신문)",
+      "url": "https://m.etnews.com/20240703000120"
+     }
+    ],
     "mailink_status": "연동 완료"
    },
    "market": {
@@ -4352,6 +4469,20 @@
     "integration": null,
     "deployment": "Locally on dedicated hardware (server PC with GPU)",
     "input_format_note": "뇌 MRI, SMWI (Susceptibility Map-Weighted Imaging) — 제조사 사이트",
+    "mfds_perf": {
+     "v": "민감도 93% 이상 · 특이도 90% 이상",
+     "src": "식약처 허가사항 '성능' (제허 21-257호)"
+    },
+    "algorithm": {
+     "v": "Deep CNN (YOLOv3 객체 탐지) + SMwI 영상처리",
+     "src": "식약처 허가사항 '작용원리' (제허 21-257호)"
+    },
+    "training_src": [
+     {
+      "v": "국내 2개 기관(가천대 길병원·삼성서울병원) 350명 (정상 168·파킨슨증 182), 영상 11,200장, 2014~2018 수집",
+      "src": "식약처 허가사항 '성능' (제허 21-257호)"
+     }
+    ],
     "mailink_status": "연동 개발 전"
    },
    "market": {
@@ -4562,6 +4693,20 @@
     ],
     "deployment": "Cloud-based",
     "integration": null,
+    "mfds_perf": {
+     "v": "AUC 0.9 이상 · 환자 단위 민감도 85% 이상 · 특이도 85% 이상 · 슬라이스당 1초 이내",
+     "src": "식약처 허가사항 '성능' (제허 21-720호)"
+    },
+    "algorithm": {
+     "v": "CNN 기반 (영역 분할 → 출혈 후보 검출 → 판정)",
+     "src": "식약처 허가사항 '작용원리' (제허 21-720호)"
+    },
+    "training_src": [
+     {
+      "v": "아주대병원 1,208명 (뇌출혈 808·정상 400) + 공개 데이터 약 70만 슬라이스, 테스트 303명",
+      "src": "식약처 허가사항 '성능' (제허 21-720호)"
+     }
+    ],
     "mailink_status": "연동 완료"
    },
    "market": {
@@ -4666,6 +4811,14 @@
     ],
     "integration": null,
     "input_format_note": "비조영 뇌 CT",
+    "mfds_perf": {
+     "v": "환자 단위 AUC 0.65 이상 · 민감도 60% 이상 · 특이도 60% 이상 · 슬라이스당 1초 이내",
+     "src": "식약처 허가사항 '성능' (제허 24-61호)"
+    },
+    "algorithm": {
+     "v": "CNN 기반 (특징 추출 → 환자 단위 판별 → 슬라이스 위치 검출)",
+     "src": "식약처 허가사항 '작용원리' (제허 24-61호)"
+    },
     "mailink_status": "연동 완료"
    },
    "market": {
@@ -4764,6 +4917,16 @@
      "자체 안저카메라 연동"
     ],
     "integration": null,
+    "algorithm": {
+     "v": "Section 1~4 가중치 기반 분류 알고리즘 (GLC·AMD·DR vs 정상, 0.5 기준)",
+     "src": "식약처 허가사항 '작용원리' (제허 21-974호)"
+    },
+    "training_src": [
+     {
+      "v": "부산대병원 환자 2,300명, 안저 영상 약 7만 장 (Kowa Nonmyd 7)",
+      "src": "식약처 허가사항 '성능' (제허 21-974호)"
+     }
+    ],
     "mailink_status": "연동 완료"
    },
    "market": {
@@ -5084,6 +5247,14 @@
      "자동 리포트 생성",
      "최종 예측 키"
     ],
+    "mfds_perf": {
+     "v": "의사 판독 골연령과 평균 차이 95% 신뢰구간 ±0.661세 이내",
+     "src": "식약처 허가사항 '성능' (제허 18-360호)"
+    },
+    "algorithm": {
+     "v": "Deep CNN (Greulich-Pyle 참조표준 학습)",
+     "src": "식약처 허가사항 '작용원리' (제허 18-360호)"
+    },
     "mailink_status": "연동 완료"
    },
    "market": {
@@ -5172,6 +5343,20 @@
      "Risser grade 자동 판정"
     ],
     "integration": null,
+    "mfds_perf": {
+     "v": "전문의 대비 Cobb angle MAE 2.0도 이하 · RMSE 3.0도 이하",
+     "src": "식약처 허가사항 '성능' (제인 24-1177호)"
+    },
+    "algorithm": {
+     "v": "CNN 기반 척추뼈 검출 → Cobb angle 계산",
+     "src": "식약처 허가사항 '작용원리' (제인 24-1177호)"
+    },
+    "training_src": [
+     {
+      "v": "1개 기관 기립 척추 X-ray 약 500장",
+      "src": "식약처 허가사항 '성능' (제인 24-1177호)"
+     }
+    ],
     "mailink_status": "연동 완료"
    },
    "market": {
@@ -5245,6 +5430,13 @@
     "training_n": "고관절 초음파 4만 2천 장",
     "training_data": "국내 아동 환자, 다양한 초음파 기기로 수집한 데이터셋 4만 2천 장 (출처: 제조사 홈페이지 https://maithealth.com, 2026-12-15 확인)",
     "integration": null,
+    "training_src": [
+     {
+      "v": "국내 아동, 다양한 초음파 기기로 수집한 4만 2천 장",
+      "src": "제조사 홈페이지",
+      "url": "https://maithealth.com"
+     }
+    ],
     "mailink_status": "연동 완료"
    },
    "market": {
@@ -5504,6 +5696,13 @@
     ],
     "integration": null,
     "input_format_note": "일반 건강검진 데이터 (영상 불필요)",
+    "training_src": [
+     {
+      "v": "국민건강보험공단 표본 코호트 약 42만 명, 외부검증 화순전남대병원 5,942명",
+      "src": "보도자료 (데일리메디)",
+      "url": "https://www.dailymedi.com/news/news_view.php?wr_id=938748"
+     }
+    ],
     "mailink_status": "연동 완료"
    },
    "market": {
@@ -5605,6 +5804,18 @@
     ],
     "integration": null,
     "input_format_note": "건강검진 결과 + 간단한 문진 (제조사 사이트)",
+    "algorithm": {
+     "v": "딥러닝 기반 의료 시계열 예측 모델",
+     "src": "보도자료 (ZDNet)",
+     "url": "https://zdnet.co.kr/view/?no=20170109093901"
+    },
+    "training_src": [
+     {
+      "v": "국민건강보험공단 51만 명 2년간 검진 기록",
+      "src": "보도자료 (ZDNet)",
+      "url": "https://zdnet.co.kr/view/?no=20170109093901"
+     }
+    ],
     "mailink_status": "연동 완료"
    },
    "market": {

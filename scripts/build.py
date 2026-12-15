@@ -227,6 +227,11 @@ def main():
         if v and (not _re.search(r"DICOM|DCM|PNG|JPE?G|HL7|XML|CSV|SCP|EDF|BMP|TIFF|MP4|AVI|raw", v, _re.I) or "미공개" in v):
             t["input_format_note"] = v
             t["input_format"] = None
+    _ss = yaml.safe_load((ROOT / "data" / "spec_src.yaml").read_text(encoding="utf-8")) or {}
+    for p in products:
+        v = _ss.get(str(p.get("id")))
+        if v:
+            p.setdefault("technical", {}).update(v)
     _notes = yaml.safe_load((ROOT / "data" / "study_notes.yaml").read_text(encoding="utf-8")) or {}
     for p in products:
         for s in (p.get("evidence") or {}).get("studies") or []:

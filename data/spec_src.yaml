@@ -1,0 +1,63 @@
+# 식약처 허가사항(의료기기안심책방 '성능'·'모양및구조-작용원리' 문서, 2026-12-15 확인) + 제조사/FDA/보도자료
+# 각 항목: 값 + src(출처 설명) + url
+"768":
+  mfds_perf: {v: "AUROC 0.85 이상 · 민감도 0.7 이상 · 특이도 0.7 이상 (v3.1.x 기준)", src: "식약처 허가사항 '성능' (제허 20-896호)"}
+  algorithm: {v: "Deep CNN (합성곱신경망) 기반 딥러닝", src: "식약처 허가사항 '작용원리' (제허 20-896호)"}
+  training_src: [{v: "흉부 X-ray 약 16만 장 (v3.1.2·3.1.3) / 약 22만 장 (v3.1.4 이상)", src: "식약처 허가사항 '성능' (제허 20-896호)"}, {v: "흉부 X-ray 약 100만 장 (원문: validated on a training dataset of 1 million images)", src: "제조사 홈페이지", url: "https://www.lunit.io/insight-cxr"}]
+"854":
+  mfds_perf: {v: "AUROC > 0.9 · LROC FOM > 0.7 · 민감도 > 0.7 · 특이도 > 0.7 (MMG) / DBT: AUROC > 0.9 · 민감도·특이도 > 0.7", src: "식약처 허가사항 '성능' (제허 19-493호)"}
+  algorithm: {v: "Deep CNN 기반 딥러닝 (병변 유무 + 픽셀 단위 위치 추론)", src: "식약처 허가사항 '작용원리' (제허 19-493호)"}
+  training_src: [{v: "생검 확진 유방암·양성·정상 유방촬영 대규모 DB (건수 미기재)", src: "FDA 510(k) K211678", url: "https://www.accessdata.fda.gov/cdrh_docs/pdf21/K211678.pdf"}]
+"9001":
+  mfds_perf: {v: "AUROC > 0.9 · 민감도 > 0.7 · 특이도 > 0.7", src: "식약처 허가사항 '성능' (제허 19-493호, Lunit INSIGHT DBT 모델)"}
+  algorithm: {v: "Deep CNN 기반 딥러닝 (유방단층촬영 입력)", src: "식약처 허가사항 '작용원리' (제허 19-493호)"}
+  training_src: [{v: "V1.1에서 학습 데이터 확장 (건수 미기재)", src: "FDA 510(k) K242652", url: "https://www.accessdata.fda.gov/cdrh_docs/pdf24/K242652.pdf"}]
+"9004":
+  mfds_perf: {v: "민감도 80% 이상 · 위양성 영상 1건당 1.5개 이하", src: "식약처 허가사항 '성능' (제허 19-551호)"}
+  algorithm: {v: "CNN 기반 딥러닝 (전처리 → 병변 분할·비정상 분류 → 후처리)", src: "식약처 허가사항 '작용원리' (제허 19-551호)"}
+  training_src: [{v: "6개 기관 흉부 X-ray 약 120,000장", src: "식약처 허가사항 '성능' (제허 19-551호)"}]
+"256":
+  mfds_perf: {v: "Lung-RADS 3 이상 분류 민감도 0.84 초과 · 특이도 0.7 초과", src: "식약처 허가사항 '성능' (제허 25-184호)"}
+  algorithm: {v: "결정 트리(Decision tree) 기반 Lung-RADS 자동 분류 (결절 검출은 AVIEW LungCAD 제허 20-484호 연동)", src: "식약처 허가사항 '작용원리' (제허 25-184호)"}
+"236":
+  algorithm: {v: "Deep CNN 기반 관상동맥 분할 + 130 HU 석회화 추출 → Agatston·Volume·Mass score", src: "식약처 허가사항 '작용원리' (제허 21-554호)"}
+"293":
+  algorithm: {v: "AI/ML 알고리즘 (구조 미기재)", src: "FDA 510(k) K260086", url: "https://www.accessdata.fda.gov/cdrh_docs/pdf26/K260086.pdf"}
+  training_src: [{v: "유방 초음파 영상 + 판독·병리 메타데이터 대규모 DB (건수 미기재)", src: "FDA 510(k) K260086", url: "https://www.accessdata.fda.gov/cdrh_docs/pdf26/K260086.pdf"}]
+"309":
+  mfds_perf: {v: "발작성 심방세동 AUC 0.85 이상", src: "식약처 허가사항 '성능' (제허 24-22호)"}
+  algorithm: {v: "Deep Neural Network (8리드 심전도, 지도학습)", src: "식약처 허가사항 '작용원리' (제허 24-22호)"}
+"1":
+  training_src: [{v: "심전도 임상 데이터 4만6천 건 이상 (SmartECG 제품군 전체 수치, EF 전용 아님)", src: "보도자료 (머니투데이)", url: "https://www.mt.co.kr/tech/2025/11/25/2025111007453426455"}]
+"686":
+  mfds_perf: {v: "경동맥 죽상경화증 AUC 0.70 초과 · 관상동맥석회화증 AUC 0.81 초과", src: "식약처 허가사항 '성능' (제허 24-436호)"}
+  algorithm: {v: "CNN 기반 딥러닝 (특징 추출 + 분류 모듈 → DL-FAS 0~100)", src: "식약처 허가사항 '작용원리' (제허 24-436호)"}
+  training_src: [{v: "서울대병원 12년 축적 안저 사진 15,408장", src: "보도자료 (전자신문)", url: "https://m.etnews.com/20240703000120"}]
+"820":
+  mfds_perf: {v: "민감도 93% 이상 · 특이도 90% 이상", src: "식약처 허가사항 '성능' (제허 21-257호)"}
+  algorithm: {v: "Deep CNN (YOLOv3 객체 탐지) + SMwI 영상처리", src: "식약처 허가사항 '작용원리' (제허 21-257호)"}
+  training_src: [{v: "국내 2개 기관(가천대 길병원·삼성서울병원) 350명 (정상 168·파킨슨증 182), 영상 11,200장, 2014~2018 수집", src: "식약처 허가사항 '성능' (제허 21-257호)"}]
+"493":
+  mfds_perf: {v: "AUC 0.9 이상 · 환자 단위 민감도 85% 이상 · 특이도 85% 이상 · 슬라이스당 1초 이내", src: "식약처 허가사항 '성능' (제허 21-720호)"}
+  algorithm: {v: "CNN 기반 (영역 분할 → 출혈 후보 검출 → 판정)", src: "식약처 허가사항 '작용원리' (제허 21-720호)"}
+  training_src: [{v: "아주대병원 1,208명 (뇌출혈 808·정상 400) + 공개 데이터 약 70만 슬라이스, 테스트 303명", src: "식약처 허가사항 '성능' (제허 21-720호)"}]
+"456":
+  mfds_perf: {v: "환자 단위 AUC 0.65 이상 · 민감도 60% 이상 · 특이도 60% 이상 · 슬라이스당 1초 이내", src: "식약처 허가사항 '성능' (제허 24-61호)"}
+  algorithm: {v: "CNN 기반 (특징 추출 → 환자 단위 판별 → 슬라이스 위치 검출)", src: "식약처 허가사항 '작용원리' (제허 24-61호)"}
+"941":
+  algorithm: {v: "Section 1~4 가중치 기반 분류 알고리즘 (GLC·AMD·DR vs 정상, 0.5 기준)", src: "식약처 허가사항 '작용원리' (제허 21-974호)"}
+  training_src: [{v: "부산대병원 환자 2,300명, 안저 영상 약 7만 장 (Kowa Nonmyd 7)", src: "식약처 허가사항 '성능' (제허 21-974호)"}]
+"508":
+  mfds_perf: {v: "의사 판독 골연령과 평균 차이 95% 신뢰구간 ±0.661세 이내", src: "식약처 허가사항 '성능' (제허 18-360호)"}
+  algorithm: {v: "Deep CNN (Greulich-Pyle 참조표준 학습)", src: "식약처 허가사항 '작용원리' (제허 18-360호)"}
+"536":
+  mfds_perf: {v: "전문의 대비 Cobb angle MAE 2.0도 이하 · RMSE 3.0도 이하", src: "식약처 허가사항 '성능' (제인 24-1177호)"}
+  algorithm: {v: "CNN 기반 척추뼈 검출 → Cobb angle 계산", src: "식약처 허가사항 '작용원리' (제인 24-1177호)"}
+  training_src: [{v: "1개 기관 기립 척추 X-ray 약 500장", src: "식약처 허가사항 '성능' (제인 24-1177호)"}]
+"656":
+  training_src: [{v: "국민건강보험공단 표본 코호트 약 42만 명, 외부검증 화순전남대병원 5,942명", src: "보도자료 (데일리메디)", url: "https://www.dailymedi.com/news/news_view.php?wr_id=938748"}]
+"655":
+  algorithm: {v: "딥러닝 기반 의료 시계열 예측 모델", src: "보도자료 (ZDNet)", url: "https://zdnet.co.kr/view/?no=20170109093901"}
+  training_src: [{v: "국민건강보험공단 51만 명 2년간 검진 기록", src: "보도자료 (ZDNet)", url: "https://zdnet.co.kr/view/?no=20170109093901"}]
+"893":
+  training_src: [{v: "국내 아동, 다양한 초음파 기기로 수집한 4만 2천 장", src: "제조사 홈페이지", url: "https://maithealth.com"}]
