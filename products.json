@@ -1910,7 +1910,7 @@
     "ce": null,
     "fda": "510(k) K260086 (2026-08, CadAI-B Dx)",
     "overseas": "말레이시아 MDA 등록 · 인도네시아 AKL 21501620145 · 태국 · 베트남 등록 (2026-01 사내 인증 현황 기준)",
-    "reg_note": "제허 24-470호는 사내 인증 현황 기준 (보유 식약처 대장 파일에는 없음, 재확인 권장)"
+    "reg_note": "제허 24-470호: 의료기기안심책방에서 확인 (주식회사 빔웍스, CadAI-B for Breast, 2024-07-10)"
    },
    "evidence": {
     "papers": 5,
@@ -4125,13 +4125,14 @@
     "vendor_note": "MR 영상에서 뇌 98개 영역 분할·위축 정량, 나이 대비 위축 분석, 부피·피질 두께 분석, 리포트. 입력에 PET 언급 없음. MFDS·대만 FDA·HSA 표기"
    },
    "regulatory": {
-    "kr_status": "확인 중",
-    "mfds": null,
+    "kr_status": "인허가",
+    "mfds": "2등급 인증 제인 23-5191호 (2023-10-24, 제품명 Veuorn-Brain-pAb3 · 모델 AD-AWC03)",
     "ce": null,
     "fda": null,
     "other": "대만 TFDA, 싱가포르 HSA 승인 (보도)",
     "fda_note": "FDA 510(k)는 Heuron Beta Amyloid(PET 제품)로, Heuron AD와 별개",
-    "reg_note": "사내 인증 현황은 국내 O이나 식약처 대장에서 'Heuron AD' 품목을 찾지 못함. CE는 제조사 연혁 표기만 있어 표시하지 않음"
+    "overseas": "대만 FDA 등록 · 싱가포르 HSA 등록 (제조사 홈페이지)",
+    "reg_note": "제조사 홈페이지에 MFDS 인증 표기. 의료기기안심책방 휴런 인증 품목 중 MRI 뇌 분석(모델명 AD-) 품목인 제인 23-5191호와 대조해 연결 (2026-12-15). 2등급 뇌 영상 분석 소프트웨어라 진단 성능(AUC·민감도·특이도) 허가 기준이 없고 성능 문서 비공개"
    },
    "evidence": {
     "papers": 0,
