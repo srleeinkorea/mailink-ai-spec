@@ -255,9 +255,9 @@ products:
     vendor: 엠에이아이티
     category: 근골격
     general: {input_data: 하지 전장 X-ray, body_part: 하지, disease: "하지 정렬 이상 (O다리·X다리·다리 길이 차이)", task: 하지 정렬 시각화·각도 측정}
-    regulatory: {kr_status: 인허가, mfds: "1등급 신고 제신 26-46호 (2026-04-14)", ce: null, fda: null}
+    regulatory: {kr_status: 인허가, mfds: "1등급 신고 D 제신 26-46호 (2026-04-14)", ce: null, fda: null}
     evidence: {papers: null, hair_url: null}
-    technical: {input_format: "하지 전장 X-ray DICOM (식약처 신고 제신 26-46호 기준)", output: "하지 정렬 시각화, 각도 정보", output_format: null, processing_time: null, population: null, integration: "maiLink 연동 완료"}
+    technical: {input_format: "하지 전장 X-ray DICOM (식약처 신고 D 제신 26-46호 기준)", output: "하지 정렬 시각화, 각도 정보", output_format: null, processing_time: null, population: null, integration: "maiLink 연동 완료"}
     market: {on_market_since: null}
     sources: []
 
@@ -266,9 +266,9 @@ products:
     vendor: 엠에이아이티
     category: 근골격
     general: {input_data: 발·발목 X-ray, body_part: 발·발목, disease: 발·발목 정렬 이상, task: 발·발목 뼈 시각화·각도 측정}
-    regulatory: {kr_status: 인허가, mfds: "1등급 신고 제신 26-125호 (2026-11-10)", ce: null, fda: null}
+    regulatory: {kr_status: 인허가, mfds: "1등급 신고 D 제신 26-125호 (2026-11-10)", ce: null, fda: null}
     evidence: {papers: null, hair_url: null}
-    technical: {input_format: "X-ray (DCM, PNG, JPG, JPEG) (식약처 신고 제신 26-125호 기준)", output: "발·발목 뼈 시각화, 각도 정보", output_format: null, processing_time: null, population: null, integration: "maiLink 연동 완료"}
+    technical: {input_format: "X-ray (DCM, PNG, JPG, JPEG) (식약처 신고 D 제신 26-125호 기준)", output: "발·발목 뼈 시각화, 각도 정보", output_format: null, processing_time: null, population: null, integration: "maiLink 연동 완료"}
     market: {on_market_since: null}
     sources: []
 

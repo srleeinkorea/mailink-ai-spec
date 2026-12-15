@@ -601,18 +601,94 @@
     source_url: https://maithealth.com/solution?sw=r
     asset_url: https://maithealth.com/assets/solution_tele_poster-Dfbiw7xf.webp
     captured_at: '2026-12-14'
-  - file: 9002-video-12.webp
-    caption: 공식 시연 영상 · 전하지 영상 등록
+  - file: 9002-scene-01.webp
+    caption: "시연 영상 1 · 원본 영상 열기"
+    scene: "원본 영상 열기"
+    note: "하지 전장 X-ray를 불러온 상태. Artificial Intelligence Reading을 켜면 계측을 시작"
     source: MaiT
-    source_url: https://maithealth.com/solution?sw=r
+    source_url: https://maithealth.com/solution
     asset_url: https://maithealth.com/assets/solution_tele-CMRtLIls.mp4
-    captured_at: '2026-12-14'
-  - file: 9002-later-0.9.webp
-    caption: 공식 시연 영상 · 무릎 주변 정렬·각도 측정
+    captured_at: '2026-12-15'
+  - file: 9002-scene-02.webp
+    caption: "시연 영상 2 · AI 계측 전체 결과"
+    scene: "AI 계측 전체 결과"
+    note: "뼈 윤곽, 다리 정렬 축, 기준점을 자동 표시하고 좌우 각도를 나열. 항목마다 정상(초록) 또는 이상(빨강)을 함께 표시"
     source: MaiT
-    source_url: https://maithealth.com/solution?sw=r
+    source_url: https://maithealth.com/solution
     asset_url: https://maithealth.com/assets/solution_tele-CMRtLIls.mp4
-    captured_at: '2026-12-14'
+    captured_at: '2026-12-15'
+  - file: 9002-scene-03.webp
+    caption: "시연 영상 3 · 대퇴골 정렬"
+    scene: "대퇴골 정렬"
+    note: "고관절에서 무릎까지 축을 그려 NSA·ATFA·MLDFA·ALDFA를 계측. 예시는 오른쪽 NSA 122.31°를 내반고(coxa vara)로 표시"
+    source: MaiT
+    source_url: https://maithealth.com/solution
+    asset_url: https://maithealth.com/assets/solution_tele-CMRtLIls.mp4
+    captured_at: '2026-12-15'
+  - file: 9002-scene-04.webp
+    caption: "시연 영상 4 · 항목별 계산 방식"
+    scene: "항목별 계산 방식"
+    note: "항목을 누르면 해당 선과 계산 방법을 표시. 예시는 오른쪽 MPTA 90.70°로, 경골 관절면(빨강)과 경골 축(파랑)이 이루는 각도"
+    source: MaiT
+    source_url: https://maithealth.com/solution
+    asset_url: https://maithealth.com/assets/solution_tele-CMRtLIls.mp4
+    captured_at: '2026-12-15'
+  - file: 9002-scene-05.webp
+    caption: "시연 영상 5 · 발목 각도·체중부하선"
+    scene: "발목 각도·체중부하선"
+    note: "LDTA·TAS·MTASA·TTA와 MAD·HKA·MTFA 값. 예시는 왼쪽 TTA 2.32°를 발목 외반으로 표시"
+    source: MaiT
+    source_url: https://maithealth.com/solution
+    asset_url: https://maithealth.com/assets/solution_tele-CMRtLIls.mp4
+    captured_at: '2026-12-15'
+  - file: 9002-scene-06.webp
+    caption: "시연 영상 6 · 다리 길이·무릎 관절염"
+    scene: "다리 길이·무릎 관절염"
+    note: "좌우 길이와 차이(LLD 6.48mm), 경골 폭·관절 간격·관절염 등급. 예시는 오른쪽 Grade 2, 왼쪽 Grade 3"
+    source: MaiT
+    source_url: https://maithealth.com/solution
+    asset_url: https://maithealth.com/assets/solution_tele-CMRtLIls.mp4
+    captured_at: '2026-12-15'
+  - file: 9002-scene-07.webp
+    caption: "시연 영상 7 · HTO 시뮬레이션"
+    scene: "HTO 시뮬레이션"
+    note: "무릎 아래 경골을 자르고 벌리는 교정 수술 계획. 예시는 오른쪽 6.0°·8.04mm. 체중부하선 목표 위치(기본 62%)와 절골 시작 깊이(35mm)를 조정 가능"
+    source: MaiT
+    source_url: https://maithealth.com/solution
+    asset_url: https://maithealth.com/assets/solution_tele-CMRtLIls.mp4
+    captured_at: '2026-12-15'
+  - file: 9002-scene-08.webp
+    caption: "시연 영상 8 · DFO 시뮬레이션"
+    scene: "DFO 시뮬레이션"
+    note: "무릎 위 대퇴골을 잘라 X다리를 교정하는 수술 계획. 예시는 오른쪽 -1.1°·1.21mm"
+    source: MaiT
+    source_url: https://maithealth.com/solution
+    asset_url: https://maithealth.com/assets/solution_tele-CMRtLIls.mp4
+    captured_at: '2026-12-15'
+  - file: 9002-scene-09.webp
+    caption: "시연 영상 9 · FVO 시뮬레이션"
+    scene: "FVO 시뮬레이션"
+    note: "고관절 근처 대퇴골을 잘라 과도하게 큰 경간각을 줄이는 수술 계획. 예시는 왼쪽을 반대쪽 각도에 맞출 때 7.9°·5.85mm"
+    source: MaiT
+    source_url: https://maithealth.com/solution
+    asset_url: https://maithealth.com/assets/solution_tele-CMRtLIls.mp4
+    captured_at: '2026-12-15'
+  - file: 9002-scene-10.webp
+    caption: "시연 영상 10 · SMO 시뮬레이션 (목표 TAS 90°)"
+    scene: "SMO 시뮬레이션 (목표 TAS 90°)"
+    note: "발목 위 경골을 잘라 발목 축을 맞추는 수술 계획. 예시는 왼쪽 -2.3°·1.47mm"
+    source: MaiT
+    source_url: https://maithealth.com/solution
+    asset_url: https://maithealth.com/assets/solution_tele-CMRtLIls.mp4
+    captured_at: '2026-12-15'
+  - file: 9002-scene-11.webp
+    caption: "시연 영상 11 · SMO 시뮬레이션 (목표 TAS 93°)"
+    scene: "SMO 시뮬레이션 (목표 TAS 93°)"
+    note: "같은 수술에서 목표 각도를 93°로 바꾼 경우. 예시는 왼쪽 0.7°·0.42mm"
+    source: MaiT
+    source_url: https://maithealth.com/solution
+    asset_url: https://maithealth.com/assets/solution_tele-CMRtLIls.mp4
+    captured_at: '2026-12-15'
 '9007':
   file: 9007.webp
   caption: 제조사 공식 페이지의 SwiftMR 뇌 MRI 복원 결과 예시

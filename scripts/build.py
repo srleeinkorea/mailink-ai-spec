@@ -177,6 +177,10 @@ def main():
     for p in products:
         if p["id"] in im:
             p["image"] = im[p["id"]]
+    oi = yaml.safe_load((ROOT / "data" / "output_items.yaml").read_text(encoding="utf-8")) or {}
+    for p in products:
+        if p["id"] in oi:
+            p["technical"]["output_items"] = oi[p["id"]]
     nr = yaml.safe_load((ROOT / "data" / "neca_reports.yaml").read_text(encoding="utf-8")) or {}
     for p in products:
         if p["id"] in nr:

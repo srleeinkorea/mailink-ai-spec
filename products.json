@@ -274,7 +274,8 @@
     },
     "deployment": "Cloud-based, Hybrid solution, Locally on dedicated hardware, Locally virtualized (virtual machine, docker)",
     "trigger": "Automatically (right after the image acquisition), On demand",
-    "training_asof": "공개 데이터(LUNA16) · 2025년 논문 기준"
+    "training_asof": "공개 데이터(LUNA16) · 2025년 논문 기준",
+    "algorithm_easy": "폐 CT에서 결절(작은 혹)을 찾으면, 크기와 모양을 \"예/아니오\" 질문에 차례로 대입해 Lung-RADS 위험 등급을 자동으로 정합니다."
    },
    "market": {
     "on_market_since": null
@@ -1677,7 +1678,8 @@
      "deployment": "CXR4 문서는 Azure 기반 클라우드로 기재"
     },
     "trigger": "Automatically (DICOM Gateway 수신 시)",
-    "training_asof": "2026-12 확인한 허가사항 기준 · 수집 기간 미기재"
+    "training_asof": "2026-12 확인한 허가사항 기준 · 수집 기간 미기재",
+    "algorithm_easy": "수많은 흉부 X-ray를 보고 배운 AI가 새 사진에서 이상해 보이는 곳을 찾아 표시하고, 이상일 가능성을 점수로 알려 줍니다."
    },
    "market": {
     "on_market_since": null
@@ -2199,7 +2201,8 @@
      "결핵·폐렴 선별 정보 제공",
      "심흉곽비(CTR) 선택 기능"
     ],
-    "training_asof": "2025년 신의료기술평가보고서 기준 · 수집 기간 미기재"
+    "training_asof": "2025년 신의료기술평가보고서 기준 · 수집 기간 미기재",
+    "algorithm_easy": "사진을 보기 좋게 다듬은 뒤, 이상한 부위를 색칠하듯 구분하고 정상인지 비정상인지 나눕니다. 마지막에 결과를 정리해 보여 줍니다."
    },
    "market": {
     "on_market_since": null
@@ -2522,7 +2525,8 @@
      "training": "악성·양성 구성 미공개",
      "population": "판독자 연구 대상(19~89세) 기준"
     },
-    "training_asof": "2010~2021년 수집"
+    "training_asof": "2010~2021년 수집",
+    "algorithm_easy": "두 가지 방식으로 공부한 AI입니다. 하나는 초음파 화면에서 혹의 위치를 바로 찾고, 다른 하나는 그 혹이 양성인지 악성인지 구분합니다."
    },
    "market": {
     "on_market_since": null
@@ -2867,7 +2871,8 @@
      "병변별 Abnormality Score 0~100",
      "이전 검사 최대 2회 점수 비교"
     ],
-    "training_asof": "개발 논문은 2010~2021년 수집 · 18만 장의 수집 기간은 미기재"
+    "training_asof": "개발 논문은 2010~2021년 수집 · 18만 장의 수집 기간은 미기재",
+    "algorithm_easy": "여러 장으로 나누어 찍은 유방 영상을 AI가 살펴보고 암이 의심되는 위치를 표시합니다. 세부 구조는 공개되지 않았습니다."
    },
    "market": {
     "on_market_since": null
@@ -3948,7 +3953,8 @@
      "mfds_perf": "허가를 위한 최소 기준이며 실제 성능값이 아님"
     },
     "deployment": "Cloud-based, On-premise",
-    "training_asof": "2026-12 확인한 허가사항 기준 · 수집 기간 미기재"
+    "training_asof": "2026-12 확인한 허가사항 기준 · 수집 기간 미기재",
+    "algorithm_easy": "유방촬영 사진에 암이 의심되는 병변이 있는지 판단하고, 어느 위치가 의심스러운지 사진의 점 하나하나 단위로 짚어 줍니다."
    },
    "market": {
     "on_market_since": null
@@ -4200,7 +4206,8 @@
      "deployment": "유럽 연구의 사용 환경 기준 (J Nucl Cardiol 2023)"
     },
     "deployment": "Cloud-based",
-    "training_asof": "2021년 논문 기준 · 수집 기간 미확인"
+    "training_asof": "2021년 논문 기준 · 수집 기간 미확인",
+    "algorithm_easy": "AI가 심장 CT에서 심장 혈관을 찾아내면, 그 안에서 일정 밝기보다 하얀 부분을 석회(굳은 칼슘)로 보고 양을 점수로 계산합니다."
    },
    "market": {
     "on_market_since": null
@@ -4464,7 +4471,8 @@
      "training": "2021년 초기 모델 기준. 허가 제품의 최종 학습 규모 미공개",
      "mfds_perf": "허가를 위한 최소 기준이며 실제 성능값이 아님"
     },
-    "training_asof": "2015-03~2019-03 수집"
+    "training_asof": "2015-03~2019-03 수집",
+    "algorithm_easy": "겉보기에 정상인 심전도에서 사람이 알아보기 어려운 작은 신호를 찾아, 가끔 나타나는 심방세동(불규칙한 맥박) 위험을 예측합니다."
    },
    "market": {
     "on_market_since": null
@@ -4599,7 +4607,8 @@
      "src": "논문 (Front Cardiovasc Med 2023)",
      "url": "https://doi.org/10.3389/fcvm.2023.1137892"
     },
-    "training_asof": "2006-01~2021-12 수집"
+    "training_asof": "2006-01~2021-12 수집",
+    "algorithm_easy": "심전도 파형을 보고 \"이 심장은 몇 살처럼 보이는지\"를 추정합니다. 실제 나이보다 많이 나오면 심혈관 위험이 높을 수 있다고 봅니다."
    },
    "market": {
     "on_market_since": null
@@ -4751,7 +4760,8 @@
     "limits": {
      "training": "SmartECG 제품군 전체 수치(보도). EF 전용 규모는 미공개"
     },
-    "training_asof": "2025-11 보도 기준"
+    "training_asof": "2025-11 보도 기준",
+    "algorithm_easy": "심전도 파형 전체의 흐름을 한꺼번에 살펴, 심장이 피를 짜내는 힘이 약해졌을 가능성을 계산합니다."
    },
    "market": {
     "on_market_since": null
@@ -4861,7 +4871,7 @@
     }
    },
    "technical": {
-    "input_format": "안저 영상, DICOM 규약 전송 (ARK BRIDGE 신고 제신 26-14호에 상호운용기기로 명시)",
+    "input_format": "안저 영상, DICOM 규약 전송 (ARK BRIDGE 신고 D 제신 26-14호에 상호운용기기로 명시)",
     "output": "DL-FAS 점수(0~100), 경동맥 죽상경화·관상동맥 석회화 위험(높음/낮음)",
     "output_format": null,
     "processing_time": null,
@@ -4901,7 +4911,8 @@
      "population": "개발 연구 대상 기준",
      "mfds_perf": "허가를 위한 최소 기준이며 실제 성능값이 아님"
     },
-    "training_asof": "2020년 논문 기준 · 수집 기간 미확인"
+    "training_asof": "2020년 논문 기준 · 수집 기간 미확인",
+    "algorithm_easy": "눈 안쪽(안저) 사진에서 혈관 모양 같은 특징을 뽑아 심혈관 위험을 0~100점으로 나타냅니다."
    },
    "market": {
     "on_market_since": null
@@ -5038,7 +5049,8 @@
      "src": "식약처 허가사항 '성능' (Heuron AD, 모델 AD-ADC01 · 마이허브 제공 자료)"
     },
     "deployment": "On-premise (고객 보유 하드웨어에 설치)",
-    "training_asof": "2026-12 제공받은 허가사항 기준 · 수집 기간 미기재"
+    "training_asof": "2026-12 제공받은 허가사항 기준 · 수집 기간 미기재",
+    "algorithm_easy": "뇌 MRI를 부위별로 나누어 부피와 두께를 재고, 정상인 평균과 비교해 뇌가 얼마나 줄었는지 숫자로 보여 줍니다."
    },
    "market": {
     "on_market_since": null
@@ -5514,7 +5526,8 @@
      "training": "2014~2018년 국내 2개 기관 자료에 한정",
      "mfds_perf": "허가를 위한 최소 기준이며 실제 성능값이 아님"
     },
-    "training_asof": "2014-11~2018-08 수집"
+    "training_asof": "2014-11~2018-08 수집",
+    "algorithm_easy": "특수 MRI에서 파킨슨병과 관련된 작은 구조(나이그로좀)를 AI가 찾아 상자로 표시하고, 보이는지 사라졌는지 판단합니다."
    },
    "market": {
     "on_market_since": null
@@ -5841,7 +5854,8 @@
      "deployment": "허가 문서(제허 21-720호) 기준",
      "mfds_perf": "허가를 위한 최소 기준이며 실제 성능값이 아님"
     },
-    "training_asof": "2021-08 허가 기준 · 수집 기간 미기재"
+    "training_asof": "2021-08 허가 기준 · 수집 기간 미기재",
+    "algorithm_easy": "뇌 CT에서 먼저 뇌 영역을 나누고, 출혈처럼 보이는 곳을 골라낸 다음, 실제 출혈로 볼 수 있는지 최종 판단합니다."
    },
    "market": {
     "on_market_since": null
@@ -5977,7 +5991,8 @@
      "processing_time": "허가 기준값. 연구에서 PACS 결과 확인까지 평균 65.5초 추가 소요",
      "mfds_perf": "허가를 위한 최소 기준이며 실제 성능값이 아님"
     },
-    "training_asof": "2011~2017년 · 2020~2021년 수집"
+    "training_asof": "2011~2017년 · 2020~2021년 수집",
+    "algorithm_easy": "뇌 CT에서 뇌경색의 특징을 찾아 환자에게 뇌경색이 의심되는지 먼저 판단하고, 이어서 몇 번째 단면에 있는지 찾습니다."
    },
    "market": {
     "on_market_since": null
@@ -6087,7 +6102,7 @@
     }
    },
    "technical": {
-    "input_format": "안저 영상, DICOM 규약 전송 (아크 ARK BRIDGE 신고 제신 26-14호 기준)",
+    "input_format": "안저 영상, DICOM 규약 전송 (아크 ARK BRIDGE 신고 D 제신 26-14호 기준)",
     "output": "질환별 판독 결과, 히트맵, 결과지",
     "output_format": null,
     "processing_time": "3–5 sec",
@@ -6128,7 +6143,8 @@
      "v": "정확도 0.85 이상 (3개 질환 공통) · 민감도/특이도: 황반변성 0.75/0.87, 당뇨망막병증 0.81/0.81, 녹내장 0.70/0.75 이상",
      "src": "식약처 허가사항 '성능' (제허 21-974호)"
     },
-    "training_asof": "2021-12 허가 기준 · 수집 기간 미기재"
+    "training_asof": "2021-12 허가 기준 · 수집 기간 미기재",
+    "algorithm_easy": "눈 안쪽 사진을 단계별로 점수화해 녹내장·황반변성·당뇨망막병증인지 정상인지 구분합니다. 점수 0.5를 기준으로 나눕니다."
    },
    "market": {
     "on_market_since": null
@@ -6279,7 +6295,8 @@
      "url": "https://doi.org/10.1609/aaai.v40i47.41470"
     },
     "deployment": "Cloud-based (SaaS)",
-    "training_asof": "2026-12 확인한 홈페이지 기준"
+    "training_asof": "2026-12 확인한 홈페이지 기준",
+    "algorithm_easy": "눈 안쪽 사진 한 장으로 여러 질환을 동시에 확인하고, AI가 어느 부위를 보고 판단했는지 색으로 표시합니다."
    },
    "market": {
     "on_market_since": null
@@ -6553,7 +6570,8 @@
      "training": "단일기관 초기 모델 기준. 이 중 90%를 학습에 사용",
      "mfds_perf": "허가를 위한 최소 기준이며 실제 성능값이 아님"
     },
-    "training_asof": "2012~2015년 수집"
+    "training_asof": "2012~2015년 수집",
+    "algorithm_easy": "뼈 나이가 매겨진 손 X-ray를 많이 보고 배운 AI가, 새 사진이 몇 살의 손뼈와 가장 비슷한지 알려 줍니다."
    },
    "market": {
     "on_market_since": "2018-05 (VUNO Med-BoneAge 기준)"
@@ -6686,7 +6704,8 @@
      "mfds_perf": "허가를 위한 최소 기준이며 실제 성능값이 아님"
     },
     "deployment": "On-premise (내부망 서버)",
-    "training_asof": "2024년 인증 기준 · 수집 기간 미기재"
+    "training_asof": "2024년 인증 기준 · 수집 기간 미기재",
+    "algorithm_easy": "척추 X-ray에서 척추뼈를 하나씩 찾은 뒤, 가장 많이 기운 뼈들 사이의 각도(Cobb angle)를 재서 척추가 휜 정도를 알려 줍니다."
    },
    "market": {
     "on_market_since": null
@@ -6759,12 +6778,67 @@
     "hta": null
    },
    "evidence": {
-    "papers": 0,
+    "papers": 3,
     "hair_url": null,
-    "level": "E",
-    "headline": "공개 검증 자료 미확인",
-    "notes": "베타 테스트 단계 공지 확인. 허가·성능 자료는 제조사 확인 필요.",
-    "studies": []
+    "level": "C",
+    "headline": "AI 보조 시 의대생의 α각 측정 일치도(ICC) 0.59→0.86 (Diagnostics 2026, 53명)",
+    "notes": "시험 영상이 38장인 소규모 연구이며 제조사 소속 연구자가 참여했습니다. 독립 연구진의 검증 논문은 확인되지 않았습니다.",
+    "studies": [
+     {
+      "title": "Enhancing Medical Students' Disease Detection Skills: Leveraging Artificial Intelligence Software for Diagnosing Developmental Dysplasia Using Ultrasound Imaging",
+      "venue": "Diagnostics",
+      "year": 2026,
+      "n": "의대생 53명, 초음파 38장(환자 28명, 이형성증 14 · 정상 24)",
+      "design": "판독자 연구 · AI 보조 전후 비교 (전문의 측정 기준)",
+      "result": "전문의와의 일치도(ICC): α각 0.593→0.855, β각 0.760→0.892, 골두 피복률 0.722→0.882 (모두 p<0.001). AI 단독 정확도 97.4%·민감도 92.9%·특이도 100% (화질 7점 이상)",
+      "plain": "엠에이아이티 AI를 쓰면 의대생의 고관절 각도 측정이 전문의 측정과 더 비슷해졌습니다.",
+      "expert": "본문에 엠에이아이티 AI 소프트웨어 사용이 명시됨. 제품명과 버전은 적혀 있지 않음. 시험 영상이 38장으로 적고 의료진이 아닌 의대생이 대상이며, 교신저자가 제조사 소속. 화질이 좋은 영상만 사용",
+      "doi": "10.3390/diagnostics16193093",
+      "pmid": "42882248",
+      "url": "https://doi.org/10.3390/diagnostics16193093",
+      "dt": "RET",
+      "rt": "CLN",
+      "biblio_checked": "2026-12-15"
+     },
+     {
+      "title": "Automated scan quality evaluation for DDH using transfer learning: Development of a novel ensemble system",
+      "venue": "PLoS ONE",
+      "year": 2025,
+      "n": "1,891명, 초음파 57,770장 (2개 병원)",
+      "design": "후향 · 다기관(2개 병원) · 개발·내부 검증",
+      "result": "표준 영상 분류 AUC 0.89, 항목별 일치도 κ 0.6 이상. 영상 1장당 0.20~0.35초",
+      "plain": "고관절 초음파가 제대로 촬영됐는지 AI가 점수로 평가하는 기술입니다.",
+      "expert": "제품의 촬영 품질(Scan Quality) 표시와 같은 기능을 다룬 제조사 대표의 연구. 제품에 적용된 모델인지는 확인되지 않음. 내부 검증만 시행",
+      "doi": "10.1371/journal.pone.0317251",
+      "pmid": "40146686",
+      "url": "https://doi.org/10.1371/journal.pone.0317251",
+      "dt": "RET",
+      "rt": "TEC",
+      "biblio_checked": "2026-12-15"
+     },
+     {
+      "title": "Accuracy of New Deep Learning Model-Based Segmentation and Key-Point Multi-Detection Method for Ultrasonographic Developmental Dysplasia of the Hip (DDH) Screening",
+      "venue": "Diagnostics",
+      "year": 2021,
+      "n": "영아 168명, 초음파 1,243장 (학습 289 · 검증 33 · 시험 921)",
+      "design": "후향 · 단일기관 개발 연구 (전문의 1명과 비교)",
+      "result": "분석에 적합한 320장에서 전문의와의 일치도(ICC) α각 0.764, β각 0.743. 정상·비정상 판정 일치율 84.4%",
+      "plain": "AI가 잰 고관절 각도가 전문의 측정과 비슷한지 확인한 초기 연구입니다.",
+      "expert": "제조사 홈페이지에 자사 연구로 소개된 논문. 제1저자가 현재 제조사 대표이며 회사 설립(2022-03) 전 연구라 현재 제품과 모델이 다름(기준점 4개→6개). 시험 영상 921장 중 320장(34.7%)만 분석했고 내부 검증만 시행. β각 측정이 Graf 방법과 다르다는 반론이 실렸고(10.3390/diagnostics12071738) 저자가 답변함(10.3390/diagnostics12071739)",
+      "doi": "10.3390/diagnostics11071174",
+      "pmid": "34203428",
+      "url": "https://doi.org/10.3390/diagnostics11071174",
+      "dt": "RET",
+      "rt": "TEC",
+      "biblio_checked": "2026-12-15"
+     }
+    ],
+    "metrics": {
+     "reader": "의대생의 전문의 일치도(ICC): α각 0.593→0.855, β각 0.760→0.892, 피복률 0.722→0.882",
+     "other": "AI 단독 정확도 97.4% · 민감도 92.9% · 특이도 100% (38장)",
+     "basis": "Diagnostics 2026, 의대생 53명·초음파 38장",
+     "url": "https://doi.org/10.3390/diagnostics16193093"
+    }
    },
    "technical": {
     "input_format": "DICOM, PNG, JPEG 초음파 영상 (식약처 D 제신 26-71호, MaiT-View)",
@@ -6777,10 +6851,15 @@
      "촬영 품질(Scan Quality) 표시",
      "DDH 선별 보조"
     ],
-    "training_n": "고관절 초음파 42,000장",
+    "training_n": "고관절 초음파 57,770장 (2개 병원, 1,825명)",
     "training_data": "국내 아동 환자, 다양한 초음파 기기로 수집한 데이터셋 4만 2천 장 (출처: 제조사 홈페이지 https://maithealth.com, 2026-12-15 확인)",
     "integration": null,
     "training_src": [
+     {
+      "v": "고관절 초음파 57,770장 (학습 46,808 · 검증 5,191 · 시험 5,771). 계명대 동산병원 1,424명(0~18개월) · 고려대 안암병원 401명(0~8개월)",
+      "src": "논문 (Diagnostics 2026)",
+      "url": "https://doi.org/10.3390/diagnostics16193093"
+     },
      {
       "v": "국내 아동, 다양한 초음파 기기로 수집한 4만 2천 장",
       "src": "제조사 홈페이지",
@@ -6794,9 +6873,16 @@
     },
     "mailink_status": "연동 완료",
     "limits": {
-     "training": "제조사 발표. 기관 수·이상 소견 비율 미공개"
+     "training": "논문에 쓰인 모델 기준. 제조사 홈페이지는 42,000장으로 표기해 제품의 최종 규모는 확인 필요",
+     "algorithm": "논문 모델 기준. 현재 제품 버전과 같은지 미확인"
     },
-    "training_asof": "2026-12 확인한 홈페이지 기준"
+    "training_asof": "2026년 논문 기준 · 수집 기간 미기재",
+    "algorithm": {
+     "v": "Mask R-CNN (FPN-ResNet101) 기반 기준점 6개 검출 → α각·β각·골두 피복률 계산",
+     "src": "논문 (Diagnostics 2026)",
+     "url": "https://doi.org/10.3390/diagnostics16193093"
+    },
+    "algorithm_easy": "아기 고관절 초음파에서 기준이 되는 점 6개를 찍고, 점을 이어 각도를 계산합니다. 사람이 자를 대고 재던 일을 자동으로 합니다."
    },
    "market": {
     "on_market_since": null
@@ -6869,7 +6955,23 @@
    "evidence": {
     "papers": 0,
     "hair_url": null,
-    "studies": []
+    "studies": [
+     {
+      "title": "Hallux valgus and pes planus: Correlation analysis using deep learning-assisted radiographic angle measurements",
+      "venue": "Foot and Ankle Surgery",
+      "year": 2025,
+      "n": "발 212개",
+      "design": "후향 · 딥러닝으로 각도를 측정한 상관 분석",
+      "result": "무지외반증이 심할수록 평발도 심해지는 유의한 상관 확인",
+      "plain": "AI로 잰 각도를 이용해 무지외반증과 평발이 함께 심해지는 경향을 확인한 연구입니다.",
+      "expert": "제조사 대표가 공동 저자이나 초록에 사용한 AI의 이름이 없음. 측정 정확도를 검증한 연구가 아님",
+      "doi": "10.1016/j.fas.2024.09.003",
+      "pmid": "39327104",
+      "url": "https://doi.org/10.1016/j.fas.2024.09.003",
+      "bg": "제품 사용 여부 미확인 (제조사 대표 공저)",
+      "biblio_checked": "2026-12-15"
+     }
+    ]
    },
    "technical": {
     "input_format": "DICOM, PNG, JPG X-ray (제조사 체험판 기준)",
@@ -6976,15 +7078,471 @@
    "evidence": {
     "papers": 0,
     "hair_url": null,
-    "studies": []
+    "studies": [
+     {
+      "title": "The Comparison of Lower Extremity Length and Angle between Computed Radiography-Based Teleoroentgenogram and EOS Imaging System",
+      "venue": "Diagnostics",
+      "year": 2022,
+      "n": "101명",
+      "design": "후향 · 하지 전장 X-ray와 EOS 비교",
+      "result": "하지 전장 X-ray의 다리 길이가 EOS보다 평균 약 6.8% 크게 측정됨. HKA 각도는 차이 없음",
+      "plain": "일반 하지 전장 X-ray는 다리 길이를 실제보다 크게 보여 주지만 각도는 EOS와 비슷합니다.",
+      "expert": "AI 성능 연구가 아닌 촬영 장비 비교. 제조사 관계자가 저자로 참여",
+      "doi": "10.3390/diagnostics12051052",
+      "pmid": "35626207",
+      "url": "https://doi.org/10.3390/diagnostics12051052",
+      "bg": "촬영 장비 비교 (AI 성능 근거 아님)",
+      "biblio_checked": "2026-12-15"
+     }
+    ]
    },
    "technical": {
-    "input_format": "하지 전장 X-ray DICOM (식약처 신고 제신 26-46호 기준)",
-    "output": "HKA·MAD 등 하지 정렬 지표, 다리 길이, 무릎 관절염(KL) 등급",
+    "input_format": "하지 전장 X-ray DICOM (식약처 신고 D 제신 26-46호 기준)",
+    "output": "하지 정렬 각도(HKA·MTFA·ATFA·MAD), 대퇴골 각도(NSA·MLDFA·ALDFA), 경골·발목 각도(MPTA·LDTA·TAS·MTASA·TTA), 다리 길이 차이(LLD·LLDF·LLDT), 무릎 관절 간격(TW·mJSW·rJSW)과 관절염 등급",
     "output_format": null,
     "processing_time": null,
     "population": null,
     "integration": null,
+    "output_items": {
+     "title": "출력 항목별 의미",
+     "note": "참고 범위는 성인 문헌값이며 이 제품의 판정 기준이 아닙니다. maiLink 리포트 항목 17개에, 제조사 시연 영상에서만 확인된 TAS와 수술 시뮬레이션을 더했습니다.",
+     "cols": [
+      "우",
+      "좌"
+     ],
+     "groups": [
+      {
+       "name": "다리 전체 정렬",
+       "items": [
+        {
+         "abbr": "HKA",
+         "name": "고관절-무릎-발목 각도",
+         "mean": "고관절 중심, 무릎 중심, 발목 중심을 잇는 두 선이 꺾인 정도. O다리(내반)와 X다리(외반)를 판단하는 대표 지표이며, 리포트는 곧은 상태를 0°로 표시하는 것으로 보임",
+         "ref": "0°에 가까울수록 곧음",
+         "ex": [
+          "0.10°",
+          "2.50°"
+         ]
+        },
+        {
+         "abbr": "MTFA",
+         "name": "역학적 대퇴-경골 각도",
+         "est": true,
+         "mean": "대퇴골과 경골의 역학적 축이 이루는 각도. 문헌에서는 HKA와 같은 뜻으로 쓰기도 하지만 리포트에서는 값이 달라 계산 방식 확인 필요",
+         "ref": "0~3°",
+         "ex": [
+          "0.55°",
+          "1.20°"
+         ]
+        },
+        {
+         "abbr": "ATFA",
+         "name": "해부학적 대퇴-경골 각도",
+         "mean": "대퇴골과 경골의 뼈 몸통 중심선이 이루는 각도. 무릎만 찍은 영상에서도 O다리·X다리를 가늠할 때 사용. 음수는 방향 표시로 보임",
+         "ref": "정상 무릎도 약 5~7° 바깥으로 벌어짐",
+         "ex": [
+          "-8.35°",
+          "-7.11°"
+         ]
+        },
+        {
+         "abbr": "MAD",
+         "name": "역학적 축 편위",
+         "mean": "고관절 중심과 발목 중심을 이은 체중부하선이 무릎의 어느 지점을 지나는지 나타냄. 리포트는 무릎 폭에 대한 비율(%)로 표시하며 50%가 정중앙. 중앙에서 멀수록 무릎 한쪽에 체중이 몰림. 안쪽·바깥쪽 중 어디가 0%인지는 확인 필요",
+         "ref": "50% 부근",
+         "ex": [
+          "45.02%",
+          "34.11%"
+         ]
+        }
+       ]
+      },
+      {
+       "name": "대퇴골(허벅지뼈)",
+       "items": [
+        {
+         "abbr": "NSA",
+         "name": "경간각",
+         "mean": "대퇴골 목과 몸통이 이루는 각도. 작으면 내반고(고관절이 안쪽으로 꺾임), 크면 외반고",
+         "ref": "124~136°",
+         "ex": [
+          "125.71°",
+          "124.14°"
+         ]
+        },
+        {
+         "abbr": "MLDFA",
+         "name": "역학적 외측 원위 대퇴각",
+         "mean": "대퇴골의 역학적 축과 무릎 관절면이 이루는 바깥쪽 각도. 변형의 원인이 대퇴골인지 판단. 크면 내반, 작으면 외반 쪽 변형",
+         "ref": "85~90°",
+         "ex": [
+          "84.64°",
+          "83.03°"
+         ]
+        },
+        {
+         "abbr": "ALDFA",
+         "name": "해부학적 외측 원위 대퇴각",
+         "mean": "대퇴골 몸통 중심선과 무릎 관절면이 이루는 바깥쪽 각도. 대퇴골 교정 절골술 계획에 사용",
+         "ref": "79~83°",
+         "ex": [
+          "76.26°",
+          "74.26°"
+         ]
+        }
+       ]
+      },
+      {
+       "name": "경골(정강이뼈)·발목",
+       "items": [
+        {
+         "abbr": "MPTA",
+         "name": "내측 근위 경골각",
+         "mean": "경골 축과 무릎 쪽 경골 관절면이 이루는 안쪽 각도. 변형의 원인이 경골인지 판단. 작으면 내반, 크면 외반 쪽 변형",
+         "ref": "85~90°",
+         "ex": [
+          "84.44°",
+          "82.15°"
+         ]
+        },
+        {
+         "abbr": "LDTA",
+         "name": "외측 원위 경골각",
+         "mean": "경골 축과 발목 관절면이 이루는 바깥쪽 각도. 발목 쪽 변형 확인",
+         "ref": "86~92°",
+         "ex": [
+          "88.62°",
+          "89.73°"
+         ]
+        },
+        {
+         "abbr": "TAS",
+         "demo": true,
+         "name": "경골 전방 관절면 각도",
+         "mean": "경골 축과 발목 쪽 경골 관절면이 이루는 안쪽 각도. 시연 화면에서 LDTA와 더하면 180°로, 같은 관절면을 안쪽에서 잰 값. 발목 교정 수술(SMO)의 목표 각도로 사용",
+         "ref": "문헌 평균 약 88~91°",
+         "ex": [
+          "88.20°",
+          "92.33°"
+         ]
+        },
+        {
+         "abbr": "MTASA",
+         "name": "발목 관절면 관련 각도",
+         "est": true,
+         "mean": "발목 관절면의 기울기를 보는 각도로 추정. TAS와 별도 항목이고 값도 달라 정확한 정의는 제조사 확인 필요",
+         "ref": "제조사 기준 미공개",
+         "ex": [
+          "89.17°",
+          "90.93°"
+         ]
+        },
+        {
+         "abbr": "TTA",
+         "name": "거골 경사각",
+         "est": true,
+         "mean": "발목에서 경골 관절면과 거골(발목뼈) 윗면이 벌어진 각도. 클수록 발목 관절이 한쪽으로 기운 상태",
+         "ref": "0°±1°",
+         "ex": [
+          "-0.83°",
+          "0.24°"
+         ]
+        }
+       ]
+      },
+      {
+       "name": "다리 길이 차이",
+       "items": [
+        {
+         "abbr": "LLD",
+         "name": "전체 다리 길이 차이",
+         "mean": "좌우 다리 전체 길이의 차이. 크면 골반 기울어짐이나 보행 이상의 원인이 될 수 있음",
+         "ref": "대체로 20mm 이상일 때 임상적 의미",
+         "ex": [
+          "2.93mm"
+         ]
+        },
+        {
+         "abbr": "LLDF",
+         "name": "대퇴골 길이 차이",
+         "mean": "좌우 대퇴골 길이의 차이. 길이 차이가 허벅지에서 생겼는지 확인",
+         "ref": "–",
+         "ex": [
+          "4.29mm"
+         ]
+        },
+        {
+         "abbr": "LLDT",
+         "name": "경골 길이 차이",
+         "mean": "좌우 경골 길이의 차이. 길이 차이가 정강이에서 생겼는지 확인",
+         "ref": "–",
+         "ex": [
+          "6.51mm"
+         ]
+        }
+       ]
+      },
+      {
+       "name": "무릎 관절 간격·관절염",
+       "items": [
+        {
+         "abbr": "TW",
+         "name": "경골 폭",
+         "mean": "무릎 쪽 경골의 가로 폭. 체격 차이를 보정하는 기준값. 리포트에는 KL (TW)로 표기",
+         "ref": "–",
+         "ex": [
+          "69.67mm",
+          "72.16mm"
+         ]
+        },
+        {
+         "abbr": "mJSW",
+         "name": "최소 관절 간격",
+         "mean": "대퇴골과 경골 사이의 가장 좁은 간격. 연골이 닳으면 줄어듦",
+         "ref": "통일된 기준 없음",
+         "ex": [
+          "2.11mm",
+          "2.11mm"
+         ]
+        },
+        {
+         "abbr": "rJSW",
+         "name": "상대 관절 간격과 관절염 등급",
+         "mean": "최소 관절 간격을 경골 폭으로 나눈 값(mJSW ÷ TW). 예시에서 2.11 ÷ 69.67 = 0.03으로 일치. 함께 표시되는 Grade가 KL 등급으로 보임",
+         "ref": "KL 0~4",
+         "ex": [
+          "Grade 2 (0.03)",
+          "Grade 2 (0.03)"
+         ]
+        }
+       ]
+      },
+      {
+       "name": "교정 절골술 시뮬레이션 (교정 각도 / 쐐기 크기)",
+       "items": [
+        {
+         "abbr": "OW-HTO",
+         "demo": true,
+         "name": "개방형 근위 경골 절골술",
+         "mean": "무릎 바로 아래 경골을 자르고 안쪽을 벌려 O다리를 교정. 체중부하선이 무릎 폭의 62% 지점(Fujisawa point)을 지나도록 계산하며 목표 위치와 절골 시작 깊이를 조정 가능",
+         "ref": "목표 기본값 62%",
+         "ex": [
+          "6.0° / 8.04mm",
+          "-5.4° / 7.21mm"
+         ]
+        },
+        {
+         "abbr": "CW-HTO",
+         "demo": true,
+         "name": "폐쇄형 근위 경골 절골술",
+         "mean": "같은 부위에서 쐐기 모양으로 뼈를 잘라 내고 닫아 교정",
+         "ref": "목표 기본값 62%",
+         "ex": [
+          "6.1° / 6.90mm",
+          "-5.4° / 7.11mm"
+         ]
+        },
+        {
+         "abbr": "DFO",
+         "demo": true,
+         "name": "원위 대퇴골 절골술",
+         "mean": "무릎 바로 위 대퇴골을 잘라 X다리를 교정",
+         "ref": "–",
+         "ex": [
+          "-1.1° / 1.21mm",
+          "-0.3° / 0.28mm"
+         ]
+        },
+        {
+         "abbr": "FVO (NSA 120°)",
+         "demo": true,
+         "name": "대퇴골 내반 절골술",
+         "mean": "고관절 근처 대퇴골을 잘라 외반고나 고관절 이형성증을 교정. 경간각(NSA)을 120°로 맞출 때 필요한 양",
+         "ref": "목표 NSA 120°",
+         "ex": [
+          "2.3° / 1.78mm",
+          "10.3° / 7.56mm"
+         ]
+        },
+        {
+         "abbr": "FVO (반대쪽 맞춤)",
+         "demo": true,
+         "name": "대퇴골 내반 절골술",
+         "mean": "경간각을 반대쪽 다리와 같게 맞출 때 필요한 양",
+         "ref": "반대쪽 NSA",
+         "ex": [
+          "-7.9° / 6.09mm",
+          "7.9° / 5.85mm"
+         ]
+        },
+        {
+         "abbr": "SMO (TAS 90°)",
+         "demo": true,
+         "name": "과상부 절골술",
+         "mean": "발목 바로 위 경골을 잘라 발목의 체중부하 축을 교정. TAS를 90°로 맞출 때 필요한 양",
+         "ref": "목표 TAS 90°",
+         "ex": [
+          "1.8° / 1.18mm",
+          "-2.3° / 1.47mm"
+         ]
+        },
+        {
+         "abbr": "SMO (TAS 93°)",
+         "demo": true,
+         "name": "과상부 절골술",
+         "mean": "TAS를 93°로 맞출 때 필요한 양",
+         "ref": "목표 TAS 93°",
+         "ex": [
+          "4.8° / 3.14mm",
+          "0.7° / 0.42mm"
+         ]
+        }
+       ]
+      }
+     ],
+     "judge": {
+      "title": "제품 화면의 정상·이상 표시 예시",
+      "note": "제조사 시연 영상의 값입니다. 판정 기준값은 공개되지 않았습니다. HKA·MAD·MTFA에는 판정이 표시되지 않습니다.",
+      "rows": [
+       [
+        "NSA",
+        "122.31°",
+        "내반고",
+        "130.25°",
+        "정상"
+       ],
+       [
+        "ATFA",
+        "-6.05°",
+        "외반슬",
+        "-5.55°",
+        "정상"
+       ],
+       [
+        "MLDFA",
+        "90.22°",
+        "외반슬",
+        "90.40°",
+        "외반슬"
+       ],
+       [
+        "ALDFA",
+        "82.43°",
+        "정상",
+        "82.21°",
+        "정상"
+       ],
+       [
+        "MPTA",
+        "90.70°",
+        "외반슬",
+        "86.82°",
+        "정상"
+       ],
+       [
+        "LDTA",
+        "91.80°",
+        "정상",
+        "87.67°",
+        "정상"
+       ],
+       [
+        "TAS",
+        "88.20°",
+        "정상",
+        "92.33°",
+        "정상"
+       ],
+       [
+        "MTASA",
+        "93.04°",
+        "발목 내반",
+        "89.33°",
+        "정상"
+       ],
+       [
+        "TTA",
+        "-1.18°",
+        "정상",
+        "2.32°",
+        "발목 외반"
+       ],
+       [
+        "관절염 등급 (rJSW)",
+        "0.03",
+        "Grade 2",
+        "0.02",
+        "Grade 3"
+       ]
+      ]
+     },
+     "extra": {
+      "title": "KL(Kellgren-Lawrence) 무릎 관절염 등급",
+      "rows": [
+       [
+        "0",
+        "관절염 소견 없음"
+       ],
+       [
+        "1",
+        "관절 간격 감소가 의심되고 골극(뼈 돌기) 가능성이 있음"
+       ],
+       [
+        "2",
+        "골극이 뚜렷하고 관절 간격 감소 가능성이 있음. 관절염으로 보는 시작점"
+       ],
+       [
+        "3",
+        "골극이 여러 개이고 관절 간격이 뚜렷이 감소. 뼈 경화 동반"
+       ],
+       [
+        "4",
+        "큰 골극, 심한 관절 간격 감소와 뼈 경화, 뼈끝 변형"
+       ]
+      ]
+     },
+     "limits": [
+      "원래 KL 등급은 골극, 관절 간격, 뼈 경화를 함께 보고 판정합니다. 리포트의 등급이 관절 간격만으로 계산됐는지는 제조사 확인이 필요합니다.",
+      "일반 하지 전장 X-ray는 확대되어 찍혀 다리 길이가 EOS보다 평균 약 6.8% 크게 측정됩니다. HKA 각도는 차이가 없었습니다 (Diagnostics 2022, 101명).",
+      "수술 시뮬레이션은 제조사 시연 영상에서만 확인했습니다. maiLink 연동 화면에서 제공되는지, 식약처 신고 범위에 포함되는지는 확인이 필요합니다 (신고된 사용목적은 하지 정렬 시각화와 각도 정보 제공).",
+      "시연 화면은 MLDFA 90.22°를 외반슬로 표시하지만, 문헌에서는 MLDFA가 90°보다 크면 내반 쪽으로 봅니다. 판정 기준은 제조사 확인이 필요합니다.",
+      "MTFA, MTASA, TTA는 제조사 정의가 공개되지 않아 약어와 값의 범위로 추정했습니다."
+     ],
+     "sources": [
+      [
+       "제조사 시연 영상 (2026-12-15 확인)",
+       "https://maithealth.com/solution"
+      ],
+      [
+       "각도 참고 범위 (Scientific Reports 2023)",
+       "https://pmc.ncbi.nlm.nih.gov/articles/PMC10482837/"
+      ],
+      [
+       "하지 정렬 정의",
+       "https://pmc.ncbi.nlm.nih.gov/articles/PMC12494059/"
+      ],
+      [
+       "해부학적 축 각도 (EFORT Open Reviews 2021)",
+       "https://pmc.ncbi.nlm.nih.gov/articles/PMC8246117/"
+      ],
+      [
+       "정상 발목 각도",
+       "https://jfootankle.com/JournalFootAnkle/article/download/1843/2012/23009"
+      ],
+      [
+       "다리 길이 차이",
+       "https://pmc.ncbi.nlm.nih.gov/articles/PMC1232860/"
+      ],
+      [
+       "촬영 장비별 길이 오차",
+       "https://doi.org/10.3390/diagnostics12051052"
+      ],
+      [
+       "KL 등급",
+       "https://radiopaedia.org/articles/kellgren-and-lawrence-system-for-classification-of-osteoarthritis"
+      ]
+     ]
+    },
     "training_src": [
      {
       "v": "하지 전장 X-ray(Teleoroentgenogram)·EOS 영상",
@@ -7005,13 +7563,16 @@
     "training_n": "하지 전장 X-ray·EOS",
     "limits": {
      "training": "영상 종류만 확인. 학습 장수 미공개. 제조사의 X-ray 49,511장은 회사 전체 실적이며 학습 규모가 아님",
-     "output": "제조사 체험판 표시 항목 기준"
+     "output": "maiLink 리포트와 제조사 시연 영상 기준. 일부 약어의 정의와 판정 기준 미공개"
     },
     "key_features": [
-     "하지 정렬 각도 자동 분석",
-     "다리 길이 차이·O다리·X다리 지표 제공"
+     "하지 정렬 각도 자동 계측과 항목별 정상·이상 표시",
+     "다리 길이 차이와 무릎 관절염 등급 제공",
+     "항목별 측정선과 계산 방식 확인",
+     "교정 절골술 시뮬레이션 (HTO·DFO·FVO·SMO, 제조사 시연 화면 기준)"
     ],
-    "training_asof": "2026-12 확인한 홈페이지 기준"
+    "training_asof": "2026-12 확인한 홈페이지 기준",
+    "algorithm_easy": "다리 전체 X-ray에서 뼈 모양을 하나씩 오려 내듯 구분하고, 관절 중심 같은 기준점을 찍습니다. 그 점들을 이은 선으로 각도와 길이를 계산합니다."
    },
    "market": {
     "on_market_since": null
@@ -7050,20 +7611,114 @@
       "captured_at": "2026-12-14"
      },
      {
-      "file": "9002-video-12.webp",
-      "caption": "공식 시연 영상 · 전하지 영상 등록",
+      "file": "9002-scene-01.webp",
+      "caption": "시연 영상 1 · 원본 영상 열기",
+      "scene": "원본 영상 열기",
+      "note": "하지 전장 X-ray를 불러온 상태. Artificial Intelligence Reading을 켜면 계측을 시작",
       "source": "MaiT",
-      "source_url": "https://maithealth.com/solution?sw=r",
+      "source_url": "https://maithealth.com/solution",
       "asset_url": "https://maithealth.com/assets/solution_tele-CMRtLIls.mp4",
-      "captured_at": "2026-12-14"
+      "captured_at": "2026-12-15"
      },
      {
-      "file": "9002-later-0.9.webp",
-      "caption": "공식 시연 영상 · 무릎 주변 정렬·각도 측정",
+      "file": "9002-scene-02.webp",
+      "caption": "시연 영상 2 · AI 계측 전체 결과",
+      "scene": "AI 계측 전체 결과",
+      "note": "뼈 윤곽, 다리 정렬 축, 기준점을 자동 표시하고 좌우 각도를 나열. 항목마다 정상(초록) 또는 이상(빨강)을 함께 표시",
       "source": "MaiT",
-      "source_url": "https://maithealth.com/solution?sw=r",
+      "source_url": "https://maithealth.com/solution",
       "asset_url": "https://maithealth.com/assets/solution_tele-CMRtLIls.mp4",
-      "captured_at": "2026-12-14"
+      "captured_at": "2026-12-15"
+     },
+     {
+      "file": "9002-scene-03.webp",
+      "caption": "시연 영상 3 · 대퇴골 정렬",
+      "scene": "대퇴골 정렬",
+      "note": "고관절에서 무릎까지 축을 그려 NSA·ATFA·MLDFA·ALDFA를 계측. 예시는 오른쪽 NSA 122.31°를 내반고(coxa vara)로 표시",
+      "source": "MaiT",
+      "source_url": "https://maithealth.com/solution",
+      "asset_url": "https://maithealth.com/assets/solution_tele-CMRtLIls.mp4",
+      "captured_at": "2026-12-15"
+     },
+     {
+      "file": "9002-scene-04.webp",
+      "caption": "시연 영상 4 · 항목별 계산 방식",
+      "scene": "항목별 계산 방식",
+      "note": "항목을 누르면 해당 선과 계산 방법을 표시. 예시는 오른쪽 MPTA 90.70°로, 경골 관절면(빨강)과 경골 축(파랑)이 이루는 각도",
+      "source": "MaiT",
+      "source_url": "https://maithealth.com/solution",
+      "asset_url": "https://maithealth.com/assets/solution_tele-CMRtLIls.mp4",
+      "captured_at": "2026-12-15"
+     },
+     {
+      "file": "9002-scene-05.webp",
+      "caption": "시연 영상 5 · 발목 각도·체중부하선",
+      "scene": "발목 각도·체중부하선",
+      "note": "LDTA·TAS·MTASA·TTA와 MAD·HKA·MTFA 값. 예시는 왼쪽 TTA 2.32°를 발목 외반으로 표시",
+      "source": "MaiT",
+      "source_url": "https://maithealth.com/solution",
+      "asset_url": "https://maithealth.com/assets/solution_tele-CMRtLIls.mp4",
+      "captured_at": "2026-12-15"
+     },
+     {
+      "file": "9002-scene-06.webp",
+      "caption": "시연 영상 6 · 다리 길이·무릎 관절염",
+      "scene": "다리 길이·무릎 관절염",
+      "note": "좌우 길이와 차이(LLD 6.48mm), 경골 폭·관절 간격·관절염 등급. 예시는 오른쪽 Grade 2, 왼쪽 Grade 3",
+      "source": "MaiT",
+      "source_url": "https://maithealth.com/solution",
+      "asset_url": "https://maithealth.com/assets/solution_tele-CMRtLIls.mp4",
+      "captured_at": "2026-12-15"
+     },
+     {
+      "file": "9002-scene-07.webp",
+      "caption": "시연 영상 7 · HTO 시뮬레이션",
+      "scene": "HTO 시뮬레이션",
+      "note": "무릎 아래 경골을 자르고 벌리는 교정 수술 계획. 예시는 오른쪽 6.0°·8.04mm. 체중부하선 목표 위치(기본 62%)와 절골 시작 깊이(35mm)를 조정 가능",
+      "source": "MaiT",
+      "source_url": "https://maithealth.com/solution",
+      "asset_url": "https://maithealth.com/assets/solution_tele-CMRtLIls.mp4",
+      "captured_at": "2026-12-15"
+     },
+     {
+      "file": "9002-scene-08.webp",
+      "caption": "시연 영상 8 · DFO 시뮬레이션",
+      "scene": "DFO 시뮬레이션",
+      "note": "무릎 위 대퇴골을 잘라 X다리를 교정하는 수술 계획. 예시는 오른쪽 -1.1°·1.21mm",
+      "source": "MaiT",
+      "source_url": "https://maithealth.com/solution",
+      "asset_url": "https://maithealth.com/assets/solution_tele-CMRtLIls.mp4",
+      "captured_at": "2026-12-15"
+     },
+     {
+      "file": "9002-scene-09.webp",
+      "caption": "시연 영상 9 · FVO 시뮬레이션",
+      "scene": "FVO 시뮬레이션",
+      "note": "고관절 근처 대퇴골을 잘라 과도하게 큰 경간각을 줄이는 수술 계획. 예시는 왼쪽을 반대쪽 각도에 맞출 때 7.9°·5.85mm",
+      "source": "MaiT",
+      "source_url": "https://maithealth.com/solution",
+      "asset_url": "https://maithealth.com/assets/solution_tele-CMRtLIls.mp4",
+      "captured_at": "2026-12-15"
+     },
+     {
+      "file": "9002-scene-10.webp",
+      "caption": "시연 영상 10 · SMO 시뮬레이션 (목표 TAS 90°)",
+      "scene": "SMO 시뮬레이션 (목표 TAS 90°)",
+      "note": "발목 위 경골을 잘라 발목 축을 맞추는 수술 계획. 예시는 왼쪽 -2.3°·1.47mm",
+      "source": "MaiT",
+      "source_url": "https://maithealth.com/solution",
+      "asset_url": "https://maithealth.com/assets/solution_tele-CMRtLIls.mp4",
+      "captured_at": "2026-12-15"
+     },
+     {
+      "file": "9002-scene-11.webp",
+      "caption": "시연 영상 11 · SMO 시뮬레이션 (목표 TAS 93°)",
+      "scene": "SMO 시뮬레이션 (목표 TAS 93°)",
+      "note": "같은 수술에서 목표 각도를 93°로 바꾼 경우. 예시는 왼쪽 0.7°·0.42mm",
+      "source": "MaiT",
+      "source_url": "https://maithealth.com/solution",
+      "asset_url": "https://maithealth.com/assets/solution_tele-CMRtLIls.mp4",
+      "captured_at": "2026-12-15"
      }
     ]
    }
@@ -7161,7 +7816,8 @@
      "src": "논문 (Sci Rep 2020)",
      "url": "https://doi.org/10.1038/s41598-020-63906-8"
     },
-    "training_asof": "2009~2013년 검진 자료"
+    "training_asof": "2009~2013년 검진 자료",
+    "algorithm_easy": "혈압·혈액검사 같은 검진 결과 21가지를 여러 개의 간단한 판단 규칙에 차례로 넣어 뇌동맥류 위험을 계산합니다."
    },
    "market": {
     "on_market_since": null
@@ -7295,7 +7951,8 @@
     "limits": {
      "training": "보도 수치. 심혈관질환 논문 모델의 학습 규모는 288,992명"
     },
-    "training_asof": "2017-01 보도 기준 · 심혈관 모델은 2002~2006년 검진 자료"
+    "training_asof": "2017-01 보도 기준 · 심혈관 모델은 2002~2006년 검진 자료",
+    "algorithm_easy": "여러 해의 건강검진 수치가 어떻게 변해 왔는지 보고 앞으로 병이 생길 가능성을 예측합니다."
    },
    "market": {
     "on_market_since": null
