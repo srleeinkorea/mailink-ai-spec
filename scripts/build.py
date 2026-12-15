@@ -64,14 +64,14 @@ def summary_table(products):
         items = [p for p in products if p["category"] == cat]
         out.append(f"### {cat} ({len(items)})\n")
         out.append(
-            "| ID | 제품명 | 제조사 | 국내 허가분류 | 입력 데이터 | 대상부위 | 질환/상태 | 주요 기능 | CE | FDA | 처리시간 | 상세 |\n"
-            "|---|---|---|---|---|---|---|---|---|---|---|---|"
+            "| ID | 제품명 | 제조사 | 식약처 허가 | 신의료기술·급여 | 입력 데이터 | 대상부위 | 질환/상태 | 주요 기능 | CE | FDA | 처리시간 | 상세 |\n"
+            "|---|---|---|---|---|---|---|---|---|---|---|---|---|"
         )
         for p in items:
             g, r, t = p["general"], p["regulatory"], p["technical"]
             out.append("| " + " | ".join([
                 p["id"], product_label(p), cell(p["vendor"]),
-                cell(r.get("kr_status")), cell(g.get("input_data")), cell(g.get("body_part")),
+                cell(r.get("kr_status")), cell(r.get("hta")), cell(g.get("input_data")), cell(g.get("body_part")),
                 cell(g.get("disease")), cell(g.get("task")),
                 cell(r.get("ce")), cell(r.get("fda")), cell(t.get("processing_time")),
                 f"[보기](docs/products/{p['id']}.md)",
@@ -103,7 +103,7 @@ def detail_page(p):
             ("질환/상태", g.get("disease")), ("주요 기능", g.get("task")),
         ]),
         section("Regulatory", [
-            ("국내 허가분류", r.get("kr_status")), ("식약처(MFDS) 등급", r.get("mfds")),
+            ("식약처 허가 구분", r.get("kr_status")), ("신의료기술·급여 단계", r.get("hta")), ("식약처(MFDS) 등급", r.get("mfds")),
             ("CE", r.get("ce")), ("FDA", r.get("fda")),
         ]),
         section("Evidence", [
@@ -294,9 +294,24 @@ def main():
         lv = LEVEL_FIX.get(str(p.get("id")))
         if lv: p.setdefault("evidence", {})["level"] = lv
     for p in products:
+        p["_orig_kr"] = (p.get("regulatory") or {}).get("kr_status") or ""
+    for p in products:
         fx = REG_FIX.get(str(p.get("id")))
         if fx:
             p.setdefault("regulatory", {}).update(fx)
+    import re as _re
+    for p in products:  # 식약처 허가 단계와 신의료기술·급여 단계 분리 (2026-12-15)
+        r = p.setdefault("regulatory", {})
+        o = p.pop("_orig_kr", "")
+        r["hta"] = o if _re.search("신의료기술|혁신의료기술", o) else None
+        m = _re.search(r"(허가|인증|신고)\s*(D\s*)?제[허인신]|D\s*제([허인신])|제([허인신])\s*\d", r.get("mfds") or "")
+        if m:
+            k = m.group(0)
+            r["kr_status"] = "허가" if "허" in k else "인증" if "인" in k else "신고"
+        elif (r.get("kr_status") or "") == "비의료기기" or o == "비의료기기":
+            r["kr_status"] = "의료기기 비해당"
+        else:
+            r["kr_status"] = "확인 중"
     for p in products:
         t = p.setdefault("technical", {})
         v = t.get("integration") or ""

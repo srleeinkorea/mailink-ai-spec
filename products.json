@@ -14,13 +14,14 @@
     "vendor_note": "폐결절 검출·측정, Lung-RADS 기준 악성 의심/음성, 결절 변화 비교와 VDT 제공. PACS로 Report·Secondary Capture·GSPS 출력. MFDS·FDA·CE MDR·PMDA 표기. 입력 형식·처리 시간·배포 방식은 사이트에 없음"
    },
    "regulatory": {
-    "kr_status": "평가유예 신의료기술 고시 확인",
+    "kr_status": "허가",
     "mfds": "3등급 허가 제허 25-184호 (2025-03-25)",
     "ce": "CE MDR Class IIb (AVIEW LCS+)",
     "fda": "510(k) K201710 (Class II)",
     "overseas": "베트남 250003713/PCBB-HN (2026-01 사내 인증 현황 기준)",
     "intended_use": "흉부 CT 영상에서 폐결절의 악성 종양 여부를 표시하여 의사의 진단보조에 사용하는 소프트웨어",
-    "intended_use_src": "식약처 의료기기 대장 (제허25-184호, AVIEW LCS)"
+    "intended_use_src": "식약처 의료기기 대장 (제허25-184호, AVIEW LCS)",
+    "hta": "평가유예 신의료기술 고시 확인"
    },
    "evidence": {
     "papers": 10,
@@ -310,13 +311,14 @@
     "vendor_note": "사이트에 11개 소견 중 무기폐·심비대는 명시 안 됨. 정상 영상 선별(Normal Flagging), 이전 영상 비교·진행 추적 기능 있음. CXR3/CXR4 버전명은 사이트에 없음"
    },
    "regulatory": {
-    "kr_status": "혁신의료기술 고시 확인",
+    "kr_status": "허가",
     "mfds": "2등급 허가 제허 20-896호 (2020-10-19, Lunit INSIGHT CXR 외 1건) · 제허 20-24호 (2020-01-13, CXR EXT) · 2등급 인증 제인 22-4113호 (2022-02-16, CXR Triage). CXR3·CXR4는 별도 품목으로 대장에 없음 → 기존 허가의 버전 업데이트(변경허가)로 추정, 확인 필요",
     "ce": "CE MDR (CXR4, 2025-05), Class IIa",
     "fda": "510(k) K211733 (CXR Triage, Class II). CXR4는 FDA 미신청",
     "overseas": "말레이시아 MDA GB6297324-171689 · 인도네시아 AKL 21501321150, AKL 21501025324 · 필리핀 CMDR-2024-03175 · 태국 KOR6401476, 66-2-2-2-0011761 · 베트남 240002644/PCBB-HCM, 260000704/PCBB-HCM · 싱가포르 등록 · CE (2026-01 사내 인증 현황 기준)",
     "intended_use": "흉부 단순촬영 (X-ray) 영상에서 이상부위를 검출하여 판독의의 진단결정을 보조하는데 사용하는 소프트웨어",
-    "intended_use_src": "식약처 의료기기 대장 (제허20-896호, (주)루닛·Lunit INSIGHT CXR 등)"
+    "intended_use_src": "식약처 의료기기 대장 (제허20-896호, (주)루닛·Lunit INSIGHT CXR 등)",
+    "hta": "혁신의료기술 고시 확인"
    },
    "evidence": {
     "papers": 74,
@@ -1679,13 +1681,14 @@
     "vendor_note": "선택 기능: 심흉곽비(CTR). CE-MDR, 혁신의료기기 지정 표기"
    },
    "regulatory": {
-    "kr_status": "인허가",
+    "kr_status": "허가",
     "mfds": "2등급 허가 제허 19-551호 (2019-08-20)",
     "ce": "CE MDR (사내 인증 현황, UDI-DI 08800045800113)",
     "fda": "510(k) K241439 — 허가 제품명 VUNO Med-Chest X-ray Triage · VUNO Med-CXR Link Triage (판독 우선순위 지정 기능, 국내 제품의 전체 검출 기능과 다름)",
     "overseas": "말레이시아 MDA GB6602422-84352 · 인도네시아 AKL 21501420248 · 태국 65-2-2-2-0008613, 68-2-2-2-0000153 · 베트남 250001857/PCBB-HCM, 250000458/PCBB-HN · CE MDR (2026-01 사내 인증 현황 기준)",
     "intended_use": "흉부 X-ray 영상에서 정상이 아닌 부위를 검출(윤곽선 및 색상 등으로 표시)하여 영상을 판독하는 의사의 진단 결정을 보조하기 위한 목적의 소프트웨어",
-    "intended_use_src": "식약처 의료기기 대장 (제허19-551호, VUNO Med-Chest X-ray)"
+    "intended_use_src": "식약처 의료기기 대장 (제허19-551호, VUNO Med-Chest X-ray)",
+    "hta": null
    },
    "evidence": {
     "papers": 19,
@@ -2088,12 +2091,13 @@
     "task": "유방암 의심 병변 검출"
    },
    "regulatory": {
-    "kr_status": "혁신의료기술 고시 확인",
+    "kr_status": "허가",
     "mfds": "3등급 (2024-07, 혁신의료기기 2022-12 지정) · 제허 24-470호",
     "ce": null,
     "fda": "510(k) K260086 (2026-08, CadAI-B Dx)",
     "overseas": "말레이시아 MDA 등록 · 인도네시아 AKL 21501620145 · 태국 · 베트남 등록 (2026-01 사내 인증 현황 기준)",
-    "reg_note": "제허 24-470호: 의료기기안심책방에서 확인 (주식회사 빔웍스, CadAI-B for Breast, 2024-07-10)"
+    "reg_note": "제허 24-470호: 의료기기안심책방에서 확인 (주식회사 빔웍스, CadAI-B for Breast, 2024-07-10)",
+    "hta": "혁신의료기술 고시 확인"
    },
    "evidence": {
     "papers": 5,
@@ -2363,13 +2367,14 @@
     "vendor_note": "종괴(구조 왜곡·비대칭 포함)와 석회화 구분. 현재 검사와 이전 검사 최대 2회 점수 비교 표시"
    },
    "regulatory": {
-    "kr_status": "인허가",
+    "kr_status": "허가",
     "mfds": "3등급 허가 제허 23-36호 (2023-01-17)",
     "ce": "CE 인증 (사내 인증 현황 O)",
     "fda": "510(k) K231470 (2023-11) · v1.1 K242652 · v1.2 K253796",
     "overseas": "태국 68-2-2-2-0002237 · CE (2026-01 사내 인증 현황 기준)",
     "intended_use": "유방단층촬영술(Tomosynthesis)에서 유방암 의심 부위를 검출하여 악성 병변으로 의심되는 위치를 표시하고 악성 병변의 존재 가능성을 Abnormality Score 값으로 나타내어 판독의(Interpreting Physician)의 진단을 보조하는 소프트웨어",
-    "intended_use_src": "식약처 의료기기 대장 (제허23-36호, Lunit INSIGHT DBT)"
+    "intended_use_src": "식약처 의료기기 대장 (제허23-36호, Lunit INSIGHT DBT)",
+    "hta": null
    },
    "evidence": {
     "papers": 9,
@@ -2661,13 +2666,14 @@
     "vendor_note": "유방 밀도 평가는 이 제품이 아닌 별도 제품(Volpara Scorecard)으로 안내됨. 점수는 중증도가 아닌 악성 가능성"
    },
    "regulatory": {
-    "kr_status": "평가유예 신의료기술 고시 확인",
+    "kr_status": "허가",
     "mfds": "3등급 허가 제허 19-493호 (2019-07-29)",
     "ce": "CE 인증 (35개국 이상 허가, 제조사)",
     "fda": "510(k) K211678 (2021) · K260320 (추가)",
     "overseas": "말레이시아 MDA GB5333523-139459 · 인도네시아 AKL 21501321145, AKL 21501024997 · 필리핀 CMDR-2025-04660 · 태국 67-2-2-2-0007673 · 베트남 240002644/PCBB-HCM · 싱가포르 등록 · CE (2026-01 사내 인증 현황 기준)",
     "intended_use": "유방촬영술 영상(Mammography)에서 유방암 의심 부위를 검출하여 악성 병변으로 의심되는 위치를 표시하고 악성 병변의 존재 가능성을 값으로 나타내어 판독의(Interpreting Physician)의 진단을 보조하는 소프트웨어",
-    "intended_use_src": "식약처 의료기기 대장 (제허19-493호, (주)루닛·Lunit INSIGHT MMG 등)"
+    "intended_use_src": "식약처 의료기기 대장 (제허19-493호, (주)루닛·Lunit INSIGHT MMG 등)",
+    "hta": "평가유예 신의료기술 고시 확인"
    },
    "evidence": {
     "papers": 53,
@@ -3719,13 +3725,14 @@
     "vendor_note": "관상동맥 칼슘 점수 자동 계산, 위험 평가 관련 수치 제공(위험 범주 표기는 사이트에 없음). 근거 섹션에 non-ECG-gated 일반 흉부 CT 언급. MFDS·FDA·CE MDR·PMDA 표기"
    },
    "regulatory": {
-    "kr_status": "인허가",
+    "kr_status": "허가",
     "mfds": "3등급 허가 제허 21-554호 (2021-07-02)",
     "ce": "CE MDR·UKCA (제조사 연혁)",
     "fda": "510(k) K233211 · K243696 (적용 CT 범위는 각 summary 확인 필요)",
     "overseas": "베트남 250003713/PCBB-HN · CE (2026-01 사내 인증 현황 기준)",
     "intended_use": "인공지능 기술을 기반으로 CT영상으로부터 관상동맥석회화(calcified coronary lesion)를 동반한 관상동맥죽상경화증(coronary atherosclerosis)의 유무를 검출하여 의료인의 진단결정을 보조하는데 사용하는 소프트웨어",
-    "intended_use_src": "식약처 의료기기 대장 (제허21-554호, AVIEW CAC)"
+    "intended_use_src": "식약처 의료기기 대장 (제허21-554호, AVIEW CAC)",
+    "hta": null
    },
    "evidence": {
     "papers": 8,
@@ -3920,12 +3927,13 @@
     "task": "심방세동 위험 예측"
    },
    "regulatory": {
-    "kr_status": "혁신의료기술 고시 확인",
+    "kr_status": "허가",
     "mfds": "2등급 허가 제허 24-22호 (2024-01-09), RNN 기반",
     "ce": null,
     "fda": null,
     "intended_use": "정상동율동을 보이는 12-유도 심전도를 인공지능 알고리즘(RNN)으로 분석하고 발작성 심방세동(Paroxysmal Atrial Fibrillation, PAF)의 잠재 확률을 제시하여 의료인의 진단결정을 보조하는 소프트웨어",
-    "intended_use_src": "식약처 의료기기 대장 (제허24-22호, SmartECG-AFrisk)"
+    "intended_use_src": "식약처 의료기기 대장 (제허24-22호, SmartECG-AFrisk)",
+    "hta": "혁신의료기술 고시 확인"
    },
    "evidence": {
     "papers": 1,
@@ -4145,11 +4153,12 @@
     "task": "심혈관질환 위험 예측"
    },
    "regulatory": {
-    "kr_status": "비의료기기",
+    "kr_status": "의료기기 비해당",
     "mfds": null,
     "ce": null,
     "fda": null,
-    "reg_note": "의료기기 아님 (사내 인증 현황: 의료기기 X)"
+    "reg_note": "의료기기 아님 (사내 인증 현황: 의료기기 X)",
+    "hta": null
    },
    "evidence": {
     "papers": 2,
@@ -4248,13 +4257,14 @@
     "task": "심기능 저하 위험 예측"
    },
    "regulatory": {
-    "kr_status": "인허가",
+    "kr_status": "허가",
     "mfds": "3등급 허가 D 제허 26-3000호 (2026-03-12, SmartECG-EF · 모델 SmartECG-EF)",
     "ce": null,
     "fda": null,
     "intended_use": "좌심실 수축기능 저하 심부전이 의심되는 환자의 진단을 보조하기 위해 12유도 심전도 데이터에서 인공지능(Transformer 구조의 딥러닝 모델) 기반으로 좌심실 수축 기능 저하 심부전의 위험도 점수를 표시하여 진단을 보조하는 소프트웨어이다.",
     "intended_use_src": "식약처 의료기기안심책방 '디지털의료기기 제조품목허가(인증·신고) 대장' (2026-11-09 기준)",
-    "reg_note": "식약처 의료기기안심책방 '디지털의료기기 제조품목허가(인증·신고) 대장' (2026-11-09 기준)에서 업체명(딥카디오 주식회사)·제품명·허가번호 일치 확인 (2026-12-15)"
+    "reg_note": "식약처 의료기기안심책방 '디지털의료기기 제조품목허가(인증·신고) 대장' (2026-11-09 기준)에서 업체명(딥카디오 주식회사)·제품명·허가번호 일치 확인 (2026-12-15)",
+    "hta": "평가유예 신의료기술 홈페이지 등재"
    },
    "evidence": {
     "papers": 0,
@@ -4393,11 +4403,12 @@
     "task": null
    },
    "regulatory": {
-    "kr_status": "평가유예 신의료기술 고시 확인",
+    "kr_status": "허가",
     "mfds": "허가 제허 24-436호 (2024-07-01)",
     "ce": null,
     "fda": null,
-    "reg_note": "제허 24-436호는 사내 인증 현황 기준 (보유 식약처 대장 파일에는 없음, 재확인 권장)"
+    "reg_note": "제허 24-436호는 사내 인증 현황 기준 (보유 식약처 대장 파일에는 없음, 재확인 권장)",
+    "hta": "평가유예 신의료기술 고시 확인"
    },
    "evidence": {
     "papers": 2,
@@ -4506,14 +4517,15 @@
     "vendor_note": "MR 영상에서 뇌 98개 영역 분할·위축 정량, 나이 대비 위축 분석, 부피·피질 두께 분석, 리포트. 입력에 PET 언급 없음. MFDS·대만 FDA·HSA 표기"
    },
    "regulatory": {
-    "kr_status": "인허가",
+    "kr_status": "인증",
     "mfds": "2등급 인증 제인 23-5191호 (2023-10-24, 제품명 Veuorn-Brain-pAb3 · 모델 AD-AWC03)",
     "ce": null,
     "fda": null,
     "other": "대만 TFDA, 싱가포르 HSA 승인 (보도)",
     "fda_note": "FDA 510(k)는 Heuron Beta Amyloid(PET 제품)로, Heuron AD와 별개",
     "overseas": "대만 FDA 등록 · 싱가포르 HSA 등록 (제조사 홈페이지)",
-    "reg_note": "제조사 홈페이지에 MFDS 인증 표기. 의료기기안심책방 휴런 인증 품목 중 MRI 뇌 분석(모델명 AD-) 품목인 제인 23-5191호와 대조해 연결 (2026-12-15). 2등급 뇌 영상 분석 소프트웨어라 진단 성능(AUC·민감도·특이도) 허가 기준이 없고 성능 문서 비공개"
+    "reg_note": "제조사 홈페이지에 MFDS 인증 표기. 의료기기안심책방 휴런 인증 품목 중 MRI 뇌 분석(모델명 AD-) 품목인 제인 23-5191호와 대조해 연결 (2026-12-15). 2등급 뇌 영상 분석 소프트웨어라 진단 성능(AUC·민감도·특이도) 허가 기준이 없고 성능 문서 비공개",
+    "hta": null
    },
    "evidence": {
     "papers": 0,
@@ -4655,14 +4667,15 @@
     "vendor_url": "https://iheuron.com/en/contents/neurodegenerative_ipd"
    },
    "regulatory": {
-    "kr_status": "인허가",
+    "kr_status": "허가",
     "mfds": "3등급 허가 제허 21-257호 (2021-04-05, Heuron IPD) · 제허 25-368호 (2025-06-02, Heuron PD)",
     "ce": "CE (Veuron-Brain-mN1)",
     "fda": null,
     "overseas": "CE (2026-01 사내 인증 현황 기준)",
     "intended_use": "뇌 MR 영상에서 나이그로좀을 자동으로 분석하여 의료인의 신경퇴행성 파킨슨증 진단결정을 보조하는데 사용하고, 뉴로멜라닌 영역에 대한 정량적인 분석 정보를 제공하는 소프트웨어",
     "intended_use_src": "식약처 의료기기 대장 (제허25-368호, (주)휴런·Heuron PD)",
-    "reg_note": "FDA 510(k)는 Veuron-Brain-mN1 명칭으로 알려져 있으나 동일 제품 여부 미확인이라 표시하지 않음"
+    "reg_note": "FDA 510(k)는 Veuron-Brain-mN1 명칭으로 알려져 있으나 동일 제품 여부 미확인이라 표시하지 않음",
+    "hta": null
    },
    "evidence": {
     "papers": 19,
@@ -5081,13 +5094,14 @@
     "task": "비파열 뇌동맥류 검출·위치 표시"
    },
    "regulatory": {
-    "kr_status": "인허가",
+    "kr_status": "허가",
     "mfds": "3등급 허가 D 제허 25-5호 (2025-07-29, Medical Insight + BA · 모델 SKH-BCA-001)",
     "ce": null,
     "fda": null,
     "intended_use": "뇌동맥류가 의심되는 환자를 대상으로 뇌CTA 영상을 통해 뇌동맥류의 위치를 표시하고, 해당 부위가 뇌동맥류로 판정될 가능성을 확률 값으로 제시하여 의료인의 뇌동맥류 발생 여부 및 발생위치 진단보조를 위해 사용하는 소프트웨어",
     "intended_use_src": "식약처 의료기기안심책방 '디지털의료기기 제조품목허가(인증·신고) 대장' (2026-11-09 기준)",
-    "reg_note": "식약처 의료기기안심책방 '디지털의료기기 제조품목허가(인증·신고) 대장' (2026-11-09 기준)에서 업체명(퍼플에이아이 주식회사)·제품명·허가번호 일치 확인 (2026-12-15)"
+    "reg_note": "식약처 의료기기안심책방 '디지털의료기기 제조품목허가(인증·신고) 대장' (2026-11-09 기준)에서 업체명(퍼플에이아이 주식회사)·제품명·허가번호 일치 확인 (2026-12-15)",
+    "hta": null
    },
    "evidence": {
     "papers": 0,
@@ -5192,13 +5206,14 @@
     "task": null
    },
    "regulatory": {
-    "kr_status": "혁신의료기술 고시 확인",
+    "kr_status": "허가",
     "mfds": "3등급 허가 제허 21-720호 (2021-08-26, Medical Insight+ Brain Hemorrhage)",
     "ce": null,
     "fda": null,
     "intended_use": "조영제를 사용하지 않은 뇌 CT 영상에서 뇌출혈로 의심되는 부위를 검출하여 위치를 표시하고, 해당 부위가 뇌출혈로 판정될 가능성을 확률 값으로 제시하여 의료진의 뇌출혈 발생 여부 및 발생위치 진단을 보조하는 소프트웨어",
     "intended_use_src": "식약처 의료기기 대장 (제허21-720호, Medical Insight+ Brain Hemorrhage)",
-    "reg_note": "FDA K240353은 신청자 SK, Inc.의 Hyper Insight-ICH (판독 우선순위 지정·알림)로 연동 제품과 다른 품목"
+    "reg_note": "FDA K240353은 신청자 SK, Inc.의 Hyper Insight-ICH (판독 우선순위 지정·알림)로 연동 제품과 다른 품목",
+    "hta": "혁신의료기술 고시 확인"
    },
    "evidence": {
     "papers": 3,
@@ -5328,12 +5343,13 @@
     "task": null
    },
    "regulatory": {
-    "kr_status": "인허가",
+    "kr_status": "허가",
     "mfds": "3등급 허가 제허 24-61호 (2024-01-23, Medical Insight+ BI) — 허가 사용목적은 비조영 뇌CT",
     "ce": null,
     "fda": null,
     "intended_use": "조영제를 사용하지 않은 뇌CT 영상에서 급성 뇌경색으로 의심되는 부위를 검출하여 위치를 표시하고, 해당 부위가 급성 뇌경색으로 판정될 가능성을 확률 값으로 제시하여 의사의 진단 결정을 보조하는 소프트웨어",
-    "intended_use_src": "식약처 의료기기 대장 (제허24-61호, Medical Insight+ BI)"
+    "intended_use_src": "식약처 의료기기 대장 (제허24-61호, Medical Insight+ BI)",
+    "hta": null
    },
    "evidence": {
     "papers": 1,
@@ -5464,12 +5480,13 @@
     "task": "3대 실명질환 동시 판독"
    },
    "regulatory": {
-    "kr_status": "혁신의료기술 고시 확인",
+    "kr_status": "허가",
     "mfds": "3등급 허가 제허 21-974호 (2021-12-02)",
     "ce": "CE 인증",
     "fda": null,
     "intended_use": "안저 카메라로 촬영한 환자의 안저영상을 바탕으로 병증(녹내장, 나이 관련 황반변성, 당뇨병성 망막병증) 유무를 분석하여 의료인의 진단 결정을 보조하는데 사용하는 소프트웨어",
-    "intended_use_src": "식약처 의료기기 대장 (제허21-974호, (주)아크·Wisky)"
+    "intended_use_src": "식약처 의료기기 대장 (제허21-974호, (주)아크·Wisky)",
+    "hta": "혁신의료기술 고시 확인"
    },
    "evidence": {
     "papers": 0,
@@ -5581,13 +5598,14 @@
     "task": null
    },
    "regulatory": {
-    "kr_status": "인허가",
+    "kr_status": "허가",
     "mfds": "3등급 허가 D 제허 26-1호 (2026-01-13, 닥터아이 X-EYE · 모델 DOCTOR EYE X-EYE)",
     "ce": null,
     "fda": null,
     "intended_use": "안저카메라 영상을 분석하여 안과 질환(당뇨망막병증, 황반변성, 녹내장, 망막앞막)의 유무를 표시하여 의료인의 진단보조를 위해 사용하는 소프트웨어",
     "intended_use_src": "식약처 의료기기안심책방 '디지털의료기기 제조품목허가(인증·신고) 대장' (2026-11-09 기준)",
-    "reg_note": "식약처 의료기기안심책방 '디지털의료기기 제조품목허가(인증·신고) 대장' (2026-11-09 기준)에서 업체명((주)파이헬스케어)·제품명·허가번호 일치 확인 (2026-12-15)"
+    "reg_note": "식약처 의료기기안심책방 '디지털의료기기 제조품목허가(인증·신고) 대장' (2026-11-09 기준)에서 업체명((주)파이헬스케어)·제품명·허가번호 일치 확인 (2026-12-15)",
+    "hta": null
    },
    "evidence": {
     "papers": 2,
@@ -5700,13 +5718,14 @@
     "task": "골연령 판독, 최종 예측 키"
    },
    "regulatory": {
-    "kr_status": "인허가",
+    "kr_status": "허가",
     "mfds": "2등급 허가 제허 18-360호 (2018-05-16), GP 방식",
     "ce": null,
     "fda": null,
     "intended_use": "Greulich-Pyle (GP) 방식의 골연령 모델을 기반으로 환자의 수골 X-ray 영상에 대한 골연령을 분석하여 의료인이 환자의 골연령을 판단하는 것을 지원하기 위한 목적의 소프트웨어",
     "intended_use_src": "식약처 의료기기 대장 (제허18-360호, 주식회사 마이허브(maihub Corp.)·mai:BoneAge)",
-    "reg_note": "CE(MDD IIa)는 VUNO Med-BoneAge 시기 인증으로 사내 인증 현황 X. 현재 명의 유효성 미확인이라 표시하지 않음"
+    "reg_note": "CE(MDD IIa)는 VUNO Med-BoneAge 시기 인증으로 사내 인증 현황 X. 현재 명의 유효성 미확인이라 표시하지 않음",
+    "hta": null
    },
    "evidence": {
     "papers": 12,
@@ -5962,13 +5981,14 @@
     "task": "Cobb's angle 자동 계산, Risser grade 자동 측정"
    },
    "regulatory": {
-    "kr_status": "인허가",
+    "kr_status": "인증",
     "mfds": "2등급 인증 제인 24-1177호 (2024-12-24), 기립 척추 X-ray Cobb각 분석",
     "ce": null,
     "fda": null,
     "overseas": "인도네시아 등록 (2026-01 사내 인증 현황 기준)",
     "intended_use": "정형외과영상분석 소프트웨어로 기립 척추 전후방 X-ray 이미지 내 Cobb’s angle을 분석하는 소프트웨어",
-    "intended_use_src": "식약처 의료기기 대장 (제인24-1177호, Pine-DXC)"
+    "intended_use_src": "식약처 의료기기 대장 (제인24-1177호, Pine-DXC)",
+    "hta": null
    },
    "evidence": {
     "papers": 0,
@@ -6077,7 +6097,8 @@
     "fda": null,
     "intended_use": "의사가 의료기관에서 소아 환자 고관절 영상에 대한 정보제공 및 관리를 위해 사용하는 것으로, 범용 초음파 영상(DCM,PNG,JPEG)을 통해 인공지능 알고리즘에 따라 고관절 시각화, 각도 정보를 제공하는 독립형 디지털의료기기 소프트웨어이다.",
     "intended_use_src": "식약처 의료기기안심책방 '디지털의료기기 제조품목허가(인증·신고) 대장' (2026-11-09 기준)",
-    "reg_note": "식약처 의료기기안심책방 '디지털의료기기 제조품목허가(인증·신고) 대장' (2026-11-09 기준)에서 업체명(주식회사 엠에이아이티)·제품명·허가번호 일치 확인 (2026-12-15)"
+    "reg_note": "식약처 의료기기안심책방 '디지털의료기기 제조품목허가(인증·신고) 대장' (2026-11-09 기준)에서 업체명(주식회사 엠에이아이티)·제품명·허가번호 일치 확인 (2026-12-15)",
+    "hta": null
    },
    "evidence": {
     "papers": null,
@@ -6170,7 +6191,8 @@
     "fda": null,
     "intended_use": "의사가 의료기관에서 발 및 발목 X-ray 영상을 촬영한 환자의 발 및 발목 뼈에 대한 정보제공 및 관리를 위해 사용하는 것으로, 범용 X-ray 영상(DCM, PNG, JPG, JPEG)을 통해 인공지능 알고리즘에 따라 발 및 발목 뼈의 시각화, 각도 정보를 제공하는 독립형 디지털의료기기 소프트웨어",
     "intended_use_src": "식약처 의료기기 대장 (제신26-125호, The A F&A Measure)",
-    "reg_note": "제조사 홈페이지에 신고번호 표기 없음. 기존 표기 제신 26-125호는 의료기기안심책방에서 다른 업체 치과 기구로 조회 (2026-12-15)"
+    "reg_note": "제조사 홈페이지에 신고번호 표기 없음. 기존 표기 제신 26-125호는 의료기기안심책방에서 다른 업체 치과 기구로 조회 (2026-12-15)",
+    "hta": null
    },
    "evidence": {
     "papers": null,
@@ -6249,7 +6271,8 @@
     "fda": null,
     "intended_use": "의사가 의료기관에서 하지 정렬 이상이 의심되는 환자의 데이터를 관리하기 위해 사용하는 것으로, 하지 전장(Full-length Lower Extremity) X-ray 영상(DICOM)을 통해 인공지능 알고리즘(Detectron2 기반 Mask R-CNN의 인스턴스 분할(Instance Segmentation)과 HRNet(High-Resolution Network) 기반의 키포인트 검출(Landmark Detection) 딥러닝 기술)을 활용함으로써, 하지 정렬 시각화, 각도 정보를 제공하는 독립형 디지털의료기기 소프트웨어이다.",
     "intended_use_src": "식약처 의료기기안심책방 '디지털의료기기 제조품목허가(인증·신고) 대장' (2026-11-09 기준)",
-    "reg_note": "식약처 의료기기안심책방 '디지털의료기기 제조품목허가(인증·신고) 대장' (2026-11-09 기준)에서 업체명(주식회사 엠에이아이티)·제품명·허가번호 일치 확인 (2026-12-15)"
+    "reg_note": "식약처 의료기기안심책방 '디지털의료기기 제조품목허가(인증·신고) 대장' (2026-11-09 기준)에서 업체명(주식회사 엠에이아이티)·제품명·허가번호 일치 확인 (2026-12-15)",
+    "hta": null
    },
    "evidence": {
     "papers": null,
@@ -6331,11 +6354,12 @@
     "task": null
    },
    "regulatory": {
-    "kr_status": "비의료기기",
+    "kr_status": "의료기기 비해당",
     "mfds": null,
     "ce": null,
     "fda": null,
-    "reg_note": "의료기기 아님 (사내 인증 현황: 의료기기 X)"
+    "reg_note": "의료기기 아님 (사내 인증 현황: 의료기기 X)",
+    "hta": null
    },
    "evidence": {
     "papers": 3,
@@ -6455,11 +6479,12 @@
     "vendor_note": "제조사 표기 예측 정확도 93% (자체 평가). API·구축·임대 형태로 제공"
    },
    "regulatory": {
-    "kr_status": "비의료기기",
+    "kr_status": "의료기기 비해당",
     "mfds": null,
     "ce": null,
     "fda": null,
-    "reg_note": "의료기기 아님 (사내 인증 현황: 의료기기 X)"
+    "reg_note": "의료기기 아님 (사내 인증 현황: 의료기기 X)",
+    "hta": null
    },
    "evidence": {
     "papers": 1,
