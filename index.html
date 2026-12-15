@@ -292,11 +292,20 @@ small.en{display:block;font-size:10.5px;color:var(--fg3);font-weight:400;line-he
 @media (max-width:700px){body{overflow-x:hidden}main,.wrap{overflow-wrap:anywhere}.tabs{overflow-x:auto;white-space:nowrap;scrollbar-width:none}.tabs::-webkit-scrollbar{display:none}
 .vgrid{grid-template-columns:1fr}.tbl{overflow-x:auto;-webkit-overflow-scrolling:touch}.shot{aspect-ratio:4/3}.vcard dl{grid-template-columns:64px 1fr}.ctd{grid-template-columns:80px 1fr}
 header.top .logo small{display:none}}
-.rest{overflow-x:auto;max-height:78vh;overflow-y:auto}.rest table{min-width:2800px}
+.rest{overflow-x:auto;max-height:80vh;overflow-y:auto}.rest table{min-width:1900px;border-collapse:separate;border-spacing:0}
+.rest td{vertical-align:top;padding:11px 12px;font-size:13px;line-height:1.5;border-bottom:1px solid var(--line)}
+.rest tbody tr:nth-child(even) td{background:var(--bg2,#f7f9fc)}.rest tbody tr:hover td{background:#eef4fb}
+.rest td.hl,.rest td.w2{max-width:240px;min-width:170px;font-size:12.5px}
+.rest thead tr:nth-child(2) th{font-size:12px;white-space:nowrap;padding:9px 12px;vertical-align:bottom}
+.rest td.nm a{font-weight:700;font-size:13.5px}.rest td.nm div{font-size:11.5px;color:var(--fg2);margin-top:2px}
+.rest .clp{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;cursor:pointer;position:relative}
+.rest .clp.open{display:block;-webkit-line-clamp:unset}
+.rest .clp:not(.open):hover{color:var(--pri)}
+.rest .rgb{margin-right:3px}
 .rest thead th{position:sticky;top:0;z-index:2}.rest thead tr.grp th{top:0;font-size:12px;letter-spacing:.04em}.rest thead tr:nth-child(2) th{top:30px}
 .rest thead tr.grp th.g1{background:#e8f4f2;color:#0f6b63;border-bottom:2px solid var(--acc)}.rest thead tr.grp th.g2{background:#e9eef7;color:var(--pri);border-bottom:2px solid var(--pri)}
 .rest th:first-child,.rest td:first-child{position:sticky;left:0;z-index:1;min-width:200px;box-shadow:1px 0 0 var(--line)}.rest td:first-child{background:var(--card)}.rest thead th:first-child{z-index:3}.rest thead tr.grp th:first-child{background:var(--pri)}
-.rest td.gs{border-left:2px solid var(--line2)}.rest td.w2{min-width:200px}
+.rest td.gs{border-left:2px solid var(--pri)}
 .rgb{display:inline-block;font-size:11px;font-weight:700;padding:3px 7px;margin-right:4px;border-radius:4px;border:1px solid var(--line);color:var(--fg3,#aab);background:transparent;text-decoration:line-through;opacity:.55}.rgb.on{background:var(--pri);color:#fff;border-color:var(--pri);text-decoration:none;opacity:1}
 .vlk{color:inherit;text-decoration:none;border-bottom:1px dotted currentColor}.vlk:hover{color:var(--pri)}
 .exn{color:var(--fg2)}
@@ -426,7 +435,7 @@ const M=p=>p.evidence.metrics||{};
 const mx=p=>{const m=M(p),c=(l,v)=>`<div class="${v==null?"na":""}"><small>${l}</small><b>${v==null?"—":v}</b></div>`;
   if(m.type==="reg")return`<div class="mx">${c("MAE",m.mae||null)}${c("RMSE",m.rmse||null)}${c("일치도",m.agree||null)}</div>`;
   return`<div class="mx">${c("AUC",m.auroc!=null?m.auroc.toFixed(m.auroc*100%1?3:2):null)}${c("SEN",m.sens!=null?m.sens+"%":null)}${c("SPE",m.spec!=null?m.spec+"%":null)}</div>`};
-let P=[],st={q:"",cat:"",mod:"",lv:"",sort:["lv",1],pick:[]};
+let P=[],st={q:"",cat:"",mod:"",lv:"",sort:["lv",1],pick:[]};if(location.hash==="#/spec")st.view="res";
 const galleryPosition={};
 const productImages=p=>p.image?.gallery?.length?p.image.gallery:(p.image?.file?[p.image]:[]);
 function productGallery(p,compact=false){
@@ -548,7 +557,7 @@ function rows(){
 const pbar=(v,max,lab)=>v==null?`<span class="dash">${NA}</span>`:`<div class="bar"><i style="width:${Math.max(4,Math.min(100,v/max*100))}%"></i><span>${lab}</span></div>`;
 const aucBar=m=>m.auroc==null?`<span class="dash">${NA}</span>`:`<div class="bar a"><i style="width:${Math.max(4,(m.auroc-.5)/.5*100)}%"></i><span>${m.auroc}</span></div>`;
 const nm=p=>`<td class="nm"><input type="checkbox" class="ck" data-pick="${p.id}"${st.pick.includes(p.id)?" checked":""} aria-label="비교 선택"> <a href="#/p/${p.id}">${esc(p.product)}</a><div>${esc(p.vendor)}</div></td>`;
-const cell=v=>has(v)?esc(v):`<span class="dash">${NA}</span>`;
+const cell=v=>!has(v)?`<span class="dash">${NA}</span>`:String(v).length>70?`<div class="clp" title="클릭해서 전체 보기">${esc(v)}</div>`:esc(v);
 const KO=(a,b)=>String(a).localeCompare(String(b),"ko",{numeric:true,sensitivity:"base"});
 const RS={name:p=>p.product,vendor:p=>p.vendor,auc:p=>M(p).auroc,sens:p=>M(p).sens,spec:p=>M(p).spec,oth:p=>M(p).other,age:p=>p.technical.age,trn:p=>p.technical.training_data,intg:p=>p.technical.integration,trig:p=>p.technical.trigger,rdr:p=>M(p).reader,rt:p=>M(p).time,oc:p=>M(p).outcome,n:p=>nStudies(p)||null,pop:p=>p.technical.population,
   in:p=>p.general.input_data,fmt:p=>p.technical.input_format,out:p=>p.technical.output,ofmt:p=>p.technical.output_format,time:p=>p.technical.processing_time,dep:p=>p.technical.deployment,
@@ -779,6 +788,7 @@ function bar(){
 document.addEventListener("change",e=>{const t=e.target;if(t.dataset.f){const k=t.dataset.f;st.f[k]=t.checked?[...st.f[k],t.value]:st.f[k].filter(x=>x!==t.value);rows();return}if(t.dataset.pick){const id=t.dataset.pick;st.pick=t.checked?[...st.pick.filter(x=>x!==id),id].slice(-4):st.pick.filter(x=>x!==id);if(st.pick.length===4&&t.checked)rows();bar()}});
 document.addEventListener("toggle",e=>{const d=e.target;if(d.matches&&d.matches("details.fg")){if(d.open){st.open=d.dataset.g;document.querySelectorAll("details.fg[open]").forEach(x=>{if(x!==d)x.open=false})}else if(st.open===d.dataset.g)st.open=null}},true);
 document.addEventListener("click",e=>{
+  {const c=e.target.closest&&e.target.closest(".rest .clp");if(c){c.classList.toggle("open");return}}
   const t=e.target;
   const galleryButton=t.closest('[data-gallery-step]');if(galleryButton){e.preventDefault();moveProductGallery(galleryButton.closest('[data-gallery]'),Number(galleryButton.dataset.galleryStep));return}
   if(!t.closest("details.fg")){document.querySelectorAll("details.fg[open]").forEach(x=>x.open=false);st.open=null}
