@@ -757,6 +757,9 @@ function techT(L){return`<div class="tbl"><table><thead><tr>${thNm()}${th("입�
   return`<tr>${nm(p)}<td>${tags(p.general.input_data,"in")}</td><td>${fmtCell(t.input_format)}</td><td class="hl">${cell(t.output)}</td><td class="hl">${cell(t.output_format)}</td><td class="hl" style="white-space:nowrap">${cell(t.processing_time)}</td><td>${depCell(t.deployment)}</td><td class="hl">${cell(t.population)}</td>${["MFDS","CE","FDA"].map(x=>`<td class="hl">${R3.includes(x)?`<span class="ok">✓</span> ${esc((x==="MFDS"?r.mfds||r.kr_status:x==="CE"?r.ce:r.fda)||"")}`:`<span class="dash">—</span>`}</td>`).join("")}</tr>`}).join("")}</tbody></table></div>`}
 /* ---------- detail ---------- */
 const OPT=new Set(["Output format","Trigger for analysis","Deployment","기타 해외 허가","출시 시기","Input format","Population","Patient population age","Integration"]);
+const mfdsPerf=p=>{const t=p.technical,o=t.mfds_perf;if(!o||!has(o.v))return null;
+  const pdf=has(t.perf_pdf)?`<button class="pdfb" data-pdf="${esc(t.perf_pdf)}" data-pdft="${esc(p.product)} · 식약처 허가사항 '성능'">📄 식약처 허가사항 '성능' 원문 보기</button>`:"";
+  return`<div class="sv">${esc(o.v)}<div class="ius">출처: ${esc(o.src)}</div><div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:6px;align-items:center">${pdf}${mfdsLink(p)}</div></div>`};
 const srcV=o=>{if(!o)return null;const L=Array.isArray(o)?o:[o];return L.filter(x=>x&&has(x.v)).map(x=>`<div class="sv">${esc(x.v)}<div class="ius">출처: ${x.url?`<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.src)} ↗</a>`:esc(x.src)}</div></div>`).join("")||null};
 function kv(rows){rows=rows.filter(([l,v])=>has(v)&&v!==false);return`<dl class="kv">${rows.map(([l,v,raw])=>`<dt>${l}</dt><dd>${raw?v:val(v)}</dd>`).join("")}</dl>`}
 let EG="design",RTF="";
@@ -851,7 +854,7 @@ function detail(p){
       ["사용목적",has(r.intended_use)?`${esc(r.intended_use)}<div class="ius">출처: ${esc(r.intended_use_src||"")}${mfdsLink(p)?" · "+mfdsLink(p):""}</div>`:null,has(r.intended_use)],
       ["대상 질환·소견",g.disease],["적용 대상",[t.age,t.population].filter(has).join(" · ")],
       ["입력 데이터",[modality(p),g.input_data].filter(has).filter((x,i,a)=>!(i===0&&a[1]&&String(a[1]).includes(x))).join(" · ")],
-      ["분석 기능",g.task],["알고리즘",srcV(t.algorithm),1],["출력 결과",t.output],["처리 시간",t.processing_time],["식약처 허가 성능 기준",srcV(t.mfds_perf),1],["학습 데이터",srcV(t.training_src),1]])}
+      ["분석 기능",g.task],["알고리즘",srcV(t.algorithm),1],["출력 결과",t.output],["처리 시간",t.processing_time],["식약처 허가 성능 기준",mfdsPerf(p),1],["학습 데이터",srcV(t.training_src),1]])}
     ${[t.input_format,t.output_format,t.deployment,t.integration,t.trigger].some(has)?`<h4 class="sph">연동·운영 사양</h4>${kv([["입력 형식",t.input_format],["출력 형식",t.output_format],["배포 방식",t.deployment],["연동 방식",t.integration],["분석 시작 조건",t.trigger]])}`:""}
     ${(has(t.training_n)||has(t.training_data)||has(e.version_note)||has(e.current_version))?`<details class="spd"><summary>학습 데이터 · 버전별 제한사항</summary>${kv([["학습 데이터",[t.training_n,t.training_data].filter(has).join(" — ")],["현재 연동 버전",e.current_version],["버전 관련 메모",e.version_note]])}</details>`:""}`],
     ["ev","Evidence & Research",S.length||null,`${verHead(p)}${S.length?evSum(S):""}<div class="studies" id="evList">${S.length?evGroup(S,p):'<div class="empty" style="padding:8px 0">공개된 연구를 찾지 못했습니다.</div>'}</div>
