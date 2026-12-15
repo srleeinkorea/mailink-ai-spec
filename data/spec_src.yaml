@@ -1,4 +1,3 @@
-# 식약처 의료기기안심책방(품목명·모델명·제품명·성능·작용원리, 2026-12-15 확인) + 제조사/FDA/보도자료
 '768':
   mfds_perf:
     v: AUROC 0.85 이상 · 민감도 0.7 이상 · 특이도 0.7 이상 (v3.1.x 기준)
@@ -9,6 +8,9 @@
   training_src:
   - v: 흉부 X-ray 약 16만 장 (v3.1.2·3.1.3) / 약 22만 장 (v3.1.4 이상)
     src: 식약처 허가사항 '성능' (제허 20-896호)
+  - v: 흉부 X-ray 89,834장 (정상 54,221 + 이상 35,613, 단일기관) — 초기 버전 개발 논문
+    src: 논문 (Hwang et al., JAMA Netw Open 2019)
+    url: https://pubmed.ncbi.nlm.nih.gov/30901052/
   - v: '흉부 X-ray 약 100만 장 (원문: validated on a training dataset of 1 million images)'
     src: 제조사 홈페이지
     url: https://www.lunit.io/insight-cxr
@@ -26,6 +28,9 @@
     v: Deep CNN 기반 딥러닝 (병변 유무 + 픽셀 단위 위치 추론)
     src: 식약처 허가사항 '작용원리' (제허 19-493호)
   training_src:
+  - v: 유방촬영 170,230건 (한국·미국·영국 5개 기관, 개발+검증 합계)
+    src: 논문 (Kim et al., Lancet Digit Health 2020)
+    url: https://pubmed.ncbi.nlm.nih.gov/33334578/
   - v: 생검 확진 유방암·양성·정상 유방촬영 대규모 DB (건수 미기재)
     src: FDA 510(k) K211678
     url: https://www.accessdata.fda.gov/cdrh_docs/pdf21/K211678.pdf
@@ -130,9 +135,9 @@
     v: CNN 기반 딥러닝 (특징 추출 + 분류 모듈 → DL-FAS 0~100)
     src: 식약처 허가사항 '작용원리' (제허 24-436호)
   training_src:
-  - v: 서울대병원 12년 축적 안저 사진 15,408장
-    src: 보도자료 (전자신문)
-    url: https://m.etnews.com/20240703000120
+  - v: 서울대병원 건강검진 안저 사진 15,408장
+    src: 논문 (Chang et al., Am J Ophthalmol 2020)
+    url: https://pubmed.ncbi.nlm.nih.gov/32222370/
   mfds_names:
     품목명: 심혈관 위험 평가 소프트웨어
     등급: '3'

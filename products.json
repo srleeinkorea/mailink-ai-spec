@@ -1410,6 +1410,11 @@
       "src": "식약처 허가사항 '성능' (제허 20-896호)"
      },
      {
+      "v": "흉부 X-ray 89,834장 (정상 54,221 + 이상 35,613, 단일기관) — 초기 버전 개발 논문",
+      "src": "논문 (Hwang et al., JAMA Netw Open 2019)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30901052/"
+     },
+     {
       "v": "흉부 X-ray 약 100만 장 (원문: validated on a training dataset of 1 million images)",
       "src": "제조사 홈페이지",
       "url": "https://www.lunit.io/insight-cxr"
@@ -3318,6 +3323,11 @@
     },
     "training_src": [
      {
+      "v": "유방촬영 170,230건 (한국·미국·영국 5개 기관, 개발+검증 합계)",
+      "src": "논문 (Kim et al., Lancet Digit Health 2020)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33334578/"
+     },
+     {
       "v": "생검 확진 유방암·양성·정상 유방촬영 대규모 DB (건수 미기재)",
       "src": "FDA 510(k) K211678",
       "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf21/K211678.pdf"
@@ -4064,9 +4074,9 @@
     },
     "training_src": [
      {
-      "v": "서울대병원 12년 축적 안저 사진 15,408장",
-      "src": "보도자료 (전자신문)",
-      "url": "https://m.etnews.com/20240703000120"
+      "v": "서울대병원 건강검진 안저 사진 15,408장",
+      "src": "논문 (Chang et al., Am J Ophthalmol 2020)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32222370/"
      }
     ],
     "mfds_names": {
