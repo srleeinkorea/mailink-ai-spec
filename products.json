@@ -4179,6 +4179,12 @@
     ],
     "integration": null,
     "input_format_note": "뇌 MRI (제조사 사이트, PET 언급 없음)",
+    "mfds_names": {
+     "품목명": "뇌 영상 분석 소프트웨어",
+     "등급": "2",
+     "모델명": "AD-AWC03",
+     "제품명": "Veuorn-Brain-pAb3"
+    },
     "mailink_status": "연동 개발 전"
    },
    "market": {
