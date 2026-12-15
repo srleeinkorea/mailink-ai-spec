@@ -446,6 +446,9 @@ const rChip=s=>{const r=rtype(s);return`<span class="rtc r${RT[r][0]}" title="${
 const dChip=d=>d?`<span class="dtc d${DT[d][0]}" title="${esc(DEn(d))}">${DKo(d)}</span>`:`<span class="dash">${NA}</span>`;
 const fChip=f=>"";
 const M=p=>p.evidence.metrics||{};
+const aucR=p=>{const A=[];(p.evidence.studies||[]).forEach(st=>{const t=[st.result,st.plain].filter(Boolean).join(" ");const re=/AU(?:RO)?C[^0-9]{0,15}(0\.\d{2,3})/gi;let m;while((m=re.exec(t))){const v=parseFloat(m[1]);if(v>=0.5&&v<=1)A.push([v,st])}});if(A.length<2)return null;A.sort((a,b)=>a[0]-b[0]);const lo=A[0],hi=A[A.length-1];if(lo[0]===hi[0])return null;const lab=x=>`${x[1].venue||""}${x[1].year?" "+x[1].year:""}`.trim()||(x[1].title||"").slice(0,40);return{lo,hi,n:new Set(A.map(x=>x[1])).size,lab}};
+const aucLine=p=>{const r=aucR(p);if(!r)return"";return`<div class="mo ar"><b>AUROC 범위</b> 최저 <b>${r.lo[0]}</b> <span class="dash">(${esc(r.lab(r.lo))})</span> ~ 최고 <b>${r.hi[0]}</b> <span class="dash">(${esc(r.lab(r.hi))})</span> · 논문 ${r.n}편 기준</div>`};
+
 const mx=p=>{const m=M(p),c=(l,v)=>`<div class="${v==null?"na":""}"><small>${l}</small><b>${v==null?"—":v}</b></div>`;
   if(m.type==="reg")return`<div class="mx">${c("MAE",m.mae||null)}${c("RMSE",m.rmse||null)}${c("일치도",m.agree||null)}</div>`;
   return`<div class="mx">${c("AUC",m.auroc!=null?m.auroc.toFixed(m.auroc*100%1?3:2):null)}${c("SEN",m.sens!=null?m.sens+"%":null)}${c("SPE",m.spec!=null?m.spec+"%":null)}</div>`};
@@ -562,7 +565,7 @@ function rows(){
       </div>
       <div class="rt">
         <div class="ev">${lvBadge(lvOf(p))} 근거 ${lvOf(p)} · 연구 ${n}건</div><div class="chips" style="margin:0">${dChip(best(p).d)}${fChip(best(p).f)}</div>
-        ${mx(p)}${has(M(p).other)?`<div class="mo">${esc(M(p).other)}${M(p).vendor?" (회사 발표)":""}</div>`:has(M(p).auroc)?"":`<div class="mo dash">성능 지표 ${NA}</div>`}
+        ${mx(p)}${aucLine(p)||(has(M(p).other)?`<div class="mo">${esc(M(p).other)}${M(p).vendor?" (회사 발표)":""}</div>`:has(M(p).auroc)?"":`<div class="mo dash">성능 지표 ${NA}</div>`)}
         <div class="rb">${["MFDS","CE","FDA"].map(x=>`<span class="${R.includes(x)?"on":""}">${x}</span>`).join("")}<span>⏱ ${has(p.technical.processing_time)?esc(p.technical.processing_time):NA}</span></div>
       </div></article>`}).join(""):'<div class="empty">조건에 맞는 제품이 없습니다.</div>';
 }
@@ -733,7 +736,7 @@ function detail(p){
       <div class="evbox">
         <div class="t">${lvBadge(l)}<div>근거 수준 ${l}<small>${LV[l]}</small></div></div>
         <div class="h">${has(e.headline)?esc(e.headline):'<span class="dash">공개된 대표 성능 수치 없음</span>'}</div>
-        ${mx(p)}${[["AI 보조 판독",M(p).reader],["판독 시간",M(p).time],["임상 결과",M(p).outcome]].filter(x=>has(x[1])).map(([k,v])=>`<div class="mo" style="margin-top:6px"><b>${k}</b> ${esc(v)}</div>`).join("")}${has(M(p).other)?`<div class="mo" style="margin-top:6px">${esc(M(p).other)}</div>`:""}${has(M(p).basis)?`<div class="n" style="margin-top:4px">지표 기준: ${M(p).url?`<a href="${esc(M(p).url)}" target="_blank" rel="noopener">${esc(M(p).basis)} ↗</a>`:esc(M(p).basis)}${M(p).vendor?" · 제조사 발표":""}</div>`:""}
+        ${mx(p)}${aucLine(p)}${[["AI 보조 판독",M(p).reader],["판독 시간",M(p).time],["임상 결과",M(p).outcome]].filter(x=>has(x[1])).map(([k,v])=>`<div class="mo" style="margin-top:6px"><b>${k}</b> ${esc(v)}</div>`).join("")}${!aucR(p)&&has(M(p).other)?`<div class="mo" style="margin-top:6px">${esc(M(p).other)}</div>`:""}${has(M(p).basis)?`<div class="n" style="margin-top:4px">지표 기준: ${M(p).url?`<a href="${esc(M(p).url)}" target="_blank" rel="noopener">${esc(M(p).basis)} ↗</a>`:esc(M(p).basis)}${M(p).vendor?" · 제조사 발표":""}</div>`:""}
         <div class="chips" style="margin-top:10px">${dChip(best(p).d)}${fChip(best(p).f)}</div>
         <div class="n">연구·자료 ${S.length}건 (제조사 발표 ${S.filter(s=>s.vendor).length}건)</div>
       </div>
