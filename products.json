@@ -273,7 +273,8 @@
      "mfds_perf": "허가를 위한 최소 기준이며 실제 성능값이 아님"
     },
     "deployment": "Cloud-based, Hybrid solution, Locally on dedicated hardware, Locally virtualized (virtual machine, docker)",
-    "trigger": "Automatically (right after the image acquisition), On demand"
+    "trigger": "Automatically (right after the image acquisition), On demand",
+    "training_asof": "공개 데이터(LUNA16) · 2025년 논문 기준"
    },
    "market": {
     "on_market_since": null
@@ -1675,7 +1676,8 @@
      "mfds_perf": "허가를 위한 최소 기준이며 실제 성능값이 아님",
      "deployment": "CXR4 문서는 Azure 기반 클라우드로 기재"
     },
-    "trigger": "Automatically (DICOM Gateway 수신 시)"
+    "trigger": "Automatically (DICOM Gateway 수신 시)",
+    "training_asof": "2026-12 확인한 허가사항 기준 · 수집 기간 미기재"
    },
    "market": {
     "on_market_since": null
@@ -1695,6 +1697,14 @@
       "source": "maiLink",
       "captured_at": "2026-12-15",
       "capture_type": "viewer",
+      "is_mock": false
+     },
+     {
+      "file": "viewer/768-report.webp",
+      "caption": "흉부 X-ray AI 리포트 · 소견별 점수와 결핵 선별",
+      "source": "maiLink",
+      "captured_at": "2026-12-15",
+      "capture_type": "report",
       "is_mock": false
      },
      {
@@ -2188,7 +2198,8 @@
      "5개 이상 소견 검출 및 존재 확률(%) 제시",
      "결핵·폐렴 선별 정보 제공",
      "심흉곽비(CTR) 선택 기능"
-    ]
+    ],
+    "training_asof": "2025년 신의료기술평가보고서 기준 · 수집 기간 미기재"
    },
    "market": {
     "on_market_since": null
@@ -2506,11 +2517,12 @@
      "제품명": "CadAI-B for Breast"
     },
     "mailink_status": "연동 완료",
-    "training_n": "유방 초음파 672,618장 (국내 200~300개 기관, 2010~2021년)",
+    "training_n": "유방 초음파 672,618장 (국내 200~300개 기관)",
     "limits": {
      "training": "악성·양성 구성 미공개",
      "population": "판독자 연구 대상(19~89세) 기준"
-    }
+    },
+    "training_asof": "2010~2021년 수집"
    },
    "market": {
     "on_market_since": null
@@ -2532,6 +2544,14 @@
       "source": "maiLink",
       "captured_at": "2026-12-15",
       "capture_type": "viewer",
+      "is_mock": false
+     },
+     {
+      "file": "viewer/293-report.webp",
+      "caption": "유방 초음파 AI 리포트 · BI-RADS 분류와 병변 목록",
+      "source": "maiLink",
+      "captured_at": "2026-12-15",
+      "capture_type": "report",
       "is_mock": false
      },
      {
@@ -2846,7 +2866,8 @@
      "DBT 유방암 의심 병변 위치 표시",
      "병변별 Abnormality Score 0~100",
      "이전 검사 최대 2회 점수 비교"
-    ]
+    ],
+    "training_asof": "개발 논문은 2010~2021년 수집 · 18만 장의 수집 기간은 미기재"
    },
    "market": {
     "on_market_since": null
@@ -2860,6 +2881,14 @@
     "asset_url": "https://www.lunit.io/wp-content/uploads/2026/06/Breast-image-in-monitor_2-1-scaled.png",
     "captured_at": "2026-12-14",
     "gallery": [
+     {
+      "file": "viewer/9001-report.webp",
+      "caption": "유방단층촬영 AI 결과 · 병변 위치와 점수 (v1.2.0)",
+      "source": "maiLink",
+      "captured_at": "2026-12-15",
+      "capture_type": "viewer",
+      "is_mock": false
+     },
      {
       "file": "9001.webp",
       "caption": "제조사 공식 페이지의 DBT 분석 화면 예시",
@@ -3918,7 +3947,8 @@
      "training": "암·정상 구성은 초기 개발 논문(170,230건)만 공개",
      "mfds_perf": "허가를 위한 최소 기준이며 실제 성능값이 아님"
     },
-    "deployment": "Cloud-based, On-premise"
+    "deployment": "Cloud-based, On-premise",
+    "training_asof": "2026-12 확인한 허가사항 기준 · 수집 기간 미기재"
    },
    "market": {
     "on_market_since": null
@@ -3940,6 +3970,14 @@
       "source": "maiLink",
       "captured_at": "2026-12-15",
       "capture_type": "viewer",
+      "is_mock": false
+     },
+     {
+      "file": "viewer/854-report.webp",
+      "caption": "유방촬영 AI 리포트 · 암 의심 점수와 유방 치밀도",
+      "source": "maiLink",
+      "captured_at": "2026-12-15",
+      "capture_type": "report",
       "is_mock": false
      },
      {
@@ -4161,7 +4199,8 @@
      "processing_time": "연구용 버전을 일반 PC에서 측정한 값 (KJR 2021)",
      "deployment": "유럽 연구의 사용 환경 기준 (J Nucl Cardiol 2023)"
     },
-    "deployment": "Cloud-based"
+    "deployment": "Cloud-based",
+    "training_asof": "2021년 논문 기준 · 수집 기간 미확인"
    },
    "market": {
     "on_market_since": null
@@ -4424,7 +4463,8 @@
     "limits": {
      "training": "2021년 초기 모델 기준. 허가 제품의 최종 학습 규모 미공개",
      "mfds_perf": "허가를 위한 최소 기준이며 실제 성능값이 아님"
-    }
+    },
+    "training_asof": "2015-03~2019-03 수집"
    },
    "market": {
     "on_market_since": null
@@ -4558,7 +4598,8 @@
      "v": "심층신경망 (12유도 심전도 원신호로 심장나이 추정)",
      "src": "논문 (Front Cardiovasc Med 2023)",
      "url": "https://doi.org/10.3389/fcvm.2023.1137892"
-    }
+    },
+    "training_asof": "2006-01~2021-12 수집"
    },
    "market": {
     "on_market_since": null
@@ -4709,7 +4750,8 @@
     "training_n": "심전도 4만 6천 건 이상",
     "limits": {
      "training": "SmartECG 제품군 전체 수치(보도). EF 전용 규모는 미공개"
-    }
+    },
+    "training_asof": "2025-11 보도 기준"
    },
    "market": {
     "on_market_since": null
@@ -4858,7 +4900,8 @@
      "training": "단일기관 개발 논문 기준. 허가 버전의 추가 학습 여부 미공개",
      "population": "개발 연구 대상 기준",
      "mfds_perf": "허가를 위한 최소 기준이며 실제 성능값이 아님"
-    }
+    },
+    "training_asof": "2020년 논문 기준 · 수집 기간 미확인"
    },
    "market": {
     "on_market_since": null
@@ -4878,6 +4921,14 @@
       "source": "maiLink",
       "captured_at": "2026-12-15",
       "capture_type": "viewer",
+      "is_mock": false
+     },
+     {
+      "file": "viewer/686-report.webp",
+      "caption": "동맥경화 위험도 리포트 (시연용 합성 영상)",
+      "source": "maiLink",
+      "captured_at": "2026-12-15",
+      "capture_type": "report",
       "is_mock": false
      },
      {
@@ -4986,7 +5037,8 @@
      "v": "피질 두께 일치도 ICC 0.8 이상 · 뇌 영역 평균 부피 유사도 DSC 0.7 이상",
      "src": "식약처 허가사항 '성능' (Heuron AD, 모델 AD-ADC01 · 마이허브 제공 자료)"
     },
-    "deployment": "On-premise (고객 보유 하드웨어에 설치)"
+    "deployment": "On-premise (고객 보유 하드웨어에 설치)",
+    "training_asof": "2026-12 제공받은 허가사항 기준 · 수집 기간 미기재"
    },
    "market": {
     "on_market_since": null
@@ -5461,7 +5513,8 @@
     "limits": {
      "training": "2014~2018년 국내 2개 기관 자료에 한정",
      "mfds_perf": "허가를 위한 최소 기준이며 실제 성능값이 아님"
-    }
+    },
+    "training_asof": "2014-11~2018-08 수집"
    },
    "market": {
     "on_market_since": null
@@ -5589,7 +5642,8 @@
     "training_n": "뇌 CT 혈관조영(CTA)",
     "limits": {
      "training": "영상 종류만 확인. 학습 건수 미공개. 872건은 확증 임상 규모이며 학습 데이터가 아님"
-    }
+    },
+    "training_asof": "2025-07 허가 기준"
    },
    "market": {
     "on_market_since": null
@@ -5786,7 +5840,8 @@
      "processing_time": "허가 기준값. 제조사 발표 평균 16.39초는 다른 품목(Hyper Insight-ICH) 기준",
      "deployment": "허가 문서(제허 21-720호) 기준",
      "mfds_perf": "허가를 위한 최소 기준이며 실제 성능값이 아님"
-    }
+    },
+    "training_asof": "2021-08 허가 기준 · 수집 기간 미기재"
    },
    "market": {
     "on_market_since": null
@@ -5921,7 +5976,8 @@
      "training": "두꺼운 절편 영상이 많아 얇은 절편에서 소형 병변 민감도가 낮음(논문 기재)",
      "processing_time": "허가 기준값. 연구에서 PACS 결과 확인까지 평균 65.5초 추가 소요",
      "mfds_perf": "허가를 위한 최소 기준이며 실제 성능값이 아님"
-    }
+    },
+    "training_asof": "2011~2017년 · 2020~2021년 수집"
    },
    "market": {
     "on_market_since": null
@@ -6071,7 +6127,8 @@
     "mfds_perf": {
      "v": "정확도 0.85 이상 (3개 질환 공통) · 민감도/특이도: 황반변성 0.75/0.87, 당뇨망막병증 0.81/0.81, 녹내장 0.70/0.75 이상",
      "src": "식약처 허가사항 '성능' (제허 21-974호)"
-    }
+    },
+    "training_asof": "2021-12 허가 기준 · 수집 기간 미기재"
    },
    "market": {
     "on_market_since": null
@@ -6093,6 +6150,14 @@
       "source": "maiLink",
       "captured_at": "2026-12-15",
       "capture_type": "viewer",
+      "is_mock": false
+     },
+     {
+      "file": "viewer/941-report.webp",
+      "caption": "안저 AI 리포트 · 질환별 검출 결과와 의심 부위",
+      "source": "maiLink",
+      "captured_at": "2026-12-15",
+      "capture_type": "report",
       "is_mock": false
      },
      {
@@ -6213,7 +6278,8 @@
      "src": "논문 (AAAI 2026, REMEDIS)",
      "url": "https://doi.org/10.1609/aaai.v40i47.41470"
     },
-    "deployment": "Cloud-based (SaaS)"
+    "deployment": "Cloud-based (SaaS)",
+    "training_asof": "2026-12 확인한 홈페이지 기준"
    },
    "market": {
     "on_market_since": null
@@ -6233,6 +6299,14 @@
       "source": "maiLink",
       "captured_at": "2026-12-15",
       "capture_type": "viewer",
+      "is_mock": false
+     },
+     {
+      "file": "viewer/531-report.webp",
+      "caption": "안저 AI 리포트 · 4개 질환 검출 결과",
+      "source": "maiLink",
+      "captured_at": "2026-12-15",
+      "capture_type": "report",
       "is_mock": false
      },
      {
@@ -6478,7 +6552,8 @@
     "limits": {
      "training": "단일기관 초기 모델 기준. 이 중 90%를 학습에 사용",
      "mfds_perf": "허가를 위한 최소 기준이며 실제 성능값이 아님"
-    }
+    },
+    "training_asof": "2012~2015년 수집"
    },
    "market": {
     "on_market_since": "2018-05 (VUNO Med-BoneAge 기준)"
@@ -6500,6 +6575,14 @@
       "source": "maiLink",
       "captured_at": "2026-12-15",
       "capture_type": "viewer",
+      "is_mock": false
+     },
+     {
+      "file": "viewer/508-report.webp",
+      "caption": "골연령 상세 분석 리포트 · 판단 근거 부위",
+      "source": "maiLink",
+      "captured_at": "2026-12-15",
+      "capture_type": "report",
       "is_mock": false
      },
      {
@@ -6602,7 +6685,8 @@
      "training": "단일기관 소규모 자료",
      "mfds_perf": "허가를 위한 최소 기준이며 실제 성능값이 아님"
     },
-    "deployment": "On-premise (내부망 서버)"
+    "deployment": "On-premise (내부망 서버)",
+    "training_asof": "2024년 인증 기준 · 수집 기간 미기재"
    },
    "market": {
     "on_market_since": null
@@ -6624,6 +6708,14 @@
       "source": "maiLink",
       "captured_at": "2026-12-15",
       "capture_type": "viewer",
+      "is_mock": false
+     },
+     {
+      "file": "viewer/536-report.webp",
+      "caption": "척추측만 AI 리포트 · Cobb 각도와 만곡 방향",
+      "source": "maiLink",
+      "captured_at": "2026-12-15",
+      "capture_type": "report",
       "is_mock": false
      },
      {
@@ -6703,7 +6795,8 @@
     "mailink_status": "연동 완료",
     "limits": {
      "training": "제조사 발표. 기관 수·이상 소견 비율 미공개"
-    }
+    },
+    "training_asof": "2026-12 확인한 홈페이지 기준"
    },
    "market": {
     "on_market_since": null
@@ -6801,7 +6894,8 @@
     "key_features": [
      "발·발목 정렬 각도 자동 분석",
      "평발·요족·무지외반증 관련 지표 제공"
-    ]
+    ],
+    "training_asof": "2026-12 확인한 홈페이지 기준"
    },
    "market": {
     "on_market_since": null
@@ -6821,6 +6915,14 @@
       "source": "maiLink",
       "captured_at": "2026-12-15",
       "capture_type": "viewer",
+      "is_mock": false
+     },
+     {
+      "file": "viewer/9003-report.webp",
+      "caption": "발·발목 AI 리포트 · 정렬 각도",
+      "source": "maiLink",
+      "captured_at": "2026-12-15",
+      "capture_type": "report",
       "is_mock": false
      },
      {
@@ -6908,7 +7010,8 @@
     "key_features": [
      "하지 정렬 각도 자동 분석",
      "다리 길이 차이·O다리·X다리 지표 제공"
-    ]
+    ],
+    "training_asof": "2026-12 확인한 홈페이지 기준"
    },
    "market": {
     "on_market_since": null
@@ -6928,6 +7031,14 @@
       "source": "maiLink",
       "captured_at": "2026-12-15",
       "capture_type": "viewer",
+      "is_mock": false
+     },
+     {
+      "file": "viewer/9002-report.webp",
+      "caption": "하지 정렬 AI 리포트 · 좌우 각도와 다리 길이 차이",
+      "source": "maiLink",
+      "captured_at": "2026-12-15",
+      "capture_type": "report",
       "is_mock": false
      },
      {
@@ -7049,7 +7160,8 @@
      "v": "XGBoost (검진 변수 21개)",
      "src": "논문 (Sci Rep 2020)",
      "url": "https://doi.org/10.1038/s41598-020-63906-8"
-    }
+    },
+    "training_asof": "2009~2013년 검진 자료"
    },
    "market": {
     "on_market_since": null
@@ -7182,7 +7294,8 @@
     "training_n": "검진 자료 51만 명",
     "limits": {
      "training": "보도 수치. 심혈관질환 논문 모델의 학습 규모는 288,992명"
-    }
+    },
+    "training_asof": "2017-01 보도 기준 · 심혈관 모델은 2002~2006년 검진 자료"
    },
    "market": {
     "on_market_since": null

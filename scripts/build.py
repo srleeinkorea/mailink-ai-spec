@@ -120,7 +120,7 @@ def detail_page(p):
         section("Technical", [
             ("입력 형식", t.get("input_format")), ("출력", t.get("output")),
             ("출력 형식", t.get("output_format")), ("처리 시간", t.get("processing_time")),
-            ("대상 인구", t.get("population")), ("학습 데이터", t.get("training_n")), ("학습 데이터 한계점", (t.get("limits") or {}).get("training")),
+            ("대상 인구", t.get("population")), ("학습 데이터", t.get("training_n")), ("학습 데이터 시점", t.get("training_asof")), ("학습 데이터 한계점", (t.get("limits") or {}).get("training")),
         ]),
         section("Market", [("출시 시기", m.get("on_market_since"))]),
         "## Sources", "", *src, "",

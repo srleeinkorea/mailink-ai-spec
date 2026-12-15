@@ -77,6 +77,12 @@
     captured_at: '2026-12-15'
     capture_type: viewer
     is_mock: false
+  - file: viewer/768-report.webp
+    caption: "흉부 X-ray AI 리포트 · 소견별 점수와 결핵 선별"
+    source: maiLink
+    captured_at: '2026-12-15'
+    capture_type: report
+    is_mock: false
   - file: 768-lunit.webp
     caption: Lunit INSIGHT CXR · 이전·현재 영상 비교 화면
     source: Lunit
@@ -121,6 +127,12 @@
     captured_at: '2026-12-15'
     capture_type: viewer
     is_mock: false
+  - file: viewer/854-report.webp
+    caption: "유방촬영 AI 리포트 · 암 의심 점수와 유방 치밀도"
+    source: maiLink
+    captured_at: '2026-12-15'
+    capture_type: report
+    is_mock: false
   - file: 854.webp
     caption: 제조사 공식 페이지의 유방촬영 AI 분석 화면 예시
     source: Lunit
@@ -153,6 +165,12 @@
   asset_url: https://www.lunit.io/wp-content/uploads/2026/06/Breast-image-in-monitor_2-1-scaled.png
   captured_at: '2026-12-14'
   gallery:
+  - file: viewer/9001-report.webp
+    caption: "유방단층촬영 AI 결과 · 병변 위치와 점수 (v1.2.0)"
+    source: maiLink
+    captured_at: '2026-12-15'
+    capture_type: viewer
+    is_mock: false
   - file: 9001.webp
     caption: 제조사 공식 페이지의 DBT 분석 화면 예시
     source: Lunit
@@ -243,6 +261,12 @@
     captured_at: '2026-12-15'
     capture_type: viewer
     is_mock: false
+  - file: viewer/531-report.webp
+    caption: "안저 AI 리포트 · 4개 질환 검출 결과"
+    source: maiLink
+    captured_at: '2026-12-15'
+    capture_type: report
+    is_mock: false
   - file: 531.webp
     caption: 제조사 공식 페이지의 제품 화면 예시
     source: 파이헬스케어
@@ -295,6 +319,12 @@
     captured_at: '2026-12-15'
     capture_type: viewer
     is_mock: false
+  - file: viewer/941-report.webp
+    caption: "안저 AI 리포트 · 질환별 검출 결과와 의심 부위"
+    source: maiLink
+    captured_at: '2026-12-15'
+    capture_type: report
+    is_mock: false
   - file: 941.webp
     caption: 제조사 공식 페이지의 제품 화면 예시
     source: ARK
@@ -326,6 +356,12 @@
     source: maiLink
     captured_at: '2026-12-15'
     capture_type: viewer
+    is_mock: false
+  - file: viewer/686-report.webp
+    caption: "동맥경화 위험도 리포트 (시연용 합성 영상)"
+    source: maiLink
+    captured_at: '2026-12-15'
+    capture_type: report
     is_mock: false
   - file: 686.webp
     caption: 제조사 공식 페이지의 제품 화면 예시
@@ -445,6 +481,12 @@
     captured_at: '2026-12-15'
     capture_type: viewer
     is_mock: false
+  - file: viewer/293-report.webp
+    caption: "유방 초음파 AI 리포트 · BI-RADS 분류와 병변 목록"
+    source: maiLink
+    captured_at: '2026-12-15'
+    capture_type: report
+    is_mock: false
   - file: 293.webp
     caption: 제조사 공식 페이지의 제품 화면 예시
     source: BeamWorks
@@ -509,6 +551,12 @@
     captured_at: '2026-12-15'
     capture_type: viewer
     is_mock: false
+  - file: viewer/9003-report.webp
+    caption: "발·발목 AI 리포트 · 정렬 각도"
+    source: maiLink
+    captured_at: '2026-12-15'
+    capture_type: report
+    is_mock: false
   - file: 9003.webp
     caption: 제조사 공식 페이지의 제품 화면 예시
     source: MaiT
@@ -540,6 +588,12 @@
     source: maiLink
     captured_at: '2026-12-15'
     capture_type: viewer
+    is_mock: false
+  - file: viewer/9002-report.webp
+    caption: "하지 정렬 AI 리포트 · 좌우 각도와 다리 길이 차이"
+    source: maiLink
+    captured_at: '2026-12-15'
+    capture_type: report
     is_mock: false
   - file: 9002.webp
     caption: 제조사 공식 페이지의 제품 화면 예시
@@ -604,6 +658,12 @@
     source: maiLink
     captured_at: '2026-12-15'
     capture_type: viewer
+    is_mock: false
+  - file: viewer/508-report.webp
+    caption: "골연령 상세 분석 리포트 · 판단 근거 부위"
+    source: maiLink
+    captured_at: '2026-12-15'
+    capture_type: report
     is_mock: false
   - file: 508.webp
     caption: mai:BoneAge · 골연령 분석 화면 예시
@@ -720,6 +780,12 @@
     source: maiLink
     captured_at: '2026-12-15'
     capture_type: viewer
+    is_mock: false
+  - file: viewer/536-report.webp
+    caption: "척추측만 AI 리포트 · Cobb 각도와 만곡 방향"
+    source: maiLink
+    captured_at: '2026-12-15'
+    capture_type: report
     is_mock: false
   - file: 536-silla.webp
     source: 신라시스템 · 제조사 전시 카탈로그

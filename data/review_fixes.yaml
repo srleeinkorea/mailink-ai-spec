@@ -160,6 +160,7 @@
       mfds_perf:
         v: 'CXR3: AUROC 0.85 이상 · 민감도·특이도 0.7 이상 / CXR4: AUROC 0.85 초과 · 민감도·특이도 0.7 초과 · 정상 소견 탐지 민감도 0.95 이상'
         src: 식약처 허가사항 '성능' (제허 20-896호)
+      training_asof: 2026-12 확인한 허가사항 기준 · 수집 기간 미기재
 '820':
   remove:
   - title: 중뇌 MRI 딥러닝 파킨슨병 분류 비교 (Welton et al., 싱가포르)
@@ -248,6 +249,7 @@
         training: 2014~2018년 국내 2개 기관 자료에 한정
         mfds_perf: 허가를 위한 최소 기준이며 실제 성능값이 아님
       input_format: DICOM 3D 뇌 MRI (식약처 제허 21-257호)
+      training_asof: 2014-11~2018-08 수집
 '508':
   remove:
   - title: Bone age assessment using VUNO Med-BoneAge v1.1.0 vs radiologists
@@ -292,6 +294,7 @@
       - v: 서울아산병원 좌측 손 X-ray 18,940장 (2012~2015년, 학습 90%·검증 10%)
         src: 학회 초록 (RSNA 2017)
         url: https://archive.rsna.org/2017/17040815.html
+      training_asof: 2012~2015년 수집
 '854':
   remove:
   - title: AI의 이중판독 1인 대체 실제 도입 연구 (스웨덴)
@@ -418,6 +421,7 @@
         training: 암·정상 구성은 초기 개발 논문(170,230건)만 공개
         mfds_perf: 허가를 위한 최소 기준이며 실제 성능값이 아님
       deployment: Cloud-based, On-premise
+      training_asof: 2026-12 확인한 허가사항 기준 · 수집 기간 미기재
   append_overseas: 캐나다 Health Canada (Sectra Amplifier Marketplace 표기)
 '456':
   remove:
@@ -446,6 +450,7 @@
       input_format: DICOM 비조영 뇌 CT (식약처 제허 24-61호)
       processing_time: 슬라이스당 1초 이내
       population: 급성 뇌경색 의심 환자
+      training_asof: 2011~2017년 · 2020~2021년 수집
     general:
       body_part: 뇌
       task: 비조영 뇌 CT 급성 뇌경색 의심 부위 검출·확률 제시
@@ -469,6 +474,7 @@
         src: 논문 (Sci Rep 2020)
         url: https://doi.org/10.1038/s41598-020-63906-8
       population: 일반 건강검진 수검자
+      training_asof: 2009~2013년 검진 자료
     general:
       task: 검진 자료 기반 뇌동맥류 발생 위험 예측
   update:
@@ -539,6 +545,7 @@
       - 5개 이상 소견 검출 및 존재 확률(%) 제시
       - 결핵·폐렴 선별 정보 제공
       - 심흉곽비(CTR) 선택 기능
+      training_asof: 2025년 신의료기술평가보고서 기준 · 수집 기간 미기재
     evidence:
       headline: AI 보조 시 AUC 0.93→0.98 · 민감도 80%→89% (Radiology 2021, 228장)
     metrics:
@@ -583,7 +590,7 @@
     expert: 악성이 26건뿐인 단일기관 후향 연구입니다. AI 단독 사용은 안전하지 않다는 결과를 함께 표시해야 합니다.
   set:
     technical:
-      training_n: 유방 초음파 672,618장 (국내 200~300개 기관, 2010~2021년)
+      training_n: 유방 초음파 672,618장 (국내 200~300개 기관)
       training_data: 기관별 구성과 양성·악성 비율은 공개되지 않음
       training_src:
       - v: 유방 초음파(정지영상·동영상) 672,618장, 국내 200~300개 기관, 2010~2021년
@@ -597,6 +604,7 @@
         v: CNN. 약지도 학습(실시간 검출) + 지도 학습(감별진단) 결합
         src: 신의료기술평가보고서 PV-2025-7
         url: https://hta.neca.re.kr/publicationservice/pblcnmdltchevl/pblcNmdltchEvlRptpDetail.do?pblctnSeq=1132
+      training_asof: 2010~2021년 수집
     regulatory:
       intended_use: 초음파 영상 내에서 실시간으로 유방암 의심 부위를 검출한 후 표시하고, 유방암에 대한 악성 확률, BI-RADS 카테고리, Lexicon 정보, 병변 크기 정보를 출력하여 의사의 진단 결정을 보조하는데 사용하는 인공지능기반의 소프트웨어
       intended_use_src: 신의료기술평가보고서 PV-2025-7 표 1.2 (제허 24-470호, CadAI-B)
@@ -670,6 +678,7 @@
       - DBT 유방암 의심 병변 위치 표시
       - 병변별 Abnormality Score 0~100
       - 이전 검사 최대 2회 점수 비교
+      training_asof: 개발 논문은 2010~2021년 수집 · 18만 장의 수집 기간은 미기재
   append_overseas: 캐나다 Health Canada (Sectra Amplifier Marketplace 표기)
 '236':
   update:
@@ -714,6 +723,7 @@
         deployment: 유럽 연구의 사용 환경 기준 (J Nucl Cardiol 2023)
       processing_time: 57 sec (41–80 sec)
       deployment: Cloud-based
+      training_asof: 2021년 논문 기준 · 수집 기간 미확인
   append_overseas: 캐나다 Health Canada (Sectra Amplifier Marketplace 표기)
 '256':
   update:
@@ -757,6 +767,7 @@
       processing_time: 1–10 min
       deployment: Cloud-based, Hybrid solution, Locally on dedicated hardware, Locally virtualized (virtual machine, docker)
       trigger: Automatically (right after the image acquisition), On demand
+      training_asof: 공개 데이터(LUNA16) · 2025년 논문 기준
   append_overseas: 캐나다 Health Canada (Sectra Amplifier Marketplace 표기)
 '309':
   update:
@@ -796,6 +807,7 @@
       limits:
         training: 2021년 초기 모델 기준. 허가 제품의 최종 학습 규모 미공개
         mfds_perf: 허가를 위한 최소 기준이며 실제 성능값이 아님
+      training_asof: 2015-03~2019-03 수집
 '653':
   update:
     심전도 AI 심장 나이와 심혈관 질환 위험:
@@ -825,6 +837,7 @@
         v: 심층신경망 (12유도 심전도 원신호로 심장나이 추정)
         src: 논문 (Front Cardiovasc Med 2023)
         url: https://doi.org/10.3389/fcvm.2023.1137892
+      training_asof: 2006-01~2021-12 수집
 '493':
   update:
     FDA 510(k) 성능 시험 (K240353):
@@ -869,6 +882,7 @@
       key_features:
       - 비조영 뇌 CT 뇌출혈 의심 부위 검출
       - 뇌출혈 위치와 판정 확률 표시
+      training_asof: 2021-08 허가 기준 · 수집 기간 미기재
     general:
       task: 비조영 뇌 CT 뇌출혈 의심 부위 검출·확률 제시
   add:
@@ -913,6 +927,7 @@
         mfds_perf: 허가를 위한 최소 기준이며 실제 성능값이 아님
       output: DL-FAS 점수(0~100), 경동맥 죽상경화·관상동맥 석회화 위험(높음/낮음)
       population: 건강검진 성인 (30–80세)
+      training_asof: 2020년 논문 기준 · 수집 기간 미확인
     general:
       task: 안저 영상 기반 경동맥 죽상경화·관상동맥 석회화 위험 예측
     regulatory:
@@ -942,6 +957,7 @@
       - v: 안저 영상 약 100만 장 (서울대병원 협업)
         src: 제조사 홈페이지
         url: https://pie-healthcare.com/
+      training_asof: 2026-12 확인한 홈페이지 기준
 '655':
   update:
     Development and verification of prediction models for preventing cardiovascular diseases:
@@ -964,6 +980,7 @@
         url: https://doi.org/10.1371/journal.pone.0222809
       limits:
         training: 보도 수치. 심혈관질환 논문 모델의 학습 규모는 288,992명
+      training_asof: 2017-01 보도 기준 · 심혈관 모델은 2002~2006년 검진 자료
     general:
       body_part: 전신 (10개 질환)
 '936':
@@ -998,6 +1015,7 @@
       - 뇌 영역 자동 분할
       - 부피·대뇌피질 두께 정량 측정
       - 정상인 데이터베이스와 비교한 위축지수 표시
+      training_asof: 2026-12 제공받은 허가사항 기준 · 수집 기간 미기재
     general:
       disease: 알츠하이머병 등 퇴행성 뇌질환 관련 뇌 위축
 '941':
@@ -1018,6 +1036,7 @@
       mfds_perf:
         v: '정확도 0.85 이상 (3개 질환 공통) · 민감도/특이도: 황반변성 0.75/0.87, 당뇨망막병증 0.81/0.81, 녹내장 0.70/0.75 이상'
         src: 식약처 허가사항 '성능' (제허 21-974호)
+      training_asof: 2021-12 허가 기준 · 수집 기간 미기재
 '1':
   set:
     technical:
@@ -1029,6 +1048,7 @@
       - v: 심전도 임상 데이터 4만 6천 건 이상
         src: 보도자료 (머니투데이)
         url: https://www.mt.co.kr/tech/2025/11/25/2025111007453426455
+      training_asof: 2025-11 보도 기준
     regulatory:
       hta_note: NECA 신의료기술평가보고서 목록에서 해당 보고서를 찾지 못함 (2026-12-15 검색)
 '137':
@@ -1041,6 +1061,7 @@
       - v: 뇌 CT 혈관조영(CTA)
         src: 식약처 허가 사용목적 (D 제허 25-5호)
       population: 뇌동맥류 의심 환자
+      training_asof: 2025-07 허가 기준
     general:
       body_part: 뇌혈관
     evidence:
@@ -1070,6 +1091,7 @@
         mfds_perf: 허가를 위한 최소 기준이며 실제 성능값이 아님
       input_format: PNG, JPG, DICOM 기립 척추 전후방 X-ray (식약처 제인 24-1177호)
       deployment: On-premise (내부망 서버)
+      training_asof: 2024년 인증 기준 · 수집 기간 미기재
 '893':
   set:
     technical:
@@ -1082,6 +1104,7 @@
       - Graf 방법 기반 골성 비구각 자동 측정
       - 촬영 품질(Scan Quality) 표시
       - DDH 선별 보조
+      training_asof: 2026-12 확인한 홈페이지 기준
 '9003':
   set:
     technical:
@@ -1097,6 +1120,7 @@
       key_features:
       - 발·발목 정렬 각도 자동 분석
       - 평발·요족·무지외반증 관련 지표 제공
+      training_asof: 2026-12 확인한 홈페이지 기준
 '9002':
   set:
     technical:
@@ -1112,3 +1136,4 @@
       key_features:
       - 하지 정렬 각도 자동 분석
       - 다리 길이 차이·O다리·X다리 지표 제공
+      training_asof: 2026-12 확인한 홈페이지 기준
