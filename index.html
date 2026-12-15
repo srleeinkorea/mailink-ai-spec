@@ -682,7 +682,7 @@ const DFL=[["다기관",/다기관|multi-?(cent|site|institution)|\d+\s*개\s*(�
  ["대조군",/대조|비교군|control|versus|\bvs\.?\b|판독의\s*단독/i,/대조군\s*(없|부재)|single-?arm|단일군/i],
  ["외부 검증",/외부\s*검증|독립\s*검증|external|independent/i,/내부\s*검증만|internal validation only/i]];
 const dFlags=s=>{const t=[s.design,s.title,s.plain,s.result,s.expert].filter(Boolean).join(" ");if(/리뷰|총설|review|메타분석|meta-analysis/i.test(s.design||""))return"";
- return`<div class="dfl">${DFL.map(([l,p,n])=>{const v=n.test(t)?"x":p.test(t)?"o":"u";return`<span class="df ${v}" title="${v==="o"?"해당":v==="x"?"해당 안 됨":"초록·정보에서 확인 안 됨"}">${v==="o"?"O":v==="x"?"X":"–"} ${l}</span>`}).join("")}</div>`};
+ return`<div class="dfl">${DFL.map(([l,p,n])=>{const d=s.design||"";const v=p.test(d)?"o":n.test(d)?"x":p.test(t)?"o":n.test(t)?"x":"u";return`<span class="df ${v}" title="${v==="o"?"해당":v==="x"?"해당 안 됨":"초록·정보에서 확인 안 됨"}">${v==="o"?"O":v==="x"?"X":"–"} ${l}</span>`}).join("")}</div>`};
 function study(s){
   const src=s.vendor||dtype(s)==="VND"?"제조사 발표·보도":(s.vendor_list||s.lunit_list)?`${s.vendor_list||"루닛"} 게시 논문 목록${s.lunit_list==="초록 확인"?" · 초록 확인":" · 초록 미확인"}`:/FDA|510\(k\)|식약처/.test(s.venue||"")?"규제기관 제출 자료":"동료심사 논문·공식 자료";
   const ver=s.version?esc(s.version)+(s.version_detail&&s.version_detail!==s.version?` (${esc(s.version_detail)})`:""):null;
