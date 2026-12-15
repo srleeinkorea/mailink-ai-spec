@@ -238,7 +238,7 @@ def main():
                         s["lunit_list"] = "초록 확인"
                     break
     REG_FIX = {  # 2026-12-14 식약처 대장·사내 인증 현황 대조 결과
-        "893": {"mfds": None, "kr_status": "미인증", "reg_note": "식약처 허가·인증 없음 (사내 인증 현황 X, 식약처 대장에 품목 없음)"},
+        "893": {"mfds": "1등급 신고 제신 26-71호 (신고 제품명 MaiT-View 1.0)", "kr_status": "신고", "reg_note": "제조사 홈페이지: The A DDH = 식약처 1등급 의료기기 신고 D 제신 26-71호 · 신고 제품명 MaiT-View 1.0 (2026-12-15 확인)"},
         "656": {"mfds": None, "kr_status": "비의료기기", "reg_note": "의료기기 아님 (사내 인증 현황: 의료기기 X)"},
         "655": {"mfds": None, "kr_status": "비의료기기", "reg_note": "의료기기 아님 (사내 인증 현황: 의료기기 X)"},
         "653": {"mfds": None, "kr_status": "비의료기기", "reg_note": "의료기기 아님 (사내 인증 현황: 의료기기 X)"},

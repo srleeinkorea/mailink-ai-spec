@@ -5219,11 +5219,11 @@
     "task": "영아 고관절 초음파 선별 분석"
    },
    "regulatory": {
-    "kr_status": "미인증",
-    "mfds": null,
+    "kr_status": "신고",
+    "mfds": "1등급 신고 제신 26-71호 (신고 제품명 MaiT-View 1.0)",
     "ce": null,
     "fda": null,
-    "reg_note": "식약처 허가·인증 없음 (사내 인증 현황 X, 식약처 대장에 품목 없음)"
+    "reg_note": "제조사 홈페이지: The A DDH = 식약처 1등급 의료기기 신고 D 제신 26-71호 · 신고 제품명 MaiT-View 1.0 (2026-12-15 확인)"
    },
    "evidence": {
     "papers": null,
@@ -5237,11 +5237,13 @@
     "output": null,
     "output_format": null,
     "processing_time": null,
-    "population": "Infants",
+    "population": "영아",
     "key_features": [
      "영아 고관절 초음파 자동 분석",
      "DDH 선별"
     ],
+    "training_n": "고관절 초음파 4만 2천 장",
+    "training_data": "국내 아동 환자, 다양한 초음파 기기로 수집한 데이터셋 4만 2천 장 (출처: 제조사 홈페이지 https://maithealth.com, 2026-12-15 확인)",
     "integration": null,
     "mailink_status": "연동 완료"
    },

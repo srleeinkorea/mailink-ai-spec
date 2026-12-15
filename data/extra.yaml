@@ -218,3 +218,8 @@
 '893':
   technical:
     population: Infants
+
+"893":
+  technical:
+    training_n: "고관절 초음파 4만 2천 장"
+    training_data: "국내 아동 환자, 다양한 초음파 기기로 수집한 데이터셋 4만 2천 장 (출처: 제조사 홈페이지 https://maithealth.com, 2026-12-15 확인)"
