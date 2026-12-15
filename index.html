@@ -690,12 +690,13 @@ function resT(L){
   const N=p=>p.technical.mfds_names||{},tn=p=>{const t=p.technical;return has(t.training_n)?t.training_n:(t.training_src&&t.training_src[0]&&t.training_src[0].v)||null};
   const sm=(l,v)=>has(v)?`<div class="sm"><i>${l}</i>${esc(v)}</div>`:"";
   const C=[["제품",p=>`<a href="#/p/${p.id}"><b>${esc(N(p).제품명||p.product)}</b></a><div class="vnd">${vLink(p.vendor)}</div>`,"15%"],
+    ["근거 수준",p=>{const l=lvOf(p),n=(p.evidence.studies||[]).length;return`<div title="사이트 자체 분류: 제품 하나에 공개된 근거 전체를 요약 (연구 한 편의 설계 수준 아님)">${lvBadge(l)}<div class="ius" style="margin-top:4px">${esc(LV[l])}</div><div class="ius">연구 ${n}건</div></div>`},"8%"],
     ["허가 정보",p=>{const g=has(N(p).등급)?N(p).등급+"등급":((p.regulatory.mfds||"").match(/(\d)등급/)||[])[1];return (sm("모델",N(p).모델명)+sm("분류",N(p).품목명)+sm("등급",g&&!/등급$/.test(g)?g+"등급":g))||`<span class="dash">${NA}</span>`},"14%"],
-    ["사용목적",p=>cell(p.regulatory.intended_use),"14%"],
-    ["입력 → 출력",p=>{const a=[p.general.input_data,p.technical.input_format].filter(has).join(" · "),b=p.technical.output;return (a||b)?`${sm("입력",a)}${sm("출력",b)}`:`<span class="dash">${NA}</span>`},"16%"],
+    ["사용목적",p=>cell(p.regulatory.intended_use),"12%"],
+    ["입력 → 출력",p=>{const a=[p.general.input_data,p.technical.input_format].filter(has).join(" · "),b=p.technical.output;return (a||b)?`${sm("입력",a)}${sm("출력",b)}`:`<span class="dash">${NA}</span>`},"14%"],
     ["알고리즘",p=>cell(p.technical.algorithm&&p.technical.algorithm.v),"11%"],
     ["학습 데이터",p=>{const t=p.technical,L=(t.training_src||[]).filter(x=>has(x.v));const extra=!L.length&&has(t.training_n)?[{v:t.training_n,src:"자료"}]:[];const A=[...L,...extra];return A.length?A.map(x=>`<div class="tdx"><b>${esc(x.v)}</b><div class="ius">${x.url?`<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.src)} ↗</a>`:esc(x.src)}</div></div>`).join(""):`<span class="dash">${NA}</span>`},"13%"],
-    ["성능",perfCell,"17%"]];
+    ["성능",perfCell,"16%"]];
   return`<div class="tbl sp2"><table><colgroup><col style="width:30px">${C.map(c=>`<col style="width:${c[2]}">`).join("")}</colgroup><thead><tr><th></th>${C.map(c=>`<th>${c[0]}</th>`).join("")}</tr></thead><tbody>${L.map(p=>`<tr><td class="ckc"><input type="checkbox" class="ck" data-pick="${p.id}"${st.pick.includes(p.id)?" checked":""} aria-label="비교 선택"></td>${C.map(c=>`<td>${c[1](p)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`}
 function fmtCell(v){if(!has(v))return`<span class="dash">${NA}</span>`;
   const f=[];[[/DICOM|\.dcm|DCM/i,"DICOM"],[/PNG/i,"PNG"],[/JPE?G/i,"JPEG"],[/RGB/i,"RGB"],[/XML(?!\/이미지 여부)/i,"XML"],[/12유도|심전도/,"12-lead ECG"],[/검진/,"검진 데이터"]].forEach(([r,l])=>{if(r.test(v)&&!f.includes(l))f.push(l)});
