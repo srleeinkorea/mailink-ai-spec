@@ -336,6 +336,19 @@ def main():
         t.setdefault("mailink_status", "연동 완료")
     import review_fixes
     review_fixes.apply(products)
+    # '한눈에' 영역의 대표 논문. 등록된 연구와 DOI로 연결
+    hl = yaml.safe_load((ROOT / "data" / "highlights.yaml").read_text(encoding="utf-8")) or {}
+    for p in products:
+        by = {(s.get("doi") or "").lower(): s for s in p["evidence"].get("studies") or []}
+        out = []
+        for x in hl.get(str(p["id"])) or []:
+            s = by.get(x["doi"].lower())
+            if not s:
+                print(f"[highlights] {p['id']} 등록되지 않은 논문: {x['doi']}")
+                continue
+            out.append({**x, "src": " ".join(str(v) for v in (s.get("venue"), None if str(s.get("year")) in str(s.get("venue")) else s.get("year")) if v), "title": s["title"]})
+        if out:
+            p["evidence"]["highlights"] = out
     for p in products:  # README·상세 문서를 최종 값으로 다시 생성
         (DETAIL_DIR / f"{p['id']}.md").write_text(detail_page(p), encoding="utf-8")
     README.write_text(f"{pre}{START}\n{summary_table(products)}{END}{post}", encoding="utf-8")

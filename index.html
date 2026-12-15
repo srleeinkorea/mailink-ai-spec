@@ -225,6 +225,11 @@ details.fg[open] summary{border-color:var(--pri)}
 .esum{display:grid;grid-template-columns:1.1fr 1fr 1fr;gap:16px;margin:14px 0 6px}
 .esb{border:1px solid var(--line);border-radius:6px;padding:12px 14px}
 .esb h5{margin:0 0 8px;font-size:12px;color:var(--fg3);text-transform:uppercase;letter-spacing:.05em}
+.esb.wide,.esb.wide+.esb{grid-column:1/-1}.esb.wide .ek{grid-template-columns:repeat(4,minmax(0,1fr))}
+.hlh{margin:16px 0 10px;padding-top:14px;border-top:1px solid var(--line);font-size:15px;font-weight:700;color:var(--fg)}.hlh small{font-weight:400;font-size:12.5px;color:var(--fg3);margin-left:6px}
+.hlg{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr));gap:22px 28px}
+.hlc{min-width:0;display:flex;flex-direction:column;gap:8px;font-size:14px;line-height:1.55}.hlc h6{margin:0;font-size:15.5px;line-height:1.4;font-weight:700;color:var(--fg)}.hlc p{margin:0;color:var(--fg2)}.hlc p em{display:block;font-style:normal;font-size:12px;font-weight:700;color:var(--fg3)}.hlc a{margin-top:auto;font-size:12.5px}
+.hlr{margin:0;display:grid;gap:6px;background:var(--sec);border-radius:6px;padding:10px 12px}.hlr dt{font-size:12.5px;color:var(--fg2)}.hlr dd{margin:-4px 0 0;font-variant-numeric:tabular-nums}.hlr s{text-decoration:none;color:var(--fg3)}.hlr i{font-style:normal;margin:0 6px;color:var(--fg3)}.hlr b{font-size:18px;color:var(--pri)}:root[data-theme="dark"] .hlr b{color:var(--fg)}
 .ek{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .ek b{display:block;font-size:22px;font-weight:800;color:var(--pri);font-variant-numeric:tabular-nums}
 :root[data-theme="dark"] .ek b{color:var(--fg)}
@@ -238,7 +243,7 @@ details.fg[open] summary{border-color:var(--pri)}
 .egs button{border:1px solid var(--line2);background:var(--card);border-radius:14px;padding:4px 12px;font-size:12.5px;cursor:pointer;color:var(--fg2)}
 .egs button.on{background:var(--pri);border-color:var(--pri);color:#fff}
 .etab{min-width:900px}.etab td{vertical-align:top;font-size:12.5px}
-@media (max-width:900px){.esum{grid-template-columns:1fr}}
+@media (max-width:900px){.esum{grid-template-columns:1fr}}@media (max-width:600px){.esb.wide .ek{grid-template-columns:1fr 1fr}}
 .hero{display:grid;grid-template-columns:1.25fr 1fr;gap:24px;margin:22px 0 8px}
 .shot{margin:0;border:1px solid var(--line);border-radius:8px;overflow:hidden;background:var(--sec);aspect-ratio:16/10;display:flex;flex-direction:column}
 .shot img{width:100%;flex:1;object-fit:contain;background:#000;min-height:0}
@@ -850,15 +855,16 @@ function benBox(b){if(!b)return"";const pb=(pg,l)=>`<button type="button" class=
   return`<div class="bnx"><h3>임상적으로 무엇이 좋아지나</h3><p class="ius">신의료기술평가보고서의 '임상적 유용성 및 의료결과 향상', '환자 부담 및 삶의 질' 항목을 질문별로 정리했습니다. 제조사가 제출한 근거이며, 논문이 있는 수치는 논문과 대조했습니다. ${pb(b.page,"보고서 원문 보기")}</p>
   ${b.groups.map(g=>`<section><h4>${esc(g.q)}</h4><div class="bng">${g.items.map(x=>`<article><h5>${esc(x.t)}</h5>${x.a!=null?`<div class="bnc">${bar("AI 없이",x.a,x,"o")}${bar("AI 사용",x.b,x,"n")}</div>`:`<div class="bnv">${esc(x.v)}</div>`}<dl><dt>대상</dt><dd>${esc(x.who)}</dd>${x.p?`<dt>통계</dt><dd>p${/^</.test(x.p)?"":"="}${esc(x.p)}</dd>`:""}<dt>한계점</dt><dd>${esc(x.lim)}</dd></dl>${x.doi?`<a href="https://doi.org/${esc(x.doi)}" target="_blank" rel="noopener">논문 보기 ↗</a>`:pb(x.page,`보고서 ${x.page}쪽`)}</article>`).join("")}</div></section>`).join("")}
   <div class="note" style="margin:14px 0 0"><b>평가위원회 의견 (요약)</b><br>${esc(b.panel)}${b.note?`<br><br><b>함께 볼 근거</b><br>${esc(b.note)} <a href="https://doi.org/${esc(b.note_doi)}" target="_blank" rel="noopener">논문 보기 ↗</a>`:""}</div></div>`}
-function evSum(S){
+const hlBox=H=>!H||!H.length?"":`<div class="hlh">대표 논문으로 보는 임상적 의미 <small>제품 소개에 맞는 논문 ${H.length}편 선별 · 수치는 논문 기준</small></div><div class="hlg">${H.map(x=>`<article class="hlc"><h6>${esc(x.t)}</h6><dl class="hlr">${x.r.map(([k,a,b])=>`<dt>${esc(k)}</dt><dd>${has(a)?`<s>${esc(a)}</s><i aria-label="에서">→</i>`:""}<b>${esc(b)}</b></dd>`).join("")}</dl><p><em>임상적 의미</em>${esc(x.m)}</p><p class="hll"><em>한계</em>${esc(x.l)}</p><a href="https://doi.org/${esc(x.doi)}" target="_blank" rel="noopener" title="${esc(x.title)}">${esc(x.src)} 논문 보기 ↗</a></article>`).join("")}</div>`;
+function evSum(S,H){
   const dc=Object.keys(RT).map(k=>[k,S.filter(s=>rtype(s)===k).length]);
   const fc=[1,2,3,4,5,6].map(k=>[k,S.filter(s=>ftl(s)===k&&dtype(s)!=="VND").length]);
   const yrs=S.map(s=>parseInt(s.year)).filter(Boolean);
-  const box=(t,b)=>`<div class="esb"><h5>${t}</h5>${b}</div>`;
+  const box=(t,b,c)=>`<div class="esb${c?" "+c:""}"><h5>${t}</h5>${b}</div>`;
   const row=(lab,n,max,cls)=>`<div class="er"><span>${lab}</span><div class="eb"><i class="${cls||""}" style="width:${max?n/max*100:0}%"></i></div><b>${n}</b></div>`;
   const md=Math.max(1,...dc.map(x=>x[1])),mf=Math.max(1,...fc.map(x=>x[1]));
   return`<div class="esum">
-    ${box("한눈에",`<div class="ek"><div><b>${S.length}</b><span>전체 연구·자료</span></div><div><b>${S.filter(s=>!s.vendor&&dtype(s)!=="VND").length}</b><span>논문·공식 자료</span></div><div><b>${S.filter(indep).length}</b><span>독립·외부 검증</span></div><div><b>${yrs.length?Math.min(...yrs)+"–"+Math.max(...yrs):"—"}</b><span>출판 연도</span></div></div>`)}
+    ${box("한눈에",`<div class="ek"><div><b>${S.length}</b><span>전체 연구·자료</span></div><div><b>${S.filter(s=>!s.vendor&&dtype(s)!=="VND").length}</b><span>논문·공식 자료</span></div><div><b>${S.filter(indep).length}</b><span>독립·외부 검증</span></div><div><b>${yrs.length?Math.min(...yrs)+"–"+Math.max(...yrs):"—"}</b><span>출판 연도</span></div></div>${hlBox(H)}`,H&&H.length?"wide":"")}
     ${box("연구 유형별",dc.map(([k,n])=>row(`${RT[k][1]}<small class="en">${esc(RT[k][2])}</small>`,n,md,"d"+RT[k][0])).join(""))}
   </div>
   <div class="egs">정렬 기준 ${[["design","연구 유형"],["year","연도"],["src","근거 출처"],["ver","버전"],["table","표로 보기"]].map(([v,t])=>`<button data-eg="${v}" class="${EG===v?"on":""}">${t}</button>`).join("")}</div>`}
@@ -946,7 +952,7 @@ function detail(p){
     ${sceneBox(p)}${outItems(t.output_items)}
     ${[t.input_format,t.output_format,t.deployment,t.integration,t.trigger].some(has)?`<h4 class="sph">연동·운영 사양</h4>${kv([["입력 형식",t.input_format],["출력 형식",t.output_format],["배포 방식",t.deployment,0,LM.deployment],["연동 방식",t.integration],["분석 시작 조건",t.trigger,0,LM.trigger]])}`:""}
     ${(has(t.training_n)||has(t.training_data)||has(e.version_note)||has(e.current_version))?`<details class="spd"><summary>학습 데이터 · 버전별 제한사항</summary>${kv([["학습 데이터",[t.training_n,t.training_data].filter(has).join(" — ")],["현재 연동 버전",e.current_version],["버전 관련 메모",e.version_note]])}</details>`:""}`],
-    ["ev","Evidence & Research",S.length||null,`${verHead(p)}${benBox(e.benefit)}${S.length?evSum(S):""}<div class="studies" id="evList">${S.length?evGroup(S,p):'<div class="empty" style="padding:8px 0">공개된 연구를 찾지 못했습니다.</div>'}</div>
+    ["ev","Evidence & Research",S.length||null,`${verHead(p)}${benBox(e.benefit)}${S.length?evSum(S,e.highlights):""}<div class="studies" id="evList">${S.length?evGroup(S,p):'<div class="empty" style="padding:8px 0">공개된 연구를 찾지 못했습니다.</div>'}</div>
       ${ctBlock(e.ctgov)}      ${T.length?`<h2 style="border-top:1px solid var(--line)">진행 · 등록 임상시험</h2><div class="studies">${T.map(x=>`<div class="st"><div class="top"><h3><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.title)} ↗</a></h3><span class="chip vd" style="background:var(--sec);color:var(--fg2)">${esc(x.status||"")}</span></div></div>`).join("")}</div>`:""}
       ${has(e.notes)?`<div class="note">${esc(e.notes)}</div>`:""}`],
     ["reg","평가 보고서 · 시장",null,kv([["신의료기술평가 보고서",htaBox(r.hta_report,p),!!r.hta_report],["허가 확인 메모",[r.reg_note,r.fda_note].filter(has).join(" · ")],["기타 해외 허가",r.other],["출시 시기",p.market&&p.market.on_market_since],
