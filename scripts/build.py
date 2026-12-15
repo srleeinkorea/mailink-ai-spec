@@ -103,7 +103,7 @@ def detail_page(p):
             ("질환/상태", g.get("disease")), ("주요 기능", g.get("task")),
         ]),
         section("Regulatory", [
-            ("식약처 허가 구분", r.get("kr_status")), ("신의료기술·급여 단계", r.get("hta")), ("식약처(MFDS) 등급", r.get("mfds")),
+            ("식약처 허가 구분", r.get("kr_status")), ("신의료기술·급여 단계", r.get("hta")), ("신의료기술평가 보고서", (lambda h: f"[{h['no']} {h['title']}](../../{h['pdf']}) · {h['notice']} · 사용기간 {h['period']}" if h else None)(r.get("hta_report"))), ("식약처(MFDS) 등급", r.get("mfds")),
             ("CE", r.get("ce")), ("FDA", r.get("fda")),
         ]),
         section("Evidence", [
@@ -177,6 +177,13 @@ def main():
     for p in products:
         if p["id"] in im:
             p["image"] = im[p["id"]]
+    nr = yaml.safe_load((ROOT / "data" / "neca_reports.yaml").read_text(encoding="utf-8")) or {}
+    for p in products:
+        if p["id"] in nr:
+            x = dict(nr[p["id"]])
+            x["pdf"] = f"hta/NECA_{x['no']}.pdf"
+            x["url"] = f"https://hta.neca.re.kr/publicationservice/pblcnmdltchevl/pblcNmdltchEvlRptpDetail.do?pblctnSeq={x.pop('seq')}"
+            p["regulatory"]["hta_report"] = x
     mt = yaml.safe_load((ROOT / "data" / "metrics.yaml").read_text(encoding="utf-8")) or {}
     for p in products:
         if p["id"] in mt:

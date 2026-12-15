@@ -404,6 +404,7 @@
     regulatory:
       ce: CE MDR (2022-11, 최초 CE 2020 · 제조사) · Sectra Amplifier Marketplace CE 표기. 등급은 인증서 확인 필요
       fda: 510(k) K211678 (2021-11-17) · K260320 (v1.1.10)
+      hta_note: NECA 신의료기술평가보고서 목록에서 해당 보고서를 찾지 못함 (2026-12-15 검색)
     technical:
       training_n: 유방촬영 약 21만 장 (다기관)
       training_data: '개발 논문 구성: 암 36,468 · 양성 59,544 · 정상 74,218건 (개발+검증 합계)'
@@ -524,6 +525,7 @@
     regulatory:
       ce: CE MDR (사내 인증 현황, UDI-DI 08800045800113). 최초 CE Class IIa 2020-06 (제조사 발표)
       fda: 별도 품목 VUNO Med-Chest X-ray Triage · CXR Link Triage 510(k) K241439 (2024-11-15, 기흉·흉막삼출 우선순위 지정)
+      hta: 혁신의료기술 고시 확인
     technical:
       training_n: 흉부 X-ray 약 120,000장 (6개 기관)
       limits:
@@ -581,19 +583,23 @@
     expert: 악성이 26건뿐인 단일기관 후향 연구입니다. AI 단독 사용은 안전하지 않다는 결과를 함께 표시해야 합니다.
   set:
     technical:
-      training_n: 유방 초음파 67만 장 이상
+      training_n: 유방 초음파 672,618장 (국내 200~300개 기관, 2010~2021년)
       training_data: 기관별 구성과 양성·악성 비율은 공개되지 않음
       training_src:
-      - v: 유방 초음파 영상 67만 장 이상 (정지영상·동영상 포함). 보정에는 별도 데이터 사용 (CadAI-B for Breast)
-        src: 논문 (Ultrasonography 2026)
-        url: https://doi.org/10.14366/usg.26033
-      - v: 유방 초음파 영상 + 판독·병리 정보 대규모 DB (건수 미기재)
-        src: FDA 510(k) K260086
-        url: https://www.accessdata.fda.gov/cdrh_docs/pdf26/K260086.pdf
+      - v: 유방 초음파(정지영상·동영상) 672,618장, 국내 200~300개 기관, 2010~2021년
+        src: 신의료기술평가보고서 PV-2025-7
+        url: https://hta.neca.re.kr/publicationservice/pblcnmdltchevl/pblcNmdltchEvlRptpDetail.do?pblctnSeq=1132
       limits:
-        training: 기관별·악성/양성 구성 미공개
+        training: 악성·양성 구성 미공개
         population: 판독자 연구 대상(19~89세) 기준
       population: 성인 여성
+      algorithm:
+        v: CNN. 약지도 학습(실시간 검출) + 지도 학습(감별진단) 결합
+        src: 신의료기술평가보고서 PV-2025-7
+        url: https://hta.neca.re.kr/publicationservice/pblcnmdltchevl/pblcNmdltchEvlRptpDetail.do?pblctnSeq=1132
+    regulatory:
+      intended_use: 초음파 영상 내에서 실시간으로 유방암 의심 부위를 검출한 후 표시하고, 유방암에 대한 악성 확률, BI-RADS 카테고리, Lexicon 정보, 병변 크기 정보를 출력하여 의사의 진단 결정을 보조하는데 사용하는 인공지능기반의 소프트웨어
+      intended_use_src: 신의료기술평가보고서 PV-2025-7 표 1.2 (제허 24-470호, CadAI-B)
   remove:
   - title: 유방 초음파 AI 보조 판독 연구
     reason: 같은 논문(Ultrasonography 2026, 10.14366/usg.26033) 중복
@@ -738,6 +744,7 @@
     regulatory:
       ce: CE MDR Class IIb (AVIEW LCS+ 기준) · Sectra Amplifier Marketplace에 AVIEW LCS CE 표기
       fda: 510(k) K193220 (2020-05-05) · K201710 (영상 분석 소프트웨어, 제품코드 LLZ). 결절 CAD는 AVIEW Lung Nodule CAD K251203 (2025-12-03)으로 별도
+      hta_note: NECA 신의료기술평가보고서 목록에서 해당 보고서를 찾지 못함 (2026-12-15 검색)
     technical:
       training_n: 흉부 CT 888건 (결절 1,186개, LUNA16)
       limits:
@@ -908,6 +915,8 @@
       population: 건강검진 성인 (30–80세)
     general:
       task: 안저 영상 기반 경동맥 죽상경화·관상동맥 석회화 위험 예측
+    regulatory:
+      hta_note: NECA 신의료기술평가보고서 목록에서 해당 보고서를 찾지 못함 (2026-12-15 검색)
 '531':
   update:
     'REMEDIS: A Clinical AI Framework for Retinal Disease Diagnosis with Explainable Fundus Image Analysis':
@@ -962,18 +971,33 @@
     regulatory:
       mfds: null
       kr_status: 확인 중
-      reg_note: 기존 연결 번호 제인 23-5191호(Veuron-Brain-pAb3, 모델 AD-AWC03)는 FDA K231642·GUDID에서 아밀로이드 PET 정량 소프트웨어로 확인되는 품목. 뇌 MRI 위축 분석인 Heuron AD의 인증번호로 볼 수 없어 표시하지 않음. 제조사에 품목명·인증번호 확인 필요
+      reg_note: 식약처 허가사항의 제품명 Heuron AD · 모델명 AD-ADC01 확인. 허가·인증 번호는 확인 필요. 제인 23-5191호(Veuron-Brain-pAb3, 모델 AD-AWC03)는 아밀로이드 PET 정량 소프트웨어로 별도 품목
       fda_note: FDA K231642(2023-10-13)도 같은 PET 제품이며 Heuron AD와 별개
     technical:
-      training_n: 3D 뇌 MRI
+      training_n: 3D 뇌 MRI 190건 (국내 1개 기관)
       limits:
-        training: 영상 종류만 확인. 학습 건수·기관 미공개
+        training: 단일기관 소규모(190건) 자료. 연령·질환 구성 미기재
+        mfds_perf: 허가를 위한 최소 기준이며 실제 성능값이 아님
       training_src:
-      - v: 3D 뇌 MRI (98개 영역 자동 분할)
-        src: 제조사 홈페이지
-        url: https://www.iheuron.com/contents/neurodegenerative_ad
+      - v: 국내 1개 기관에서 수집한 3D 뇌 MR 영상 190건. 업데이트 주기 1년
+        src: 식약처 허가사항 '성능' (Heuron AD, 모델 AD-ADC01 · 마이허브 제공 자료)
       mfds_names:
         제품명: Heuron AD
+        모델명: AD-ADC01
+      algorithm:
+        v: CNN 기반 뇌 영역 분할 → 부피·대뇌피질 두께 계산 → 정상인 데이터베이스와 비교해 위축지수 산출
+        src: 식약처 허가사항 '모양 및 구조 - 작용원리' (Heuron AD, 모델 AD-ADC01 · 마이허브 제공 자료)
+      input_format: DICOM 또는 NIfTI 3D 뇌 MR 영상
+      output: 대뇌피질 위축지수 (뇌 영역별 부피·피질 두께 기반)
+      mfds_perf:
+        v: 피질 두께 일치도 ICC 0.8 이상 · 뇌 영역 평균 부피 유사도 DSC 0.7 이상
+        src: 식약처 허가사항 '성능' (Heuron AD, 모델 AD-ADC01 · 마이허브 제공 자료)
+      deployment: On-premise (고객 보유 하드웨어에 설치)
+      integration: PACS 연동
+      key_features:
+      - 뇌 영역 자동 분할
+      - 부피·대뇌피질 두께 정량 측정
+      - 정상인 데이터베이스와 비교한 위축지수 표시
     general:
       disease: 알츠하이머병 등 퇴행성 뇌질환 관련 뇌 위축
 '941':
@@ -1005,6 +1029,8 @@
       - v: 심전도 임상 데이터 4만 6천 건 이상
         src: 보도자료 (머니투데이)
         url: https://www.mt.co.kr/tech/2025/11/25/2025111007453426455
+    regulatory:
+      hta_note: NECA 신의료기술평가보고서 목록에서 해당 보고서를 찾지 못함 (2026-12-15 검색)
 '137':
   set:
     technical:

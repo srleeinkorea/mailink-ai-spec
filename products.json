@@ -21,7 +21,8 @@
     "overseas": "베트남 250003713/PCBB-HN (2026-01 사내 인증 현황 기준) · 캐나다 Health Canada (Sectra Amplifier Marketplace 표기)",
     "intended_use": "흉부 CT 영상에서 폐결절의 악성 종양 여부를 표시하여 의사의 진단보조에 사용하는 소프트웨어",
     "intended_use_src": "식약처 의료기기 대장 (제허25-184호, AVIEW LCS)",
-    "hta": "평가유예 신의료기술 고시 확인"
+    "hta": "평가유예 신의료기술 고시 확인",
+    "hta_note": "NECA 신의료기술평가보고서 목록에서 해당 보고서를 찾지 못함 (2026-12-15 검색)"
    },
    "evidence": {
     "papers": 10,
@@ -344,6 +345,19 @@
     "overseas": "말레이시아 MDA GB6297324-171689 · 인도네시아 AKL 21501321150, AKL 21501025324 · 필리핀 CMDR-2024-03175 · 태국 KOR6401476, 66-2-2-2-0011761 · 베트남 240002644/PCBB-HCM, 260000704/PCBB-HCM · 싱가포르 등록 · CE (2026-01 사내 인증 현황 기준)",
     "intended_use": "흉부 단순촬영 (X-ray) 영상에서 이상부위를 검출하여 판독의의 진단결정을 보조하는데 사용하는 소프트웨어",
     "intended_use_src": "식약처 의료기기 대장 (제허20-896호, (주)루닛·Lunit INSIGHT CXR 등)",
+    "hta_report": {
+     "no": "PV-2023-13",
+     "title": "흉부 방사선 촬영 영상을 활용한 인공지능 기반 이상 소견 검출 보조",
+     "result": "혁신의료기술",
+     "notice": "보건복지부 고시 제2023-216호 (2023-11-16)",
+     "period": "2024-03-01 ~ 2027-02-28",
+     "target": "정면 흉부 X-ray를 촬영한 만 14세 이상 환자",
+     "match": "제허 20-896호 · Lunit INSIGHT CXR",
+     "opinion": "흉부질환 진단 보조에 대한 문헌 근거가 충분하다는 의견",
+     "caution": "이 검사만으로 확진할 수 없으며 전문의의 종합 판단 필요",
+     "pdf": "hta/NECA_PV-2023-13.pdf",
+     "url": "https://hta.neca.re.kr/publicationservice/pblcnmdltchevl/pblcNmdltchEvlRptpDetail.do?pblctnSeq=1026"
+    },
     "hta": "혁신의료기술 고시 확인"
    },
    "evidence": {
@@ -1770,7 +1784,20 @@
     "overseas": "말레이시아 MDA GB6602422-84352 · 인도네시아 AKL 21501420248 · 태국 65-2-2-2-0008613, 68-2-2-2-0000153 · 베트남 250001857/PCBB-HCM, 250000458/PCBB-HN · CE MDR (2026-01 사내 인증 현황 기준)",
     "intended_use": "흉부 X-ray 영상에서 정상이 아닌 부위를 검출(윤곽선 및 색상 등으로 표시)하여 영상을 판독하는 의사의 진단 결정을 보조하기 위한 목적의 소프트웨어",
     "intended_use_src": "식약처 의료기기 대장 (제허19-551호, VUNO Med-Chest X-ray)",
-    "hta": null
+    "hta_report": {
+     "no": "PV-2025-1",
+     "title": "흉부 방사선 촬영 영상을 활용한 인공지능 기반 이상 소견 진단 보조",
+     "result": "혁신의료기술",
+     "notice": "보건복지부 고시 제2025-83호 (2025-05-14)",
+     "period": "2025-06-01 ~ 2028-05-31",
+     "target": "흉부질환이 의심되는 만 19세 이상 환자",
+     "match": "제허 19-551호 · VUNO Med-Chest X-ray",
+     "opinion": "기존 기술과 동등하거나 그 이상의 성능으로 잠재성이 확인됐다는 의견",
+     "caution": "이 검사만으로 확진할 수 없으며 전문의의 종합 판단 필요",
+     "pdf": "hta/NECA_PV-2025-1.pdf",
+     "url": "https://hta.neca.re.kr/publicationservice/pblcnmdltchevl/pblcNmdltchEvlRptpDetail.do?pblctnSeq=1112"
+    },
+    "hta": "혁신의료기술 고시 확인"
    },
    "evidence": {
     "papers": 15,
@@ -2227,8 +2254,23 @@
     "ce": null,
     "fda": "510(k) K260086 (2026-08, CadAI-B Dx)",
     "overseas": "말레이시아 MDA 등록 · 인도네시아 AKL 21501620145 · 태국 · 베트남 등록 (2026-01 사내 인증 현황 기준)",
+    "hta_report": {
+     "no": "PV-2025-7",
+     "title": "유방 초음파영상을 활용한 인공지능기반 유방암 진단 보조",
+     "result": "혁신의료기술",
+     "notice": "보건복지부 고시 제2025-156호 (2025-08-29)",
+     "period": "2025-09-01 ~ 2028-08-31",
+     "target": "유방암 의심 환자",
+     "match": "제허 24-470호 · CadAI-B",
+     "opinion": "진단 정확도 향상 가능성을 인정",
+     "caution": "임상 현장의 실시간 활용을 입증할 추가 연구 필요. 비전문가가 쓰면 AI에 과도하게 의존할 우려",
+     "pdf": "hta/NECA_PV-2025-7.pdf",
+     "url": "https://hta.neca.re.kr/publicationservice/pblcnmdltchevl/pblcNmdltchEvlRptpDetail.do?pblctnSeq=1132"
+    },
     "reg_note": "제허 24-470호: 의료기기안심책방에서 확인 (주식회사 빔웍스, CadAI-B for Breast, 2024-07-10)",
-    "hta": "혁신의료기술 고시 확인"
+    "hta": "혁신의료기술 고시 확인",
+    "intended_use": "초음파 영상 내에서 실시간으로 유방암 의심 부위를 검출한 후 표시하고, 유방암에 대한 악성 확률, BI-RADS 카테고리, Lexicon 정보, 병변 크기 정보를 출력하여 의사의 진단 결정을 보조하는데 사용하는 인공지능기반의 소프트웨어",
+    "intended_use_src": "신의료기술평가보고서 PV-2025-7 표 1.2 (제허 24-470호, CadAI-B)"
    },
    "evidence": {
     "papers": 6,
@@ -2446,20 +2488,15 @@
     "training_data": "기관별 구성과 양성·악성 비율은 공개되지 않음",
     "integration": null,
     "algorithm": {
-     "v": "AI/ML 알고리즘 (구조 미기재)",
-     "src": "FDA 510(k) K260086",
-     "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf26/K260086.pdf"
+     "v": "CNN. 약지도 학습(실시간 검출) + 지도 학습(감별진단) 결합",
+     "src": "신의료기술평가보고서 PV-2025-7",
+     "url": "https://hta.neca.re.kr/publicationservice/pblcnmdltchevl/pblcNmdltchEvlRptpDetail.do?pblctnSeq=1132"
     },
     "training_src": [
      {
-      "v": "유방 초음파 영상 67만 장 이상 (정지영상·동영상 포함). 보정에는 별도 데이터 사용 (CadAI-B for Breast)",
-      "src": "논문 (Ultrasonography 2026)",
-      "url": "https://doi.org/10.14366/usg.26033"
-     },
-     {
-      "v": "유방 초음파 영상 + 판독·병리 정보 대규모 DB (건수 미기재)",
-      "src": "FDA 510(k) K260086",
-      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf26/K260086.pdf"
+      "v": "유방 초음파(정지영상·동영상) 672,618장, 국내 200~300개 기관, 2010~2021년",
+      "src": "신의료기술평가보고서 PV-2025-7",
+      "url": "https://hta.neca.re.kr/publicationservice/pblcnmdltchevl/pblcNmdltchEvlRptpDetail.do?pblctnSeq=1132"
      }
     ],
     "mfds_names": {
@@ -2469,9 +2506,9 @@
      "제품명": "CadAI-B for Breast"
     },
     "mailink_status": "연동 완료",
-    "training_n": "유방 초음파 67만 장 이상",
+    "training_n": "유방 초음파 672,618장 (국내 200~300개 기관, 2010~2021년)",
     "limits": {
-     "training": "기관별·악성/양성 구성 미공개",
+     "training": "악성·양성 구성 미공개",
      "population": "판독자 연구 대상(19~89세) 기준"
     }
    },
@@ -2879,7 +2916,8 @@
     "overseas": "말레이시아 MDA GB5333523-139459 · 인도네시아 AKL 21501321145, AKL 21501024997 · 필리핀 CMDR-2025-04660 · 태국 67-2-2-2-0007673 · 베트남 240002644/PCBB-HCM · 싱가포르 등록 · CE (2026-01 사내 인증 현황 기준) · 캐나다 Health Canada (Sectra Amplifier Marketplace 표기)",
     "intended_use": "유방촬영술 영상(Mammography)에서 유방암 의심 부위를 검출하여 악성 병변으로 의심되는 위치를 표시하고 악성 병변의 존재 가능성을 값으로 나타내어 판독의(Interpreting Physician)의 진단을 보조하는 소프트웨어",
     "intended_use_src": "식약처 의료기기 대장 (제허19-493호, (주)루닛·Lunit INSIGHT MMG 등)",
-    "hta": "평가유예 신의료기술 고시 확인"
+    "hta": "평가유예 신의료기술 고시 확인",
+    "hta_note": "NECA 신의료기술평가보고서 목록에서 해당 보고서를 찾지 못함 (2026-12-15 검색)"
    },
    "evidence": {
     "papers": 46,
@@ -4192,6 +4230,19 @@
     "fda": null,
     "intended_use": "정상동율동을 보이는 12-유도 심전도를 인공지능 알고리즘(RNN)으로 분석하고 발작성 심방세동(Paroxysmal Atrial Fibrillation, PAF)의 잠재 확률을 제시하여 의료인의 진단결정을 보조하는 소프트웨어",
     "intended_use_src": "식약처 의료기기 대장 (제허24-22호, SmartECG-AFrisk)",
+    "hta_report": {
+     "no": "PV-2024-2",
+     "title": "12 유도 심전도 데이터를 활용한 인공지능기반 발작성 심방세동 진단 보조 검사",
+     "result": "혁신의료기술",
+     "notice": "보건복지부 고시 제2024-203호 (2024-10-10)",
+     "period": "2024-12-01 ~ 2027-11-30",
+     "target": "발작성 심방세동이 의심되는 만 30세 이상 환자",
+     "match": "제허 24-22호 · SmartECG-AF",
+     "opinion": "진단 보조 목적으로 참고할 수 있다는 의견",
+     "caution": "항응고제 사용 등 치료 결정에 미치는 영향은 추가 연구 필요",
+     "pdf": "hta/NECA_PV-2024-2.pdf",
+     "url": "https://hta.neca.re.kr/publicationservice/pblcnmdltchevl/pblcNmdltchEvlRptpDetail.do?pblctnSeq=1046"
+    },
     "hta": "혁신의료기술 고시 확인"
    },
    "evidence": {
@@ -4567,7 +4618,8 @@
     "intended_use": "좌심실 수축기능 저하 심부전이 의심되는 환자의 진단을 보조하기 위해 12유도 심전도 데이터에서 인공지능(Transformer 구조의 딥러닝 모델) 기반으로 좌심실 수축 기능 저하 심부전의 위험도 점수를 표시하여 진단을 보조하는 소프트웨어이다.",
     "intended_use_src": "식약처 의료기기안심책방 '디지털의료기기 제조품목허가(인증·신고) 대장' (2026-11-09 기준)",
     "reg_note": "식약처 의료기기안심책방 '디지털의료기기 제조품목허가(인증·신고) 대장' (2026-11-09 기준)에서 업체명(딥카디오 주식회사)·제품명·허가번호 일치 확인 (2026-12-15)",
-    "hta": "평가유예 신의료기술 홈페이지 등재"
+    "hta": "평가유예 신의료기술 홈페이지 등재",
+    "hta_note": "NECA 신의료기술평가보고서 목록에서 해당 보고서를 찾지 못함 (2026-12-15 검색)"
    },
    "evidence": {
     "papers": 0,
@@ -4723,7 +4775,8 @@
     "ce": null,
     "fda": null,
     "reg_note": "제허 24-436호는 사내 인증 현황 기준 (보유 식약처 대장 파일에는 없음, 재확인 권장)",
-    "hta": "평가유예 신의료기술 고시 확인"
+    "hta": "평가유예 신의료기술 고시 확인",
+    "hta_note": "NECA 신의료기술평가보고서 목록에서 해당 보고서를 찾지 못함 (2026-12-15 검색)"
    },
    "evidence": {
     "papers": 2,
@@ -4859,7 +4912,7 @@
     "other": "대만 TFDA, 싱가포르 HSA 승인 (보도)",
     "fda_note": "FDA K231642(2023-10-13)도 같은 PET 제품이며 Heuron AD와 별개",
     "overseas": "대만 FDA 등록 · 싱가포르 HSA 등록 (제조사 홈페이지)",
-    "reg_note": "기존 연결 번호 제인 23-5191호(Veuron-Brain-pAb3, 모델 AD-AWC03)는 FDA K231642·GUDID에서 아밀로이드 PET 정량 소프트웨어로 확인되는 품목. 뇌 MRI 위축 분석인 Heuron AD의 인증번호로 볼 수 없어 표시하지 않음. 제조사에 품목명·인증번호 확인 필요",
+    "reg_note": "식약처 허가사항의 제품명 Heuron AD · 모델명 AD-ADC01 확인. 허가·인증 번호는 확인 필요. 제인 23-5191호(Veuron-Brain-pAb3, 모델 AD-AWC03)는 아밀로이드 PET 정량 소프트웨어로 별도 품목",
     "hta": null
    },
    "evidence": {
@@ -4897,32 +4950,43 @@
     }
    },
    "technical": {
-    "input_format": null,
-    "output": "뇌 98개 영역 부피·위축도·피질 두께, 나이 대비 위축 분석 리포트",
+    "input_format": "DICOM 또는 NIfTI 3D 뇌 MR 영상",
+    "output": "대뇌피질 위축지수 (뇌 영역별 부피·피질 두께 기반)",
     "output_format": null,
     "processing_time": null,
     "population": null,
     "key_features": [
-     "뇌 98개 영역 자동 분할",
-     "영역별 위축도 정량 분석"
+     "뇌 영역 자동 분할",
+     "부피·대뇌피질 두께 정량 측정",
+     "정상인 데이터베이스와 비교한 위축지수 표시"
     ],
-    "integration": null,
+    "integration": "PACS 연동",
     "input_format_note": "뇌 MRI (제조사 사이트, PET 언급 없음)",
     "mfds_names": {
-     "제품명": "Heuron AD"
+     "제품명": "Heuron AD",
+     "모델명": "AD-ADC01"
     },
     "training_src": [
      {
-      "v": "3D 뇌 MRI (98개 영역 자동 분할)",
-      "src": "제조사 홈페이지",
-      "url": "https://www.iheuron.com/contents/neurodegenerative_ad"
+      "v": "국내 1개 기관에서 수집한 3D 뇌 MR 영상 190건. 업데이트 주기 1년",
+      "src": "식약처 허가사항 '성능' (Heuron AD, 모델 AD-ADC01 · 마이허브 제공 자료)"
      }
     ],
     "mailink_status": "연동 개발 전",
-    "training_n": "3D 뇌 MRI",
+    "training_n": "3D 뇌 MRI 190건 (국내 1개 기관)",
     "limits": {
-     "training": "영상 종류만 확인. 학습 건수·기관 미공개"
-    }
+     "training": "단일기관 소규모(190건) 자료. 연령·질환 구성 미기재",
+     "mfds_perf": "허가를 위한 최소 기준이며 실제 성능값이 아님"
+    },
+    "algorithm": {
+     "v": "CNN 기반 뇌 영역 분할 → 부피·대뇌피질 두께 계산 → 정상인 데이터베이스와 비교해 위축지수 산출",
+     "src": "식약처 허가사항 '모양 및 구조 - 작용원리' (Heuron AD, 모델 AD-ADC01 · 마이허브 제공 자료)"
+    },
+    "mfds_perf": {
+     "v": "피질 두께 일치도 ICC 0.8 이상 · 뇌 영역 평균 부피 유사도 DSC 0.7 이상",
+     "src": "식약처 허가사항 '성능' (Heuron AD, 모델 AD-ADC01 · 마이허브 제공 자료)"
+    },
+    "deployment": "On-premise (고객 보유 하드웨어에 설치)"
    },
    "market": {
     "on_market_since": null
@@ -5586,6 +5650,19 @@
     "fda": null,
     "intended_use": "조영제를 사용하지 않은 뇌 CT 영상에서 뇌출혈로 의심되는 부위를 검출하여 위치를 표시하고, 해당 부위가 뇌출혈로 판정될 가능성을 확률 값으로 제시하여 의료진의 뇌출혈 발생 여부 및 발생위치 진단을 보조하는 소프트웨어",
     "intended_use_src": "식약처 의료기기 대장 (제허21-720호, Medical Insight+ Brain Hemorrhage)",
+    "hta_report": {
+     "no": "PV-2024-8",
+     "title": "전산화단층촬영 영상을 활용한 인공지능기반 두개내출혈 진단 보조",
+     "result": "혁신의료기술",
+     "notice": "보건복지부 고시 제2024-203호 (2024-10-10)",
+     "period": "2025-01-01 ~ 2027-12-31",
+     "target": "응급실에 내원한 만 19세 이상 뇌출혈 의심 환자",
+     "match": "제허 21-720호 · 모델 SKH-BCH-001",
+     "opinion": "영상의학과 전문의의 지원을 받기 어려울 때 유용할 수 있다는 의견",
+     "caution": "최소한의 임상적 유용성을 입증한 단계. 확진은 전문의의 종합 판단 필요",
+     "pdf": "hta/NECA_PV-2024-8.pdf",
+     "url": "https://hta.neca.re.kr/publicationservice/pblcnmdltchevl/pblcNmdltchEvlRptpDetail.do?pblctnSeq=1079"
+    },
     "reg_note": "FDA K240353은 신청자 SK, Inc.의 Hyper Insight-ICH (판독 우선순위 지정·알림)로 연동 제품과 다른 품목",
     "hta": "혁신의료기술 고시 확인"
    },
@@ -5911,6 +5988,20 @@
     "fda": null,
     "intended_use": "안저 카메라로 촬영한 환자의 안저영상을 바탕으로 병증(녹내장, 나이 관련 황반변성, 당뇨병성 망막병증) 유무를 분석하여 의료인의 진단 결정을 보조하는데 사용하는 소프트웨어",
     "intended_use_src": "식약처 의료기기 대장 (제허21-974호, (주)아크·Wisky)",
+    "hta_report": {
+     "no": "PV-2023-10",
+     "title": "인공지능기반 안저검사",
+     "result": "혁신의료기술",
+     "notice": "보건복지부 고시 제2023-175호 (2023-09-20) · 개정 제2025-083호 (2025-05-14)",
+     "period": "2023-11-01 ~ 2025-10-31",
+     "period_note": "보고서에 적힌 사용기간은 지났음. 연장·재평가 여부는 현행 고시 확인 필요",
+     "target": "당뇨망막병증·황반변성·녹내장 의심 환자",
+     "match": "제허 21-974호 · Wisky",
+     "opinion": "높은 진단 정확성이 보고됨",
+     "caution": "후향 자료라 성능이 과대평가됐을 수 있음. 의사 판독을 보조한 연구가 없어 실제 유용성 판단은 어려움",
+     "pdf": "hta/NECA_PV-2023-10.pdf",
+     "url": "https://hta.neca.re.kr/publicationservice/pblcnmdltchevl/pblcNmdltchEvlRptpDetail.do?pblctnSeq=1014"
+    },
     "hta": "혁신의료기술 고시 확인"
    },
    "evidence": {
