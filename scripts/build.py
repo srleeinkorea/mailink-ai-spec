@@ -48,7 +48,9 @@ def product_image(p):
     lines = ["## 제품 이미지", ""]
     gallery = image.get("gallery") or [image]
     for item in gallery:
-        if item.get("file"):
+        if item.get("remote_url"):
+            lines += [f'![{p["product"]} 제품 이미지](<{item["remote_url"]}>)', ""]
+        elif item.get("file"):
             lines += [f'![{p["product"]} 제품 이미지](../../img/{item["file"]})', ""]
         lines += [item.get("caption") or "제품 화면 예시", ""]
         if item.get("source_url"):
