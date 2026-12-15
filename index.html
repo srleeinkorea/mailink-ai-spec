@@ -662,9 +662,9 @@ function rows(){
   if(!gf){document.getElementById("rows").innerHTML=html+L.map(card).join("");return}
   const G={};L.forEach(p=>{const k=gf[1](p);(G[k]=G[k]||[]).push(p)});
   const keys=Object.keys(G).sort((x,y)=>gk==="lv"?x.localeCompare(y):G[y].length-G[x].length||KO(x,y));
-  const sel=keys.includes(st.ogv)?st.ogv:"";
-  html+=`<div class="rtf"><button data-ogv="" class="${sel?"":"on"}">전체 <em>${L.length}</em></button>${keys.map(k=>`<button data-ogv="${esc(k)}" class="${sel===k?"on":""}">${esc(k)} <em>${G[k].length}</em></button>`).join("")}</div>`;
-  html+=(sel?[sel]:keys).map(k=>`<h3 class="ogh">${esc(k)} <em>${G[k].length}개</em></h3>${G[k].map(card).join("")}`).join("");
+  const sel=(st.ogv||[]).filter(k=>keys.includes(k));
+  html+=`<div class="rtf"><button data-ogv="" class="${sel.length?"":"on"}">전체 <em>${L.length}</em></button>${keys.map(k=>`<button data-ogv="${esc(k)}" class="${sel.includes(k)?"on":""}" title="여러 개 선택 가능">${esc(k)} <em>${G[k].length}</em></button>`).join("")}</div>`;
+  html+=(sel.length?keys.filter(k=>sel.includes(k)):keys).map(k=>`<h3 class="ogh">${esc(k)} <em>${G[k].length}개</em></h3>${G[k].map(card).join("")}`).join("");
   document.getElementById("rows").innerHTML=html;
 }
 
@@ -923,7 +923,7 @@ document.addEventListener("click",e=>{
   if(t.dataset.eg){EG=t.dataset.eg;const m=location.hash.match(/^#\/p\/(.+)$/);const p=m&&P.find(x=>x.id===decodeURIComponent(m[1]));if(p){document.getElementById("evList").innerHTML=evGroup(p.evidence.studies||[],p);document.querySelectorAll("[data-eg]").forEach(b=>b.classList.toggle("on",b.dataset.eg===EG))}return}
   if(t.closest&&t.closest("a.logo")){st.view="card";if(location.hash==="#/"||location.hash===""){rows();scrollTo(0,0)}}
   if(t.dataset.view){st.view=t.dataset.view;rows();return}
-  {const b=t.closest&&t.closest("[data-og],[data-ogv]");if(b){if(b.dataset.og!==undefined){st.og=b.dataset.og;st.ogv=""}else st.ogv=b.dataset.ogv;rows();return}}
+  {const b=t.closest&&t.closest("[data-og],[data-ogv]");if(b){if(b.dataset.og!==undefined){st.og=b.dataset.og;st.ogv=[]}else{const v=b.dataset.ogv,a=st.ogv||[];st.ogv=v===""?[]:a.includes(v)?a.filter(x=>x!==v):[...a,v]}rows();return}}
   const rsE=t.closest&&t.closest("[data-rs]");if(rsE){const k=rsE.dataset.rs;st.rs=st.rs.k===k?{k,d:-st.rs.d}:{k,d:1};rows();return}
   if(t.id==="rsgrp"){st.grp=t.checked;rows();return}
   if(t.dataset.jumpv){e.preventDefault();document.getElementById("vg-"+t.dataset.jumpv)?.scrollIntoView({behavior:"smooth"});return}
