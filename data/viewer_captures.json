@@ -1,0 +1,226 @@
+{
+  "captured_at": "2026-12-15",
+  "description": "기존 검사와 분석 결과의 maiLink 표시 화면. 새 AI 분석을 실행하지 않음. 임상 사례 여부 및 사이트 기재 버전과의 동일 여부 미확인.",
+  "captures": [
+    {
+      "product_id": "508",
+      "product": "mai:BoneAge",
+      "vendor": "마이허브",
+      "file": "viewer/maihub-boneage-viewer.jpg",
+      "caption": "maiLink 실제 뷰어 · mai:BoneAge · 골연령 비교·예측키 패널 · 임상 사례 여부 미확인",
+      "source": "maiLink 시연 환경에서 직접 캡처",
+      "captured_at": "2026-12-15",
+      "capture_type": "viewer",
+      "is_mock": false
+    },
+    {
+      "product_id": "768",
+      "product": "Lunit INSIGHT CXR",
+      "vendor": "루닛",
+      "file": "viewer/lunit-cxr-combined.jpg",
+      "caption": "maiLink 실제 뷰어 · Lunit INSIGHT CXR · Combined 영상·소견별 점수. Evaluation purpose 표기 유지 · 임상 사례 여부 미확인",
+      "source": "maiLink 시연 환경에서 직접 캡처",
+      "captured_at": "2026-12-15",
+      "capture_type": "viewer",
+      "is_mock": false
+    },
+    {
+      "product_id": "854",
+      "product": "Lunit INSIGHT MMG",
+      "vendor": "루닛",
+      "file": "viewer/lunit-mmg-combined.jpg",
+      "caption": "maiLink 실제 뷰어 · Lunit INSIGHT MMG · 통합 히트맵. Not for clinical use 표기 유지 · 임상 사례 여부 미확인",
+      "source": "maiLink 시연 환경에서 직접 캡처",
+      "captured_at": "2026-12-15",
+      "capture_type": "viewer",
+      "is_mock": false
+    },
+    {
+      "product_id": "236",
+      "product": "AVIEW CAC",
+      "vendor": "코어라인소프트",
+      "file": "viewer/coreline-aview-cac-viewer.jpg",
+      "caption": "maiLink 실제 뷰어 · AVIEW CAC · CT·혈관별 석회화 점수. 상단 일부는 식별정보 제외를 위해 잘림 · 임상 사례 여부 미확인",
+      "source": "maiLink 시연 환경에서 직접 캡처",
+      "captured_at": "2026-12-15",
+      "capture_type": "viewer",
+      "is_mock": false
+    },
+    {
+      "product_id": "256",
+      "product": "AVIEW LCS",
+      "vendor": "코어라인소프트",
+      "file": "viewer/coreline-aview-lcs-results.jpg",
+      "caption": "maiLink 실제 뷰어 · AVIEW LCS · 결절별 크기·분류 결과 패널 · 임상 사례 여부 미확인",
+      "source": "maiLink 시연 환경에서 직접 캡처",
+      "captured_at": "2026-12-15",
+      "capture_type": "viewer",
+      "is_mock": false
+    },
+    {
+      "product_id": "493",
+      "product": "Medical Insight-ICH",
+      "vendor": "퍼플에이아이",
+      "file": "viewer/purpleai-ich-heatmap.jpg",
+      "caption": "maiLink 실제 뷰어 · Medical Insight-ICH · 뇌출혈 히트맵 단면. 화면의 모델 SKH-BCH-001 v2.1.10 · 임상 사례 여부 미확인",
+      "source": "maiLink 시연 환경에서 직접 캡처",
+      "captured_at": "2026-12-15",
+      "capture_type": "viewer",
+      "is_mock": false
+    },
+    {
+      "product_id": "456",
+      "product": "Medical Insight-LVO (Infarct)",
+      "vendor": "퍼플에이아이",
+      "file": "viewer/purpleai-infarct-heatmap.jpg",
+      "caption": "maiLink 실제 뷰어 · Medical Insight-LVO (Infarct) · Infarct 결과 단면. 화면의 모델 SKH-BCI-001 v1.2.0. 사이트 제품과 버전 동일 여부 미확인 · 임상 사례 여부 미확인",
+      "source": "maiLink 시연 환경에서 직접 캡처",
+      "captured_at": "2026-12-15",
+      "capture_type": "viewer",
+      "is_mock": false
+    },
+    {
+      "product_id": "293",
+      "product": "CadAI-B",
+      "vendor": "빔웍스",
+      "file": "viewer/beamworks-cadai-b-heatmap.jpg",
+      "caption": "maiLink 실제 뷰어 · CadAI-B · 초음파 히트맵·장단축·결과 패널 · 임상 사례 여부 미확인",
+      "source": "maiLink 시연 환경에서 직접 캡처",
+      "captured_at": "2026-12-15",
+      "capture_type": "viewer",
+      "is_mock": false
+    },
+    {
+      "product_id": "531",
+      "product": "닥터아이 X-EYE",
+      "vendor": "파이헬스케어",
+      "file": "viewer/pie-xeye-fundus-viewer.jpg",
+      "caption": "maiLink 실제 뷰어 · 닥터아이 X-EYE · 양안 영상·질환별 검출 결과 · 임상 사례 여부 미확인",
+      "source": "maiLink 시연 환경에서 직접 캡처",
+      "captured_at": "2026-12-15",
+      "capture_type": "viewer",
+      "is_mock": false
+    },
+    {
+      "product_id": "941",
+      "product": "Wisky",
+      "vendor": "아크",
+      "file": "viewer/ark-wisky-fundus-viewer.jpg",
+      "caption": "maiLink 실제 뷰어 · Wisky · 양안 영상·당뇨망막병증·녹내장 결과 · 임상 사례 여부 미확인",
+      "source": "maiLink 시연 환경에서 직접 캡처",
+      "captured_at": "2026-12-15",
+      "capture_type": "viewer",
+      "is_mock": false
+    },
+    {
+      "product_id": "686",
+      "product": "XAIMED Retina AI DL-FAS",
+      "vendor": "자이메드",
+      "file": "viewer/xaimed-dl-fas-viewer.jpg",
+      "caption": "maiLink 실제 뷰어 · XAIMED Retina AI DL-FAS · 양안 영상·심혈관 위험 설명 패널 · 임상 사례 여부 미확인",
+      "source": "maiLink 시연 환경에서 직접 캡처",
+      "captured_at": "2026-12-15",
+      "capture_type": "viewer",
+      "is_mock": false
+    },
+    {
+      "product_id": "536",
+      "product": "Pine-DXC",
+      "vendor": "신라시스템",
+      "file": "viewer/silla-pinedx-measurements.jpg",
+      "caption": "maiLink 실제 뷰어 · Pine-DXC · PineDX 화면의 척추 계측선·각도 · 임상 사례 여부 미확인",
+      "source": "maiLink 시연 환경에서 직접 캡처",
+      "captured_at": "2026-12-15",
+      "capture_type": "viewer",
+      "is_mock": false
+    },
+    {
+      "product_id": "653",
+      "product": "SmartECG-CV Risk",
+      "vendor": "딥카디오",
+      "file": "viewer/deepcardio-cv-risk-report.jpg",
+      "caption": "maiLink 뷰어 · 저장 리포트 · SmartECG-CV Risk · 뷰어에 저장된 ECG·CV Risk 결과 리포트 · 임상 사례 여부 미확인",
+      "source": "maiLink 시연 환경에서 직접 캡처",
+      "captured_at": "2026-12-15",
+      "capture_type": "report",
+      "is_mock": false
+    },
+    {
+      "product_id": "1",
+      "product": "SmartECG-EF",
+      "vendor": "딥카디오",
+      "file": "viewer/deepcardio-ef-report.jpg",
+      "caption": "maiLink 뷰어 · 저장 리포트 · SmartECG-EF · 뷰어에 저장된 ECG·EF 위험·추이 리포트 · 임상 사례 여부 미확인",
+      "source": "maiLink 시연 환경에서 직접 캡처",
+      "captured_at": "2026-12-15",
+      "capture_type": "report",
+      "is_mock": false
+    },
+    {
+      "product_id": "309",
+      "product": "SmartECG-AFrisk",
+      "vendor": "딥카디오",
+      "file": "viewer/deepcardio-af-risk-report.jpg",
+      "caption": "maiLink 뷰어 · 저장 리포트 · SmartECG-AFrisk · 뷰어에 저장된 AF 위험 리포트. 64.6%와 Low가 함께 표시됨. 해석·수정하지 않고 그대로 캡처 · 임상 사례 여부 미확인",
+      "source": "maiLink 시연 환경에서 직접 캡처",
+      "captured_at": "2026-12-15",
+      "capture_type": "report",
+      "is_mock": false
+    },
+    {
+      "product_id": "655",
+      "product": "Selvy Checkup",
+      "vendor": "셀바스AI",
+      "file": "viewer/selvas-selvy-checkup-report.jpg",
+      "caption": "maiLink 뷰어 · 저장 리포트 · Selvy Checkup · 건강나이·질환별 위험 리포트 · 임상 사례 여부 미확인",
+      "source": "maiLink 시연 환경에서 직접 캡처",
+      "captured_at": "2026-12-15",
+      "capture_type": "report",
+      "is_mock": false
+    },
+    {
+      "product_id": "656",
+      "product": "ANRISK",
+      "vendor": "탈로스",
+      "file": "viewer/talos-anrisk-report.jpg",
+      "caption": "maiLink 뷰어 · 저장 리포트 · ANRISK · 뇌동맥류 위험 리포트. 검사목록 Average Risk와 본문 Higher가 달라 확인 필요 · 임상 사례 여부 미확인",
+      "source": "maiLink 시연 환경에서 직접 캡처",
+      "captured_at": "2026-12-15",
+      "capture_type": "report",
+      "is_mock": false
+    },
+    {
+      "product_id": "9002",
+      "product": "The A TELE&EOS",
+      "vendor": "엠에이아이티",
+      "file": "viewer/mait-tele-viewer.jpg",
+      "caption": "maiLink 실제 뷰어 · The A TELE&EOS · 하지 정렬 계측. 익명화된 표시 자료이며 실제 임상 사례 여부 미확인 · 임상 사례 여부 미확인",
+      "source": "maiLink 시연 환경에서 직접 캡처",
+      "captured_at": "2026-12-15",
+      "capture_type": "viewer",
+      "is_mock": false
+    },
+    {
+      "product_id": "9003",
+      "product": "The A F&A",
+      "vendor": "엠에이아이티",
+      "file": "viewer/mait-foot-ankle-viewer.jpg",
+      "caption": "maiLink 실제 뷰어 · The A F&A · 발·발목 계측. 익명화된 표시 자료이며 실제 임상 사례 여부 미확인 · 임상 사례 여부 미확인",
+      "source": "maiLink 시연 환경에서 직접 캡처",
+      "captured_at": "2026-12-15",
+      "capture_type": "viewer",
+      "is_mock": false
+    },
+    {
+      "product_id": "893",
+      "product": "The A DDH",
+      "vendor": "엠에이아이티",
+      "file": "viewer/mait-ddh-MOCK-viewer.jpg",
+      "caption": "MOCK · 시연 데이터 · The A DDH · MOCK_DDH_STILL_01 시연 데이터. 실제 임상 사례로 표시하면 안 됨. 목록 요약과 뷰어 계측값도 다름",
+      "source": "maiLink 시연 환경에서 직접 캡처",
+      "captured_at": "2026-12-15",
+      "capture_type": "mock",
+      "is_mock": true
+    }
+  ]
+}
