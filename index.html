@@ -302,6 +302,7 @@ header.top .logo small{display:none}}
 .rest .clp.open{display:block;-webkit-line-clamp:unset}
 .rest .clp:not(.open):hover{color:var(--pri)}
 .rest .rgb{margin-right:3px}
+.rtc{display:inline-block;font-size:11.5px;font-weight:700;padding:2px 8px;border-radius:6px;margin-right:4px}.rtc.r1{background:#e3f1ee;color:#0f6b63}.rtc.r2{background:#e9eef7;color:#1f3a68}.rtc.r3{background:#f1f1f1;color:#666}.rtd{display:block;font-weight:400;font-size:12px;color:var(--fg2);margin-top:3px}
 .dfl{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}.df{font-size:11.5px;padding:1px 7px;border-radius:10px;border:1px solid var(--line);font-weight:600}.df.o{background:#e6f4ea;color:#1e7b34;border-color:#b7dfc1}.df.x{background:#fbeaea;color:#b3261e;border-color:#efc3c0}.df.u{color:var(--fg2);opacity:.7}
 .rest thead th{position:sticky;top:0;z-index:2}.rest thead tr.grp th{top:0;font-size:12px;letter-spacing:.04em}.rest thead tr:nth-child(2) th{top:30px}
 .rest thead tr.grp th.g1{background:#e8f4f2;color:#0f6b63;border-bottom:2px solid var(--acc)}.rest thead tr.grp th.g2{background:#e9eef7;color:var(--pri);border-bottom:2px solid var(--pri)}
@@ -430,6 +431,13 @@ function ftl(s){const t=sTxt(s);
 const best=p=>{const S=(p.evidence.studies||[]);const d=S.map(dtype).sort((a,b)=>DT[a][0]-DT[b][0])[0]||null;
   const f=Math.max(0,...S.filter(x=>dtype(x)!=="VND").map(ftl).filter(Boolean));return{d,f:f||null}};
 const DKo=d=>DT[d][1].replace(/\s*\(.*\)$/,""),DEn=d=>(DT[d][1].match(/\((.*)\)$/)||[])[1]||"";
+const RT={CLN:[1,"Clinical research","사람(환자·판독의)을 대상으로 실제 진료·검진·판독 환경에서 진행한 연구"],TEC:[2,"Technical research","딥러닝 모델 개발·성능 검증 등 기술적 우수성을 평가한 연구 (주로 기존 영상 데이터)"],OTH:[3,"기타 자료","리뷰·총설, 규제기관 제출 자료, 제조사 발표·보도"]};
+const rtype=s=>{const d=dtype(s),t=[s.design,s.title,s.plain].filter(Boolean).join(" ");
+ if(d==="VND"||d==="REG"||/리뷰|총설|\breview\b|narrative|perspective|editorial/i.test((s.design||"")+" "+(s.title||""))&&!/systematic|체계적|메타|meta-analysis/i.test((s.design||"")+(s.title||"")))return"OTH";
+ if(d==="RCT"||d==="PRO"||d==="META")return"CLN";
+ if(/판독자|판독의|reader|실제\s*(임상|진료|도입|환경)|real-?world|도입\s*(전후|후)|before.{0,10}after|workflow|진료\s*흐름|turnaround|환자\s*결과|outcome|생존|사망|재원|implementation|clinical (practice|deployment|use)/i.test(t))return"CLN";
+ return"TEC"};
+const rChip=s=>{const r=rtype(s);return`<span class="rtc r${RT[r][0]}" title="${esc(RT[r][2])}">${RT[r][1]}</span>`};
 const dChip=d=>d?`<span class="dtc d${DT[d][0]}" title="${esc(DEn(d))}">${DKo(d)}</span>`:`<span class="dash">${NA}</span>`;
 const fChip=f=>"";
 const M=p=>p.evidence.metrics||{};
@@ -611,7 +619,7 @@ function kv(rows){rows=rows.filter(([l,v])=>has(v)&&v!==false);return`<dl class=
 let EG="design";
 const indep=s=>/독립|independent|외부/i.test((s.design||"")+(s.title||""))&&!s.vendor;
 function evSum(S){
-  const dc=Object.keys(DT).map(k=>[k,S.filter(s=>dtype(s)===k).length]);
+  const dc=Object.keys(RT).map(k=>[k,S.filter(s=>rtype(s)===k).length]);
   const fc=[1,2,3,4,5,6].map(k=>[k,S.filter(s=>ftl(s)===k&&dtype(s)!=="VND").length]);
   const yrs=S.map(s=>parseInt(s.year)).filter(Boolean);
   const box=(t,b)=>`<div class="esb"><h5>${t}</h5>${b}</div>`;
@@ -619,18 +627,18 @@ function evSum(S){
   const md=Math.max(1,...dc.map(x=>x[1])),mf=Math.max(1,...fc.map(x=>x[1]));
   return`<div class="esum">
     ${box("한눈에",`<div class="ek"><div><b>${S.length}</b><span>전체 연구·자료</span></div><div><b>${S.filter(s=>!s.vendor&&dtype(s)!=="VND").length}</b><span>논문·공식 자료</span></div><div><b>${S.filter(indep).length}</b><span>독립·외부 검증</span></div><div><b>${yrs.length?Math.min(...yrs)+"–"+Math.max(...yrs):"—"}</b><span>출판 연도</span></div></div>`)}
-    ${box("연구 설계별",dc.map(([k,n])=>row(`${DKo(k)}<small class="en">${esc(DEn(k))}</small>`,n,md,"d"+DT[k][0])).join(""))}
+    ${box("연구 유형별",dc.map(([k,n])=>row(`${RT[k][1]}<small class="en">${esc(RT[k][2])}</small>`,n,md,"d"+RT[k][0])).join(""))}
   </div>
-  <div class="egs">정렬 기준 ${[["design","연구 설계"],["year","연도"],["src","근거 출처"],["ver","버전"],["table","표로 보기"]].map(([v,t])=>`<button data-eg="${v}" class="${EG===v?"on":""}">${t}</button>`).join("")}</div>`}
+  <div class="egs">정렬 기준 ${[["design","연구 유형"],["year","연도"],["src","근거 출처"],["ver","버전"],["table","표로 보기"]].map(([v,t])=>`<button data-eg="${v}" class="${EG===v?"on":""}">${t}</button>`).join("")}</div>`}
 function evGroup(S,p){
   if(EG==="table")return`<div class="tbl"><table class="etab"><thead><tr><th>연도</th><th>제목</th><th>학술지·출처</th><th>설계</th><th>규모</th><th>주요 결과</th></tr></thead><tbody>${[...S].sort((a,b)=>(parseInt(b.year)||0)-(parseInt(a.year)||0)).map(s=>`<tr><td>${esc(s.year||"")}</td><td>${s.url?`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a>`:esc(s.title)}</td><td>${esc(s.venue||"")}</td><td>${dChip(dtype(s))}</td><td>${esc(s.n||"")}</td><td class="hl">${esc(s.result||"")}</td></tr>`).join("")}</tbody></table></div>`;
   if(EG==="ver"&&!S.some(s=>s.version))return S.map(study).join("")+`<div class="empty" style="padding:6px 0">이 제품은 버전별 정보가 아직 없습니다.</div>`;
   if(EG==="ver")return byVer(S);
-  const key={design:s=>{const d=dtype(s);return[DT[d][0],DT[d][1]]},ft:s=>{const f=dtype(s)==="VND"?null:ftl(s);return f?[7-f,"FT"+f+" · "+FTL[f]]:[9,"효능 단계 미분류"]},
+  const key={design:s=>{const r=rtype(s);return[RT[r][0],RT[r][1]]},ft:s=>{const f=dtype(s)==="VND"?null:ftl(s);return f?[7-f,"FT"+f+" · "+FTL[f]]:[9,"효능 단계 미분류"]},
     year:s=>{const y=parseInt(s.year);return y?[-y,y+"년"]:[9999,"연도 미상"]},
     src:s=>s.vendor||dtype(s)==="VND"?[3,"제조사 발표·보도 (Manufacturer data · Press)"]:indep(s)?[1,"독립·외부 검증"]:[2,"논문·공식 자료 (제조사 참여 가능)"]}[EG];
   const g={};S.forEach(s=>{const [o,l]=key(s);(g[l]=g[l]||{o,a:[]}).a.push(s)});
-  return Object.entries(g).sort((a,b)=>a[1].o-b[1].o).map(([l,{a}])=>`<h4 class="vg">${esc(l)} <span>${a.length}건</span></h4>${a.map(study).join("")}`).join("")}
+  return Object.entries(g).sort((a,b)=>a[1].o-b[1].o).map(([l,{a}])=>`<h4 class="vg">${esc(l)} <span>${a.length}건</span>${EG==="design"?`<small class="rtd">${esc((Object.values(RT).find(x=>x[1]===l)||[])[2]||"")}</small>`:""}</h4>${a.map(study).join("")}`).join("")}
 const CTK={COHORT:"코호트",CASE_CONTROL:"환자-대조군",CASE_ONLY:"증례",CROSS_SECTIONAL:"단면",OTHER:"기타",RETROSPECTIVE:"후향",PROSPECTIVE:"전향",SINGLE_GROUP:"단일군",PARALLEL:"평행군",CROSSOVER:"교차",FACTORIAL:"요인",SEQUENTIAL:"순차",NONE:"눈가림 없음 (공개)",SINGLE:"단일 눈가림",DOUBLE:"이중 눈가림",TRIPLE:"삼중 눈가림",QUADRUPLE:"사중 눈가림",DIAGNOSTIC:"진단",SCREENING:"선별",TREATMENT:"치료",PREVENTION:"예방",HEALTH_SERVICES_RESEARCH:"보건의료 서비스",SUPPORTIVE_CARE:"지지 요법",BASIC_SCIENCE:"기초 과학",ACTUAL:"실제",ESTIMATED:"예정"};
 const ck=v=>v?(CTK[v]||v):null;
 function ctBlock(L){if(!L||!L.length)return"";
@@ -688,7 +696,7 @@ function study(s){
   const ver=s.version?esc(s.version)+(s.version_detail&&s.version_detail!==s.version?` (${esc(s.version_detail)})`:""):null;
   const row=(k,v)=>v==null||v===""?"":`<dt>${k}</dt><dd>${v}</dd>`;
   return`<div class="st ctc"><div class="top"><h3>${s.url?`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)} ↗</a>`:esc(s.title)}</h3><span class="chip${s.vendor?" vd":""}">${esc(src.split(" · ")[0])}</span></div>
-  <dl class="ctd">${row("학술지·출처",[s.venue,s.year].filter(has).map(esc).join(" · "))}${row("연구 설계",`${dChip(dtype(s))}${has(s.design)?` <span class="ius" style="display:inline">${esc(s.design)}</span>`:""}${dFlags(s)}`)}${row("대상자 수",has(s.n)?esc(s.n):null)}${row("제품 버전",ver)}${has(s.plain)?"":row("주요 결과",has(s.result)?esc(s.result):null)}${row("논문 요약",has(s.plain)?esc(s.plain):null)}${row("한계",has(s.expert)?`<span class="exn">${esc(s.expert)}</span>`:null)}${row("자료 구분",esc(src))}${row("원문",s.url?`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.url.replace(/^https?:\/\//,"").slice(0,70))} ↗</a>`:null)}</dl></div>`;
+  <dl class="ctd">${row("학술지·출처",[s.venue,s.year].filter(has).map(esc).join(" · "))}${row("연구 설계",`${rChip(s)}${has(s.design)?` <span class="ius" style="display:inline">${esc(s.design)}</span>`:""}${dFlags(s)}`)}${row("대상자 수",has(s.n)?esc(s.n):null)}${row("제품 버전",ver)}${has(s.plain)?"":row("주요 결과",has(s.result)?esc(s.result):null)}${row("논문 요약",has(s.plain)?esc(s.plain):null)}${row("한계",has(s.expert)?`<span class="exn">${esc(s.expert)}</span>`:null)}${row("자료 구분",esc(src))}${row("원문",s.url?`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.url.replace(/^https?:\/\//,"").slice(0,70))} ↗</a>`:null)}</dl></div>`;
 }
 function detail(p){
   const g=p.general,t=p.technical,e=p.evidence,r=p.regulatory,l=lvOf(p),S=e.studies||[],T=e.trials||[];
