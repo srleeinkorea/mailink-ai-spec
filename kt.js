@@ -123,10 +123,13 @@ function ktTraining(p){
  const t=p.technical,S=t.training_src||[];
  return S.length?S.map(x=>`<div class="training-item">${x.basis_label?`<b>${esc(x.basis_label)}</b><br>`:''}${ktText(x.v)}<div class="ius">${x.url?`<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.src)} ↗</a>`:esc(x.src||'출처 확인 필요')}${x.yr?' · '+esc(x.yr)+'년':''}${x.yb?' · '+esc(x.yb):''}</div></div>`).join(''):'확인 필요';
 }
+/* GP 방식 골연령 모델 설명. 마우스를 올리거나 눌러서 본다. */
+const KT_GP='왼손과 손목 X-ray를 성별·나이별 표준 영상을 모은 도감(Greulich-Pyle 도감)과 비교해, 가장 비슷한 영상의 나이를 골연령으로 정하는 방식입니다.\n골연령 모델: 이 방식으로 골연령이 매겨진 X-ray를 학습해, 새 영상의 골연령을 추정하는 AI입니다.\n참고: 도감은 20세기 전반 미국 아동의 영상을 바탕으로 만들어져, 한국 소아의 실제 나이와 차이가 날 수 있습니다.';
+function ktGp(v){return has(v)?ktText(v).replace(/Greulich-Pyle \(GP\) 방식의 골연령 모델|GP 방식/,m=>`<span class="gl" tabindex="0" data-tip-t="${m}" data-tip="${esc(KT_GP)}">${m}</span>`):v;}
 function ktSpec(p){
  const t=p.technical,r=p.regulatory,g=p.general,LM=t.limits||{};
  return kv([
- ['사용목적',r.intended_use||g.task],['대상',ktSub([['질환',g.disease],['연령',t.age],['환자군',t.population]]),1,LM.population],
+ ['사용목적',ktGp(r.intended_use||g.task),1],['대상',ktSub([['질환',g.disease],['연령',t.age],['환자군',t.population]]),1,LM.population],
  ['입력',ktSub([['검사',g.input_data],['형식',t.input_format,1]]),1],['입력 항목',inItems(t.input_items),1],
  ['출력',ktLines(t.output),1,LM.output],['처리 시간',ktLines(t.processing_time),1,LM.processing_time],
  ['알고리즘',algoV(p)||'확인 필요',1,LM.algorithm],['학습 데이터',ktTraining(p),1,LM.training],
@@ -208,7 +211,7 @@ function detail(p){
  const coreMetric=M(p).auroc_display?'AUROC '+M(p).auroc_display:tiles[0]?tiles[0].k+' '+tiles[0].v:'';
  const headline=l==='E'?`성능 근거 미확인 · 참고자료 ${ktOther(p).length}건`:(tiles.length?`${coreMetric} · ${(f.refs?.[0]?.t||'대상 확인 필요').split('(')[0]} · ${f.refs?.[0]?.src||'기준 확인 필요'}`:e.headline||'핵심 결과 확인 필요');
  const sections=[['tech','Spec',ktSpec(p)],['access','인증·급여',ktAccess(p)],['ev','근거',ktEvidence(p)],['src','출처',srcTable(srcList(p,e.studies||[]))+ktPending(p)]];
- app.innerHTML=`<div class="wrap kt-detail"><div class="crumb"><a href="#/">마이링크 연동 AI</a> / ${esc(p.product)}</div><section class="kt-intro" id="s-intro"><div class="dh"><div><span class="ius">${esc(p.category)}</span><h1>${esc(p.product)}</h1><div class="co">${vLink(p.vendor)}</div><p class="psl">${ktText(g.summary_line||g.task||'제품 설명 확인 필요')}</p><dl class="psum"><dt>입력</dt><dd>${ktText(g.input_data||'확인 필요')}</dd><dt>출력</dt><dd>${ktText(t.output||'확인 필요')}</dd></dl></div><aside class="evbox compact-evidence"><div class="t">${lvBadge(l)}<div>근거 수준 ${l}<small>${l==='E'?'성능 근거 미확인':LV[l]}</small></div></div><p>${ktText(headline)}</p></aside></div>${productGallery(p)||'<p>제품 화면 확인 필요</p>'}</section>
+ app.innerHTML=`<div class="wrap kt-detail"><div class="crumb"><a href="#/">마이링크 연동 AI</a> / ${esc(p.product)}</div><section class="kt-intro" id="s-intro"><div class="dh"><div><span class="ius">${esc(p.category)}</span><h1>${esc(p.product)}</h1><div class="co">${vLink(p.vendor)}</div><p class="psl">${ktGp(g.summary_line||g.task||'제품 설명 확인 필요')}</p><dl class="psum"><dt>입력</dt><dd>${ktText(g.input_data||'확인 필요')}</dd><dt>출력</dt><dd>${ktText(t.output||'확인 필요')}</dd></dl></div><aside class="evbox compact-evidence"><div class="t">${lvBadge(l)}<div>근거 수준 ${l}<small>${l==='E'?'성능 근거 미확인':LV[l]}</small></div></div><p>${ktText(headline)}</p></aside></div>${productGallery(p)||'<p>제품 화면 확인 필요</p>'}</section>
  <nav class="tabs" id="tabs"><a href="#" data-jump="intro">제품 소개</a>${sections.map(([k,title])=>`<a href="#" data-jump="${k}">${title}</a>`).join('')}</nav>${sections.map(([k,title,html])=>`<section class="ds" id="s-${k}"><h2>${title}</h2>${html}</section>`).join('')}<p><a href="#/">← 목록으로</a></p></div>`;
  const ss=[...document.querySelectorAll('.kt-intro,.kt-detail>.ds,.kt-detail .ds')],links=[...document.querySelectorAll('#tabs a')];
  const io=new IntersectionObserver(entries=>entries.forEach(x=>{if(x.isIntersecting)links.forEach(a=>a.classList.toggle('on','s-'+a.dataset.jump===x.target.id))}),{rootMargin:'-60px 0px -65% 0px'});ss.forEach(x=>io.observe(x));
