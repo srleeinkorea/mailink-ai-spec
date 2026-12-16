@@ -49,13 +49,13 @@
 .spec-table thead th{position:sticky;top:0;z-index:3;background:var(--pri);color:#fff;font-weight:600;white-space:nowrap}
 :root[data-theme=dark] .spec-table thead th{background:var(--sec);color:var(--fg)}
 .spec-table tbody .c-prod{position:static;background:var(--sec);color:var(--fg);font-weight:400}
-.spec-table .c-prod{width:19%}.spec-table .p-ti{width:22%}.spec-table .p-jo{width:10.5%}.spec-table .p-yr{width:46px;white-space:nowrap}.spec-table .p-ty{width:8%}.spec-table .p-n{width:11%}.spec-table .p-ln{width:56px}
+.spec-table .c-prod{width:18%}.spec-table .p-ti{width:20%}.spec-table .p-jo{width:10%}.spec-table .p-yr{width:44px;white-space:nowrap}.spec-table .p-ap{width:9.5%}.spec-table .p-n{width:10%}.spec-table .p-li{width:16%}
 .spec-table td.p-ti{font-weight:600}
 .prod{position:sticky;top:42px}
 .prod-n{display:block;font-size:14px;font-weight:700;line-height:1.4;margin-bottom:6px}
 .prod dl{margin:0;font-size:11.5px}.prod dl>div{display:grid;grid-template-columns:54px minmax(0,1fr);gap:6px;padding:2px 0}
 .prod dt{color:var(--fg3)}.prod dd{margin:0}.prod dd b{font-size:13px}.prod dd small{margin-left:5px;font-size:11px;color:var(--fg3)}
-.spec-none{color:var(--fg3)}.spec-none .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.spec-none{color:var(--fg3)}.vertical-spec .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 .spec-more button{border:1px solid var(--line2);background:var(--card);color:var(--fg);border-radius:6px;padding:5px 12px;font-size:12px;cursor:pointer}
 .spec-table .p-ln .ius{white-space:normal;font-size:11px}
 .spec-wrap{position:relative}
@@ -64,3 +64,8 @@
 .vtbl .spec-table{min-width:900px}.spec-table thead th{position:static}
 .spec-table .c-prod{width:190px}.prod{position:static}
 }
+.jif{display:table;max-width:100%;margin-top:4px;padding:0 6px;border:1px solid var(--line2);border-radius:4px;font-size:11px;font-weight:600;white-space:normal}.jif.none{border:0;padding:0;font-weight:400;color:var(--fg3)}
+.p-ap>b{display:block;font-weight:600;margin-bottom:3px}.ap{display:block;white-space:nowrap;color:var(--fg3)}.ap.o{color:var(--acc);font-weight:600}.ap.x{color:var(--fg2)}
+.spec-table td.p-li{font-size:11.5px;color:var(--fg2)}.coi{display:block;margin-top:4px}
+.kt-metrics .m-range{display:block;font-size:11px;line-height:1.4;color:var(--fg2);white-space:normal}
+.pc .rt .kt-metrics .m-range{font-size:10.5px}

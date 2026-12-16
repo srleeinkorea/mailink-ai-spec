@@ -504,8 +504,8 @@ footer{background:var(--sec);border-top:1px solid var(--line)}
 </div></footer>
 <div class="cmpbar" id="cmpbar"><span id="cmpTxt" style="font-size:13px"></span><button class="btn sm" id="cmpClr">해제</button><button class="btn sm pri" id="cmpGo">비교하기</button></div>
 
-<link rel="stylesheet" href="kt.css?v=20261217-spec3">
-<script src="kt.js?v=20261217-spec3"></script>
+<link rel="stylesheet" href="kt.css?v=20261217-spec4">
+<script src="kt.js?v=20261217-spec4"></script>
 <link rel="stylesheet" href="updates.css?v=20261217-rollback">
 <script src="updates.js?v=20261217-rollback"></script>
 <script>
@@ -831,7 +831,7 @@ function rows(){
       <div class="rt">
         <div class="ev">${lvBadge(lvOf(p))} ${lvOf(p)==="E"?`성능 근거 미확인 · 참고자료 ${ktOther(p).length}건`:`근거 ${lvOf(p)} · 논문 ${ktPapers(p).length}건`}</div><div class="chips" style="margin:0">${dChip(best(p).d)}${fChip(best(p).f)}</div>
         ${mx(p)}${aucLine(p)||(has(M(p).other)?`<div class="mo">${esc(M(p).other)}${M(p).vendor?" (회사 발표)":""}</div>`:has(M(p).auroc)?"":`<div class="mo dash">성능 지표 ${NA}</div>`)}
-        <div class="rb">${ktBadges(p)}<span>⏱ ${has(p.technical.processing_time)?esc(p.technical.processing_time):NA}</span></div>
+        <div class="rb">${ktBadges(p)}${has(p.technical.processing_time)?`<span title="처리 시간: ${esc(p.technical.processing_time)}">⏱ ${esc(ktShortTime(p.technical.processing_time))}</span>`:""}</div>
       </div></article>`};
   const OG={part:["분야별",p=>p.category||"기타"],mod:["모달리티별",modGroup],lv:["근거 수준별",p=>lvOf(p)+" · "+LV[lvOf(p)]],vendor:["제조사별",p=>p.vendor]};
   const gk=st.og||"",gf=OG[gk];

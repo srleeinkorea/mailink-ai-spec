@@ -12,11 +12,25 @@ function ktBadges(p){
  if(/비해당/.test(p.regulatory.kr_status||''))return '<span class="reg-badge">의료기기 비해당</span>';
  return ['MFDS','CE','FDA'].map(k=>{const s=ktStatus(p,k);return `<span class="reg-badge ${s==='보유'?'held':s==='별도 품목'?'separate':''}" title="${k==='CE'&&s==='미확인'?'해당 제품의 인증 범위 미확인. 제조사 인증서만으로 보유로 표시하지 않습니다.':k==='FDA'&&s==='보유'?'공식 DB의 제품명·버전 기준. 현재 연동 버전과의 동일 여부는 상세 근거를 확인하세요.':''}">${k} · ${s}</span>`}).join('');
 }
+/* 같은 지표의 자료가 둘 이상이고 값이 다르면 지표 아래에 범위를 표시한다. */
+function ktTileRange(p,label){
+ const key=(String(label).match(/^(AUROC|민감도|특이도)/)||[])[1],R=(p.evidence.range_data?.records||[]).filter(x=>x.metric===key);
+ if(!key||!R.length)return '';
+ const v=R.flatMap(x=>x.values),lo=Math.min(...v),hi=Math.max(...v),pct=key==='AUROC'?'':'%',n=new Set(R.map(x=>(x.url||x.source).split('#')[0])).size;
+ return lo===hi?'':`<span class="m-range" title="확인된 자료 ${n}건의 최저~최고">범위 ${lo}~${hi}${pct}</span>`;
+}
+/* Overview용 짧은 처리 시간. 조건·출처는 상세 페이지의 원문을 따른다. */
+function ktShortTime(v){
+ let t=String(v||'').replace(/\([^)]*\)/g,' ').replace(/약|≈/g,' ').replace(/\s*[–~-]\s*/g,'~').replace(/초/g,' sec').replace(/분/g,' min');
+ if(/이내/.test(t))t=t.replace(/이내/g,'').replace(/(\d)/,'≤$1');
+ if(/슬라이스당/.test(t))t=t.replace(/슬라이스당/g,'')+'/slice';
+ return t.replace(/\s*\/\s*/g,'/').replace(/<\s+/g,'<').replace(/\s+/g,' ').trim();
+}
 function ktMetrics(p){
  const m=M(p),f=p.technical.perf||{},tiles=f.tiles||[];
  if(!tiles.length)return '<p class="ius">공개 성능 수치 확인 필요</p>';
  const label=m.auroc_display;
- return `<div class="kt-metrics">${label?`<div><small>AUROC</small><b>${esc(label)}</b></div>`:''}${tiles.filter(x=>!label||!/^AUROC/.test(x.k)).map(x=>`<div><small>${ktText(x.k)}</small><b>${ktText(x.v)}</b><sup>${x.r||''}</sup></div>`).join('')}</div>`;
+ return `<div class="kt-metrics">${label?`<div><small>AUROC</small><b>${esc(label)}</b>${ktTileRange(p,'AUROC')}</div>`:''}${tiles.filter(x=>!label||!/^AUROC/.test(x.k)).map(x=>`<div><small>${ktText(x.k)}</small><b>${ktText(x.v)}</b><sup>${x.r||''}</sup>${/~/.test(x.v)?'':ktTileRange(p,x.k)}</div>`).join('')}</div>`;
 }
 function ktMetricBasis(p){const x=p.technical.perf?.refs?.[0];return x?`<p class="ius metric-basis"><b>지표 기준</b> ${ktText(x.t)} · ${ktText(x.src)}</p>`:'';}
 function ktRanges(p){
@@ -117,6 +131,33 @@ function ktSpecPerf(p){
   other:sens.length||spec.length?'':T.slice(0,2).map(x=>`${ktText(x.k)} ${ktText(x.v)}`).join(' · ')
  };
 }
+/* 출판사·학회가 직접 공개한 Journal Impact Factor만 기재한다. [값, 연도, 출처] */
+const KT_JIF_RSNA='https://www.rsna.org/media/press/2026/2662',KT_JIF_ESR='https://journals.myesr.org/eur-radiol/news/impact-factor-2025/',KT_JIF_MDPI='https://www.mdpi.com/about/journals';
+const KT_JIF={
+ 'Radiology':[17.6,2025,KT_JIF_RSNA],'Radiology: Artificial Intelligence':[20.1,2025,KT_JIF_RSNA],'Radiology: Cardiothoracic Imaging':[4.5,2025,KT_JIF_RSNA],
+ 'European Radiology':[6.0,2025,KT_JIF_ESR],'Insights into Imaging':[5.6,2025,KT_JIF_ESR],'European Radiology Experimental':[4.7,2025,'https://journals.myesr.org/eur-radiol-exp/news/impact-factor-2025/'],
+ 'Scientific Reports':[4.9,2025,'https://www.nature.com/srep/journal-impact'],'npj Digital Medicine':[18.0,2025,'https://www.nature.com/npjdigitalmed/journal-impact'],'Nature Communications':[15.7,2024,'https://www.nature.com/ncomms/journal-information'],
+ 'Korean Journal of Radiology':[6.1,2025,'https://www.kjronline.org/'],'American Journal of Roentgenology':[7.4,2025,'https://ajronline.org/journal/ajr'],'European Journal of Radiology':[3.9,2025,'https://www.sciencedirect.com/journal/european-journal-of-radiology'],
+ 'The Lancet Digital Health':[25.7,2025,'https://www.thelancet.com/journals/landig/home'],'JAMA Network Open':[11.7,2025,'https://jamanetwork.com/journals/jamanetworkopen/pages/for-authors'],'JAMA Oncology':[23.9,2025,'https://www.wolterskluwer.com/ja-jp/solutions/ovid/jama-oncology-13521'],
+ 'Journal of the American College of Radiology':[5.3,2025,'https://www.acr.org/News-and-Publications/2026/jacr-impact-factor-increase'],'JMIR Medical Informatics':[5.0,2025,'https://blog.jmir.org/jmir-publications-reports-its-2025-journal-impact-factors-and-rankings'],
+ 'Diagnostics':[3.8,2025,KT_JIF_MDPI],'Cancers':[4.8,2025,KT_JIF_MDPI],'Journal of Clinical Medicine':[3.3,2025,KT_JIF_MDPI],'Sensors':[4.0,2025,KT_JIF_MDPI]
+};
+function ktJif(s){
+ const x=KT_JIF[String(s.venue||'').replace(/\s+20\d\d$/,'')];
+ return x?`<a class="jif" href="${x[2]}" target="_blank" rel="noopener" title="${x[1]}년 Journal Impact Factor · 출처 열기">IF ${x[0].toFixed(1)}${x[1]===2025?'':` (${x[1]})`}</a>`:'<span class="jif none">IF 미확인</span>';
+}
+/* 연구 설계 문구와 제목에 적힌 내용만 판정한다. 적혀 있지 않으면 미기재(–). */
+function ktAppraise(s){
+ const t=[s.design,s.title].filter(Boolean).join(' ');
+ const multi=/다기관|multi-?\s?(cent(er|re)|site)|([2-9]|\d{2,})\s*개\s*(기관|병원|건진센터)|\d개·[^ ]+ \d개 병원/i.test(t)?'o':/단일\s*기관|single[- ]?cent(er|re)/i.test(t)?'x':'u';
+ const ext=/외부\s*(검증|평가|데이터|기관|\()|external (validation|evaluation)/i.test(t)?'o':/내부\s*검증/.test(t)?'x':'u';
+ const m=(k,v)=>`<span class="ap ${v}">${{o:'○',x:'×',u:'–'}[v]} ${k}<i class="sr">${{o:' 해당',x:' 해당 없음',u:' 미기재'}[v]}</i></span>`;
+ return `<b>${ktDesign(s)}</b>${m('다기관',multi)}${m('외부 검증',ext)}`;
+}
+function ktTitleLink(s){const u=s.doi?'https://doi.org/'+s.doi:s.url;return u?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(s.title)} ↗</a>`:`${esc(s.title)} <small>원문 확인 필요</small>`;}
+function ktLimits(s){
+ return [s.expert?ktText(s.expert):'',s.coi?`<span class="coi"><b>이해관계</b> ${ktText(s.coi)}</span>`:''].filter(Boolean).join('')||'<span class="spec-none">—</span>';
+}
 function ktSpecMore(b){
  const g=b.closest('tbody'),open=b.getAttribute('aria-expanded')!=='true';
  g.querySelectorAll('tr[data-extra]').forEach(x=>x.hidden=!open);b.setAttribute('aria-expanded',String(open));
@@ -129,8 +170,8 @@ function ktSpecGroup(p){
  const src=r?.url?` <a href="${esc(r.url)}" target="_blank" rel="noopener" title="${ktText(r.t)} · ${ktText(r.src)}">출처 ↗</a>`:'';
  const info=`<th scope="rowgroup" class="c-prod" rowspan="${Math.max(S.length,1)+(more>0?1:0)}"><div class="prod"><a class="prod-n" href="#/p/${esc(p.id)}">${esc(p.product)}</a><dl>${row('회사',vLink(p.vendor))}${row('입력',txt(p.general.input_data))}${row('대상',txt(p.technical.population))}${row('출력',txt(p.technical.output))}${row('민감도',f.sens)}${row('위양성률',f.fpr)}${f.other?row('기타 지표',f.other):''}${src?row('수치',src):''}${row('논문',S.length+'건')}</dl></div></th>`;
  if(!S.length)return `<tbody><tr>${info}<td colspan="7" class="spec-none">등록된 논문 없음${o?` · <a href="#/p/${esc(p.id)}">기타 자료 ${o}건 보기</a>`:''}</td></tr></tbody>`;
- return `<tbody>${S.map((s,i)=>`<tr${i>=MAX?' data-extra hidden':''}>${i?'':info}<td class="p-ti">${esc(s.title)}</td><td>${ktText(s.venue||'확인 필요')}</td><td class="p-yr">${s.year||'—'}</td><td>${ktDesign(s)}</td><td>${ktText(s.n||s.subj||'확인 필요')}</td><td>${ktText(s.result||'확인 필요')}</td><td class="p-ln">${ktOriginal(s)}</td></tr>`).join('')}${more>0?`<tr class="spec-more"><td colspan="7"><button type="button" aria-expanded="false" data-n="${more}" onclick="ktSpecMore(this)">나머지 ${more}건 더 보기</button></td></tr>`:''}</tbody>`;
+ return `<tbody>${S.map((s,i)=>`<tr${i>=MAX?' data-extra hidden':''}>${i?'':info}<td class="p-ti">${ktTitleLink(s)}</td><td>${ktText(s.venue||'확인 필요')}${ktJif(s)}</td><td class="p-yr">${s.year||'—'}</td><td class="p-ap">${ktAppraise(s)}</td><td>${ktText(s.n||s.subj||'확인 필요')}</td><td>${ktText(s.result||'확인 필요')}</td><td class="p-li">${ktLimits(s)}</td></tr>`).join('')}${more>0?`<tr class="spec-more"><td colspan="7"><button type="button" aria-expanded="false" data-n="${more}" onclick="ktSpecMore(this)">나머지 ${more}건 더 보기</button></td></tr>`:''}</tbody>`;
 }
 function resView(L){
- return `<div class="vertical-spec"><p class="ius spec-note">위양성률은 공개된 특이도로 계산한 값입니다(100 − 특이도). 제품마다 평가 대상과 기준이 달라 수치로 제품 간 우열을 비교할 수 없습니다.</p><div class="spec-wrap"><table class="spec-table"><thead><tr>${[['제품','c-prod'],['논문명','p-ti'],['저널','p-jo'],['연도','p-yr'],['연구 유형','p-ty'],['대상','p-n'],['주요 결과','p-re'],['원문','p-ln']].map(([t,c])=>`<th scope="col" class="${c}">${t}</th>`).join('')}</tr></thead>${L.map(ktSpecGroup).join('')}</table></div></div>`;
+ return `<div class="vertical-spec"><p class="ius spec-note">위양성률은 공개된 특이도로 계산한 값입니다(100 − 특이도). 제품마다 평가 대상과 기준이 달라 수치로 제품 간 우열을 비교할 수 없습니다.<br>평가: ○ 해당 · × 해당 없음 · – 미기재(연구 설계 문구와 제목 기준). IF는 출판사·학회가 공개한 2025년 값이며 연도가 다르면 표시했습니다. 저널 단위 지표로, 개별 논문의 질을 뜻하지 않습니다.</p><div class="spec-wrap"><table class="spec-table"><thead><tr>${[['제품','c-prod'],['논문명','p-ti'],['저널 · IF','p-jo'],['연도','p-yr'],['평가','p-ap'],['대상','p-n'],['주요 결과','p-re'],['한계점','p-li']].map(([t,c])=>`<th scope="col" class="${c}">${t}</th>`).join('')}</tr></thead>${L.map(ktSpecGroup).join('')}</table></div></div>`;
 }
