@@ -21,3 +21,20 @@
 .paper-detail .ctd{grid-template-columns:minmax(0,1fr);gap:2px}
 .paper-detail .ctd dt{margin-top:8px}
 }
+
+/* Overview 근거·논문 칸: 지표를 가로로 배치하고 칸 폭에 맞춰 축소 */
+.pc{grid-template-columns:22px minmax(0,1fr) clamp(270px,29%,340px)}
+.pc .rt{min-width:0;align-self:start;overflow-wrap:anywhere}
+.pc .rt .kt-metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(76px,1fr));gap:6px;margin:4px 0}
+.pc .rt .kt-metrics>div{display:block;position:relative;min-width:0;padding:6px 8px}
+.pc .rt .kt-metrics small{display:block;font-size:11px;line-height:1.35}
+.pc .rt .kt-metrics b{font-size:16px;line-height:1.35}
+.pc .rt .kt-metrics sup{margin-left:2px;font-size:9px}
+.pc .rt p{margin:0;font-size:11.5px;line-height:1.5}
+.pc .rt .kt-range{margin:2px 0;padding:6px 10px}
+.pc .rt .kt-range>summary{font-size:12px}
+.pc .rt .kt-range p{margin:6px 0}
+@media(max-width:1000px){.pc{grid-template-columns:22px minmax(0,1fr)}.pc .rt{align-self:auto}.pc .rt .kt-metrics{grid-template-columns:repeat(auto-fill,minmax(96px,1fr))}}
+@media(max-width:600px){.pc{grid-template-columns:minmax(0,1fr);position:relative;padding:16px 0}.pc>.ck{position:absolute;right:4px;top:18px;z-index:2}.pc .rt{grid-column:1/-1}.pc-main{min-width:0}}
+.pc .gi dd{-webkit-line-clamp:unset;overflow:visible}
+@media(max-width:1000px){.pc .rt{border-left:0;padding-left:0}}
