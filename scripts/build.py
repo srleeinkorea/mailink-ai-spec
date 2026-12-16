@@ -373,6 +373,15 @@ def main():
                 x = {"type": "공개 자료 미확인", "note": "한국보건의료연구원 신의료기술평가보고서·평가 유예 신의료기술 현황에서 이 제품을 찾지 못함 (2026-12-16 조회)"}
         r["reimb"] = x
     # 학습 데이터 출처별 기준 연도: 식약처 허가사항은 허가·인증일, 논문은 게재 연도, 보고서는 발간 연도, 보도는 보도 연도
+    # 제조사 제공 자료·홈페이지 기반 최신 사양 (data/vendor_docs.yaml, review_fixes 이후 최종 반영)
+    vd = yaml.safe_load((ROOT / "data" / "vendor_docs.yaml").read_text(encoding="utf-8")) or {}
+    for p in products:
+        x = vd.get(str(p["id"])) or {}
+        for sec, kv in (x.get("set") or {}).items():
+            p.setdefault(sec, {}).update(kv)
+        if x.get("training_src_add"):
+            t = p.setdefault("technical", {})
+            t["training_src"] = (t.get("training_src") or []) + [dict(a) for a in x["training_src_add"]]
     mdate = {}
     for p in products:
         for rec in p["regulatory"].get("mfds_lookup") or []:

@@ -2765,9 +2765,9 @@
    "technical": {
     "input_format": "DICOM (.dcm), 정면 흉부 X-ray, PACS 자동 수신 (FDA K211733 기준)",
     "output": "흉부 주요 이상 소견 11종 + 결핵 위치 표시, 소견별 abnormality score(0~100)",
-    "output_format": "DICOM (Secondary Capture / GSPS, PACS 전송)",
-    "processing_time": "≈ 15–20 sec",
-    "population": "만 4세 이상 (CXR4, 제조사 기준)",
+    "output_format": "DICOM Secondary Capture · GSPS (PACS 전송). CXR4 정상 판별(Normal Flagging) 결과는 SC 'N' 표시, 정상 판독문은 Basic Text SR·Private tag·HL7 (제조사 CXR4 교육자료 2025-05)",
+    "processing_time": "약 5~20초 (영상 획득 → 결과 PACS 저장, 제조사 CXR3 요약본 2026-07)",
+    "population": "CXR4 만 4세 이상 (제조사 기준) · CXR3 만 14세 이상 영상으로 임상시험 수행 (사용자 매뉴얼 Rev.2, 2024-06)",
     "key_features": [
      "이상 소견 위치 표시(히트맵·윤곽)",
      "소견별 확률 점수",
@@ -2804,6 +2804,12 @@
       "url": "https://doi.org/10.1001/jamanetworkopen.2019.1095",
       "yr": "2019",
       "yb": "논문 게재 연도"
+     },
+     {
+      "v": "CXR3 v3.1.5.0: 공식 학습 데이터 25.4만 장 (관리 데이터 350만 장)",
+      "src": "제조사 CXR3 요약본 (2026-07)",
+      "yr": "2026",
+      "yb": "자료 연도"
      }
     ],
     "mfds_names": {
@@ -4922,11 +4928,11 @@
     ]
    },
    "technical": {
-    "input_format": "DBT DICOM (FDA K231470 기준)",
+    "input_format": "DICOM 유방단층촬영(DBT) 4뷰 (RCC·LCC·RMLO·LMLO), 촬영 장비 제한 없음 (제조사 제품 안내 2025-08)",
     "output": "병변 위치(히트맵·윤곽선), 병변별 Abnormality Score 0~100, 이전 검사 최대 2회 비교",
-    "output_format": null,
+    "output_format": "DICOM gateway 경유 분석 후 PACS 해당 검사의 원본 영상 뒤에 저장. 분석결과 별도 영상 또는 원본 위 표시, 병변 슬라이스 번호·점수 내비게이션 (제조사 제품 안내 2025-08)",
     "processing_time": null,
-    "population": "유방암 검진 여성",
+    "population": "만 22세 이상 여성. 유방 삽입물·심박조율기 등이 있는 영상은 성능 미보장 (제조사 제품 안내 2025-08)",
     "integration": null,
     "training_data": "임상 검증 데이터는 학습·튜닝·보정 데이터와 독립 (FDA K231470, K253796)",
     "mfds_perf": {
@@ -6250,11 +6256,11 @@
     ]
    },
    "technical": {
-    "input_format": "DICOM 유방촬영 4뷰 (CC·MLO) (FDA K211678 기준)",
+    "input_format": "DICOM 유방촬영 4뷰 (RCC·LCC·RMLO·LMLO), DR·FFDM, 촬영 장비 제한 없음 (제조사 소개자료 2025-08)",
     "output": "병변 위치, 병변별 악성 가능성 점수",
-    "output_format": null,
+    "output_format": "장비·PACS에서 원본 영상 수신 → AI 분석 영상 PACS 뷰어 전송. 워크리스트 AI 점수, 병변 유형별 표시, 유방 치밀도, 정상 케이스 자동 판독문, 이전-현재 영상 비교 (제조사 소개자료 2025-08)",
     "processing_time": null,
-    "population": "유방암 검진 여성",
+    "population": "만 19세 이상 여성, 유방 삽입물·심박조율기 등 체내 삽입 기구가 없는 경우 (제조사 소개자료 v1.1.1.0, 2025-08)",
     "key_features": [
      "2D 유방촬영 유방암 의심 병변 검출",
      "유방 밀도 평가",
@@ -6284,6 +6290,12 @@
       "url": "https://doi.org/10.1016/s2589-7500(20)30003-0",
       "yr": "2020",
       "yb": "논문 게재 연도"
+     },
+     {
+      "v": "국내 상급병원 데이터 비중 72%",
+      "src": "제조사 소개자료 (2025-08, v1.1.1.0)",
+      "yr": "2025",
+      "yb": "자료 연도"
      }
     ],
     "mfds_names": {

@@ -1,0 +1,27 @@
+# 제조사 제공 자료·홈페이지 기반 최신 사양 (2026-12-16 반영)
+# set: 섹션별 덮어쓰기 · training_src_add: 학습 데이터 출처 끝에 추가 (허가·논문 근거 뒤)
+# 각 값 끝 괄호에 근거 자료와 작성 시점 표기
+'768':
+  set:
+    technical:
+      processing_time: 약 5~20초 (영상 획득 → 결과 PACS 저장, 제조사 CXR3 요약본 2026-07)
+      population: CXR4 만 4세 이상 (제조사 기준) · CXR3 만 14세 이상 영상으로 임상시험 수행 (사용자 매뉴얼 Rev.2, 2024-06)
+      output_format: DICOM Secondary Capture · GSPS (PACS 전송). CXR4 정상 판별(Normal Flagging) 결과는 SC 'N' 표시, 정상 판독문은 Basic Text SR·Private tag·HL7 (제조사 CXR4 교육자료 2025-05)
+  training_src_add:
+  - v: 'CXR3 v3.1.5.0: 공식 학습 데이터 25.4만 장 (관리 데이터 350만 장)'
+    src: 제조사 CXR3 요약본 (2026-07)
+'854':
+  set:
+    technical:
+      population: 만 19세 이상 여성, 유방 삽입물·심박조율기 등 체내 삽입 기구가 없는 경우 (제조사 소개자료 v1.1.1.0, 2025-08)
+      input_format: DICOM 유방촬영 4뷰 (RCC·LCC·RMLO·LMLO), DR·FFDM, 촬영 장비 제한 없음 (제조사 소개자료 2025-08)
+      output_format: 장비·PACS에서 원본 영상 수신 → AI 분석 영상 PACS 뷰어 전송. 워크리스트 AI 점수, 병변 유형별 표시, 유방 치밀도, 정상 케이스 자동 판독문, 이전-현재 영상 비교 (제조사 소개자료 2025-08)
+  training_src_add:
+  - v: 국내 상급병원 데이터 비중 72%
+    src: 제조사 소개자료 (2025-08, v1.1.1.0)
+'9001':
+  set:
+    technical:
+      population: 만 22세 이상 여성. 유방 삽입물·심박조율기 등이 있는 영상은 성능 미보장 (제조사 제품 안내 2025-08)
+      input_format: DICOM 유방단층촬영(DBT) 4뷰 (RCC·LCC·RMLO·LMLO), 촬영 장비 제한 없음 (제조사 제품 안내 2025-08)
+      output_format: DICOM gateway 경유 분석 후 PACS 해당 검사의 원본 영상 뒤에 저장. 분석결과 별도 영상 또는 원본 위 표시, 병변 슬라이스 번호·점수 내비게이션 (제조사 제품 안내 2025-08)
