@@ -103,7 +103,7 @@ def detail_page(p):
             ("질환/상태", g.get("disease")), ("주요 기능", g.get("task")),
         ]),
         section("Regulatory", [
-            ("식약처 허가 구분", r.get("kr_status")), ("신의료기술·급여 단계", r.get("hta")), ("신의료기술평가 보고서", (lambda h: f"[{h['no']} {h['title']}](../../{h['pdf']}) · {h['notice']} · 사용기간 {h['period']}" if h else None)(r.get("hta_report"))), ("식약처(MFDS) 등급", r.get("mfds")),
+            ("식약처 허가 구분", r.get("kr_status")), ("급여화", (lambda x: " · ".join(str(v) for v in (x.get("type"), x.get("notice"), ("사용기간 " if x.get("type") == "혁신의료기술" else "평가 유예 기간 ") + x["period"] if x.get("period") else None) if v))(r.get("reimb") or {})), ("신의료기술평가 보고서", (lambda h: f"[{h['no']} {h['title']}](../../{h['pdf']}) · {h['notice']} · 사용기간 {h['period']}" if h else None)(r.get("hta_report"))), ("식약처(MFDS) 등급", r.get("mfds")),
             ("CE", r.get("ce")), ("FDA", r.get("fda")),
         ]),
         section("Evidence", [
@@ -340,6 +340,28 @@ def main():
         t.setdefault("mailink_status", "연동 완료")
     import review_fixes
     review_fixes.apply(products)
+    # 급여화 단계 (2026-12-16): 혁신의료기술·평가유예 신의료기술 고시와 평가결과 공표 원문
+    from urllib.parse import quote
+    rb = yaml.safe_load((ROOT / "data" / "reimbursement.yaml").read_text(encoding="utf-8")) or {}
+    for p in products:
+        r = p.setdefault("regulatory", {})
+        x = dict(rb.get(str(p["id"])) or {})
+        h = r.get("hta_report")
+        if h:
+            x.setdefault("type", "혁신의료기술")
+            x.setdefault("notice", h.get("notice"))
+            x.setdefault("period", h.get("period"))
+            x.update(no=h["no"], pdf=h["pdf"], url=h["url"])
+            x["src"] = f"한국보건의료연구원 신의료기술평가보고서 {h['no']} '5. 평가결과 공표'"
+        elif x.get("type") == "평가유예 신의료기술":
+            x["url"] = "https://hta.neca.re.kr/evlprstservice/common/nmdltchevlpstpPrstList.do?searchType=title&searchKeyword=" + quote(x.pop("q", ""))
+            x["src"] = "한국보건의료연구원 '평가 유예 신의료기술 현황' 상세 (2026-12-16 조회)"
+        elif not x:
+            if r.get("kr_status") == "의료기기 비해당":
+                x = {"type": "해당 없음", "note": "의료기기에 해당하지 않는 제품이라 신의료기술평가·급여 대상이 아님"}
+            else:
+                x = {"type": "공개 자료 미확인", "note": "한국보건의료연구원 신의료기술평가보고서·평가 유예 신의료기술 현황에서 이 제품을 찾지 못함 (2026-12-16 조회)"}
+        r["reimb"] = x
     # '한눈에' 영역의 대표 논문. 등록된 연구와 DOI로 연결
     hl = yaml.safe_load((ROOT / "data" / "highlights.yaml").read_text(encoding="utf-8")) or {}
     for p in products:
