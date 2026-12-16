@@ -91,3 +91,4 @@
 .kt-detail dl.sub{display:block;margin:0}.sub>div{display:grid;grid-template-columns:56px minmax(0,1fr);gap:10px;padding:5px 0}.sub>div+div{border-top:1px dashed var(--line)}
 .kt-detail .sub dt,.kt-detail .sub dd{margin:0;padding:0;border:0}.kt-detail .sub dt{color:var(--fg3);font-size:12.5px;font-weight:600}
 .nbox{display:block;padding:6px 9px;border-radius:6px;background:var(--sec);color:var(--fg2)}
+.paper-link .rvb{display:block;margin:6px 0 0 auto;padding:3px 7px;font-size:11px;white-space:nowrap}
