@@ -36,5 +36,5 @@
 .pc .rt .kt-range p{margin:6px 0}
 @media(max-width:1000px){.pc{grid-template-columns:22px minmax(0,1fr)}.pc .rt{align-self:auto}.pc .rt .kt-metrics{grid-template-columns:repeat(auto-fill,minmax(96px,1fr))}}
 @media(max-width:600px){.pc{grid-template-columns:minmax(0,1fr);position:relative;padding:16px 0}.pc>.ck{position:absolute;right:4px;top:18px;z-index:2}.pc .rt{grid-column:1/-1}.pc-main{min-width:0}}
-.pc .gi dd{-webkit-line-clamp:unset;overflow:visible}
+.pc .gi .use{display:block;overflow:visible}
 @media(max-width:1000px){.pc .rt{border-left:0;padding-left:0}}
