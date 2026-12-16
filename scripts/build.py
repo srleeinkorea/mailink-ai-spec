@@ -177,6 +177,10 @@ def main():
     for p in products:
         if p["id"] in im:
             p["image"] = im[p["id"]]
+    sl = yaml.safe_load((ROOT / "data" / "summary_lines.yaml").read_text(encoding="utf-8")) or {}
+    for p in products:
+        if sl.get(p["id"]):
+            p.setdefault("general", {})["summary_line"] = sl[p["id"]]
     oi = yaml.safe_load((ROOT / "data" / "output_items.yaml").read_text(encoding="utf-8")) or {}
     for p in products:
         if p["id"] in oi:

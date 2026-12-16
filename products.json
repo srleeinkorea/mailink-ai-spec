@@ -11,7 +11,8 @@
     "disease": "폐결절, 폐암",
     "task": "결절 검출, 크기·상태 측정, Lung-RADS 분류",
     "vendor_url": "https://corelinesoft.com/en/aview/thoracic/lcs/",
-    "vendor_note": "폐결절 검출·측정, Lung-RADS 기준 악성 의심/음성, 결절 변화 비교와 VDT 제공. PACS로 Report·Secondary Capture·GSPS 출력. MFDS·FDA·CE MDR·PMDA 표기. 입력 형식·처리 시간·배포 방식은 사이트에 없음"
+    "vendor_note": "폐결절 검출·측정, Lung-RADS 기준 악성 의심/음성, 결절 변화 비교와 VDT 제공. PACS로 Report·Secondary Capture·GSPS 출력. MFDS·FDA·CE MDR·PMDA 표기. 입력 형식·처리 시간·배포 방식은 사이트에 없음",
+    "summary_line": "흉부 CT에서 폐결절을 찾아 크기를 재고, Lung-RADS 기준으로 악성 의심 여부를 표시해 의사의 판독을 돕습니다."
    },
    "regulatory": {
     "kr_status": "허가",
@@ -394,7 +395,8 @@
     "disease": "11개 주요 흉부 소견 (폐결절, 기흉, 흉수, 경화, 급성 골절 등) + 결핵 선별 지원",
     "task": "흉부 X-ray 이상 소견 탐지",
     "vendor_url": "https://www.lunit.io/en/ai-radiology-software/insight-cxr/",
-    "vendor_note": "사이트에 11개 소견 중 무기폐·심비대는 명시 안 됨. 정상 영상 선별(Normal Flagging), 이전 영상 비교·진행 추적 기능 있음. CXR3/CXR4 버전명은 사이트에 없음"
+    "vendor_note": "사이트에 11개 소견 중 무기폐·심비대는 명시 안 됨. 정상 영상 선별(Normal Flagging), 이전 영상 비교·진행 추적 기능 있음. CXR3/CXR4 버전명은 사이트에 없음",
+    "summary_line": "흉부 X-ray에서 주요 이상 소견 11종과 결핵 의심 부위를 찾아 위치와 소견별 점수(0~100)로 알려 줍니다."
    },
    "regulatory": {
     "kr_status": "허가",
@@ -2487,7 +2489,8 @@
     "disease": "결절/종괴, 경화, 간질성 음영, 흉막삼출, 기흉 (5종) + 결핵·폐렴 선별 정보",
     "task": "이상 부위 검출·표시",
     "vendor_url": "https://vuno.co/products/chest-xray",
-    "vendor_note": "선택 기능: 심흉곽비(CTR). CE-MDR, 혁신의료기기 지정 표기"
+    "vendor_note": "선택 기능: 심흉곽비(CTR). CE-MDR, 혁신의료기기 지정 표기",
+    "summary_line": "흉부 X-ray에서 정상이 아닌 부위를 찾아 윤곽선·색으로 표시하고, 소견별 존재 확률을 알려 줍니다."
    },
    "regulatory": {
     "kr_status": "허가",
@@ -3124,7 +3127,8 @@
     "input_data": "유방 초음파",
     "body_part": "유방",
     "disease": "유방암",
-    "task": "유방암 의심 병변 검출"
+    "task": "유방암 의심 병변 검출",
+    "summary_line": "유방 초음파 검사 중 실시간으로 유방암 의심 부위를 찾아 악성 확률, BI-RADS 범주, 병변 크기를 보여 줍니다."
    },
    "regulatory": {
     "kr_status": "허가",
@@ -3680,7 +3684,8 @@
     "disease": "유방암",
     "task": "의심 병변 위치 표시 + Abnormality Score",
     "vendor_url": "https://www.lunit.io/en/breast-cancer-ecosystem/insight-dbt/",
-    "vendor_note": "종괴(구조 왜곡·비대칭 포함)와 석회화 구분. 현재 검사와 이전 검사 최대 2회 점수 비교 표시"
+    "vendor_note": "종괴(구조 왜곡·비대칭 포함)와 석회화 구분. 현재 검사와 이전 검사 최대 2회 점수 비교 표시",
+    "summary_line": "유방단층촬영(DBT) 영상에서 유방암 의심 위치를 표시하고, 악성 가능성을 점수(0~100)로 알려 줍니다."
    },
    "regulatory": {
     "kr_status": "허가",
@@ -4097,7 +4102,8 @@
     "disease": "유방암",
     "task": "유방암 검출 (악성 가능성 점수, 병변 분류)",
     "vendor_url": "https://www.lunit.io/en/breast-cancer-ecosystem/insight-mmg/",
-    "vendor_note": "유방 밀도 평가는 이 제품이 아닌 별도 제품(Volpara Scorecard)으로 안내됨. 점수는 중증도가 아닌 악성 가능성"
+    "vendor_note": "유방 밀도 평가는 이 제품이 아닌 별도 제품(Volpara Scorecard)으로 안내됨. 점수는 중증도가 아닌 악성 가능성",
+    "summary_line": "유방촬영(맘모그램)에서 유방암 의심 위치를 표시하고, 병변별 악성 가능성 점수를 알려 줍니다."
    },
    "regulatory": {
     "kr_status": "허가",
@@ -5257,7 +5263,8 @@
     "disease": "관상동맥질환, 죽상경화증",
     "task": "관상동맥 석회화 검출 및 점수화",
     "vendor_url": "https://corelinesoft.com/en/aview/cardiovascular/cac/",
-    "vendor_note": "관상동맥 칼슘 점수 자동 계산, 위험 평가 관련 수치 제공(위험 범주 표기는 사이트에 없음). 근거 섹션에 non-ECG-gated 일반 흉부 CT 언급. MFDS·FDA·CE MDR·PMDA 표기"
+    "vendor_note": "관상동맥 칼슘 점수 자동 계산, 위험 평가 관련 수치 제공(위험 범주 표기는 사이트에 없음). 근거 섹션에 non-ECG-gated 일반 흉부 CT 언급. MFDS·FDA·CE MDR·PMDA 표기",
+    "summary_line": "흉부 CT에서 관상동맥 석회화를 찾아 칼슘 점수(Agatston 등)로 계산해 줍니다."
    },
    "regulatory": {
     "kr_status": "허가",
@@ -5544,7 +5551,8 @@
     "input_data": "심전도 (ECG)",
     "body_part": "심장",
     "disease": "심방세동, 발작성 심방세동",
-    "task": "심방세동 위험 예측"
+    "task": "심방세동 위험 예측",
+    "summary_line": "겉보기에 정상 리듬인 12유도 심전도를 분석해, 발작성 심방세동이 숨어 있을 가능성을 위험 점수로 알려 줍니다."
    },
    "regulatory": {
     "kr_status": "허가",
@@ -5904,7 +5912,8 @@
     "input_data": "심전도 (ECG)",
     "body_part": "심장",
     "disease": "심혈관질환",
-    "task": "심혈관질환 위험 예측"
+    "task": "심혈관질환 위험 예측",
+    "summary_line": "심전도를 분석해 심장 나이와 심혈관질환 위험도를 알려 줍니다."
    },
    "regulatory": {
     "kr_status": "의료기기 비해당",
@@ -6054,7 +6063,8 @@
     "input_data": "심전도 (ECG)",
     "body_part": "심장",
     "disease": "심부전, 좌심실수축기능부전",
-    "task": "심기능 저하 위험 예측"
+    "task": "심기능 저하 위험 예측",
+    "summary_line": "12유도 심전도를 분석해 좌심실 수축기능 저하(박출률 40% 미만) 위험을 점수로 알려 줍니다. 50점을 기준으로 고위험·저위험을 나눕니다."
    },
    "regulatory": {
     "kr_status": "허가",
@@ -6216,7 +6226,8 @@
     "input_data": "안저 사진",
     "body_part": "망막, 안저",
     "disease": "경동맥 죽상경화증, 관상동맥석회화증",
-    "task": "안저 영상 기반 경동맥 죽상경화·관상동맥 석회화 위험 예측"
+    "task": "안저 영상 기반 경동맥 죽상경화·관상동맥 석회화 위험 예측",
+    "summary_line": "안저 사진을 분석해 경동맥 죽상경화와 관상동맥 석회화 위험을 점수(0~100)와 높음·낮음으로 알려 줍니다."
    },
    "regulatory": {
     "kr_status": "허가",
@@ -6414,7 +6425,8 @@
     "disease": "알츠하이머병 등 퇴행성 뇌질환 관련 뇌 위축",
     "task": "뇌 위축 정량분석",
     "vendor_url": "https://iheuron.com/en/contents/neurodegenerative_ad",
-    "vendor_note": "MR 영상에서 뇌 98개 영역 분할·위축 정량, 나이 대비 위축 분석, 부피·피질 두께 분석, 리포트. 입력에 PET 언급 없음. MFDS·대만 FDA·HSA 표기"
+    "vendor_note": "MR 영상에서 뇌 98개 영역 분할·위축 정량, 나이 대비 위축 분석, 부피·피질 두께 분석, 리포트. 입력에 PET 언급 없음. MFDS·대만 FDA·HSA 표기",
+    "summary_line": "뇌 MRI에서 뇌 영역별 부피와 피질 두께를 재서 대뇌피질 위축 정도를 수치로 보여 줍니다."
    },
    "regulatory": {
     "kr_status": "확인 중",
@@ -6577,7 +6589,8 @@
     "disease": "신경퇴행성 파킨슨증",
     "task": "파킨슨병 진단 보조",
     "vendor_note": "Heuron IPD = 뇌 MRI(SMWI)에서 나이그로좀-1 영역 검출·정량, 도파민 신경세포 변성 유무 분석. 제조사 내부 평가 민감도 ≥93.3%, 특이도 ≥95%. 서버 PC 기반(GPU 12GB 등). MFDS·CE·HSA·대만 FDA 표기",
-    "vendor_url": "https://iheuron.com/en/contents/neurodegenerative_ipd"
+    "vendor_url": "https://iheuron.com/en/contents/neurodegenerative_ipd",
+    "summary_line": "뇌 MRI에서 나이그로좀(흑질 부위)을 자동 분석해, 파킨슨증 진단에 참고할 도파민 신경세포 변성 여부를 보여 줍니다."
    },
    "regulatory": {
     "kr_status": "허가",
@@ -7108,7 +7121,8 @@
     "input_data": "뇌 CT, CTA, 뇌CTA 영상",
     "body_part": "뇌혈관",
     "disease": "뇌동맥류",
-    "task": "비파열 뇌동맥류 검출·위치 표시"
+    "task": "비파열 뇌동맥류 검출·위치 표시",
+    "summary_line": "뇌 CTA 영상에서 뇌동맥류 의심 위치를 표시하고, 뇌동맥류일 가능성을 확률로 알려 줍니다."
    },
    "regulatory": {
     "kr_status": "허가",
@@ -7242,7 +7256,8 @@
     "input_data": "뇌 CT",
     "body_part": "뇌",
     "disease": "두개내출혈, 뇌출혈",
-    "task": "비조영 뇌 CT 뇌출혈 의심 부위 검출·확률 제시"
+    "task": "비조영 뇌 CT 뇌출혈 의심 부위 검출·확률 제시",
+    "summary_line": "조영제 없이 찍은 뇌 CT에서 뇌출혈 의심 부위를 표시하고, 뇌출혈일 가능성을 확률로 알려 줍니다."
    },
    "regulatory": {
     "kr_status": "허가",
@@ -7689,7 +7704,8 @@
     "input_data": "뇌 CT",
     "body_part": "뇌",
     "disease": "뇌졸중, 뇌경색",
-    "task": "비조영 뇌 CT 급성 뇌경색 의심 부위 검출·확률 제시"
+    "task": "비조영 뇌 CT 급성 뇌경색 의심 부위 검출·확률 제시",
+    "summary_line": "조영제 없이 찍은 뇌 CT에서 급성 뇌경색 의심 부위를 표시하고, 뇌경색일 가능성을 확률로 알려 줍니다."
    },
    "regulatory": {
     "kr_status": "허가",
@@ -7877,7 +7893,8 @@
     "input_data": "안저 사진",
     "body_part": "망막, 안저, 황반",
     "disease": "황반변성, 당뇨병성 망막병증, 녹내장, 당뇨",
-    "task": "3대 실명질환 동시 판독"
+    "task": "3대 실명질환 동시 판독",
+    "summary_line": "안저 사진을 분석해 녹내장, 나이 관련 황반변성, 당뇨병성 망막병증 유무를 함께 판독해 결과지와 히트맵으로 보여 줍니다."
    },
    "regulatory": {
     "kr_status": "허가",
@@ -8185,7 +8202,8 @@
     "input_data": "안저 사진",
     "body_part": "망막",
     "disease": "당뇨병성 망막병증, 황반변성, 녹내장, 망막앞막",
-    "task": "안저 영상 기반 4개 안질환 유무 판별"
+    "task": "안저 영상 기반 4개 안질환 유무 판별",
+    "summary_line": "안저 사진을 분석해 당뇨망막병증, 황반변성, 녹내장, 망막앞막 4개 안질환의 유무를 알려 줍니다."
    },
    "regulatory": {
     "kr_status": "허가",
@@ -8346,7 +8364,8 @@
     "input_data": "골 X-ray",
     "body_part": "손",
     "disease": "성장장애, 저신장, 고신장, 성조숙/사춘기 지연, 선천성 부신과형성",
-    "task": "골연령 판독, 최종 예측 키"
+    "task": "골연령 판독, 최종 예측 키",
+    "summary_line": "손 X-ray로 골연령을 분석(GP 방식)하고, 추정 골연령을 리포트로 보여 줍니다."
    },
    "regulatory": {
     "kr_status": "허가",
@@ -8677,7 +8696,8 @@
     "input_data": "골 X-ray",
     "body_part": "척추",
     "disease": "척추측만증",
-    "task": "Cobb's angle 자동 계산, Risser grade 자동 측정"
+    "task": "Cobb's angle 자동 계산, Risser grade 자동 측정",
+    "summary_line": "선 자세 척추 X-ray에서 척추측만 각도(Cobb's angle)와 골 성숙도(Risser grade)를 자동으로 잽니다."
    },
    "regulatory": {
     "kr_status": "인증",
@@ -8825,7 +8845,8 @@
     "input_data": "근골격계 초음파",
     "body_part": "고관절",
     "disease": "발달성 고관절 이형성증(DDH)",
-    "task": "영아 고관절 초음파 선별 분석"
+    "task": "영아 고관절 초음파 선별 분석",
+    "summary_line": "영아 고관절 초음파에서 고관절 각도(α각·β각)와 대퇴골두 피복률을 자동으로 재서 보여 줍니다."
    },
    "regulatory": {
     "kr_status": "신고",
@@ -9033,7 +9054,8 @@
     "input_data": "발·발목 X-ray",
     "body_part": "발·발목",
     "disease": "발·발목 정렬 이상",
-    "task": "발·발목 뼈 시각화·각도 측정"
+    "task": "발·발목 뼈 시각화·각도 측정",
+    "summary_line": "발·발목 X-ray에서 뼈를 자동으로 구분해 표시하고, 주요 각도를 재서 보여 줍니다."
    },
    "regulatory": {
     "kr_status": "신고",
@@ -9172,7 +9194,8 @@
     "input_data": "하지 전장 X-ray",
     "body_part": "하지",
     "disease": "하지 정렬 이상 (O다리·X다리·다리 길이 차이)",
-    "task": "하지 정렬 시각화·각도 측정"
+    "task": "하지 정렬 시각화·각도 측정",
+    "summary_line": "다리 전체 X-ray에서 하지 정렬 각도, 다리 길이 차이, 무릎 관절 간격 등을 자동으로 재서 보여 줍니다."
    },
    "regulatory": {
     "kr_status": "신고",
@@ -9852,7 +9875,8 @@
     "input_data": "Other",
     "body_part": "뇌혈관",
     "disease": "뇌동맥류",
-    "task": "검진 자료 기반 뇌동맥류 발생 위험 예측"
+    "task": "검진 자료 기반 뇌동맥류 발생 위험 예측",
+    "summary_line": "건강검진 자료를 바탕으로 뇌동맥류 발생 위험을 점수(0~100)와 5개 위험군으로 알려 줍니다."
    },
    "regulatory": {
     "kr_status": "의료기기 비해당",
@@ -10011,7 +10035,8 @@
     "disease": "당뇨, 심장질환, 뇌졸중, 치매, 간암, 위암, 대장암, 유방암, 전립선암, 폐암 (10종)",
     "task": "질환 위험도·발병 확률 예측",
     "vendor_url": "https://www.selvycheckup.com/",
-    "vendor_note": "제조사 표기 예측 정확도 93% (자체 평가). API·구축·임대 형태로 제공"
+    "vendor_note": "제조사 표기 예측 정확도 93% (자체 평가). API·구축·임대 형태로 제공",
+    "summary_line": "건강검진 자료를 바탕으로 주요 질환 10종의 향후 4년 발병 위험도를 알려 줍니다."
    },
    "regulatory": {
     "kr_status": "의료기기 비해당",
