@@ -427,6 +427,11 @@ def main():
             for x in g.get("items") or []:
                 if x.get("doi") and x["doi"].lower() in cite:
                     x["cite"] = cite[x["doi"].lower()]
+    # 제품별 입력 항목 (data/input_items.yaml → Spec '입력 항목')
+    ii = yaml.safe_load((ROOT / "data" / "input_items.yaml").read_text(encoding="utf-8")) or {}
+    for p in products:
+        if ii.get(str(p["id"])):
+            p["technical"]["input_items"] = ii[str(p["id"])]
     # 제품별 대표 성능 (data/performance.yaml → Spec 'Performance', 목록 카드·근거 상자 지표)
     perf = yaml.safe_load((ROOT / "data" / "performance.yaml").read_text(encoding="utf-8")) or {}
     for p in products:

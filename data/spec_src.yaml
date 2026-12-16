@@ -299,9 +299,9 @@
     url: https://www.dailymedi.com/news/news_view.php?wr_id=938748
 '655':
   algorithm:
-    v: 딥러닝 기반 의료 시계열 예측 모델
-    src: 보도자료 (ZDNet)
-    url: https://zdnet.co.kr/view/?no=20170109093901
+    v: 건강검진 코호트 자료로 학습한 딥러닝 시계열 예측 모델 (RNN-LSTM)
+    src: 제조사 홈페이지
+    url: https://www.selvycheckup.com/
   training_src:
   - v: 국민건강보험공단 51만 명 2년간 검진 기록
     src: 보도자료 (ZDNet)
