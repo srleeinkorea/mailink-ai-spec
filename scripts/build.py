@@ -3,6 +3,7 @@
 사용법: python scripts/build.py
 """
 import json
+import re
 from html import escape
 from collections import Counter
 from pathlib import Path
@@ -120,7 +121,7 @@ def detail_page(p):
         section("Technical", [
             ("입력 형식", t.get("input_format")), ("출력", t.get("output")),
             ("출력 형식", t.get("output_format")), ("처리 시간", t.get("processing_time")),
-            ("대상 인구", t.get("population")), ("학습 데이터", t.get("training_n")), ("학습 데이터 수집 기간", t.get("training_asof")), ("학습 데이터 한계점", (t.get("limits") or {}).get("training")),
+            ("대상 인구", t.get("population")), ("학습 데이터", " ".join(x for x in (t.get("training_n"), f"({t['training_yr']}년 자료)" if t.get("training_yr") else None) if x) or None), ("학습 데이터 수집 기간", t.get("training_asof")), ("학습 데이터 한계점", (t.get("limits") or {}).get("training")),
         ]),
         section("Market", [("출시 시기", m.get("on_market_since"))]),
         "## Sources", "", *src, "",
@@ -371,6 +372,49 @@ def main():
             else:
                 x = {"type": "공개 자료 미확인", "note": "한국보건의료연구원 신의료기술평가보고서·평가 유예 신의료기술 현황에서 이 제품을 찾지 못함 (2026-12-16 조회)"}
         r["reimb"] = x
+    # 학습 데이터 출처별 기준 연도: 식약처 허가사항은 허가·인증일, 논문은 게재 연도, 보고서는 발간 연도, 보도는 보도 연도
+    mdate = {}
+    for p in products:
+        for rec in p["regulatory"].get("mfds_lookup") or []:
+            for k in (rec.get("no"), rec.get("now")):
+                m_ = re.search(r"(제허|제인|제신)\s*(\d{2}-\d+)", k or "")
+                if m_ and rec.get("date"):
+                    mdate[m_.group(1) + m_.group(2)] = rec["date"]
+    FDA_DATE = {"K242652": "2024-10-04"}  # openFDA 510(k) decision_date (2026-12-16 조회)
+    def src_year(x):
+        sv, u = str(x.get("src") or ""), str(x.get("url") or "")
+        m_ = re.search(r"(제허|제인|제신)\s*(\d{2}-\d+)", sv)
+        if m_ and m_.group(1) + m_.group(2) in mdate:
+            d = mdate[m_.group(1) + m_.group(2)]
+            return d[:4], f"식약처 {dict(제허='허가', 제인='인증', 제신='신고')[m_.group(1)]}일 {d} 기준"
+        m_ = re.search(r"K\d{6}", sv)
+        if m_ and m_.group(0) in FDA_DATE:
+            return FDA_DATE[m_.group(0)][:4], f"FDA 510(k) 결정일 {FDA_DATE[m_.group(0)]} 기준"
+        m_ = re.search(r"PV-(\d{4})-", sv)
+        if m_:
+            return m_.group(1), "신의료기술평가보고서 발간 연도"
+        m_ = re.search(r"\b(19|20)\d{2}\b", sv)
+        if m_:
+            kind = "학회 발표" if sv.startswith("학회") else "보도" if sv.startswith("보도") else "논문 게재" if sv.startswith("논문") else "자료"
+            return m_.group(0), f"{kind} 연도"
+        m_ = re.search(r"/(20\d{2})/\d{2}/\d{2}/", u)
+        if m_:
+            return m_.group(1), "보도 연도 (기사 주소의 날짜)"
+        if sv.startswith("제조사 홈페이지"):
+            return None, "제조사 홈페이지는 작성 연도가 표시되지 않음"
+        return None, "허가·발행 연도 미확인"
+    for p in products:
+        t = p["technical"]
+        for i, x in enumerate(t.get("training_src") or []):
+            x["yr"], x["yb"] = src_year(x)
+            if i == 0:
+                t["training_yr"], t["training_yb"] = x["yr"], x["yb"]
+        # 학습 데이터 구성 설명: 출처 항목과 같은 수치만 담고 있으면 화면에서 생략 (중복)
+        td = t.get("training_data")
+        if td:
+            blob = " ".join(str(x.get(k) or "") for x in t.get("training_src") or [] for k in ("v", "src", "url"))
+            nums = re.findall(r"\d[\d,]{2,}\d", td)
+            t["training_note"] = None if nums and all(n_ in blob for n_ in nums) else td
     # '한눈에' 영역의 대표 논문. 등록된 연구와 DOI로 연결
     hl = yaml.safe_load((ROOT / "data" / "highlights.yaml").read_text(encoding="utf-8")) or {}
     for p in products:

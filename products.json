@@ -354,7 +354,9 @@
      {
       "v": "공개 데이터 LUNA16 흉부 CT 888건 (결절 1,186개)로 결절 검출 모델 학습 (논문 Methods 기재, AVIEW LCS v1.1.39.14 사용 연구)",
       "src": "논문 (European Radiology 2025)",
-      "url": "https://link.springer.com/article/10.1007/s00330-025-11949-8"
+      "url": "https://link.springer.com/article/10.1007/s00330-025-11949-8",
+      "yr": "2025",
+      "yb": "논문 게재 연도"
      }
     ],
     "mailink_status": "연동 완료",
@@ -368,7 +370,9 @@
     },
     "deployment": "Cloud-based, Hybrid solution, Locally on dedicated hardware, Locally virtualized (virtual machine, docker)",
     "trigger": "Automatically (right after the image acquisition), On demand",
-    "algorithm_easy": "폐 CT에서 결절(작은 혹)을 찾으면, 크기와 모양을 \"예/아니오\" 질문에 차례로 대입해 Lung-RADS 위험 등급을 자동으로 정합니다."
+    "algorithm_easy": "폐 CT에서 결절(작은 혹)을 찾으면, 크기와 모양을 \"예/아니오\" 질문에 차례로 대입해 Lung-RADS 위험 등급을 자동으로 정합니다.",
+    "training_yr": "2025",
+    "training_yb": "논문 게재 연도"
    },
    "market": {
     "on_market_since": null
@@ -2424,16 +2428,22 @@
     "training_src": [
      {
       "v": "CXR4 (v4.0.x): 흉부 X-ray 약 100만 장",
-      "src": "식약처 허가사항 '성능' (제허 20-896호)"
+      "src": "식약처 허가사항 '성능' (제허 20-896호)",
+      "yr": "2020",
+      "yb": "식약처 허가일 2020-10-19 기준"
      },
      {
       "v": "CXR3: v3.1.4 이상 약 22만 장 / v3.1.2·3.1.3 약 16만 장",
-      "src": "식약처 허가사항 '성능' (제허 20-896호)"
+      "src": "식약처 허가사항 '성능' (제허 20-896호)",
+      "yr": "2020",
+      "yb": "식약처 허가일 2020-10-19 기준"
      },
      {
       "v": "흉부 X-ray 89,834장 (정상 54,221 + 이상 35,613, 단일기관) — 초기 버전 개발 논문",
       "src": "논문 (Hwang et al., JAMA Netw Open 2019)",
-      "url": "https://doi.org/10.1001/jamanetworkopen.2019.1095"
+      "url": "https://doi.org/10.1001/jamanetworkopen.2019.1095",
+      "yr": "2019",
+      "yb": "논문 게재 연도"
      }
     ],
     "mfds_names": {
@@ -2450,7 +2460,10 @@
      "deployment": "CXR4 문서는 Azure 기반 클라우드로 기재"
     },
     "trigger": "Automatically (DICOM Gateway 수신 시)",
-    "algorithm_easy": "수많은 흉부 X-ray를 보고 배운 AI가 새 사진에서 이상해 보이는 곳을 찾아 표시하고, 이상일 가능성을 점수로 알려 줍니다."
+    "algorithm_easy": "수많은 흉부 X-ray를 보고 배운 AI가 새 사진에서 이상해 보이는 곳을 찾아 표시하고, 이상일 가능성을 점수로 알려 줍니다.",
+    "training_yr": "2020",
+    "training_yb": "식약처 허가일 2020-10-19 기준",
+    "training_note": "초기 개발 논문은 정상 54,221장(47,917명) + 이상 35,613장(14,102명), 단일기관"
    },
    "market": {
     "on_market_since": null
@@ -3143,7 +3156,9 @@
     "training_src": [
      {
       "v": "6개 기관 흉부 X-ray 약 120,000장",
-      "src": "식약처 허가사항 '성능' (제허 19-551호)"
+      "src": "식약처 허가사항 '성능' (제허 19-551호)",
+      "yr": "2019",
+      "yb": "식약처 허가일 2019-08-20 기준"
      }
     ],
     "mfds_names": {
@@ -3166,7 +3181,10 @@
      "결핵·폐렴 선별 정보 제공",
      "심흉곽비(CTR) 선택 기능"
     ],
-    "algorithm_easy": "사진을 보기 좋게 다듬은 뒤, 이상한 부위를 색칠하듯 구분하고 정상인지 비정상인지 나눕니다. 마지막에 결과를 정리해 보여 줍니다."
+    "algorithm_easy": "사진을 보기 좋게 다듬은 뒤, 이상한 부위를 색칠하듯 구분하고 정상인지 비정상인지 나눕니다. 마지막에 결과를 정리해 보여 줍니다.",
+    "training_yr": "2019",
+    "training_yb": "식약처 허가일 2019-08-20 기준",
+    "training_note": "한국·인도 4개 기관(영상센터·데이터 제공사·병원), 13개 이상 장비 제조사(GE·Philips·Fuji·Canon·Samsung·Siemens 등). 테스트셋은 학습셋과 다른 국가 자료로 독립 (FDA K241439)"
    },
    "market": {
     "on_market_since": null
@@ -3722,7 +3740,9 @@
      {
       "v": "유방 초음파(정지영상·동영상) 672,618장, 국내 200~300개 기관, 2010~2021년",
       "src": "신의료기술평가보고서 PV-2025-7",
-      "url": "https://hta.neca.re.kr/publicationservice/pblcnmdltchevl/pblcNmdltchEvlRptpDetail.do?pblctnSeq=1132"
+      "url": "https://hta.neca.re.kr/publicationservice/pblcnmdltchevl/pblcNmdltchEvlRptpDetail.do?pblctnSeq=1132",
+      "yr": "2025",
+      "yb": "신의료기술평가보고서 발간 연도"
      }
     ],
     "mfds_names": {
@@ -3738,7 +3758,10 @@
      "population": "판독자 연구 대상(19~89세) 기준"
     },
     "training_asof": "2010~2021년 수집",
-    "algorithm_easy": "두 가지 방식으로 공부한 AI입니다. 하나는 초음파 화면에서 혹의 위치를 바로 찾고, 다른 하나는 그 혹이 양성인지 악성인지 구분합니다."
+    "algorithm_easy": "두 가지 방식으로 공부한 AI입니다. 하나는 초음파 화면에서 혹의 위치를 바로 찾고, 다른 하나는 그 혹이 양성인지 악성인지 구분합니다.",
+    "training_yr": "2025",
+    "training_yb": "신의료기술평가보고서 발간 연도",
+    "training_note": "기관별 구성과 양성·악성 비율은 공개되지 않음"
    },
    "market": {
     "on_market_since": null
@@ -4133,17 +4156,23 @@
     "training_src": [
      {
       "v": "유방단층촬영(DBT) 약 18만 장 (다중 기관)",
-      "src": "식약처 허가사항 '성능' (제허 19-493호 문서의 Lunit INSIGHT DBT 항목)"
+      "src": "식약처 허가사항 '성능' (제허 19-493호 문서의 Lunit INSIGHT DBT 항목)",
+      "yr": "2019",
+      "yb": "식약처 허가일 2019-07-29 기준"
      },
      {
       "v": "미국·한국 14개 기관에서 2010~2021년 수집한 DBT로 개발·검증 (건수 미기재)",
       "src": "논문 (Radiology: AI 2024)",
-      "url": "https://doi.org/10.1148/ryai.230318"
+      "url": "https://doi.org/10.1148/ryai.230318",
+      "yr": "2024",
+      "yb": "논문 게재 연도"
      },
      {
       "v": "v1.1에서 학습 데이터 확장 (건수 미기재)",
       "src": "FDA 510(k) K242652",
-      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf24/K242652.pdf"
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf24/K242652.pdf",
+      "yr": "2024",
+      "yb": "FDA 510(k) 결정일 2024-10-04 기준"
      }
     ],
     "mfds_names": {
@@ -4166,7 +4195,10 @@
      "이전 검사 최대 2회 점수 비교"
     ],
     "training_asof": "2010~2021년 수집 (개발 논문 기준)",
-    "algorithm_easy": "여러 장으로 나누어 찍은 유방 영상을 AI가 살펴보고 암이 의심되는 위치를 표시합니다. 세부 구조는 공개되지 않았습니다."
+    "algorithm_easy": "여러 장으로 나누어 찍은 유방 영상을 AI가 살펴보고 암이 의심되는 위치를 표시합니다. 세부 구조는 공개되지 않았습니다.",
+    "training_yr": "2019",
+    "training_yb": "식약처 허가일 2019-07-29 기준",
+    "training_note": "임상 검증 데이터는 학습·튜닝·보정 데이터와 독립 (FDA K231470, K253796)"
    },
    "market": {
     "on_market_since": null
@@ -5324,12 +5356,16 @@
     "training_src": [
      {
       "v": "유방촬영 약 21만 장 (다중 기관, 4-view)",
-      "src": "식약처 허가사항 '성능' (제허 19-493호)"
+      "src": "식약처 허가사항 '성능' (제허 19-493호)",
+      "yr": "2019",
+      "yb": "식약처 허가일 2019-07-29 기준"
      },
      {
       "v": "유방촬영 170,230건 (한국·미국·영국 5개 기관, 개발+검증 합계) — 초기 개발 논문",
       "src": "논문 (Kim et al., Lancet Digit Health 2020)",
-      "url": "https://doi.org/10.1016/s2589-7500(20)30003-0"
+      "url": "https://doi.org/10.1016/s2589-7500(20)30003-0",
+      "yr": "2020",
+      "yb": "논문 게재 연도"
      }
     ],
     "mfds_names": {
@@ -5345,7 +5381,10 @@
      "mfds_perf": "허가를 위한 최소 기준이며 실제 성능값이 아님"
     },
     "deployment": "Cloud-based, On-premise",
-    "algorithm_easy": "유방촬영 사진에 암이 의심되는 병변이 있는지 판단하고, 어느 위치가 의심스러운지 사진의 점 하나하나 단위로 짚어 줍니다."
+    "algorithm_easy": "유방촬영 사진에 암이 의심되는 병변이 있는지 판단하고, 어느 위치가 의심스러운지 사진의 점 하나하나 단위로 짚어 줍니다.",
+    "training_yr": "2019",
+    "training_yb": "식약처 허가일 2019-07-29 기준",
+    "training_note": "개발 논문 구성: 암 36,468 · 양성 59,544 · 정상 74,218건 (개발+검증 합계)"
    },
    "market": {
     "on_market_since": null
@@ -5646,7 +5685,9 @@
      {
       "v": "관상동맥 CT 혈관조영(CCTA) 100명, 3개 제조사·6개 장비. 영상의학과 전문의가 표지 확인",
       "src": "논문 (Korean J Radiol 2021)",
-      "url": "https://doi.org/10.3348/kjr.2021.0148"
+      "url": "https://doi.org/10.3348/kjr.2021.0148",
+      "yr": "2021",
+      "yb": "논문 게재 연도"
      }
     ],
     "mailink_status": "연동 완료",
@@ -5657,7 +5698,9 @@
      "deployment": "유럽 연구의 사용 환경 기준 (J Nucl Cardiol 2023)"
     },
     "deployment": "Cloud-based",
-    "algorithm_easy": "AI가 심장 CT에서 심장 혈관을 찾아내면, 그 안에서 일정 밝기보다 하얀 부분을 석회(굳은 칼슘)로 보고 양을 점수로 계산합니다."
+    "algorithm_easy": "AI가 심장 CT에서 심장 혈관을 찾아내면, 그 안에서 일정 밝기보다 하얀 부분을 석회(굳은 칼슘)로 보고 양을 점수로 계산합니다.",
+    "training_yr": "2021",
+    "training_yb": "논문 게재 연도"
    },
    "market": {
     "on_market_since": null
@@ -6081,22 +6124,30 @@
      {
       "v": "총 3,703건 = 개발 2,412건(610명 · 학습 1,677건·426명, 검증 238건·60명, 시험 497건·124명) + 외부 검증 1,291건 — 초기 모델, 인하대병원",
       "src": "논문 (Sci Rep 2021)",
-      "url": "https://doi.org/10.1038/s41598-021-92172-5"
+      "url": "https://doi.org/10.1038/s41598-021-92172-5",
+      "yr": "2021",
+      "yb": "논문 게재 연도"
      },
      {
       "v": "심전도 7,976건: 발작성 심방세동 785명 3,591건 + 건강인 1,583명 4,385건 — 후속 모델(TS-ECG), 학습·시험 합계",
       "src": "논문 (IEEE Access 2024)",
-      "url": "https://doi.org/10.1109/ACCESS.2024.3502629"
+      "url": "https://doi.org/10.1109/ACCESS.2024.3502629",
+      "yr": "2024",
+      "yb": "논문 게재 연도"
      },
      {
       "v": "학습 심전도 16,496건 (단일기관, 2005~2025년 수집, 의사가 판정한 발작성 심방세동 라벨) — 2026 DEEP-AF 연구 모델, 허가 버전과 같은 버전인지 미확인",
       "src": "논문 (Heart Rhythm O2 2026, DEEP-AF 프로토콜) · Methods 'Model architecture and training'",
-      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13700359/"
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13700359/",
+      "yr": "2026",
+      "yb": "논문 게재 연도"
      },
      {
       "v": "외부 검증 심전도 20,462건 (서울대·아주대·이대서울·충북대병원): AUROC 0.897, 민감도 89.2%, 특이도 71.0%, PPV 74.6% — 앙상블 최적화 모델, DEEP-AF 프로토콜에 보고된 사전 검증 결과",
       "src": "논문 (Heart Rhythm O2 2026, DEEP-AF 프로토콜) · Methods 'Validation and performance'",
-      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13700359/"
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13700359/",
+      "yr": "2026",
+      "yb": "논문 게재 연도"
      }
     ],
     "mailink_status": "연동 완료",
@@ -6108,7 +6159,10 @@
      "algorithm": "현행 작용원리 문서는 'Deep Neural Network'로, 사용목적과 2024년 평가보고서 인용본은 'RNN'으로 적혀 있음. '양방향(Bi-directional)' 설명은 2024 인용본에만 있음. 문서가 바뀐 시점과 경위는 공개 자료로 확인되지 않음"
     },
     "training_asof": "초기 모델 2015-03~2019-03 수집 (Sci Rep 2021) · 2026 연구 모델 2005~2025 수집 (DEEP-AF)",
-    "algorithm_easy": "10초 심전도에서 심장 박동을 하나씩 찾아 잘라낸 뒤, 8개 리드의 박동 신호를 딥러닝 모델에 넣어 '발작성 심방세동 환자의 정상 심전도'와 '건강한 사람의 정상 심전도' 중 어느 쪽에 가까운지 점수로 계산합니다."
+    "algorithm_easy": "10초 심전도에서 심장 박동을 하나씩 찾아 잘라낸 뒤, 8개 리드의 박동 신호를 딥러닝 모델에 넣어 '발작성 심방세동 환자의 정상 심전도'와 '건강한 사람의 정상 심전도' 중 어느 쪽에 가까운지 점수로 계산합니다.",
+    "training_yr": "2021",
+    "training_yb": "논문 게재 연도",
+    "training_note": "허가 제품에 쓰인 최종 학습 데이터 규모는 공개되지 않음"
    },
    "market": {
     "on_market_since": null
@@ -6246,7 +6300,9 @@
      {
       "v": "12유도 심전도 425,051건으로 학습·검증, 별도 97,058건으로 시험",
       "src": "논문 (Front Cardiovasc Med 2023)",
-      "url": "https://doi.org/10.3389/fcvm.2023.1137892"
+      "url": "https://doi.org/10.3389/fcvm.2023.1137892",
+      "yr": "2023",
+      "yb": "논문 게재 연도"
      }
     ],
     "mailink_status": "연동 완료",
@@ -6261,7 +6317,9 @@
      "url": "https://doi.org/10.3389/fcvm.2023.1137892"
     },
     "training_asof": "2006-01~2021-12 수집",
-    "algorithm_easy": "심전도 파형을 보고 \"이 심장은 몇 살처럼 보이는지\"를 추정합니다. 실제 나이보다 많이 나오면 심혈관 위험이 높을 수 있다고 봅니다."
+    "algorithm_easy": "심전도 파형을 보고 \"이 심장은 몇 살처럼 보이는지\"를 추정합니다. 실제 나이보다 많이 나오면 심혈관 위험이 높을 수 있다고 봅니다.",
+    "training_yr": "2023",
+    "training_yb": "논문 게재 연도"
    },
    "market": {
     "on_market_since": null
@@ -6427,7 +6485,9 @@
      {
       "v": "심전도 임상 데이터 4만 6천 건 이상",
       "src": "보도자료 (머니투데이)",
-      "url": "https://www.mt.co.kr/tech/2025/11/25/2025111007453426455"
+      "url": "https://www.mt.co.kr/tech/2025/11/25/2025111007453426455",
+      "yr": "2025",
+      "yb": "보도 연도 (기사 주소의 날짜)"
      }
     ],
     "mfds_names": {
@@ -6445,7 +6505,9 @@
      "training": "SmartECG 제품군 전체 수치(보도). EF 전용 규모는 미공개",
      "output": "박출률 40% 이하 기준은 제조사 홈페이지·카탈로그, 50점 구분은 언론 보도 기준. 식약처 사용목적에는 수치 기준이 없음"
     },
-    "algorithm_easy": "심전도 파형 전체의 흐름을 한꺼번에 살펴, 심장이 피를 짜내는 힘이 약해졌을 가능성을 계산합니다."
+    "algorithm_easy": "심전도 파형 전체의 흐름을 한꺼번에 살펴, 심장이 피를 짜내는 힘이 약해졌을 가능성을 계산합니다.",
+    "training_yr": "2025",
+    "training_yb": "보도 연도 (기사 주소의 날짜)"
    },
    "market": {
     "on_market_since": null
@@ -6651,7 +6713,9 @@
      {
       "v": "서울대병원 건강검진 안저 사진 15,408장",
       "src": "논문 (Chang et al., Am J Ophthalmol 2020)",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/32222370/"
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32222370/",
+      "yr": "2020",
+      "yb": "논문 게재 연도"
      }
     ],
     "mfds_names": {
@@ -6667,7 +6731,10 @@
      "population": "개발 연구 대상 기준",
      "mfds_perf": "허가를 위한 최소 기준이며 실제 성능값이 아님"
     },
-    "algorithm_easy": "눈 안쪽(안저) 사진에서 혈관 모양 같은 특징을 뽑아 심혈관 위험을 0~100점으로 나타냅니다."
+    "algorithm_easy": "눈 안쪽(안저) 사진에서 혈관 모양 같은 특징을 뽑아 심혈관 위험을 0~100점으로 나타냅니다.",
+    "training_yr": "2020",
+    "training_yb": "논문 게재 연도",
+    "training_note": null
    },
    "market": {
     "on_market_since": null
@@ -6791,7 +6858,9 @@
     "training_src": [
      {
       "v": "국내 1개 기관에서 수집한 3D 뇌 MR 영상 190건. 업데이트 주기 1년",
-      "src": "식약처 허가사항 '성능' (Heuron AD, 모델 AD-ADC01 · 마이허브 제공 자료)"
+      "src": "식약처 허가사항 '성능' (Heuron AD, 모델 AD-ADC01 · 마이허브 제공 자료)",
+      "yr": null,
+      "yb": "허가·발행 연도 미확인"
      }
     ],
     "mailink_status": "연동 개발 전",
@@ -6809,7 +6878,9 @@
      "src": "식약처 허가사항 '성능' (Heuron AD, 모델 AD-ADC01 · 마이허브 제공 자료)"
     },
     "deployment": "On-premise (고객 보유 하드웨어에 설치)",
-    "algorithm_easy": "뇌 MRI를 부위별로 나누어 부피와 두께를 재고, 정상인 평균과 비교해 뇌가 얼마나 줄었는지 숫자로 보여 줍니다."
+    "algorithm_easy": "뇌 MRI를 부위별로 나누어 부피와 두께를 재고, 정상인 평균과 비교해 뇌가 얼마나 줄었는지 숫자로 보여 줍니다.",
+    "training_yr": null,
+    "training_yb": "허가·발행 연도 미확인"
    },
    "market": {
     "on_market_since": null
@@ -7347,12 +7418,16 @@
     "training_src": [
      {
       "v": "350명 (정상 168 · 파킨슨증 182), 영상 11,200장 (정상 5,413 · 파킨슨증 5,787), 가천대 길병원·삼성서울병원, 2014-11~2018-08",
-      "src": "식약처 허가사항 '성능' (제허 21-257호)"
+      "src": "식약처 허가사항 '성능' (제허 21-257호)",
+      "yr": "2021",
+      "yb": "식약처 허가일 2021-04-05 기준"
      },
      {
       "v": "450명 (파킨슨병 210 · 대조 240), 2022-11~2023-05 — 2025년 연구의 학습 데이터",
       "src": "논문 (AJNR 2025)",
-      "url": "https://doi.org/10.3174/ajnr.a8585"
+      "url": "https://doi.org/10.3174/ajnr.a8585",
+      "yr": "2025",
+      "yb": "논문 게재 연도"
      }
     ],
     "mfds_names": {
@@ -7369,7 +7444,9 @@
      "mfds_perf": "허가를 위한 최소 기준이며 실제 성능값이 아님"
     },
     "training_asof": "2014-11~2018-08 수집",
-    "algorithm_easy": "특수 MRI에서 파킨슨병과 관련된 작은 구조(나이그로좀)를 AI가 찾아 상자로 표시하고, 보이는지 사라졌는지 판단합니다."
+    "algorithm_easy": "특수 MRI에서 파킨슨병과 관련된 작은 구조(나이그로좀)를 AI가 찾아 상자로 표시하고, 보이는지 사라졌는지 판단합니다.",
+    "training_yr": "2021",
+    "training_yb": "식약처 허가일 2021-04-05 기준"
    },
    "market": {
     "on_market_since": null
@@ -7504,7 +7581,9 @@
     "training_src": [
      {
       "v": "뇌 CT 혈관조영(CTA)",
-      "src": "식약처 허가 사용목적 (D 제허 25-5호)"
+      "src": "식약처 허가 사용목적 (D 제허 25-5호)",
+      "yr": "2025",
+      "yb": "식약처 허가일 2025-07-29 기준"
      }
     ],
     "mfds_names": {
@@ -7516,7 +7595,9 @@
     "training_n": "뇌 CT 혈관조영(CTA)",
     "limits": {
      "training": "영상 종류만 확인. 학습 건수 미공개. 872건은 확증 임상 규모이며 학습 데이터가 아님"
-    }
+    },
+    "training_yr": "2025",
+    "training_yb": "식약처 허가일 2025-07-29 기준"
    },
    "market": {
     "on_market_since": null
@@ -7972,12 +8053,16 @@
     "training_src": [
      {
       "v": "아주대병원 1,208명 (뇌출혈 808 · 정상 400) + 공개 데이터 약 70만 슬라이스. 시험 303명은 별도",
-      "src": "식약처 허가사항 '성능' (제허 21-720호)"
+      "src": "식약처 허가사항 '성능' (제허 21-720호)",
+      "yr": "2021",
+      "yb": "식약처 허가일 2021-08-26 기준"
      },
      {
       "v": "뇌 CT 104,666장 · 3,010명 (뇌출혈 2,010 · 정상 1,000), 서울대병원·아주대병원",
       "src": "논문 (npj Digit Med 2023)",
-      "url": "https://doi.org/10.1038/s41746-023-00798-8"
+      "url": "https://doi.org/10.1038/s41746-023-00798-8",
+      "yr": "2023",
+      "yb": "논문 게재 연도"
      }
     ],
     "mfds_names": {
@@ -7995,7 +8080,9 @@
      "deployment": "허가 문서(제허 21-720호) 기준",
      "mfds_perf": "허가를 위한 최소 기준이며 실제 성능값이 아님"
     },
-    "algorithm_easy": "뇌 CT에서 먼저 뇌 영역을 나누고, 출혈처럼 보이는 곳을 골라낸 다음, 실제 출혈로 볼 수 있는지 최종 판단합니다."
+    "algorithm_easy": "뇌 CT에서 먼저 뇌 영역을 나누고, 출혈처럼 보이는 곳을 골라낸 다음, 실제 출혈로 볼 수 있는지 최종 판단합니다.",
+    "training_yr": "2021",
+    "training_yb": "식약처 허가일 2021-08-26 기준"
    },
    "market": {
     "on_market_since": null
@@ -8170,7 +8257,9 @@
      {
       "v": "비조영 뇌 CT 71,534장 · 1,972명 (급성 뇌경색 882 · 대조 1,090), 2개 기관, 2011~2017·2020~2021",
       "src": "논문 (Sci Rep 2026)",
-      "url": "https://doi.org/10.1038/s41598-026-55530-9"
+      "url": "https://doi.org/10.1038/s41598-026-55530-9",
+      "yr": "2026",
+      "yb": "논문 게재 연도"
      }
     ],
     "mailink_status": "연동 완료",
@@ -8182,7 +8271,10 @@
      "mfds_perf": "허가를 위한 최소 기준이며 실제 성능값이 아님"
     },
     "training_asof": "2011~2017년 · 2020~2021년 수집",
-    "algorithm_easy": "뇌 CT에서 뇌경색의 특징을 찾아 환자에게 뇌경색이 의심되는지 먼저 판단하고, 이어서 몇 번째 단면에 있는지 찾습니다."
+    "algorithm_easy": "뇌 CT에서 뇌경색의 특징을 찾아 환자에게 뇌경색이 의심되는지 먼저 판단하고, 이어서 몇 번째 단면에 있는지 찾습니다.",
+    "training_yr": "2026",
+    "training_yb": "논문 게재 연도",
+    "training_note": "판독자 시험 917례와 외부 검증 1,400명은 학습 데이터와 별도"
    },
    "market": {
     "on_market_since": null
@@ -8488,7 +8580,9 @@
     "training_src": [
      {
       "v": "부산대병원 2,300명 안저 영상 약 7만 장 수집. 질환별 학습: 황반변성 43,519안(질환 11,026) · 당뇨망막병증 52,020안(질환 19,527) · 녹내장 36,163안(질환 3,670), 정상 32,493안 공통",
-      "src": "식약처 허가사항 '성능' (제허 21-974호)"
+      "src": "식약처 허가사항 '성능' (제허 21-974호)",
+      "yr": "2021",
+      "yb": "식약처 허가일 2021-12-02 기준"
      }
     ],
     "mfds_names": {
@@ -8511,7 +8605,10 @@
      "v": "정확도 0.85 이상 (3개 질환 공통) · 민감도/특이도: 황반변성 0.75/0.87, 당뇨망막병증 0.81/0.81, 녹내장 0.70/0.75 이상",
      "src": "식약처 허가사항 '성능' (제허 21-974호)"
     },
-    "algorithm_easy": "눈 안쪽 사진을 단계별로 점수화해 녹내장·황반변성·당뇨망막병증인지 정상인지 구분합니다. 점수 0.5를 기준으로 나눕니다."
+    "algorithm_easy": "눈 안쪽 사진을 단계별로 점수화해 녹내장·황반변성·당뇨망막병증인지 정상인지 구분합니다. 점수 0.5를 기준으로 나눕니다.",
+    "training_yr": "2021",
+    "training_yb": "식약처 허가일 2021-12-02 기준",
+    "training_note": "안과 전문의가 같은 영상을 3회 표지하고, 질환별 전문의 3명의 판정이 모두 일치한 영상만 사용"
    },
    "market": {
     "on_market_since": null
@@ -8669,7 +8766,9 @@
      {
       "v": "안저 영상 약 100만 장 (서울대병원 협업)",
       "src": "제조사 홈페이지",
-      "url": "https://pie-healthcare.com/"
+      "url": "https://pie-healthcare.com/",
+      "yr": null,
+      "yb": "제조사 홈페이지는 작성 연도가 표시되지 않음"
      }
     ],
     "mfds_names": {
@@ -8690,7 +8789,9 @@
      "url": "https://doi.org/10.1609/aaai.v40i47.41470"
     },
     "deployment": "Cloud-based (SaaS)",
-    "algorithm_easy": "눈 안쪽 사진 한 장으로 여러 질환을 동시에 확인하고, AI가 어느 부위를 보고 판단했는지 색으로 표시합니다."
+    "algorithm_easy": "눈 안쪽 사진 한 장으로 여러 질환을 동시에 확인하고, AI가 어느 부위를 보고 판단했는지 색으로 표시합니다.",
+    "training_yr": null,
+    "training_yb": "제조사 홈페이지는 작성 연도가 표시되지 않음"
    },
    "market": {
     "on_market_since": null
@@ -9024,7 +9125,9 @@
      {
       "v": "서울아산병원 좌측 손 X-ray 18,940장 (2012~2015년, 학습 90%·검증 10%)",
       "src": "학회 초록 (RSNA 2017)",
-      "url": "https://archive.rsna.org/2017/17040815.html"
+      "url": "https://archive.rsna.org/2017/17040815.html",
+      "yr": "2017",
+      "yb": "학회 발표 연도"
      }
     ],
     "mailink_status": "연동 완료",
@@ -9034,7 +9137,9 @@
      "mfds_perf": "허가를 위한 최소 기준이며 실제 성능값이 아님"
     },
     "training_asof": "2012~2015년 수집",
-    "algorithm_easy": "뼈 나이가 매겨진 손 X-ray를 많이 보고 배운 AI가, 새 사진이 몇 살의 손뼈와 가장 비슷한지 알려 줍니다."
+    "algorithm_easy": "뼈 나이가 매겨진 손 X-ray를 많이 보고 배운 AI가, 새 사진이 몇 살의 손뼈와 가장 비슷한지 알려 줍니다.",
+    "training_yr": "2017",
+    "training_yb": "학회 발표 연도"
    },
    "market": {
     "on_market_since": "2018-05 (VUNO Med-BoneAge 기준)"
@@ -9172,7 +9277,9 @@
     "training_src": [
      {
       "v": "1개 기관 기립 척추 X-ray 약 500장",
-      "src": "식약처 허가사항 '성능' (제인 24-1177호)"
+      "src": "식약처 허가사항 '성능' (제인 24-1177호)",
+      "yr": "2024",
+      "yb": "식약처 인증일 2024-12-24 기준"
      }
     ],
     "mfds_names": {
@@ -9190,7 +9297,9 @@
      "output": "식약처 사용목적에는 Cobb's angle 분석만 기재. Risser grade는 허가 범위 포함 여부 확인 필요"
     },
     "deployment": "On-premise (내부망 서버)",
-    "algorithm_easy": "척추 X-ray에서 척추뼈를 하나씩 찾은 뒤, 가장 많이 기운 뼈들 사이의 각도(Cobb angle)를 재서 척추가 휜 정도를 알려 줍니다."
+    "algorithm_easy": "척추 X-ray에서 척추뼈를 하나씩 찾은 뒤, 가장 많이 기운 뼈들 사이의 각도(Cobb angle)를 재서 척추가 휜 정도를 알려 줍니다.",
+    "training_yr": "2024",
+    "training_yb": "식약처 인증일 2024-12-24 기준"
    },
    "market": {
     "on_market_since": null
@@ -9384,12 +9493,16 @@
      {
       "v": "고관절 초음파 57,770장 (학습 46,808 · 검증 5,191 · 시험 5,771). 계명대 동산병원 1,424명(0~18개월) · 고려대 안암병원 401명(0~8개월)",
       "src": "논문 (Diagnostics 2026)",
-      "url": "https://doi.org/10.3390/diagnostics16193093"
+      "url": "https://doi.org/10.3390/diagnostics16193093",
+      "yr": "2026",
+      "yb": "논문 게재 연도"
      },
      {
       "v": "국내 아동, 다양한 초음파 기기로 수집한 4만 2천 장",
       "src": "제조사 홈페이지",
-      "url": "https://maithealth.com"
+      "url": "https://maithealth.com",
+      "yr": null,
+      "yb": "제조사 홈페이지는 작성 연도가 표시되지 않음"
      }
     ],
     "mfds_names": {
@@ -9407,7 +9520,10 @@
      "src": "논문 (Diagnostics 2026)",
      "url": "https://doi.org/10.3390/diagnostics16193093"
     },
-    "algorithm_easy": "아기 고관절 초음파에서 기준이 되는 점 6개를 찍고, 점을 이어 각도를 계산합니다. 사람이 자를 대고 재던 일을 자동으로 합니다."
+    "algorithm_easy": "아기 고관절 초음파에서 기준이 되는 점 6개를 찍고, 점을 이어 각도를 계산합니다. 사람이 자를 대고 재던 일을 자동으로 합니다.",
+    "training_yr": "2026",
+    "training_yb": "논문 게재 연도",
+    "training_note": null
    },
    "market": {
     "on_market_since": null
@@ -9528,7 +9644,9 @@
      {
       "v": "발·발목 X-ray",
       "src": "제조사 홈페이지",
-      "url": "https://maithealth.com/solution"
+      "url": "https://maithealth.com/solution",
+      "yr": null,
+      "yb": "제조사 홈페이지는 작성 연도가 표시되지 않음"
      }
     ],
     "mailink_status": "연동 완료",
@@ -9545,7 +9663,9 @@
      "제품명": "The A F&A Measure",
      "모델명": "The A F&A Measure 1.0",
      "등급": "1"
-    }
+    },
+    "training_yr": null,
+    "training_yb": "제조사 홈페이지는 작성 연도가 표시되지 않음"
    },
    "market": {
     "on_market_since": null
@@ -10114,7 +10234,9 @@
      {
       "v": "하지 전장 X-ray(Teleoroentgenogram)·EOS 영상",
       "src": "제조사 홈페이지",
-      "url": "https://maithealth.com/solution"
+      "url": "https://maithealth.com/solution",
+      "yr": null,
+      "yb": "제조사 홈페이지는 작성 연도가 표시되지 않음"
      }
     ],
     "mfds_names": {
@@ -10138,7 +10260,9 @@
      "항목별 측정선과 계산 방식 확인",
      "교정 절골술 시뮬레이션 (HTO·DFO·FVO·SMO, 제조사 시연 화면 기준)"
     ],
-    "algorithm_easy": "다리 전체 X-ray에서 뼈 모양을 하나씩 오려 내듯 구분하고, 관절 중심 같은 기준점을 찍습니다. 그 점들을 이은 선으로 각도와 길이를 계산합니다."
+    "algorithm_easy": "다리 전체 X-ray에서 뼈 모양을 하나씩 오려 내듯 구분하고, 관절 중심 같은 기준점을 찍습니다. 그 점들을 이은 선으로 각도와 길이를 계산합니다.",
+    "training_yr": null,
+    "training_yb": "제조사 홈페이지는 작성 연도가 표시되지 않음"
    },
    "market": {
     "on_market_since": null
@@ -10394,7 +10518,9 @@
      {
       "v": "건강보험공단 표본 코호트 427,269명 중 학습 299,088명(동맥류 682) · 시험 128,181명(동맥류 292)",
       "src": "논문 (Sci Rep 2020)",
-      "url": "https://doi.org/10.1038/s41598-020-63906-8"
+      "url": "https://doi.org/10.1038/s41598-020-63906-8",
+      "yr": "2020",
+      "yb": "논문 게재 연도"
      }
     ],
     "mailink_status": "연동 완료",
@@ -10410,7 +10536,10 @@
      "url": "https://doi.org/10.1038/s41598-020-63906-8"
     },
     "training_asof": "2009~2013년 검진 자료",
-    "algorithm_easy": "혈압·혈액검사 같은 검진 결과 21가지를 여러 개의 간단한 판단 규칙에 차례로 넣어 뇌동맥류 위험을 계산합니다."
+    "algorithm_easy": "혈압·혈액검사 같은 검진 결과 21가지를 여러 개의 간단한 판단 규칙에 차례로 넣어 뇌동맥류 위험을 계산합니다.",
+    "training_yr": "2020",
+    "training_yb": "논문 게재 연도",
+    "training_note": "외부 검증은 화순전남대병원 검진자 5,942명 (Sci Rep 2023)"
    },
    "market": {
     "on_market_since": null
@@ -10558,12 +10687,16 @@
      {
       "v": "건강보험공단 51만 명의 2년간 검진 기록",
       "src": "보도자료 (ZDNet 2017)",
-      "url": "https://zdnet.co.kr/view/?no=20170109093901"
+      "url": "https://zdnet.co.kr/view/?no=20170109093901",
+      "yr": "2017",
+      "yb": "보도 연도"
      },
      {
       "v": "학습 288,992명 · 시험 72,247명 (심혈관질환 모델)",
       "src": "논문 (PLOS ONE 2019)",
-      "url": "https://doi.org/10.1371/journal.pone.0222809"
+      "url": "https://doi.org/10.1371/journal.pone.0222809",
+      "yr": "2019",
+      "yb": "논문 게재 연도"
      }
     ],
     "mailink_status": "연동 완료",
@@ -10572,7 +10705,9 @@
      "training": "보도 수치. 심혈관질환 논문 모델의 학습 규모는 288,992명"
     },
     "training_asof": "2002~2006년 검진 자료 (심혈관 모델 기준)",
-    "algorithm_easy": "여러 해의 건강검진 수치가 어떻게 변해 왔는지 보고 앞으로 병이 생길 가능성을 예측합니다."
+    "algorithm_easy": "여러 해의 건강검진 수치가 어떻게 변해 왔는지 보고 앞으로 병이 생길 가능성을 예측합니다.",
+    "training_yr": "2017",
+    "training_yb": "보도 연도"
    },
    "market": {
     "on_market_since": null
