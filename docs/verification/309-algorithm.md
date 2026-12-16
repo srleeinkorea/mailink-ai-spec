@@ -43,3 +43,26 @@
 - 허가 버전(V1.0.X)과 DEEP-AF 앙상블 모델이 같은 버전인지
 - 허가 제품의 최종 학습 데이터 규모와 수집 기간
 - CNN·softmax·CAM의 상용 제품 적용 여부 (R2 연구 계획에만 있음)
+
+---
+
+## 2차 독립 QA (2026-12-16, 원문 재대조)
+
+원문 재확인: R1·R2·R5는 PubMed Central 전문(PMC13700359, PMC10598864, PMC8211689), R3는 `mfds/309_24-22.pdf`, R4는 `hta/NECA_PV-2024-2.pdf` 9~10쪽.
+
+| 항목 | 1차 수정 후 | 2차 수정 후 | 근거·위치 | 판정 | 제한사항 |
+|---|---|---|---|---|---|
+| 알고리즘 (허가 제품) | 양방향 순환신경망(Bi-directional RNN) 기반 딥러닝 · 8개 리드 시계열 학습 | 순환신경망(RNN) 인공지능 알고리즘 · 양방향(Bi-directional) 학습 · 8개 리드 시계열 분석, 허가사항에 'LSTM'·'Ensemble' 표기 없음 명시 | R4 표 1.2 사용목적("인공지능 알고리즘(RNN)")·작용원리("이중방향성(Bi-directional) 연결") | VERIFIED | '딥러닝' 용어는 허가사항 원문에 없어 원문 용어로 교체. 식약처 원 화면은 직접 열람 못함(NECA 인용본) |
+| 알고리즘 (DEEP-AF 연구 모델) | Bi-LSTM · Ensemble · Supervised Learning | 동일 + 'Supervised Learning'은 원문 용어가 아님을 명시 | R1 AI-ECG algorithm("bidirectional long short-term memory neural network"), Validation and performance("optimized into an ensemble model"), Model architecture and training("physician-adjudicated diagnoses"), Figure 1 | PARTIAL | Bi-LSTM·Ensemble은 직접 확인. 지도학습은 라벨 기술에서 도출. 허가 버전 V1.0.X와 동일성 미확인 |
+| 알고리즘 (AIAFib 연구 계획) | 없음 (검증 문서에만 기재) | Bi-LSTM 사용, CNN·softmax·CAM은 명세 미반영 사유 명시 | R2 Methods 2.1, Figure 1 ("will use Bidirectional Long Short-Term Memory (Bi-LSTM) and a Convolutional Neural Network (CNN)") | VERIFIED | 연구 '계획' 기술. 결과 논문 미확인 |
+| 입력 형식 | XML 원시 심전도 · 정상동율동 12유도 10초 중 8개 리드 | 항목별 근거 표기: 정상동율동 12유도(식약처), 8개 리드(식약처 작용원리), XML(신청자료·DEEP-AF 2026), 10초(AIAFib 2023) | R3 입출력 정보, R4 표 1.1·1.2, R1 Model architecture, R2 Methods 2.1 | VERIFIED | 10초는 식약처 허가사항에 없음(연구 기준). R5(2021)에도 8개 리드·10초·XML 동일 기술 |
+| 학습 데이터 (요약 칸) | 심전도 1,677건 (426명) | 심전도 1,677건 (426명) — 2021 초기 모델 학습 세트 (Sci Rep) | R5 Results("1677 ECGs from 426 patients ... training") | VERIFIED | 기존 표기는 허가 제품 학습 규모로 오인될 수 있어 모델 명시 |
+| 학습 데이터 16,496건 · 2005~2025 | 1차 반영 | 변경 없음 | R1 Model architecture and training | PARTIAL | 연구 모델 기준, 허가 버전 동일성 미확인 |
+| 외부 검증 20,462건 (4개 병원) | 1차 반영 | 변경 없음 | R1 Validation and performance | PARTIAL | 프로토콜에 보고된 사전 검증. 별도 결과 논문 없음 |
+| 출력 결과 | 발작성 심방세동 잠재 확률(%) | 변경 없음 | R3 출력 정보 | VERIFIED | 요청안 '위험 점수'는 R1('risk score')·R4('의심 점수') 표현. 허가사항 표현 유지 |
+| 쉬운 설명 | 양방향 분석 문구 | 변경 없음 | R4 작용원리, R1 Figure 1("processes ECG signals in both forward and backward directions") | VERIFIED | — |
+
+추가 확인 사항
+- R5(Sci Rep 2021) Methods에도 "bi-directional connection ... long short-term memory" 기술 → Bi-LSTM은 초기 모델부터 사용. 같은 논문 Figure 5의 "two-dimensional convolution"은 상용 제품 적용 근거가 없어 미반영.
+- 모델명 표기: 허가 모델명 SmartECG-AF, 제품명 SmartECG-AFrisk(식약처 대장), R2는 SmartECG-AF®, R1은 SmartECG-AFrisk. 소프트웨어 버전은 허가 V1.0.X 외 공개 자료 없음.
+- 링크: PMC13700359, doi 10.3389/fcvm.2023.1258167(→ frontiersin.org 302), doi 10.1016/j.hroo.2026.07.009(→ Elsevier 302), 로컬 PDF 2건(200) 확인.

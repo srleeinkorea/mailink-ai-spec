@@ -5818,7 +5818,7 @@
     ]
    },
    "technical": {
-    "input_format": "XML 원시 심전도 데이터 · 정상동율동 표준 12유도 심전도 10초 중 8개 리드(I, II, V1~V6) 사용",
+    "input_format": "정상동율동 표준 12유도 심전도 (식약처 허가사항) · 8개 리드(I, II, V1~V6) 사용 (식약처 작용원리) · XML 원시 심전도 데이터 (신의료기술평가 신청자료 · DEEP-AF 2026 연구 기준) · 리드별 10초 신호 (AIAFib 2023 연구 기준)",
     "output": "발작성 심방세동 잠재 확률(%) (식약처 허가사항 기준)",
     "output_format": null,
     "processing_time": null,
@@ -5835,14 +5835,19 @@
     },
     "algorithm": [
      {
-      "v": "양방향 순환신경망(Bi-directional RNN) 기반 딥러닝 · 8개 리드(I, II, V1~V6) 시계열 학습 — 허가 제품(제허 24-22호)",
+      "v": "순환신경망(RNN) 인공지능 알고리즘 · 양방향(Bi-directional) 학습 · 8개 리드(I, II, V1~V6) 시계열 분석 — 허가 제품(제허 24-22호, 모델명 SmartECG-AF). 허가사항에 'LSTM'·'Ensemble' 표기 없음",
       "src": "식약처 허가사항 '사용목적·작용원리' (제허 24-22호) · 신의료기술평가보고서 PV-2024-2 표 1.2 인용",
       "url": "hta/NECA_PV-2024-2.pdf#page=9"
      },
      {
-      "v": "Bidirectional LSTM (Bi-LSTM) 기반 딥러닝 · Ensemble · Supervised Learning — 2026 DEEP-AF 연구에 쓰인 모델 (허가 버전 V1.0.X와 같은 버전인지 미확인)",
+      "v": "Bidirectional LSTM (Bi-LSTM) 기반 딥러닝 · Ensemble · Supervised Learning — 2026 DEEP-AF 연구 모델 (허가 버전 V1.0.X와 같은 버전인지 미확인). 'Supervised Learning'은 원문 용어가 아니라 '의사 판정 라벨로 학습' 기술에 근거한 표기",
       "src": "Heart Rhythm O2 2026 (DEEP-AF 프로토콜) · Methods 'AI-ECG algorithm'·'Model architecture and training'·'Validation and performance', Figure 1",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13700359/"
+     },
+     {
+      "v": "Bi-LSTM 사용 — 2023 AIAFib 다기관 후향 연구 계획서의 SmartECG-AF® 분석 방법. 같은 계획서의 CNN·softmax·CAM은 상용 제품 적용이 확인되지 않아 명세에 넣지 않음",
+      "src": "Front Cardiovasc Med 2023 (AIAFib 프로토콜) · Methods 2.1 'Study design and the AI modeling process', Figure 1",
+      "url": "https://doi.org/10.3389/fcvm.2023.1258167"
      }
     ],
     "mfds_names": {
@@ -5875,7 +5880,7 @@
      }
     ],
     "mailink_status": "연동 완료",
-    "training_n": "심전도 1,677건 (426명)",
+    "training_n": "심전도 1,677건 (426명) — 2021 초기 모델 학습 세트 (Sci Rep)",
     "training_data": "허가 제품에 쓰인 최종 학습 데이터 규모는 공개되지 않음",
     "limits": {
      "training": "허가 버전(V1.0.X)의 최종 학습 데이터 규모는 공개되지 않음. 2021년 초기 모델(Sci Rep)과 2026년 연구 모델(DEEP-AF)은 규모·수집 기간이 서로 다르며, 어느 쪽이 허가 버전인지 공개 자료로 확인되지 않음",
