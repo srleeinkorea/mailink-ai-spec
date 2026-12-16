@@ -384,6 +384,13 @@ def main():
             out.append({**x, "src": " ".join(str(v) for v in (s.get("venue"), None if str(s.get("year")) in str(s.get("venue")) else s.get("year")) if v), "title": s["title"]})
         if out:
             p["evidence"]["highlights"] = out
+    # 논문 상세 리뷰 (data/paper_reviews.yaml → data/paper_reviews.json, 클릭 시 불러옴)
+    pr = {k.lower(): v for k, v in (yaml.safe_load((ROOT / "data" / "paper_reviews.yaml").read_text(encoding="utf-8")) or {}).items()}
+    (ROOT / "data" / "paper_reviews.json").write_text(json.dumps(pr, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    for p in products:
+        for s_ in p["evidence"].get("studies") or []:
+            if (s_.get("doi") or "").lower() in pr:
+                s_["review"] = True
     for p in products:  # README·상세 문서를 최종 값으로 다시 생성
         (DETAIL_DIR / f"{p['id']}.md").write_text(detail_page(p), encoding="utf-8")
     README.write_text(f"{pre}{START}\n{summary_table(products)}{END}{post}", encoding="utf-8")

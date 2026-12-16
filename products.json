@@ -8627,7 +8627,8 @@
       "plain": "안저 사진으로 황반변성·당뇨망막병증·망막앞막·녹내장 4가지 망막질환을 자동 판별하는 클라우드(SaaS) AI 체계를 개발하고, 여러 병원에서 전향적으로 평가했습니다. 4개 질환 평균 AUC는 0.94를 넘었고 전문의 진단과 잘 일치했습니다. 판독 근거는 Grad-CAM 히트맵으로 표시합니다.",
       "expert": "공저자 소속과 제품명이 공개 초록에 없어 닥터아이 X-EYE와 동일 시스템인지 제조사 확인이 필요합니다.",
       "url": "https://doi.org/10.1609/aaai.v40i47.41470",
-      "vendor_list": true
+      "vendor_list": true,
+      "review": true
      },
      {
       "title": "Disentangling Co-Occurring Retinal Pathologies With Saliency-Guided Sparse Expert Routing",
