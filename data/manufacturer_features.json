@@ -1,0 +1,268 @@
+{
+ "256": {
+  "features": [
+   "저선량 흉부 CT에서 폐결절 검출·크기 측정",
+   "Lung-RADS 범주와 결절별 분석 결과 제공",
+   "이전 검사와 결절 변화·부피 배가시간(VDT) 비교",
+   "판독문 작성과 폐암검진 보고서 생성 지원"
+  ],
+  "url": "https://corelinesoft.com/en-us/aview/thoracic/lcs/",
+  "source": "제조사 공식 제품 안내",
+  "checked_at": "2026-12-16"
+ },
+ "236": {
+  "features": [
+   "흉부 CT의 관상동맥 석회화 자동 정량",
+   "Agatston 점수로 석회화 부담 평가",
+   "검진 영상의 심혈관 위험 평가 활용 지원"
+  ],
+  "url": "https://web.corelinesoft.com/en-eu/solutions/cac",
+  "source": "제조사 공식 제품 안내",
+  "checked_at": "2026-12-16"
+ },
+ "768": {
+  "features": [
+   "흉부 X-ray 주요 이상 소견의 위치와 이상 점수 제공",
+   "DualScan 기반 이상 소견 분석과 정상 후보 분류",
+   "이전 영상과 주요 소견·결절 변화 비교",
+   "PACS 판독 흐름에서 이상 소견 확인과 우선 검토 지원"
+  ],
+  "url": "https://www.lunit.io/en/ai-radiology-software/insight-cxr/",
+  "source": "제조사 공식 제품 안내",
+  "checked_at": "2026-12-16"
+ },
+ "854": {
+  "features": [
+   "2D 유방촬영 영상의 악성 의심 소견 검출",
+   "의심 부위와 이상 점수를 판독 화면에 시각화",
+   "치밀유방·놓치기 쉬운 병변의 추가 검토 지원",
+   "PACS 연동을 통한 단독·이중 판독 흐름 지원"
+  ],
+  "url": "https://www.lunit.io/en/breast-cancer-ecosystem/insight-mmg/",
+  "source": "제조사 공식 제품 안내",
+  "checked_at": "2026-12-16"
+ },
+ "9001": {
+  "features": [
+   "3D 유방단층촬영에서 의심 병변의 주요 슬라이스 안내",
+   "종괴·비대칭·구조왜곡과 석회화 소견 구분",
+   "이상 점수와 히트맵·윤곽으로 의심 부위 표시",
+   "현재 검사와 최대 2개 이전 검사의 분석 결과 비교"
+  ],
+  "url": "https://www.lunit.io/en/breast-cancer-ecosystem/insight-dbt/",
+  "source": "제조사 공식 제품 안내",
+  "checked_at": "2026-12-16"
+ },
+ "9004": {
+  "features": [
+   "결절·경화·간질성 음영·흉수·기흉의 5개 소견 분석",
+   "소견별 위치와 신뢰도 점수 제공",
+   "선택 기능으로 심흉곽비(CTR) 정량 지원",
+   "DICOM·PACS 연동으로 기존 판독 흐름에 적용"
+  ],
+  "url": "https://vuno.co/en/products/chest-xray",
+  "source": "제조사 공식 제품 안내",
+  "checked_at": "2026-12-16"
+ },
+ "293": {
+  "features": [
+   "유방 초음파 검사 중 실시간 진단 보조",
+   "초음파 장비에서 동작하는 온디바이스 AI",
+   "의심 병변 분석으로 검사·판독 의사결정 지원"
+  ],
+  "url": "https://www.beamworks.co.kr/",
+  "source": "제조사 공식 제품 안내",
+  "checked_at": "2026-12-16"
+ },
+ "309": {
+  "features": [
+   "10초 12유도 정상 동율동 심전도에서 심방세동 의심 위험 분석",
+   "기존 심전도 데이터로 추가 검사 대상 선별 지원",
+   "분석 결과를 PACS·EMR 진료 흐름에 연계",
+   "고위험군의 추가 검사·모니터링 판단 지원"
+  ],
+  "url": "https://deepcardio.com/en/product/smartecg-af",
+  "source": "제조사 공식 제품 안내",
+  "checked_at": "2026-12-16"
+ },
+ "653": {
+  "features": [
+   "10초 12유도 심전도 기반 AI 심장나이 제시",
+   "실제 나이와 AI 심장나이 차이를 건강관리 지표로 활용",
+   "별도 검사 없이 기존 심전도 검사 결과 활용",
+   "생활습관 관리와 환자 상담에 활용하는 위험 정보 제공"
+  ],
+  "url": "https://deepcardio.com/en/product/smartecg-cv",
+  "source": "제조사 공식 제품 안내",
+  "checked_at": "2026-12-16"
+ },
+ "1": {
+  "features": [
+   "10초 12유도 심전도로 좌심실 수축기능 저하 의심 환자 선별",
+   "박출률(EF) 40% 이하일 가능성을 분석",
+   "심장초음파 검사·전문의 의뢰 판단 지원",
+   "기존 심전도 검사 흐름에서 분석 결과 제공"
+  ],
+  "url": "https://deepcardio.com/en/product/smartecg-ef",
+  "source": "제조사 공식 제품 안내",
+  "checked_at": "2026-12-16"
+ },
+ "686": {
+  "features": [
+   "안저영상으로 동맥경화 관련 위험 분석",
+   "설명 가능한 AI를 통한 분석 정보 제공",
+   "경동맥·관상동맥 위험 평가를 통한 추가 검사 판단 지원"
+  ],
+  "url": "https://www.ixaimed.com/product",
+  "source": "제조사 공식 제품 안내",
+  "checked_at": "2026-12-16",
+  "note": "혈관 위험 분석 제품에 한정했습니다. 제조사의 별도 안질환 분석 제품 기능은 포함하지 않았습니다."
+ },
+ "936": {
+  "features": [
+   "뇌 MRI의 98개 영역 자동 분할·부피 정량",
+   "연령 대비 뇌 위축 정도 평가 지원",
+   "영역별 부피와 피질 두께 분석 정보 제공",
+   "환자 상담과 추적 관찰에 활용하는 보고서 제공"
+  ],
+  "url": "https://iheuron.com/en/contents/neurodegenerative_ad",
+  "source": "제조사 공식 제품 안내",
+  "checked_at": "2026-12-16"
+ },
+ "820": {
+  "features": [
+   "SMWI 영상에서 흑질소체-1 영역 분석",
+   "흑질 고신호의 소실 여부를 시각화·정량",
+   "파킨슨병 감별을 위한 영상 판독 보조"
+  ],
+  "url": "https://iheuron.com/en/contents/neurodegenerative_ipd",
+  "source": "제조사 공식 제품 안내",
+  "checked_at": "2026-12-16"
+ },
+ "137": {
+  "features": [
+   "뇌혈관 CTA에서 비파열 뇌동맥류 의심 부위 검출",
+   "의심 부위의 위치·형태 확인 지원",
+   "동맥류 판독과 후속 평가를 위한 분석 정보 제공"
+  ],
+  "url": "https://www.purple-ai.co/solutions/cta-aneurysm",
+  "source": "제조사 공식 제품 안내",
+  "checked_at": "2026-12-16",
+  "note": "제조사 현행 HyperInsight 안내를 참고하되, 연동 Medical Insight와 공통으로 확인된 기능만 기재했습니다."
+ },
+ "493": {
+  "features": [
+   "비조영 뇌 CT에서 뇌출혈 의심 소견 분석",
+   "의심 부위와 확률을 영상에 시각화",
+   "응급 뇌졸중 환자의 영상 검토 지원"
+  ],
+  "url": "https://www.purple-ai.co/solutions/ich",
+  "source": "제조사 공식 제품 안내",
+  "checked_at": "2026-12-16",
+  "note": "제조사 현행 HyperInsight 안내를 참고하되, 연동 Medical Insight와 공통으로 확인된 기능만 기재했습니다."
+ },
+ "456": {
+  "features": [
+   "비조영 뇌 CT에서 급성 뇌경색 의심 부위 분석",
+   "의심 영역과 확률을 시각화해 판독 지원",
+   "미세한 허혈성 변화의 추가 검토 지원"
+  ],
+  "url": "https://www.purple-ai.co/solutions/infarct",
+  "source": "제조사 공식 제품 안내",
+  "checked_at": "2026-12-16",
+  "note": "제조사 현행 HyperInsight 안내를 참고하되, 연동 Medical Insight와 공통으로 확인된 기능만 기재했습니다."
+ },
+ "941": {
+  "features": [
+   "안저영상에서 당뇨망막병증·녹내장·황반변성 의심 소견 분석",
+   "안저 촬영부터 AI 판독·건강관리로 이어지는 진료 흐름 지원",
+   "안과 추가 검사·진료 대상 선별 지원"
+  ],
+  "url": "https://www.aiark.io/default/products/01.php",
+  "source": "제조사 공식 제품 안내",
+  "checked_at": "2026-12-16"
+ },
+ "531": {
+  "features": [
+   "황반변성·당뇨망막병증·녹내장·망막전막의 4개 질환 분석",
+   "히트맵으로 판독에 참고할 영역 표시",
+   "질환 설명과 이상 부위를 포함한 결과 보고서 제공",
+   "환자 상담을 위한 시각적 결과 전달"
+  ],
+  "url": "https://www.pie-healthcare.com/eye",
+  "source": "제조사 공식 제품 안내",
+  "checked_at": "2026-12-16"
+ },
+ "508": {
+  "features": [
+   "수골 X-ray 기반 골연령 판독 보조",
+   "분석 영상에 대한 골연령 제안",
+   "성장 상담을 위한 예측 키 정보 제공"
+  ],
+  "url": "https://maihub.ai/ko/mailink",
+  "source": "제조사 공식 제품 안내",
+  "checked_at": "2026-12-16"
+ },
+ "536": {
+  "features": [
+   "척추 X-ray의 Cobb 각도 자동 측정",
+   "상부·중부·하부 척추 만곡을 한 번에 분석",
+   "측정선과 각도를 시각화해 척추측만 평가 지원"
+  ],
+  "url": "https://www.sillasystem.com/pdf/Pine-DX_Catalog_2024.pdf",
+  "source": "제조사 공식 제품 안내",
+  "checked_at": "2026-12-16"
+ },
+ "893": {
+  "features": [
+   "영아 고관절 초음파의 Graf 방식 분석",
+   "영상 적합도(Scan Quality) 확인",
+   "Alpha·Beta 각도와 골두 포함률(Containment) 측정"
+  ],
+  "url": "https://maithealth.com/solution",
+  "source": "제조사 공식 제품 안내",
+  "checked_at": "2026-12-16"
+ },
+ "9003": {
+  "features": [
+   "족부·족관절 X-ray의 5개 촬영 뷰 분석",
+   "학회 기준의 주요 각도 자동 측정",
+   "편평족·요족·무지외반증 관련 분석 결과 제공"
+  ],
+  "url": "https://maithealth.com/solution",
+  "source": "제조사 공식 제품 안내",
+  "checked_at": "2026-12-16"
+ },
+ "9002": {
+  "features": [
+   "하지 전장 X-ray의 정렬과 길이 자동 측정",
+   "양측 하지 길이 차이와 내반·외반 분석",
+   "무릎·발목 정렬과 무릎 골관절염 평가 지원"
+  ],
+  "url": "https://maithealth.com/solution",
+  "source": "제조사 공식 제품 안내",
+  "checked_at": "2026-12-16"
+ },
+ "656": {
+  "features": [
+   "기존 건강검진 데이터로 뇌동맥류 위험 분석",
+   "영상검사 전 고위험군의 추가 검사 판단 지원",
+   "개인별 결과 보고서 제공",
+   "개별·일괄 데이터 업로드를 통한 검진 업무 지원"
+  ],
+  "url": "https://taloscorp.io",
+  "source": "제조사 공식 제품 안내",
+  "checked_at": "2026-12-16"
+ },
+ "655": {
+  "features": [
+   "건강검진·문진 데이터로 10개 질환의 4년 내 발생 위험 예측",
+   "6개 암과 당뇨·심장질환·뇌졸중·치매 위험 정보 제공",
+   "이해하기 쉬운 그래프와 맞춤형 건강관리 보고서",
+   "인쇄·웹 보고서와 API 연계 등 기관별 제공 방식 지원"
+  ],
+  "url": "https://www.selvycheckup.com/",
+  "source": "제조사 공식 제품 안내",
+  "checked_at": "2026-12-16"
+ }
+}

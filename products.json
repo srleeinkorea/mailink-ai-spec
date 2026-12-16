@@ -146,6 +146,22 @@
       "registry_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm",
       "search_term": "AVIEW LCS"
      }
+    },
+    "mfds_documents": {
+     "documents": [
+      {
+       "title": "성능·기능 및 특성",
+       "file": "mfds/256_25-184.pdf",
+       "pages": 1,
+       "result": "Lung-RADS 3 이상 분류 민감도 0.84 초과 · 특이도 0.7 초과",
+       "result_page": 1,
+       "note": "허가사항 중 공개된 성능 항목의 발췌본입니다.",
+       "source": "식약처 공개 허가사항"
+      }
+     ],
+     "checked_at": "2026-12-16",
+     "availability": "공개 원문 확보",
+     "notice": "제출자료 전체가 공개된 것은 아닙니다. 성능 허가 기준과 실제 임상시험 결과는 구분됩니다. 임상시험 성적서·시험검사 성적서·위험관리·소프트웨어 검증 보고서의 공개 원문은 확보되지 않았습니다."
     }
    },
    "evidence": {
@@ -403,9 +419,10 @@
     "processing_time": "1–10 min",
     "population": "저선량 흉부 CT를 촬영한 성인",
     "key_features": [
-     "고형·아고형 결절 검출",
-     "부피 측정 및 추적 비교",
-     "Lung-RADS 자동 분류"
+     "저선량 흉부 CT에서 폐결절 검출·크기 측정",
+     "Lung-RADS 범주와 결절별 분석 결과 제공",
+     "이전 검사와 결절 변화·부피 배가시간(VDT) 비교",
+     "판독문 작성과 폐암검진 보고서 생성 지원"
     ],
     "integration": null,
     "input_format_note": "흉부 CT (제조사 사이트, 파일 형식은 사이트에 없음)",
@@ -485,6 +502,11 @@
       }
      ],
      "note": "두 연구 모두 사용 버전 미기재"
+    },
+    "key_features_source": {
+     "url": "https://corelinesoft.com/en-us/aview/thoracic/lcs/",
+     "source": "제조사 공식 제품 안내",
+     "checked_at": "2026-12-16"
     }
    },
    "market": {
@@ -881,6 +903,22 @@
       "registry_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm",
       "search_term": "Lunit INSIGHT CXR"
      }
+    },
+    "mfds_documents": {
+     "documents": [
+      {
+       "title": "성능·기능 및 특성",
+       "file": "mfds/768_20-896.pdf",
+       "pages": 6,
+       "result": "CXR3: AUROC 0.85 이상 · 민감도·특이도 0.7 이상 / CXR4: AUROC 0.85 초과 · 민감도·특이도 0.7 초과 · 정상 소견 탐지 민감도 0.95 이상",
+       "result_page": 4,
+       "note": "허가사항 중 공개된 성능 항목의 발췌본입니다.",
+       "source": "식약처 공개 허가사항"
+      }
+     ],
+     "checked_at": "2026-12-16",
+     "availability": "공개 원문 확보",
+     "notice": "제출자료 전체가 공개된 것은 아닙니다. 성능 허가 기준과 실제 임상시험 결과는 구분됩니다. 임상시험 성적서·시험검사 성적서·위험관리·소프트웨어 검증 보고서의 공개 원문은 확보되지 않았습니다."
     }
    },
    "evidence": {
@@ -2769,9 +2807,10 @@
     "processing_time": "약 5~20초 (영상 획득 → 결과 PACS 저장, 제조사 CXR3 요약본 2026-07)",
     "population": "CXR4 만 4세 이상 (제조사 기준) · CXR3 만 14세 이상 영상으로 임상시험 수행 (사용자 매뉴얼 Rev.2, 2024-06)",
     "key_features": [
-     "이상 소견 위치 표시(히트맵·윤곽)",
-     "소견별 확률 점수",
-     "정상 판별(normal flagging) 엔진"
+     "흉부 X-ray 주요 이상 소견의 위치와 이상 점수 제공",
+     "DualScan 기반 이상 소견 분석과 정상 후보 분류",
+     "이전 영상과 주요 소견·결절 변화 비교",
+     "PACS 판독 흐름에서 이상 소견 확인과 우선 검토 지원"
     ],
     "deployment": "Cloud-based, Locally on dedicated hardware",
     "training_n": "흉부 X-ray · CXR4 약 100만 장 · CXR3 약 22만 장",
@@ -2873,6 +2912,11 @@
       }
      ],
      "note": "임상시험 결과보고서에 사용 버전 미기재"
+    },
+    "key_features_source": {
+     "url": "https://www.lunit.io/en/ai-radiology-software/insight-cxr/",
+     "source": "제조사 공식 제품 안내",
+     "checked_at": "2026-12-16"
     }
    },
    "market": {
@@ -3172,6 +3216,22 @@
       "registry_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm",
       "search_term": "VUNO Med-Chest X-ray"
      }
+    },
+    "mfds_documents": {
+     "documents": [
+      {
+       "title": "성능·기능 및 특성",
+       "file": "mfds/9004_19-551.pdf",
+       "pages": 1,
+       "result": "민감도 80% 이상 · 위양성 영상 1건당 1.5개 이하",
+       "result_page": 1,
+       "note": "허가사항 중 공개된 성능 항목의 발췌본입니다.",
+       "source": "식약처 공개 허가사항"
+      }
+     ],
+     "checked_at": "2026-12-16",
+     "availability": "공개 원문 확보",
+     "notice": "제출자료 전체가 공개된 것은 아닙니다. 성능 허가 기준과 실제 임상시험 결과는 구분됩니다. 임상시험 성적서·시험검사 성적서·위험관리·소프트웨어 검증 보고서의 공개 원문은 확보되지 않았습니다."
     }
    },
    "evidence": {
@@ -3721,9 +3781,10 @@
      "mfds_perf": "허가를 위한 최소 기준이며 실제 성능값이 아님"
     },
     "key_features": [
-     "5개 이상 소견 검출 및 존재 확률(%) 제시",
-     "결핵·폐렴 선별 정보 제공",
-     "심흉곽비(CTR) 선택 기능"
+     "결절·경화·간질성 음영·흉수·기흉의 5개 소견 분석",
+     "소견별 위치와 신뢰도 점수 제공",
+     "선택 기능으로 심흉곽비(CTR) 정량 지원",
+     "DICOM·PACS 연동으로 기존 판독 흐름에 적용"
     ],
     "algorithm_easy": "사진을 보기 좋게 다듬은 뒤, 이상한 부위를 색칠하듯 구분하고 정상인지 비정상인지 나눕니다. 마지막에 결과를 정리해 보여 줍니다.",
     "deployment": "Cloud (서버 설치 불필요, 원본 미저장) · On-premise · Standalone PC (제조사 제품소개 2025)",
@@ -3768,6 +3829,11 @@
       }
      ],
      "note": "European Radiology 2020 초록에 제품명 미기재 (뷰노 게시 논문 목록 수록)"
+    },
+    "key_features_source": {
+     "url": "https://vuno.co/en/products/chest-xray",
+     "source": "제조사 공식 제품 안내",
+     "checked_at": "2026-12-16"
     }
    },
    "market": {
@@ -3951,6 +4017,12 @@
       "registry_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm",
       "search_term": "CadAI-B"
      }
+    },
+    "mfds_documents": {
+     "documents": [],
+     "checked_at": "2026-12-16",
+     "availability": "공개 원문 미확보",
+     "notice": "제출자료 전체가 공개된 것은 아닙니다. 성능 허가 기준과 실제 임상시험 결과는 구분됩니다. 임상시험 성적서·시험검사 성적서·위험관리·소프트웨어 검증 보고서의 공개 원문은 확보되지 않았습니다."
     }
    },
    "evidence": {
@@ -4367,9 +4439,9 @@
     "processing_time": "≈ 0.02 sec / frame",
     "population": "성인 여성",
     "key_features": [
-     "유방 초음파 실시간 병변 분석",
-     "악성 가능성 점수",
-     "BI-RADS 제시"
+     "유방 초음파 검사 중 실시간 진단 보조",
+     "초음파 장비에서 동작하는 온디바이스 AI",
+     "의심 병변 분석으로 검사·판독 의사결정 지원"
     ],
     "deployment": "초음파 장비 옆 미니PC·포터블 모니터·캡처보드 구성 (On-device), Windows 10 이상, 병원 인트라넷 (제조사 규격서)",
     "training_data": "기관별 구성과 양성·악성 비율은 공개되지 않음",
@@ -4448,6 +4520,11 @@
        "url": "https://fda.innolitics.com/device/K260086"
       }
      ]
+    },
+    "key_features_source": {
+     "url": "https://www.beamworks.co.kr/",
+     "source": "제조사 공식 제품 안내",
+     "checked_at": "2026-12-16"
     }
    },
    "market": {
@@ -4685,6 +4762,22 @@
       "registry_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm",
       "search_term": "Lunit INSIGHT DBT"
      }
+    },
+    "mfds_documents": {
+     "documents": [
+      {
+       "title": "성능·기능 및 특성",
+       "file": "mfds/854_19-493.pdf",
+       "pages": 3,
+       "result": "AUROC 0.9 초과 · 민감도 0.7 초과 · 특이도 0.7 초과",
+       "result_page": 2,
+       "note": "MMG·DBT 공통 허가번호의 공개본입니다. DBT 항목은 2쪽에서 확인할 수 있습니다.",
+       "source": "식약처 공개 허가사항"
+      }
+     ],
+     "checked_at": "2026-12-16",
+     "availability": "공개 원문 확보",
+     "notice": "제출자료 전체가 공개된 것은 아닙니다. 성능 허가 기준과 실제 임상시험 결과는 구분됩니다. 임상시험 성적서·시험검사 성적서·위험관리·소프트웨어 검증 보고서의 공개 원문은 확보되지 않았습니다."
     }
    },
    "evidence": {
@@ -4994,9 +5087,10 @@
     },
     "deployment": "Cloud-based, On-premise",
     "key_features": [
-     "DBT 유방암 의심 병변 위치 표시",
-     "병변별 Abnormality Score 0~100",
-     "이전 검사 최대 2회 점수 비교"
+     "3D 유방단층촬영에서 의심 병변의 주요 슬라이스 안내",
+     "종괴·비대칭·구조왜곡과 석회화 소견 구분",
+     "이상 점수와 히트맵·윤곽으로 의심 부위 표시",
+     "현재 검사와 최대 2개 이전 검사의 분석 결과 비교"
     ],
     "training_asof": "2010~2021년 수집 (개발 논문 기준)",
     "algorithm_easy": "여러 장으로 나누어 찍은 유방 영상을 AI가 살펴보고 암이 의심되는 위치를 표시합니다. 세부 구조는 공개되지 않았습니다.",
@@ -5040,6 +5134,11 @@
        "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf23/K231470.pdf"
       }
      ]
+    },
+    "key_features_source": {
+     "url": "https://www.lunit.io/en/breast-cancer-ecosystem/insight-dbt/",
+     "source": "제조사 공식 제품 안내",
+     "checked_at": "2026-12-16"
     }
    },
    "market": {
@@ -5260,6 +5359,22 @@
       "registry_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm",
       "search_term": "Lunit INSIGHT MMG"
      }
+    },
+    "mfds_documents": {
+     "documents": [
+      {
+       "title": "성능·기능 및 특성",
+       "file": "mfds/854_19-493.pdf",
+       "pages": 3,
+       "result": "AUROC > 0.9 · LROC FOM > 0.7 · 민감도 > 0.7 · 특이도 > 0.7 (MMG) / DBT: AUROC > 0.9 · 민감도·특이도 > 0.7",
+       "result_page": 1,
+       "note": "허가사항 중 공개된 성능 항목의 발췌본입니다.",
+       "source": "식약처 공개 허가사항"
+      }
+     ],
+     "checked_at": "2026-12-16",
+     "availability": "공개 원문 확보",
+     "notice": "제출자료 전체가 공개된 것은 아닙니다. 성능 허가 기준과 실제 임상시험 결과는 구분됩니다. 임상시험 성적서·시험검사 성적서·위험관리·소프트웨어 검증 보고서의 공개 원문은 확보되지 않았습니다."
     }
    },
    "evidence": {
@@ -6275,9 +6390,10 @@
     "processing_time": null,
     "population": "만 19세 이상 여성, 유방 삽입물·심박조율기 등 체내 삽입 기구가 없는 경우 (제조사 소개자료 v1.1.1.0, 2025-08)",
     "key_features": [
-     "2D 유방촬영 유방암 의심 병변 검출",
-     "유방 밀도 평가",
-     "판독 우선순위(트리아지) 활용"
+     "2D 유방촬영 영상의 악성 의심 소견 검출",
+     "의심 부위와 이상 점수를 판독 화면에 시각화",
+     "치밀유방·놓치기 쉬운 병변의 추가 검토 지원",
+     "PACS 연동을 통한 단독·이중 판독 흐름 지원"
     ],
     "training_data": "개발 논문 구성: 암 36,468 · 양성 59,544 · 정상 74,218건 (개발+검증 합계)",
     "training_n": "유방촬영 약 21만 장 (다기관)",
@@ -6353,6 +6469,11 @@
        "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf21/K211678.pdf"
       }
      ]
+    },
+    "key_features_source": {
+     "url": "https://www.lunit.io/en/breast-cancer-ecosystem/insight-mmg/",
+     "source": "제조사 공식 제품 안내",
+     "checked_at": "2026-12-16"
     }
    },
    "market": {
@@ -6589,6 +6710,12 @@
       "registry_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm",
       "search_term": "AVIEW CAC"
      }
+    },
+    "mfds_documents": {
+     "documents": [],
+     "checked_at": "2026-12-16",
+     "availability": "공개 원문 미확보",
+     "notice": "제출자료 전체가 공개된 것은 아닙니다. 성능 허가 기준과 실제 임상시험 결과는 구분됩니다. 임상시험 성적서·시험검사 성적서·위험관리·소프트웨어 검증 보고서의 공개 원문은 확보되지 않았습니다."
     }
    },
    "evidence": {
@@ -6760,8 +6887,9 @@
     "processing_time": "57 sec (41–80 sec)",
     "population": null,
     "key_features": [
-     "비조영 CT 관상동맥 석회 자동 분할",
-     "칼슘 점수·위험 범주 산출"
+     "흉부 CT의 관상동맥 석회화 자동 정량",
+     "Agatston 점수로 석회화 부담 평가",
+     "검진 영상의 심혈관 위험 평가 활용 지원"
     ],
     "integration": null,
     "input_format_note": "흉부 CT (non-ECG-gated 포함, 제조사 사이트 근거 섹션). 파일 형식은 사이트에 없음",
@@ -6822,6 +6950,11 @@
        "url": "https://ir.ymlib.yonsei.ac.kr/bitstream/22282913/196026/1/T202304384.pdf"
       }
      ]
+    },
+    "key_features_source": {
+     "url": "https://web.corelinesoft.com/en-eu/solutions/cac",
+     "source": "제조사 공식 제품 안내",
+     "checked_at": "2026-12-16"
     }
    },
    "market": {
@@ -7151,6 +7284,30 @@
       "registry_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm",
       "search_term": "SmartECG-AFrisk"
      }
+    },
+    "mfds_documents": {
+     "documents": [
+      {
+       "title": "성능·기능 및 특성",
+       "file": "mfds/309_24-22.pdf",
+       "pages": 1,
+       "result": "발작성 심방세동 AUC 0.85 이상",
+       "result_page": 1,
+       "note": "허가사항 중 공개된 성능 항목의 발췌본입니다.",
+       "source": "식약처 공개 허가사항"
+      },
+      {
+       "title": "모양 및 구조·작용원리",
+       "file": "mfds/309_24-22_mechanism.pdf",
+       "pages": 1,
+       "result": "본 심전도분석소프트웨어는 12리드 심전도 측정 장치에서 만들어진 환자의 심전도 데이터를 전송받아 8개 리드 (I, II, V1, V2, V3, V4, V5, V6)의 데이터를 활용하여 정상동율동 (Normal sinus rhythm)에서 발작성 심방세동(Paroxysmal Atrial Fibrillation)의 선제적 감별(Screen)을 위해 사용되는 의료기기이다. 심전도는 심장의 전기적 활성을 전압 변화량으로 측정하여 나타내는 그래프이다.\n본 제품은 딥러닝을 활용하여 심전도를 학습시켰다. 본 알고리즘은 심전도 중 관심 영역 리듬에 특화하여 학습을 진행하였고, 이를 기반하여 지도학습을 통해 발작성 심방세동 환자의 정상 심전도(PAF-NSR)와 일반 건강 성인의 정상 심전도(healthy-NSR)로 구분하여 학습하였다.\n본 제품의 구성은 기본적으로 데이터 입력 모듈, 데이터 전처리 모듈, 추론 모듈, 출력 모듈 등으로 구성되어 있으며, 각 모듈은 다음과 같은 세부 모듈들로 구성된다.\n1) 데이터 입력 모듈: 심전도 데이터(10초간 측정)를 정형화된 SQL DB로 업로드하는 모듈 · SQL DB로부터 분석 대상 환자 데이터를 읽어오는 모듈\n2) 데이터 전처리 모듈: 환자의 움직임으로 인해 발생된 파형의 전역적 변형을 보정하기 위한 De-trending 모듈 · Pan Tompkins QRS detector를 이용한 단일 wave 추출 모듈 (일반적으로 약 10초간 측정 시 10~15개의 wave 추출) · 단일 Wave 별 관심 영역 추출모듈\n3) 추론모듈: 추출된 관심영역 신호기반 8 채널 데이터를 Deep Neural Network에 입력하여 추론 수행하고, 출력값은 PAF score 및 Healthy normal score로 구성됨 · PAF score를 출력모듈로 전송\n4) 출력모듈: 추론 모듈에서 계산된 지표를 출력모듈로 전송",
+       "result_page": 1,
+       "source": "식약처 공개 허가사항"
+      }
+     ],
+     "checked_at": "2026-12-16",
+     "availability": "공개 원문 확보",
+     "notice": "제출자료 전체가 공개된 것은 아닙니다. 성능 허가 기준과 실제 임상시험 결과는 구분됩니다. 임상시험 성적서·시험검사 성적서·위험관리·소프트웨어 검증 보고서의 공개 원문은 확보되지 않았습니다."
     }
    },
    "evidence": {
@@ -7385,8 +7542,10 @@
     "processing_time": null,
     "population": "발작성 심방세동이 의심되는 만 30세 이상 (신의료기술평가 고시 기준)",
     "key_features": [
-     "정상 동율동 심전도로 발작성 심방세동 위험 예측",
-     "기존 검사 흐름 변경 없이 사용"
+     "10초 12유도 정상 동율동 심전도에서 심방세동 의심 위험 분석",
+     "기존 심전도 데이터로 추가 검사 대상 선별 지원",
+     "분석 결과를 PACS·EMR 진료 흐름에 연계",
+     "고위험군의 추가 검사·모니터링 판단 지원"
     ],
     "integration": null,
     "input_format_note": null,
@@ -7524,6 +7683,11 @@
        "url": "https://doi.org/10.1038/s41598-021-92172-5"
       }
      ]
+    },
+    "key_features_source": {
+     "url": "https://deepcardio.com/en/product/smartecg-af",
+     "source": "제조사 공식 제품 안내",
+     "checked_at": "2026-12-16"
     }
    },
    "market": {
@@ -7648,6 +7812,12 @@
       "registry_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm",
       "search_term": "SmartECG-CV Risk"
      }
+    },
+    "mfds_documents": {
+     "documents": [],
+     "checked_at": "2026-12-16",
+     "availability": "공개 원문 미확보",
+     "notice": "제출자료 전체가 공개된 것은 아닙니다. 성능 허가 기준과 실제 임상시험 결과는 구분됩니다. 임상시험 성적서·시험검사 성적서·위험관리·소프트웨어 검증 보고서의 공개 원문은 확보되지 않았습니다."
     }
    },
    "evidence": {
@@ -7716,8 +7886,10 @@
     "processing_time": null,
     "population": "건강검진 수검자 (제조사 표기 '건강검진센터 전용 Wellness 제품', 소개자료 2026-11)",
     "key_features": [
-     "심전도 AI 심장 나이 산출",
-     "심방세동·심부전·심근경색 위험 예측"
+     "10초 12유도 심전도 기반 AI 심장나이 제시",
+     "실제 나이와 AI 심장나이 차이를 건강관리 지표로 활용",
+     "별도 검사 없이 기존 심전도 검사 결과 활용",
+     "생활습관 관리와 환자 상담에 활용하는 위험 정보 제공"
     ],
     "integration": null,
     "input_format_note": "12유도 심전도 (파일 형식 미공개)",
@@ -7771,6 +7943,11 @@
       }
      ],
      "note": "관련 모델 논문으로 제품과 같은 모델인지 확인 필요"
+    },
+    "key_features_source": {
+     "url": "https://deepcardio.com/en/product/smartecg-cv",
+     "source": "제조사 공식 제품 안내",
+     "checked_at": "2026-12-16"
     }
    },
    "market": {
@@ -7926,6 +8103,12 @@
       "registry_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm",
       "search_term": "SmartECG-EF"
      }
+    },
+    "mfds_documents": {
+     "documents": [],
+     "checked_at": "2026-12-16",
+     "availability": "공개 원문 미확보",
+     "notice": "제출자료 전체가 공개된 것은 아닙니다. 성능 허가 기준과 실제 임상시험 결과는 구분됩니다. 임상시험 성적서·시험검사 성적서·위험관리·소프트웨어 검증 보고서의 공개 원문은 확보되지 않았습니다."
     }
    },
    "evidence": {
@@ -7991,8 +8174,10 @@
     "processing_time": null,
     "population": "좌심실 수축기능 저하 심부전 의심 환자",
     "key_features": [
-     "심전도로 HFrEF 위험 선별",
-     "위험 점수 0~100"
+     "10초 12유도 심전도로 좌심실 수축기능 저하 의심 환자 선별",
+     "박출률(EF) 40% 이하일 가능성을 분석",
+     "심장초음파 검사·전문의 의뢰 판단 지원",
+     "기존 심전도 검사 흐름에서 분석 결과 제공"
     ],
     "integration": null,
     "input_format_note": "12유도 심전도 (파일 형식 미공개)",
@@ -8051,6 +8236,11 @@
       }
      ],
      "note": "제조사 제공 자료 수치. 공개 논문·평가보고서 원문 미확인 (2026-12-16 기준)"
+    },
+    "key_features_source": {
+     "url": "https://deepcardio.com/en/product/smartecg-ef",
+     "source": "제조사 공식 제품 안내",
+     "checked_at": "2026-12-16"
     }
    },
    "market": {
@@ -8216,6 +8406,22 @@
       "registry_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm",
       "search_term": "XAIMED Retina AI DL-FAS"
      }
+    },
+    "mfds_documents": {
+     "documents": [
+      {
+       "title": "성능·기능 및 특성",
+       "file": "mfds/686_24-436.pdf",
+       "pages": 1,
+       "result": "경동맥 죽상경화증 AUC 0.70 초과 · 관상동맥석회화증 AUC 0.81 초과",
+       "result_page": 1,
+       "note": "허가사항 중 공개된 성능 항목의 발췌본입니다.",
+       "source": "식약처 공개 허가사항"
+      }
+     ],
+     "checked_at": "2026-12-16",
+     "availability": "공개 원문 확보",
+     "notice": "제출자료 전체가 공개된 것은 아닙니다. 성능 허가 기준과 실제 임상시험 결과는 구분됩니다. 임상시험 성적서·시험검사 성적서·위험관리·소프트웨어 검증 보고서의 공개 원문은 확보되지 않았습니다."
     }
    },
    "evidence": {
@@ -8302,8 +8508,9 @@
     "processing_time": null,
     "population": "건강검진 성인 (30–80세)",
     "key_features": [
-     "안저 사진으로 경동맥 죽상경화 예측",
-     "심혈관 사망 위험 층화"
+     "안저영상으로 동맥경화 관련 위험 분석",
+     "설명 가능한 AI를 통한 분석 정보 제공",
+     "경동맥·관상동맥 위험 평가를 통한 추가 검사 판단 지원"
     ],
     "training_n": "안저 사진 15,408장 (서울대병원)",
     "training_data": "서울대병원 건강검진센터 자료 (Chang et al., Am J Ophthalmol 2020, PMID 32222370)",
@@ -8370,6 +8577,12 @@
        "url": "https://doi.org/10.1016/j.ajo.2020.03.027"
       }
      ]
+    },
+    "key_features_source": {
+     "url": "https://www.ixaimed.com/product",
+     "source": "제조사 공식 제품 안내",
+     "checked_at": "2026-12-16",
+     "note": "혈관 위험 분석 제품에 한정했습니다. 제조사의 별도 안질환 분석 제품 기능은 포함하지 않았습니다."
     }
    },
    "market": {
@@ -8525,6 +8738,12 @@
       "registry_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm",
       "search_term": "Heuron AD"
      }
+    },
+    "mfds_documents": {
+     "documents": [],
+     "checked_at": "2026-12-16",
+     "availability": "공개 원문 미확보",
+     "notice": "제출자료 전체가 공개된 것은 아닙니다. 성능 허가 기준과 실제 임상시험 결과는 구분됩니다. 임상시험 성적서·시험검사 성적서·위험관리·소프트웨어 검증 보고서의 공개 원문은 확보되지 않았습니다."
     }
    },
    "evidence": {
@@ -8568,9 +8787,10 @@
     "processing_time": null,
     "population": null,
     "key_features": [
-     "뇌 영역 자동 분할",
-     "부피·대뇌피질 두께 정량 측정",
-     "정상인 데이터베이스와 비교한 위축지수 표시"
+     "뇌 MRI의 98개 영역 자동 분할·부피 정량",
+     "연령 대비 뇌 위축 정도 평가 지원",
+     "영역별 부피와 피질 두께 분석 정보 제공",
+     "환자 상담과 추적 관찰에 활용하는 보고서 제공"
     ],
     "integration": "PACS 연동",
     "input_format_note": "뇌 MRI (제조사 사이트, PET 언급 없음)",
@@ -8606,6 +8826,11 @@
     "training_yb": "허가·발행 연도 미확인",
     "perf": {
      "none": "공개된 성능 수치 미확인. 식약처 허가 성능 기준만 확인"
+    },
+    "key_features_source": {
+     "url": "https://iheuron.com/en/contents/neurodegenerative_ad",
+     "source": "제조사 공식 제품 안내",
+     "checked_at": "2026-12-16"
     }
    },
    "market": {
@@ -8773,6 +8998,22 @@
       "registry_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm",
       "search_term": "Heuron IPD"
      }
+    },
+    "mfds_documents": {
+     "documents": [
+      {
+       "title": "성능·기능 및 특성",
+       "file": "mfds/820_21-257.pdf",
+       "pages": 1,
+       "result": "민감도 93% 이상 · 특이도 90% 이상",
+       "result_page": 1,
+       "note": "허가사항 중 공개된 성능 항목의 발췌본입니다.",
+       "source": "식약처 공개 허가사항"
+      }
+     ],
+     "checked_at": "2026-12-16",
+     "availability": "공개 원문 확보",
+     "notice": "제출자료 전체가 공개된 것은 아닙니다. 성능 허가 기준과 실제 임상시험 결과는 구분됩니다. 임상시험 성적서·시험검사 성적서·위험관리·소프트웨어 검증 보고서의 공개 원문은 확보되지 않았습니다."
     }
    },
    "evidence": {
@@ -9164,8 +9405,9 @@
     "processing_time": null,
     "population": "신경퇴행성 파킨슨증 의심 환자",
     "key_features": [
-     "SWI 나이그로좀-1 자동 분석",
-     "신경멜라닌 MRI 정량"
+     "SMWI 영상에서 흑질소체-1 영역 분석",
+     "흑질 고신호의 소실 여부를 시각화·정량",
+     "파킨슨병 감별을 위한 영상 판독 보조"
     ],
     "integration": null,
     "deployment": "Locally on dedicated hardware (server PC with GPU)",
@@ -9237,6 +9479,11 @@
        "url": "https://doi.org/10.1016/j.parkreldis.2026.108198"
       }
      ]
+    },
+    "key_features_source": {
+     "url": "https://iheuron.com/en/contents/neurodegenerative_ipd",
+     "source": "제조사 공식 제품 안내",
+     "checked_at": "2026-12-16"
     }
    },
    "market": {
@@ -9348,6 +9595,12 @@
       "registry_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm",
       "search_term": "Medical Insight-CTA Aneurysm"
      }
+    },
+    "mfds_documents": {
+     "documents": [],
+     "checked_at": "2026-12-16",
+     "availability": "공개 원문 미확보",
+     "notice": "제출자료 전체가 공개된 것은 아닙니다. 성능 허가 기준과 실제 임상시험 결과는 구분됩니다. 임상시험 성적서·시험검사 성적서·위험관리·소프트웨어 검증 보고서의 공개 원문은 확보되지 않았습니다."
     }
    },
    "evidence": {
@@ -9388,8 +9641,9 @@
     "processing_time": null,
     "population": "뇌동맥류 의심 환자",
     "key_features": [
-     "CTA 뇌동맥류 자동 검출",
-     "3mm 미만 소형 동맥류 검출"
+     "뇌혈관 CTA에서 비파열 뇌동맥류 의심 부위 검출",
+     "의심 부위의 위치·형태 확인 지원",
+     "동맥류 판독과 후속 평가를 위한 분석 정보 제공"
     ],
     "integration": null,
     "input_format_note": "뇌 CT 혈관조영(CTA)",
@@ -9446,6 +9700,12 @@
        "url": "https://www.purple-ai.co"
       }
      ]
+    },
+    "key_features_source": {
+     "url": "https://www.purple-ai.co/solutions/cta-aneurysm",
+     "source": "제조사 공식 제품 안내",
+     "checked_at": "2026-12-16",
+     "note": "제조사 현행 HyperInsight 안내를 참고하되, 연동 Medical Insight와 공통으로 확인된 기능만 기재했습니다."
     }
    },
    "market": {
@@ -9624,6 +9884,22 @@
       "registry_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm",
       "search_term": "Medical Insight-ICH"
      }
+    },
+    "mfds_documents": {
+     "documents": [
+      {
+       "title": "성능·기능 및 특성",
+       "file": "mfds/493_21-720.pdf",
+       "pages": 2,
+       "result": "AUC 0.9 이상 · 환자 단위 민감도 85% 이상 · 특이도 85% 이상 · 슬라이스당 1초 이내",
+       "result_page": 1,
+       "note": "허가사항 중 공개된 성능 항목의 발췌본입니다.",
+       "source": "식약처 공개 허가사항"
+      }
+     ],
+     "checked_at": "2026-12-16",
+     "availability": "공개 원문 확보",
+     "notice": "제출자료 전체가 공개된 것은 아닙니다. 성능 허가 기준과 실제 임상시험 결과는 구분됩니다. 임상시험 성적서·시험검사 성적서·위험관리·소프트웨어 검증 보고서의 공개 원문은 확보되지 않았습니다."
     }
    },
    "evidence": {
@@ -9945,8 +10221,9 @@
     "processing_time": "슬라이스당 1초 이내",
     "population": null,
     "key_features": [
-     "비조영 뇌 CT 뇌출혈 의심 부위 검출",
-     "뇌출혈 위치와 판정 확률 표시"
+     "비조영 뇌 CT에서 뇌출혈 의심 소견 분석",
+     "의심 부위와 확률을 영상에 시각화",
+     "응급 뇌졸중 환자의 영상 검토 지원"
     ],
     "deployment": "On-premise (병원 전산실) 또는 Cloud SaaS (제조사 제품사양서 2026-09)",
     "integration": null,
@@ -10028,6 +10305,12 @@
        "url": "hta/NECA_PV-2024-8.pdf#page=20"
       }
      ]
+    },
+    "key_features_source": {
+     "url": "https://www.purple-ai.co/solutions/ich",
+     "source": "제조사 공식 제품 안내",
+     "checked_at": "2026-12-16",
+     "note": "제조사 현행 HyperInsight 안내를 참고하되, 연동 Medical Insight와 공통으로 확인된 기능만 기재했습니다."
     }
    },
    "market": {
@@ -10182,6 +10465,22 @@
       "registry_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm",
       "search_term": "Medical Insight-LVO (Infarct)"
      }
+    },
+    "mfds_documents": {
+     "documents": [
+      {
+       "title": "성능·기능 및 특성",
+       "file": "mfds/456_24-61.pdf",
+       "pages": 1,
+       "result": "환자 단위 AUC 0.65 이상 · 민감도 60% 이상 · 특이도 60% 이상 · 슬라이스당 1초 이내",
+       "result_page": 1,
+       "note": "허가사항 중 공개된 성능 항목의 발췌본입니다.",
+       "source": "식약처 공개 허가사항"
+      }
+     ],
+     "checked_at": "2026-12-16",
+     "availability": "공개 원문 확보",
+     "notice": "제출자료 전체가 공개된 것은 아닙니다. 성능 허가 기준과 실제 임상시험 결과는 구분됩니다. 임상시험 성적서·시험검사 성적서·위험관리·소프트웨어 검증 보고서의 공개 원문은 확보되지 않았습니다."
     }
    },
    "evidence": {
@@ -10251,8 +10550,9 @@
     "processing_time": "슬라이스당 1초 이내",
     "population": "급성 뇌경색 의심 환자",
     "key_features": [
-     "5mL 이하 소형 급성 뇌경색 검출",
-     "비조영 CT만으로 분석"
+     "비조영 뇌 CT에서 급성 뇌경색 의심 부위 분석",
+     "의심 영역과 확률을 시각화해 판독 지원",
+     "미세한 허혈성 변화의 추가 검토 지원"
     ],
     "integration": null,
     "input_format_note": "비조영 뇌 CT",
@@ -10326,6 +10626,12 @@
        "url": "https://doi.org/10.1038/s41598-026-55530-9"
       }
      ]
+    },
+    "key_features_source": {
+     "url": "https://www.purple-ai.co/solutions/infarct",
+     "source": "제조사 공식 제품 안내",
+     "checked_at": "2026-12-16",
+     "note": "제조사 현행 HyperInsight 안내를 참고하되, 연동 Medical Insight와 공통으로 확인된 기능만 기재했습니다."
     }
    },
    "market": {
@@ -10536,6 +10842,22 @@
       "registry_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm",
       "search_term": "Wisky"
      }
+    },
+    "mfds_documents": {
+     "documents": [
+      {
+       "title": "성능·기능 및 특성",
+       "file": "mfds/941_21-974.pdf",
+       "pages": 2,
+       "result": "정확도 0.85 이상 (3개 질환 공통) · 민감도/특이도: 황반변성 0.75/0.87, 당뇨망막병증 0.81/0.81, 녹내장 0.70/0.75 이상",
+       "result_page": 1,
+       "note": "허가사항 중 공개된 성능 항목의 발췌본입니다.",
+       "source": "식약처 공개 허가사항"
+      }
+     ],
+     "checked_at": "2026-12-16",
+     "availability": "공개 원문 확보",
+     "notice": "제출자료 전체가 공개된 것은 아닙니다. 성능 허가 기준과 실제 임상시험 결과는 구분됩니다. 임상시험 성적서·시험검사 성적서·위험관리·소프트웨어 검증 보고서의 공개 원문은 확보되지 않았습니다."
     }
    },
    "evidence": {
@@ -10702,9 +11024,9 @@
     "processing_time": "3–5 sec",
     "population": null,
     "key_features": [
-     "황반변성·녹내장·당뇨망막병증 동시 선별",
-     "병변 히트맵 시각화",
-     "자체 안저카메라 연동"
+     "안저영상에서 당뇨망막병증·녹내장·황반변성 의심 소견 분석",
+     "안저 촬영부터 AI 판독·건강관리로 이어지는 진료 흐름 지원",
+     "안과 추가 검사·진료 대상 선별 지원"
     ],
     "integration": null,
     "algorithm": {
@@ -10800,6 +11122,11 @@
        "url": "hta/NECA_PV-2023-10.pdf#page=17"
       }
      ]
+    },
+    "key_features_source": {
+     "url": "https://www.aiark.io/default/products/01.php",
+     "source": "제조사 공식 제품 안내",
+     "checked_at": "2026-12-16"
     }
    },
    "market": {
@@ -10970,6 +11297,12 @@
       "registry_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm",
       "search_term": "닥터아이 X-EYE"
      }
+    },
+    "mfds_documents": {
+     "documents": [],
+     "checked_at": "2026-12-16",
+     "availability": "공개 원문 미확보",
+     "notice": "제출자료 전체가 공개된 것은 아닙니다. 성능 허가 기준과 실제 임상시험 결과는 구분됩니다. 임상시험 성적서·시험검사 성적서·위험관리·소프트웨어 검증 보고서의 공개 원문은 확보되지 않았습니다."
     }
    },
    "evidence": {
@@ -11022,10 +11355,10 @@
     "processing_time": null,
     "population": null,
     "key_features": [
-     "안저카메라 영상 자동 분석",
-     "당뇨망막병증·황반변성·녹내장·망막앞막 4개 질환 유무 표시",
-     "AI가 분석한 주요 영역을 히트맵(Heat map)으로 표시해 판독 보조 (제조사 홈페이지)",
-     "의료인 진단 보조 (식약처 3등급)"
+     "황반변성·당뇨망막병증·녹내장·망막전막의 4개 질환 분석",
+     "히트맵으로 판독에 참고할 영역 표시",
+     "질환 설명과 이상 부위를 포함한 결과 보고서 제공",
+     "환자 상담을 위한 시각적 결과 전달"
     ],
     "integration": null,
     "input_format_note": "안저카메라 영상 (형식 미공개)",
@@ -11148,6 +11481,11 @@
       }
      ],
      "note": "저자 전원 제조사 소속 · 대상자 수 미기재 · 논문에 제품명 미기재"
+    },
+    "key_features_source": {
+     "url": "https://www.pie-healthcare.com/eye",
+     "source": "제조사 공식 제품 안내",
+     "checked_at": "2026-12-16"
     }
    },
    "market": {
@@ -11319,6 +11657,22 @@
       "registry_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm",
       "search_term": "mai:BoneAge"
      }
+    },
+    "mfds_documents": {
+     "documents": [
+      {
+       "title": "성능·기능 및 특성",
+       "file": "mfds/508_18-360.pdf",
+       "pages": 1,
+       "result": "의사 판독 골연령과 평균 차이 95% 신뢰구간 ±0.661세 이내",
+       "result_page": 1,
+       "note": "허가사항 중 공개된 성능 항목의 발췌본입니다.",
+       "source": "식약처 공개 허가사항"
+      }
+     ],
+     "checked_at": "2026-12-16",
+     "availability": "공개 원문 확보",
+     "notice": "제출자료 전체가 공개된 것은 아닙니다. 성능 허가 기준과 실제 임상시험 결과는 구분됩니다. 임상시험 성적서·시험검사 성적서·위험관리·소프트웨어 검증 보고서의 공개 원문은 확보되지 않았습니다."
     }
    },
    "evidence": {
@@ -11532,9 +11886,9 @@
     "deployment": "Cloud-based, Hybrid solution, Locally on dedicated hardware, Locally virtualized (virtual machine, docker)",
     "integration": "Integration in standard reading environment (PACS), Integration via AI marketplace or distribution platform, Stand-alone third party application, Stand-alone webbased",
     "key_features": [
-     "골연령 자동 판독",
-     "자동 리포트 생성",
-     "최종 예측 키"
+     "수골 X-ray 기반 골연령 판독 보조",
+     "분석 영상에 대한 골연령 제안",
+     "성장 상담을 위한 예측 키 정보 제공"
     ],
     "mfds_perf": {
      "v": "의사 판독 골연령과 평균 차이 95% 신뢰구간 ±0.661세 이내",
@@ -11601,6 +11955,11 @@
       }
      ],
      "note": "VUNO Med-BoneAge 명칭 시기 연구"
+    },
+    "key_features_source": {
+     "url": "https://maihub.ai/ko/mailink",
+     "source": "제조사 공식 제품 안내",
+     "checked_at": "2026-12-16"
     }
    },
    "market": {
@@ -11915,6 +12274,22 @@
       "registry_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm",
       "search_term": "Pine-DXC"
      }
+    },
+    "mfds_documents": {
+     "documents": [
+      {
+       "title": "성능·기능 및 특성",
+       "file": "mfds/536_24-1177.pdf",
+       "pages": 1,
+       "result": "전문의 대비 Cobb angle MAE 2.0도 이하 · RMSE 3.0도 이하",
+       "result_page": 1,
+       "note": "허가사항 중 공개된 성능 항목의 발췌본입니다.",
+       "source": "식약처 공개 허가사항"
+      }
+     ],
+     "checked_at": "2026-12-16",
+     "availability": "공개 원문 확보",
+     "notice": "제출자료 전체가 공개된 것은 아닙니다. 성능 허가 기준과 실제 임상시험 결과는 구분됩니다. 임상시험 성적서·시험검사 성적서·위험관리·소프트웨어 검증 보고서의 공개 원문은 확보되지 않았습니다."
     }
    },
    "evidence": {
@@ -11946,8 +12321,9 @@
     "processing_time": "≈ 1.1 sec",
     "population": null,
     "key_features": [
-     "Cobb angle 자동 측정",
-     "Risser grade 자동 판정"
+     "척추 X-ray의 Cobb 각도 자동 측정",
+     "상부·중부·하부 척추 만곡을 한 번에 분석",
+     "측정선과 각도를 시각화해 척추측만 평가 지원"
     ],
     "integration": null,
     "mfds_perf": {
@@ -11986,6 +12362,11 @@
     "training_yb": "식약처 인증일 2024-12-24 기준",
     "perf": {
      "none": "공개된 성능 수치 미확인. 식약처 허가 성능 기준만 확인"
+    },
+    "key_features_source": {
+     "url": "https://www.sillasystem.com/pdf/Pine-DX_Catalog_2024.pdf",
+     "source": "제조사 공식 제품 안내",
+     "checked_at": "2026-12-16"
     }
    },
    "market": {
@@ -12158,6 +12539,12 @@
       "registry_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm",
       "search_term": "The A DDH"
      }
+    },
+    "mfds_documents": {
+     "documents": [],
+     "checked_at": "2026-12-16",
+     "availability": "공개 원문 미확보",
+     "notice": "제출자료 전체가 공개된 것은 아닙니다. 성능 허가 기준과 실제 임상시험 결과는 구분됩니다. 임상시험 성적서·시험검사 성적서·위험관리·소프트웨어 검증 보고서의 공개 원문은 확보되지 않았습니다."
     }
    },
    "evidence": {
@@ -12254,9 +12641,9 @@
     "processing_time": null,
     "population": "영아",
     "key_features": [
-     "Graf 방법 기반 골성 비구각 자동 측정",
-     "촬영 품질(Scan Quality) 표시",
-     "DDH 선별 보조"
+     "영아 고관절 초음파의 Graf 방식 분석",
+     "영상 적합도(Scan Quality) 확인",
+     "Alpha·Beta 각도와 골두 포함률(Containment) 측정"
     ],
     "training_n": "고관절 초음파 57,770장 (2개 병원, 1,825명)",
     "training_data": "국내 아동 환자, 다양한 초음파 기기로 수집한 데이터셋 4만 2천 장 (출처: 제조사 홈페이지 https://maithealth.com, 2026-12-15 확인)",
@@ -12338,6 +12725,11 @@
        "url": "https://doi.org/10.3390/diagnostics16193093"
       }
      ]
+    },
+    "key_features_source": {
+     "url": "https://maithealth.com/solution",
+     "source": "제조사 공식 제품 안내",
+     "checked_at": "2026-12-16"
     }
    },
    "market": {
@@ -12468,6 +12860,12 @@
       "registry_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm",
       "search_term": "The A F&A"
      }
+    },
+    "mfds_documents": {
+     "documents": [],
+     "checked_at": "2026-12-16",
+     "availability": "공개 원문 미확보",
+     "notice": "제출자료 전체가 공개된 것은 아닙니다. 성능 허가 기준과 실제 임상시험 결과는 구분됩니다. 임상시험 성적서·시험검사 성적서·위험관리·소프트웨어 검증 보고서의 공개 원문은 확보되지 않았습니다."
     }
    },
    "evidence": {
@@ -12514,8 +12912,9 @@
      "key_features": "제조사 설명 기준"
     },
     "key_features": [
-     "발·발목 정렬 각도 자동 분석",
-     "평발·요족·무지외반증 관련 지표 제공"
+     "족부·족관절 X-ray의 5개 촬영 뷰 분석",
+     "학회 기준의 주요 각도 자동 측정",
+     "편평족·요족·무지외반증 관련 분석 결과 제공"
     ],
     "mfds_names": {
      "제품명": "The A F&A Measure",
@@ -12526,6 +12925,11 @@
     "training_yb": "제조사 홈페이지는 작성 연도가 표시되지 않음",
     "perf": {
      "none": "공개된 성능 수치 미확인 (2026-12-16 기준)"
+    },
+    "key_features_source": {
+     "url": "https://maithealth.com/solution",
+     "source": "제조사 공식 제품 안내",
+     "checked_at": "2026-12-16"
     }
    },
    "market": {
@@ -12674,6 +13078,12 @@
       "registry_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm",
       "search_term": "The A TELE&EOS"
      }
+    },
+    "mfds_documents": {
+     "documents": [],
+     "checked_at": "2026-12-16",
+     "availability": "공개 원문 미확보",
+     "notice": "제출자료 전체가 공개된 것은 아닙니다. 성능 허가 기준과 실제 임상시험 결과는 구분됩니다. 임상시험 성적서·시험검사 성적서·위험관리·소프트웨어 검증 보고서의 공개 원문은 확보되지 않았습니다."
     }
    },
    "evidence": {
@@ -13169,16 +13579,20 @@
      "output": "maiLink 리포트와 제조사 시연 영상 기준. 일부 약어의 정의와 판정 기준 미공개"
     },
     "key_features": [
-     "하지 정렬 각도 자동 계측과 항목별 정상·이상 표시",
-     "다리 길이 차이와 무릎 관절염 등급 제공",
-     "항목별 측정선과 계산 방식 확인",
-     "교정 절골술 시뮬레이션 (HTO·DFO·FVO·SMO, 제조사 시연 화면 기준)"
+     "하지 전장 X-ray의 정렬과 길이 자동 측정",
+     "양측 하지 길이 차이와 내반·외반 분석",
+     "무릎·발목 정렬과 무릎 골관절염 평가 지원"
     ],
     "algorithm_easy": "다리 전체 X-ray에서 뼈 모양을 하나씩 오려 내듯 구분하고, 관절 중심 같은 기준점을 찍습니다. 그 점들을 이은 선으로 각도와 길이를 계산합니다.",
     "training_yr": null,
     "training_yb": "제조사 홈페이지는 작성 연도가 표시되지 않음",
     "perf": {
      "none": "공개된 성능 수치 미확인 (2026-12-16 기준)"
+    },
+    "key_features_source": {
+     "url": "https://maithealth.com/solution",
+     "source": "제조사 공식 제품 안내",
+     "checked_at": "2026-12-16"
     }
    },
    "market": {
@@ -13395,6 +13809,12 @@
       "registry_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm",
       "search_term": "ANRISK"
      }
+    },
+    "mfds_documents": {
+     "documents": [],
+     "checked_at": "2026-12-16",
+     "availability": "공개 원문 미확보",
+     "notice": "제출자료 전체가 공개된 것은 아닙니다. 성능 허가 기준과 실제 임상시험 결과는 구분됩니다. 임상시험 성적서·시험검사 성적서·위험관리·소프트웨어 검증 보고서의 공개 원문은 확보되지 않았습니다."
     }
    },
    "evidence": {
@@ -13473,8 +13893,10 @@
     "processing_time": null,
     "population": "일반 건강검진 수검자",
     "key_features": [
-     "영상검사 전 고위험군 선별",
-     "검진 데이터만으로 추정"
+     "기존 건강검진 데이터로 뇌동맥류 위험 분석",
+     "영상검사 전 고위험군의 추가 검사 판단 지원",
+     "개인별 결과 보고서 제공",
+     "개별·일괄 데이터 업로드를 통한 검진 업무 지원"
     ],
     "integration": null,
     "input_format_note": "일반 건강검진 데이터 (영상 불필요)",
@@ -13600,6 +14022,11 @@
       }
      ],
      "note": "두 논문 모두 F1 점수는 보고하지 않음. 1은 개발 논문 내부 시험, 2는 외부 검증"
+    },
+    "key_features_source": {
+     "url": "https://taloscorp.io",
+     "source": "제조사 공식 제품 안내",
+     "checked_at": "2026-12-16"
     }
    },
    "market": {
@@ -13728,6 +14155,12 @@
       "registry_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm",
       "search_term": "Selvy Checkup"
      }
+    },
+    "mfds_documents": {
+     "documents": [],
+     "checked_at": "2026-12-16",
+     "availability": "공개 원문 미확보",
+     "notice": "제출자료 전체가 공개된 것은 아닙니다. 성능 허가 기준과 실제 임상시험 결과는 구분됩니다. 임상시험 성적서·시험검사 성적서·위험관리·소프트웨어 검증 보고서의 공개 원문은 확보되지 않았습니다."
     }
    },
    "evidence": {
@@ -13797,8 +14230,10 @@
     "processing_time": null,
     "population": null,
     "key_features": [
-     "검진 데이터 기반 발병 위험 예측",
-     "6대 암 포함 10개 질환"
+     "건강검진·문진 데이터로 10개 질환의 4년 내 발생 위험 예측",
+     "6개 암과 당뇨·심장질환·뇌졸중·치매 위험 정보 제공",
+     "이해하기 쉬운 그래프와 맞춤형 건강관리 보고서",
+     "인쇄·웹 보고서와 API 연계 등 기관별 제공 방식 지원"
     ],
     "integration": null,
     "input_format_note": "건강검진 결과 + 간단한 문진 (제조사 사이트)",
@@ -13941,6 +14376,11 @@
       }
      ],
      "note": "10개 예측 질환 중 심혈관질환 모델 수치"
+    },
+    "key_features_source": {
+     "url": "https://www.selvycheckup.com/",
+     "source": "제조사 공식 제품 안내",
+     "checked_at": "2026-12-16"
     }
    },
    "market": {

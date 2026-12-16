@@ -510,6 +510,20 @@ def main():
         for p in products:
             if str(p["id"]) in price_map:
                 p.setdefault("regulatory", {}).setdefault("reimb", {})["price"] = price_map[str(p["id"])]
+    docs_path = ROOT / "data" / "mfds_documents.json"
+    if docs_path.exists():
+        docs_map = json.loads(docs_path.read_text(encoding="utf-8"))
+        for p in products:
+            if str(p["id"]) in docs_map:
+                p.setdefault("regulatory", {})["mfds_documents"] = docs_map[str(p["id"])]
+    feature_path = ROOT / "data" / "manufacturer_features.json"
+    if feature_path.exists():
+        feature_map = json.loads(feature_path.read_text(encoding="utf-8"))
+        for p in products:
+            feature = feature_map.get(str(p["id"]))
+            if feature:
+                p.setdefault("technical", {})["key_features"] = feature["features"]
+                p["technical"]["key_features_source"] = {k:v for k,v in feature.items() if k != "features"}
     for p in products:  # README·상세 문서를 최종 값으로 다시 생성
         (DETAIL_DIR / f"{p['id']}.md").write_text(detail_page(p), encoding="utf-8")
     README.write_text(f"{pre}{START}\n{summary_table(products)}{END}{post}", encoding="utf-8")
@@ -522,5 +536,7 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+
 
 
