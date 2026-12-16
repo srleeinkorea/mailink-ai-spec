@@ -117,12 +117,22 @@ function ktSpecPerf(p){
   other:sens.length||spec.length?'':T.slice(0,2).map(x=>`${ktText(x.k)} ${ktText(x.v)}`).join(' · ')
  };
 }
+function ktPaperTable(S){
+ return `<div class="paper-list"><table class="ptab"><thead><tr><th scope="col" class="p-no">#</th><th scope="col" class="p-yr">연도</th><th scope="col" class="p-ti">논문</th><th scope="col" class="p-ty">연구 유형</th><th scope="col" class="p-n">대상</th><th scope="col" class="p-re">주요 결과</th><th scope="col" class="p-ln">원문</th></tr></thead><tbody>${S.map((s,i)=>`<tr><td class="p-no">${i+1}</td><td class="p-yr">${s.year||'—'}</td><td class="p-ti"><b>${esc(s.title)}</b><small>${ktText(s.venue||'출처 확인 필요')}</small></td><td class="p-ty">${ktDesign(s)}</td><td class="p-n" data-k="대상">${ktText(s.n||s.subj||'확인 필요')}</td><td class="p-re" data-k="주요 결과">${ktText(s.result||'확인 필요')}</td><td class="p-ln">${ktOriginal(s)}</td></tr>`).join('')}</tbody></table></div>`;
+}
+function ktSpecToggle(b,open){
+ const t=document.getElementById(b.getAttribute('aria-controls'));t.hidden=!open;b.setAttribute('aria-expanded',String(open));
+}
+function ktSpecToggleAll(b){
+ const open=b.dataset.open!=='1';document.querySelectorAll('.spec-table .c-pap button').forEach(x=>ktSpecToggle(x,open));
+ b.dataset.open=open?'1':'0';b.textContent=open?'논문 모두 접기':'논문 모두 펼치기';
+}
 function ktSpecRow(p){
  const f=ktSpecPerf(p),r=p.technical.perf?.refs?.[0],n=ktPapers(p).length,o=ktOther(p).length,na='<span class="spec-none">확인 필요</span>',val=v=>v?ktText(v):na,id='sp-'+p.id;
  const src=r?(r.url?`<a href="${esc(r.url)}" target="_blank" rel="noopener">${ktText(r.src)} ↗</a>`:ktText(r.src)):'';
  const td=(k,c,html)=>`<td class="${c}" data-k="${k}"><div>${html}</div></td>`;
- return `<tbody><tr class="spec-row"><th scope="row" class="c-name"><a href="#/p/${esc(p.id)}">${esc(p.product)}</a></th>${td('회사','c-co',vLink(p.vendor))}${td('입력','c-in',val(p.general.input_data))}${td('대상','c-pop',val(p.technical.population))}${td('출력','c-out',val(p.technical.output))}${td('민감도','c-num',f.sens)}${td('위양성률','c-num',f.fpr)}${td('평가 기준','c-ref',`${f.other?`<b class="spec-other">${f.other}</b>`:''}${r?`<span>${ktText(r.t)}</span><span>${src}</span>`:'<span class="spec-none">공개 성능 수치 없음</span>'}`)}${td('논문','c-pap',n+o?`<button type="button" aria-expanded="false" aria-controls="${id}" onclick="const t=document.getElementById('${id}');t.hidden=!t.hidden;this.setAttribute('aria-expanded',String(!t.hidden))">${n?n+'건':'기타 '+o+'건'}</button>`:'—')}</tr><tr class="spec-papers" id="${id}" hidden><td colspan="9"><div class="spec-pw"><h3>${esc(p.product)} · 관련 논문 ${n}건</h3>${ktPaperList(p)}${o?`<details class="kt-fold"><summary>기타 자료 · ${o}건</summary>${ktPaperList(p,true)}</details>`:''}</div></td></tr></tbody>`;
+ return `<tbody><tr class="spec-row"><th scope="row" class="c-name"><a href="#/p/${esc(p.id)}">${esc(p.product)}</a></th>${td('회사','c-co',vLink(p.vendor))}${td('입력','c-in',val(p.general.input_data))}${td('대상','c-pop',val(p.technical.population))}${td('출력','c-out',val(p.technical.output))}${td('민감도','c-num',f.sens)}${td('위양성률','c-num',f.fpr)}${td('평가 기준','c-ref',`${f.other?`<b class="spec-other">${f.other}</b>`:''}${r?`<span>${ktText(r.t)}</span><span>${src}</span>`:'<span class="spec-none">공개 성능 수치 없음</span>'}`)}${td('논문','c-pap',n+o?`<button type="button" aria-expanded="${n>0}" aria-controls="${id}" title="논문 목록 접기·펼치기" onclick="ktSpecToggle(this,this.getAttribute('aria-expanded')!=='true')">${n?n+'건':'기타 '+o+'건'}</button>`:'—')}</tr><tr class="spec-papers" id="${id}"${n?'':' hidden'}><td colspan="9"><div class="spec-pw"><h3>${esc(p.product)} · 관련 논문 ${n}건</h3>${n?ktPaperTable(ktPapers(p)):'<p class="ius">등록된 논문이 없습니다.</p>'}${o?`<details class="kt-fold"><summary>기타 자료 · ${o}건</summary>${ktPaperList(p,true)}</details>`:''}</div></td></tr></tbody>`;
 }
 function resView(L){
- return `<div class="vertical-spec"><p class="ius spec-note">위양성률은 공개된 특이도로 계산한 값입니다(100 − 특이도). 제품마다 평가 대상과 기준이 달라 수치로 제품 간 우열을 비교할 수 없습니다. 논문 건수를 누르면 목록이 열립니다.</p><div class="spec-wrap"><table class="spec-table"><thead><tr>${[['제품','c-name'],['회사','c-co'],['입력','c-in'],['대상','c-pop'],['출력','c-out'],['민감도','c-num'],['위양성률','c-num'],['평가 기준','c-ref'],['논문','c-pap']].map(([t,c])=>`<th scope="col" class="${c}">${t}</th>`).join('')}</tr></thead>${L.map(ktSpecRow).join('')}</table></div></div>`;
+ return `<div class="vertical-spec"><p class="ius spec-note">위양성률은 공개된 특이도로 계산한 값입니다(100 − 특이도). 제품마다 평가 대상과 기준이 달라 수치로 제품 간 우열을 비교할 수 없습니다. 논문 건수를 누르면 해당 제품의 목록을 접거나 펼칩니다. <button type="button" class="spec-all" data-open="1" onclick="ktSpecToggleAll(this)">논문 모두 접기</button></p><div class="spec-wrap"><table class="spec-table"><thead><tr>${[['제품','c-name'],['회사','c-co'],['입력','c-in'],['대상','c-pop'],['출력','c-out'],['민감도','c-num'],['위양성률','c-num'],['평가 기준','c-ref'],['논문','c-pap']].map(([t,c])=>`<th scope="col" class="${c}">${t}</th>`).join('')}</tr></thead>${L.map(ktSpecRow).join('')}</table></div></div>`;
 }
