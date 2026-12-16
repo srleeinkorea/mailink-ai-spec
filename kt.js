@@ -96,6 +96,28 @@ function ktRanges(p){
 }
 function ktSorted(S){const rank={META:0,RCT:1,PRO:2,RET:3};return [...S].sort((a,b)=>(rank[a.design_type]??4)-(rank[b.design_type]??4)||Number(b.year||0)-Number(a.year||0)||String(a.title).localeCompare(String(b.title)));}
 function ktPapers(p){return ktSorted((p.evidence.studies||[]).filter(s=>s.material_type==='paper'));}
+/* 소개 순서: 대표 논문(highlights) → 독립·외부 검증 → 설계(메타·RCT·전향·후향) → 표본 큰 순 → 최신 순 */
+function ktN(s){const m=String(s.n||'').replace(/,/g,'').match(/\d+(\.\d+)?\s*(만)?/);return m?parseFloat(m[1]?m[0]:m[0])*(m[2]?10000:1):0;}
+function ktIntro(p){const H=(p.evidence.highlights||[]).map(h=>(h.doi||'').toLowerCase()).filter(Boolean),rank={META:0,RCT:1,PRO:2,RET:3};
+ const hi=s=>{const i=H.indexOf((s.doi||'').toLowerCase());return i<0?99:i},ind=s=>typeof indep==='function'&&indep(s)?0:1;
+ return [...ktPapers(p)].sort((a,b)=>hi(a)-hi(b)||ind(a)-ind(b)||(rank[a.design_type]??4)-(rank[b.design_type]??4)||ktN(b)-ktN(a)||Number(b.year||0)-Number(a.year||0));}
+function ktMetricOf(s){const t=String(s.result||'');const m=t.match(/(AUROC|AUC|민감도|특이도|정확도|Sensitivity|Specificity|F1|NPV|PPV|ICC|MAE|오즈비|HR)[^0-9]{0,12}(\d+(\.\d+)?\s*%?)/i);return m?`${m[1].replace(/^AUC$/i,'AUROC')} ${m[2]}`:'';}
+function ktDash(p){
+ const S=ktPapers(p),O=ktOther(p),f=p.technical.perf||{},tiles=f.tiles||[],l=lvOf(p);
+ const yrs=S.map(s=>parseInt(s.year)).filter(Boolean),ind=S.filter(s=>typeof indep==='function'&&indep(s)).length;
+ const pro=S.filter(s=>['META','RCT','PRO'].includes(s.design_type)).length,mx=Math.max(0,...S.map(ktN));
+ const D=[['META','메타분석'],['RCT','RCT'],['PRO','전향'],['RET','후향·검증'],['','기타']].map(([k,t])=>[t,S.filter(s=>k?s.design_type===k:!['META','RCT','PRO','RET'].includes(s.design_type)).length]).filter(x=>x[1]);
+ const dm=Math.max(1,...D.map(x=>x[1]));
+ const kpi=(v,t)=>`<div><b>${v}</b><span>${t}</span></div>`;
+ const R=ktIntro(p).map(s=>{const rk=p.id+'::'+revKey(s);STK.set(rk,{s,p});return `<tr><td>${esc(s.year||'')}</td><td><button type="button" class="dlink" data-rev="${esc(rk)}">${esc(ktKey(s,p)||s.title)}</button><small>${esc(s.venue||'')}</small></td><td>${esc(ktDesign(s))}${typeof indep==='function'&&indep(s)?' <span class="chip">독립</span>':''}</td><td>${esc(s.n||'—')}</td><td>${esc(ktMetricOf(s)||'—')}</td></tr>`});const th='<thead><tr><th>연도</th><th>핵심 내용 · 학술지</th><th>설계</th><th>대상</th><th>주요 수치</th></tr></thead>',rows=R.slice(0,10).join('');
+ return `<div class="evdash">
+  <div class="evk">${kpi(lvBadge(l),'근거 수준')}${kpi(S.length,'동료심사 논문')}${kpi(ind,'독립·외부 검증')}${kpi(pro,'메타·RCT·전향')}${kpi(mx?mx.toLocaleString():'—','최대 표본')}${kpi(yrs.length?Math.min(...yrs)+'–'+Math.max(...yrs):'—','출판 연도')}${kpi(O.length,'기타 자료')}</div>
+  <div class="evg">
+   <div class="evc"><h4>대표 성능</h4>${tiles.length?`<div class="evt">${tiles.map(t=>`<div><span>${esc(t.k)}</span><b>${esc(t.v)}</b></div>`).join('')}</div>${f.refs?.[0]?`<p class="ius">기준: ${ktText(f.refs[0].t)} · ${ktText(f.refs[0].src)}</p>`:''}`:'<p class="ius">공개 성능 수치 미확인</p>'}</div>
+   <div class="evc"><h4>연구 설계 분포</h4>${D.length?D.map(([t,n])=>`<div class="er"><span>${t}</span><div class="eb"><i style="width:${n/dm*100}%"></i></div><b>${n}</b></div>`).join(''):'<p class="ius">논문 없음</p>'}</div>
+  </div>
+  ${S.length?`<div class="evc"><h4>논문 한눈에 보기 <small>소개 순서 · 제목을 누르면 요약</small></h4><div class="tbl"><table class="etab">${th}<tbody>${rows}</tbody></table></div>${R.length>10?`<details class="kt-fold"><summary>논문 ${R.length}편 전체 보기</summary><div class="tbl"><table class="etab">${th}<tbody>${R.slice(10).join('')}</tbody></table></div></details>`:''}</div>`:''}
+ </div>`;}
 function ktOther(p){return ktSorted((p.evidence.studies||[]).filter(s=>s.material_type!=='paper'));}
 function ktSourceLabel(s){return ({paper:'동료심사 논문',conference_abstract:'학회 초록',clinical_report_summary:'제출 임상자료 공개 요약',regulatory:'허가·규제 자료',manufacturer_or_press:'제조사 자료·언론 보도',background:'간접·참고 연구',other:'기타 자료',unverified:'자료 성격 확인 필요'})[s.material_type]||'확인 필요';}
 function ktDesign(s){return ({META:'메타분석·체계적 고찰',RCT:'RCT',PRO:'전향 연구',RET:'후향·검증 연구'})[s.design_type]||'연구 유형 확인 필요';}
@@ -109,8 +131,8 @@ function ktPaperRow(s,p){
  return `<article class="pl2"><p class="pl2m">${[s.year,s.venue||ktSourceLabel(s),ktDesign(s)].filter(Boolean).map(x=>ktText(x)).join(' · ')}</p><p class="pl2k">${km?esc(km):'Key message 작성 전'}</p><p class="pl2t">${esc(s.title)}</p><button type="button" class="pl2b" data-rev="${esc(rk)}">요약 보기</button></article>`;
 }
 function ktPaperList(p,other=false){
- const S=other?ktOther(p):ktPapers(p);if(!S.length)return `<p class="ius">${other?'등록된 기타 자료가 없습니다.':'동료심사 논문 확인 필요'}</p>`;
- return `<div class="paper-list">${S.slice(0,5).map(s=>ktPaperRow(s,p)).join('')}${S.length>5?`<details class="paper-all"><summary>전체 보기 · 나머지 ${S.length-5}건 (총 ${S.length}건)</summary>${S.slice(5).map(s=>ktPaperRow(s,p)).join('')}</details>`:''}</div>`;
+ const S=other?ktOther(p):ktIntro(p);if(!S.length)return `<p class="ius">${other?'등록된 기타 자료가 없습니다.':'동료심사 논문 확인 필요'}</p>`;
+ return `<div class="paper-list">${S.slice(0,10).map(s=>ktPaperRow(s,p)).join('')}${S.length>10?`<details class="paper-all"><summary>전체 보기 · 나머지 ${S.length-10}건 (총 ${S.length}건)</summary>${S.slice(10).map(s=>ktPaperRow(s,p)).join('')}</details>`:''}</div>`;
 }
 function ktCore(p){
  const S=ktPapers(p),H=p.evidence.highlights||[],selected=[];
@@ -155,11 +177,12 @@ function ktEvidence(p){
  const perf=`${ktMetrics(p)}${refs.map((x,i)=>`<p class="ius"><b>${i+1}. 지표 기준</b> ${ktText(x.t)} · ${x.url?`<a href="${esc(x.url)}" target="_blank" rel="noopener">${ktText(x.src)} ↗</a>`:ktText(x.src)}</p>`).join('')}${f.table?`<details class="kt-fold"><summary>질환별·항목별 성능</summary><div class="tbl"><table><thead><tr>${f.table.head.map(x=>`<th>${ktText(x)}</th>`).join('')}</tr></thead><tbody>${f.table.rows.map(row=>`<tr>${row.map(x=>`<td>${ktText(x)}</td>`).join('')}</tr>`).join('')}</tbody></table></div></details>`:''}${f.none?`<p>${ktText(f.none)}</p>`:''}${f.note?`<p class="ius">${ktText(f.note)}</p>`:''}${f.more?.length?`<details class="kt-fold"><summary>추가 성능·연구별 결과</summary>${f.more.map(x=>`<p>${ktText(x.t)}<br><span class="ius">${x.url?`<a href="${esc(x.url)}" target="_blank" rel="noopener">${ktText(x.src)} ↗</a>`:ktText(x.src)}</span></p>`).join('')}</details>`:''}${ktRanges(p)}`;
  const etc=`${O.length?`<details class="kt-fold other-materials"><summary>학회 초록·허가 자료·제조사 자료·보도·간접 연구 · ${O.length}건</summary>${ktPaperList(p,true)}</details>`:''}${ct.length?`<details class="kt-fold"><summary>등록 임상시험 · ${ct.length}건</summary>${ctBlock(ct)}</details>`:''}${e.notes?`<p class="ius">${ktText(e.notes)}</p>`:''}`;
  const sec=[
+  ['ev-dash','요약 대시보드','성능 · 논문 전체',ktDash(p)],
   ['ev-top','대표 논문',T.length?`${T.length}편`:'',T.length?ktTop3Html(p,T):`<p class="ius">동료심사 논문 미확인${O.length?` · 아래 기타 자료 ${O.length}건 참고`:''}</p>`,T.length?`<button type="button" class="evx" data-copy3="${esc(p.id)}">요약 복사</button>`:''],
   ['ev-perf','성능 지표','',`<div class="kt-performance">${perf}</div>`],
   e.benefit?['ev-ben','주제별 임상적 유용성','AI 사용 전후 비교',ktBenefit(e.benefit)]:null,
   ['ev-docs','허가 임상자료','',ktClinicalDocs(p).replace('<h4>임상시험 결과·제출 임상자료</h4>','')],
-  S.length?['ev-all','전체 논문',`${S.length}건 · 메타분석·RCT·전향·후향 순`,ktPaperList(p)]:null,
+  S.length?['ev-all','전체 논문',`${S.length}건 · 소개 순서 (대표 논문 → 독립 검증 → 연구 설계 → 표본 규모)`,ktPaperList(p)]:null,
   etc?['ev-etc','기타 자료','',etc]:null
  ].filter(Boolean);
  return sec.map(([id,t,sub,html,extra])=>`<div class="evs" id="${id}"><h3 class="evh">${t}${sub?`<small>${sub}</small>`:''}${extra||''}</h3>${html}</div>`).join('');
@@ -209,7 +232,7 @@ function detail(p){
  CURP=p;const g=p.general,t=p.technical,e=p.evidence,l=lvOf(p),f=t.perf||{},tiles=f.tiles||[];
  const coreMetric=M(p).auroc_display?'AUROC '+M(p).auroc_display:tiles[0]?tiles[0].k+' '+tiles[0].v:'';
  const headline=l==='E'?`성능 근거 미확인 · 참고자료 ${ktOther(p).length}건`:(tiles.length?`${coreMetric} · ${(f.refs?.[0]?.t||'대상 확인 필요').split('(')[0]} · ${f.refs?.[0]?.src||'기준 확인 필요'}`:e.headline||'핵심 결과 확인 필요');
- const sections=[['tech','Spec',ktSpec(p)],['access','인증·급여',ktAccess(p)],['ev','근거',ktEvidence(p)],['src','출처',srcTable(srcList(p,e.studies||[]))+ktPending(p)]];
+ const sections=[['tech','Spec',ktSpec(p)],['access','인증·급여',ktAccess(p)],['ev','Evidence',ktEvidence(p)],['src','출처',srcTable(srcList(p,e.studies||[]))+ktPending(p)]];
  app.innerHTML=`<div class="wrap kt-detail"><div class="crumb"><a href="#/">마이링크 연동 AI</a> / ${esc(p.product)}</div><section class="kt-intro" id="s-intro"><div class="dh"><div><span class="ius">${esc(p.category)}</span><h1>${esc(p.product)}</h1><div class="co">${vLink(p.vendor)}</div><p class="psl">${ktGp(g.summary_line||g.task||'제품 설명 확인 필요')}</p><dl class="psum"><dt>입력</dt><dd>${ktText(g.input_data||'확인 필요')}</dd><dt>출력</dt><dd>${ktText(t.output||'확인 필요')}</dd></dl></div><aside class="evbox compact-evidence"><div class="t">${lvBadge(l)}<div>근거 수준 ${l}<small>${l==='E'?'성능 근거 미확인':LV[l]}</small></div></div><p>${ktText(headline)}</p></aside></div>${productGallery(p)||'<p>제품 화면 확인 필요</p>'}</section>
  <nav class="tabs" id="tabs"><a href="#" data-jump="intro">제품 소개</a>${sections.map(([k,title])=>`<a href="#" data-jump="${k}">${title}</a>`).join('')}</nav>${sections.map(([k,title,html])=>`<section class="ds" id="s-${k}"><h2>${title}</h2>${html}</section>`).join('')}<p><a href="#/">← 목록으로</a></p></div>`;
  const ss=[...document.querySelectorAll('.kt-intro,.kt-detail>.ds,.kt-detail .ds')],links=[...document.querySelectorAll('#tabs a')];
@@ -273,8 +296,10 @@ function ktMfdsDocs(p){
  const K=['D','L'].filter(k=>M[k]),head=k=>k==='D'?'현행 허가':M.D?'전환 전 허가':'허가';
  const cell=(k,c,n)=>{const f=M[k].f[c],x=k==='L'||!M.L?here(c):null;
   const a=x?`<button type="button" class="pdfb" data-pdf="${esc(x.file)}" data-pdft="${esc(p.product)} · ${esc(x.title)}">바로 보기</button>`:'';
-  return f||a?`<div class="regdocs">${a}${f?`<a class="pdfb" href="${esc(view(f,n))}" target="_blank" rel="noopener">식약처에서 보기 ↗</a>`:''}</div>`:'<span class="spec-none">공개 안 됨</span>'};
- return `<div class="mfds-document-list">${perf}<div class="md-wrap"><table class="md-tab"><thead><tr><th scope="col">공개 항목</th>${K.map(k=>`<th scope="col">${head(k)}<small><a href="${esc(page(M[k].no,k))}" target="_blank" rel="noopener">${esc(M[k].no)} ↗</a></small></th>`).join('')}</tr></thead><tbody>${KT_MFDS_ITEMS.filter(([c])=>K.some(k=>M[k].f[c])||here(c)).map(([c,t,n])=>`<tr><th scope="row">${t}</th>${K.map(k=>`<td>${cell(k,c,n)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>${mfdsLink(p)}<p class="ius">${M.note?esc(M.note)+'입니다. ':''}${M.D&&M.L?'작용원리·외형·성능 등은 디지털의료기기로 전환되기 전 허가번호로 공개되어 있습니다. ':''}식약처가 공개한 항목만 표시합니다. 문서가 비어 보이면 식약처 서버 문제일 수 있으니 허가번호를 눌러 원본 화면에서 확인하세요. 임상시험·시험검사 성적서 원문은 공개되지 않습니다. 2026-12-17 조회</p></div>`;
+  const L=(window.KT_MFDS_LOCAL||{})[`${p.id}_${k}_${c}`],t=KT_MFDS_ITEMS.find(z=>z[0]===c)[1];
+  const b=L?`<button type="button" class="pdfb" data-pdf="${esc(L)}" data-pdft="${esc(p.product)} · ${esc(M[k].no)} · ${esc(t)}">바로 보기</button>`:a;
+  return f||b?`<div class="regdocs">${b}${f&&!L?`<a class="pdfb" href="${esc(view(f,n))}" target="_blank" rel="noopener">식약처에서 보기 ↗</a>`:''}</div>`:'<span class="spec-none">공개 안 됨</span>'};
+ return `<div class="mfds-document-list">${perf}<div class="md-wrap"><table class="md-tab"><thead><tr><th scope="col">공개 항목</th>${K.map(k=>`<th scope="col">${head(k)}<small><a href="${esc(page(M[k].no,k))}" target="_blank" rel="noopener">${esc(M[k].no)} ↗</a></small></th>`).join('')}</tr></thead><tbody>${KT_MFDS_ITEMS.filter(([c])=>K.some(k=>M[k].f[c])||here(c)).map(([c,t,n])=>`<tr><th scope="row">${t}</th>${K.map(k=>`<td>${cell(k,c,n)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>${mfdsLink(p)}<p class="ius">${M.note?esc(M.note)+'입니다. ':''}${M.D&&M.L?'작용원리·외형·성능 등은 디지털의료기기로 전환되기 전 허가번호로 공개되어 있습니다. ':''}식약처가 공개한 항목만 표시합니다. 문서는 식약처 의료기기안심책방 공개 원본을 그대로 보관한 것입니다(2026-12-17 저장). 임상시험·시험검사 성적서 원문은 공개되지 않습니다. 2026-12-17 조회</p></div>`;
 }
 /* 저널명에 마우스를 올리거나 누르면 뜨는 저널 정보. 자체 점수를 만들지 않고 외부 지표만 나열한다. */
 function ktJournal(s){
