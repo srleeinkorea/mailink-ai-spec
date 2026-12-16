@@ -1,0 +1,1457 @@
+{
+  "captured_at": "2026-12-16",
+  "source": "로그인된 maiLink 뷰어에 저장된 제품별 사례 보고서",
+  "scope": "제품별 사례 1건의 저장된 분석 결과 보고서. 모든 환자·검사 사례를 수록한 자료가 아님. CT 원본 슬라이스 및 개별 분할 영상은 제외.",
+  "de_identified": true,
+  "products": [
+    {
+      "product_id": "256",
+      "product": "AVIEW LCS",
+      "status": "captured",
+      "captured_at": "2026-12-16",
+      "reports": [
+        {
+          "title": "제조사 폐결절 분석 보고서",
+          "series": "10006-1",
+          "page_count": 7,
+          "is_mock": false,
+          "pdf": "reports/256-10006-1.pdf",
+          "pages": [
+            {
+              "file": "reports/256-lcs-vendor-p1.jpg",
+              "caption": "AVIEW LCS · 제조사 폐결절 분석 보고서 · 1 / 7페이지",
+              "capture_type": "report_page",
+              "is_mock": false,
+              "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+              "captured_at": "2026-12-16",
+              "page": 1,
+              "page_count": 7
+            },
+            {
+              "file": "reports/256-lcs-vendor-p2.jpg",
+              "caption": "AVIEW LCS · 제조사 폐결절 분석 보고서 · 2 / 7페이지",
+              "capture_type": "report_page",
+              "is_mock": false,
+              "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+              "captured_at": "2026-12-16",
+              "page": 2,
+              "page_count": 7
+            },
+            {
+              "file": "reports/256-lcs-vendor-p3.jpg",
+              "caption": "AVIEW LCS · 제조사 폐결절 분석 보고서 · 3 / 7페이지",
+              "capture_type": "report_page",
+              "is_mock": false,
+              "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+              "captured_at": "2026-12-16",
+              "page": 3,
+              "page_count": 7
+            },
+            {
+              "file": "reports/256-lcs-vendor-p4.jpg",
+              "caption": "AVIEW LCS · 제조사 폐결절 분석 보고서 · 4 / 7페이지",
+              "capture_type": "report_page",
+              "is_mock": false,
+              "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+              "captured_at": "2026-12-16",
+              "page": 4,
+              "page_count": 7
+            },
+            {
+              "file": "reports/256-lcs-vendor-p5.jpg",
+              "caption": "AVIEW LCS · 제조사 폐결절 분석 보고서 · 5 / 7페이지",
+              "capture_type": "report_page",
+              "is_mock": false,
+              "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+              "captured_at": "2026-12-16",
+              "page": 5,
+              "page_count": 7
+            },
+            {
+              "file": "reports/256-lcs-vendor-p6.jpg",
+              "caption": "AVIEW LCS · 제조사 폐결절 분석 보고서 · 6 / 7페이지",
+              "capture_type": "report_page",
+              "is_mock": false,
+              "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+              "captured_at": "2026-12-16",
+              "page": 6,
+              "page_count": 7
+            },
+            {
+              "file": "reports/256-lcs-vendor-p7.jpg",
+              "caption": "AVIEW LCS · 제조사 폐결절 분석 보고서 · 7 / 7페이지",
+              "capture_type": "report_page",
+              "is_mock": false,
+              "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+              "captured_at": "2026-12-16",
+              "page": 7,
+              "page_count": 7
+            }
+          ]
+        },
+        {
+          "title": "제조사 폐결절 상세 보고서",
+          "series": "10007-1",
+          "page_count": 3,
+          "is_mock": false,
+          "pdf": "reports/256-10007-1.pdf",
+          "pages": [
+            {
+              "file": "reports/256-lcs-aview-p1.jpg",
+              "caption": "AVIEW LCS · 제조사 폐결절 상세 보고서 · 1 / 3페이지",
+              "capture_type": "report_page",
+              "is_mock": false,
+              "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+              "captured_at": "2026-12-16",
+              "page": 1,
+              "page_count": 3
+            },
+            {
+              "file": "reports/256-lcs-aview-p2.jpg",
+              "caption": "AVIEW LCS · 제조사 폐결절 상세 보고서 · 2 / 3페이지",
+              "capture_type": "report_page",
+              "is_mock": false,
+              "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+              "captured_at": "2026-12-16",
+              "page": 2,
+              "page_count": 3
+            },
+            {
+              "file": "reports/256-lcs-aview-p3.jpg",
+              "caption": "AVIEW LCS · 제조사 폐결절 상세 보고서 · 3 / 3페이지",
+              "capture_type": "report_page",
+              "is_mock": false,
+              "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+              "captured_at": "2026-12-16",
+              "page": 3,
+              "page_count": 3
+            }
+          ]
+        },
+        {
+          "title": "통합 폐 CT 분석 보고서",
+          "series": "10009-0",
+          "page_count": 3,
+          "is_mock": false,
+          "pdf": "reports/256-10009-0.pdf",
+          "pages": [
+            {
+              "file": "reports/256-lcs-summary-p1.jpg",
+              "caption": "AVIEW LCS · 통합 폐 CT 분석 보고서 · 1 / 3페이지",
+              "capture_type": "report_page",
+              "is_mock": false,
+              "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+              "captured_at": "2026-12-16",
+              "page": 1,
+              "page_count": 3
+            },
+            {
+              "file": "reports/256-lcs-summary-p2.jpg",
+              "caption": "AVIEW LCS · 통합 폐 CT 분석 보고서 · 2 / 3페이지",
+              "capture_type": "report_page",
+              "is_mock": false,
+              "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+              "captured_at": "2026-12-16",
+              "page": 2,
+              "page_count": 3
+            },
+            {
+              "file": "reports/256-lcs-summary-p3.jpg",
+              "caption": "AVIEW LCS · 통합 폐 CT 분석 보고서 · 3 / 3페이지",
+              "capture_type": "report_page",
+              "is_mock": false,
+              "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+              "captured_at": "2026-12-16",
+              "page": 3,
+              "page_count": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": "768",
+      "product": "Lunit INSIGHT CXR",
+      "status": "captured",
+      "captured_at": "2026-12-16",
+      "reports": [
+        {
+          "title": "AI 분석 결과 보고서",
+          "series": "1001-1",
+          "page_count": 4,
+          "is_mock": false,
+          "pdf": "reports/768-1001-1.pdf",
+          "pages": [
+            {
+              "file": "reports/768-cxr-p1.jpg",
+              "caption": "Lunit INSIGHT CXR · AI 분석 결과 보고서 · 1 / 4페이지",
+              "capture_type": "report_page",
+              "is_mock": false,
+              "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+              "captured_at": "2026-12-16",
+              "page": 1,
+              "page_count": 4
+            },
+            {
+              "file": "reports/768-cxr-p2.jpg",
+              "caption": "Lunit INSIGHT CXR · AI 분석 결과 보고서 · 2 / 4페이지",
+              "capture_type": "report_page",
+              "is_mock": false,
+              "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+              "captured_at": "2026-12-16",
+              "page": 2,
+              "page_count": 4
+            },
+            {
+              "file": "reports/768-cxr-p3.jpg",
+              "caption": "Lunit INSIGHT CXR · AI 분석 결과 보고서 · 3 / 4페이지",
+              "capture_type": "report_page",
+              "is_mock": false,
+              "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+              "captured_at": "2026-12-16",
+              "page": 3,
+              "page_count": 4
+            },
+            {
+              "file": "reports/768-cxr-p4.jpg",
+              "caption": "Lunit INSIGHT CXR · AI 분석 결과 보고서 · 4 / 4페이지",
+              "capture_type": "report_page",
+              "is_mock": false,
+              "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+              "captured_at": "2026-12-16",
+              "page": 4,
+              "page_count": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": "9004",
+      "product": "VUNO Med-Chest X-ray",
+      "status": "not_found",
+      "captured_at": "2026-12-16",
+      "reports": [],
+      "note": "현재 연결된 maiLink의 검사 목록에서 해당 제품의 AI 분석 결과 보고서를 확인하지 못했습니다."
+    },
+    {
+      "product_id": "293",
+      "product": "CadAI-B",
+      "status": "captured",
+      "captured_at": "2026-12-16",
+      "reports": [
+        {
+          "title": "AI 분석 결과 보고서",
+          "series": "1001-1",
+          "page_count": 3,
+          "is_mock": false,
+          "pdf": "reports/293-1001-1.pdf",
+          "pages": [
+            {
+              "file": "reports/293-cadaib-p1.jpg",
+              "caption": "CadAI-B · AI 분석 결과 보고서 · 1 / 3페이지",
+              "capture_type": "report_page",
+              "is_mock": false,
+              "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+              "captured_at": "2026-12-16",
+              "page": 1,
+              "page_count": 3
+            },
+            {
+              "file": "reports/293-cadaib-p2.jpg",
+              "caption": "CadAI-B · AI 분석 결과 보고서 · 2 / 3페이지",
+              "capture_type": "report_page",
+              "is_mock": false,
+              "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+              "captured_at": "2026-12-16",
+              "page": 2,
+              "page_count": 3
+            },
+            {
+              "file": "reports/293-cadaib-p3.jpg",
+              "caption": "CadAI-B · AI 분석 결과 보고서 · 3 / 3페이지",
+              "capture_type": "report_page",
+              "is_mock": false,
+              "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+              "captured_at": "2026-12-16",
+              "page": 3,
+              "page_count": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": "9001",
+      "product": "Lunit INSIGHT DBT",
+      "status": "captured",
+      "captured_at": "2026-12-16",
+      "reports": [
+        {
+          "title": "AI 분석 결과 보고서",
+          "series": "1000000002-1",
+          "page_count": 2,
+          "is_mock": false,
+          "pdf": "reports/9001-1000000002-1.pdf",
+          "pages": [
+            {
+              "file": "reports/9001-dbt-p1.jpg",
+              "caption": "Lunit INSIGHT DBT · AI 분석 결과 보고서 · 1 / 2페이지",
+              "capture_type": "report_page",
+              "is_mock": false,
+              "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+              "captured_at": "2026-12-16",
+              "page": 1,
+              "page_count": 2
+            },
+            {
+              "file": "reports/9001-dbt-p2.jpg",
+              "caption": "Lunit INSIGHT DBT · AI 분석 결과 보고서 · 2 / 2페이지",
+              "capture_type": "report_page",
+              "is_mock": false,
+              "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+              "captured_at": "2026-12-16",
+              "page": 2,
+              "page_count": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": "854",
+      "product": "Lunit INSIGHT MMG",
+      "status": "captured",
+      "captured_at": "2026-12-16",
+      "reports": [
+        {
+          "title": "AI 분석 결과 보고서",
+          "series": "49826-1",
+          "page_count": 5,
+          "is_mock": false,
+          "pdf": "reports/854-49826-1.pdf",
+          "pages": [
+            {
+              "file": "reports/854-mmg-p1.jpg",
+              "caption": "Lunit INSIGHT MMG · AI 분석 결과 보고서 · 1 / 5페이지",
+              "capture_type": "report_page",
+              "is_mock": false,
+              "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+              "captured_at": "2026-12-16",
+              "page": 1,
+              "page_count": 5
+            },
+            {
+              "file": "reports/854-mmg-p2.jpg",
+              "caption": "Lunit INSIGHT MMG · AI 분석 결과 보고서 · 2 / 5페이지",
+              "capture_type": "report_page",
+              "is_mock": false,
+              "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+              "captured_at": "2026-12-16",
+              "page": 2,
+              "page_count": 5
+            },
+            {
+              "file": "reports/854-mmg-p3.jpg",
+              "caption": "Lunit INSIGHT MMG · AI 분석 결과 보고서 · 3 / 5페이지",
+              "capture_type": "report_page",
+              "is_mock": false,
+              "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+              "captured_at": "2026-12-16",
+              "page": 3,
+              "page_count": 5
+            },
+            {
+              "file": "reports/854-mmg-p4.jpg",
+              "caption": "Lunit INSIGHT MMG · AI 분석 결과 보고서 · 4 / 5페이지",
+              "capture_type": "report_page",
+              "is_mock": false,
+              "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+              "captured_at": "2026-12-16",
+              "page": 4,
+              "page_count": 5
+            },
+            {
+              "file": "reports/854-mmg-p5.jpg",
+              "caption": "Lunit INSIGHT MMG · AI 분석 결과 보고서 · 5 / 5페이지",
+              "capture_type": "report_page",
+              "is_mock": false,
+              "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+              "captured_at": "2026-12-16",
+              "page": 5,
+              "page_count": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": "236",
+      "product": "AVIEW CAC",
+      "status": "captured",
+      "captured_at": "2026-12-16",
+      "reports": [
+        {
+          "title": "통합 관상동맥 석회화 분석 보고서",
+          "series": "10007-0",
+          "page_count": 3,
+          "is_mock": false,
+          "pdf": "reports/236-10007-0.pdf",
+          "pages": [
+            {
+              "file": "reports/236-cac-summary-p1.jpg",
+              "caption": "AVIEW CAC · 통합 관상동맥 석회화 분석 보고서 · 1 / 3페이지",
+              "capture_type": "report_page",
+              "is_mock": false,
+              "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+              "captured_at": "2026-12-16",
+              "page": 1,
+              "page_count": 3
+            },
+            {
+              "file": "reports/236-cac-summary-p2.jpg",
+              "caption": "AVIEW CAC · 통합 관상동맥 석회화 분석 보고서 · 2 / 3페이지",
+              "capture_type": "report_page",
+              "is_mock": false,
+              "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+              "captured_at": "2026-12-16",
+              "page": 2,
+              "page_count": 3
+            },
+            {
+              "file": "reports/236-cac-summary-p3.jpg",
+              "caption": "AVIEW CAC · 통합 관상동맥 석회화 분석 보고서 · 3 / 3페이지",
+              "capture_type": "report_page",
+              "is_mock": false,
+              "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+              "captured_at": "2026-12-16",
+              "page": 3,
+              "page_count": 3
+            }
+          ]
+        },
+        {
+          "title": "제조사 관상동맥 석회화 보고서",
+          "series": "10005-1",
+          "page_count": 1,
+          "is_mock": false,
+          "pdf": "reports/236-10005-1.pdf",
+          "pages": [
+            {
+              "file": "reports/236-cac-vendor-p1.jpg",
+              "caption": "AVIEW CAC · 제조사 관상동맥 석회화 보고서 · 1 / 1페이지",
+              "capture_type": "report_page",
+              "is_mock": false,
+              "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+              "captured_at": "2026-12-16",
+              "page": 1,
+              "page_count": 1
+            }
+          ]
+        },
+        {
+          "title": "관상동맥 분석 부속 결과 영상",
+          "series": "10003-1",
+          "page_count": 9,
+          "is_mock": false,
+          "pdf": "reports/236-10003-1.pdf",
+          "pages": [
+            {
+              "file": "reports/236-cac-capture-p1.jpg",
+              "caption": "AVIEW CAC · 관상동맥 분석 부속 결과 영상 · 1 / 9페이지",
+              "capture_type": "report_page",
+              "is_mock": false,
+              "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+              "captured_at": "2026-12-16",
+              "page": 1,
+              "page_count": 9
+            },
+            {
+              "file": "reports/236-cac-capture-p2.jpg",
+              "caption": "AVIEW CAC · 관상동맥 분석 부속 결과 영상 · 2 / 9페이지",
+              "capture_type": "report_page",
+              "is_mock": false,
+              "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+              "captured_at": "2026-12-16",
+              "page": 2,
+              "page_count": 9
+            },
+            {
+              "file": "reports/236-cac-capture-p3.jpg",
+              "caption": "AVIEW CAC · 관상동맥 분석 부속 결과 영상 · 3 / 9페이지",
+              "capture_type": "report_page",
+              "is_mock": false,
+              "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+              "captured_at": "2026-12-16",
+              "page": 3,
+              "page_count": 9
+            },
+            {
+              "file": "reports/236-cac-capture-p4.jpg",
+              "caption": "AVIEW CAC · 관상동맥 분석 부속 결과 영상 · 4 / 9페이지",
+              "capture_type": "report_page",
+              "is_mock": false,
+              "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+              "captured_at": "2026-12-16",
+              "page": 4,
+              "page_count": 9
+            },
+            {
+              "file": "reports/236-cac-capture-p5.jpg",
+              "caption": "AVIEW CAC · 관상동맥 분석 부속 결과 영상 · 5 / 9페이지",
+              "capture_type": "report_page",
+              "is_mock": false,
+              "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+              "captured_at": "2026-12-16",
+              "page": 5,
+              "page_count": 9
+            },
+            {
+              "file": "reports/236-cac-capture-p6.jpg",
+              "caption": "AVIEW CAC · 관상동맥 분석 부속 결과 영상 · 6 / 9페이지",
+              "capture_type": "report_page",
+              "is_mock": false,
+              "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+              "captured_at": "2026-12-16",
+              "page": 6,
+              "page_count": 9
+            },
+            {
+              "file": "reports/236-cac-capture-p7.jpg",
+              "caption": "AVIEW CAC · 관상동맥 분석 부속 결과 영상 · 7 / 9페이지",
+              "capture_type": "report_page",
+              "is_mock": false,
+              "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+              "captured_at": "2026-12-16",
+              "page": 7,
+              "page_count": 9
+            },
+            {
+              "file": "reports/236-cac-capture-p8.jpg",
+              "caption": "AVIEW CAC · 관상동맥 분석 부속 결과 영상 · 8 / 9페이지",
+              "capture_type": "report_page",
+              "is_mock": false,
+              "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+              "captured_at": "2026-12-16",
+              "page": 8,
+              "page_count": 9
+            },
+            {
+              "file": "reports/236-cac-capture-p9.jpg",
+              "caption": "AVIEW CAC · 관상동맥 분석 부속 결과 영상 · 9 / 9페이지",
+              "capture_type": "report_page",
+              "is_mock": false,
+              "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+              "captured_at": "2026-12-16",
+              "page": 9,
+              "page_count": 9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": "309",
+      "product": "SmartECG-AFrisk",
+      "status": "captured",
+      "captured_at": "2026-12-16",
+      "reports": [
+        {
+          "title": "AI 분석 결과 보고서",
+          "series": "1002-1",
+          "page_count": 3,
+          "is_mock": false,
+          "pdf": "reports/309-1002-1.pdf",
+          "pages": [
+            {
+              "file": "reports/309-af-final-p1.jpg",
+              "caption": "SmartECG-AFrisk · AI 분석 결과 보고서 · 1 / 3페이지",
+              "capture_type": "report_page",
+              "is_mock": false,
+              "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+              "captured_at": "2026-12-16",
+              "page": 1,
+              "page_count": 3
+            },
+            {
+              "file": "reports/309-af-final-p2.jpg",
+              "caption": "SmartECG-AFrisk · AI 분석 결과 보고서 · 2 / 3페이지",
+              "capture_type": "report_page",
+              "is_mock": false,
+              "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+              "captured_at": "2026-12-16",
+              "page": 2,
+              "page_count": 3
+            },
+            {
+              "file": "reports/309-af-final-p3.jpg",
+              "caption": "SmartECG-AFrisk · AI 분석 결과 보고서 · 3 / 3페이지",
+              "capture_type": "report_page",
+              "is_mock": false,
+              "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+              "captured_at": "2026-12-16",
+              "page": 3,
+              "page_count": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": "653",
+      "product": "SmartECG-CV Risk",
+      "status": "captured",
+      "captured_at": "2026-12-16",
+      "reports": [
+        {
+          "title": "AI 분석 결과 보고서",
+          "series": "1002-1",
+          "page_count": 3,
+          "is_mock": false,
+          "pdf": "reports/653-1002-1.pdf",
+          "pages": [
+            {
+              "file": "reports/653-cv-final-p1.jpg",
+              "caption": "SmartECG-CV Risk · AI 분석 결과 보고서 · 1 / 3페이지",
+              "capture_type": "report_page",
+              "is_mock": false,
+              "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+              "captured_at": "2026-12-16",
+              "page": 1,
+              "page_count": 3
+            },
+            {
+              "file": "reports/653-cv-final-p2.jpg",
+              "caption": "SmartECG-CV Risk · AI 분석 결과 보고서 · 2 / 3페이지",
+              "capture_type": "report_page",
+              "is_mock": false,
+              "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+              "captured_at": "2026-12-16",
+              "page": 2,
+              "page_count": 3
+            },
+            {
+              "file": "reports/653-cv-final-p3.jpg",
+              "caption": "SmartECG-CV Risk · AI 분석 결과 보고서 · 3 / 3페이지",
+              "capture_type": "report_page",
+              "is_mock": false,
+              "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+              "captured_at": "2026-12-16",
+              "page": 3,
+              "page_count": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": "1",
+      "product": "SmartECG-EF",
+      "status": "captured",
+      "captured_at": "2026-12-16",
+      "reports": [
+        {
+          "title": "AI 분석 결과 보고서",
+          "series": "3001-1",
+          "page_count": 3,
+          "is_mock": false,
+          "pdf": "reports/1-3001-1.pdf",
+          "pages": [
+            {
+              "file": "reports/1-ef-final-p1.jpg",
+              "caption": "SmartECG-EF · AI 분석 결과 보고서 · 1 / 3페이지",
+              "capture_type": "report_page",
+              "is_mock": false,
+              "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+              "captured_at": "2026-12-16",
+              "page": 1,
+              "page_count": 3
+            },
+            {
+              "file": "reports/1-ef-final-p2.jpg",
+              "caption": "SmartECG-EF · AI 분석 결과 보고서 · 2 / 3페이지",
+              "capture_type": "report_page",
+              "is_mock": false,
+              "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+              "captured_at": "2026-12-16",
+              "page": 2,
+              "page_count": 3
+            },
+            {
+              "file": "reports/1-ef-final-p3.jpg",
+              "caption": "SmartECG-EF · AI 분석 결과 보고서 · 3 / 3페이지",
+              "capture_type": "report_page",
+              "is_mock": false,
+              "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+              "captured_at": "2026-12-16",
+              "page": 3,
+              "page_count": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": "686",
+      "product": "XAIMED Retina AI DL-FAS",
+      "status": "captured",
+      "captured_at": "2026-12-16",
+      "reports": [
+        {
+          "title": "AI 분석 결과 보고서",
+          "series": "1000-1",
+          "page_count": 4,
+          "is_mock": false,
+          "pdf": "reports/686-1000-1.pdf",
+          "pages": [
+            {
+              "file": "reports/686-xaimed-p1.jpg",
+              "caption": "XAIMED Retina AI DL-FAS · AI 분석 결과 보고서 · 1 / 4페이지",
+              "capture_type": "report_page",
+              "is_mock": false,
+              "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+              "captured_at": "2026-12-16",
+              "page": 1,
+              "page_count": 4
+            },
+            {
+              "file": "reports/686-xaimed-p2.jpg",
+              "caption": "XAIMED Retina AI DL-FAS · AI 분석 결과 보고서 · 2 / 4페이지",
+              "capture_type": "report_page",
+              "is_mock": false,
+              "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+              "captured_at": "2026-12-16",
+              "page": 2,
+              "page_count": 4
+            },
+            {
+              "file": "reports/686-xaimed-p3.jpg",
+              "caption": "XAIMED Retina AI DL-FAS · AI 분석 결과 보고서 · 3 / 4페이지",
+              "capture_type": "report_page",
+              "is_mock": false,
+              "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+              "captured_at": "2026-12-16",
+              "page": 3,
+              "page_count": 4
+            },
+            {
+              "file": "reports/686-xaimed-p4.jpg",
+              "caption": "XAIMED Retina AI DL-FAS · AI 분석 결과 보고서 · 4 / 4페이지",
+              "capture_type": "report_page",
+              "is_mock": false,
+              "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+              "captured_at": "2026-12-16",
+              "page": 4,
+              "page_count": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": "936",
+      "product": "Heuron AD",
+      "status": "not_found",
+      "captured_at": "2026-12-16",
+      "reports": [],
+      "note": "현재 연결된 maiLink의 검사 목록에서 해당 제품의 AI 분석 결과 보고서를 확인하지 못했습니다."
+    },
+    {
+      "product_id": "820",
+      "product": "Heuron IPD",
+      "status": "not_found",
+      "captured_at": "2026-12-16",
+      "reports": [],
+      "note": "현재 연결된 maiLink의 검사 목록에서 해당 제품의 AI 분석 결과 보고서를 확인하지 못했습니다."
+    },
+    {
+      "product_id": "137",
+      "product": "Medical Insight-CTA Aneurysm",
+      "status": "not_found",
+      "captured_at": "2026-12-16",
+      "reports": [],
+      "note": "현재 연결된 maiLink의 검사 목록에서 해당 제품의 AI 분석 결과 보고서를 확인하지 못했습니다."
+    },
+    {
+      "product_id": "493",
+      "product": "Medical Insight-ICH",
+      "status": "captured",
+      "captured_at": "2026-12-16",
+      "reports": [
+        {
+          "title": "통합 뇌출혈 분석 보고서",
+          "series": "7000-1",
+          "page_count": 2,
+          "is_mock": false,
+          "pdf": "reports/493-7000-1.pdf",
+          "pages": [
+            {
+              "file": "reports/493-ich-p1.jpg",
+              "caption": "Medical Insight-ICH · 통합 뇌출혈 분석 보고서 · 1 / 2페이지",
+              "capture_type": "report_page",
+              "is_mock": false,
+              "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+              "captured_at": "2026-12-16",
+              "page": 1,
+              "page_count": 2
+            },
+            {
+              "file": "reports/493-ich-p2.jpg",
+              "caption": "Medical Insight-ICH · 통합 뇌출혈 분석 보고서 · 2 / 2페이지",
+              "capture_type": "report_page",
+              "is_mock": false,
+              "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+              "captured_at": "2026-12-16",
+              "page": 2,
+              "page_count": 2
+            }
+          ]
+        },
+        {
+          "title": "제조사 뇌출혈 분석 보고서",
+          "series": "1200-1",
+          "page_count": 1,
+          "is_mock": false,
+          "pdf": "reports/493-1200-1.pdf",
+          "pages": [
+            {
+              "file": "reports/493-ich-vendor-p1.jpg",
+              "caption": "Medical Insight-ICH · 제조사 뇌출혈 분석 보고서 · 1 / 1페이지",
+              "capture_type": "report_page",
+              "is_mock": false,
+              "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+              "captured_at": "2026-12-16",
+              "page": 1,
+              "page_count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": "456",
+      "product": "Medical Insight-LVO (Infarct)",
+      "status": "captured",
+      "captured_at": "2026-12-16",
+      "reports": [
+        {
+          "title": "통합 뇌경색 분석 보고서",
+          "series": "8000-1",
+          "page_count": 2,
+          "is_mock": false,
+          "pdf": "reports/456-8000-1.pdf",
+          "pages": [
+            {
+              "file": "reports/456-ais-p1.jpg",
+              "caption": "Medical Insight-LVO (Infarct) · 통합 뇌경색 분석 보고서 · 1 / 2페이지",
+              "capture_type": "report_page",
+              "is_mock": false,
+              "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+              "captured_at": "2026-12-16",
+              "page": 1,
+              "page_count": 2
+            },
+            {
+              "file": "reports/456-ais-p2.jpg",
+              "caption": "Medical Insight-LVO (Infarct) · 통합 뇌경색 분석 보고서 · 2 / 2페이지",
+              "capture_type": "report_page",
+              "is_mock": false,
+              "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+              "captured_at": "2026-12-16",
+              "page": 2,
+              "page_count": 2
+            }
+          ]
+        },
+        {
+          "title": "제조사 뇌경색 분석 보고서",
+          "series": "1400-1",
+          "page_count": 1,
+          "is_mock": false,
+          "pdf": "reports/456-1400-1.pdf",
+          "pages": [
+            {
+              "file": "reports/456-ais-vendor-p1.jpg",
+              "caption": "Medical Insight-LVO (Infarct) · 제조사 뇌경색 분석 보고서 · 1 / 1페이지",
+              "capture_type": "report_page",
+              "is_mock": false,
+              "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+              "captured_at": "2026-12-16",
+              "page": 1,
+              "page_count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": "941",
+      "product": "Wisky",
+      "status": "captured",
+      "captured_at": "2026-12-16",
+      "reports": [
+        {
+          "title": "AI 분석 결과 보고서",
+          "series": "1001-1",
+          "page_count": 4,
+          "is_mock": false,
+          "pdf": "reports/941-1001-1.pdf",
+          "pages": [
+            {
+              "file": "reports/941-wisky-p1.jpg",
+              "caption": "Wisky · AI 분석 결과 보고서 · 1 / 4페이지",
+              "capture_type": "report_page",
+              "is_mock": false,
+              "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+              "captured_at": "2026-12-16",
+              "page": 1,
+              "page_count": 4
+            },
+            {
+              "file": "reports/941-wisky-p2.jpg",
+              "caption": "Wisky · AI 분석 결과 보고서 · 2 / 4페이지",
+              "capture_type": "report_page",
+              "is_mock": false,
+              "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+              "captured_at": "2026-12-16",
+              "page": 2,
+              "page_count": 4
+            },
+            {
+              "file": "reports/941-wisky-p3.jpg",
+              "caption": "Wisky · AI 분석 결과 보고서 · 3 / 4페이지",
+              "capture_type": "report_page",
+              "is_mock": false,
+              "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+              "captured_at": "2026-12-16",
+              "page": 3,
+              "page_count": 4
+            },
+            {
+              "file": "reports/941-wisky-p4.jpg",
+              "caption": "Wisky · AI 분석 결과 보고서 · 4 / 4페이지",
+              "capture_type": "report_page",
+              "is_mock": false,
+              "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+              "captured_at": "2026-12-16",
+              "page": 4,
+              "page_count": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": "531",
+      "product": "닥터아이 X-EYE",
+      "status": "captured",
+      "captured_at": "2026-12-16",
+      "reports": [
+        {
+          "title": "AI 분석 결과 보고서",
+          "series": "1001-1",
+          "page_count": 4,
+          "is_mock": false,
+          "pdf": "reports/531-1001-1.pdf",
+          "pages": [
+            {
+              "file": "reports/531-xeye-p1.jpg",
+              "caption": "닥터아이 X-EYE · AI 분석 결과 보고서 · 1 / 4페이지",
+              "capture_type": "report_page",
+              "is_mock": false,
+              "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+              "captured_at": "2026-12-16",
+              "page": 1,
+              "page_count": 4
+            },
+            {
+              "file": "reports/531-xeye-p2.jpg",
+              "caption": "닥터아이 X-EYE · AI 분석 결과 보고서 · 2 / 4페이지",
+              "capture_type": "report_page",
+              "is_mock": false,
+              "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+              "captured_at": "2026-12-16",
+              "page": 2,
+              "page_count": 4
+            },
+            {
+              "file": "reports/531-xeye-p3.jpg",
+              "caption": "닥터아이 X-EYE · AI 분석 결과 보고서 · 3 / 4페이지",
+              "capture_type": "report_page",
+              "is_mock": false,
+              "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+              "captured_at": "2026-12-16",
+              "page": 3,
+              "page_count": 4
+            },
+            {
+              "file": "reports/531-xeye-p4.jpg",
+              "caption": "닥터아이 X-EYE · AI 분석 결과 보고서 · 4 / 4페이지",
+              "capture_type": "report_page",
+              "is_mock": false,
+              "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+              "captured_at": "2026-12-16",
+              "page": 4,
+              "page_count": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": "508",
+      "product": "mai:BoneAge",
+      "status": "captured",
+      "captured_at": "2026-12-16",
+      "reports": [
+        {
+          "title": "골연령·성장 종합 보고서",
+          "series": "1002-1",
+          "page_count": 16,
+          "is_mock": false,
+          "pdf": "reports/508-1002-1.pdf",
+          "pages": [
+            {
+              "file": "reports/508-growth-p1.jpg",
+              "caption": "mai:BoneAge · 골연령·성장 종합 보고서 · 1 / 16페이지",
+              "capture_type": "report_page",
+              "is_mock": false,
+              "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+              "captured_at": "2026-12-16",
+              "page": 1,
+              "page_count": 16
+            },
+            {
+              "file": "reports/508-growth-p2.jpg",
+              "caption": "mai:BoneAge · 골연령·성장 종합 보고서 · 2 / 16페이지",
+              "capture_type": "report_page",
+              "is_mock": false,
+              "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+              "captured_at": "2026-12-16",
+              "page": 2,
+              "page_count": 16
+            },
+            {
+              "file": "reports/508-growth-p3.jpg",
+              "caption": "mai:BoneAge · 골연령·성장 종합 보고서 · 3 / 16페이지",
+              "capture_type": "report_page",
+              "is_mock": false,
+              "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+              "captured_at": "2026-12-16",
+              "page": 3,
+              "page_count": 16
+            },
+            {
+              "file": "reports/508-growth-p4.jpg",
+              "caption": "mai:BoneAge · 골연령·성장 종합 보고서 · 4 / 16페이지",
+              "capture_type": "report_page",
+              "is_mock": false,
+              "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+              "captured_at": "2026-12-16",
+              "page": 4,
+              "page_count": 16
+            },
+            {
+              "file": "reports/508-growth-p5.jpg",
+              "caption": "mai:BoneAge · 골연령·성장 종합 보고서 · 5 / 16페이지",
+              "capture_type": "report_page",
+              "is_mock": false,
+              "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+              "captured_at": "2026-12-16",
+              "page": 5,
+              "page_count": 16
+            },
+            {
+              "file": "reports/508-growth-p6.jpg",
+              "caption": "mai:BoneAge · 골연령·성장 종합 보고서 · 6 / 16페이지",
+              "capture_type": "report_page",
+              "is_mock": false,
+              "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+              "captured_at": "2026-12-16",
+              "page": 6,
+              "page_count": 16
+            },
+            {
+              "file": "reports/508-growth-p7.jpg",
+              "caption": "mai:BoneAge · 골연령·성장 종합 보고서 · 7 / 16페이지",
+              "capture_type": "report_page",
+              "is_mock": false,
+              "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+              "captured_at": "2026-12-16",
+              "page": 7,
+              "page_count": 16
+            },
+            {
+              "file": "reports/508-growth-p8.jpg",
+              "caption": "mai:BoneAge · 골연령·성장 종합 보고서 · 8 / 16페이지",
+              "capture_type": "report_page",
+              "is_mock": false,
+              "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+              "captured_at": "2026-12-16",
+              "page": 8,
+              "page_count": 16
+            },
+            {
+              "file": "reports/508-growth-p9.jpg",
+              "caption": "mai:BoneAge · 골연령·성장 종합 보고서 · 9 / 16페이지",
+              "capture_type": "report_page",
+              "is_mock": false,
+              "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+              "captured_at": "2026-12-16",
+              "page": 9,
+              "page_count": 16
+            },
+            {
+              "file": "reports/508-growth-p10.jpg",
+              "caption": "mai:BoneAge · 골연령·성장 종합 보고서 · 10 / 16페이지",
+              "capture_type": "report_page",
+              "is_mock": false,
+              "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+              "captured_at": "2026-12-16",
+              "page": 10,
+              "page_count": 16
+            },
+            {
+              "file": "reports/508-growth-p11.jpg",
+              "caption": "mai:BoneAge · 골연령·성장 종합 보고서 · 11 / 16페이지",
+              "capture_type": "report_page",
+              "is_mock": false,
+              "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+              "captured_at": "2026-12-16",
+              "page": 11,
+              "page_count": 16
+            },
+            {
+              "file": "reports/508-growth-p12.jpg",
+              "caption": "mai:BoneAge · 골연령·성장 종합 보고서 · 12 / 16페이지",
+              "capture_type": "report_page",
+              "is_mock": false,
+              "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+              "captured_at": "2026-12-16",
+              "page": 12,
+              "page_count": 16
+            },
+            {
+              "file": "reports/508-growth-p13.jpg",
+              "caption": "mai:BoneAge · 골연령·성장 종합 보고서 · 13 / 16페이지",
+              "capture_type": "report_page",
+              "is_mock": false,
+              "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+              "captured_at": "2026-12-16",
+              "page": 13,
+              "page_count": 16
+            },
+            {
+              "file": "reports/508-growth-p14.jpg",
+              "caption": "mai:BoneAge · 골연령·성장 종합 보고서 · 14 / 16페이지",
+              "capture_type": "report_page",
+              "is_mock": false,
+              "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+              "captured_at": "2026-12-16",
+              "page": 14,
+              "page_count": 16
+            },
+            {
+              "file": "reports/508-growth-p15.jpg",
+              "caption": "mai:BoneAge · 골연령·성장 종합 보고서 · 15 / 16페이지",
+              "capture_type": "report_page",
+              "is_mock": false,
+              "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+              "captured_at": "2026-12-16",
+              "page": 15,
+              "page_count": 16
+            },
+            {
+              "file": "reports/508-growth-p16.jpg",
+              "caption": "mai:BoneAge · 골연령·성장 종합 보고서 · 16 / 16페이지",
+              "capture_type": "report_page",
+              "is_mock": false,
+              "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+              "captured_at": "2026-12-16",
+              "page": 16,
+              "page_count": 16
+            }
+          ]
+        },
+        {
+          "title": "골연령 상세 분석 보고서",
+          "series": "1001-1",
+          "page_count": 2,
+          "is_mock": false,
+          "pdf": "reports/508-1001-1.pdf",
+          "pages": [
+            {
+              "file": "reports/508-detail-final-p1.jpg",
+              "caption": "mai:BoneAge · 골연령 상세 분석 보고서 · 1 / 2페이지",
+              "capture_type": "report_page",
+              "is_mock": false,
+              "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+              "captured_at": "2026-12-16",
+              "page": 1,
+              "page_count": 2
+            },
+            {
+              "file": "reports/508-detail-final-p2.jpg",
+              "caption": "mai:BoneAge · 골연령 상세 분석 보고서 · 2 / 2페이지",
+              "capture_type": "report_page",
+              "is_mock": false,
+              "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+              "captured_at": "2026-12-16",
+              "page": 2,
+              "page_count": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": "536",
+      "product": "Pine-DXC",
+      "status": "captured",
+      "captured_at": "2026-12-16",
+      "reports": [
+        {
+          "title": "AI 분석 결과 보고서",
+          "series": "1001-1",
+          "page_count": 5,
+          "is_mock": false,
+          "pdf": "reports/536-1001-1.pdf",
+          "pages": [
+            {
+              "file": "reports/536-pinedx-p1.jpg",
+              "caption": "Pine-DXC · AI 분석 결과 보고서 · 1 / 5페이지",
+              "capture_type": "report_page",
+              "is_mock": false,
+              "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+              "captured_at": "2026-12-16",
+              "page": 1,
+              "page_count": 5
+            },
+            {
+              "file": "reports/536-pinedx-p2.jpg",
+              "caption": "Pine-DXC · AI 분석 결과 보고서 · 2 / 5페이지",
+              "capture_type": "report_page",
+              "is_mock": false,
+              "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+              "captured_at": "2026-12-16",
+              "page": 2,
+              "page_count": 5
+            },
+            {
+              "file": "reports/536-pinedx-p3.jpg",
+              "caption": "Pine-DXC · AI 분석 결과 보고서 · 3 / 5페이지",
+              "capture_type": "report_page",
+              "is_mock": false,
+              "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+              "captured_at": "2026-12-16",
+              "page": 3,
+              "page_count": 5
+            },
+            {
+              "file": "reports/536-pinedx-p4.jpg",
+              "caption": "Pine-DXC · AI 분석 결과 보고서 · 4 / 5페이지",
+              "capture_type": "report_page",
+              "is_mock": false,
+              "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+              "captured_at": "2026-12-16",
+              "page": 4,
+              "page_count": 5
+            },
+            {
+              "file": "reports/536-pinedx-p5.jpg",
+              "caption": "Pine-DXC · AI 분석 결과 보고서 · 5 / 5페이지",
+              "capture_type": "report_page",
+              "is_mock": false,
+              "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+              "captured_at": "2026-12-16",
+              "page": 5,
+              "page_count": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": "893",
+      "product": "The A DDH",
+      "status": "captured",
+      "captured_at": "2026-12-16",
+      "reports": [
+        {
+          "title": "AI 분석 결과 보고서",
+          "series": "10000-1",
+          "page_count": 1,
+          "is_mock": true,
+          "pdf": "reports/893-10000-1.pdf",
+          "pages": [
+            {
+              "file": "reports/893-ddh-mock-p1.jpg",
+              "caption": "The A DDH · AI 분석 결과 보고서 · 1 / 1페이지 · MOCK · 시연 데이터",
+              "capture_type": "report_page",
+              "is_mock": true,
+              "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+              "captured_at": "2026-12-16",
+              "page": 1,
+              "page_count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": "9003",
+      "product": "The A F&A",
+      "status": "captured",
+      "captured_at": "2026-12-16",
+      "reports": [
+        {
+          "title": "AI 분석 결과 보고서",
+          "series": "10000-1",
+          "page_count": 2,
+          "is_mock": false,
+          "pdf": "reports/9003-10000-1.pdf",
+          "pages": [
+            {
+              "file": "reports/9003-foot-p1.jpg",
+              "caption": "The A F&A · AI 분석 결과 보고서 · 1 / 2페이지",
+              "capture_type": "report_page",
+              "is_mock": false,
+              "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+              "captured_at": "2026-12-16",
+              "page": 1,
+              "page_count": 2
+            },
+            {
+              "file": "reports/9003-foot-p2.jpg",
+              "caption": "The A F&A · AI 분석 결과 보고서 · 2 / 2페이지",
+              "capture_type": "report_page",
+              "is_mock": false,
+              "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+              "captured_at": "2026-12-16",
+              "page": 2,
+              "page_count": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": "9002",
+      "product": "The A TELE&EOS",
+      "status": "captured",
+      "captured_at": "2026-12-16",
+      "reports": [
+        {
+          "title": "AI 분석 결과 보고서",
+          "series": "10000-1",
+          "page_count": 1,
+          "is_mock": false,
+          "pdf": "reports/9002-10000-1.pdf",
+          "pages": [
+            {
+              "file": "reports/9002-tele-p1.jpg",
+              "caption": "The A TELE&EOS · AI 분석 결과 보고서 · 1 / 1페이지",
+              "capture_type": "report_page",
+              "is_mock": false,
+              "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+              "captured_at": "2026-12-16",
+              "page": 1,
+              "page_count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": "656",
+      "product": "ANRISK",
+      "status": "captured",
+      "captured_at": "2026-12-16",
+      "reports": [
+        {
+          "title": "AI 분석 결과 보고서",
+          "series": "2002-0",
+          "page_count": 3,
+          "is_mock": false,
+          "pdf": "reports/656-2002-0.pdf",
+          "pages": [
+            {
+              "file": "reports/656-anrisk-final-p1.jpg",
+              "caption": "ANRISK · AI 분석 결과 보고서 · 1 / 3페이지",
+              "capture_type": "report_page",
+              "is_mock": false,
+              "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+              "captured_at": "2026-12-16",
+              "page": 1,
+              "page_count": 3
+            },
+            {
+              "file": "reports/656-anrisk-final-p2.jpg",
+              "caption": "ANRISK · AI 분석 결과 보고서 · 2 / 3페이지",
+              "capture_type": "report_page",
+              "is_mock": false,
+              "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+              "captured_at": "2026-12-16",
+              "page": 2,
+              "page_count": 3
+            },
+            {
+              "file": "reports/656-anrisk-final-p3.jpg",
+              "caption": "ANRISK · AI 분석 결과 보고서 · 3 / 3페이지",
+              "capture_type": "report_page",
+              "is_mock": false,
+              "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+              "captured_at": "2026-12-16",
+              "page": 3,
+              "page_count": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": "655",
+      "product": "Selvy Checkup",
+      "status": "captured",
+      "captured_at": "2026-12-16",
+      "reports": [
+        {
+          "title": "AI 분석 결과 보고서",
+          "series": "3000-1",
+          "page_count": 2,
+          "is_mock": false,
+          "pdf": "reports/655-3000-1.pdf",
+          "pages": [
+            {
+              "file": "reports/655-selvas-final-p1.jpg",
+              "caption": "Selvy Checkup · AI 분석 결과 보고서 · 1 / 2페이지",
+              "capture_type": "report_page",
+              "is_mock": false,
+              "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+              "captured_at": "2026-12-16",
+              "page": 1,
+              "page_count": 2
+            },
+            {
+              "file": "reports/655-selvas-final-p2.jpg",
+              "caption": "Selvy Checkup · AI 분석 결과 보고서 · 2 / 2페이지",
+              "capture_type": "report_page",
+              "is_mock": false,
+              "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+              "captured_at": "2026-12-16",
+              "page": 2,
+              "page_count": 2
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "products_captured": 21,
+    "reports": 28,
+    "pages": 99,
+    "products_not_found": 4
+  }
+}
+

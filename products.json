@@ -17,8 +17,8 @@
    "regulatory": {
     "kr_status": "허가",
     "mfds": "3등급 허가 제허 25-184호 (2025-03-25)",
-    "ce": "CE MDR Class IIb (AVIEW LCS+ 기준) · Sectra Amplifier Marketplace에 AVIEW LCS CE 표기",
-    "fda": "510(k) K193220 (2020-05-05) · K201710 (영상 분석 소프트웨어, 제품코드 LLZ). 결절 CAD는 AVIEW Lung Nodule CAD K251203 (2025-12-03)으로 별도",
+    "ce": "BSI 공식 DB: Coreline Soft Co., Ltd. · MDR 784228 · 제조사 인증서 확인",
+    "fda": "AVIEW LCS — K193220 · A View LCS — K201710 · AVIEW Lung Nodule CAD — K251203",
     "overseas": "베트남 250003713/PCBB-HN (2026-01 사내 인증 현황 기준) · 캐나다 Health Canada (Sectra Amplifier Marketplace 표기)",
     "intended_use": "흉부 CT 영상에서 폐결절의 악성 종양 여부를 표시하여 의사의 진단보조에 사용하는 소프트웨어",
     "intended_use_src": "식약처 의료기기 대장 (제허25-184호, AVIEW LCS)",
@@ -74,6 +74,78 @@
      },
      "url": "https://hta.neca.re.kr/evlprstservice/common/nmdltchevlpstpPrstList.do?searchType=title&searchKeyword=%ED%8F%90%EC%95%94%20%EC%A7%84%EB%8B%A8%20%EB%B3%B4%EC%A1%B0",
      "src": "한국보건의료연구원 '평가 유예 신의료기술 현황' 상세 (2026-12-16 조회)"
+    },
+    "official_registry": {
+     "ce": {
+      "status": "holder_certificate_verified",
+      "summary": "BSI 공식 DB: Coreline Soft Co., Ltd. · MDR 784228 · 제조사 인증서 확인",
+      "records": [
+       {
+        "number": "MDR 784228",
+        "holder": "Coreline Soft Co., Ltd.",
+        "scheme": "(EU) 2017/745 Annex IX Chapter I and III",
+        "original_registration_date": "2024-10-21",
+        "effective_date": "2024-10-21",
+        "last_revision_date": "2024-10-21",
+        "expiry_date": "2029-10-20",
+        "classification": "공개 Scope 확인 필요",
+        "scope": "인증서 보유자와 MDR 적합성 평가 체계 확인. 개별 제품 범위는 Scope 원문 참조",
+        "url": "https://www.bsigroup.com/en-IE/products-and-services/assessment-and-certification/validation-and-verification/client-directory-certificate/MDR%20784228/",
+        "document_url": "https://www.bsigroup.com/v1/V1CDCertificateDetailsPage/DownloadPDF/?certMaterialID=200784228&isProfile=False",
+        "source": "BSI 공식 인증서 검증 DB 및 공개 Scope PDF",
+        "checked_at": "2026-12-16",
+        "product_match": false
+       }
+      ],
+      "note": "제조사 명의 MDR 인증서가 확인되었습니다. 현재 연동 제품명·모델·버전의 인증 범위 포함 여부는 확정하지 않았습니다.",
+      "registry_url": "https://ec.europa.eu/tools/eudamed/#/screen/search-device",
+      "search_term": "AVIEW LCS"
+     },
+     "fda": {
+      "status": "records_verified",
+      "summary": "AVIEW LCS — K193220 · A View LCS — K201710 · AVIEW Lung Nodule CAD — K251203",
+      "records": [
+       {
+        "number": "K193220",
+        "device": "AVIEW LCS",
+        "decision_date": "2020-05-05",
+        "classification": "Class II",
+        "relation": "same_name",
+        "scope": "흉부 CT 폐결절 분석·측정",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K193220",
+        "document_url": "https://www.accessdata.fda.gov/cdrh_docs/pdf19/K193220.pdf",
+        "source": "FDA 510(k) Premarket Notification Database",
+        "checked_at": "2026-12-16"
+       },
+       {
+        "number": "K201710",
+        "device": "A View LCS",
+        "decision_date": "2020-10-16",
+        "classification": "Class II",
+        "relation": "same_name",
+        "scope": "흉부 CT 분석·보고. 등록 제품명 기준",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K201710",
+        "document_url": "https://www.accessdata.fda.gov/cdrh_docs/pdf20/K201710.pdf",
+        "source": "FDA 510(k) Premarket Notification Database",
+        "checked_at": "2026-12-16"
+       },
+       {
+        "number": "K251203",
+        "device": "AVIEW Lung Nodule CAD",
+        "decision_date": "2025-12-03",
+        "classification": "Class II",
+        "relation": "separate_product",
+        "scope": "별도 결절 CAD 품목. AVIEW LCS 전체 기능과 구분",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K251203",
+        "document_url": "https://www.accessdata.fda.gov/cdrh_docs/pdf25/K251203.pdf",
+        "source": "FDA 510(k) Premarket Notification Database",
+        "checked_at": "2026-12-16"
+       }
+      ],
+      "note": "미국 등록 제품명·버전·사용목적을 기준으로 기재했습니다.",
+      "registry_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm",
+      "search_term": "AVIEW LCS"
+     }
     }
    },
    "evidence": {
@@ -462,6 +534,169 @@
       "captured_at": "2026-12-14"
      }
     ]
+   },
+   "analysis_reports": {
+    "status": "captured",
+    "captured_at": "2026-12-16",
+    "reports": [
+     {
+      "title": "제조사 폐결절 분석 보고서",
+      "series": "10006-1",
+      "page_count": 7,
+      "is_mock": false,
+      "pdf": "reports/256-10006-1.pdf",
+      "pages": [
+       {
+        "file": "reports/256-lcs-vendor-p1.jpg",
+        "caption": "AVIEW LCS · 제조사 폐결절 분석 보고서 · 1 / 7페이지",
+        "capture_type": "report_page",
+        "is_mock": false,
+        "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+        "captured_at": "2026-12-16",
+        "page": 1,
+        "page_count": 7
+       },
+       {
+        "file": "reports/256-lcs-vendor-p2.jpg",
+        "caption": "AVIEW LCS · 제조사 폐결절 분석 보고서 · 2 / 7페이지",
+        "capture_type": "report_page",
+        "is_mock": false,
+        "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+        "captured_at": "2026-12-16",
+        "page": 2,
+        "page_count": 7
+       },
+       {
+        "file": "reports/256-lcs-vendor-p3.jpg",
+        "caption": "AVIEW LCS · 제조사 폐결절 분석 보고서 · 3 / 7페이지",
+        "capture_type": "report_page",
+        "is_mock": false,
+        "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+        "captured_at": "2026-12-16",
+        "page": 3,
+        "page_count": 7
+       },
+       {
+        "file": "reports/256-lcs-vendor-p4.jpg",
+        "caption": "AVIEW LCS · 제조사 폐결절 분석 보고서 · 4 / 7페이지",
+        "capture_type": "report_page",
+        "is_mock": false,
+        "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+        "captured_at": "2026-12-16",
+        "page": 4,
+        "page_count": 7
+       },
+       {
+        "file": "reports/256-lcs-vendor-p5.jpg",
+        "caption": "AVIEW LCS · 제조사 폐결절 분석 보고서 · 5 / 7페이지",
+        "capture_type": "report_page",
+        "is_mock": false,
+        "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+        "captured_at": "2026-12-16",
+        "page": 5,
+        "page_count": 7
+       },
+       {
+        "file": "reports/256-lcs-vendor-p6.jpg",
+        "caption": "AVIEW LCS · 제조사 폐결절 분석 보고서 · 6 / 7페이지",
+        "capture_type": "report_page",
+        "is_mock": false,
+        "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+        "captured_at": "2026-12-16",
+        "page": 6,
+        "page_count": 7
+       },
+       {
+        "file": "reports/256-lcs-vendor-p7.jpg",
+        "caption": "AVIEW LCS · 제조사 폐결절 분석 보고서 · 7 / 7페이지",
+        "capture_type": "report_page",
+        "is_mock": false,
+        "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+        "captured_at": "2026-12-16",
+        "page": 7,
+        "page_count": 7
+       }
+      ]
+     },
+     {
+      "title": "제조사 폐결절 상세 보고서",
+      "series": "10007-1",
+      "page_count": 3,
+      "is_mock": false,
+      "pdf": "reports/256-10007-1.pdf",
+      "pages": [
+       {
+        "file": "reports/256-lcs-aview-p1.jpg",
+        "caption": "AVIEW LCS · 제조사 폐결절 상세 보고서 · 1 / 3페이지",
+        "capture_type": "report_page",
+        "is_mock": false,
+        "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+        "captured_at": "2026-12-16",
+        "page": 1,
+        "page_count": 3
+       },
+       {
+        "file": "reports/256-lcs-aview-p2.jpg",
+        "caption": "AVIEW LCS · 제조사 폐결절 상세 보고서 · 2 / 3페이지",
+        "capture_type": "report_page",
+        "is_mock": false,
+        "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+        "captured_at": "2026-12-16",
+        "page": 2,
+        "page_count": 3
+       },
+       {
+        "file": "reports/256-lcs-aview-p3.jpg",
+        "caption": "AVIEW LCS · 제조사 폐결절 상세 보고서 · 3 / 3페이지",
+        "capture_type": "report_page",
+        "is_mock": false,
+        "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+        "captured_at": "2026-12-16",
+        "page": 3,
+        "page_count": 3
+       }
+      ]
+     },
+     {
+      "title": "통합 폐 CT 분석 보고서",
+      "series": "10009-0",
+      "page_count": 3,
+      "is_mock": false,
+      "pdf": "reports/256-10009-0.pdf",
+      "pages": [
+       {
+        "file": "reports/256-lcs-summary-p1.jpg",
+        "caption": "AVIEW LCS · 통합 폐 CT 분석 보고서 · 1 / 3페이지",
+        "capture_type": "report_page",
+        "is_mock": false,
+        "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+        "captured_at": "2026-12-16",
+        "page": 1,
+        "page_count": 3
+       },
+       {
+        "file": "reports/256-lcs-summary-p2.jpg",
+        "caption": "AVIEW LCS · 통합 폐 CT 분석 보고서 · 2 / 3페이지",
+        "capture_type": "report_page",
+        "is_mock": false,
+        "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+        "captured_at": "2026-12-16",
+        "page": 2,
+        "page_count": 3
+       },
+       {
+        "file": "reports/256-lcs-summary-p3.jpg",
+        "caption": "AVIEW LCS · 통합 폐 CT 분석 보고서 · 3 / 3페이지",
+        "capture_type": "report_page",
+        "is_mock": false,
+        "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+        "captured_at": "2026-12-16",
+        "page": 3,
+        "page_count": 3
+       }
+      ]
+     }
+    ]
    }
   },
   {
@@ -481,9 +716,9 @@
    "regulatory": {
     "kr_status": "허가",
     "mfds": "2등급 허가 제허 20-896호 (2020-10-19, 제품명에 CXR v3.1.x와 CXR4 v4.0.x 포함) · 수출용 제허 20-24호 (2020-01-13, CXR EXT) · 수출용 2등급 인증 제인 22-4113호 (2022-02-16, CXR Triage)",
-    "ce": "CE MDR (CXR 2022-11, CXR4 2025-05 · 제조사). Class IIa는 유통사 Incepto 표기 · Sectra Amplifier Marketplace 제품 페이지 CE 표기",
-    "fda": "연동 제품(CXR)은 FDA 미허가. 별도 품목 CXR Triage만 510(k) K211733 (2021-11-10)",
-    "overseas": "말레이시아 MDA GB6297324-171689 · 인도네시아 AKL 21501321150, AKL 21501025324 · 필리핀 CMDR-2024-03175 · 태국 KOR6401476, 66-2-2-2-0011761 · 베트남 240002644/PCBB-HCM, 260000704/PCBB-HCM · 싱가포르 등록 · CE (2026-01 사내 인증 현황 기준)",
+    "ce": "BSI 공식 DB: Lunit Inc. · MDR 731765 · 제조사 인증서 확인",
+    "fda": "별도 품목: Lunit INSIGHT CXR Triage — K211733",
+    "overseas": "말레이시아 MDA GB6297324-171689 · 인도네시아 AKL 21501321150, AKL 21501025324 · 필리핀 CMDR-2024-03175 · 태국 KOR6401476, 66-2-2-2-0011761 · 베트남 240002644/PCBB-HCM, 260000704/PCBB-HCM · 싱가포르 등록",
     "intended_use": "흉부 단순촬영 (X-ray) 영상에서 이상부위를 검출하여 판독의의 진단결정을 보조하는데 사용하는 소프트웨어",
     "intended_use_src": "식약처 의료기기 대장 (제허20-896호, (주)루닛·Lunit INSIGHT CXR 등)",
     "mfds_lookup": [
@@ -574,6 +809,54 @@
      "pdf": "hta/NECA_PV-2023-13.pdf",
      "url": "https://hta.neca.re.kr/publicationservice/pblcnmdltchevl/pblcNmdltchEvlRptpDetail.do?pblctnSeq=1026",
      "src": "한국보건의료연구원 신의료기술평가보고서 PV-2023-13 '5. 평가결과 공표'"
+    },
+    "official_registry": {
+     "ce": {
+      "status": "holder_certificate_verified",
+      "summary": "BSI 공식 DB: Lunit Inc. · MDR 731765 · 제조사 인증서 확인",
+      "records": [
+       {
+        "number": "MDR 731765",
+        "holder": "Lunit Inc.",
+        "scheme": "(EU) 2017/745 Annex IX Chapter I and III",
+        "original_registration_date": "2022-10-31",
+        "effective_date": "2025-09-04",
+        "last_revision_date": "2025-09-04",
+        "expiry_date": "2027-10-30",
+        "classification": "Class IIa",
+        "scope": "VARIOUS DIGITAL BIOIMAGING MANAGEMENT INSTRUMENTS – MEDICAL DEVICE SOFTWARE",
+        "url": "https://www.bsigroup.com/en-IE/products-and-services/assessment-and-certification/validation-and-verification/client-directory-certificate/MDR%20731765/",
+        "document_url": "https://www.bsigroup.com/v1/V1CDCertificateDetailsPage/DownloadPDF/?certMaterialID=200731765&isProfile=False",
+        "source": "BSI 공식 인증서 검증 DB 및 공개 Scope PDF",
+        "checked_at": "2026-12-16",
+        "product_match": false
+       }
+      ],
+      "note": "제조사 명의 MDR 인증서가 확인되었습니다. 현재 연동 제품명·모델·버전의 인증 범위 포함 여부는 확정하지 않았습니다.",
+      "registry_url": "https://ec.europa.eu/tools/eudamed/#/screen/search-device",
+      "search_term": "Lunit INSIGHT CXR"
+     },
+     "fda": {
+      "status": "records_verified",
+      "summary": "별도 품목: Lunit INSIGHT CXR Triage — K211733",
+      "records": [
+       {
+        "number": "K211733",
+        "device": "Lunit INSIGHT CXR Triage",
+        "decision_date": "2021-11-10",
+        "classification": "Class II",
+        "relation": "separate_product",
+        "scope": "흉수·기흉 의심 영상의 판독 우선순위 지정. 연동 CXR의 다중 소견 검출 기능과 구분",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K211733",
+        "document_url": "https://www.accessdata.fda.gov/cdrh_docs/pdf21/K211733.pdf",
+        "source": "FDA 510(k) Premarket Notification Database",
+        "checked_at": "2026-12-16"
+       }
+      ],
+      "note": "미국 등록 제품명·버전·사용목적을 기준으로 기재했습니다.",
+      "registry_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm",
+      "search_term": "Lunit INSIGHT CXR"
+     }
     }
    },
    "evidence": {
@@ -2654,7 +2937,62 @@
      "findings": "11개 소견 (제조사 자료 기준)",
      "note": "CXR4 자체의 공개 검증 연구 미확인 → CXR3 근거를 그대로 적용할 수 없음"
     }
-   ]
+   ],
+   "analysis_reports": {
+    "status": "captured",
+    "captured_at": "2026-12-16",
+    "reports": [
+     {
+      "title": "AI 분석 결과 보고서",
+      "series": "1001-1",
+      "page_count": 4,
+      "is_mock": false,
+      "pdf": "reports/768-1001-1.pdf",
+      "pages": [
+       {
+        "file": "reports/768-cxr-p1.jpg",
+        "caption": "Lunit INSIGHT CXR · AI 분석 결과 보고서 · 1 / 4페이지",
+        "capture_type": "report_page",
+        "is_mock": false,
+        "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+        "captured_at": "2026-12-16",
+        "page": 1,
+        "page_count": 4
+       },
+       {
+        "file": "reports/768-cxr-p2.jpg",
+        "caption": "Lunit INSIGHT CXR · AI 분석 결과 보고서 · 2 / 4페이지",
+        "capture_type": "report_page",
+        "is_mock": false,
+        "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+        "captured_at": "2026-12-16",
+        "page": 2,
+        "page_count": 4
+       },
+       {
+        "file": "reports/768-cxr-p3.jpg",
+        "caption": "Lunit INSIGHT CXR · AI 분석 결과 보고서 · 3 / 4페이지",
+        "capture_type": "report_page",
+        "is_mock": false,
+        "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+        "captured_at": "2026-12-16",
+        "page": 3,
+        "page_count": 4
+       },
+       {
+        "file": "reports/768-cxr-p4.jpg",
+        "caption": "Lunit INSIGHT CXR · AI 분석 결과 보고서 · 4 / 4페이지",
+        "capture_type": "report_page",
+        "is_mock": false,
+        "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+        "captured_at": "2026-12-16",
+        "page": 4,
+        "page_count": 4
+       }
+      ]
+     }
+    ]
+   }
   },
   {
    "id": "9004",
@@ -2673,9 +3011,9 @@
    "regulatory": {
     "kr_status": "허가",
     "mfds": "2등급 허가 제허 19-551호 (2019-08-20)",
-    "ce": "CE MDR (사내 인증 현황, UDI-DI 08800045800113). 최초 CE Class IIa 2020-06 (제조사 발표)",
-    "fda": "별도 품목 VUNO Med-Chest X-ray Triage · CXR Link Triage 510(k) K241439 (2024-11-15, 기흉·흉막삼출 우선순위 지정)",
-    "overseas": "말레이시아 MDA GB6602422-84352 · 인도네시아 AKL 21501420248 · 태국 65-2-2-2-0008613, 68-2-2-2-0000153 · 베트남 250001857/PCBB-HCM, 250000458/PCBB-HN · CE MDR (2026-01 사내 인증 현황 기준)",
+    "ce": "BSI 공식 DB: VUNO Inc. · MDR 799957 · 제조사 인증서 확인",
+    "fda": "별도 품목: VUNO Med-Chest X-ray Triage / VUNO Med-CXR Link Triage — K241439",
+    "overseas": "말레이시아 MDA GB6602422-84352 · 인도네시아 AKL 21501420248 · 태국 65-2-2-2-0008613, 68-2-2-2-0000153 · 베트남 250001857/PCBB-HCM, 250000458/PCBB-HN",
     "intended_use": "흉부 X-ray 영상에서 정상이 아닌 부위를 검출(윤곽선 및 색상 등으로 표시)하여 영상을 판독하는 의사의 진단 결정을 보조하기 위한 목적의 소프트웨어",
     "intended_use_src": "식약처 의료기기 대장 (제허19-551호, VUNO Med-Chest X-ray)",
     "mfds_lookup": [
@@ -2736,6 +3074,54 @@
      "pdf": "hta/NECA_PV-2025-1.pdf",
      "url": "https://hta.neca.re.kr/publicationservice/pblcnmdltchevl/pblcNmdltchEvlRptpDetail.do?pblctnSeq=1112",
      "src": "한국보건의료연구원 신의료기술평가보고서 PV-2025-1 '5. 평가결과 공표'"
+    },
+    "official_registry": {
+     "ce": {
+      "status": "holder_certificate_verified",
+      "summary": "BSI 공식 DB: VUNO Inc. · MDR 799957 · 제조사 인증서 확인",
+      "records": [
+       {
+        "number": "MDR 799957",
+        "holder": "VUNO Inc.",
+        "scheme": "(EU) 2017/745 Annex IX Chapter I and III",
+        "original_registration_date": "2025-02-27",
+        "effective_date": "2025-04-01",
+        "last_revision_date": "2025-04-01",
+        "expiry_date": "2030-02-26",
+        "classification": "공개 Scope 확인 필요",
+        "scope": "인증서 보유자와 MDR 적합성 평가 체계 확인. 개별 제품 범위는 Scope 원문 참조",
+        "url": "https://www.bsigroup.com/en-IE/products-and-services/assessment-and-certification/validation-and-verification/client-directory-certificate/MDR%20799957/",
+        "document_url": "https://www.bsigroup.com/v1/V1CDCertificateDetailsPage/DownloadPDF/?certMaterialID=200799957&isProfile=False",
+        "source": "BSI 공식 인증서 검증 DB 및 공개 Scope PDF",
+        "checked_at": "2026-12-16",
+        "product_match": false
+       }
+      ],
+      "note": "제조사 명의 MDR 인증서가 확인되었습니다. 현재 연동 제품명·모델·버전의 인증 범위 포함 여부는 확정하지 않았습니다.",
+      "registry_url": "https://ec.europa.eu/tools/eudamed/#/screen/search-device",
+      "search_term": "VUNO Med-Chest X-ray"
+     },
+     "fda": {
+      "status": "records_verified",
+      "summary": "별도 품목: VUNO Med-Chest X-ray Triage / VUNO Med-CXR Link Triage — K241439",
+      "records": [
+       {
+        "number": "K241439",
+        "device": "VUNO Med-Chest X-ray Triage / VUNO Med-CXR Link Triage",
+        "decision_date": "2024-11-15",
+        "classification": "Class II",
+        "relation": "separate_product",
+        "scope": "흉수·기흉 의심 영상의 판독 우선순위 지정. 국내 연동 제품 전체 검출 기능과 구분",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K241439",
+        "document_url": "https://www.accessdata.fda.gov/cdrh_docs/pdf24/K241439.pdf",
+        "source": "FDA 510(k) Premarket Notification Database",
+        "checked_at": "2026-12-16"
+       }
+      ],
+      "note": "미국 등록 제품명·버전·사용목적을 기준으로 기재했습니다.",
+      "registry_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm",
+      "search_term": "VUNO Med-Chest X-ray"
+     }
     }
    },
    "evidence": {
@@ -3372,6 +3758,12 @@
       "captured_at": "2026-12-14"
      }
     ]
+   },
+   "analysis_reports": {
+    "status": "not_found",
+    "captured_at": "2026-12-16",
+    "reports": [],
+    "note": "현재 연결된 maiLink의 검사 목록에서 해당 제품의 AI 분석 결과 보고서를 확인하지 못했습니다."
    }
   },
   {
@@ -3389,8 +3781,8 @@
    "regulatory": {
     "kr_status": "허가",
     "mfds": "3등급 (2024-07, 혁신의료기기 2022-12 지정) · 제허 24-470호",
-    "ce": null,
-    "fda": "510(k) K260086 (2026-08, CadAI-B Dx)",
+    "ce": "공식 인증서 근거 미확보",
+    "fda": "별도 품목: CadAI-B Dx — K260086",
     "overseas": "말레이시아 MDA 등록 · 인도네시아 AKL 21501620145 · 태국 · 베트남 등록 (2026-01 사내 인증 현황 기준)",
     "mfds_lookup": [
      {
@@ -3451,6 +3843,37 @@
      "pdf": "hta/NECA_PV-2025-7.pdf",
      "url": "https://hta.neca.re.kr/publicationservice/pblcnmdltchevl/pblcNmdltchEvlRptpDetail.do?pblctnSeq=1132",
      "src": "한국보건의료연구원 신의료기술평가보고서 PV-2025-7 '5. 평가결과 공표'"
+    },
+    "official_registry": {
+     "ce": {
+      "status": "unverified",
+      "summary": "공식 인증서 근거 미확보",
+      "records": [],
+      "note": "제조사·유통사 표기를 인증서 확인의 근거로 사용하지 않았습니다. 인증 미보유를 뜻하지 않습니다.",
+      "registry_url": "https://ec.europa.eu/tools/eudamed/#/screen/search-device",
+      "search_term": "CadAI-B"
+     },
+     "fda": {
+      "status": "records_verified",
+      "summary": "별도 품목: CadAI-B Dx — K260086",
+      "records": [
+       {
+        "number": "K260086",
+        "device": "CadAI-B Dx",
+        "decision_date": "2026-08-12",
+        "classification": "Class II",
+        "relation": "separate_product",
+        "scope": "FDA 등록명은 CadAI-B Dx. maiLink 연동 모델·버전과의 동일성 미확인",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K260086",
+        "document_url": "https://www.accessdata.fda.gov/cdrh_docs/pdf26/K260086.pdf",
+        "source": "FDA 510(k) Premarket Notification Database",
+        "checked_at": "2026-12-16"
+       }
+      ],
+      "note": "미국 등록 제품명·버전·사용목적을 기준으로 기재했습니다.",
+      "registry_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm",
+      "search_term": "CadAI-B"
+     }
     }
    },
    "evidence": {
@@ -3999,6 +4422,51 @@
       "captured_at": "2026-12-15"
      }
     ]
+   },
+   "analysis_reports": {
+    "status": "captured",
+    "captured_at": "2026-12-16",
+    "reports": [
+     {
+      "title": "AI 분석 결과 보고서",
+      "series": "1001-1",
+      "page_count": 3,
+      "is_mock": false,
+      "pdf": "reports/293-1001-1.pdf",
+      "pages": [
+       {
+        "file": "reports/293-cadaib-p1.jpg",
+        "caption": "CadAI-B · AI 분석 결과 보고서 · 1 / 3페이지",
+        "capture_type": "report_page",
+        "is_mock": false,
+        "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+        "captured_at": "2026-12-16",
+        "page": 1,
+        "page_count": 3
+       },
+       {
+        "file": "reports/293-cadaib-p2.jpg",
+        "caption": "CadAI-B · AI 분석 결과 보고서 · 2 / 3페이지",
+        "capture_type": "report_page",
+        "is_mock": false,
+        "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+        "captured_at": "2026-12-16",
+        "page": 2,
+        "page_count": 3
+       },
+       {
+        "file": "reports/293-cadaib-p3.jpg",
+        "caption": "CadAI-B · AI 분석 결과 보고서 · 3 / 3페이지",
+        "capture_type": "report_page",
+        "is_mock": false,
+        "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+        "captured_at": "2026-12-16",
+        "page": 3,
+        "page_count": 3
+       }
+      ]
+     }
+    ]
    }
   },
   {
@@ -4018,9 +4486,9 @@
    "regulatory": {
     "kr_status": "허가",
     "mfds": "3등급 허가 제허 19-493호 (2019-07-29, 제품명에 Lunit INSIGHT DBT v1.1.2~v1.2.1 포함) · 수출용 제허 23-36호 (2023-01-17)",
-    "ce": "CE MDR (제조사 EU 고지) · Sectra Amplifier Marketplace CE 표기. 등급은 인증서 확인 필요",
-    "fda": "510(k) K231470 (2023-11) · v1.1 K242652 · v1.2 K253796 (2026-03-26)",
-    "overseas": "태국 68-2-2-2-0002237 · CE (2026-01 사내 인증 현황 기준) · 캐나다 Health Canada (Sectra Amplifier Marketplace 표기)",
+    "ce": "BSI 공식 DB: Lunit Inc. · MDR 731765 · 제조사 인증서 확인",
+    "fda": "Lunit INSIGHT DBT — K231470 · Lunit INSIGHT DBT v1.1 — K242652 · Lunit INSIGHT DBT (V1.2) — K253796",
+    "overseas": "태국 68-2-2-2-0002237 · 캐나다 Health Canada (Sectra Amplifier Marketplace 표기)",
     "intended_use": "유방단층촬영술(Tomosynthesis)에서 유방암 의심 부위를 검출하여 악성 병변으로 의심되는 위치를 표시하고 악성 병변의 존재 가능성을 Abnormality Score 값으로 나타내어 판독의(Interpreting Physician)의 진단을 보조하는 소프트웨어",
     "intended_use_src": "식약처 의료기기 대장 (제허23-36호, Lunit INSIGHT DBT)",
     "mfds_lookup": [
@@ -4062,6 +4530,78 @@
     "reimb": {
      "type": "공개 자료 미확인",
      "note": "같은 허가번호(제허 19-493호)인 Lunit INSIGHT MMG는 평가유예 신의료기술 대상이지만, 그 고시는 유방촬영술(mammography) 영상 판독 보조로 한정됨. DBT(디지털 유방단층합성) 영상에 적용되는지는 공개 자료로 확인되지 않음"
+    },
+    "official_registry": {
+     "ce": {
+      "status": "holder_certificate_verified",
+      "summary": "BSI 공식 DB: Lunit Inc. · MDR 731765 · 제조사 인증서 확인",
+      "records": [
+       {
+        "number": "MDR 731765",
+        "holder": "Lunit Inc.",
+        "scheme": "(EU) 2017/745 Annex IX Chapter I and III",
+        "original_registration_date": "2022-10-31",
+        "effective_date": "2025-09-04",
+        "last_revision_date": "2025-09-04",
+        "expiry_date": "2027-10-30",
+        "classification": "Class IIa",
+        "scope": "VARIOUS DIGITAL BIOIMAGING MANAGEMENT INSTRUMENTS – MEDICAL DEVICE SOFTWARE",
+        "url": "https://www.bsigroup.com/en-IE/products-and-services/assessment-and-certification/validation-and-verification/client-directory-certificate/MDR%20731765/",
+        "document_url": "https://www.bsigroup.com/v1/V1CDCertificateDetailsPage/DownloadPDF/?certMaterialID=200731765&isProfile=False",
+        "source": "BSI 공식 인증서 검증 DB 및 공개 Scope PDF",
+        "checked_at": "2026-12-16",
+        "product_match": false
+       }
+      ],
+      "note": "제조사 명의 MDR 인증서가 확인되었습니다. 현재 연동 제품명·모델·버전의 인증 범위 포함 여부는 확정하지 않았습니다.",
+      "registry_url": "https://ec.europa.eu/tools/eudamed/#/screen/search-device",
+      "search_term": "Lunit INSIGHT DBT"
+     },
+     "fda": {
+      "status": "records_verified",
+      "summary": "Lunit INSIGHT DBT — K231470 · Lunit INSIGHT DBT v1.1 — K242652 · Lunit INSIGHT DBT (V1.2) — K253796",
+      "records": [
+       {
+        "number": "K231470",
+        "device": "Lunit INSIGHT DBT",
+        "decision_date": "2023-11-06",
+        "classification": "Class II",
+        "relation": "same_name",
+        "scope": "",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K231470",
+        "document_url": "https://www.accessdata.fda.gov/cdrh_docs/pdf23/K231470.pdf",
+        "source": "FDA 510(k) Premarket Notification Database",
+        "checked_at": "2026-12-16"
+       },
+       {
+        "number": "K242652",
+        "device": "Lunit INSIGHT DBT v1.1",
+        "decision_date": "2024-10-04",
+        "classification": "Class II",
+        "relation": "version_specific",
+        "scope": "",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K242652",
+        "document_url": "https://www.accessdata.fda.gov/cdrh_docs/pdf24/K242652.pdf",
+        "source": "FDA 510(k) Premarket Notification Database",
+        "checked_at": "2026-12-16"
+       },
+       {
+        "number": "K253796",
+        "device": "Lunit INSIGHT DBT (V1.2)",
+        "decision_date": "2026-03-26",
+        "classification": "Class II",
+        "relation": "version_specific",
+        "scope": "",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K253796",
+        "document_url": "https://www.accessdata.fda.gov/cdrh_docs/pdf25/K253796.pdf",
+        "source": "FDA 510(k) Premarket Notification Database",
+        "checked_at": "2026-12-16"
+       }
+      ],
+      "note": "미국 등록 제품명·버전·사용목적을 기준으로 기재했습니다.",
+      "registry_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm",
+      "search_term": "Lunit INSIGHT DBT"
+     }
     }
    },
    "evidence": {
@@ -4472,6 +5012,41 @@
       "captured_at": "2026-12-15"
      }
     ]
+   },
+   "analysis_reports": {
+    "status": "captured",
+    "captured_at": "2026-12-16",
+    "reports": [
+     {
+      "title": "AI 분석 결과 보고서",
+      "series": "1000000002-1",
+      "page_count": 2,
+      "is_mock": false,
+      "pdf": "reports/9001-1000000002-1.pdf",
+      "pages": [
+       {
+        "file": "reports/9001-dbt-p1.jpg",
+        "caption": "Lunit INSIGHT DBT · AI 분석 결과 보고서 · 1 / 2페이지",
+        "capture_type": "report_page",
+        "is_mock": false,
+        "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+        "captured_at": "2026-12-16",
+        "page": 1,
+        "page_count": 2
+       },
+       {
+        "file": "reports/9001-dbt-p2.jpg",
+        "caption": "Lunit INSIGHT DBT · AI 분석 결과 보고서 · 2 / 2페이지",
+        "capture_type": "report_page",
+        "is_mock": false,
+        "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+        "captured_at": "2026-12-16",
+        "page": 2,
+        "page_count": 2
+       }
+      ]
+     }
+    ]
    }
   },
   {
@@ -4491,9 +5066,9 @@
    "regulatory": {
     "kr_status": "허가",
     "mfds": "3등급 허가 제허 19-493호 (2019-07-29)",
-    "ce": "CE MDR (2022-11, 최초 CE 2020 · 제조사) · Sectra Amplifier Marketplace CE 표기. 등급은 인증서 확인 필요",
-    "fda": "510(k) K211678 (2021-11-17) · K260320 (v1.1.10)",
-    "overseas": "말레이시아 MDA GB5333523-139459 · 인도네시아 AKL 21501321145, AKL 21501024997 · 필리핀 CMDR-2025-04660 · 태국 67-2-2-2-0007673 · 베트남 240002644/PCBB-HCM · 싱가포르 등록 · CE (2026-01 사내 인증 현황 기준) · 캐나다 Health Canada (Sectra Amplifier Marketplace 표기)",
+    "ce": "BSI 공식 DB: Lunit Inc. · MDR 731765 · 제조사 인증서 확인",
+    "fda": "Lunit INSIGHT MMG — K211678 · Lunit INSIGHT MMG (v1.1.10) — K260320",
+    "overseas": "말레이시아 MDA GB5333523-139459 · 인도네시아 AKL 21501321145, AKL 21501024997 · 필리핀 CMDR-2025-04660 · 태국 67-2-2-2-0007673 · 베트남 240002644/PCBB-HCM · 싱가포르 등록 · 캐나다 Health Canada (Sectra Amplifier Marketplace 표기)",
     "intended_use": "유방촬영술 영상(Mammography)에서 유방암 의심 부위를 검출하여 악성 병변으로 의심되는 위치를 표시하고 악성 병변의 존재 가능성을 값으로 나타내어 판독의(Interpreting Physician)의 진단을 보조하는 소프트웨어",
     "intended_use_src": "식약처 의료기기 대장 (제허19-493호, (주)루닛·Lunit INSIGHT MMG 등)",
     "mfds_lookup": [
@@ -4542,6 +5117,66 @@
      },
      "url": "https://hta.neca.re.kr/evlprstservice/common/nmdltchevlpstpPrstList.do?searchType=title&searchKeyword=%EC%9C%A0%EB%B0%A9%EC%B4%AC%EC%98%81%EC%88%A0",
      "src": "한국보건의료연구원 '평가 유예 신의료기술 현황' 상세 (2026-12-16 조회)"
+    },
+    "official_registry": {
+     "ce": {
+      "status": "holder_certificate_verified",
+      "summary": "BSI 공식 DB: Lunit Inc. · MDR 731765 · 제조사 인증서 확인",
+      "records": [
+       {
+        "number": "MDR 731765",
+        "holder": "Lunit Inc.",
+        "scheme": "(EU) 2017/745 Annex IX Chapter I and III",
+        "original_registration_date": "2022-10-31",
+        "effective_date": "2025-09-04",
+        "last_revision_date": "2025-09-04",
+        "expiry_date": "2027-10-30",
+        "classification": "Class IIa",
+        "scope": "VARIOUS DIGITAL BIOIMAGING MANAGEMENT INSTRUMENTS – MEDICAL DEVICE SOFTWARE",
+        "url": "https://www.bsigroup.com/en-IE/products-and-services/assessment-and-certification/validation-and-verification/client-directory-certificate/MDR%20731765/",
+        "document_url": "https://www.bsigroup.com/v1/V1CDCertificateDetailsPage/DownloadPDF/?certMaterialID=200731765&isProfile=False",
+        "source": "BSI 공식 인증서 검증 DB 및 공개 Scope PDF",
+        "checked_at": "2026-12-16",
+        "product_match": false
+       }
+      ],
+      "note": "제조사 명의 MDR 인증서가 확인되었습니다. 현재 연동 제품명·모델·버전의 인증 범위 포함 여부는 확정하지 않았습니다.",
+      "registry_url": "https://ec.europa.eu/tools/eudamed/#/screen/search-device",
+      "search_term": "Lunit INSIGHT MMG"
+     },
+     "fda": {
+      "status": "records_verified",
+      "summary": "Lunit INSIGHT MMG — K211678 · Lunit INSIGHT MMG (v1.1.10) — K260320",
+      "records": [
+       {
+        "number": "K211678",
+        "device": "Lunit INSIGHT MMG",
+        "decision_date": "2021-11-17",
+        "classification": "Class II",
+        "relation": "same_name",
+        "scope": "",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K211678",
+        "document_url": "https://www.accessdata.fda.gov/cdrh_docs/pdf21/K211678.pdf",
+        "source": "FDA 510(k) Premarket Notification Database",
+        "checked_at": "2026-12-16"
+       },
+       {
+        "number": "K260320",
+        "device": "Lunit INSIGHT MMG (v1.1.10)",
+        "decision_date": "2026-04-23",
+        "classification": "Class II",
+        "relation": "version_specific",
+        "scope": "",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K260320",
+        "document_url": "https://www.accessdata.fda.gov/cdrh_docs/pdf26/K260320.pdf",
+        "source": "FDA 510(k) Premarket Notification Database",
+        "checked_at": "2026-12-16"
+       }
+      ],
+      "note": "미국 등록 제품명·버전·사용목적을 기준으로 기재했습니다.",
+      "registry_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm",
+      "search_term": "Lunit INSIGHT MMG"
+     }
     }
    },
    "evidence": {
@@ -5694,6 +6329,71 @@
       "captured_at": "2026-12-15"
      }
     ]
+   },
+   "analysis_reports": {
+    "status": "captured",
+    "captured_at": "2026-12-16",
+    "reports": [
+     {
+      "title": "AI 분석 결과 보고서",
+      "series": "49826-1",
+      "page_count": 5,
+      "is_mock": false,
+      "pdf": "reports/854-49826-1.pdf",
+      "pages": [
+       {
+        "file": "reports/854-mmg-p1.jpg",
+        "caption": "Lunit INSIGHT MMG · AI 분석 결과 보고서 · 1 / 5페이지",
+        "capture_type": "report_page",
+        "is_mock": false,
+        "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+        "captured_at": "2026-12-16",
+        "page": 1,
+        "page_count": 5
+       },
+       {
+        "file": "reports/854-mmg-p2.jpg",
+        "caption": "Lunit INSIGHT MMG · AI 분석 결과 보고서 · 2 / 5페이지",
+        "capture_type": "report_page",
+        "is_mock": false,
+        "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+        "captured_at": "2026-12-16",
+        "page": 2,
+        "page_count": 5
+       },
+       {
+        "file": "reports/854-mmg-p3.jpg",
+        "caption": "Lunit INSIGHT MMG · AI 분석 결과 보고서 · 3 / 5페이지",
+        "capture_type": "report_page",
+        "is_mock": false,
+        "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+        "captured_at": "2026-12-16",
+        "page": 3,
+        "page_count": 5
+       },
+       {
+        "file": "reports/854-mmg-p4.jpg",
+        "caption": "Lunit INSIGHT MMG · AI 분석 결과 보고서 · 4 / 5페이지",
+        "capture_type": "report_page",
+        "is_mock": false,
+        "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+        "captured_at": "2026-12-16",
+        "page": 4,
+        "page_count": 5
+       },
+       {
+        "file": "reports/854-mmg-p5.jpg",
+        "caption": "Lunit INSIGHT MMG · AI 분석 결과 보고서 · 5 / 5페이지",
+        "capture_type": "report_page",
+        "is_mock": false,
+        "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+        "captured_at": "2026-12-16",
+        "page": 5,
+        "page_count": 5
+       }
+      ]
+     }
+    ]
    }
   },
   {
@@ -5713,9 +6413,9 @@
    "regulatory": {
     "kr_status": "허가",
     "mfds": "3등급 허가 제허 21-554호 (2021-07-02)",
-    "ce": "CE (Sectra Amplifier Marketplace 표기 · 제조사 연혁 CE MDR). 등급은 인증서 확인 필요",
-    "fda": "510(k) K233211 (2024-03-29) · K243696 (2025-02-14)",
-    "overseas": "베트남 250003713/PCBB-HN · CE (2026-01 사내 인증 현황 기준) · 캐나다 Health Canada (Sectra Amplifier Marketplace 표기)",
+    "ce": "BSI 공식 DB: Coreline Soft Co., Ltd. · MDR 784228 · 제조사 인증서 확인",
+    "fda": "AVIEW CAC — K233211 · AVIEW CAC — K243696",
+    "overseas": "베트남 250003713/PCBB-HN · 캐나다 Health Canada (Sectra Amplifier Marketplace 표기)",
     "intended_use": "인공지능 기술을 기반으로 CT영상으로부터 관상동맥석회화(calcified coronary lesion)를 동반한 관상동맥죽상경화증(coronary atherosclerosis)의 유무를 검출하여 의료인의 진단결정을 보조하는데 사용하는 소프트웨어",
     "intended_use_src": "식약처 의료기기 대장 (제허21-554호, AVIEW CAC)",
     "mfds_lookup": [
@@ -5740,6 +6440,66 @@
     "reimb": {
      "type": "공개 자료 미확인",
      "note": "한국보건의료연구원 신의료기술평가보고서·평가 유예 신의료기술 현황에서 이 제품을 찾지 못함 (2026-12-16 조회)"
+    },
+    "official_registry": {
+     "ce": {
+      "status": "holder_certificate_verified",
+      "summary": "BSI 공식 DB: Coreline Soft Co., Ltd. · MDR 784228 · 제조사 인증서 확인",
+      "records": [
+       {
+        "number": "MDR 784228",
+        "holder": "Coreline Soft Co., Ltd.",
+        "scheme": "(EU) 2017/745 Annex IX Chapter I and III",
+        "original_registration_date": "2024-10-21",
+        "effective_date": "2024-10-21",
+        "last_revision_date": "2024-10-21",
+        "expiry_date": "2029-10-20",
+        "classification": "공개 Scope 확인 필요",
+        "scope": "인증서 보유자와 MDR 적합성 평가 체계 확인. 개별 제품 범위는 Scope 원문 참조",
+        "url": "https://www.bsigroup.com/en-IE/products-and-services/assessment-and-certification/validation-and-verification/client-directory-certificate/MDR%20784228/",
+        "document_url": "https://www.bsigroup.com/v1/V1CDCertificateDetailsPage/DownloadPDF/?certMaterialID=200784228&isProfile=False",
+        "source": "BSI 공식 인증서 검증 DB 및 공개 Scope PDF",
+        "checked_at": "2026-12-16",
+        "product_match": false
+       }
+      ],
+      "note": "제조사 명의 MDR 인증서가 확인되었습니다. 현재 연동 제품명·모델·버전의 인증 범위 포함 여부는 확정하지 않았습니다.",
+      "registry_url": "https://ec.europa.eu/tools/eudamed/#/screen/search-device",
+      "search_term": "AVIEW CAC"
+     },
+     "fda": {
+      "status": "records_verified",
+      "summary": "AVIEW CAC — K233211 · AVIEW CAC — K243696",
+      "records": [
+       {
+        "number": "K233211",
+        "device": "AVIEW CAC",
+        "decision_date": "2024-03-29",
+        "classification": "Class II",
+        "relation": "same_name",
+        "scope": "40세 초과 성인의 비조영·비동기 흉부 CT, GE 장비 제한 등은 FDA 원문 확인",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K233211",
+        "document_url": "https://www.accessdata.fda.gov/cdrh_docs/pdf23/K233211.pdf",
+        "source": "FDA 510(k) Premarket Notification Database",
+        "checked_at": "2026-12-16"
+       },
+       {
+        "number": "K243696",
+        "device": "AVIEW CAC",
+        "decision_date": "2025-02-14",
+        "classification": "Class II",
+        "relation": "same_name",
+        "scope": "",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K243696",
+        "document_url": "https://www.accessdata.fda.gov/cdrh_docs/pdf24/K243696.pdf",
+        "source": "FDA 510(k) Premarket Notification Database",
+        "checked_at": "2026-12-16"
+       }
+      ],
+      "note": "미국 등록 제품명·버전·사용목적을 기준으로 기재했습니다.",
+      "registry_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm",
+      "search_term": "AVIEW CAC"
+     }
     }
    },
    "evidence": {
@@ -6022,6 +6782,169 @@
       "captured_at": "2026-12-15"
      }
     ]
+   },
+   "analysis_reports": {
+    "status": "captured",
+    "captured_at": "2026-12-16",
+    "reports": [
+     {
+      "title": "통합 관상동맥 석회화 분석 보고서",
+      "series": "10007-0",
+      "page_count": 3,
+      "is_mock": false,
+      "pdf": "reports/236-10007-0.pdf",
+      "pages": [
+       {
+        "file": "reports/236-cac-summary-p1.jpg",
+        "caption": "AVIEW CAC · 통합 관상동맥 석회화 분석 보고서 · 1 / 3페이지",
+        "capture_type": "report_page",
+        "is_mock": false,
+        "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+        "captured_at": "2026-12-16",
+        "page": 1,
+        "page_count": 3
+       },
+       {
+        "file": "reports/236-cac-summary-p2.jpg",
+        "caption": "AVIEW CAC · 통합 관상동맥 석회화 분석 보고서 · 2 / 3페이지",
+        "capture_type": "report_page",
+        "is_mock": false,
+        "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+        "captured_at": "2026-12-16",
+        "page": 2,
+        "page_count": 3
+       },
+       {
+        "file": "reports/236-cac-summary-p3.jpg",
+        "caption": "AVIEW CAC · 통합 관상동맥 석회화 분석 보고서 · 3 / 3페이지",
+        "capture_type": "report_page",
+        "is_mock": false,
+        "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+        "captured_at": "2026-12-16",
+        "page": 3,
+        "page_count": 3
+       }
+      ]
+     },
+     {
+      "title": "제조사 관상동맥 석회화 보고서",
+      "series": "10005-1",
+      "page_count": 1,
+      "is_mock": false,
+      "pdf": "reports/236-10005-1.pdf",
+      "pages": [
+       {
+        "file": "reports/236-cac-vendor-p1.jpg",
+        "caption": "AVIEW CAC · 제조사 관상동맥 석회화 보고서 · 1 / 1페이지",
+        "capture_type": "report_page",
+        "is_mock": false,
+        "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+        "captured_at": "2026-12-16",
+        "page": 1,
+        "page_count": 1
+       }
+      ]
+     },
+     {
+      "title": "관상동맥 분석 부속 결과 영상",
+      "series": "10003-1",
+      "page_count": 9,
+      "is_mock": false,
+      "pdf": "reports/236-10003-1.pdf",
+      "pages": [
+       {
+        "file": "reports/236-cac-capture-p1.jpg",
+        "caption": "AVIEW CAC · 관상동맥 분석 부속 결과 영상 · 1 / 9페이지",
+        "capture_type": "report_page",
+        "is_mock": false,
+        "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+        "captured_at": "2026-12-16",
+        "page": 1,
+        "page_count": 9
+       },
+       {
+        "file": "reports/236-cac-capture-p2.jpg",
+        "caption": "AVIEW CAC · 관상동맥 분석 부속 결과 영상 · 2 / 9페이지",
+        "capture_type": "report_page",
+        "is_mock": false,
+        "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+        "captured_at": "2026-12-16",
+        "page": 2,
+        "page_count": 9
+       },
+       {
+        "file": "reports/236-cac-capture-p3.jpg",
+        "caption": "AVIEW CAC · 관상동맥 분석 부속 결과 영상 · 3 / 9페이지",
+        "capture_type": "report_page",
+        "is_mock": false,
+        "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+        "captured_at": "2026-12-16",
+        "page": 3,
+        "page_count": 9
+       },
+       {
+        "file": "reports/236-cac-capture-p4.jpg",
+        "caption": "AVIEW CAC · 관상동맥 분석 부속 결과 영상 · 4 / 9페이지",
+        "capture_type": "report_page",
+        "is_mock": false,
+        "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+        "captured_at": "2026-12-16",
+        "page": 4,
+        "page_count": 9
+       },
+       {
+        "file": "reports/236-cac-capture-p5.jpg",
+        "caption": "AVIEW CAC · 관상동맥 분석 부속 결과 영상 · 5 / 9페이지",
+        "capture_type": "report_page",
+        "is_mock": false,
+        "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+        "captured_at": "2026-12-16",
+        "page": 5,
+        "page_count": 9
+       },
+       {
+        "file": "reports/236-cac-capture-p6.jpg",
+        "caption": "AVIEW CAC · 관상동맥 분석 부속 결과 영상 · 6 / 9페이지",
+        "capture_type": "report_page",
+        "is_mock": false,
+        "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+        "captured_at": "2026-12-16",
+        "page": 6,
+        "page_count": 9
+       },
+       {
+        "file": "reports/236-cac-capture-p7.jpg",
+        "caption": "AVIEW CAC · 관상동맥 분석 부속 결과 영상 · 7 / 9페이지",
+        "capture_type": "report_page",
+        "is_mock": false,
+        "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+        "captured_at": "2026-12-16",
+        "page": 7,
+        "page_count": 9
+       },
+       {
+        "file": "reports/236-cac-capture-p8.jpg",
+        "caption": "AVIEW CAC · 관상동맥 분석 부속 결과 영상 · 8 / 9페이지",
+        "capture_type": "report_page",
+        "is_mock": false,
+        "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+        "captured_at": "2026-12-16",
+        "page": 8,
+        "page_count": 9
+       },
+       {
+        "file": "reports/236-cac-capture-p9.jpg",
+        "caption": "AVIEW CAC · 관상동맥 분석 부속 결과 영상 · 9 / 9페이지",
+        "capture_type": "report_page",
+        "is_mock": false,
+        "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+        "captured_at": "2026-12-16",
+        "page": 9,
+        "page_count": 9
+       }
+      ]
+     }
+    ]
    }
   },
   {
@@ -6039,8 +6962,8 @@
    "regulatory": {
     "kr_status": "허가",
     "mfds": "2등급 허가 제허 24-22호 (2024-01-09), RNN 기반",
-    "ce": null,
-    "fda": null,
+    "ce": "공식 인증서 근거 미확보",
+    "fda": "공식 FDA 등록 근거 미확보",
     "intended_use": "정상동율동을 보이는 12-유도 심전도를 인공지능 알고리즘(RNN)으로 분석하고 발작성 심방세동(Paroxysmal Atrial Fibrillation, PAF)의 잠재 확률을 제시하여 의료인의 진단결정을 보조하는 소프트웨어",
     "intended_use_src": "식약처 의료기기 대장 (제허24-22호, SmartECG-AFrisk)",
     "mfds_lookup": [
@@ -6101,6 +7024,24 @@
      "pdf": "hta/NECA_PV-2024-2.pdf",
      "url": "https://hta.neca.re.kr/publicationservice/pblcnmdltchevl/pblcNmdltchEvlRptpDetail.do?pblctnSeq=1046",
      "src": "한국보건의료연구원 신의료기술평가보고서 PV-2024-2 '5. 평가결과 공표'"
+    },
+    "official_registry": {
+     "ce": {
+      "status": "unverified",
+      "summary": "공식 인증서 근거 미확보",
+      "records": [],
+      "note": "제조사·유통사 표기를 인증서 확인의 근거로 사용하지 않았습니다. 인증 미보유를 뜻하지 않습니다.",
+      "registry_url": "https://ec.europa.eu/tools/eudamed/#/screen/search-device",
+      "search_term": "SmartECG-AFrisk"
+     },
+     "fda": {
+      "status": "unverified",
+      "summary": "공식 FDA 등록 근거 미확보",
+      "records": [],
+      "note": "등록 근거 미확보는 FDA 미허가를 뜻하지 않습니다.",
+      "registry_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm",
+      "search_term": "SmartECG-AFrisk"
+     }
     }
    },
    "evidence": {
@@ -6510,6 +7451,51 @@
       "captured_at": "2026-12-14"
      }
     ]
+   },
+   "analysis_reports": {
+    "status": "captured",
+    "captured_at": "2026-12-16",
+    "reports": [
+     {
+      "title": "AI 분석 결과 보고서",
+      "series": "1002-1",
+      "page_count": 3,
+      "is_mock": false,
+      "pdf": "reports/309-1002-1.pdf",
+      "pages": [
+       {
+        "file": "reports/309-af-final-p1.jpg",
+        "caption": "SmartECG-AFrisk · AI 분석 결과 보고서 · 1 / 3페이지",
+        "capture_type": "report_page",
+        "is_mock": false,
+        "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+        "captured_at": "2026-12-16",
+        "page": 1,
+        "page_count": 3
+       },
+       {
+        "file": "reports/309-af-final-p2.jpg",
+        "caption": "SmartECG-AFrisk · AI 분석 결과 보고서 · 2 / 3페이지",
+        "capture_type": "report_page",
+        "is_mock": false,
+        "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+        "captured_at": "2026-12-16",
+        "page": 2,
+        "page_count": 3
+       },
+       {
+        "file": "reports/309-af-final-p3.jpg",
+        "caption": "SmartECG-AFrisk · AI 분석 결과 보고서 · 3 / 3페이지",
+        "capture_type": "report_page",
+        "is_mock": false,
+        "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+        "captured_at": "2026-12-16",
+        "page": 3,
+        "page_count": 3
+       }
+      ]
+     }
+    ]
    }
   },
   {
@@ -6527,13 +7513,31 @@
    "regulatory": {
     "kr_status": "의료기기 비해당",
     "mfds": null,
-    "ce": null,
-    "fda": null,
+    "ce": "공식 인증서 근거 미확보",
+    "fda": "공식 FDA 등록 근거 미확보",
     "reg_note": "의료기기 아님 (사내 인증 현황: 의료기기 X)",
     "hta": null,
     "reimb": {
      "type": "해당 없음",
      "note": "의료기기에 해당하지 않는 제품이라 신의료기술평가·급여 대상이 아님"
+    },
+    "official_registry": {
+     "ce": {
+      "status": "unverified",
+      "summary": "공식 인증서 근거 미확보",
+      "records": [],
+      "note": "제조사·유통사 표기를 인증서 확인의 근거로 사용하지 않았습니다. 인증 미보유를 뜻하지 않습니다.",
+      "registry_url": "https://ec.europa.eu/tools/eudamed/#/screen/search-device",
+      "search_term": "SmartECG-CV Risk"
+     },
+     "fda": {
+      "status": "unverified",
+      "summary": "공식 FDA 등록 근거 미확보",
+      "records": [],
+      "note": "등록 근거 미확보는 FDA 미허가를 뜻하지 않습니다.",
+      "registry_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm",
+      "search_term": "SmartECG-CV Risk"
+     }
     }
    },
    "evidence": {
@@ -6696,6 +7700,51 @@
       "captured_at": "2026-12-14"
      }
     ]
+   },
+   "analysis_reports": {
+    "status": "captured",
+    "captured_at": "2026-12-16",
+    "reports": [
+     {
+      "title": "AI 분석 결과 보고서",
+      "series": "1002-1",
+      "page_count": 3,
+      "is_mock": false,
+      "pdf": "reports/653-1002-1.pdf",
+      "pages": [
+       {
+        "file": "reports/653-cv-final-p1.jpg",
+        "caption": "SmartECG-CV Risk · AI 분석 결과 보고서 · 1 / 3페이지",
+        "capture_type": "report_page",
+        "is_mock": false,
+        "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+        "captured_at": "2026-12-16",
+        "page": 1,
+        "page_count": 3
+       },
+       {
+        "file": "reports/653-cv-final-p2.jpg",
+        "caption": "SmartECG-CV Risk · AI 분석 결과 보고서 · 2 / 3페이지",
+        "capture_type": "report_page",
+        "is_mock": false,
+        "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+        "captured_at": "2026-12-16",
+        "page": 2,
+        "page_count": 3
+       },
+       {
+        "file": "reports/653-cv-final-p3.jpg",
+        "caption": "SmartECG-CV Risk · AI 분석 결과 보고서 · 3 / 3페이지",
+        "capture_type": "report_page",
+        "is_mock": false,
+        "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+        "captured_at": "2026-12-16",
+        "page": 3,
+        "page_count": 3
+       }
+      ]
+     }
+    ]
    }
   },
   {
@@ -6713,8 +7762,8 @@
    "regulatory": {
     "kr_status": "허가",
     "mfds": "3등급 허가 D 제허 26-3000호 (2026-03-12, SmartECG-EF · 모델 SmartECG-EF)",
-    "ce": null,
-    "fda": null,
+    "ce": "공식 인증서 근거 미확보",
+    "fda": "공식 FDA 등록 근거 미확보",
     "intended_use": "좌심실 수축기능 저하 심부전이 의심되는 환자의 진단을 보조하기 위해 12유도 심전도 데이터에서 인공지능(Transformer 구조의 딥러닝 모델) 기반으로 좌심실 수축 기능 저하 심부전의 위험도 점수를 표시하여 진단을 보조하는 소프트웨어이다.",
     "intended_use_src": "식약처 의료기기안심책방 '디지털의료기기 제조품목허가(인증·신고) 대장' (2026-12-14 기준 엑셀, 2026-11-09 기준과 같음)",
     "mfds_lookup": [
@@ -6749,6 +7798,24 @@
      },
      "url": "https://hta.neca.re.kr/evlprstservice/common/nmdltchevlpstpPrstList.do?searchType=title&searchKeyword=%EC%A2%8C%EC%8B%AC%EC%8B%A4%EC%88%98%EC%B6%95%EA%B8%B0%EB%8A%A5%EB%B6%80%EC%A0%84",
      "src": "한국보건의료연구원 '평가 유예 신의료기술 현황' 상세 (2026-12-16 조회)"
+    },
+    "official_registry": {
+     "ce": {
+      "status": "unverified",
+      "summary": "공식 인증서 근거 미확보",
+      "records": [],
+      "note": "제조사·유통사 표기를 인증서 확인의 근거로 사용하지 않았습니다. 인증 미보유를 뜻하지 않습니다.",
+      "registry_url": "https://ec.europa.eu/tools/eudamed/#/screen/search-device",
+      "search_term": "SmartECG-EF"
+     },
+     "fda": {
+      "status": "unverified",
+      "summary": "공식 FDA 등록 근거 미확보",
+      "records": [],
+      "note": "등록 근거 미확보는 FDA 미허가를 뜻하지 않습니다.",
+      "registry_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm",
+      "search_term": "SmartECG-EF"
+     }
     }
    },
    "evidence": {
@@ -6885,6 +7952,51 @@
       "captured_at": "2026-12-14"
      }
     ]
+   },
+   "analysis_reports": {
+    "status": "captured",
+    "captured_at": "2026-12-16",
+    "reports": [
+     {
+      "title": "AI 분석 결과 보고서",
+      "series": "3001-1",
+      "page_count": 3,
+      "is_mock": false,
+      "pdf": "reports/1-3001-1.pdf",
+      "pages": [
+       {
+        "file": "reports/1-ef-final-p1.jpg",
+        "caption": "SmartECG-EF · AI 분석 결과 보고서 · 1 / 3페이지",
+        "capture_type": "report_page",
+        "is_mock": false,
+        "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+        "captured_at": "2026-12-16",
+        "page": 1,
+        "page_count": 3
+       },
+       {
+        "file": "reports/1-ef-final-p2.jpg",
+        "caption": "SmartECG-EF · AI 분석 결과 보고서 · 2 / 3페이지",
+        "capture_type": "report_page",
+        "is_mock": false,
+        "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+        "captured_at": "2026-12-16",
+        "page": 2,
+        "page_count": 3
+       },
+       {
+        "file": "reports/1-ef-final-p3.jpg",
+        "caption": "SmartECG-EF · AI 분석 결과 보고서 · 3 / 3페이지",
+        "capture_type": "report_page",
+        "is_mock": false,
+        "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+        "captured_at": "2026-12-16",
+        "page": 3,
+        "page_count": 3
+       }
+      ]
+     }
+    ]
    }
   },
   {
@@ -6902,8 +8014,8 @@
    "regulatory": {
     "kr_status": "허가",
     "mfds": "3등급 허가 제허 24-436호 (2024-07-01)",
-    "ce": null,
-    "fda": null,
+    "ce": "공식 인증서 근거 미확보",
+    "fda": "공식 FDA 등록 근거 미확보",
     "mfds_lookup": [
      {
       "no": "제허 24-436호",
@@ -6950,6 +8062,24 @@
      },
      "url": "https://hta.neca.re.kr/evlprstservice/common/nmdltchevlpstpPrstList.do?searchType=title&searchKeyword=%EC%95%88%EC%A0%80%20%EC%98%81%EC%83%81",
      "src": "한국보건의료연구원 '평가 유예 신의료기술 현황' 상세 (2026-12-16 조회)"
+    },
+    "official_registry": {
+     "ce": {
+      "status": "unverified",
+      "summary": "공식 인증서 근거 미확보",
+      "records": [],
+      "note": "제조사·유통사 표기를 인증서 확인의 근거로 사용하지 않았습니다. 인증 미보유를 뜻하지 않습니다.",
+      "registry_url": "https://ec.europa.eu/tools/eudamed/#/screen/search-device",
+      "search_term": "XAIMED Retina AI DL-FAS"
+     },
+     "fda": {
+      "status": "unverified",
+      "summary": "공식 FDA 등록 근거 미확보",
+      "records": [],
+      "note": "등록 근거 미확보는 FDA 미허가를 뜻하지 않습니다.",
+      "registry_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm",
+      "search_term": "XAIMED Retina AI DL-FAS"
+     }
     }
    },
    "evidence": {
@@ -7142,6 +8272,61 @@
       "captured_at": "2026-12-14"
      }
     ]
+   },
+   "analysis_reports": {
+    "status": "captured",
+    "captured_at": "2026-12-16",
+    "reports": [
+     {
+      "title": "AI 분석 결과 보고서",
+      "series": "1000-1",
+      "page_count": 4,
+      "is_mock": false,
+      "pdf": "reports/686-1000-1.pdf",
+      "pages": [
+       {
+        "file": "reports/686-xaimed-p1.jpg",
+        "caption": "XAIMED Retina AI DL-FAS · AI 분석 결과 보고서 · 1 / 4페이지",
+        "capture_type": "report_page",
+        "is_mock": false,
+        "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+        "captured_at": "2026-12-16",
+        "page": 1,
+        "page_count": 4
+       },
+       {
+        "file": "reports/686-xaimed-p2.jpg",
+        "caption": "XAIMED Retina AI DL-FAS · AI 분석 결과 보고서 · 2 / 4페이지",
+        "capture_type": "report_page",
+        "is_mock": false,
+        "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+        "captured_at": "2026-12-16",
+        "page": 2,
+        "page_count": 4
+       },
+       {
+        "file": "reports/686-xaimed-p3.jpg",
+        "caption": "XAIMED Retina AI DL-FAS · AI 분석 결과 보고서 · 3 / 4페이지",
+        "capture_type": "report_page",
+        "is_mock": false,
+        "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+        "captured_at": "2026-12-16",
+        "page": 3,
+        "page_count": 4
+       },
+       {
+        "file": "reports/686-xaimed-p4.jpg",
+        "caption": "XAIMED Retina AI DL-FAS · AI 분석 결과 보고서 · 4 / 4페이지",
+        "capture_type": "report_page",
+        "is_mock": false,
+        "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+        "captured_at": "2026-12-16",
+        "page": 4,
+        "page_count": 4
+       }
+      ]
+     }
+    ]
    }
   },
   {
@@ -7161,8 +8346,8 @@
    "regulatory": {
     "kr_status": "확인 중",
     "mfds": null,
-    "ce": null,
-    "fda": null,
+    "ce": "공식 인증서 근거 미확보",
+    "fda": "별도 품목: Veuron-Brain-pAb3 — K231642",
     "other": "대만 TFDA, 싱가포르 HSA 승인 (보도)",
     "fda_note": "FDA K231642(2023-10-13)도 같은 PET 제품이며 Heuron AD와 별개",
     "overseas": "대만 FDA 등록 · 싱가포르 HSA 등록 (제조사 홈페이지)",
@@ -7171,6 +8356,38 @@
     "reimb": {
      "type": "공개 자료 미확인",
      "note": "한국보건의료연구원 신의료기술평가보고서·평가 유예 신의료기술 현황에서 이 제품을 찾지 못함 (2026-12-16 조회)"
+    },
+    "official_registry": {
+     "ce": {
+      "status": "unverified",
+      "summary": "공식 인증서 근거 미확보",
+      "records": [],
+      "note": "제조사·유통사 표기를 인증서 확인의 근거로 사용하지 않았습니다. 인증 미보유를 뜻하지 않습니다.",
+      "registry_url": "https://ec.europa.eu/tools/eudamed/#/screen/search-device",
+      "search_term": "Heuron AD"
+     },
+     "fda": {
+      "status": "records_verified",
+      "summary": "별도 품목: Veuron-Brain-pAb3 — K231642",
+      "records": [
+       {
+        "number": "K231642",
+        "device": "Veuron-Brain-pAb3",
+        "decision_date": "2023-10-13",
+        "classification": "Class II",
+        "relation": "separate_product",
+        "scope": "공식 AccessGUDID DI 08800086200408의 모델 AD-AWC03은 아밀로이드 PET SUVR 정량화 품목. Heuron AD AD-ADC01과 별도 제품",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K231642",
+        "document_url": "https://www.accessdata.fda.gov/cdrh_docs/pdf23/K231642.pdf",
+        "source": "FDA 510(k) Premarket Notification Database",
+        "checked_at": "2026-12-16",
+        "gudid_url": "https://accessgudid.nlm.nih.gov/devices/08800086200408"
+       }
+      ],
+      "note": "미국 등록 제품명·버전·사용목적을 기준으로 기재했습니다.",
+      "registry_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm",
+      "search_term": "Heuron AD"
+     }
     }
    },
    "evidence": {
@@ -7317,6 +8534,12 @@
       "captured_at": "2026-12-15"
      }
     ]
+   },
+   "analysis_reports": {
+    "status": "not_found",
+    "captured_at": "2026-12-16",
+    "reports": [],
+    "note": "현재 연결된 maiLink의 검사 목록에서 해당 제품의 AI 분석 결과 보고서를 확인하지 못했습니다."
    }
   },
   {
@@ -7336,9 +8559,9 @@
    "regulatory": {
     "kr_status": "허가",
     "mfds": "3등급 허가 제허 21-257호 (2021-04-05, Heuron IPD) · 제허 25-368호 (2025-06-02, Heuron PD)",
-    "ce": "Veuron-Brain-mN1 명의 CE만 확인. Heuron IPD와 동일 제품 여부 미확인",
-    "fda": null,
-    "overseas": "CE (2026-01 사내 인증 현황 기준)",
+    "ce": "공식 인증서 근거 미확보",
+    "fda": "별도 품목: Veuron-Brain-mN1 — K203279",
+    "overseas": null,
     "intended_use": "뇌 MR 영상에서 나이그로좀을 자동으로 분석하여 의료인의 신경퇴행성 파킨슨증 진단결정을 보조하는데 사용하고, 뉴로멜라닌 영역에 대한 정량적인 분석 정보를 제공하는 소프트웨어",
     "intended_use_src": "식약처 의료기기 대장 (제허25-368호, (주)휴런·Heuron PD)",
     "mfds_lookup": [
@@ -7382,6 +8605,37 @@
     "reimb": {
      "type": "공개 자료 미확인",
      "note": "한국보건의료연구원 신의료기술평가보고서·평가 유예 신의료기술 현황에서 이 제품을 찾지 못함 (2026-12-16 조회)"
+    },
+    "official_registry": {
+     "ce": {
+      "status": "unverified",
+      "summary": "공식 인증서 근거 미확보",
+      "records": [],
+      "note": "제조사·유통사 표기를 인증서 확인의 근거로 사용하지 않았습니다. 인증 미보유를 뜻하지 않습니다.",
+      "registry_url": "https://ec.europa.eu/tools/eudamed/#/screen/search-device",
+      "search_term": "Heuron IPD"
+     },
+     "fda": {
+      "status": "records_verified",
+      "summary": "별도 품목: Veuron-Brain-mN1 — K203279",
+      "records": [
+       {
+        "number": "K203279",
+        "device": "Veuron-Brain-mN1",
+        "decision_date": "2022-07-12",
+        "classification": "Class II",
+        "relation": "separate_product",
+        "scope": "별도 MRI 영상 후처리 품목. Heuron IPD H-PD-D05의 파킨슨병 분석 허가로 해석하지 않음",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K203279",
+        "document_url": "https://www.accessdata.fda.gov/cdrh_docs/pdf20/K203279.pdf",
+        "source": "FDA 510(k) Premarket Notification Database",
+        "checked_at": "2026-12-16"
+       }
+      ],
+      "note": "미국 등록 제품명·버전·사용목적을 기준으로 기재했습니다.",
+      "registry_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm",
+      "search_term": "Heuron IPD"
+     }
     }
    },
    "evidence": {
@@ -7893,6 +9147,12 @@
       "captured_at": "2026-12-15"
      }
     ]
+   },
+   "analysis_reports": {
+    "status": "not_found",
+    "captured_at": "2026-12-16",
+    "reports": [],
+    "note": "현재 연결된 maiLink의 검사 목록에서 해당 제품의 AI 분석 결과 보고서를 확인하지 못했습니다."
    }
   },
   {
@@ -7910,8 +9170,8 @@
    "regulatory": {
     "kr_status": "허가",
     "mfds": "3등급 허가 D 제허 25-5호 (2025-07-29, Medical Insight + BA · 모델 SKH-BCA-001)",
-    "ce": null,
-    "fda": null,
+    "ce": "공식 인증서 근거 미확보",
+    "fda": "공식 FDA 등록 근거 미확보",
     "intended_use": "뇌동맥류가 의심되는 환자를 대상으로 뇌CTA 영상을 통해 뇌동맥류의 위치를 표시하고, 해당 부위가 뇌동맥류로 판정될 가능성을 확률 값으로 제시하여 의료인의 뇌동맥류 발생 여부 및 발생위치 진단보조를 위해 사용하는 소프트웨어",
     "intended_use_src": "식약처 의료기기안심책방 '디지털의료기기 제조품목허가(인증·신고) 대장' (2026-12-14 기준 엑셀, 2026-11-09 기준과 같음)",
     "mfds_lookup": [
@@ -7933,6 +9193,24 @@
     "reimb": {
      "type": "공개 자료 미확인",
      "note": "한국보건의료연구원 신의료기술평가보고서·평가 유예 신의료기술 현황에서 이 제품을 찾지 못함 (2026-12-16 조회)"
+    },
+    "official_registry": {
+     "ce": {
+      "status": "unverified",
+      "summary": "공식 인증서 근거 미확보",
+      "records": [],
+      "note": "제조사·유통사 표기를 인증서 확인의 근거로 사용하지 않았습니다. 인증 미보유를 뜻하지 않습니다.",
+      "registry_url": "https://ec.europa.eu/tools/eudamed/#/screen/search-device",
+      "search_term": "Medical Insight-CTA Aneurysm"
+     },
+     "fda": {
+      "status": "unverified",
+      "summary": "공식 FDA 등록 근거 미확보",
+      "records": [],
+      "note": "등록 근거 미확보는 FDA 미허가를 뜻하지 않습니다.",
+      "registry_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm",
+      "search_term": "Medical Insight-CTA Aneurysm"
+     }
     }
    },
    "evidence": {
@@ -8071,6 +9349,12 @@
       "captured_at": "2026-12-14"
      }
     ]
+   },
+   "analysis_reports": {
+    "status": "not_found",
+    "captured_at": "2026-12-16",
+    "reports": [],
+    "note": "현재 연결된 maiLink의 검사 목록에서 해당 제품의 AI 분석 결과 보고서를 확인하지 못했습니다."
    }
   },
   {
@@ -8088,8 +9372,8 @@
    "regulatory": {
     "kr_status": "허가",
     "mfds": "3등급 허가 제허 21-720호 (2021-08-26, Medical Insight+ Brain Hemorrhage)",
-    "ce": null,
-    "fda": null,
+    "ce": "공식 인증서 근거 미확보",
+    "fda": "공식 FDA 등록 근거 미확보",
     "intended_use": "조영제를 사용하지 않은 뇌 CT 영상에서 뇌출혈로 의심되는 부위를 검출하여 위치를 표시하고, 해당 부위가 뇌출혈로 판정될 가능성을 확률 값으로 제시하여 의료진의 뇌출혈 발생 여부 및 발생위치 진단을 보조하는 소프트웨어",
     "intended_use_src": "식약처 의료기기 대장 (제허21-720호, Medical Insight+ Brain Hemorrhage)",
     "mfds_lookup": [
@@ -8151,6 +9435,24 @@
      "pdf": "hta/NECA_PV-2024-8.pdf",
      "url": "https://hta.neca.re.kr/publicationservice/pblcnmdltchevl/pblcNmdltchEvlRptpDetail.do?pblctnSeq=1079",
      "src": "한국보건의료연구원 신의료기술평가보고서 PV-2024-8 '5. 평가결과 공표'"
+    },
+    "official_registry": {
+     "ce": {
+      "status": "unverified",
+      "summary": "공식 인증서 근거 미확보",
+      "records": [],
+      "note": "제조사·유통사 표기를 인증서 확인의 근거로 사용하지 않았습니다. 인증 미보유를 뜻하지 않습니다.",
+      "registry_url": "https://ec.europa.eu/tools/eudamed/#/screen/search-device",
+      "search_term": "Medical Insight-ICH"
+     },
+     "fda": {
+      "status": "unverified",
+      "summary": "공식 FDA 등록 근거 미확보",
+      "records": [],
+      "note": "등록 근거 미확보는 FDA 미허가를 뜻하지 않습니다.",
+      "registry_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm",
+      "search_term": "Medical Insight-ICH"
+     }
     }
    },
    "evidence": {
@@ -8594,6 +9896,60 @@
       "captured_at": "2026-12-14"
      }
     ]
+   },
+   "analysis_reports": {
+    "status": "captured",
+    "captured_at": "2026-12-16",
+    "reports": [
+     {
+      "title": "통합 뇌출혈 분석 보고서",
+      "series": "7000-1",
+      "page_count": 2,
+      "is_mock": false,
+      "pdf": "reports/493-7000-1.pdf",
+      "pages": [
+       {
+        "file": "reports/493-ich-p1.jpg",
+        "caption": "Medical Insight-ICH · 통합 뇌출혈 분석 보고서 · 1 / 2페이지",
+        "capture_type": "report_page",
+        "is_mock": false,
+        "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+        "captured_at": "2026-12-16",
+        "page": 1,
+        "page_count": 2
+       },
+       {
+        "file": "reports/493-ich-p2.jpg",
+        "caption": "Medical Insight-ICH · 통합 뇌출혈 분석 보고서 · 2 / 2페이지",
+        "capture_type": "report_page",
+        "is_mock": false,
+        "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+        "captured_at": "2026-12-16",
+        "page": 2,
+        "page_count": 2
+       }
+      ]
+     },
+     {
+      "title": "제조사 뇌출혈 분석 보고서",
+      "series": "1200-1",
+      "page_count": 1,
+      "is_mock": false,
+      "pdf": "reports/493-1200-1.pdf",
+      "pages": [
+       {
+        "file": "reports/493-ich-vendor-p1.jpg",
+        "caption": "Medical Insight-ICH · 제조사 뇌출혈 분석 보고서 · 1 / 1페이지",
+        "capture_type": "report_page",
+        "is_mock": false,
+        "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+        "captured_at": "2026-12-16",
+        "page": 1,
+        "page_count": 1
+       }
+      ]
+     }
+    ]
    }
   },
   {
@@ -8611,8 +9967,8 @@
    "regulatory": {
     "kr_status": "허가",
     "mfds": "3등급 허가 제허 24-61호 (2024-01-23, Medical Insight+ BI) — 허가 사용목적은 비조영 뇌CT",
-    "ce": null,
-    "fda": null,
+    "ce": "공식 인증서 근거 미확보",
+    "fda": "공식 FDA 등록 근거 미확보",
     "intended_use": "조영제를 사용하지 않은 뇌CT 영상에서 급성 뇌경색으로 의심되는 부위를 검출하여 위치를 표시하고, 해당 부위가 급성 뇌경색으로 판정될 가능성을 확률 값으로 제시하여 의사의 진단 결정을 보조하는 소프트웨어",
     "intended_use_src": "식약처 의료기기 대장 (제허24-61호, Medical Insight+ BI)",
     "mfds_lookup": [
@@ -8637,6 +9993,24 @@
     "reimb": {
      "type": "공개 자료 미확인",
      "note": "한국보건의료연구원 신의료기술평가보고서·평가 유예 신의료기술 현황에서 이 제품을 찾지 못함 (2026-12-16 조회)"
+    },
+    "official_registry": {
+     "ce": {
+      "status": "unverified",
+      "summary": "공식 인증서 근거 미확보",
+      "records": [],
+      "note": "제조사·유통사 표기를 인증서 확인의 근거로 사용하지 않았습니다. 인증 미보유를 뜻하지 않습니다.",
+      "registry_url": "https://ec.europa.eu/tools/eudamed/#/screen/search-device",
+      "search_term": "Medical Insight-LVO (Infarct)"
+     },
+     "fda": {
+      "status": "unverified",
+      "summary": "공식 FDA 등록 근거 미확보",
+      "records": [],
+      "note": "등록 근거 미확보는 FDA 미허가를 뜻하지 않습니다.",
+      "registry_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm",
+      "search_term": "Medical Insight-LVO (Infarct)"
+     }
     }
    },
    "evidence": {
@@ -8827,6 +10201,60 @@
       "captured_at": "2026-12-14"
      }
     ]
+   },
+   "analysis_reports": {
+    "status": "captured",
+    "captured_at": "2026-12-16",
+    "reports": [
+     {
+      "title": "통합 뇌경색 분석 보고서",
+      "series": "8000-1",
+      "page_count": 2,
+      "is_mock": false,
+      "pdf": "reports/456-8000-1.pdf",
+      "pages": [
+       {
+        "file": "reports/456-ais-p1.jpg",
+        "caption": "Medical Insight-LVO (Infarct) · 통합 뇌경색 분석 보고서 · 1 / 2페이지",
+        "capture_type": "report_page",
+        "is_mock": false,
+        "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+        "captured_at": "2026-12-16",
+        "page": 1,
+        "page_count": 2
+       },
+       {
+        "file": "reports/456-ais-p2.jpg",
+        "caption": "Medical Insight-LVO (Infarct) · 통합 뇌경색 분석 보고서 · 2 / 2페이지",
+        "capture_type": "report_page",
+        "is_mock": false,
+        "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+        "captured_at": "2026-12-16",
+        "page": 2,
+        "page_count": 2
+       }
+      ]
+     },
+     {
+      "title": "제조사 뇌경색 분석 보고서",
+      "series": "1400-1",
+      "page_count": 1,
+      "is_mock": false,
+      "pdf": "reports/456-1400-1.pdf",
+      "pages": [
+       {
+        "file": "reports/456-ais-vendor-p1.jpg",
+        "caption": "Medical Insight-LVO (Infarct) · 제조사 뇌경색 분석 보고서 · 1 / 1페이지",
+        "capture_type": "report_page",
+        "is_mock": false,
+        "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+        "captured_at": "2026-12-16",
+        "page": 1,
+        "page_count": 1
+       }
+      ]
+     }
+    ]
    }
   },
   {
@@ -8844,8 +10272,8 @@
    "regulatory": {
     "kr_status": "허가",
     "mfds": "3등급 허가 제허 21-974호 (2021-12-02)",
-    "ce": "제조사 CE 표기. 공개 인증 자료는 미확인 (등급·인증서 확인 필요)",
-    "fda": null,
+    "ce": "공식 인증서 근거 미확보",
+    "fda": "공식 FDA 등록 근거 미확보",
     "intended_use": "안저 카메라로 촬영한 환자의 안저영상을 바탕으로 병증(녹내장, 나이 관련 황반변성, 당뇨병성 망막병증) 유무를 분석하여 의료인의 진단 결정을 보조하는데 사용하는 소프트웨어",
     "intended_use_src": "식약처 의료기기 대장 (제허21-974호, (주)아크·Wisky)",
     "mfds_lookup": [
@@ -8908,6 +10336,24 @@
      "pdf": "hta/NECA_PV-2023-10.pdf",
      "url": "https://hta.neca.re.kr/publicationservice/pblcnmdltchevl/pblcNmdltchEvlRptpDetail.do?pblctnSeq=1014",
      "src": "한국보건의료연구원 신의료기술평가보고서 PV-2023-10 '5. 평가결과 공표'"
+    },
+    "official_registry": {
+     "ce": {
+      "status": "unverified",
+      "summary": "공식 인증서 근거 미확보",
+      "records": [],
+      "note": "제조사·유통사 표기를 인증서 확인의 근거로 사용하지 않았습니다. 인증 미보유를 뜻하지 않습니다.",
+      "registry_url": "https://ec.europa.eu/tools/eudamed/#/screen/search-device",
+      "search_term": "Wisky"
+     },
+     "fda": {
+      "status": "unverified",
+      "summary": "공식 FDA 등록 근거 미확보",
+      "records": [],
+      "note": "등록 근거 미확보는 FDA 미허가를 뜻하지 않습니다.",
+      "registry_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm",
+      "search_term": "Wisky"
+     }
     }
    },
    "evidence": {
@@ -9229,6 +10675,61 @@
       "captured_at": "2026-12-15"
      }
     ]
+   },
+   "analysis_reports": {
+    "status": "captured",
+    "captured_at": "2026-12-16",
+    "reports": [
+     {
+      "title": "AI 분석 결과 보고서",
+      "series": "1001-1",
+      "page_count": 4,
+      "is_mock": false,
+      "pdf": "reports/941-1001-1.pdf",
+      "pages": [
+       {
+        "file": "reports/941-wisky-p1.jpg",
+        "caption": "Wisky · AI 분석 결과 보고서 · 1 / 4페이지",
+        "capture_type": "report_page",
+        "is_mock": false,
+        "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+        "captured_at": "2026-12-16",
+        "page": 1,
+        "page_count": 4
+       },
+       {
+        "file": "reports/941-wisky-p2.jpg",
+        "caption": "Wisky · AI 분석 결과 보고서 · 2 / 4페이지",
+        "capture_type": "report_page",
+        "is_mock": false,
+        "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+        "captured_at": "2026-12-16",
+        "page": 2,
+        "page_count": 4
+       },
+       {
+        "file": "reports/941-wisky-p3.jpg",
+        "caption": "Wisky · AI 분석 결과 보고서 · 3 / 4페이지",
+        "capture_type": "report_page",
+        "is_mock": false,
+        "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+        "captured_at": "2026-12-16",
+        "page": 3,
+        "page_count": 4
+       },
+       {
+        "file": "reports/941-wisky-p4.jpg",
+        "caption": "Wisky · AI 분석 결과 보고서 · 4 / 4페이지",
+        "capture_type": "report_page",
+        "is_mock": false,
+        "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+        "captured_at": "2026-12-16",
+        "page": 4,
+        "page_count": 4
+       }
+      ]
+     }
+    ]
    }
   },
   {
@@ -9246,8 +10747,8 @@
    "regulatory": {
     "kr_status": "허가",
     "mfds": "3등급 허가 D 제허 26-1호 (2026-01-13, 닥터아이 X-EYE · 모델 DOCTOR EYE X-EYE)",
-    "ce": null,
-    "fda": null,
+    "ce": "공식 인증서 근거 미확보",
+    "fda": "공식 FDA 등록 근거 미확보",
     "intended_use": "안저카메라 영상을 분석하여 안과 질환(당뇨망막병증, 황반변성, 녹내장, 망막앞막)의 유무를 표시하여 의료인의 진단보조를 위해 사용하는 소프트웨어",
     "intended_use_src": "식약처 의료기기안심책방 '디지털의료기기 제조품목허가(인증·신고) 대장' (2026-12-14 기준 엑셀, 2026-11-09 기준과 같음)",
     "mfds_lookup": [
@@ -9269,6 +10770,24 @@
     "reimb": {
      "type": "공개 자료 미확인",
      "note": "한국보건의료연구원 신의료기술평가보고서·평가 유예 신의료기술 현황에서 이 제품을 찾지 못함 (2026-12-16 조회)"
+    },
+    "official_registry": {
+     "ce": {
+      "status": "unverified",
+      "summary": "공식 인증서 근거 미확보",
+      "records": [],
+      "note": "제조사·유통사 표기를 인증서 확인의 근거로 사용하지 않았습니다. 인증 미보유를 뜻하지 않습니다.",
+      "registry_url": "https://ec.europa.eu/tools/eudamed/#/screen/search-device",
+      "search_term": "닥터아이 X-EYE"
+     },
+     "fda": {
+      "status": "unverified",
+      "summary": "공식 FDA 등록 근거 미확보",
+      "records": [],
+      "note": "등록 근거 미확보는 FDA 미허가를 뜻하지 않습니다.",
+      "registry_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm",
+      "search_term": "닥터아이 X-EYE"
+     }
     }
    },
    "evidence": {
@@ -9502,6 +11021,61 @@
       "captured_at": "2026-12-14"
      }
     ]
+   },
+   "analysis_reports": {
+    "status": "captured",
+    "captured_at": "2026-12-16",
+    "reports": [
+     {
+      "title": "AI 분석 결과 보고서",
+      "series": "1001-1",
+      "page_count": 4,
+      "is_mock": false,
+      "pdf": "reports/531-1001-1.pdf",
+      "pages": [
+       {
+        "file": "reports/531-xeye-p1.jpg",
+        "caption": "닥터아이 X-EYE · AI 분석 결과 보고서 · 1 / 4페이지",
+        "capture_type": "report_page",
+        "is_mock": false,
+        "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+        "captured_at": "2026-12-16",
+        "page": 1,
+        "page_count": 4
+       },
+       {
+        "file": "reports/531-xeye-p2.jpg",
+        "caption": "닥터아이 X-EYE · AI 분석 결과 보고서 · 2 / 4페이지",
+        "capture_type": "report_page",
+        "is_mock": false,
+        "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+        "captured_at": "2026-12-16",
+        "page": 2,
+        "page_count": 4
+       },
+       {
+        "file": "reports/531-xeye-p3.jpg",
+        "caption": "닥터아이 X-EYE · AI 분석 결과 보고서 · 3 / 4페이지",
+        "capture_type": "report_page",
+        "is_mock": false,
+        "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+        "captured_at": "2026-12-16",
+        "page": 3,
+        "page_count": 4
+       },
+       {
+        "file": "reports/531-xeye-p4.jpg",
+        "caption": "닥터아이 X-EYE · AI 분석 결과 보고서 · 4 / 4페이지",
+        "capture_type": "report_page",
+        "is_mock": false,
+        "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+        "captured_at": "2026-12-16",
+        "page": 4,
+        "page_count": 4
+       }
+      ]
+     }
+    ]
    }
   },
   {
@@ -9519,8 +11093,8 @@
    "regulatory": {
     "kr_status": "허가",
     "mfds": "2등급 허가 제허 18-360호 (2018-05-16), GP 방식",
-    "ce": null,
-    "fda": null,
+    "ce": "공식 인증서 근거 미확보",
+    "fda": "공식 FDA 등록 근거 미확보",
     "intended_use": "Greulich-Pyle (GP) 방식의 골연령 모델을 기반으로 환자의 수골 X-ray 영상에 대한 골연령을 분석하여 의료인이 환자의 골연령을 판단하는 것을 지원하기 위한 목적의 소프트웨어",
     "intended_use_src": "식약처 의료기기 대장 (제허18-360호, 주식회사 마이허브(maihub Corp.)·mai:BoneAge)",
     "mfds_lookup": [
@@ -9545,6 +11119,24 @@
     "reimb": {
      "type": "공개 자료 미확인",
      "note": "한국보건의료연구원 신의료기술평가보고서·평가 유예 신의료기술 현황에서 이 제품을 찾지 못함 (2026-12-16 조회)"
+    },
+    "official_registry": {
+     "ce": {
+      "status": "unverified",
+      "summary": "공식 인증서 근거 미확보",
+      "records": [],
+      "note": "제조사·유통사 표기를 인증서 확인의 근거로 사용하지 않았습니다. 인증 미보유를 뜻하지 않습니다.",
+      "registry_url": "https://ec.europa.eu/tools/eudamed/#/screen/search-device",
+      "search_term": "mai:BoneAge"
+     },
+     "fda": {
+      "status": "unverified",
+      "summary": "공식 FDA 등록 근거 미확보",
+      "records": [],
+      "note": "등록 근거 미확보는 FDA 미허가를 뜻하지 않습니다.",
+      "registry_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm",
+      "search_term": "mai:BoneAge"
+     }
     }
    },
    "evidence": {
@@ -9876,6 +11468,210 @@
       "captured_at": "2026-12-14"
      }
     ]
+   },
+   "analysis_reports": {
+    "status": "captured",
+    "captured_at": "2026-12-16",
+    "reports": [
+     {
+      "title": "골연령·성장 종합 보고서",
+      "series": "1002-1",
+      "page_count": 16,
+      "is_mock": false,
+      "pdf": "reports/508-1002-1.pdf",
+      "pages": [
+       {
+        "file": "reports/508-growth-p1.jpg",
+        "caption": "mai:BoneAge · 골연령·성장 종합 보고서 · 1 / 16페이지",
+        "capture_type": "report_page",
+        "is_mock": false,
+        "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+        "captured_at": "2026-12-16",
+        "page": 1,
+        "page_count": 16
+       },
+       {
+        "file": "reports/508-growth-p2.jpg",
+        "caption": "mai:BoneAge · 골연령·성장 종합 보고서 · 2 / 16페이지",
+        "capture_type": "report_page",
+        "is_mock": false,
+        "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+        "captured_at": "2026-12-16",
+        "page": 2,
+        "page_count": 16
+       },
+       {
+        "file": "reports/508-growth-p3.jpg",
+        "caption": "mai:BoneAge · 골연령·성장 종합 보고서 · 3 / 16페이지",
+        "capture_type": "report_page",
+        "is_mock": false,
+        "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+        "captured_at": "2026-12-16",
+        "page": 3,
+        "page_count": 16
+       },
+       {
+        "file": "reports/508-growth-p4.jpg",
+        "caption": "mai:BoneAge · 골연령·성장 종합 보고서 · 4 / 16페이지",
+        "capture_type": "report_page",
+        "is_mock": false,
+        "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+        "captured_at": "2026-12-16",
+        "page": 4,
+        "page_count": 16
+       },
+       {
+        "file": "reports/508-growth-p5.jpg",
+        "caption": "mai:BoneAge · 골연령·성장 종합 보고서 · 5 / 16페이지",
+        "capture_type": "report_page",
+        "is_mock": false,
+        "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+        "captured_at": "2026-12-16",
+        "page": 5,
+        "page_count": 16
+       },
+       {
+        "file": "reports/508-growth-p6.jpg",
+        "caption": "mai:BoneAge · 골연령·성장 종합 보고서 · 6 / 16페이지",
+        "capture_type": "report_page",
+        "is_mock": false,
+        "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+        "captured_at": "2026-12-16",
+        "page": 6,
+        "page_count": 16
+       },
+       {
+        "file": "reports/508-growth-p7.jpg",
+        "caption": "mai:BoneAge · 골연령·성장 종합 보고서 · 7 / 16페이지",
+        "capture_type": "report_page",
+        "is_mock": false,
+        "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+        "captured_at": "2026-12-16",
+        "page": 7,
+        "page_count": 16
+       },
+       {
+        "file": "reports/508-growth-p8.jpg",
+        "caption": "mai:BoneAge · 골연령·성장 종합 보고서 · 8 / 16페이지",
+        "capture_type": "report_page",
+        "is_mock": false,
+        "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+        "captured_at": "2026-12-16",
+        "page": 8,
+        "page_count": 16
+       },
+       {
+        "file": "reports/508-growth-p9.jpg",
+        "caption": "mai:BoneAge · 골연령·성장 종합 보고서 · 9 / 16페이지",
+        "capture_type": "report_page",
+        "is_mock": false,
+        "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+        "captured_at": "2026-12-16",
+        "page": 9,
+        "page_count": 16
+       },
+       {
+        "file": "reports/508-growth-p10.jpg",
+        "caption": "mai:BoneAge · 골연령·성장 종합 보고서 · 10 / 16페이지",
+        "capture_type": "report_page",
+        "is_mock": false,
+        "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+        "captured_at": "2026-12-16",
+        "page": 10,
+        "page_count": 16
+       },
+       {
+        "file": "reports/508-growth-p11.jpg",
+        "caption": "mai:BoneAge · 골연령·성장 종합 보고서 · 11 / 16페이지",
+        "capture_type": "report_page",
+        "is_mock": false,
+        "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+        "captured_at": "2026-12-16",
+        "page": 11,
+        "page_count": 16
+       },
+       {
+        "file": "reports/508-growth-p12.jpg",
+        "caption": "mai:BoneAge · 골연령·성장 종합 보고서 · 12 / 16페이지",
+        "capture_type": "report_page",
+        "is_mock": false,
+        "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+        "captured_at": "2026-12-16",
+        "page": 12,
+        "page_count": 16
+       },
+       {
+        "file": "reports/508-growth-p13.jpg",
+        "caption": "mai:BoneAge · 골연령·성장 종합 보고서 · 13 / 16페이지",
+        "capture_type": "report_page",
+        "is_mock": false,
+        "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+        "captured_at": "2026-12-16",
+        "page": 13,
+        "page_count": 16
+       },
+       {
+        "file": "reports/508-growth-p14.jpg",
+        "caption": "mai:BoneAge · 골연령·성장 종합 보고서 · 14 / 16페이지",
+        "capture_type": "report_page",
+        "is_mock": false,
+        "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+        "captured_at": "2026-12-16",
+        "page": 14,
+        "page_count": 16
+       },
+       {
+        "file": "reports/508-growth-p15.jpg",
+        "caption": "mai:BoneAge · 골연령·성장 종합 보고서 · 15 / 16페이지",
+        "capture_type": "report_page",
+        "is_mock": false,
+        "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+        "captured_at": "2026-12-16",
+        "page": 15,
+        "page_count": 16
+       },
+       {
+        "file": "reports/508-growth-p16.jpg",
+        "caption": "mai:BoneAge · 골연령·성장 종합 보고서 · 16 / 16페이지",
+        "capture_type": "report_page",
+        "is_mock": false,
+        "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+        "captured_at": "2026-12-16",
+        "page": 16,
+        "page_count": 16
+       }
+      ]
+     },
+     {
+      "title": "골연령 상세 분석 보고서",
+      "series": "1001-1",
+      "page_count": 2,
+      "is_mock": false,
+      "pdf": "reports/508-1001-1.pdf",
+      "pages": [
+       {
+        "file": "reports/508-detail-final-p1.jpg",
+        "caption": "mai:BoneAge · 골연령 상세 분석 보고서 · 1 / 2페이지",
+        "capture_type": "report_page",
+        "is_mock": false,
+        "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+        "captured_at": "2026-12-16",
+        "page": 1,
+        "page_count": 2
+       },
+       {
+        "file": "reports/508-detail-final-p2.jpg",
+        "caption": "mai:BoneAge · 골연령 상세 분석 보고서 · 2 / 2페이지",
+        "capture_type": "report_page",
+        "is_mock": false,
+        "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+        "captured_at": "2026-12-16",
+        "page": 2,
+        "page_count": 2
+       }
+      ]
+     }
+    ]
    }
   },
   {
@@ -9893,8 +11689,8 @@
    "regulatory": {
     "kr_status": "인증",
     "mfds": "2등급 인증 제인 24-1177호 (2024-12-24), 기립 척추 X-ray Cobb각 분석",
-    "ce": null,
-    "fda": null,
+    "ce": "공식 인증서 근거 미확보",
+    "fda": "공식 FDA 등록 근거 미확보",
     "overseas": "인도네시아 등록 (2026-01 사내 인증 현황 기준)",
     "intended_use": "정형외과영상분석 소프트웨어로 기립 척추 전후방 X-ray 이미지 내 Cobb’s angle을 분석하는 소프트웨어",
     "intended_use_src": "식약처 의료기기 대장 (제인24-1177호, Pine-DXC)",
@@ -9919,6 +11715,24 @@
     "reimb": {
      "type": "공개 자료 미확인",
      "note": "한국보건의료연구원 신의료기술평가보고서·평가 유예 신의료기술 현황에서 이 제품을 찾지 못함 (2026-12-16 조회)"
+    },
+    "official_registry": {
+     "ce": {
+      "status": "unverified",
+      "summary": "공식 인증서 근거 미확보",
+      "records": [],
+      "note": "제조사·유통사 표기를 인증서 확인의 근거로 사용하지 않았습니다. 인증 미보유를 뜻하지 않습니다.",
+      "registry_url": "https://ec.europa.eu/tools/eudamed/#/screen/search-device",
+      "search_term": "Pine-DXC"
+     },
+     "fda": {
+      "status": "unverified",
+      "summary": "공식 FDA 등록 근거 미확보",
+      "records": [],
+      "note": "등록 근거 미확보는 FDA 미허가를 뜻하지 않습니다.",
+      "registry_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm",
+      "search_term": "Pine-DXC"
+     }
     }
    },
    "evidence": {
@@ -10039,6 +11853,71 @@
       "captured_at": "2026-12-14"
      }
     ]
+   },
+   "analysis_reports": {
+    "status": "captured",
+    "captured_at": "2026-12-16",
+    "reports": [
+     {
+      "title": "AI 분석 결과 보고서",
+      "series": "1001-1",
+      "page_count": 5,
+      "is_mock": false,
+      "pdf": "reports/536-1001-1.pdf",
+      "pages": [
+       {
+        "file": "reports/536-pinedx-p1.jpg",
+        "caption": "Pine-DXC · AI 분석 결과 보고서 · 1 / 5페이지",
+        "capture_type": "report_page",
+        "is_mock": false,
+        "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+        "captured_at": "2026-12-16",
+        "page": 1,
+        "page_count": 5
+       },
+       {
+        "file": "reports/536-pinedx-p2.jpg",
+        "caption": "Pine-DXC · AI 분석 결과 보고서 · 2 / 5페이지",
+        "capture_type": "report_page",
+        "is_mock": false,
+        "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+        "captured_at": "2026-12-16",
+        "page": 2,
+        "page_count": 5
+       },
+       {
+        "file": "reports/536-pinedx-p3.jpg",
+        "caption": "Pine-DXC · AI 분석 결과 보고서 · 3 / 5페이지",
+        "capture_type": "report_page",
+        "is_mock": false,
+        "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+        "captured_at": "2026-12-16",
+        "page": 3,
+        "page_count": 5
+       },
+       {
+        "file": "reports/536-pinedx-p4.jpg",
+        "caption": "Pine-DXC · AI 분석 결과 보고서 · 4 / 5페이지",
+        "capture_type": "report_page",
+        "is_mock": false,
+        "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+        "captured_at": "2026-12-16",
+        "page": 4,
+        "page_count": 5
+       },
+       {
+        "file": "reports/536-pinedx-p5.jpg",
+        "caption": "Pine-DXC · AI 분석 결과 보고서 · 5 / 5페이지",
+        "capture_type": "report_page",
+        "is_mock": false,
+        "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+        "captured_at": "2026-12-16",
+        "page": 5,
+        "page_count": 5
+       }
+      ]
+     }
+    ]
    }
   },
   {
@@ -10056,8 +11935,8 @@
    "regulatory": {
     "kr_status": "신고",
     "mfds": "1등급 신고 D 제신 26-71호 (2026-07-02, MaiT-View · 모델 MaiT-View 1.0)",
-    "ce": null,
-    "fda": null,
+    "ce": "공식 인증서 근거 미확보",
+    "fda": "공식 FDA 등록 근거 미확보",
     "mfds_lookup": [
      {
       "no": "D 제신 26-71호",
@@ -10079,6 +11958,24 @@
     "reimb": {
      "type": "공개 자료 미확인",
      "note": "한국보건의료연구원 신의료기술평가보고서·평가 유예 신의료기술 현황에서 이 제품을 찾지 못함 (2026-12-16 조회)"
+    },
+    "official_registry": {
+     "ce": {
+      "status": "unverified",
+      "summary": "공식 인증서 근거 미확보",
+      "records": [],
+      "note": "제조사·유통사 표기를 인증서 확인의 근거로 사용하지 않았습니다. 인증 미보유를 뜻하지 않습니다.",
+      "registry_url": "https://ec.europa.eu/tools/eudamed/#/screen/search-device",
+      "search_term": "The A DDH"
+     },
+     "fda": {
+      "status": "unverified",
+      "summary": "공식 FDA 등록 근거 미확보",
+      "records": [],
+      "note": "등록 근거 미확보는 FDA 미허가를 뜻하지 않습니다.",
+      "registry_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm",
+      "search_term": "The A DDH"
+     }
     }
    },
    "evidence": {
@@ -10306,6 +12203,31 @@
       "captured_at": "2026-12-14"
      }
     ]
+   },
+   "analysis_reports": {
+    "status": "captured",
+    "captured_at": "2026-12-16",
+    "reports": [
+     {
+      "title": "AI 분석 결과 보고서",
+      "series": "10000-1",
+      "page_count": 1,
+      "is_mock": true,
+      "pdf": "reports/893-10000-1.pdf",
+      "pages": [
+       {
+        "file": "reports/893-ddh-mock-p1.jpg",
+        "caption": "The A DDH · AI 분석 결과 보고서 · 1 / 1페이지 · MOCK · 시연 데이터",
+        "capture_type": "report_page",
+        "is_mock": true,
+        "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+        "captured_at": "2026-12-16",
+        "page": 1,
+        "page_count": 1
+       }
+      ]
+     }
+    ]
    }
   },
   {
@@ -10323,8 +12245,8 @@
    "regulatory": {
     "kr_status": "신고",
     "mfds": "1등급 신고 D 제신 26-125호 (2026-11-10, The A F&A Measure · 모델 The A F&A Measure 1.0)",
-    "ce": null,
-    "fda": null,
+    "ce": "공식 인증서 근거 미확보",
+    "fda": "공식 FDA 등록 근거 미확보",
     "intended_use": "의사가 의료기관에서 발 및 발목 X-ray 영상을 촬영한 환자의 발 및 발목 뼈에 대한 정보제공 및 관리를 위해 사용하는 것으로, 범용 X-ray 영상(DCM, PNG, JPG, JPEG)을 통해 인공지능 알고리즘에 따라 발 및 발목 뼈의 시각화, 각도 정보를 제공하는 독립형 디지털의료기기 소프트웨어",
     "intended_use_src": "식약처 디지털의료기기 제조품목허가 대장 (D 제신 26-125호, The A F&A Measure)",
     "mfds_lookup": [
@@ -10346,6 +12268,24 @@
     "reimb": {
      "type": "공개 자료 미확인",
      "note": "한국보건의료연구원 신의료기술평가보고서·평가 유예 신의료기술 현황에서 이 제품을 찾지 못함 (2026-12-16 조회)"
+    },
+    "official_registry": {
+     "ce": {
+      "status": "unverified",
+      "summary": "공식 인증서 근거 미확보",
+      "records": [],
+      "note": "제조사·유통사 표기를 인증서 확인의 근거로 사용하지 않았습니다. 인증 미보유를 뜻하지 않습니다.",
+      "registry_url": "https://ec.europa.eu/tools/eudamed/#/screen/search-device",
+      "search_term": "The A F&A"
+     },
+     "fda": {
+      "status": "unverified",
+      "summary": "공식 FDA 등록 근거 미확보",
+      "records": [],
+      "note": "등록 근거 미확보는 FDA 미허가를 뜻하지 않습니다.",
+      "registry_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm",
+      "search_term": "The A F&A"
+     }
     }
    },
    "evidence": {
@@ -10459,6 +12399,41 @@
       "captured_at": "2026-12-14"
      }
     ]
+   },
+   "analysis_reports": {
+    "status": "captured",
+    "captured_at": "2026-12-16",
+    "reports": [
+     {
+      "title": "AI 분석 결과 보고서",
+      "series": "10000-1",
+      "page_count": 2,
+      "is_mock": false,
+      "pdf": "reports/9003-10000-1.pdf",
+      "pages": [
+       {
+        "file": "reports/9003-foot-p1.jpg",
+        "caption": "The A F&A · AI 분석 결과 보고서 · 1 / 2페이지",
+        "capture_type": "report_page",
+        "is_mock": false,
+        "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+        "captured_at": "2026-12-16",
+        "page": 1,
+        "page_count": 2
+       },
+       {
+        "file": "reports/9003-foot-p2.jpg",
+        "caption": "The A F&A · AI 분석 결과 보고서 · 2 / 2페이지",
+        "capture_type": "report_page",
+        "is_mock": false,
+        "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+        "captured_at": "2026-12-16",
+        "page": 2,
+        "page_count": 2
+       }
+      ]
+     }
+    ]
    }
   },
   {
@@ -10476,8 +12451,8 @@
    "regulatory": {
     "kr_status": "신고",
     "mfds": "1등급 신고 D 제신 26-46호 (2026-04-14, The A TELE & EOS · 모델 TELE-0001)",
-    "ce": null,
-    "fda": null,
+    "ce": "공식 인증서 근거 미확보",
+    "fda": "공식 FDA 등록 근거 미확보",
     "intended_use": "의사가 의료기관에서 하지 정렬 이상이 의심되는 환자의 데이터를 관리하기 위해 사용하는 것으로, 하지 전장(Full-length Lower Extremity) X-ray 영상(DICOM)을 통해 인공지능 알고리즘(Detectron2 기반 Mask R-CNN의 인스턴스 분할(Instance Segmentation)과 HRNet(High-Resolution Network) 기반의 키포인트 검출(Landmark Detection) 딥러닝 기술)을 활용함으로써, 하지 정렬 시각화, 각도 정보를 제공하는 독립형 디지털의료기기 소프트웨어이다.",
     "intended_use_src": "식약처 의료기기안심책방 '디지털의료기기 제조품목허가(인증·신고) 대장' (2026-12-14 기준 엑셀, 2026-11-09 기준과 같음)",
     "mfds_lookup": [
@@ -10499,6 +12474,24 @@
     "reimb": {
      "type": "공개 자료 미확인",
      "note": "한국보건의료연구원 신의료기술평가보고서·평가 유예 신의료기술 현황에서 이 제품을 찾지 못함 (2026-12-16 조회)"
+    },
+    "official_registry": {
+     "ce": {
+      "status": "unverified",
+      "summary": "공식 인증서 근거 미확보",
+      "records": [],
+      "note": "제조사·유통사 표기를 인증서 확인의 근거로 사용하지 않았습니다. 인증 미보유를 뜻하지 않습니다.",
+      "registry_url": "https://ec.europa.eu/tools/eudamed/#/screen/search-device",
+      "search_term": "The A TELE&EOS"
+     },
+     "fda": {
+      "status": "unverified",
+      "summary": "공식 FDA 등록 근거 미확보",
+      "records": [],
+      "note": "등록 근거 미확보는 FDA 미허가를 뜻하지 않습니다.",
+      "registry_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm",
+      "search_term": "The A TELE&EOS"
+     }
     }
    },
    "evidence": {
@@ -11153,6 +13146,31 @@
       "captured_at": "2026-12-15"
      }
     ]
+   },
+   "analysis_reports": {
+    "status": "captured",
+    "captured_at": "2026-12-16",
+    "reports": [
+     {
+      "title": "AI 분석 결과 보고서",
+      "series": "10000-1",
+      "page_count": 1,
+      "is_mock": false,
+      "pdf": "reports/9002-10000-1.pdf",
+      "pages": [
+       {
+        "file": "reports/9002-tele-p1.jpg",
+        "caption": "The A TELE&EOS · AI 분석 결과 보고서 · 1 / 1페이지",
+        "capture_type": "report_page",
+        "is_mock": false,
+        "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+        "captured_at": "2026-12-16",
+        "page": 1,
+        "page_count": 1
+       }
+      ]
+     }
+    ]
    }
   },
   {
@@ -11170,13 +13188,31 @@
    "regulatory": {
     "kr_status": "의료기기 비해당",
     "mfds": null,
-    "ce": null,
-    "fda": null,
+    "ce": "공식 인증서 근거 미확보",
+    "fda": "공식 FDA 등록 근거 미확보",
     "reg_note": "의료기기 아님 (사내 인증 현황: 의료기기 X)",
     "hta": null,
     "reimb": {
      "type": "해당 없음",
      "note": "의료기기에 해당하지 않는 제품이라 신의료기술평가·급여 대상이 아님"
+    },
+    "official_registry": {
+     "ce": {
+      "status": "unverified",
+      "summary": "공식 인증서 근거 미확보",
+      "records": [],
+      "note": "제조사·유통사 표기를 인증서 확인의 근거로 사용하지 않았습니다. 인증 미보유를 뜻하지 않습니다.",
+      "registry_url": "https://ec.europa.eu/tools/eudamed/#/screen/search-device",
+      "search_term": "ANRISK"
+     },
+     "fda": {
+      "status": "unverified",
+      "summary": "공식 FDA 등록 근거 미확보",
+      "records": [],
+      "note": "등록 근거 미확보는 FDA 미허가를 뜻하지 않습니다.",
+      "registry_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm",
+      "search_term": "ANRISK"
+     }
     }
    },
    "evidence": {
@@ -11336,6 +13372,51 @@
       "captured_at": "2026-12-14"
      }
     ]
+   },
+   "analysis_reports": {
+    "status": "captured",
+    "captured_at": "2026-12-16",
+    "reports": [
+     {
+      "title": "AI 분석 결과 보고서",
+      "series": "2002-0",
+      "page_count": 3,
+      "is_mock": false,
+      "pdf": "reports/656-2002-0.pdf",
+      "pages": [
+       {
+        "file": "reports/656-anrisk-final-p1.jpg",
+        "caption": "ANRISK · AI 분석 결과 보고서 · 1 / 3페이지",
+        "capture_type": "report_page",
+        "is_mock": false,
+        "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+        "captured_at": "2026-12-16",
+        "page": 1,
+        "page_count": 3
+       },
+       {
+        "file": "reports/656-anrisk-final-p2.jpg",
+        "caption": "ANRISK · AI 분석 결과 보고서 · 2 / 3페이지",
+        "capture_type": "report_page",
+        "is_mock": false,
+        "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+        "captured_at": "2026-12-16",
+        "page": 2,
+        "page_count": 3
+       },
+       {
+        "file": "reports/656-anrisk-final-p3.jpg",
+        "caption": "ANRISK · AI 분석 결과 보고서 · 3 / 3페이지",
+        "capture_type": "report_page",
+        "is_mock": false,
+        "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+        "captured_at": "2026-12-16",
+        "page": 3,
+        "page_count": 3
+       }
+      ]
+     }
+    ]
    }
   },
   {
@@ -11355,13 +13436,31 @@
    "regulatory": {
     "kr_status": "의료기기 비해당",
     "mfds": null,
-    "ce": null,
-    "fda": null,
+    "ce": "공식 인증서 근거 미확보",
+    "fda": "공식 FDA 등록 근거 미확보",
     "reg_note": "의료기기 아님 (사내 인증 현황: 의료기기 X)",
     "hta": null,
     "reimb": {
      "type": "해당 없음",
      "note": "의료기기에 해당하지 않는 제품이라 신의료기술평가·급여 대상이 아님"
+    },
+    "official_registry": {
+     "ce": {
+      "status": "unverified",
+      "summary": "공식 인증서 근거 미확보",
+      "records": [],
+      "note": "제조사·유통사 표기를 인증서 확인의 근거로 사용하지 않았습니다. 인증 미보유를 뜻하지 않습니다.",
+      "registry_url": "https://ec.europa.eu/tools/eudamed/#/screen/search-device",
+      "search_term": "Selvy Checkup"
+     },
+     "fda": {
+      "status": "unverified",
+      "summary": "공식 FDA 등록 근거 미확보",
+      "records": [],
+      "note": "등록 근거 미확보는 FDA 미허가를 뜻하지 않습니다.",
+      "registry_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm",
+      "search_term": "Selvy Checkup"
+     }
     }
    },
    "evidence": {
@@ -11526,7 +13625,43 @@
       "captured_at": "2026-12-14"
      }
     ]
+   },
+   "analysis_reports": {
+    "status": "captured",
+    "captured_at": "2026-12-16",
+    "reports": [
+     {
+      "title": "AI 분석 결과 보고서",
+      "series": "3000-1",
+      "page_count": 2,
+      "is_mock": false,
+      "pdf": "reports/655-3000-1.pdf",
+      "pages": [
+       {
+        "file": "reports/655-selvas-final-p1.jpg",
+        "caption": "Selvy Checkup · AI 분석 결과 보고서 · 1 / 2페이지",
+        "capture_type": "report_page",
+        "is_mock": false,
+        "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+        "captured_at": "2026-12-16",
+        "page": 1,
+        "page_count": 2
+       },
+       {
+        "file": "reports/655-selvas-final-p2.jpg",
+        "caption": "Selvy Checkup · AI 분석 결과 보고서 · 2 / 2페이지",
+        "capture_type": "report_page",
+        "is_mock": false,
+        "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+        "captured_at": "2026-12-16",
+        "page": 2,
+        "page_count": 2
+       }
+      ]
+     }
+    ]
    }
   }
  ]
 }
+

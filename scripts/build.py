@@ -469,6 +469,26 @@ def main():
         for s_ in p["evidence"].get("studies") or []:
             if (s_.get("doi") or "").lower() in pr:
                 s_["review"] = True
+    # 보고서와 공식 인증 DB 근거를 재빌드에도 보존한다.
+    report_path = ROOT / "data" / "report_captures.json"
+    if report_path.exists():
+        report_data = json.loads(report_path.read_text(encoding="utf-8"))
+        report_map = {str(x["product_id"]): x for x in report_data.get("products", [])}
+        for p in products:
+            if str(p["id"]) in report_map:
+                p["analysis_reports"] = {k:v for k,v in report_map[str(p["id"])].items() if k not in ("product_id","product")}
+    registry_path = ROOT / "data" / "regulatory_official.json"
+    if registry_path.exists():
+        registry = json.loads(registry_path.read_text(encoding="utf-8"))
+        for p in products:
+            official = registry.get(str(p["id"]))
+            if official:
+                r = p.setdefault("regulatory", {})
+                r["official_registry"] = official
+                r["ce"] = official["ce"]["summary"]
+                r["fda"] = official["fda"]["summary"]
+                if r.get("overseas"):
+                    r["overseas"] = " · ".join(x for x in r["overseas"].split(" · ") if not re.match(r"^CE(?:\s|$)",x)) or None
     for p in products:  # README·상세 문서를 최종 값으로 다시 생성
         (DETAIL_DIR / f"{p['id']}.md").write_text(detail_page(p), encoding="utf-8")
     README.write_text(f"{pre}{START}\n{summary_table(products)}{END}{post}", encoding="utf-8")
@@ -481,3 +501,5 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+

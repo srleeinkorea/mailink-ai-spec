@@ -1,0 +1,745 @@
+{
+  "256": {
+    "ce": {
+      "status": "holder_certificate_verified",
+      "summary": "BSI 공식 DB: Coreline Soft Co., Ltd. · MDR 784228 · 제조사 인증서 확인",
+      "records": [
+        {
+          "number": "MDR 784228",
+          "holder": "Coreline Soft Co., Ltd.",
+          "scheme": "(EU) 2017/745 Annex IX Chapter I and III",
+          "original_registration_date": "2024-10-21",
+          "effective_date": "2024-10-21",
+          "last_revision_date": "2024-10-21",
+          "expiry_date": "2029-10-20",
+          "classification": "공개 Scope 확인 필요",
+          "scope": "인증서 보유자와 MDR 적합성 평가 체계 확인. 개별 제품 범위는 Scope 원문 참조",
+          "url": "https://www.bsigroup.com/en-IE/products-and-services/assessment-and-certification/validation-and-verification/client-directory-certificate/MDR%20784228/",
+          "document_url": "https://www.bsigroup.com/v1/V1CDCertificateDetailsPage/DownloadPDF/?certMaterialID=200784228&isProfile=False",
+          "source": "BSI 공식 인증서 검증 DB 및 공개 Scope PDF",
+          "checked_at": "2026-12-16",
+          "product_match": false
+        }
+      ],
+      "note": "제조사 명의 MDR 인증서가 확인되었습니다. 현재 연동 제품명·모델·버전의 인증 범위 포함 여부는 확정하지 않았습니다.",
+      "registry_url": "https://ec.europa.eu/tools/eudamed/#/screen/search-device",
+      "search_term": "AVIEW LCS"
+    },
+    "fda": {
+      "status": "records_verified",
+      "summary": "AVIEW LCS — K193220 · A View LCS — K201710 · AVIEW Lung Nodule CAD — K251203",
+      "records": [
+        {
+          "number": "K193220",
+          "device": "AVIEW LCS",
+          "decision_date": "2020-05-05",
+          "classification": "Class II",
+          "relation": "same_name",
+          "scope": "흉부 CT 폐결절 분석·측정",
+          "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K193220",
+          "document_url": "https://www.accessdata.fda.gov/cdrh_docs/pdf19/K193220.pdf",
+          "source": "FDA 510(k) Premarket Notification Database",
+          "checked_at": "2026-12-16"
+        },
+        {
+          "number": "K201710",
+          "device": "A View LCS",
+          "decision_date": "2020-10-16",
+          "classification": "Class II",
+          "relation": "same_name",
+          "scope": "흉부 CT 분석·보고. 등록 제품명 기준",
+          "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K201710",
+          "document_url": "https://www.accessdata.fda.gov/cdrh_docs/pdf20/K201710.pdf",
+          "source": "FDA 510(k) Premarket Notification Database",
+          "checked_at": "2026-12-16"
+        },
+        {
+          "number": "K251203",
+          "device": "AVIEW Lung Nodule CAD",
+          "decision_date": "2025-12-03",
+          "classification": "Class II",
+          "relation": "separate_product",
+          "scope": "별도 결절 CAD 품목. AVIEW LCS 전체 기능과 구분",
+          "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K251203",
+          "document_url": "https://www.accessdata.fda.gov/cdrh_docs/pdf25/K251203.pdf",
+          "source": "FDA 510(k) Premarket Notification Database",
+          "checked_at": "2026-12-16"
+        }
+      ],
+      "note": "미국 등록 제품명·버전·사용목적을 기준으로 기재했습니다.",
+      "registry_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm",
+      "search_term": "AVIEW LCS"
+    }
+  },
+  "768": {
+    "ce": {
+      "status": "holder_certificate_verified",
+      "summary": "BSI 공식 DB: Lunit Inc. · MDR 731765 · 제조사 인증서 확인",
+      "records": [
+        {
+          "number": "MDR 731765",
+          "holder": "Lunit Inc.",
+          "scheme": "(EU) 2017/745 Annex IX Chapter I and III",
+          "original_registration_date": "2022-10-31",
+          "effective_date": "2025-09-04",
+          "last_revision_date": "2025-09-04",
+          "expiry_date": "2027-10-30",
+          "classification": "Class IIa",
+          "scope": "VARIOUS DIGITAL BIOIMAGING MANAGEMENT INSTRUMENTS – MEDICAL DEVICE SOFTWARE",
+          "url": "https://www.bsigroup.com/en-IE/products-and-services/assessment-and-certification/validation-and-verification/client-directory-certificate/MDR%20731765/",
+          "document_url": "https://www.bsigroup.com/v1/V1CDCertificateDetailsPage/DownloadPDF/?certMaterialID=200731765&isProfile=False",
+          "source": "BSI 공식 인증서 검증 DB 및 공개 Scope PDF",
+          "checked_at": "2026-12-16",
+          "product_match": false
+        }
+      ],
+      "note": "제조사 명의 MDR 인증서가 확인되었습니다. 현재 연동 제품명·모델·버전의 인증 범위 포함 여부는 확정하지 않았습니다.",
+      "registry_url": "https://ec.europa.eu/tools/eudamed/#/screen/search-device",
+      "search_term": "Lunit INSIGHT CXR"
+    },
+    "fda": {
+      "status": "records_verified",
+      "summary": "별도 품목: Lunit INSIGHT CXR Triage — K211733",
+      "records": [
+        {
+          "number": "K211733",
+          "device": "Lunit INSIGHT CXR Triage",
+          "decision_date": "2021-11-10",
+          "classification": "Class II",
+          "relation": "separate_product",
+          "scope": "흉수·기흉 의심 영상의 판독 우선순위 지정. 연동 CXR의 다중 소견 검출 기능과 구분",
+          "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K211733",
+          "document_url": "https://www.accessdata.fda.gov/cdrh_docs/pdf21/K211733.pdf",
+          "source": "FDA 510(k) Premarket Notification Database",
+          "checked_at": "2026-12-16"
+        }
+      ],
+      "note": "미국 등록 제품명·버전·사용목적을 기준으로 기재했습니다.",
+      "registry_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm",
+      "search_term": "Lunit INSIGHT CXR"
+    }
+  },
+  "9004": {
+    "ce": {
+      "status": "holder_certificate_verified",
+      "summary": "BSI 공식 DB: VUNO Inc. · MDR 799957 · 제조사 인증서 확인",
+      "records": [
+        {
+          "number": "MDR 799957",
+          "holder": "VUNO Inc.",
+          "scheme": "(EU) 2017/745 Annex IX Chapter I and III",
+          "original_registration_date": "2025-02-27",
+          "effective_date": "2025-04-01",
+          "last_revision_date": "2025-04-01",
+          "expiry_date": "2030-02-26",
+          "classification": "공개 Scope 확인 필요",
+          "scope": "인증서 보유자와 MDR 적합성 평가 체계 확인. 개별 제품 범위는 Scope 원문 참조",
+          "url": "https://www.bsigroup.com/en-IE/products-and-services/assessment-and-certification/validation-and-verification/client-directory-certificate/MDR%20799957/",
+          "document_url": "https://www.bsigroup.com/v1/V1CDCertificateDetailsPage/DownloadPDF/?certMaterialID=200799957&isProfile=False",
+          "source": "BSI 공식 인증서 검증 DB 및 공개 Scope PDF",
+          "checked_at": "2026-12-16",
+          "product_match": false
+        }
+      ],
+      "note": "제조사 명의 MDR 인증서가 확인되었습니다. 현재 연동 제품명·모델·버전의 인증 범위 포함 여부는 확정하지 않았습니다.",
+      "registry_url": "https://ec.europa.eu/tools/eudamed/#/screen/search-device",
+      "search_term": "VUNO Med-Chest X-ray"
+    },
+    "fda": {
+      "status": "records_verified",
+      "summary": "별도 품목: VUNO Med-Chest X-ray Triage / VUNO Med-CXR Link Triage — K241439",
+      "records": [
+        {
+          "number": "K241439",
+          "device": "VUNO Med-Chest X-ray Triage / VUNO Med-CXR Link Triage",
+          "decision_date": "2024-11-15",
+          "classification": "Class II",
+          "relation": "separate_product",
+          "scope": "흉수·기흉 의심 영상의 판독 우선순위 지정. 국내 연동 제품 전체 검출 기능과 구분",
+          "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K241439",
+          "document_url": "https://www.accessdata.fda.gov/cdrh_docs/pdf24/K241439.pdf",
+          "source": "FDA 510(k) Premarket Notification Database",
+          "checked_at": "2026-12-16"
+        }
+      ],
+      "note": "미국 등록 제품명·버전·사용목적을 기준으로 기재했습니다.",
+      "registry_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm",
+      "search_term": "VUNO Med-Chest X-ray"
+    }
+  },
+  "293": {
+    "ce": {
+      "status": "unverified",
+      "summary": "공식 인증서 근거 미확보",
+      "records": [],
+      "note": "제조사·유통사 표기를 인증서 확인의 근거로 사용하지 않았습니다. 인증 미보유를 뜻하지 않습니다.",
+      "registry_url": "https://ec.europa.eu/tools/eudamed/#/screen/search-device",
+      "search_term": "CadAI-B"
+    },
+    "fda": {
+      "status": "records_verified",
+      "summary": "별도 품목: CadAI-B Dx — K260086",
+      "records": [
+        {
+          "number": "K260086",
+          "device": "CadAI-B Dx",
+          "decision_date": "2026-08-12",
+          "classification": "Class II",
+          "relation": "separate_product",
+          "scope": "FDA 등록명은 CadAI-B Dx. maiLink 연동 모델·버전과의 동일성 미확인",
+          "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K260086",
+          "document_url": "https://www.accessdata.fda.gov/cdrh_docs/pdf26/K260086.pdf",
+          "source": "FDA 510(k) Premarket Notification Database",
+          "checked_at": "2026-12-16"
+        }
+      ],
+      "note": "미국 등록 제품명·버전·사용목적을 기준으로 기재했습니다.",
+      "registry_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm",
+      "search_term": "CadAI-B"
+    }
+  },
+  "9001": {
+    "ce": {
+      "status": "holder_certificate_verified",
+      "summary": "BSI 공식 DB: Lunit Inc. · MDR 731765 · 제조사 인증서 확인",
+      "records": [
+        {
+          "number": "MDR 731765",
+          "holder": "Lunit Inc.",
+          "scheme": "(EU) 2017/745 Annex IX Chapter I and III",
+          "original_registration_date": "2022-10-31",
+          "effective_date": "2025-09-04",
+          "last_revision_date": "2025-09-04",
+          "expiry_date": "2027-10-30",
+          "classification": "Class IIa",
+          "scope": "VARIOUS DIGITAL BIOIMAGING MANAGEMENT INSTRUMENTS – MEDICAL DEVICE SOFTWARE",
+          "url": "https://www.bsigroup.com/en-IE/products-and-services/assessment-and-certification/validation-and-verification/client-directory-certificate/MDR%20731765/",
+          "document_url": "https://www.bsigroup.com/v1/V1CDCertificateDetailsPage/DownloadPDF/?certMaterialID=200731765&isProfile=False",
+          "source": "BSI 공식 인증서 검증 DB 및 공개 Scope PDF",
+          "checked_at": "2026-12-16",
+          "product_match": false
+        }
+      ],
+      "note": "제조사 명의 MDR 인증서가 확인되었습니다. 현재 연동 제품명·모델·버전의 인증 범위 포함 여부는 확정하지 않았습니다.",
+      "registry_url": "https://ec.europa.eu/tools/eudamed/#/screen/search-device",
+      "search_term": "Lunit INSIGHT DBT"
+    },
+    "fda": {
+      "status": "records_verified",
+      "summary": "Lunit INSIGHT DBT — K231470 · Lunit INSIGHT DBT v1.1 — K242652 · Lunit INSIGHT DBT (V1.2) — K253796",
+      "records": [
+        {
+          "number": "K231470",
+          "device": "Lunit INSIGHT DBT",
+          "decision_date": "2023-11-06",
+          "classification": "Class II",
+          "relation": "same_name",
+          "scope": "",
+          "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K231470",
+          "document_url": "https://www.accessdata.fda.gov/cdrh_docs/pdf23/K231470.pdf",
+          "source": "FDA 510(k) Premarket Notification Database",
+          "checked_at": "2026-12-16"
+        },
+        {
+          "number": "K242652",
+          "device": "Lunit INSIGHT DBT v1.1",
+          "decision_date": "2024-10-04",
+          "classification": "Class II",
+          "relation": "version_specific",
+          "scope": "",
+          "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K242652",
+          "document_url": "https://www.accessdata.fda.gov/cdrh_docs/pdf24/K242652.pdf",
+          "source": "FDA 510(k) Premarket Notification Database",
+          "checked_at": "2026-12-16"
+        },
+        {
+          "number": "K253796",
+          "device": "Lunit INSIGHT DBT (V1.2)",
+          "decision_date": "2026-03-26",
+          "classification": "Class II",
+          "relation": "version_specific",
+          "scope": "",
+          "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K253796",
+          "document_url": "https://www.accessdata.fda.gov/cdrh_docs/pdf25/K253796.pdf",
+          "source": "FDA 510(k) Premarket Notification Database",
+          "checked_at": "2026-12-16"
+        }
+      ],
+      "note": "미국 등록 제품명·버전·사용목적을 기준으로 기재했습니다.",
+      "registry_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm",
+      "search_term": "Lunit INSIGHT DBT"
+    }
+  },
+  "854": {
+    "ce": {
+      "status": "holder_certificate_verified",
+      "summary": "BSI 공식 DB: Lunit Inc. · MDR 731765 · 제조사 인증서 확인",
+      "records": [
+        {
+          "number": "MDR 731765",
+          "holder": "Lunit Inc.",
+          "scheme": "(EU) 2017/745 Annex IX Chapter I and III",
+          "original_registration_date": "2022-10-31",
+          "effective_date": "2025-09-04",
+          "last_revision_date": "2025-09-04",
+          "expiry_date": "2027-10-30",
+          "classification": "Class IIa",
+          "scope": "VARIOUS DIGITAL BIOIMAGING MANAGEMENT INSTRUMENTS – MEDICAL DEVICE SOFTWARE",
+          "url": "https://www.bsigroup.com/en-IE/products-and-services/assessment-and-certification/validation-and-verification/client-directory-certificate/MDR%20731765/",
+          "document_url": "https://www.bsigroup.com/v1/V1CDCertificateDetailsPage/DownloadPDF/?certMaterialID=200731765&isProfile=False",
+          "source": "BSI 공식 인증서 검증 DB 및 공개 Scope PDF",
+          "checked_at": "2026-12-16",
+          "product_match": false
+        }
+      ],
+      "note": "제조사 명의 MDR 인증서가 확인되었습니다. 현재 연동 제품명·모델·버전의 인증 범위 포함 여부는 확정하지 않았습니다.",
+      "registry_url": "https://ec.europa.eu/tools/eudamed/#/screen/search-device",
+      "search_term": "Lunit INSIGHT MMG"
+    },
+    "fda": {
+      "status": "records_verified",
+      "summary": "Lunit INSIGHT MMG — K211678 · Lunit INSIGHT MMG (v1.1.10) — K260320",
+      "records": [
+        {
+          "number": "K211678",
+          "device": "Lunit INSIGHT MMG",
+          "decision_date": "2021-11-17",
+          "classification": "Class II",
+          "relation": "same_name",
+          "scope": "",
+          "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K211678",
+          "document_url": "https://www.accessdata.fda.gov/cdrh_docs/pdf21/K211678.pdf",
+          "source": "FDA 510(k) Premarket Notification Database",
+          "checked_at": "2026-12-16"
+        },
+        {
+          "number": "K260320",
+          "device": "Lunit INSIGHT MMG (v1.1.10)",
+          "decision_date": "2026-04-23",
+          "classification": "Class II",
+          "relation": "version_specific",
+          "scope": "",
+          "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K260320",
+          "document_url": "https://www.accessdata.fda.gov/cdrh_docs/pdf26/K260320.pdf",
+          "source": "FDA 510(k) Premarket Notification Database",
+          "checked_at": "2026-12-16"
+        }
+      ],
+      "note": "미국 등록 제품명·버전·사용목적을 기준으로 기재했습니다.",
+      "registry_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm",
+      "search_term": "Lunit INSIGHT MMG"
+    }
+  },
+  "236": {
+    "ce": {
+      "status": "holder_certificate_verified",
+      "summary": "BSI 공식 DB: Coreline Soft Co., Ltd. · MDR 784228 · 제조사 인증서 확인",
+      "records": [
+        {
+          "number": "MDR 784228",
+          "holder": "Coreline Soft Co., Ltd.",
+          "scheme": "(EU) 2017/745 Annex IX Chapter I and III",
+          "original_registration_date": "2024-10-21",
+          "effective_date": "2024-10-21",
+          "last_revision_date": "2024-10-21",
+          "expiry_date": "2029-10-20",
+          "classification": "공개 Scope 확인 필요",
+          "scope": "인증서 보유자와 MDR 적합성 평가 체계 확인. 개별 제품 범위는 Scope 원문 참조",
+          "url": "https://www.bsigroup.com/en-IE/products-and-services/assessment-and-certification/validation-and-verification/client-directory-certificate/MDR%20784228/",
+          "document_url": "https://www.bsigroup.com/v1/V1CDCertificateDetailsPage/DownloadPDF/?certMaterialID=200784228&isProfile=False",
+          "source": "BSI 공식 인증서 검증 DB 및 공개 Scope PDF",
+          "checked_at": "2026-12-16",
+          "product_match": false
+        }
+      ],
+      "note": "제조사 명의 MDR 인증서가 확인되었습니다. 현재 연동 제품명·모델·버전의 인증 범위 포함 여부는 확정하지 않았습니다.",
+      "registry_url": "https://ec.europa.eu/tools/eudamed/#/screen/search-device",
+      "search_term": "AVIEW CAC"
+    },
+    "fda": {
+      "status": "records_verified",
+      "summary": "AVIEW CAC — K233211 · AVIEW CAC — K243696",
+      "records": [
+        {
+          "number": "K233211",
+          "device": "AVIEW CAC",
+          "decision_date": "2024-03-29",
+          "classification": "Class II",
+          "relation": "same_name",
+          "scope": "40세 초과 성인의 비조영·비동기 흉부 CT, GE 장비 제한 등은 FDA 원문 확인",
+          "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K233211",
+          "document_url": "https://www.accessdata.fda.gov/cdrh_docs/pdf23/K233211.pdf",
+          "source": "FDA 510(k) Premarket Notification Database",
+          "checked_at": "2026-12-16"
+        },
+        {
+          "number": "K243696",
+          "device": "AVIEW CAC",
+          "decision_date": "2025-02-14",
+          "classification": "Class II",
+          "relation": "same_name",
+          "scope": "",
+          "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K243696",
+          "document_url": "https://www.accessdata.fda.gov/cdrh_docs/pdf24/K243696.pdf",
+          "source": "FDA 510(k) Premarket Notification Database",
+          "checked_at": "2026-12-16"
+        }
+      ],
+      "note": "미국 등록 제품명·버전·사용목적을 기준으로 기재했습니다.",
+      "registry_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm",
+      "search_term": "AVIEW CAC"
+    }
+  },
+  "309": {
+    "ce": {
+      "status": "unverified",
+      "summary": "공식 인증서 근거 미확보",
+      "records": [],
+      "note": "제조사·유통사 표기를 인증서 확인의 근거로 사용하지 않았습니다. 인증 미보유를 뜻하지 않습니다.",
+      "registry_url": "https://ec.europa.eu/tools/eudamed/#/screen/search-device",
+      "search_term": "SmartECG-AFrisk"
+    },
+    "fda": {
+      "status": "unverified",
+      "summary": "공식 FDA 등록 근거 미확보",
+      "records": [],
+      "note": "등록 근거 미확보는 FDA 미허가를 뜻하지 않습니다.",
+      "registry_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm",
+      "search_term": "SmartECG-AFrisk"
+    }
+  },
+  "653": {
+    "ce": {
+      "status": "unverified",
+      "summary": "공식 인증서 근거 미확보",
+      "records": [],
+      "note": "제조사·유통사 표기를 인증서 확인의 근거로 사용하지 않았습니다. 인증 미보유를 뜻하지 않습니다.",
+      "registry_url": "https://ec.europa.eu/tools/eudamed/#/screen/search-device",
+      "search_term": "SmartECG-CV Risk"
+    },
+    "fda": {
+      "status": "unverified",
+      "summary": "공식 FDA 등록 근거 미확보",
+      "records": [],
+      "note": "등록 근거 미확보는 FDA 미허가를 뜻하지 않습니다.",
+      "registry_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm",
+      "search_term": "SmartECG-CV Risk"
+    }
+  },
+  "1": {
+    "ce": {
+      "status": "unverified",
+      "summary": "공식 인증서 근거 미확보",
+      "records": [],
+      "note": "제조사·유통사 표기를 인증서 확인의 근거로 사용하지 않았습니다. 인증 미보유를 뜻하지 않습니다.",
+      "registry_url": "https://ec.europa.eu/tools/eudamed/#/screen/search-device",
+      "search_term": "SmartECG-EF"
+    },
+    "fda": {
+      "status": "unverified",
+      "summary": "공식 FDA 등록 근거 미확보",
+      "records": [],
+      "note": "등록 근거 미확보는 FDA 미허가를 뜻하지 않습니다.",
+      "registry_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm",
+      "search_term": "SmartECG-EF"
+    }
+  },
+  "686": {
+    "ce": {
+      "status": "unverified",
+      "summary": "공식 인증서 근거 미확보",
+      "records": [],
+      "note": "제조사·유통사 표기를 인증서 확인의 근거로 사용하지 않았습니다. 인증 미보유를 뜻하지 않습니다.",
+      "registry_url": "https://ec.europa.eu/tools/eudamed/#/screen/search-device",
+      "search_term": "XAIMED Retina AI DL-FAS"
+    },
+    "fda": {
+      "status": "unverified",
+      "summary": "공식 FDA 등록 근거 미확보",
+      "records": [],
+      "note": "등록 근거 미확보는 FDA 미허가를 뜻하지 않습니다.",
+      "registry_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm",
+      "search_term": "XAIMED Retina AI DL-FAS"
+    }
+  },
+  "936": {
+    "ce": {
+      "status": "unverified",
+      "summary": "공식 인증서 근거 미확보",
+      "records": [],
+      "note": "제조사·유통사 표기를 인증서 확인의 근거로 사용하지 않았습니다. 인증 미보유를 뜻하지 않습니다.",
+      "registry_url": "https://ec.europa.eu/tools/eudamed/#/screen/search-device",
+      "search_term": "Heuron AD"
+    },
+    "fda": {
+      "status": "records_verified",
+      "summary": "별도 품목: Veuron-Brain-pAb3 — K231642",
+      "records": [
+        {
+          "number": "K231642",
+          "device": "Veuron-Brain-pAb3",
+          "decision_date": "2023-10-13",
+          "classification": "Class II",
+          "relation": "separate_product",
+          "scope": "공식 AccessGUDID DI 08800086200408의 모델 AD-AWC03은 아밀로이드 PET SUVR 정량화 품목. Heuron AD AD-ADC01과 별도 제품",
+          "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K231642",
+          "document_url": "https://www.accessdata.fda.gov/cdrh_docs/pdf23/K231642.pdf",
+          "source": "FDA 510(k) Premarket Notification Database",
+          "checked_at": "2026-12-16",
+          "gudid_url": "https://accessgudid.nlm.nih.gov/devices/08800086200408"
+        }
+      ],
+      "note": "미국 등록 제품명·버전·사용목적을 기준으로 기재했습니다.",
+      "registry_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm",
+      "search_term": "Heuron AD"
+    }
+  },
+  "820": {
+    "ce": {
+      "status": "unverified",
+      "summary": "공식 인증서 근거 미확보",
+      "records": [],
+      "note": "제조사·유통사 표기를 인증서 확인의 근거로 사용하지 않았습니다. 인증 미보유를 뜻하지 않습니다.",
+      "registry_url": "https://ec.europa.eu/tools/eudamed/#/screen/search-device",
+      "search_term": "Heuron IPD"
+    },
+    "fda": {
+      "status": "records_verified",
+      "summary": "별도 품목: Veuron-Brain-mN1 — K203279",
+      "records": [
+        {
+          "number": "K203279",
+          "device": "Veuron-Brain-mN1",
+          "decision_date": "2022-07-12",
+          "classification": "Class II",
+          "relation": "separate_product",
+          "scope": "별도 MRI 영상 후처리 품목. Heuron IPD H-PD-D05의 파킨슨병 분석 허가로 해석하지 않음",
+          "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K203279",
+          "document_url": "https://www.accessdata.fda.gov/cdrh_docs/pdf20/K203279.pdf",
+          "source": "FDA 510(k) Premarket Notification Database",
+          "checked_at": "2026-12-16"
+        }
+      ],
+      "note": "미국 등록 제품명·버전·사용목적을 기준으로 기재했습니다.",
+      "registry_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm",
+      "search_term": "Heuron IPD"
+    }
+  },
+  "137": {
+    "ce": {
+      "status": "unverified",
+      "summary": "공식 인증서 근거 미확보",
+      "records": [],
+      "note": "제조사·유통사 표기를 인증서 확인의 근거로 사용하지 않았습니다. 인증 미보유를 뜻하지 않습니다.",
+      "registry_url": "https://ec.europa.eu/tools/eudamed/#/screen/search-device",
+      "search_term": "Medical Insight-CTA Aneurysm"
+    },
+    "fda": {
+      "status": "unverified",
+      "summary": "공식 FDA 등록 근거 미확보",
+      "records": [],
+      "note": "등록 근거 미확보는 FDA 미허가를 뜻하지 않습니다.",
+      "registry_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm",
+      "search_term": "Medical Insight-CTA Aneurysm"
+    }
+  },
+  "493": {
+    "ce": {
+      "status": "unverified",
+      "summary": "공식 인증서 근거 미확보",
+      "records": [],
+      "note": "제조사·유통사 표기를 인증서 확인의 근거로 사용하지 않았습니다. 인증 미보유를 뜻하지 않습니다.",
+      "registry_url": "https://ec.europa.eu/tools/eudamed/#/screen/search-device",
+      "search_term": "Medical Insight-ICH"
+    },
+    "fda": {
+      "status": "unverified",
+      "summary": "공식 FDA 등록 근거 미확보",
+      "records": [],
+      "note": "등록 근거 미확보는 FDA 미허가를 뜻하지 않습니다.",
+      "registry_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm",
+      "search_term": "Medical Insight-ICH"
+    }
+  },
+  "456": {
+    "ce": {
+      "status": "unverified",
+      "summary": "공식 인증서 근거 미확보",
+      "records": [],
+      "note": "제조사·유통사 표기를 인증서 확인의 근거로 사용하지 않았습니다. 인증 미보유를 뜻하지 않습니다.",
+      "registry_url": "https://ec.europa.eu/tools/eudamed/#/screen/search-device",
+      "search_term": "Medical Insight-LVO (Infarct)"
+    },
+    "fda": {
+      "status": "unverified",
+      "summary": "공식 FDA 등록 근거 미확보",
+      "records": [],
+      "note": "등록 근거 미확보는 FDA 미허가를 뜻하지 않습니다.",
+      "registry_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm",
+      "search_term": "Medical Insight-LVO (Infarct)"
+    }
+  },
+  "941": {
+    "ce": {
+      "status": "unverified",
+      "summary": "공식 인증서 근거 미확보",
+      "records": [],
+      "note": "제조사·유통사 표기를 인증서 확인의 근거로 사용하지 않았습니다. 인증 미보유를 뜻하지 않습니다.",
+      "registry_url": "https://ec.europa.eu/tools/eudamed/#/screen/search-device",
+      "search_term": "Wisky"
+    },
+    "fda": {
+      "status": "unverified",
+      "summary": "공식 FDA 등록 근거 미확보",
+      "records": [],
+      "note": "등록 근거 미확보는 FDA 미허가를 뜻하지 않습니다.",
+      "registry_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm",
+      "search_term": "Wisky"
+    }
+  },
+  "531": {
+    "ce": {
+      "status": "unverified",
+      "summary": "공식 인증서 근거 미확보",
+      "records": [],
+      "note": "제조사·유통사 표기를 인증서 확인의 근거로 사용하지 않았습니다. 인증 미보유를 뜻하지 않습니다.",
+      "registry_url": "https://ec.europa.eu/tools/eudamed/#/screen/search-device",
+      "search_term": "닥터아이 X-EYE"
+    },
+    "fda": {
+      "status": "unverified",
+      "summary": "공식 FDA 등록 근거 미확보",
+      "records": [],
+      "note": "등록 근거 미확보는 FDA 미허가를 뜻하지 않습니다.",
+      "registry_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm",
+      "search_term": "닥터아이 X-EYE"
+    }
+  },
+  "508": {
+    "ce": {
+      "status": "unverified",
+      "summary": "공식 인증서 근거 미확보",
+      "records": [],
+      "note": "제조사·유통사 표기를 인증서 확인의 근거로 사용하지 않았습니다. 인증 미보유를 뜻하지 않습니다.",
+      "registry_url": "https://ec.europa.eu/tools/eudamed/#/screen/search-device",
+      "search_term": "mai:BoneAge"
+    },
+    "fda": {
+      "status": "unverified",
+      "summary": "공식 FDA 등록 근거 미확보",
+      "records": [],
+      "note": "등록 근거 미확보는 FDA 미허가를 뜻하지 않습니다.",
+      "registry_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm",
+      "search_term": "mai:BoneAge"
+    }
+  },
+  "536": {
+    "ce": {
+      "status": "unverified",
+      "summary": "공식 인증서 근거 미확보",
+      "records": [],
+      "note": "제조사·유통사 표기를 인증서 확인의 근거로 사용하지 않았습니다. 인증 미보유를 뜻하지 않습니다.",
+      "registry_url": "https://ec.europa.eu/tools/eudamed/#/screen/search-device",
+      "search_term": "Pine-DXC"
+    },
+    "fda": {
+      "status": "unverified",
+      "summary": "공식 FDA 등록 근거 미확보",
+      "records": [],
+      "note": "등록 근거 미확보는 FDA 미허가를 뜻하지 않습니다.",
+      "registry_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm",
+      "search_term": "Pine-DXC"
+    }
+  },
+  "893": {
+    "ce": {
+      "status": "unverified",
+      "summary": "공식 인증서 근거 미확보",
+      "records": [],
+      "note": "제조사·유통사 표기를 인증서 확인의 근거로 사용하지 않았습니다. 인증 미보유를 뜻하지 않습니다.",
+      "registry_url": "https://ec.europa.eu/tools/eudamed/#/screen/search-device",
+      "search_term": "The A DDH"
+    },
+    "fda": {
+      "status": "unverified",
+      "summary": "공식 FDA 등록 근거 미확보",
+      "records": [],
+      "note": "등록 근거 미확보는 FDA 미허가를 뜻하지 않습니다.",
+      "registry_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm",
+      "search_term": "The A DDH"
+    }
+  },
+  "9003": {
+    "ce": {
+      "status": "unverified",
+      "summary": "공식 인증서 근거 미확보",
+      "records": [],
+      "note": "제조사·유통사 표기를 인증서 확인의 근거로 사용하지 않았습니다. 인증 미보유를 뜻하지 않습니다.",
+      "registry_url": "https://ec.europa.eu/tools/eudamed/#/screen/search-device",
+      "search_term": "The A F&A"
+    },
+    "fda": {
+      "status": "unverified",
+      "summary": "공식 FDA 등록 근거 미확보",
+      "records": [],
+      "note": "등록 근거 미확보는 FDA 미허가를 뜻하지 않습니다.",
+      "registry_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm",
+      "search_term": "The A F&A"
+    }
+  },
+  "9002": {
+    "ce": {
+      "status": "unverified",
+      "summary": "공식 인증서 근거 미확보",
+      "records": [],
+      "note": "제조사·유통사 표기를 인증서 확인의 근거로 사용하지 않았습니다. 인증 미보유를 뜻하지 않습니다.",
+      "registry_url": "https://ec.europa.eu/tools/eudamed/#/screen/search-device",
+      "search_term": "The A TELE&EOS"
+    },
+    "fda": {
+      "status": "unverified",
+      "summary": "공식 FDA 등록 근거 미확보",
+      "records": [],
+      "note": "등록 근거 미확보는 FDA 미허가를 뜻하지 않습니다.",
+      "registry_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm",
+      "search_term": "The A TELE&EOS"
+    }
+  },
+  "656": {
+    "ce": {
+      "status": "unverified",
+      "summary": "공식 인증서 근거 미확보",
+      "records": [],
+      "note": "제조사·유통사 표기를 인증서 확인의 근거로 사용하지 않았습니다. 인증 미보유를 뜻하지 않습니다.",
+      "registry_url": "https://ec.europa.eu/tools/eudamed/#/screen/search-device",
+      "search_term": "ANRISK"
+    },
+    "fda": {
+      "status": "unverified",
+      "summary": "공식 FDA 등록 근거 미확보",
+      "records": [],
+      "note": "등록 근거 미확보는 FDA 미허가를 뜻하지 않습니다.",
+      "registry_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm",
+      "search_term": "ANRISK"
+    }
+  },
+  "655": {
+    "ce": {
+      "status": "unverified",
+      "summary": "공식 인증서 근거 미확보",
+      "records": [],
+      "note": "제조사·유통사 표기를 인증서 확인의 근거로 사용하지 않았습니다. 인증 미보유를 뜻하지 않습니다.",
+      "registry_url": "https://ec.europa.eu/tools/eudamed/#/screen/search-device",
+      "search_term": "Selvy Checkup"
+    },
+    "fda": {
+      "status": "unverified",
+      "summary": "공식 FDA 등록 근거 미확보",
+      "records": [],
+      "note": "등록 근거 미확보는 FDA 미허가를 뜻하지 않습니다.",
+      "registry_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm",
+      "search_term": "Selvy Checkup"
+    }
+  }
+}
+
