@@ -69,3 +69,4 @@
 .spec-table td.p-li{font-size:11.5px;color:var(--fg2)}.coi{display:block;margin-top:4px}
 .kt-metrics .m-range{display:block;font-size:11px;line-height:1.4;color:var(--fg2);white-space:normal}
 .pc .rt .kt-metrics .m-range{font-size:10.5px}
+#glTip{white-space:pre-line}#glTip b{display:block}
