@@ -623,7 +623,7 @@ const val=v=>has(v)?esc(v):`<span class="dash">${NA}</span>`;
 try{const t=localStorage.getItem("mls-theme");if(t)document.documentElement.dataset.theme=t}catch(e){}
 const app=document.getElementById("app");
 
-fetch("products.json?v=20261215k",{cache:"no-cache"}).then(r=>r.json()).then(d=>{P=d.products;route()}).catch(()=>{app.innerHTML='<div class="wrap"><p class="empty">데이터를 불러오지 못했습니다.</p></div>'});
+fetch("products.json?v=20261216a",{cache:"no-cache"}).then(r=>r.json()).then(d=>{P=d.products;route()}).catch(()=>{app.innerHTML='<div class="wrap"><p class="empty">데이터를 불러오지 못했습니다.</p></div>'});
 addEventListener("hashchange",route);
 function route(){
   const m=location.hash.match(/^#\/p\/(.+)$/);

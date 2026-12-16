@@ -21,7 +21,7 @@ products:
     product: ANRISK
     vendor: 탈로스
     category: 검진 데이터
-    general: {input_data: Other, body_part: 뇌혈관, disease: 뇌동맥류, task: null}
+    general: {input_data: 건강검진 자료, body_part: 뇌혈관, disease: 뇌동맥류, task: null}
     regulatory: {kr_status: 비의료기기, mfds: 해당 없음, ce: null, fda: null}
     evidence: {papers: null, hair_url: null}
     technical: {input_format: null, output: null, output_format: null, processing_time: null, population: null}
@@ -165,7 +165,7 @@ products:
     product: Selvy Checkup
     vendor: 셀바스AI
     category: 검진 데이터
-    general: {input_data: Other, body_part: null, disease: "심장 질환, 뇌졸중, 위암, 대장암, 유방암, 전립선암, 폐암, 당뇨", task: 질환 위험도·발병 확률 예측}
+    general: {input_data: 건강검진 자료, body_part: null, disease: "심장 질환, 뇌졸중, 위암, 대장암, 유방암, 전립선암, 폐암, 당뇨", task: 질환 위험도·발병 확률 예측}
     regulatory: {kr_status: 비의료기기, mfds: 해당 없음, ce: null, fda: null}
     evidence: {papers: null, hair_url: null}
     technical: {input_format: null, output: null, output_format: null, processing_time: null, population: null}

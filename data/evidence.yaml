@@ -208,7 +208,7 @@
   regulatory: {mfds: "식약처 제조허가 (2026-01, 보도)"}
   technical:
     input_format: 12유도 심전도
-    output: "좌심실 수축기능 저하(LVEF<40%) 위험 점수, 50점 기준 고·저위험"
+    output: "좌심실 수축기능 저하(박출률 40% 이하) 위험 점수, 50점 기준 고·저위험"
     key_features: ["심전도로 HFrEF 위험 선별", "위험 점수 0~100"]
   evidence:
     level: D

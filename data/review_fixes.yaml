@@ -95,7 +95,7 @@
     ? 'Value of a deep learning-based algorithm for detecting Lung-RADS category 4 nodules on chest radiographs in a health checkup population: estimation of the sample size for a randomized controlled tria'
     : dt: RET
     'AI Improves Nodule Detection on Chest Radiographs in a Health Screening Population: A Randomized Controlled Trial':
-      result: 조치 필요 결절 검출률 0.59% vs 0.25% (OR 2.4, P=0.008), 악성 결절 8명 vs 0명, 위양성 의뢰율 차이 없음. 초록에 제품명 없음. 2026년 정정문(10.1148/radiol.269006) 내용 확인 필요
+      result: 조치 필요 결절 검출률 0.59% vs 0.25% (OR 2.4, P=0.008), 악성 결절 8명 vs 0명, 위양성 의뢰율 차이 없음. 2026년 정정문(10.1148/radiol.269006)은 표 3의 비AI군 음성 판독 인원을 2,392명으로 바로잡은 것이며 분석 결과와 결론은 그대로
     ? Comparing the accuracy of computer-aided detection (CAD) software and radiologists from multiple countries for tuberculosis detection in chest X-Rays
     : confirmed: Lunit INSIGHT CXR v4.9
     Optimizing adult-oriented artificial intelligence for pediatric chest radiographs by adjusting operating points:
@@ -677,7 +677,7 @@
       limits:
         training: 암·정상 구성 미공개
         deployment: MMG·DBT 공통 허가 문서(제허 19-493호) 기준
-        mfds_perf: 허가를 위한 최소 기준이며 실제 성능값이 아님. DBT 자체 허가(제허 23-36호) 문서는 미확보
+        mfds_perf: 허가를 위한 최소 기준이며 실제 성능값이 아님. 국내용 허가 제허 19-493호 문서의 DBT 항목 기준. 제허 23-36호는 수출용
       deployment: Cloud-based, On-premise
       mfds_perf:
         v: AUROC 0.9 초과 · 민감도 0.7 초과 · 특이도 0.7 초과
@@ -1070,6 +1070,7 @@
       training_n: 심전도 4만 6천 건 이상
       limits:
         training: SmartECG 제품군 전체 수치(보도). EF 전용 규모는 미공개
+        output: 박출률 40% 이하 기준은 제조사 홈페이지·카탈로그, 50점 구분은 언론 보도 기준. 식약처 사용목적에는 수치 기준이 없음
       population: 좌심실 수축기능 저하 심부전 의심 환자
       training_src:
       - v: 심전도 임상 데이터 4만 6천 건 이상
@@ -1078,6 +1079,7 @@
       algorithm_easy: 심전도 파형 전체의 흐름을 한꺼번에 살펴, 심장이 피를 짜내는 힘이 약해졌을 가능성을 계산합니다.
     regulatory:
       hta_note: NECA 신의료기술평가보고서 목록에서 해당 보고서를 찾지 못함 (2026-12-15 검색)
+      reg_note: 허가번호·날짜는 식약처 디지털의료기기 제조품목허가 대장(2026-11-09 기준)의 값. 언론은 2026-01-30 허가로 보도했고 제조사 홈페이지는 제허 26-3호로 표기해 서로 다름
 '137':
   set:
     technical:
@@ -1115,6 +1117,7 @@
       limits:
         training: 단일기관 소규모 자료
         mfds_perf: 허가를 위한 최소 기준이며 실제 성능값이 아님
+        output: 식약처 사용목적에는 Cobb's angle 분석만 기재. Risser grade는 허가 범위 포함 여부 확인 필요
       input_format: PNG, JPG, DICOM 기립 척추 전후방 X-ray (식약처 제인 24-1177호)
       deployment: On-premise (내부망 서버)
       algorithm_easy: 척추 X-ray에서 척추뼈를 하나씩 찾은 뒤, 가장 많이 기운 뼈들 사이의 각도(Cobb angle)를 재서 척추가 휜 정도를 알려 줍니다.

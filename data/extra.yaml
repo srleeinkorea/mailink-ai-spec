@@ -10,7 +10,7 @@
     processing_time: ≈ 15–20 sec
     output_format: DICOM (Secondary Capture / GSPS, PACS 전송)
     deployment: Cloud-based, Locally on dedicated hardware
-    population: Patients aged 4 years and older
+    population: 만 4세 이상 (CXR4, 제조사 기준)
     training_n: 흉부 X-ray 89,834장
     training_data: 정상 54,221장(47,917명) + 이상 35,613장(14,102명), 단일기관 2016-11~2017-01 (Hwang et al., JAMA Netw Open 2019, PMID 30901052). 현재 CXR3·CXR4 버전의 학습 데이터는 비공개
   regulatory:
@@ -23,7 +23,7 @@
     ce: CE 인증 (35개국 이상 허가, 제조사)
     overseas: 말레이시아 MDA GB5333523-139459 · 인도네시아 AKL 21501321145, AKL 21501024997 · 필리핀 CMDR-2025-04660 · 태국 67-2-2-2-0007673 · 베트남 240002644/PCBB-HCM · 싱가포르 등록 · CE (2026-01 사내 인증 현황 기준)
   technical:
-    population: Women (screening mammography)
+    population: 유방암 검진 여성
     output: 병변 위치, 병변별 악성 가능성 점수
     training_data: 한국·미국·영국 5개 기관, 암 36,468 · 양성 59,544 · 정상 74,218건 (개발+검증 합계, Kim et al., Lancet Digit Health 2020, PMID 33334578)
     training_n: 유방촬영 170,230건
@@ -37,7 +37,7 @@
     ce: CE MDR Class IIb (AVIEW LCS+)
     overseas: 베트남 250003713/PCBB-HN (2026-01 사내 인증 현황 기준)
   technical:
-    population: Adults (low-dose chest CT)
+    population: 저선량 흉부 CT를 촬영한 성인
     output: 결절 검출·크기 측정, Lung-RADS 기준 악성 의심/음성, 결절 변화 비교·VDT(체적 배가 시간)
     output_format: Report, Secondary Capture, GSPS (PACS 전송)
     input_format: 흉부 CT (제조사 사이트, 파일 형식은 사이트에 없음)
@@ -60,7 +60,7 @@
     integration: 연동 개발 전 (유통계약 체결)
     input_format: 뇌 MRI, SMWI (Susceptibility Map-Weighted Imaging) — 제조사 사이트
     output: 나이그로좀 영역 시각화, 도파민 신경세포 변성 유무, 흑질 고신호 정량
-    population: Patients with suspected neurodegenerative Parkinson's disease
+    population: 신경퇴행성 파킨슨증 의심 환자
     deployment: Locally on dedicated hardware (server PC with GPU)
   regulatory:
     fda: 510(k) 획득 (Veuron-Brain-mN1)
@@ -128,8 +128,7 @@
   regulatory:
     mfds: 2등급 심전도분석소프트웨어 (E01020.01, 2024-11), 혁신의료기기 2023-10
   technical:
-    population: Adults aged 30+ with suspected paroxysmal AF
-    processing_time: "< 10 sec (제조사 카탈로그: '정상 심전도에서도 단 10초 만에')"
+    population: 발작성 심방세동이 의심되는 만 30세 이상 (신의료기술평가 고시 기준)
 '1':
   regulatory:
     mfds: 식약처 허가 (2026-01-30 보도)
@@ -163,7 +162,7 @@
   technical:
     output: 병변 위치(히트맵·윤곽선), 병변별 Abnormality Score 0~100, 이전 검사 최대 2회 비교
     integration: 연동 개발 중 · 2026년 5월 예정
-    population: Women (screening)
+    population: 유방암 검진 여성
     training_data: 학습 데이터 규모는 공개 요약서에 없음. 임상 검증 테스트셋은 학습·튜닝·보정 데이터와 완전히 독립 (FDA K253796, K231470)
   regulatory:
     overseas: 태국 68-2-2-2-0002237 · CE (2026-01 사내 인증 현황 기준)
@@ -215,7 +214,7 @@
   technical:
     deployment: Cloud-based, Hybrid solution, Locally on dedicated hardware, Locally virtualized (virtual machine, docker)
     processing_time: < 3 sec
-    population: Patients under 19 years old
+    population: 만 19세 미만
 '893':
   technical:
     population: Infants
