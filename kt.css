@@ -171,3 +171,11 @@
 /* 인증·급여 고시 접힘: 평가보고서·원문·공식 출처 버튼 묶음 */
 .kt-docrow{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:4px 0 14px}
 .kt-docrow .pdfb{margin:0}
+/* Web of Science 색인 배지 */
+.wosb{display:inline-block;margin-left:4px;padding:0 5px;border-radius:4px;font-size:10.5px;font-weight:700;line-height:16px;letter-spacing:.02em;vertical-align:1px;white-space:nowrap}
+.wos-scie{background:var(--pri);color:#fff}
+.wos-esci{background:var(--sec);color:var(--fg2);border:1px solid var(--line)}
+/* 요약 KPI 8개: 숫자 줄바꿈 방지 */
+.evk{grid-template-columns:repeat(auto-fit,minmax(104px,1fr))}
+.evk>div{padding:12px}
+.evk b{white-space:nowrap;font-size:clamp(17px,1.7vw,22px)}

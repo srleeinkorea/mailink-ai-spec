@@ -1,0 +1,537 @@
+{
+ "asof": "2026-12-17",
+ "source": "Clarivate Master Journal List 공개 검색(mjl.clarivate.com, ISSN·제호 검색)",
+ "scope": "Web of Science Core Collection: SCIE·SSCI·AHCI·ESCI. 현재 목록은 SCI를 따로 구분하지 않음",
+ "items": {
+  "Academic Radiology": {
+   "wos": "SCIE",
+   "issn": [
+    "1076-6332",
+    "1878-4046"
+   ]
+  },
+  "Acta Radiologica": {
+   "wos": "SCIE",
+   "issn": [
+    "0284-1851",
+    "1600-0455"
+   ]
+  },
+  "American Journal of Neuroradiology": {
+   "wos": "SCIE",
+   "issn": [
+    "0195-6108",
+    "1936-959X"
+   ]
+  },
+  "American Journal of Ophthalmology": {
+   "wos": "SCIE",
+   "issn": [
+    "0002-9394",
+    "1879-1891"
+   ]
+  },
+  "American Journal of Roentgenology": {
+   "wos": "SCIE",
+   "issn": [
+    "0002-9580",
+    "0361-803X",
+    "1546-3141"
+   ]
+  },
+  "BMC Medical Informatics and Decision Making": {
+   "wos": "SCIE",
+   "issn": [
+    "1472-6947"
+   ]
+  },
+  "BMC Pulmonary Medicine": {
+   "wos": "SCIE",
+   "issn": [
+    "1471-2466"
+   ]
+  },
+  "BMJ Digital Health & AI": {
+   "wos": null,
+   "issn": [
+    "3049-575X"
+   ]
+  },
+  "BMJ Open": {
+   "wos": "SCIE",
+   "issn": [
+    "2044-6055"
+   ]
+  },
+  "Breast Cancer Research": {
+   "wos": "SCIE",
+   "issn": [
+    "1465-5411",
+    "1465-542X"
+   ]
+  },
+  "British Journal of Radiology": {
+   "wos": "SCIE",
+   "issn": [
+    "0007-1285",
+    "1748-880X"
+   ]
+  },
+  "Cancers": {
+   "wos": "SCIE",
+   "issn": [
+    "2072-6694"
+   ]
+  },
+  "Circulation: Cardiovascular Quality and Outcomes": {
+   "wos": null,
+   "issn": [
+    "1941-7713",
+    "1941-7705"
+   ]
+  },
+  "Clinical Infectious Diseases": {
+   "wos": "SCIE",
+   "issn": [
+    "1058-4838",
+    "1537-6591"
+   ]
+  },
+  "Clinical Radiology": {
+   "wos": "SCIE",
+   "issn": [
+    "0009-9260",
+    "0368-2242",
+    "1365-229X"
+   ]
+  },
+  "Diagnostic and Interventional Radiology": {
+   "wos": "SCIE",
+   "issn": [
+    "1300-4360",
+    "1305-3612",
+    "1305-3825"
+   ]
+  },
+  "Diagnostics": {
+   "wos": "SCIE",
+   "issn": [
+    "2075-4418"
+   ]
+  },
+  "Egyptian Journal of Radiology and Nuclear Medicine": {
+   "wos": "ESCI",
+   "issn": [
+    "0378-603X",
+    "2090-4762"
+   ]
+  },
+  "European Journal of Cancer": {
+   "wos": "SCIE",
+   "issn": [
+    "0959-8049",
+    "1879-0852"
+   ]
+  },
+  "European Journal of Nuclear Medicine and Molecular Imaging": {
+   "wos": "SCIE",
+   "issn": [
+    "1619-7070",
+    "1619-7089"
+   ]
+  },
+  "European Journal of Radiology": {
+   "wos": "SCIE",
+   "issn": [
+    "0720-048X",
+    "1872-7727"
+   ]
+  },
+  "European Journal of Radiology Open": {
+   "wos": "ESCI",
+   "issn": [
+    "2352-0477"
+   ]
+  },
+  "European Radiology": {
+   "wos": "SCIE",
+   "issn": [
+    "0938-7994",
+    "1432-1084"
+   ]
+  },
+  "European Radiology Experimental": {
+   "wos": "ESCI",
+   "issn": [
+    "2509-9280"
+   ]
+  },
+  "European Respiratory Journal": {
+   "wos": "SCIE",
+   "issn": [
+    "0903-1936",
+    "1399-3003"
+   ]
+  },
+  "Frontiers in Aging Neuroscience": {
+   "wos": "SCIE",
+   "issn": [
+    "1663-4365"
+   ]
+  },
+  "Frontiers in Cardiovascular Medicine": {
+   "wos": "SCIE",
+   "issn": [
+    "2297-055X"
+   ]
+  },
+  "Frontiers in Medicine": {
+   "wos": "SCIE",
+   "issn": [
+    "2296-858X"
+   ]
+  },
+  "Frontiers in Neurology": {
+   "wos": "SCIE",
+   "issn": [
+    "1664-2295"
+   ]
+  },
+  "Frontiers in Oncology": {
+   "wos": "SCIE",
+   "issn": [
+    "2234-943X"
+   ]
+  },
+  "Frontiers in Public Health": {
+   "wos": "SCIE+SSCI",
+   "issn": [
+    "2296-2565"
+   ]
+  },
+  "Hong Kong Medical Journal": {
+   "wos": "SCIE",
+   "issn": [
+    "1024-2708",
+    "2226-8707"
+   ]
+  },
+  "IJTLD Open": {
+   "wos": null,
+   "issn": [
+    "3005-7590"
+   ]
+  },
+  "Insights into Imaging": {
+   "wos": "SCIE",
+   "issn": [
+    "1869-4101"
+   ]
+  },
+  "International Journal of Infectious Diseases": {
+   "wos": "SCIE",
+   "issn": [
+    "1201-9712",
+    "1878-3511"
+   ]
+  },
+  "JAMA Network Open": {
+   "wos": "SCIE",
+   "issn": [
+    "2574-3805"
+   ]
+  },
+  "JAMA Oncology": {
+   "wos": "SCIE",
+   "issn": [
+    "2374-2437",
+    "2374-2445"
+   ]
+  },
+  "JMIR Medical Informatics": {
+   "wos": "SCIE",
+   "issn": [
+    "2291-9694"
+   ]
+  },
+  "Journal of Breast Cancer": {
+   "wos": "SCIE",
+   "issn": [
+    "1598-3641",
+    "1738-6756",
+    "2092-9900"
+   ]
+  },
+  "Journal of Clinical Medicine": {
+   "wos": "SCIE",
+   "issn": [
+    "2077-0383"
+   ]
+  },
+  "Journal of Digital Imaging": {
+   "wos": "SCIE",
+   "issn": [
+    "0897-1889",
+    "1618-727X",
+    "2948-2925",
+    "2948-2933"
+   ],
+   "note": "현 제호 Journal of Imaging Informatics in Medicine(2948-2925) 기준"
+  },
+  "Journal of Imaging Informatics in Medicine": {
+   "wos": "SCIE",
+   "issn": [
+    "0897-1889",
+    "1618-727X",
+    "2948-2925",
+    "2948-2933"
+   ]
+  },
+  "Journal of Medical Imaging": {
+   "wos": "ESCI",
+   "issn": [
+    "2329-4302",
+    "2329-4310"
+   ]
+  },
+  "Journal of Medical Imaging and Radiation Oncology": {
+   "wos": "SCIE",
+   "issn": [
+    "1754-9477",
+    "1754-9485"
+   ]
+  },
+  "Journal of Nuclear Cardiology": {
+   "wos": "SCIE",
+   "issn": [
+    "1071-3581",
+    "1532-6551"
+   ]
+  },
+  "Journal of Thoracic Disease": {
+   "wos": "SCIE",
+   "issn": [
+    "2072-1439",
+    "2077-6624"
+   ]
+  },
+  "Journal of Thoracic Imaging": {
+   "wos": "SCIE",
+   "issn": [
+    "0883-5993",
+    "1536-0237"
+   ]
+  },
+  "Journal of Ultrasound in Medicine": {
+   "wos": "SCIE",
+   "issn": [
+    "0278-4297",
+    "1550-9613"
+   ]
+  },
+  "Journal of the American College of Radiology": {
+   "wos": "SCIE",
+   "issn": [
+    "1546-1440",
+    "1558-349X"
+   ]
+  },
+  "Journal of the Korean Society of Radiology": {
+   "wos": "ESCI",
+   "issn": [
+    "2951-0805"
+   ]
+  },
+  "Korean Journal of Radiology": {
+   "wos": "SCIE",
+   "issn": [
+    "1229-6929",
+    "2005-8330"
+   ]
+  },
+  "Lung Cancer": {
+   "wos": "SCIE",
+   "issn": [
+    "0169-5002",
+    "1872-8332"
+   ]
+  },
+  "Medicine": {
+   "wos": "SCIE",
+   "issn": [
+    "0025-7974",
+    "1536-5964"
+   ]
+  },
+  "NIHR Health Technology Assessment": {
+   "wos": "SCIE",
+   "issn": [
+    "1366-5278",
+    "2046-4924",
+    "2046-4932"
+   ]
+  },
+  "Nature Communications": {
+   "wos": "SCIE",
+   "issn": [
+    "2041-1723"
+   ]
+  },
+  "PLOS Digital Health": {
+   "wos": "ESCI",
+   "issn": [
+    "2767-3170"
+   ]
+  },
+  "PLOS Global Public Health": {
+   "wos": "ESCI",
+   "issn": [
+    "2767-3375"
+   ]
+  },
+  "PLOS ONE": {
+   "wos": "SCIE",
+   "issn": [
+    "1932-6203"
+   ]
+  },
+  "PLoS ONE": {
+   "wos": "SCIE",
+   "issn": [
+    "1932-6203"
+   ]
+  },
+  "Parkinsonism & Related Disorders": {
+   "wos": "SCIE",
+   "issn": [
+    "1353-8020",
+    "1873-5126"
+   ]
+  },
+  "Quantitative Imaging in Medicine and Surgery": {
+   "wos": "SCIE",
+   "issn": [
+    "2223-4306",
+    "2223-4292"
+   ]
+  },
+  "Radiography": {
+   "wos": "ESCI",
+   "issn": [
+    "1078-8174",
+    "1532-2831"
+   ]
+  },
+  "Radiologia": {
+   "wos": "ESCI",
+   "issn": [
+    "2173-5107"
+   ],
+   "note": "Radiología 스페인어판(0033-8338) 기준, 영문판 ISSN은 목록에 없음"
+  },
+  "Radiology": {
+   "wos": "SCIE",
+   "issn": [
+    "0033-8419",
+    "1527-1315"
+   ]
+  },
+  "Radiology: Artificial Intelligence": {
+   "wos": "SCIE",
+   "issn": [
+    "2638-6100"
+   ]
+  },
+  "Radiology: Cardiothoracic Imaging": {
+   "wos": "ESCI",
+   "issn": [
+    "2638-6135"
+   ]
+  },
+  "Radiología": {
+   "wos": "ESCI",
+   "issn": [
+    "2173-5107"
+   ],
+   "note": "Radiología 스페인어판(0033-8338) 기준, 영문판 ISSN은 목록에 없음"
+  },
+  "Scientific Reports": {
+   "wos": "SCIE",
+   "issn": [
+    "2045-2322"
+   ]
+  },
+  "Sensors": {
+   "wos": "SCIE",
+   "issn": [
+    "1424-8220"
+   ]
+  },
+  "Social Science & Medicine": {
+   "wos": "SCIE+SSCI",
+   "issn": [
+    "0277-9536",
+    "1873-5347"
+   ]
+  },
+  "Technology in Cancer Research & Treatment": {
+   "wos": "SCIE",
+   "issn": [
+    "1533-0338",
+    "1533-0346"
+   ]
+  },
+  "The International Journal of Tuberculosis and Lung Disease": {
+   "wos": "SCIE",
+   "issn": [
+    "1027-3719",
+    "1815-7920",
+    "1815-8439"
+   ]
+  },
+  "The Journal of the Korean Society of Radiology": {
+   "wos": "ESCI",
+   "issn": [
+    "2951-0805"
+   ]
+  },
+  "The Lancet Digital Health": {
+   "wos": "SCIE",
+   "issn": [
+    "2589-7500"
+   ]
+  },
+  "The Lancet Regional Health - Americas": {
+   "wos": "ESCI",
+   "issn": [
+    "2667-193X"
+   ]
+  },
+  "Trauma Surgery and Acute Care Open": {
+   "wos": "ESCI",
+   "issn": [
+    "2397-5776"
+   ]
+  },
+  "Ultrasonography": {
+   "wos": "SCIE",
+   "issn": [
+    "2288-5919",
+    "2288-5943"
+   ]
+  },
+  "Yonsei Medical Journal": {
+   "wos": "SCIE",
+   "issn": [
+    "0513-5796",
+    "1976-2437"
+   ]
+  },
+  "npj Digital Medicine": {
+   "wos": "SCIE",
+   "issn": [
+    "2398-6352"
+   ]
+  }
+ }
+}
