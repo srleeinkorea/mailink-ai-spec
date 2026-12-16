@@ -1,5 +1,7 @@
 /* 근거 피치덱: data/decks.json → 전체 화면 슬라이드 (16:9 · ←/→ 이동 · PDF 저장·인쇄) */
-window.KT_DECK_IDS = ['768'];
+window.KT_DECK_IDS = ['768', '508'];
+window.KT_INTERNAL_IDS = ['508']; // 내부용 버튼 표시 제품. 비우면 버튼이 사라짐 (파일은 brief/*-internal.html 별도 삭제)
+const KT_BRIEF = { '508i': ['brief/508-internal.html?v=20261217-1', 'mai:BoneAge Evidence Brief 내부용'], 508: ['brief/508.html?v=20261217-1', 'mai:BoneAge Evidence Brief'] }; // 단독 HTML (외부용)
 (function () {
   let DJ = null;
   const load = () => DJ || (DJ = fetch('data/decks.json?v=20261217-1').then(r => { if (!r.ok) throw r.status; return r.json(); }));
@@ -59,10 +61,21 @@ window.KT_DECK_IDS = ['768'];
     w.document.write(`<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><title>${e(D.title)}</title><link rel="stylesheet" href="${css}"><style>@page{size:13.333in 7.5in;margin:0}html,body{margin:0;background:#fff}</style></head><body class="dk-print">${D.slides.map((s, i) => slide(s, i, D)).join('')}<script>addEventListener('load',()=>setTimeout(()=>print(),300))<\/script></body></html>`);
     w.document.close();
   }
+  function openBrief([src, title]) {
+    const d = document.createElement('dialog'); d.className = 'dk-frame'; d.setAttribute('aria-label', title);
+    const f = document.createElement('iframe'); f.src = src; f.title = title; f.allow = 'fullscreen';
+    const msg = ev => { if (ev.source === f.contentWindow && ev.data === 'brief-close') d.close(); };
+    const from = document.activeElement;
+    addEventListener('message', msg);
+    d.addEventListener('close', () => { removeEventListener('message', msg); d.remove(); document.documentElement.style.overflow = ''; from?.focus?.(); });
+    d.append(f); document.body.append(d); document.documentElement.style.overflow = 'hidden'; d.showModal();
+    f.addEventListener('load', () => f.contentWindow.focus());
+  }
   async function open(id) {
+    if (KT_BRIEF[id]) return openBrief(KT_BRIEF[id]);
     const all = await load(); D = all[id]; if (!D) return;
     if (!M) {
-      M = document.createElement('dialog'); M.id = 'deckM'; M.className = 'dk'; M.setAttribute('aria-label', '피치덱'); document.body.append(M);
+      M = document.createElement('dialog'); M.id = 'deckM'; M.className = 'dk'; M.setAttribute('aria-label', 'Evidence Brief'); document.body.append(M);
       M.addEventListener('click', ev => {
         const b = ev.target.closest('[data-dk]'); if (!b) return; const k = b.dataset.dk;
         if (k === 'prev') go(cur - 1); else if (k === 'next') go(cur + 1); else if (k === 'print') printDeck(); else if (k === 'close') M.close(); else if (k === 'to') go(+b.dataset.i);

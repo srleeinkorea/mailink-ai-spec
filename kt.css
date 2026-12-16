@@ -140,3 +140,4 @@
 .evx+.evx{margin-left:14px}
 .dkb2{margin-top:10px;width:100%;padding:8px 12px;border:1px solid var(--pri);border-radius:8px;background:var(--pri);color:var(--card);font:inherit;font-size:13px;font-weight:600;cursor:pointer}
 .dkb2:hover{opacity:.9}
+.dkb2.int{margin-top:6px;background:transparent;color:var(--pri)}

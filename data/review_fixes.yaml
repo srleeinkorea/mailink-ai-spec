@@ -271,7 +271,7 @@
       result: '실제 나이와의 차이 MAE: AI 11.5개월, 판독의 13.1개월. GP 기준의 한국 소아 적합성 평가이며 AI 판독 오차가 아님'
       confirmed: VUNO Med-BoneAge v1.1.0
     'External validation of deep learning-based bone-age software: a preliminary study with real world data':
-      result: 판독자 3명과의 차이 MAE 7.2·7.9·10.1개월, RMSE 10.1·10.8·13.1개월. 실제 나이 대비 MAE는 AI 11.1개월
+      result: 판독자 3명과의 차이 MAE 7.2·7.9·10.6개월(본문 표 기준), RMSE 10.1·10.8·13.1개월. 실제 나이 대비 MAE는 AI 11.1개월
       confirmed: BoneAge (VUNO)
     A Comparative Study of Automatic Hand Bone Age Assessment Systems:
       n: 손 X-ray 18,940장 (학습 90%·검증 10%)
@@ -280,13 +280,13 @@
       expert: 초기 모델의 내부 검증 결과입니다.
   set:
     metrics:
-      mae: 7.2~10.1개월
+      mae: 7.2~10.6개월
       rmse: 10.1~13.1개월
       basis: Sci Rep 2022, 소아 474명, 판독자 3명 대비
       other: 기준 골연령과 상관 r=0.992·일치율 69.5% (AJR 2017, 200명) · 튀르키예 292명 ICC 남 0.995/여 0.994. 기존 표기 11.5개월은 실제 나이와의 차이라 판독 오차가 아님
       url: https://doi.org/10.1038/s41598-022-05282-z
     evidence:
-      headline: 판독자 3명 대비 MAE 7.2~10.1개월 (Sci Rep 2022, 474명)
+      headline: 판독자 3명 대비 MAE 7.2~10.6개월 (Sci Rep 2022, 474명)
     technical:
       training_n: 손 X-ray 18,940장 (서울아산병원)
       limits:
