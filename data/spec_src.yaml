@@ -125,8 +125,12 @@
     v: 발작성 심방세동 AUC 0.85 이상
     src: 식약처 허가사항 '성능' (제허 24-22호)
   algorithm:
-    v: Deep Neural Network (8리드 심전도, 지도학습)
-    src: 식약처 허가사항 '작용원리' (제허 24-22호)
+  - v: 양방향 순환신경망(Bi-directional RNN) 기반 딥러닝 · 8개 리드(I, II, V1~V6) 시계열 학습 — 허가 제품(제허 24-22호)
+    src: 식약처 허가사항 '사용목적·작용원리' (제허 24-22호) · 신의료기술평가보고서 PV-2024-2 표 1.2 인용
+    url: hta/NECA_PV-2024-2.pdf#page=9
+  - v: Bidirectional LSTM (Bi-LSTM) 기반 딥러닝 · Ensemble · Supervised Learning — 2026 DEEP-AF 연구에 쓰인 모델 (허가 버전 V1.0.X와 같은 버전인지 미확인)
+    src: Heart Rhythm O2 2026 (DEEP-AF 프로토콜) · Methods 'AI-ECG algorithm'·'Model architecture and training'·'Validation and performance', Figure 1
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC13700359/
   mfds_names:
     품목명: 심전도 분석 소프트웨어
     등급: '2'

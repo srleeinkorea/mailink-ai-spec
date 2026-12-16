@@ -813,11 +813,22 @@
       - v: '심전도 7,976건: 발작성 심방세동 785명 3,591건 + 건강인 1,583명 4,385건 — 후속 모델(TS-ECG), 학습·시험 합계'
         src: 논문 (IEEE Access 2024)
         url: https://doi.org/10.1109/ACCESS.2024.3502629
+      - v: 학습 심전도 16,496건 (단일기관, 2005~2025년 수집, 의사가 판정한 발작성 심방세동 라벨) — 2026 DEEP-AF 연구 모델, 허가 버전과 같은 버전인지 미확인
+        src: 논문 (Heart Rhythm O2 2026, DEEP-AF 프로토콜) · Methods 'Model architecture and training'
+        url: https://pmc.ncbi.nlm.nih.gov/articles/PMC13700359/
+      - v: '외부 검증 심전도 20,462건 (서울대·아주대·이대서울·충북대병원): AUROC 0.897, 민감도 89.2%, 특이도 71.0%, PPV 74.6% — 앙상블 최적화 모델, DEEP-AF 프로토콜에 보고된 사전 검증 결과'
+        src: 논문 (Heart Rhythm O2 2026, DEEP-AF 프로토콜) · Methods 'Validation and performance'
+        url: https://pmc.ncbi.nlm.nih.gov/articles/PMC13700359/
       limits:
-        training: 2021년 초기 모델 기준. 허가 제품의 최종 학습 규모 미공개
+        training: 허가 버전(V1.0.X)의 최종 학습 데이터 규모는 공개되지 않음. 2021년 초기 모델(Sci Rep)과 2026년 연구 모델(DEEP-AF)은 규모·수집 기간이 서로 다르며, 어느 쪽이 허가 버전인지 공개 자료로 확인되지 않음
         mfds_perf: 허가를 위한 최소 기준이며 실제 성능값이 아님
-      training_asof: 2015-03~2019-03 수집
-      algorithm_easy: 겉보기에 정상인 심전도에서 사람이 알아보기 어려운 작은 신호를 찾아, 가끔 나타나는 심방세동(불규칙한 맥박) 위험을 예측합니다.
+      training_asof: 초기 모델 2015-03~2019-03 수집 (Sci Rep 2021) · 2026 연구 모델 2005~2025 수집 (DEEP-AF)
+      algorithm_easy: 심전도 파형을 시간 순서에 따라 양방향(앞→뒤, 뒤→앞)으로 분석하여, 정상 심전도에서도 발작성 심방세동과 관련된 미세한 신호 특징을 찾아냅니다.
+      output: 발작성 심방세동 잠재 확률(%) (식약처 허가사항 기준)
+      input_format: XML 원시 심전도 데이터 · 정상동율동 표준 12유도 심전도 10초 중 8개 리드(I, II, V1~V6) 사용
+      input_format_note: null
+    general:
+      task: 발작성 심방세동 잠재 확률 추정
 '653':
   update:
     심전도 AI 심장 나이와 심혈관 질환 위험:

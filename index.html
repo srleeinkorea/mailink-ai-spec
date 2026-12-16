@@ -827,7 +827,7 @@ const GLS=[["Detectron2","메타(페이스북)가 공개한 영상 분석용 AI 
 const GLM=new Map(GLS),GLX=new RegExp(GLS.map(x=>x[0].replace(/[.*+?^${}()|[\]\\]/g,"\\$&")).sort((a,b)=>b.length-a.length).join("|"),"g");
 const gls=s=>{let o="",i=0;const seen=new Set();for(const m of String(s).matchAll(GLX)){o+=esc(s.slice(i,m.index));i=m.index+m[0].length;o+=seen.has(m[0])?esc(m[0]):`<span class="gl" tabindex="0" data-tip-t="${esc(m[0])}" data-tip="${esc(GLM.get(m[0]))}">${esc(m[0])}</span>`;seen.add(m[0])}return o+esc(s.slice(i))};
 const algoEasy=p=>has(p.technical.algorithm_easy)?`<span class="gl ez" tabindex="0" data-tip-t="쉬운 설명" data-tip="${esc(p.technical.algorithm_easy)}">쉬운 설명</span>`:"";
-const algoV=p=>{const a=p.technical.algorithm;if(!a)return null;return[].concat(a).filter(x=>x&&has(x.v)).map(x=>`<div class="sv">${gls(x.v)} ${algoEasy(p)}<div class="ius">출처: ${x.url?`<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.src)} ↗</a>`:esc(x.src)}</div></div>`).join("")||null};
+const algoV=p=>{const a=p.technical.algorithm;if(!a)return null;return[].concat(a).filter(x=>x&&has(x.v)).map((x,i)=>`<div class="sv">${gls(x.v)} ${i?"":algoEasy(p)}<div class="ius">출처: ${x.url?`<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.src)} ↗</a>`:esc(x.src)}</div></div>`).join("")||null};
 (()=>{let tip=null,cur=null,y0=0;const hide=()=>{if(tip)tip.hidden=true;if(cur)cur.removeAttribute("aria-describedby");cur=null};
  const show=el=>{if(!tip){tip=document.createElement("div");tip.id="glTip";tip.setAttribute("role","tooltip");document.body.append(tip)}
   cur=el;y0=el.getBoundingClientRect().top;tip.innerHTML=`<b>${esc(el.dataset.tipT)}</b>${esc(el.dataset.tip)}`;tip.hidden=false;el.setAttribute("aria-describedby","glTip");
