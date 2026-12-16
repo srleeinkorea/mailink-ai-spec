@@ -39,51 +39,28 @@
 .pc .gi .use{display:block;overflow:visible}
 @media(max-width:1000px){.pc .rt{border-left:0;padding-left:0}}
 
-/* Spec: 전 제품 단일 표 */
+/* Spec: 논문 1편 = 1행, 제품 정보는 왼쪽 병합 칸 */
 .vtbl:has(.spec-table){overflow:visible;border:0;background:none}
-.vtbl .spec-table{width:100%;min-width:0;table-layout:fixed;border-collapse:collapse;font-size:12.5px;line-height:1.5}
 .spec-note{margin:0 0 10px}
-.spec-table th,.spec-table td{padding:10px 8px;text-align:left;vertical-align:top;white-space:normal;overflow-wrap:anywhere;word-break:keep-all;border:0;border-bottom:1px solid var(--line);font-size:inherit;letter-spacing:0;text-transform:none}
-.spec-table thead th{position:sticky;top:var(--spec-top,0px);z-index:3;background:var(--pri);color:#fff;font-size:12px;font-weight:600;white-space:nowrap}
+.vtbl .spec-table{width:100%;min-width:0;table-layout:fixed;border-collapse:separate;border-spacing:0;font-size:12px;line-height:1.5}
+.spec-table th,.spec-table td{padding:8px;text-align:left;vertical-align:top;white-space:normal;overflow-wrap:anywhere;word-break:keep-all;border:0;font-size:inherit;letter-spacing:0;text-transform:none}
+.vtbl .spec-table tbody td{border-bottom:1px solid var(--line)}
+.vtbl .spec-table tbody .c-prod,.vtbl .spec-table tbody tr:last-child td{border-bottom:2px solid var(--line2)}
+.spec-table thead th{position:sticky;top:0;z-index:3;background:var(--pri);color:#fff;font-weight:600;white-space:nowrap}
 :root[data-theme=dark] .spec-table thead th{background:var(--sec);color:var(--fg)}
-.spec-table tbody th{background:none;color:var(--fg);font-size:13px;font-weight:700;position:static}
-.spec-row:hover{background:var(--sec)}
-.spec-table .c-name{width:12.5%}.spec-table .c-co{width:9%}.spec-table .c-in{width:8.5%}.spec-table .c-pop{width:14%}.spec-table .c-num{width:8.5%}.spec-table .c-ref{width:16%}.spec-table .c-pap{width:6.5%}
-.spec-table td.c-num b{display:block;font-size:15px;line-height:1.35;font-variant-numeric:tabular-nums}
-.spec-table td.c-num small{display:block;font-size:11px;color:var(--fg3)}
-.spec-table td.c-num>div>div+div{margin-top:6px}
-.spec-table td.c-ref{font-size:11.5px;color:var(--fg2)}.spec-table td.c-ref span{display:block}.spec-other{display:block;color:var(--fg)}
+.spec-table tbody .c-prod{position:static;background:var(--sec);color:var(--fg);font-weight:400}
+.spec-table .c-prod{width:19%}.spec-table .p-ti{width:22%}.spec-table .p-jo{width:10.5%}.spec-table .p-yr{width:46px;white-space:nowrap}.spec-table .p-ty{width:8%}.spec-table .p-n{width:11%}.spec-table .p-ln{width:56px}
+.spec-table td.p-ti{font-weight:600}
+.prod{position:sticky;top:42px}
+.prod-n{display:block;font-size:14px;font-weight:700;line-height:1.4;margin-bottom:6px}
+.prod dl{margin:0;font-size:11.5px}.prod dl>div{display:grid;grid-template-columns:54px minmax(0,1fr);gap:6px;padding:2px 0}
+.prod dt{color:var(--fg3)}.prod dd{margin:0}.prod dd b{font-size:13px}.prod dd small{margin-left:5px;font-size:11px;color:var(--fg3)}
 .spec-none{color:var(--fg3)}.spec-none .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
-.spec-table .c-pap button{border:1px solid var(--line2);background:var(--card);color:var(--fg);border-radius:6px;padding:4px 6px;font-size:12px;cursor:pointer;white-space:nowrap}
-.spec-table .c-pap button[aria-expanded=true]{background:var(--pri);border-color:var(--pri);color:#fff}
-.spec-papers>td{background:var(--card);padding:6px 14px 18px!important}.spec-papers h3{font-size:14px;margin:10px 0}
-.spec-table .c-pap button{white-space:normal;word-break:keep-all}
-.spec-wrap{container:spec/inline-size;position:relative}
+.spec-more button{border:1px solid var(--line2);background:var(--card);color:var(--fg);border-radius:6px;padding:5px 12px;font-size:12px;cursor:pointer}
+.spec-table .p-ln .ius{white-space:normal;font-size:11px}
+.spec-wrap{position:relative}
 @media(max-width:860px){
 .spec-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--line);border-radius:8px}
-.vtbl .spec-table{min-width:880px;font-size:12px}
-.spec-table thead th{position:static}
-.spec-table tbody th.c-name,.spec-table thead th.c-name{position:sticky;left:0;z-index:2;border-right:1px solid var(--line)}
-.spec-table tbody th.c-name{background:var(--card);font-size:12.5px}
-.spec-papers>td{padding:0!important}.spec-pw{position:sticky;left:0;width:100cqi;box-sizing:border-box;padding:4px 12px 16px}
+.vtbl .spec-table{min-width:900px}.spec-table thead th{position:static}
+.spec-table .c-prod{width:190px}.prod{position:static}
 }
-@media(min-width:861px) and (max-width:1100px){.spec-table th,.spec-table td{padding:9px 6px}.spec-table td.c-num b{font-size:14px;letter-spacing:-.02em}.spec-table .c-pap button{padding:4px 5px;font-size:11.5px}}
-
-/* Spec: 제품 행 아래 논문 전체 나열 */
-.spec-all{margin-left:8px;border:1px solid var(--line2);background:var(--card);color:var(--fg);border-radius:6px;padding:4px 10px;font-size:12px;cursor:pointer}
-.spec-row>*{border-top:2px solid var(--line2)!important}
-.vtbl .spec-table .ptab{width:100%;min-width:0;table-layout:fixed;border-collapse:collapse;font-size:12px;line-height:1.5;border:1px solid var(--line)}
-.spec-table .ptab th,.spec-table .ptab td{padding:7px 8px;font-size:12px}
-.spec-table .ptab thead th{position:static;background:var(--sec);color:var(--fg2);font-size:11.5px}
-.spec-table .ptab tbody tr:hover{background:var(--sec)}
-.ptab .p-no{width:34px;color:var(--fg3)}.ptab .p-yr{width:46px;white-space:nowrap!important}.ptab .p-ti{width:34%}.ptab .p-ty{width:11%}.ptab .p-n{width:17%}.ptab .p-ln{width:62px;white-space:nowrap!important}
-.ptab td.p-ti b{display:block;font-weight:600}.ptab td.p-ti small{display:block;color:var(--fg3);font-size:11px;margin-top:2px}
-@container papers (max-width:640px){
-.ptab,.ptab tbody{display:block}.ptab thead{display:none}.vtbl .spec-table .ptab{border:0}
-.ptab tbody tr{display:grid;grid-template-columns:auto auto minmax(0,1fr) auto;gap:3px 8px;padding:10px 0;border-top:1px solid var(--line)}
-.spec-table .ptab tbody td{display:block;width:auto;border:0;padding:0}
-.ptab td.p-ln{grid-area:1/4}.ptab td.p-ty{grid-area:1/3;color:var(--fg2)}.ptab td.p-ti,.ptab td.p-n,.ptab td.p-re{grid-column:1/-1}
-.ptab td.p-n::before,.ptab td.p-re::before{content:attr(data-k) ": ";color:var(--fg3)}
-}
-@container papers (min-width:640.1px){.spec-table .ptab tbody td{border-bottom:1px solid var(--line)!important}}
-.ptab .p-ln .ius{white-space:normal;font-size:11px}
