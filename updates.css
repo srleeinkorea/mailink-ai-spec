@@ -1,0 +1,13 @@
+/* Update notification only. Existing site design remains authoritative. */
+#updatesBtn{white-space:nowrap}#updatesBtn span{font-size:11px;margin-left:6px}#updatesBtn.release-unread{font-weight:700}
+#updatesDialog{color:var(--fg);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:0;width:min(720px,calc(100vw - 32px));max-width:calc(100vw - 32px);max-height:calc(100dvh - 32px)}
+#updatesDialog::backdrop{background:rgba(0,0,0,.5)}
+#updatesDialog .dialog-head,#updatesDialog .dialog-actions{display:flex;align-items:center;gap:12px;padding:16px 24px}
+#updatesDialog .dialog-head{justify-content:space-between;border-bottom:1px solid var(--line)}#updatesDialog h2{font-size:20px;margin:0}
+#updatesDialog .dialog-body{padding:24px;overflow:auto;max-height:calc(100dvh - 200px)}
+#updatesDialog .dialog-actions{justify-content:flex-end;border-top:1px solid var(--line)}
+#updatesDialog button{background:var(--sec);color:var(--fg);border:1px solid var(--line2);border-radius:6px;padding:8px 12px;cursor:pointer}
+#updatesDialog .primary-button{background:var(--pri);color:white;border-color:var(--pri)}
+#updatesDialog button:focus-visible,#updatesDialog a:focus-visible,#updatesDialog summary:focus-visible,#updatesBtn:focus-visible{outline:2px solid var(--pri);outline-offset:3px}
+#updatesDialog .release-entry{padding-bottom:16px;margin-bottom:16px;border-bottom:1px solid var(--line)}#updatesDialog h3{font-size:17px;margin:8px 0}#updatesDialog p,#updatesDialog li{line-height:1.6}#updatesDialog .meta-text{color:var(--fg2);font-size:13px}#updatesDialog ul{padding-left:20px}
+@media(max-width:600px){.top .wrap{gap:8px}#updatesBtn{font-size:12px;padding:6px 8px}#updatesBtn span{display:none}#updatesDialog .dialog-head,#updatesDialog .dialog-actions,#updatesDialog .dialog-body{padding:16px}}

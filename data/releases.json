@@ -1,8 +1,19 @@
 {
  "schema_version": 1,
- "version": "136ddfc06f5f18d0",
+ "version": "f0da4995d86a2c35",
  "date": "2026-12-17",
  "releases": [
+  {
+   "id": "2026-12-17-design-rollback",
+   "date": "2026-12-17",
+   "title": "이전 디자인 복원 · 업데이트 안내 유지",
+   "summary": "요청에 따라 개편 전 화면 디자인으로 복원했습니다.",
+   "changes": [
+    "메인 목록, Spec, 제품 상세와 기존 색상·레이아웃을 이전 디자인으로 복원했습니다.",
+    "제품 데이터, AI 결과지 이미지·PDF와 원문 링크는 유지했습니다.",
+    "업데이트 확인 버튼과 변경 내역 모달은 이전 화면에 맞춰 유지했습니다."
+   ]
+  },
   {
    "id": "2026-12-17-design-system",
    "date": "2026-12-17",
@@ -46,12 +57,12 @@
   }
  ],
  "changed_areas": [
-  "자료 검증·업데이트 안내"
+  "자료 검증·업데이트 안내",
+  "탐색·상세 화면"
  ],
  "files": {
   "data/knowledge_graph.json": "ebb98ec4df92fd5138a39c88d2b5744c26f1352f4a9db9978d349db5dff97118",
-  "data/releases.yaml": "e0f9c4db79dd2349c941dc463b925dc8ae4a10ef2ee1d60f1f9d80060ec216b7",
-  "design-system.css": "42e6dd595e967ee9ca483491443910a78cc29582f41fa65daeeb1a044a0d1b08",
+  "data/releases.yaml": "cab0de1b000ca554ed4afcbd8a452e1a06c649aa4954c35430aef200c5384ed4",
   "hta/NECA_PV-2023-10.pdf": "c2a70b5ca9121872e13404b15b25b386e80de76e20aae50e59d330700d4dff5f",
   "hta/NECA_PV-2023-13.pdf": "ca021733572b92bc100bd3c4d00c99d6195586bcb2b6515b3c1c4eb7621ffc54",
   "hta/NECA_PV-2024-2.pdf": "bb9d565f87370987c4fcf7dcbba23ab16ad040f68eab5ac1062b987f85bacbb5",
@@ -270,9 +281,9 @@
   "img/viewer/silla-pinedx-measurements.jpg": "84447264012c901f79d9add274fd9c6ddf11172168c6ffa5b908ec89adbdb38a",
   "img/viewer/talos-anrisk-report.jpg": "f654148ac66a776ae704a1bcad1062c17d42556b43c6117535a9a95a808c5437",
   "img/viewer/xaimed-dl-fas-viewer.jpg": "1f679f443d0e3eecc6bf66126666dccef5414d6a5296f593db6542046b61630a",
-  "index.html": "21e2ebbab1421a3a6c5395b7a7cf3c7508fcebe6d52d3503db070290f841549a",
+  "index.html": "6e586892f423585aacf0290fcb22d7a129e045d564ff40781684928a08f1f166",
   "kt.css": "5e2311f7cda70bca313187db5b3745c7482118e26386ab05b106d58a4e898467",
-  "kt.js": "784183c26991252d7aa33955dd2fae31297c16c3606bf3c9eb8960fbbfce17ba",
+  "kt.js": "4b05be4d8ea257dec098b7a3d5f313d8e3ee16f9a8ac120b83f9bb4ff329b4e3",
   "mfds/256_25-184.pdf": "c679fa3b8c4304e839853ec72a73308df6a87118de3c9a11613f7e98e103b05d",
   "mfds/309_24-22.pdf": "2def070b15991dc20673d7badccc31e9f40d18e9dd36f734a8081b5ffd7f8cec",
   "mfds/309_24-22_mechanism.pdf": "6bc46754aa4f114fdaf0c0ea8c11478debb7f5301b62a1d1189fe716a04c7b80",
@@ -318,8 +329,8 @@
   "reports/9003-10000-1.pdf": "bd9a2457deffe1026beb5cc4f185c5dd9e8cf9d2fe04385fd9f633d7fd712f93",
   "reports/941-1001-1.pdf": "98b6f6588460fb9c157b69a228c2d453b636144e122e13596e17df1d80f5e891",
   "scripts/knowledge.py": "144b1732e5fff51652f49c9a5bdabf3861bd1595fd9918e8769de0b043a5da37",
-  "scripts/releases.py": "880135ebda1ba26f2e71677552c6e4a58dc2e68b0981b79d32c5b2a296a8e74f",
-  "ui.js": "4932a622c042919f4d980b346f3e64f37a2f89924654a498527312296fd3a7d9",
-  "updates.js": "9c3eb37ae18f2af0d38fce483d5838a5391e681f62eac98a5a3f8bea7d7d3e7a"
+  "scripts/releases.py": "6fbe624c3fe1f0cd22184cbf78250c7ef32832f4a31ce15a105990996c51f5d5",
+  "updates.css": "1aa0da9ea97fd5320aa06fd038aa58916681d291a6577305f42028e5d574dfe4",
+  "updates.js": "df6236ba473040b88cbd3c07392f9fb4fcad78bb8e55bb48f1adc2f222f08082"
  }
 }

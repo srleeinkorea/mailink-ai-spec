@@ -19,3 +19,5 @@ async function initializeUpdates(){
  const previous=releaseStorage('mailink-release-read');if(releaseManifest&&previous&&previous!==releaseManifest.version&&releaseStorage('mailink-release-notified')!==releaseManifest.version)showUpdates();
  addEventListener('storage',e=>{if(e.key==='mailink-release-read')renderUpdateButton();});
 }
+document.addEventListener('DOMContentLoaded',initializeUpdates,{once:true});
+document.addEventListener('keydown',e=>{if(e.key!=='Tab')return;const d=document.getElementById('updatesDialog');if(!d?.open)return;const f=[...d.querySelectorAll('button:not([disabled]),a[href],summary')].filter(x=>x.getClientRects().length);if(!f.length)return;if(!d.contains(document.activeElement)||(!e.shiftKey&&document.activeElement===f.at(-1))){e.preventDefault();f[0].focus();}else if(e.shiftKey&&document.activeElement===f[0]){e.preventDefault();f.at(-1).focus();}},true);

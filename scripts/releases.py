@@ -8,7 +8,7 @@ def build():
     try:previous=json.loads(previous_path.read_text(encoding='utf-8'))
     except (OSError,ValueError):previous={}
     # Include rendered data and published media. The manifest itself is excluded.
-    files=['index.html','kt.js','kt.css','design-system.css','ui.js','updates.js','products.json','data/knowledge_graph.json','data/releases.yaml','scripts/knowledge.py','scripts/releases.py']
+    files=['index.html','kt.js','kt.css','updates.css','updates.js','products.json','data/knowledge_graph.json','data/releases.yaml','scripts/knowledge.py','scripts/releases.py']
     for folder in ('img','reports','mfds','hta','catalogs'):
         files += [f.relative_to(ROOT).as_posix() for f in (ROOT/folder).rglob('*') if f.is_file()]
     h=hashlib.sha256()
