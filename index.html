@@ -507,7 +507,7 @@ footer{background:var(--sec);border-top:1px solid var(--line)}
 <script src="journals.js?v=20261217"></script>
 <script src="paper_notes.js?v=20261217"></script>
 <script src="mfds_docs.js?v=20261217"></script>
-<script src="kt.js?v=20261217-v10"></script>
+<script src="kt.js?v=20261217-v11"></script>
 <script>
 const CATS=["흉부","유방","심혈관","신경","안과","근골격","영상 처리","검진 데이터"];
 const LV={A:"다기관·전향/독립 검증",B:"논문·외부 검증",C:"규제자료·소규모 연구",D:"회사 발표·보도 위주",E:"성능 근거 미확인"};
@@ -1165,7 +1165,7 @@ function compare(){
   if(L.length<2){app.innerHTML=`<div class="wrap"><div class="ph"><h1>제품 비교</h1><p>목록에서 2개 이상 선택하세요 (최대 4개).</p></div><a href="#/">← 목록으로</a></div>`;return}
   const R=[["Spec"],["입력 데이터",p=>p.general.input_data],["입력 형식",p=>p.technical.input_format],["출력",p=>p.technical.output],["처리 시간",p=>p.technical.processing_time],["대상 인구",p=>p.technical.population],["학습 데이터",p=>[p.technical.training_n,p.technical.training_yr&&`(${p.technical.training_yr}년 자료)`].filter(has).join(" ")],...(L.some(p=>has(p.technical.training_asof))?[["학습 데이터 수집 기간",p=>p.technical.training_asof]]:[]),["학습 데이터 참고",p=>(p.technical.limits||{}).training],
     ["임상 근거"],["근거 수준",p=>lvBadge(lvOf(p))+" "+LV[lvOf(p)],1],["AUROC",p=>M(p).auroc],["Sensitivity",p=>M(p).sens!=null?M(p).sens+"%":null],["Specificity",p=>M(p).spec!=null?M(p).spec+"%":null],["기타 지표",p=>M(p).other],["대표 성능",p=>p.evidence.headline],["연구·자료 수",p=>String(nStudies(p))],
-    ["대상"],["대상부위",p=>p.general.body_part],["질환/상태",p=>p.general.disease],["식약처 허가 구분",p=>p.regulatory.kr_status],["급여화",p=>(p.regulatory.reimb||{}).type]];
+    ["대상"],["대상부위",p=>p.general.body_part],["질환/상태",p=>p.general.disease],["식약처 허가 구분",p=>p.regulatory.kr_status],["급여화",p=>ktNoReimb(p)||p.regulatory.reimb.type]];
   app.innerHTML=`<div class="wrap"><div class="crumb"><a href="#/">마이링크 연동 AI</a> / 비교</div><div class="ph" style="padding-top:10px"><h1>${L.length}개 제품 비교</h1></div>
     <div class="tbl ctbl"><table style="min-width:${200+L.length*220}px"><thead><tr><th></th>${L.map(p=>`<th style="text-transform:none;font-size:14px;color:var(--fg)"><a href="#/p/${p.id}">${esc(p.product)}</a><div style="font-weight:400;color:var(--fg3);font-size:12px">${esc(p.vendor)}</div></th>`).join("")}</tr></thead>
     <tbody>${R.map(([l,f,raw])=>f?`<tr><td class="l">${l}</td>${L.map(p=>`<td>${raw?f(p):val(f(p))}</td>`).join("")}</tr>`:`<tr class="g"><td colspan="${L.length+1}">${l}</td></tr>`).join("")}</tbody></table></div></div>`;

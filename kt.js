@@ -138,11 +138,13 @@ function ktClinicalDocs(p){
  if(!D.length&&/비해당/.test(p.regulatory.kr_status||''))return '<p class="ius">의료기기 비해당 제품의 건강관리 관련 연구입니다. 의료기기 허가 임상자료와 구분됩니다.</p>';
  return `<div class="clinical-docs" id="s-clinical"><h4>임상시험 결과·제출 임상자료</h4>${D.length?'<p class="ius">문서별 주요 결과와 공개 평가보고서의 해당 페이지입니다. 제출 임상시험 결과보고서 전체 원문과 구분됩니다.</p>':'<p class="ius">제품과 허가번호가 일치하는 공개 임상시험 결과보고서 원문·요약: 확인 필요</p>'}${D.map(x=>`<article class="clinical-document"><span class="ius">${esc(x.type)}</span><h5>${esc(x.title)}</h5><p>대상: ${ktText(x.target)}${x.design?' · '+ktText(x.design):''}</p><p><b>주요 결과</b> ${ktText(x.result)}</p><button class="pdfb" type="button" data-pdf="${esc(x.file)}#page=${x.page}" data-pdft="${esc(x.title)} · ${x.page}${x.end_page?'~'+x.end_page:''}쪽">결과 원문 ${x.page}${x.end_page?'~'+x.end_page:''}쪽 보기</button> <button class="pdfb" type="button" data-pdf="${esc(x.file)}" data-pdft="${esc(x.source)} 전체 공개 평가보고서">공개 평가보고서 전체 보기</button><div class="ius">출처: ${esc(x.source)} · ${esc(x.note||'제출보고서 전체 원문은 미확보입니다.')}</div></article>`).join('')}</div>`;
 }
+/* 급여 자료가 없는 제품은 구분만 표시하고 사용기간·가격·고시·보고서 칸은 만들지 않는다. */
+function ktNoReimb(p){const t=p.regulatory.reimb?.type||'';return /해당 없음/.test(t)?'해당 없음':!t||/미확인/.test(t)?'미확인':'';}
 function ktAccess(p){
- const r=p.regulatory,b=r.reimb||{},g=b.gongpyo||{};
- return `<div class="kt-reg-badges">${ktBadges(p)}</div>${kv([['식약처 구분',r.kr_status],['식약처 등급·번호',r.mfds||'확인 필요'],['식약처 제출문서·공개자료',(/비해당/.test(r.kr_status||'')?'의료기기 비해당':mfdsDocuments(p))+(p.evidence.clinical_documents?.length?`<a href="#" data-jump="clinical">제출 임상자료 공개 요약 ${p.evidence.clinical_documents.length}건 · 주요 결과·원문 보기 →</a>`:''),1],['CE',regulatoryHtml(r,'ce')||'확인 필요',1],['FDA',regulatoryHtml(r,'fda')||'확인 필요',1]])}
- <h3>급여·사용 조건</h3>${kv([['급여 구분',b.type||'확인 필요'],['사용기간',b.period||(/해당 없음/.test(b.type||'')?'해당 없음':'확인 필요')],['가격',hiraPriceHtml(b.price)||'확인 필요',1]])}
- <details class="kt-fold"><summary>고시 전문·사용대상·평가보고서</summary>${kv([['고시번호',b.notice||r.hta_report?.notice||'확인 필요'],['고시 참고',b.note],...Object.entries(g).map(([k,v])=>[k,Array.isArray(v)?v.join('\n'):v])])}${r.hta_report?htaBtn(r.hta_report,p,'신의료기술평가보고서 전체 보기'):''}${b.pdf?`<button class="pdfb" type="button" data-pdf="${esc(b.pdf)}#page=${b.page||1}" data-pdft="${esc(p.product)} · 고시·평가결과">고시·평가결과 원문 보기</button>`:''}${b.url?` <a href="${esc(b.url)}" target="_blank" rel="noopener">공식 출처 ↗</a>`:''}${kv([['허가 확인 메모',[r.reg_note,r.fda_note].filter(has).join(' · ')],['기타 해외 등록',r.overseas||r.other],['출시 시기',p.market?.on_market_since]])}</details>`;
+ const r=p.regulatory,b=r.reimb||{},g=b.gongpyo||{},none=ktNoReimb(p);
+ return `<div class="kt-reg-badges">${ktBadges(p)}</div>${kv([['식약처 구분',r.kr_status],['식약처 등급·번호',r.mfds||'확인 필요'],['식약처 제출문서·공개자료',(/비해당/.test(r.kr_status||'')?'의료기기 비해당':mfdsDocuments(p))+(p.evidence.clinical_documents?.length?`<a href="#" data-jump="clinical">제출 임상자료 공개 요약 ${p.evidence.clinical_documents.length}건 · 주요 결과·원문 보기 →</a>`:''),1],['CE',regulatoryHtml(r,'ce')||'확인 필요',1],['FDA',regulatoryHtml(r,'fda')||'확인 필요',1],...(none?[['기타 해외 등록',r.overseas||r.other]]:[])])}
+ <h3>급여·사용 조건</h3>${none?kv([['급여 구분',`<span>${none}</span>`,1]]):`${kv([['급여 구분',b.type||'확인 필요'],['사용기간',b.period||(/해당 없음/.test(b.type||'')?'해당 없음':'확인 필요')],['가격',hiraPriceHtml(b.price)||'확인 필요',1]])}
+ <details class="kt-fold"><summary>고시 전문·사용대상·평가보고서</summary>${kv([['고시번호',b.notice||r.hta_report?.notice||'확인 필요'],['고시 참고',b.note],...Object.entries(g).map(([k,v])=>[k,Array.isArray(v)?v.join('\n'):v])])}${r.hta_report?htaBtn(r.hta_report,p,'신의료기술평가보고서 전체 보기'):''}${b.pdf?`<button class="pdfb" type="button" data-pdf="${esc(b.pdf)}#page=${b.page||1}" data-pdft="${esc(p.product)} · 고시·평가결과">고시·평가결과 원문 보기</button>`:''}${b.url?` <a href="${esc(b.url)}" target="_blank" rel="noopener">공식 출처 ↗</a>`:''}${kv([['허가 확인 메모',[r.reg_note,r.fda_note].filter(has).join(' · ')],['기타 해외 등록',r.overseas||r.other],['출시 시기',p.market?.on_market_since]])}</details>`}`;
 }
 function ktEvidence(p){
  const f=p.technical.perf||{},m=M(p),refs=f.refs||[];
@@ -153,6 +155,7 @@ function ktEvidence(p){
 }
 function ktPending(p){
  const items=[...(p.verification_needed||[])],r=p.regulatory;
+ if(ktNoReimb(p))items.push(...[r.reg_note,r.fda_note].filter(has));
  if(!/비해당/.test(r.kr_status||'')){
   if(ktStatus(p,'CE')==='미확인')items.push('CE: 해당 제품·모델의 인증번호 및 인증 범위 확인 필요');
   if(ktStatus(p,'FDA')!=='보유')items.push(ktStatus(p,'FDA')==='별도 품목'?'FDA: 별도 품목의 자료만 확인됨. 현재 연동 제품·버전과의 동일성 확인 필요':'FDA: 해당 제품의 공식 등록번호·원문 확인 필요');
