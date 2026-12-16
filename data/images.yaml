@@ -778,12 +778,14 @@
     source: 딥카디오 SmartECG-EF 카탈로그 · 인천 국산의료기기 교육훈련지원센터 게시
     source_url: https://kmdet.or.kr/common/promo/promo_file_down.php?op_idx=24
     asset_url: https://kmdet.or.kr/common/promo/promo_file_down.php?op_idx=24
+    pdf: catalog/deepcardio_SmartECG-EF_catalog.pdf
     captured_at: '2026-12-14'
   - file: 1-catalog-workflow.webp
     caption: SmartECG-EF · 제조사 카탈로그의 도입·검사 흐름 설명
     source: 딥카디오 SmartECG-EF 카탈로그 · 인천 국산의료기기 교육훈련지원센터 게시
     source_url: https://kmdet.or.kr/common/promo/promo_file_down.php?op_idx=24
     asset_url: https://kmdet.or.kr/common/promo/promo_file_down.php?op_idx=24
+    pdf: catalog/deepcardio_SmartECG-EF_catalog.pdf
     captured_at: '2026-12-14'
 '309':
   file: viewer/deepcardio-af-risk-report.jpg
@@ -810,12 +812,14 @@
     source: 딥카디오 SmartECG-AFrisk 카탈로그 · 인천 국산의료기기 교육훈련지원센터 게시
     source_url: https://kmdet.or.kr/common/promo/promo_file_down.php?op_idx=23
     asset_url: https://kmdet.or.kr/common/promo/promo_file_down.php?op_idx=23
+    pdf: catalog/deepcardio_SmartECG-AFrisk_catalog.pdf
     captured_at: '2026-12-14'
   - file: 309-catalog-workflow.webp
     caption: SmartECG-AF risk · 제조사 카탈로그의 도입·검사 흐름 설명
     source: 딥카디오 SmartECG-AFrisk 카탈로그 · 인천 국산의료기기 교육훈련지원센터 게시
     source_url: https://kmdet.or.kr/common/promo/promo_file_down.php?op_idx=23
     asset_url: https://kmdet.or.kr/common/promo/promo_file_down.php?op_idx=23
+    pdf: catalog/deepcardio_SmartECG-AFrisk_catalog.pdf
     captured_at: '2026-12-14'
 '653':
   file: viewer/deepcardio-cv-risk-report.jpg
