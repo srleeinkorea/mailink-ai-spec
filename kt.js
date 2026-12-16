@@ -102,7 +102,7 @@ function ktIntro(p){const H=(p.evidence.highlights||[]).map(h=>(h.doi||'').toLow
  const hi=s=>{const i=H.indexOf((s.doi||'').toLowerCase());return i<0?99:i},ind=s=>typeof indep==='function'&&indep(s)?0:1;
  return [...ktPapers(p)].sort((a,b)=>hi(a)-hi(b)||ind(a)-ind(b)||(rank[a.design_type]??4)-(rank[b.design_type]??4)||ktN(b)-ktN(a)||Number(b.year||0)-Number(a.year||0));}
 function ktMetricOf(s){const t=String(s.result||'');const m=t.match(/(AUROC|AUC|민감도|특이도|정확도|Sensitivity|Specificity|F1|NPV|PPV|ICC|MAE|오즈비|HR)[^0-9]{0,12}(\d+(\.\d+)?\s*%?)/i);return m?`${m[1].replace(/^AUC$/i,'AUROC')} ${m[2]}`:'';}
-function ktDash(p){
+function ktDash(p,perf){
  const S=ktPapers(p),O=ktOther(p),f=p.technical.perf||{},tiles=f.tiles||[],l=lvOf(p);
  const yrs=S.map(s=>parseInt(s.year)).filter(Boolean),ind=S.filter(s=>typeof indep==='function'&&indep(s)).length;
  const pro=S.filter(s=>['META','RCT','PRO'].includes(s.design_type)).length,mx=Math.max(0,...S.map(ktN));
@@ -111,7 +111,8 @@ function ktDash(p){
  const kpi=(v,t)=>`<div><b>${v}</b><span>${t}</span></div>`;
  return `<div class="evdash">
   <div class="evk">${kpi(lvBadge(l),'근거 수준')}${kpi(S.length,'동료심사 논문')}${kpi(ind,'독립·외부 검증')}${kpi(pro,'메타·RCT·전향')}${kpi(mx?mx.toLocaleString():'—','최대 표본')}${kpi(yrs.length?Math.min(...yrs)+'–'+Math.max(...yrs):'—','출판 연도')}${kpi(O.length,'기타 자료')}</div>
-  <div class="evg" style="grid-template-columns:1fr">
+  <div class="evg"${perf?'':' style="grid-template-columns:1fr"'}>
+   ${perf?`<div class="evc"><h4>성능 지표</h4><div class="kt-performance">${perf}</div></div>`:''}
    <div class="evc"><h4>연구 설계 분포</h4>${D.length?D.map(([t,n])=>`<div class="er"><span>${t}</span><div class="eb"><i style="width:${n/dm*100}%"></i></div><b>${n}</b></div>`).join(''):'<p class="ius">논문 없음</p>'}</div>
   </div>
  </div>`;}
@@ -174,9 +175,8 @@ function ktEvidence(p){
  const perf=`${ktMetrics(p)}${refs.map((x,i)=>`<p class="ius"><b>${i+1}. 지표 기준</b> ${ktText(x.t)} · ${x.url?`<a href="${esc(x.url)}" target="_blank" rel="noopener">${ktText(x.src)} ↗</a>`:ktText(x.src)}</p>`).join('')}${f.table?`<details class="kt-fold"><summary>질환별·항목별 성능</summary><div class="tbl"><table><thead><tr>${f.table.head.map(x=>`<th>${ktText(x)}</th>`).join('')}</tr></thead><tbody>${f.table.rows.map(row=>`<tr>${row.map(x=>`<td>${ktText(x)}</td>`).join('')}</tr>`).join('')}</tbody></table></div></details>`:''}${f.none?`<p>${ktText(f.none)}</p>`:''}${f.note?`<p class="ius">${ktText(f.note)}</p>`:''}${f.more?.length?`<details class="kt-fold"><summary>추가 성능·연구별 결과</summary>${f.more.map(x=>`<p>${ktText(x.t)}<br><span class="ius">${x.url?`<a href="${esc(x.url)}" target="_blank" rel="noopener">${ktText(x.src)} ↗</a>`:ktText(x.src)}</span></p>`).join('')}</details>`:''}${ktRanges(p)}`;
  const etc=`${O.length?`<details class="kt-fold other-materials"><summary>학회 초록·허가 자료·제조사 자료·보도·간접 연구 · ${O.length}건</summary>${ktPaperList(p,true)}</details>`:''}${ct.length?`<details class="kt-fold"><summary>등록 임상시험 · ${ct.length}건</summary>${ctBlock(ct)}</details>`:''}${e.notes?`<p class="ius">${ktText(e.notes)}</p>`:''}`;
  const sec=[
-  ['ev-dash','요약','논문 전체 기준',ktDash(p)],
+  ['ev-dash','요약','근거 수준 · 성능 지표 · 논문 구성',ktDash(p,perf)],
   ['ev-top','대표 논문',T.length?`${T.length}편`:'',T.length?ktTop3Html(p,T):`<p class="ius">동료심사 논문 미확인${O.length?` · 아래 기타 자료 ${O.length}건 참고`:''}</p>`,`${(window.KT_DECK_IDS||[]).includes(p.id)?`<button type="button" class="evx dkb" data-deck="${esc(p.id)}">Evidence Brief</button>`:''}${(window.KT_INTERNAL_IDS||[]).includes(p.id)?`<button type="button" class="evx dkb" data-deck="${esc(p.id)}i">내부용</button>`:''}${T.length?`<button type="button" class="evx" data-copy3="${esc(p.id)}">요약 복사</button>`:''}`],
-  ['ev-perf','성능 지표','',`<div class="kt-performance">${perf}</div>`],
   e.benefit?['ev-ben','주제별 임상적 유용성','AI 사용 전후 비교',ktBenefit(e.benefit)]:null,
   ['ev-docs','허가 임상자료','',ktClinicalDocs(p).replace('<h4>임상시험 결과·제출 임상자료</h4>','')],
   S.length?['ev-all','전체 논문',`${S.length}편 · ${[['META','메타분석'],['RCT','RCT'],['PRO','전향'],['RET','후향']].map(([k,t])=>[t,S.filter(s=>s.design_type===k).length]).filter(x=>x[1]).map(([t,n])=>t+' '+n).join(' · ')} · 대표 논문·독립 검증·설계·표본 순`,ktPaperList(p)]:null,

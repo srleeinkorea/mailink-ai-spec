@@ -165,3 +165,6 @@
 .rcf b{white-space:normal;line-height:1.25}
 .rcf b small{display:block}
 .rcf.rcx{min-height:18px;padding:0}
+/* 요약 대시보드 안 성능 지표 */
+.evdash .kt-metrics sup:not(:empty)::before{content:"기준 "}
+.evdash .kt-metrics sup{font-size:11px;color:var(--fg3)}
