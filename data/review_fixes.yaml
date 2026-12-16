@@ -873,7 +873,7 @@
       bg: 다른 품목 (SK Inc. Hyper Insight-ICH)
     'Deep learning based automatic detection algorithm for acute intracranial haemorrhage: a pivotal randomized clinical trial':
       dt: RET
-      n: 판독자 시험 296명(판독자 9명), 외부 검증 49,841명
+      n: 외부 검증 49,841명, 판독자 시험 296명(판독자 9명)
       design: 후향 · 다판독자 교차 판독 연구 (판독자 9명)
       result: 외부 검증 환자 단위 AUROC 0.992·민감도 94.4%·특이도 98.2%. AI 보조 시 정확도 94.7%→97.0%(p<0.0001), 민감도 94.4%→97.2%
       plain: 뇌출혈 AI를 외부 환자 49,841명과 판독자 9명으로 평가했습니다. AI 보조 시 판독 정확도가 94.7%에서 97.0%로 올랐습니다.
@@ -919,14 +919,14 @@
     venue: Diagnostic and Interventional Radiology
     year: 2025
     n: 뇌 CT 956건
-    design: 후향 · 단일기관 도입 전후 비교 (Hyper Insight-ICH v2.0.1)
+    design: 후향 · 단일기관 도입 전후 비교 (HyperInsight-ICH v2.0.1, 모델 SKH-BCH-001)
     result: 뇌출혈 판독 순서 중앙값 7.25→1.5번째로 단축(P<0.001). 정확도·민감도·특이도 차이 없음
     doi: 10.4274/dir.2025.253301
     pmid: '40622194'
     url: https://doi.org/10.4274/dir.2025.253301
-    bg: 같은 제조사의 다른 품목 (Hyper Insight-ICH)
+    product_used: SKH-BCH-001 (논문 표기 HyperInsight-ICH v2.0.1)
     plain: AI 도입 후 뇌출혈 환자의 CT를 더 먼저 읽게 됐습니다(중앙값 7.25번째→1.5번째). 판독 정확도는 변하지 않았습니다.
-    expert: 연동 제품이 아닌 Hyper Insight-ICH를 사용한 연구입니다.
+    expert: 논문은 제품명을 HyperInsight-ICH v2.0.1로 적었지만, 그림 4의 AI 화면에 표시된 모델명은 국내 허가 모델과 같은 SKH-BCH-001입니다. 단일기관의 도입 전후 비교이며 판독 정확도는 달라지지 않았습니다.
 '686':
   update:
     안저 사진 딥러닝 죽상경화 점수(DL-FAS) 개발:

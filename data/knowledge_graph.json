@@ -3135,7 +3135,7 @@
    "venue": "Diagnostic and Interventional Radiology",
    "doi": "10.4274/dir.2025.253301",
    "source_id": "src_3fb54e3286a07b6e",
-   "material_type": "background"
+   "material_type": "paper"
   },
   "study_fe2c00e2ae6ebba4": {
    "id": "study_fe2c00e2ae6ebba4",
@@ -5916,7 +5916,7 @@
    "product_id": "493",
    "study_id": "study_f43e7bc8be3fe1ed",
    "result": "외부 검증 환자 단위 AUROC 0.992·민감도 94.4%·특이도 98.2%. AI 보조 시 정확도 94.7%→97.0%(p<0.0001), 민감도 94.4%→97.2%",
-   "sample": "판독자 시험 296명(판독자 9명), 외부 검증 49,841명",
+   "sample": "외부 검증 49,841명, 판독자 시험 296명(판독자 9명)",
    "condition": "후향 · 다판독자 교차 판독 연구 (판독자 9명)",
    "version": null,
    "limitations": "환자를 무작위 배정한 임상시험이 아니라 판독 순서를 무작위화한 후향 판독 연구입니다. 영상의학과 신경전문의군의 향상은 유의하지 않았습니다.",
@@ -5941,9 +5941,9 @@
    "study_id": "study_3fb54e3286a07b6e",
    "result": "뇌출혈 판독 순서 중앙값 7.25→1.5번째로 단축(P<0.001). 정확도·민감도·특이도 차이 없음",
    "sample": "뇌 CT 956건",
-   "condition": "후향 · 단일기관 도입 전후 비교 (Hyper Insight-ICH v2.0.1)",
+   "condition": "후향 · 단일기관 도입 전후 비교 (HyperInsight-ICH v2.0.1, 모델 SKH-BCH-001)",
    "version": null,
-   "limitations": "연동 제품이 아닌 Hyper Insight-ICH를 사용한 연구입니다.",
+   "limitations": "논문은 제품명을 HyperInsight-ICH v2.0.1로 적었지만, 그림 4의 AI 화면에 표시된 모델명은 국내 허가 모델과 같은 SKH-BCH-001입니다. 단일기관의 도입 전후 비교이며 판독 정확도는 달라지지 않았습니다.",
    "conflicts": null,
    "source_id": "src_3fb54e3286a07b6e"
   },

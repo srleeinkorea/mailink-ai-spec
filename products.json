@@ -12884,7 +12884,7 @@
     }
    },
    "evidence": {
-    "papers": 2,
+    "papers": 3,
     "hair_url": null,
     "level": "B",
     "headline": "외부 검증 49,841명 AUROC 0.992 · AI 보조 시 정확도 94.7%→97.0% (npj Digit Med 2023)",
@@ -12936,7 +12936,7 @@
       "pmid": "37029272",
       "biblio_checked": "2026-12-15",
       "dt": "RET",
-      "n": "판독자 시험 296명(판독자 9명), 외부 검증 49,841명",
+      "n": "외부 검증 49,841명, 판독자 시험 296명(판독자 9명)",
       "rt": "CLN",
       "subj": "판독 시험 296명 (아주대병원·서울대병원), 외부 검증 49,841명 (AI Hub 공개 자료)",
       "method": "의사 9명이 AI 보조 유무로 교차 판독. 별도로 AI 단독 성능을 외부 자료에서 확인",
@@ -12988,22 +12988,22 @@
       "venue": "Diagnostic and Interventional Radiology",
       "year": 2025,
       "n": "뇌 CT 956건",
-      "design": "후향 · 단일기관 도입 전후 비교 (Hyper Insight-ICH v2.0.1)",
+      "design": "후향 · 단일기관 도입 전후 비교 (HyperInsight-ICH v2.0.1, 모델 SKH-BCH-001)",
       "result": "뇌출혈 판독 순서 중앙값 7.25→1.5번째로 단축(P<0.001). 정확도·민감도·특이도 차이 없음",
       "doi": "10.4274/dir.2025.253301",
       "pmid": "40622194",
       "url": "https://doi.org/10.4274/dir.2025.253301",
-      "bg": "같은 제조사의 다른 품목 (Hyper Insight-ICH)",
       "plain": "AI 도입 후 뇌출혈 환자의 CT를 더 먼저 읽게 됐습니다(중앙값 7.25번째→1.5번째). 판독 정확도는 변하지 않았습니다.",
-      "expert": "연동 제품이 아닌 Hyper Insight-ICH를 사용한 연구입니다.",
+      "expert": "논문은 제품명을 HyperInsight-ICH v2.0.1로 적었지만, 그림 4의 AI 화면에 표시된 모델명은 국내 허가 모델과 같은 SKH-BCH-001입니다. 단일기관의 도입 전후 비교이며 판독 정확도는 달라지지 않았습니다.",
       "biblio_checked": "2026-12-15",
-      "material_type": "background",
+      "material_type": "paper",
       "design_type": "RET",
       "knowledge_ids": {
        "study_id": "study_3fb54e3286a07b6e",
        "link_id": "study_link_4f1e2fa7094ba24b",
        "source_id": "src_3fb54e3286a07b6e"
-      }
+      },
+      "product_used": "SKH-BCH-001 (논문 표기 HyperInsight-ICH v2.0.1)"
      },
      {
       "title": "뇌 CT에서 뇌출혈 여부와 위치 진단을 보조하는 소프트웨어(SKH-BCH-001)의 유효성 평가 확증 임상시험",
@@ -13244,6 +13244,21 @@
       "l": "3cm 미만 병변 288명의 후향 판독 실험",
       "src": "Scientific Reports 2024",
       "title": "Improved differentiation of cavernous malformation and acute intraparenchymal hemorrhage on CT using an AI algorithm"
+     },
+     {
+      "doi": "10.4274/dir.2025.253301",
+      "t": "뇌출혈 CT를 먼저 판독",
+      "r": [
+       [
+        "뇌출혈 CT 판독 순서(중앙값)",
+        "7.25번째",
+        "1.5번째"
+       ]
+      ],
+      "m": "판독 목록에 출혈 확률을 함께 보여 주어 응급 환자의 CT를 먼저 읽는 데 도움",
+      "l": "단일기관 도입 전후 비교. 판독 정확도는 차이 없음",
+      "src": "Diagnostic and Interventional Radiology 2025",
+      "title": "Impact of a computed tomography-based artificial intelligence software on radiologists' workflow for detecting acute intracranial hemorrhage"
      }
     ],
     "clinical_documents": [
