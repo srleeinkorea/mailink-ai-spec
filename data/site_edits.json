@@ -1,1 +1,9 @@
-[]
+[
+ {
+  "route": "#/p/531",
+  "path": "div:nth-of-type(1)>section:nth-of-type(1)>dl:nth-of-type(1)>dd:nth-of-type(5)",
+  "orig": "Swin-Large 기반 다중 질환 분류 + Grad-CAM 시각화 ?출처: 논문 (AAAI 2026, REMEDIS) ↗한계점REMEDIS 논문 기준. 제품과 같은 시스템인지 미확인",
+  "html": "<div><div class=\"sv\"><span class=\"gl\" tabindex=\"0\" data-tip-t=\"Swin-Large\" data-tip=\"사진을 작은 창으로 나누어 보고 창 사이의 관계까지 파악하는 대형 영상 AI\">Swin-Large</span> 기반 다중 질환 분류 + <span class=\"gl\" tabindex=\"0\" data-tip-t=\"Grad-CAM\" data-tip=\"AI가 사진의 어느 부분을 보고 판단했는지 색으로 보여 주는 방법. 빨갈수록 중요하게 본 곳\">Grad-CAM</span> 시각화 <span class=\"gl ez\" tabindex=\"0\" role=\"button\" aria-label=\"알고리즘 설명 보기\" data-tip-t=\"알고리즘 설명\" data-tip=\"눈 안쪽 사진 한 장으로 여러 질환을 동시에 확인하고, AI가 어느 부위를 보고 판단했는지 색으로 표시합니다.\">?</span><div class=\"ius\">출처: <a href=\"https://doi.org/10.1609/aaai.v40i47.41470\" target=\"_blank\" rel=\"noopener\">논문 (AAAI 2026, REMEDIS) ↗</a></div></div></div>",
+  "at": "2026-12-16 06:24"
+ }
+]
