@@ -415,6 +415,40 @@ def main():
             blob = " ".join(str(x.get(k) or "") for x in t.get("training_src") or [] for k in ("v", "src", "url"))
             nums = re.findall(r"\d[\d,]{2,}\d", td)
             t["training_note"] = None if nums and all(n_ in blob for n_ in nums) else td
+    # 임상적 유용성(신의료기술평가보고서) 항목에 논문 출처 이름 붙이기: 등록된 연구의 학술지·연도
+    cite = {}
+    for p in products:
+        for s_ in p["evidence"].get("studies") or []:
+            if s_.get("doi") and s_.get("venue"):
+                y = str(s_.get("year") or "")
+                cite.setdefault(s_["doi"].lower(), s_["venue"] if y and y in str(s_["venue"]) else " ".join(x for x in (s_["venue"], y) if x))
+    for p in products:
+        for g in (p["evidence"].get("benefit") or {}).get("groups") or []:
+            for x in g.get("items") or []:
+                if x.get("doi") and x["doi"].lower() in cite:
+                    x["cite"] = cite[x["doi"].lower()]
+    # 제품별 대표 성능 (data/performance.yaml → Spec 'Performance', 목록 카드·근거 상자 지표)
+    perf = yaml.safe_load((ROOT / "data" / "performance.yaml").read_text(encoding="utf-8")) or {}
+    for p in products:
+        x = perf.get(str(p["id"]))
+        if not x:
+            continue
+        p["technical"]["perf"] = x
+        T = {t["k"]: t for t in x.get("tiles") or []}
+        main = [T[k] for k in ("AUROC", "민감도", "특이도") if k in T]
+        if main and len({t["r"] for t in main}) == 1:
+            ref = x["refs"][main[0]["r"] - 1]
+            num = lambda v: float(str(v).rstrip("%"))
+            m = p["evidence"].setdefault("metrics", {})
+            for k, key in (("AUROC", "auroc"), ("민감도", "sens"), ("특이도", "spec")):
+                if k in T:
+                    try:
+                        m[key] = num(T[k]["v"])
+                    except ValueError:
+                        pass
+            m["basis"] = f"{ref['t']} ({ref['src']})" + (f" · {x['note']}" if x.get("note") else "")
+            if ref.get("url"):
+                m["url"] = ref["url"]
     # '한눈에' 영역의 대표 논문. 등록된 연구와 DOI로 연결
     hl = yaml.safe_load((ROOT / "data" / "highlights.yaml").read_text(encoding="utf-8")) or {}
     for p in products:
