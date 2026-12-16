@@ -316,7 +316,24 @@ function ktMfdsDocs(p){
 }
 /* Web of Science 색인 배지. data/journal_wos.json(Clarivate Master Journal List 공개 검색) → journals.js wos */
 function ktWosOf(s){const v=String(s?.venue||'').replace(/\s+20\d\d$/,''),I=window.KT_JOURNALS?.items||{};return (I[v]||I[v==='PLoS ONE'?'PLOS ONE':'']||{}).wos||null;}
-function ktWos(s){const w=ktWosOf(s);if(!w)return '';const sc=/SCIE/.test(w);return ` <span class="wosb ${sc?'wos-scie':'wos-esci'}" title="Web of Science 색인: ${w.replace('+',' · ')} (Clarivate Master Journal List ${window.KT_JOURNALS?.wos_asof||''} 조회)">${sc?'SCIE':w}</span>`;}
+function ktIndexMeaning(code){
+ const D={
+  SCIE:'Science Citation Index Expanded · 자연과학·공학·의학 분야의 학술지를 평가·색인하는 Web of Science 핵심 컬렉션입니다. 흔히 말하는 SCI급의 대표적인 현재 색인입니다.',
+  SCI:'Science Citation Index · 과거에 사용되던 과학기술 분야 색인 명칭입니다. 현재 저널 정보에서는 통상 SCIE 여부를 확인합니다.',
+  SSCI:'Social Sciences Citation Index · 사회과학 분야 학술지를 평가·색인하는 Web of Science 핵심 컬렉션입니다.',
+  AHCI:'Arts & Humanities Citation Index · 예술·인문학 분야 학술지를 평가·색인하는 Web of Science 핵심 컬렉션입니다.',
+  ESCI:'Emerging Sources Citation Index · Web of Science의 등재 초기·신흥 학술지 컬렉션입니다. SCIE·SSCI·AHCI와는 구분해 표시합니다.',
+  SCOPUS:'Scopus · Elsevier가 운영하는 초록·인용 데이터베이스입니다. Web of Science 색인과는 별도의 데이터베이스입니다.',
+  KCI:'Korea Citation Index · 한국연구재단이 운영하는 국내 학술지 인용·색인 데이터베이스입니다.'
+ };
+ return D[code]||'학술지 색인 데이터베이스에 등재되었음을 뜻합니다. 등재 사실만으로 개별 논문의 연구 품질이 보장되는 것은 아닙니다.';
+}
+function ktWos(s){
+ const w=ktWosOf(s);if(!w)return '';
+ const codes=w.split('+'),sc=codes.includes('SCIE');
+ const tip=codes.map(k=>k+': '+ktIndexMeaning(k)).join('\n\n')+'\n\n조회 기준: Clarivate Master Journal List '+(window.KT_JOURNALS?.wos_asof||'기준일 미상')+'. 색인은 저널 단위 정보이며 논문 자체의 품질 등급은 아닙니다.';
+ return ` <span class="wosb ${sc?'wos-scie':'wos-esci'} gl" tabindex="0" data-tip-t="저널 색인: ${esc(w.replace('+',' · '))}" data-tip="${esc(tip)}" title="${esc(tip)}" aria-label="${esc('저널 색인 '+w+'. 마우스를 올리면 의미를 확인할 수 있습니다.')}">${sc?'SCIE':w}</span>`;
+}
 /* 저널명에 마우스를 올리거나 누르면 뜨는 저널 정보. 자체 점수를 만들지 않고 외부 지표만 나열한다. */
 function ktJcr(s){
  const q=s.jcr_quartile||s.jcr_q||null,field=s.jcr_category||s.jcr_field||null,year=s.jcr_year||null;
