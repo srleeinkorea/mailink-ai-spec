@@ -53,7 +53,24 @@
   "10.1001/jamanetworkopen.2022.29289": {
    "pmcid": "PMC9434361",
    "license": "cc by-nc-nd",
-   "oa": true
+   "oa": true,
+   "license_xml": "open access (license text)",
+   "figs": [
+    {
+     "label": "Figure 1.",
+     "title": "Different Display Modes Available for the Artificial Intelligence Output",
+     "caption": "Shown are the color heat map (A), grayscale contour map (B), combined map (C), and single-color map (D).",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9434361.1/jamanetwopen-e2229289-g001.jpg"
+    },
+    {
+     "label": "Figure 2.",
+     "title": "Receiver Operating Characteristic Curves of a Deep-Learning Artificial Intelligence (AI) Algorithm for the Target Findings and Comparison Against the Reader Performance",
+     "caption": "Graphs show data for nodules (A), pleural effusions (B), pneumonia (C), and pneumothorax (D). Diagonal lines denote lines of regression. A indicates attending radiologist; F, fellow; R, resident.",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9434361.1/jamanetwopen-e2229289-g002.jpg"
+    }
+   ],
+   "url": "https://europepmc.org/article/PMC/PMC9434361",
+   "cite": "Ahn et al., JAMA Network Open 2022"
   },
   "10.1001/jamanetworkopen.2024.37402": {
    "pmcid": "PMC11450515",
@@ -106,12 +123,42 @@
   "10.1001/jamaoncol.2020.3321": {
    "pmcid": "PMC7453345",
    "license": null,
-   "oa": false
+   "oa": false,
+   "pmc_s3": false
   },
   "10.1002/hbm.25406": {
    "pmcid": "PMC8127157",
    "license": "cc by-nc-nd",
-   "oa": true
+   "oa": true,
+   "license_xml": "cc by-nc-nd",
+   "figs": [
+    {
+     "label": "FIGURE 1",
+     "title": "",
+     "caption": "SMwI (susceptibility map‐weighted imaging) and NM‐MRI (neuromelanin‐sensitive imaging) templates derived from healthy subjects. All images are displayed using the radiological convention. The SMwI template overlaid with the NM‐MRI template shows that the hyperintense areas in the NM‐MRI are partially overlapped by the posteromedial aspect of the hypointense areas in SMwI above the lower pole of the red nucleus (the areas in pink are those from the hyperintense substantia nigra on the NM‐MRI template). The overlap is smaller below the lower pole of the red nucleus, where the hyperintense areas on the NM‐MRI template are located in the nigral hyperintensity between the two hypointense layers",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8127157.1/HBM-42-2823-g004.jpg"
+    },
+    {
+     "label": "FIGURE 2",
+     "title": "",
+     "caption": "All images above are resampled perpendicular to the midbrain axis. A voxelwise analysis of neuromelanin‐sensitive imaging between early‐stage IPD patients and healthy subjects reveals two separate areas with significant statistical difference (a corrected p value <.05) in the substantia nigra (overlaid on SMwI [upper row] and NM‐MRI templates [lower row]). All images are displayed using the radiological convention",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8127157.1/HBM-42-2823-g002.jpg"
+    },
+    {
+     "label": "FIGURE 3",
+     "title": "",
+     "caption": "All images are resampled perpendicular to the midbrain axis. A voxelwise analysis of neuromelanin‐sensitive imaging between early‐stage IPD patients and healthy subjects reveals two separate areas with significant statistical difference (a corrected p value <.05) in the substantia nigra (overlaid on the SMwI [upper row]). The nigrosome 1 (orange dotted ovals) and nigrosome 2 (yellow dotted ovals) regions are overlaid on the SMwI template (lower row) in accordance with previous study (Massey et al., 2017). The oculomotor nerve (CN III) is indicated by arrowheads. All images are displayed using the radiological convention",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8127157.1/HBM-42-2823-g001.jpg"
+    },
+    {
+     "label": "FIGURE 4",
+     "title": "",
+     "caption": "All images above are resampled parallel to the midbrain axis. A voxelwise analysis of SMwI between early‐stage IPD patients and healthy subjects reveals two separate areas with significant statistical difference (a corrected p value <.05) in the substantia nigra (overlaid on the SMwI template [left in the upper row]). These areas of group difference on SMwI are slightly greater than those on NM‐MRI (right in the upper row), including the areas showing group difference on NM‐MRI. Also seen is that the area on the left is larger than that on the right, which is similarly noted on NM‐MRI. The areas showing group difference on SMwI are slightly larger than the presumed nigrosome 1 and nigrosome …",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8127157.1/HBM-42-2823-g005.jpg"
+    }
+   ],
+   "url": "https://europepmc.org/article/PMC/PMC8127157",
+   "cite": "Sung et al., Human Brain Mapping 2021"
   },
   "10.1002/jum.70439": {
    "pmcid": null,
@@ -121,7 +168,36 @@
   "10.1007/s00259-024-06948-8": {
    "pmcid": "PMC11754321",
    "license": "cc by-nc-nd",
-   "oa": true
+   "oa": true,
+   "license_xml": "cc by-nc-nd",
+   "figs": [
+    {
+     "label": "Fig. 1",
+     "title": "",
+     "caption": "Correlations between AI-CACac and stress MBF, rest MBF, and MFR. AI-CACac showed negative correlations with stress MBF (A) and MFR (C). However, no correlation was observed between the AI-CACac and resting MBF (B). AI-CACac, coronary artery calcium measured by artificial intelligence on attenuation correction computed tomography; MBF, myocardial blood flow; MFR, myocardial flow reserve",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11754321.1/259_2024_6948_Fig1_HTML.jpg"
+    },
+    {
+     "label": "Fig. 2",
+     "title": "",
+     "caption": "Prevalence of significant myocardial ischaemia according to AI-CACac. AI-CACac is associated with a significantly higher prevalence of impaired CFC (A) and significant ischaemia (B)",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11754321.1/259_2024_6948_Fig2_HTML.jpg"
+    },
+    {
+     "label": "Fig. 3",
+     "title": "",
+     "caption": "Correlation between AI-CACac and PET-defined CFC. AI-CACac > 10 (yellow dots) was more prevalent in patients with an impaired CFC (pink area). An impaired CFC corresponds to the area defined by the perpendicular lines of stress MBF < 1.82 mL/min/g and MFR < 2.38, as suggested by Gould et al. [13] CFC, coronary flow capacity; PET, positron emission tomography",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11754321.1/259_2024_6948_Fig3_HTML.jpg"
+    },
+    {
+     "label": "Fig. 4",
+     "title": "",
+     "caption": "Survival curves according to AI-CACac and CFC. Patients with AI-CACac > 10 (A) and impaired CFC (B) showed significantly worse MACE-free survival. MACE, major adverse cardiac event",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11754321.1/259_2024_6948_Fig4_HTML.jpg"
+    }
+   ],
+   "url": "https://europepmc.org/article/PMC/PMC11754321",
+   "cite": "Cho et al., European Journal of Nuclear Medicine and Molecular Imaging 2024"
   },
   "10.1007/s00330-019-06532-x": {
    "pmcid": null,
@@ -359,22 +435,48 @@
   "10.1007/s10278-022-00608-9": {
    "pmcid": "PMC9485384",
    "license": null,
-   "oa": false
+   "oa": false,
+   "pmc_s3": false
   },
   "10.1007/s10278-023-00863-4": {
    "pmcid": "PMC10501993",
    "license": null,
-   "oa": false
+   "oa": false,
+   "pmc_s3": false
   },
   "10.1007/s10278-024-01323-3": {
    "pmcid": "PMC12344022",
    "license": null,
-   "oa": false
+   "oa": false,
+   "pmc_s3": false
   },
   "10.1007/s11682-026-01176-0": {
    "pmcid": "PMC13337592",
    "license": "cc by-nc-nd",
-   "oa": true
+   "oa": true,
+   "license_xml": "cc by-nc-nd",
+   "figs": [
+    {
+     "label": "Fig. 1",
+     "title": "",
+     "caption": "Overview of the template-guided NM-MRI quantification pipeline. T1-weighted (T1w) and neuromelanin (NM) images undergo preprocessing, including denoising, bias field correction, and skull stripping. NM images are co-registered to T1w images, and T1w images are normalized to a study-specific template. In template space, regions of interest (ROI) are defined. The resulting transformation parameters are applied to NM images, and template-defined ROIs are propagated to individual space for quantitative NM analysis",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13337592.1/11682_2026_1176_Fig1_HTML.webp"
+    },
+    {
+     "label": "Fig. 2",
+     "title": "",
+     "caption": "Neuromelanin Metrics for Whole and Subregional SNpc. Between-group comparisons for (A) neuromelanin (NM) volume, (B) signal-to-noise ratio (SNR), and (C) contrast-to-noise ratio (CNR) in the whole and segmental substantia nigra pars compacta (SNpc). All p-values were calculated using ANCOVA or rank ANCOVA adjusted for age and sex, followed by post-hoc pairwise comparisons with the Bonferroni correction. Values from both sides of the SNpc were pooled for the analysis. Orange, sky blue, and pink indicate the HC, iRBD-CIT−, and iRBD-CIT+ groups, respectively. *p < 0.05, **p < 0.01, ***p < 0.001",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13337592.1/11682_2026_1176_Fig2_HTML.webp"
+    },
+    {
+     "label": "Fig. 3",
+     "title": "",
+     "caption": "Diagnostic performance for SNR in Whole and Subregional SNpc regions to differentiate 18F-FP-CIT PET abnormalities. The diagnostic performance of SNR in the SNpc is presented as the area under the curve (AUC) for distinguishing idiopathic rapid eye movement (REM) sleep behavior disorder (iRBD) from normal versus abnormal dopamine transporter (DaT) imaging. Analyses were stratified according to (A) bilateral PET abnormalities, (B) right-sided PET abnormalities, and (C) left-sided PET abnormalities",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13337592.1/11682_2026_1176_Fig3_HTML.webp"
+    }
+   ],
+   "url": "https://europepmc.org/article/PMC/PMC13337592",
+   "cite": "Kim et al., Brain Imaging and Behavior 2026"
   },
   "10.1007/s12350-022-02940-7": {
    "pmcid": "PMC9984313",
@@ -455,7 +557,42 @@
   "10.1016/j.ejro.2024.100629": {
    "pmcid": "PMC11732583",
    "license": "cc by-nc-nd",
-   "oa": true
+   "oa": true,
+   "license_xml": "open access (license text)",
+   "figs": [
+    {
+     "label": "Fig. 1",
+     "title": "",
+     "caption": "A 55-year-old female patient presented for a screening mammogram. A: The prior mammogram of the right breast cranio-caudal and medio-lateral oblique views was assigned normal by the radiologist, and AI marked the focal area at the upper outer quadrant that was given a percentage of malignant suspicion of 34 %. B: The present mammogram displayed a mass in the upper outer quadrant (the same area marked previously by AI), and this time the AI was more precise about the right breast-marked area to be cancer with an abnormality score of 91 %. The case proved to be right breast invasive ductal carcinoma.",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11732583.1/gr1.jpg"
+    },
+    {
+     "label": "Fig. 2",
+     "title": "",
+     "caption": "A 45-year-old female presented for a screening mammogram. Right breast ductal carcinoma in situ (solid, cribriform, and comedo with central necrosis) of intermediate grade. The stroma was desmoplastic and showed lymphatic infiltration pathologically proven in extremely dense breasts (ACR d). A: Prior mammogram of the right breast read by AI that targeted a large area that appeared normal by a color hue and suspicion scoring to be malignant of 58 %. B and C: A retrospective magnification view of the marked area at the right breast upper outer quadrant in the cranio-caudal (B) and medio-lateral oblique (C) views showed subtle faint grouped calcifications. D: The present mammogram showed eviden…",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11732583.1/gr2.jpg"
+    },
+    {
+     "label": "Fig. 3",
+     "title": "",
+     "caption": "A 62-year-old female presented for a screening mammogram. Right breast upper outer invasive ductal carcinoma grade II in predominantly fatty breast that was assigned negative at the prior mammogram by the radiologist. A: The upper outer quadrant of the right breast is marked by the AI algorithm with a very low score to be considered suspicious (17 %). B: The magnification view of the targeted area revealed no obvious abnormality. C: The present mammogram shows a dramatic increase in the AI scoring of the same area to reach 91 % confidence of cancer. D: The magnification view of the targeted area (arrow) displayed grouped faint microcalcifications and related focal tissue traction. E: The ult…",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11732583.1/gr3.jpg"
+    },
+    {
+     "label": "Fig. 4",
+     "title": "",
+     "caption": "A 47-year-old female presented for follow-up of a palpable right breast lump. A: The digital mammogram displayed a right breast lower inner circumscribed mass, which was previously proved to be an adenoma under follow-up. The prior mammogram was assigned benign by the radiologist, yet there was an ipsilateral upper outer quadrant area of subtle distortion overlooked by the radiologist and marked by AI, which was given a high abnormality score of 74 %. B: The present mammogram showed asymmetry and distortion (arrow) at the right breast upper outer quadrant, and the AI scoring percentage was raised to reach 96 % confidence that the abnormality was cancer. The right breast AI-detected upper out…",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11732583.1/gr4.jpg"
+    },
+    {
+     "label": "Fig. 5",
+     "title": "",
+     "caption": "A 46-year-old female patient presented for a screening mammogram in 2021 and a right breast lower inner palpable lump in 2022. A: Right breast lower inner asymmetry (arow) in prior mammogram that was not marked by AI as seen in (B). C: The present mammogram showed multiple indistinct masses (circle) that were not targeted by AI (D). E: Contrast-based mammogram confirming the presence of multifocal malignant-looking masses that were missed by AI and proved to be right breast lower inner mucinous carcinoma grade II, with mucoid stroma, minimal desmoplastic reaction, and mild lymphatic infiltrate.",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11732583.1/gr5.jpg"
+    }
+   ],
+   "url": "https://europepmc.org/article/PMC/PMC11732583",
+   "cite": "Mansour et al., European Journal of Radiology Open 2025"
   },
   "10.1016/j.fas.2024.09.003": {
    "pmcid": null,
@@ -475,7 +612,72 @@
   "10.1016/j.lana.2022.100388": {
    "pmcid": "PMC9904090",
    "license": "cc by-nc-nd",
-   "oa": true
+   "oa": true,
+   "license_xml": "open access (license text)",
+   "figs": [
+    {
+     "label": "Fig. 1",
+     "title": "",
+     "caption": "Flow diagram of study participants in mass screening and inclusion of participants in x-ray evaluation.",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9904090.1/gr1.jpg"
+    },
+    {
+     "label": "Fig. 2",
+     "title": "",
+     "caption": "Receiver operating characteristic (ROC) curves for CAD4v6, LunitTB and qXR.",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9904090.1/gr2.jpg"
+    },
+    {
+     "label": "Fig. 3",
+     "title": "",
+     "caption": "Specificity of LunitTB, by sociodemographic characteristics and risk factors. Shown are the predicted margins for specificity and 95% confidence intervals from a multivariable logistic regression, holding sensitivity at 90%.",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9904090.1/gr3.jpg"
+    },
+    {
+     "label": "Fig. 4",
+     "title": "",
+     "caption": "Sensitivity and specificity according to LunitTB score threshold, with the WHO sensitivity (dashed line) and specificity (dotted line) benchmarks (top) among individuals without (A) and with (B) previous TB. Distribution of LunitTB scores for participants without (C) or with (D) previous TB (bottom).",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9904090.1/gr4.jpg"
+    },
+    {
+     "label": "Fig. 5",
+     "title": "",
+     "caption": "Relationship between the bacillary load in the sputum and the performance of the algorithm through the stratification of the scores by the semiquantitative Xpert result.",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9904090.1/gr5.jpg"
+    },
+    {
+     "label": "Fig S1",
+     "title": "",
+     "caption": "",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9904090.1/figs1.jpg"
+    },
+    {
+     "label": "Fig S2",
+     "title": "",
+     "caption": "",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9904090.1/figs2.jpg"
+    },
+    {
+     "label": "Fig S3",
+     "title": "",
+     "caption": "",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9904090.1/figs3.jpg"
+    },
+    {
+     "label": "Fig S4",
+     "title": "",
+     "caption": "",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9904090.1/figs4.jpg"
+    },
+    {
+     "label": "Fig S5",
+     "title": "",
+     "caption": "",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9904090.1/figs5.jpg"
+    }
+   ],
+   "url": "https://europepmc.org/article/PMC/PMC9904090",
+   "cite": "Soares et al., Lancet Regional Health - Americas 2023"
   },
   "10.1016/j.lungcan.2022.01.002": {
    "pmcid": null,
@@ -551,17 +753,116 @@
   "10.1038/s41467-025-57469-3": {
    "pmcid": "PMC11885569",
    "license": "cc by-nc-nd",
-   "oa": true
+   "oa": true,
+   "license_xml": "cc by-nc-nd",
+   "figs": [
+    {
+     "label": "Fig. 1",
+     "title": "Study participant flow chart.",
+     "caption": "Between February 1, 2021, and December 31, 2022, a total of 25,008 women aged over 40 underwent regular mammography screening as part of South Korea’s national breast cancer screening program and were enrolled in the study. Among participants who underwent additional assessments at the hospital following a recall, pathologically diagnosed breast cancer cases were analyzed 1 year after the final participant’s enrollment. In total, 24,545 mammograms from 24,543 participants, including two cases of bilateral breast cancer, were included in the analysis.",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11885569.1/41467_2025_57469_Fig1_HTML.jpg"
+    },
+    {
+     "label": "Fig. 2",
+     "title": "Example of cancer detection with the assistance of AI-CAD.",
+     "caption": "In test 1, BR without AI interpreted as malignant scale 2 as non-recall, followed by automatic presentation of AI-CAD result, which marked an abnormal score representing 75%. In test 2, BR with AI-CAD interpreted mammography of focal asymmetry in the left upper inner breast as malignant scale 4 and decided on a recall. Ultrasonography and guided biopsy were performed and pathology revealed DCIS with microinvasion. The patient performed a nipple-sparing mastectomy.",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11885569.1/41467_2025_57469_Fig2_HTML.jpg"
+    },
+    {
+     "label": "Fig. 3",
+     "title": "Number of screen-detected breast cancers in breast or general radiologist with and without AI-CAD, AI standalone, and biopsy-proven true positives.",
+     "caption": "Breast radiologists (BR) using AI-CAD detected 140 screening-detected cancers, which was 17 more than the 123 cancers detected by BRs without AI-CAD. Results from a simulation study (exploratory analysis) showed similar trends in diagnostic performance for general radiologists (GR) compared to BRs, with an even greater improvement. GRs using AI-CAD detected 120 cancers, 25 more than the 95 cancers detected by GRs without AI-CAD. Standalone AI detected 128 cancers.",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11885569.1/41467_2025_57469_Fig3_HTML.jpg"
+    },
+    {
+     "label": "Fig. 4",
+     "title": "Overview of the study design.",
+     "caption": "Set 1: As part of the standard single screening procedure, mammograms were read by radiologists without AI-CAD, and then read with AI-CAD assistance. A radiologist specializing in breast imaging (i.e., BR) was defined as someone with more than 10 years of experience at a university hospital and expertise in breast imaging. Even when AI-CAD assistance was provided after the radiologist’s initial interpretation without AI-CAD, the final decision to recall a patient for further diagnostic evaluation was based on the radiologist’s comprehensive decision. Set 2: As a secondary and exploratory objective, a separate simulation study was conducted involving general radiologists (i.e., GR), who did n…",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11885569.1/41467_2025_57469_Fig4_HTML.jpg"
+    }
+   ],
+   "url": "https://europepmc.org/article/PMC/PMC11885569",
+   "cite": "Chang et al., Nature Communications 2025"
   },
   "10.1038/s41467-026-70637-3": {
    "pmcid": "PMC13168252",
    "license": "cc by-nc-nd",
-   "oa": true
+   "oa": true,
+   "license_xml": "cc by-nc-nd",
+   "figs": [
+    {
+     "label": "Fig. 1",
+     "title": "Class assignment flowchart.",
+     "caption": "Only the screen-detected cancer label was considered in the positive class, and all others were considered negative with the exception of interval cancers that were considered separately. Abnormal screening exams were divided into confirmed cancers, confirmed benign, and diagnostic negatives. Negative screening exams with at least one follow-up within 1–4 years were considered in the negative class. Exams that did not meet the criteria for any labels were excluded from further analysis. HRL high risk lesion, BLL borderline lesion.",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13168252.1/41467_2026_70637_Fig1_HTML.jpg"
+    },
+    {
+     "label": "Fig. 2",
+     "title": "Distribution of model scores across various clinical outcomes.",
+     "caption": "Screen negative, diagnostic negative, biopsy proven benign, screen-detected cancer and interval cancer. Model prediction scores range from 0 to 1, with the FDA-cleared model operating point set to 0.1 (dotted line). The figure illustrates the percentage of cases classified as positive or negative based on the model operating point for each clinical outcome at the exam level, with y-axis representing the distribution density of scores. The red hash marks indicate the mean score per clinical outcome. We observe that the proportion of cases classified as positive increases between Screen Negative, Diagnostic Negative, and Biopsy Proven Benign cases (n = 167,860).",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13168252.1/41467_2026_70637_Fig2_HTML.jpg"
+    },
+    {
+     "label": "Fig. 3",
+     "title": "Distribution of model predicted scores for various pathologic outcomes.",
+     "caption": "Each category represents the most severe pathology present for a given exam. Model prediction scores range from 0 to 1, with the FDA-cleared model operating point set to 0.1 (dotted line). The figure illustrates the percentage of cases classified as positive or negative based on the model operating point for each pathologic outcome, with y-axis representing the distribution density of scores. The red hash marks indicate the mean score per clinical outcome. We observe that the proportion of cases classified as positive increases with pathologic subtype severity (n = 5295).",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13168252.1/41467_2026_70637_Fig3_HTML.jpg"
+    },
+    {
+     "label": "Fig. 4",
+     "title": "Distribution of model predicted scores for various common invasive cancer subtypes.",
+     "caption": "The model operating point of 0.1 is marked by a horizontal line with the percentage of exams above and below the threshold indicated per pathology. IDC has many subtypes with varying imaging features and prognosis, and are represented by the adjacent panel. Model performance for invasive cancers is generally good, with lower proportion of positive cases within certain subtypes although low number of samples precludes any conclusions regarding subtypes (n = 734).",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13168252.1/41467_2026_70637_Fig4_HTML.jpg"
+    },
+    {
+     "label": "Fig. 5",
+     "title": "Distribution of model predicted scores for various DCIS subtypes.",
+     "caption": "The model operating point of 0.1 is marked by a horizontal line with the percentage of exams above and below the threshold indicated per pathology. DCIS grades and subtypes are represented in the adjacent panel. Model performance for DCIS was significantly lower for all subtypes compared to invasive cancers (n = 361).",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13168252.1/41467_2026_70637_Fig5_HTML.jpg"
+    },
+    {
+     "label": "Fig. 6",
+     "title": "Distribution of model prediction scores at the exam level for cases containing various imaging features, structured by clinical outcome.",
+     "caption": "For mass, asymmetry, and calcification, we observe generally that images containing these features are correctly predicted as negative in 60–81% of exams. However, architectural distortions are much less likely to be predicted as malignant regardless of pathologic outcome. Interestingly, architectural distortions from screen negative exams had a strong bimodal distribution of high and low scares, yielding many false positives (Masses: n = 6472, Asymmetries: n = 13,775, Architectural Distortions: n = 2112, Calcifications: n = 6733, groups overlap wheres exams had multiple finding types).",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13168252.1/41467_2026_70637_Fig6_HTML.jpg"
+    },
+    {
+     "label": "Fig. 7",
+     "title": "Examples of model predictions across imaging features of mass, asymmetry, architectural distortion, and calcifications.",
+     "caption": "True positive lesions are from exams containing cancer that were correctly identified by the model. False positive lesions are from cases in which the model predicted cancer for exams that were either deemed negative at diagnostic imaging or benign following biopsy. False negative lesions are from exams that were malignant on biopsy, however predicted as negative by the model. Note that the model returns only breast-level and exam-level predictions and not regions of interest and these lesions are highlighted (green box) for demonstration purposes.",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13168252.1/41467_2026_70637_Fig7_HTML.jpg"
+    }
+   ],
+   "url": "https://europepmc.org/article/PMC/PMC13168252",
+   "cite": "Brown-Mulry et al., Nature Communications 2026"
   },
   "10.1038/s41531-026-01286-y": {
    "pmcid": "PMC13013584",
    "license": "cc by-nc-nd",
-   "oa": true
+   "oa": true,
+   "license_xml": "cc by-nc-nd",
+   "figs": [
+    {
+     "label": "Fig. 1",
+     "title": "Box-Whisker Plots Comparing FW and NM Measurements Between Control and Early PD.",
+     "caption": "Comparison of (A–D) FW and (E–H) NM measures across SN regions between controls and patients with early PD. FW free water, NM neuromelanin, PD Parkinson’s disease, SN substantia nigra.",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13013584.1/41531_2026_1286_Fig1_HTML.webp"
+    },
+    {
+     "label": "Fig. 2",
+     "title": "Receiver Operating Characteristic (ROC) Curves for FW and NM in Diagnosing Early PD.",
+     "caption": "Total represents the values from the entire substantia nigra (SN) region of interest, whereas associative, limbic, and sensorimotor represent the values from the respective SN subregions. NM_Combined represents the combined model of the NM subregions. FW free water, NM neuromelanin, PD Parkinson’s disease, AUC area under the receiver operating characteristic curve.",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13013584.1/41531_2026_1286_Fig2_HTML.webp"
+    },
+    {
+     "label": "Fig. 3",
+     "title": "Illustration of processing pipeline and regions of interest in the substantia nigra.",
+     "caption": "T1w T1-weighted imaging, FW free water, NM neuromelanin, AC anterior commissure, PC posterior commissure, SN substantia nigra, SNpc substantia nigra pars compacta, PAG periaqueductal gray.",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13013584.1/41531_2026_1286_Fig3_HTML.webp"
+    }
+   ],
+   "url": "https://europepmc.org/article/PMC/PMC13013584",
+   "cite": "Roh et al., NPJ Parkinson's Disease 2026"
   },
   "10.1038/s41591-024-03093-5": {
    "pmcid": "PMC11405258",
@@ -587,12 +888,64 @@
   "10.1038/s41598-018-21215-1": {
    "pmcid": "PMC5807343",
    "license": "cc by",
-   "oa": true
+   "oa": true,
+   "license_xml": "cc by",
+   "figs": [
+    {
+     "label": "Figure 1",
+     "title": "",
+     "caption": "Overall architecture – 19 convolutions followed by a global-average-pooling (GPavg).",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5807343.1/41598_2018_21215_Fig1_HTML.jpg"
+    },
+    {
+     "label": "Figure 2",
+     "title": "",
+     "caption": "Hierarchical feature abstraction, DIB map generation, and cancer probability generation.",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5807343.1/41598_2018_21215_Fig2_HTML.jpg"
+    },
+    {
+     "label": "Figure 3",
+     "title": "",
+     "caption": "DIB example with ground-truth lesion. A 44-year-old woman with invasive ductal carcinoma of the right breast. A 22 mm-sized mass was correctly highlighted by DIB. The confidence score for cancer of DIB was 1.0 and 0.026 for the right and left breast.",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5807343.1/41598_2018_21215_Fig3_HTML.jpg"
+    }
+   ],
+   "url": "https://europepmc.org/article/PMC/PMC5807343",
+   "cite": "Kim et al., Scientific Reports 2018"
   },
   "10.1038/s41598-019-51503-3": {
    "pmcid": "PMC6802077",
    "license": "cc by",
-   "oa": true
+   "oa": true,
+   "license_xml": "cc by",
+   "figs": [
+    {
+     "label": "Figure 1",
+     "title": "",
+     "caption": "Frequency distribution of the abnormality scores of CAD4TB, Lunit, and qXR.",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6802077.1/41598_2019_51503_Fig1_HTML.jpg"
+    },
+    {
+     "label": "Figure 2",
+     "title": "",
+     "caption": "The ROC curves of CAD4TB (v6), Lunit (v4.7.2) and qXR (v2) using Xpert results as the reference (n = 1196).",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6802077.1/41598_2019_51503_Fig2_HTML.jpg"
+    },
+    {
+     "label": "Figure 3",
+     "title": "",
+     "caption": "The ROC curves of CAD4TB (v6), Lunit (v4.7.2) and qXR (v2) among individuals with negative smear (n = 1102)",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6802077.1/41598_2019_51503_Fig3_HTML.jpg"
+    },
+    {
+     "label": "Figure 4",
+     "title": "",
+     "caption": "(a) The ROC curves of CAD4TB (v6), Lunit (v4.7.2) and qXR (v2) in Nepal (n = 515). (b) The ROC curves of CAD4TB (v6), Lunit (v4.7.2) and qXR (v2) in Cameroon (n = 681).",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6802077.1/41598_2019_51503_Fig4_HTML.jpg"
+    }
+   ],
+   "url": "https://europepmc.org/article/PMC/PMC6802077",
+   "cite": "Qin et al., Scientific Reports 2019"
   },
   "10.1038/s41598-019-55373-7": {
    "pmcid": "PMC6904482",
@@ -873,7 +1226,30 @@
   "10.1038/s41598-024-70780-1": {
    "pmcid": "PMC11343866",
    "license": "cc by-nc-nd",
-   "oa": true
+   "oa": true,
+   "license_xml": "cc by-nc-nd",
+   "figs": [
+    {
+     "label": "Fig. 1",
+     "title": "",
+     "caption": "Examples of diagnosis of pneumothorax by AI software on CXRs. (a) An FP case of pneumothorax on an AP-view CXR from a 36-year-old male patient. The suggested reason for the FP diagnosis of AI was the existence of a monitoring patch on the chest wall. (b) An FP case of pneumothorax on an AP-view CXR from a 78-year-old male patient. The suggested reason for the FP diagnosis of AI was the presence of a skin fold. (c) An FP case of pneumothorax on an AP-view CXR from a 53-year-old female patient. There were concurrent large amounts of ipsilateral pleural effusion occupying more than two-thirds of the hemithorax on the same side as the pneumothorax marked by AI.",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11343866.1/41598_2024_70780_Fig1_HTML.jpg"
+    },
+    {
+     "label": "Fig. 2",
+     "title": "",
+     "caption": "Flowchart of CXR inclusion. Abbreviations: CXR, chest radiograph; AI, artificial intelligence.",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11343866.1/41598_2024_70780_Fig2_HTML.jpg"
+    },
+    {
+     "label": "Fig. 3",
+     "title": "",
+     "caption": "Waterfall plots for pneumothorax abnormality score according to the TP (blue) and FP (red) diagnosis in (a) PA- and (b) AP-view CXRs. Abbreviations: AP, anteroposterior; CXR, chest radiograph; FP, false-positive, PA, posteroanterior; TP, true-positive.",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11343866.1/41598_2024_70780_Fig3_HTML.jpg"
+    }
+   ],
+   "url": "https://europepmc.org/article/PMC/PMC11343866",
+   "cite": "Lee et al., Scientific Reports 2024"
   },
   "10.1038/s41598-024-78568-z": {
    "pmcid": "PMC11561337",
@@ -923,17 +1299,86 @@
   "10.1038/s41598-024-82775-z": {
    "pmcid": "PMC11682289",
    "license": "cc by-nc-nd",
-   "oa": true
+   "oa": true,
+   "license_xml": "cc by-nc-nd",
+   "figs": [
+    {
+     "label": "Fig. 1",
+     "title": "",
+     "caption": "Actual example of AI results for pneumothorax and pleural effusion. (a) A 17-year-old boy presented with a right pneumothorax (arrow) and a small amount of bilateral pleural effusion (arrowheads). However, the AI software did not correctly detect these findings because the operating points for pneumothorax and pleural effusion were 11% and 6%, respectively. (b) However, AI accurately identified the right pneumothorax (abbreviated as Ptx) with an operating point of 97% on his initial radiograph.",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11682289.1/41598_2024_82775_Fig1_HTML.jpg"
+    },
+    {
+     "label": "Fig. 2",
+     "title": "",
+     "caption": "ROC curves for pneumothorax detection in patients aged 2 years and under in (a) test and (b) exploring sets. Sensitivities were improved by applying the new optimal operating point (blue) compared to the conventional operating point of 15% (red). The specificity and sensitivity are presented in parentheses.",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11682289.1/41598_2024_82775_Fig2_HTML.jpg"
+    }
+   ],
+   "url": "https://europepmc.org/article/PMC/PMC11682289",
+   "cite": "Shin et al., Scientific Reports 2024"
   },
   "10.1038/s41598-025-06164-w": {
    "pmcid": "PMC12215708",
    "license": "cc by-nc-nd",
-   "oa": true
+   "oa": true,
+   "license_xml": "cc by-nc-nd",
+   "figs": [
+    {
+     "label": "Fig. 1",
+     "title": "",
+     "caption": "Sensitivity and specificity of radiologists from each country disaggregated by HIV status, Prior TB History, and Age group.",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12215708.1/41598_2025_6164_Fig1_HTML.jpg"
+    },
+    {
+     "label": "Fig. 2",
+     "title": "",
+     "caption": "Receiver operating characteristic (ROC) curve plotting human reader performance against CAD; (A) Restricted reading, (B) Inclusive reading.",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12215708.1/41598_2025_6164_Fig2_HTML.jpg"
+    },
+    {
+     "label": "Fig. 3",
+     "title": "",
+     "caption": "ROC of the best-performing CAD compared to (A) Restricted reading, (B) Inclusive reading.",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12215708.1/41598_2025_6164_Fig3_HTML.jpg"
+    }
+   ],
+   "url": "https://europepmc.org/article/PMC/PMC12215708",
+   "cite": "Qin et al., Scientific Reports 2025"
   },
   "10.1038/s41598-026-55530-9": {
    "pmcid": "PMC13457881",
    "license": "cc by-nc-nd",
-   "oa": true
+   "oa": true,
+   "license_xml": "cc by-nc-nd",
+   "figs": [
+    {
+     "label": "Fig. 1",
+     "title": "",
+     "caption": "Overview of the AI algorithm. The architecture of the proposed AI algorithm includes two main components: an infarct feature extraction module (a CNN-based AIS detection module) and a sequence module (an RNN-based sequence module). Additionally, a segmentation module was used to localize regions with a high probability of AIS. Accessing AI-assisted CT images via the PACS viewer required an average of 65.53 additional seconds (range: 42–105 s). Abbreviations: AIS, acute ischemic stroke; CNN, convolutional neural network; RNN, recurrent neural network; PACS, picture archiving and communication system.",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13457881.1/41598_2026_55530_Fig1_HTML.jpg"
+    },
+    {
+     "label": "Fig. 2",
+     "title": "",
+     "caption": "Schematic overview of study design. This retrospective, crossover, randomized study involved two image review sessions separated by a 4–5 weeks washout period. During the first session, Group A reviewers interpreted both original and AI-assisted CT images, while Group B reviewed only original CT images. In the second session, the groups were switched. AI-assisted images included heatmaps indicating the probability and location of AIS on both patient-wise and slice-wise levels. Abbreviation: AIS, acute ischemic stroke.",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13457881.1/41598_2026_55530_Fig2_HTML.jpg"
+    },
+    {
+     "label": "Fig. 3",
+     "title": "",
+     "caption": "Diagnostic performance of reviewers: ROC analysis based on patient-wise evaluation. ROC curve analysis demonstrated that AI-assisted interpretation significantly improved diagnostic accuracy for AIS detection compared to unassisted interpretation (0.7563 [95% CI 0.7469–0.7656] vs. 0.7203 [95% CI 0.7105–0.7300], p < 0.001). Subgroup analysis revealed that non-radiology physicians benefited the most from AI support, with accuracy increasing from 0.6997 [95% CI 0.6822–0.7168] to 0.7535 [95% CI 0.7370–0.7696], reflecting an improvement of 5.38% [95% CI 3.03–7.73], p < 0.001. Board-certified radiologists also showed significant improvement (0.7488 [95% CI 0.7322–0.7646] vs. 0.7230 [95% CI 0.7059–…",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13457881.1/41598_2026_55530_Fig3_HTML.jpg"
+    },
+    {
+     "label": "Fig. 4",
+     "title": "",
+     "caption": "Representative cases of AIS detection using AI assistance. (a) A pronounced hypodensity is observed in the left MCA territory on the original brain CT scan. The AI-assisted CT image correctly identified the likely AIS location within the same region, with patient-wise and slice-wise AIS probability scores of 90.0% and 75.8%, respectively. All nine reviewers, regardless of AI assistance, concurred with the diagnosis. (b) A subtle hypodensity is present in the right MCA territory. The AI-assisted CT scan indicated this region as a probable AIS location, with patient-wise and slice-wise probability scores of 90.0% and 72.8%, respectively. Without AI assistance, four reviewers (three board-certi…",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13457881.1/41598_2026_55530_Fig4_HTML.jpg"
+    }
+   ],
+   "url": "https://europepmc.org/article/PMC/PMC13457881",
+   "cite": "Yun et al., Scientific Reports 2026"
   },
   "10.1038/s41746-023-00798-8": {
    "pmcid": "PMC10082037",
@@ -1004,7 +1449,18 @@
   "10.1093/cid/ciab639": {
    "pmcid": "PMC9049274",
    "license": "cc by-nc-nd",
-   "oa": true
+   "oa": true,
+   "license_xml": "cc by-nc-nd",
+   "figs": [
+    {
+     "label": "Figure 1.",
+     "title": "",
+     "caption": "Within-study sensitivity and specificity of chest X-ray analysis with deep learning-based software as a tuberculosis triage test in self-referred, symptomatic individuals. A, Developer-recommended threshold scores. B, Meta-analysis derived threshold scores. C, Study-specific threshold scores. * We used the prespecified developer-recommended threshold score to classify chest X-rays as either consistent with tuberculosis or tuberculosis ruled-out. † For each software, the following threshold scores were applied in all studies: CAD4TBv6, 54; Lunit, 16.68; qXRv2, 0.44. These threshold scores were chosen as each was required to reach a pooled sensitivity of 90%. ‡ For each particular study, we id…",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9049274.1/ciab639f0001.jpg"
+    }
+   ],
+   "url": "https://europepmc.org/article/PMC/PMC9049274",
+   "cite": "Tavaziva et al., Clinical Infectious Diseases: An Official Publication of the Infectious Diseases Society of America 2022"
   },
   "10.1093/cid/ciy967": {
    "pmcid": "PMC6695514",
@@ -1048,7 +1504,42 @@
   "10.1097/md.0000000000025663": {
    "pmcid": "PMC8078463",
    "license": "cc by-nc",
-   "oa": true
+   "oa": true,
+   "license_xml": "cc by-nc",
+   "figs": [
+    {
+     "label": "Figure 1",
+     "title": "",
+     "caption": "Performance of observers in image classification. The areas under the receiver operating characteristic receiver operating characteristic curves (AUCs) of the deep learning algorithm and observer groups are shown for the detection of 3 major thoracic abnormalities, including pulmonary nodules or masses, consolidation, and pneumothorax. AUC (95% confidence interval) was 0.9935 (0.9868–1.000) in deep learning-based CAD algorithm (DCAD), 0.9313 (0.9097–0.9529) in board-certified radiologists, 0.9153 (0.8917–0.9389) in non-radiology physicians, and 0.7686 (0.7311–0.8062) in general practitioners, respectively.",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8078463.1/medi-100-e25663-g001.jpg"
+    },
+    {
+     "label": "Figure 2",
+     "title": "",
+     "caption": "Performance of observers in lesion localization. A weighted jackknife alternative free-response ROC curves (wJAFROC) figure of merit (FOM) of the algorithm and observer groups are shown for the localization of 3 major thoracic abnormalities, including pulmonary nodules or masses, consolidation, and pneumothorax. A wJAFROC FOM (95% confidence interval) was 0.9735 (0.9539–0.9916) in deep learning-based CAD algorithm (DCAD), 0.8951 (0.8608–0.9293) in board-certified radiologists, 0.8859 (0.8518–0.9200) in non-radiology physicians, and 0.7686 (0.7311–0.8062) in general practitioners, respectively.",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8078463.1/medi-100-e25663-g002.jpg"
+    },
+    {
+     "label": "Figure 3",
+     "title": "",
+     "caption": "Chest radiograph with pulmonary nodule and result of the deep learning-based computer-aided diagnosis (CAD) algorithm. (A) A small ill-defined nodular opacity in the right middle lung zone is noted on the chest radiograph (arrow); (B) the deep learning-based CAD algorithm correctly detected and localized the nodule with a corresponding annotated circle and abnormality score of 87%. Among 6 observers, 3 classified the image as normal. After reviewing the results of the deep learning-based CAD algorithm, all 3 observers changed the result to abnormal with localization of the pulmonary nodule.",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8078463.1/medi-100-e25663-g003.jpg"
+    },
+    {
+     "label": "Figure 4",
+     "title": "",
+     "caption": "Chest radiograph with pneumothorax and result of the deep learning-based computer-aided diagnosis (CAD) algorithm. (A) A small left pneumothorax and pleural line in the right apex is noted on the chest radiograph (arrow); (B) the deep learning-based CAD algorithm correctly detected and localized the nodule with a corresponding annotated circle and abnormality score of 97%. Among 6 observers, 4 classified the image as normal. After reviewing the results of the deep learning-based CAD algorithm, 3 observers changed the result to abnormal with localization of the left pneumothorax.",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8078463.1/medi-100-e25663-g004.jpg"
+    },
+    {
+     "label": "Figure 5",
+     "title": "",
+     "caption": "Chest radiograph with pneumonia and result of the deep learning-based computer-aided diagnosis (CAD) algorithm. (A) Small right supra-hilar patchy opacity is noted on the chest radiograph (arrow); (B) coronal image of chest CT image obtained 3 d after the chest radiograph shows the bronchiectasis and atelectasis in the right upper lobe (arrow) and patchy consolidation in the left lower lobe (short arrows). (C) The deep learning-based CAD algorithm did not detect the pneumonic consolidation in the left lower lobe, while the algorithm detected and localized the bronchiectasis and atelectasis with a corresponding annotated circle and abnormality score of 45%. Among 6 observers, 4 classified the…",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8078463.1/medi-100-e25663-g005.jpg"
+    }
+   ],
+   "url": "https://europepmc.org/article/PMC/PMC8078463",
+   "cite": "Choi et al., Medicine 2021"
   },
   "10.1097/rti.0000000000000746": {
    "pmcid": null,
@@ -1063,22 +1554,92 @@
   "10.1117/1.jmi.10.s2.s22405": {
    "pmcid": "PMC10075995",
    "license": null,
-   "oa": false
+   "oa": false,
+   "pmc_s3": false
   },
   "10.1136/bmjdh-2026-000053": {
    "pmcid": "PMC13536142",
    "license": "cc by-nc",
-   "oa": true
+   "oa": true,
+   "license_xml": "cc by-nc",
+   "figs": [
+    {
+     "label": "Figure 1",
+     "title": "PRISMA-ScR flow diagram summarising the screening and inclusion process for studies evaluating artificial intelligence (AI) models related to coronary artery calcium (CAC). CDSR, Cochrane Database of Systematic Reviews; CENTRAL, Cochrane Central Register of Controlled Trials; PRISMA-ScR, Preferred Reporting Items for Systematic Reviews and Meta-Analyses extension for Scoping Review.",
+     "caption": "",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13536142.1/bmjdh-2-1-bmjdh-2026-000053-g001.webp"
+    },
+    {
+     "label": "Figure 2",
+     "title": "Summary of primary and secondary outcomes for AI-CAC prognostication and implementation studies. AI, artificial intelligence; BMI, body mass index; CAC, coronary artery calcium; CAD, coronary artery disease; CCTA, coronary CT angiography; CT-FFR, CT-fractional flow reserve; CV, cardiovascular; MACE, major adverse cardiac event; MI, myocardial infarction.",
+     "caption": "",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13536142.1/bmjdh-2-1-bmjdh-2026-000053-g002.webp"
+    },
+    {
+     "label": "Figure 3",
+     "title": "AI-CAC translational pathway. AI, artificial intelligence; CAC, coronary artery calcium; CCTA, coronary CT angiogram; EAT, epicardial adipose tissue; LDCT, low-dose CT; MPI, myocardial perfusion imaging; NGNC CT, non-gated non-contrast CT; PET, positron emission tomography; RT, radiotherapy; SPECT, single-photon emission CT.",
+     "caption": "",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13536142.1/bmjdh-2-1-bmjdh-2026-000053-g003.webp"
+    }
+   ],
+   "url": "https://europepmc.org/article/PMC/PMC13536142",
+   "cite": "McDonald et al., BMJ Digital Health & AI 2026"
   },
   "10.1136/bmjopen-2023-080554": {
    "pmcid": "PMC11667380",
    "license": "cc by-nc",
-   "oa": true
+   "oa": true,
+   "license_xml": "cc by-nc",
+   "figs": [
+    {
+     "label": "Figure 1",
+     "title": "Reader study summary flowchart. AI, artificial intelligence.",
+     "caption": "",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11667380.1/bmjopen-14-12-g001.jpg"
+    }
+   ],
+   "url": "https://europepmc.org/article/PMC/PMC11667380",
+   "cite": "Khan et al., BMJ Open 2024"
   },
   "10.1136/tsaco-2024-001700": {
    "pmcid": "PMC12530378",
    "license": "cc by-nc",
-   "oa": true
+   "oa": true,
+   "license_xml": "cc by-nc",
+   "figs": [
+    {
+     "label": "Figure 1",
+     "title": "Schematic overview of the experimental design and methodology. AI, artificial intelligence.",
+     "caption": "",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12530378.1/tsaco-10-4-g001.jpg"
+    },
+    {
+     "label": "Figure 2",
+     "title": "AI-assisted chest radiograph interpretation using Lunit INSIGHT CXR, featuring a heatmap overlay highlighting areas of abnormality. The intensity of the heatmap indicates the likelihood of pathological finding. The accompanying report lists an overall abnormality score and specific abnormality score for each pathological finding. AI, artificial intelligence.",
+     "caption": "",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12530378.1/tsaco-10-4-g002.jpg"
+    },
+    {
+     "label": "Figure 3",
+     "title": "The comparison of the probability of correct evaluation of chest radiographs between two conditions: without AI support (without AI) and with AI support (with AI). The y-axis represents the probability of correct evaluation, and lines connect individual physician performances across both conditions. Error bars indicate variability in the results. AI, artificial intelligence.",
+     "caption": "",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12530378.1/tsaco-10-4-g003.jpg"
+    },
+    {
+     "label": "Figure 4",
+     "title": "ROC curve for AI-assisted diagnostic performance illustrates the sensitivity versus 1-specificity for different Lunit CXR score cut-off thresholds (default=15, 30, 50, and 75). The performance of each threshold is compared against the reference line, with diagonal segments produced by ties. The y-axis represents sensitivity, and the x-axis represents 1-specificity. AI, artificial intelligence; ICT, Information and Communication Technology; FDRS, field-deployable radiology system; ROC, receiver operating characteristic.",
+     "caption": "",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12530378.1/tsaco-10-4-g004.jpg"
+    },
+    {
+     "label": "Figure 5",
+     "title": "The diagram illustrates the process of generating, evaluating, and securely transmitting radiological data from the Role 2 Forward (Role 2F) to higher military medical echelons, specifically Role 3 and Role 4. Within the Role 2F is a field-deployable radiology system (FDRS), which comprises a mobile X-ray machine, specialized imaging software, and a computer system equipped with artificial intelligence (AI) for image analysis, offline data backup, and data encryption. This system allows for on-site preliminary diagnostic evaluations, providing immediate INSIGHTs even in the absence of a radiologist. The FDRS enables offline analysis through autonomous AI, ensuring that diagnostic capabilities are maintained even in disconnected environments. To safeguard sensitive medical and operational data, encryption can be applied locally at the computer system level within the FDRS. This ensures that data remains protected, even in the event of physical interception by adversaries. However, whereas local encryption offers robust security, it presents challenges related to the distribution of encryption keys to Role 2 and beyond. A possible compromise is combining local encryption of the operating system (OS) with secure data transmission methods, such as asymmetric encryption (eg, PGP, S/MIME), ensuring that data remains encrypted in transit without overburdening the distribution of encryption keys. This hybrid approach enhances both local and remote data security, ensuring that sensitive information remains protected throughout the transmission process, even when the FDRS system is compromised. AUC, area under the curve; PGP, Pretty Good Privacy; S/MIME, Secure/Multipurpose Internet Mail Extensions.",
+     "caption": "",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12530378.1/tsaco-10-4-g005.jpg"
+    }
+   ],
+   "url": "https://europepmc.org/article/PMC/PMC12530378",
+   "cite": "Májovský et al., Trauma Surgery & Acute Care Open 2025"
   },
   "10.1148/radiol.2015151466": {
    "pmcid": null,
@@ -1163,7 +1724,8 @@
   "10.1148/radiol.241050": {
    "pmcid": "PMC12314764",
    "license": null,
-   "oa": false
+   "oa": false,
+   "pmc_s3": false
   },
   "10.1148/radiol.242566": {
    "pmcid": null,
@@ -1173,17 +1735,20 @@
   "10.1148/ryai.220159": {
    "pmcid": "PMC10245183",
    "license": null,
-   "oa": false
+   "oa": false,
+   "pmc_s3": false
   },
   "10.1148/ryai.230318": {
    "pmcid": "PMC11140510",
    "license": null,
-   "oa": false
+   "oa": false,
+   "pmc_s3": false
   },
   "10.1148/ryai.230375": {
    "pmcid": "PMC11140504",
    "license": null,
-   "oa": false
+   "oa": false,
+   "pmc_s3": false
   },
   "10.1148/ryai.230529": {
    "pmcid": "PMC11605135",
@@ -1218,12 +1783,30 @@
   "10.1148/ryct.2020190222": {
    "pmcid": "PMC7977930",
    "license": null,
-   "oa": false
+   "oa": false,
+   "pmc_s3": false
   },
   "10.1158/1940-6207.capr-24-0427": {
    "pmcid": "PMC12127798",
    "license": "cc by-nc-nd",
-   "oa": true
+   "oa": true,
+   "license_xml": "cc by-nc-nd",
+   "figs": [
+    {
+     "label": "Figure 1.",
+     "title": "",
+     "caption": "Model overview. The four views of synthetic DBT screening mammograms are the inputs of the deep learning algorithm. The model has the option of using clinical risk factors (i.e., age and BI-RADS density). The model output includes an MRS and breast cancer onset probability for each woman. The proposed framework also allows for personalized risk stratification calibrated to population risk, such as that provided by SEER. BC, breast cancer.",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12127798.1/capr-24-0427_f1.jpg"
+    },
+    {
+     "label": "Figure 2.",
+     "title": "",
+     "caption": "Distribution of breast cancer risk at clinic visit estimated from mammograms in the EMBED external validation cohort, stratified by breast cancer status at the end of the 5-year follow-up from today. A, The DBT MRS distribution for women who remain cancer-free and for those who develop breast cancer and (B) the distribution of women who remain cancer-free and those who develop breast cancer by the SEER calibration and cut points defined by the National Institute for Health and Care Excellence, UK and US guidelines.",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12127798.1/capr-24-0427_f2.jpg"
+    }
+   ],
+   "url": "https://europepmc.org/article/PMC/PMC12127798",
+   "cite": "Jiang et al., Cancer Prevention Research (Philadelphia, Pa.) 2025"
   },
   "10.1161/circoutcomes.124.011656": {
    "pmcid": null,
@@ -1238,12 +1821,70 @@
   "10.1177/15330338221075172": {
    "pmcid": "PMC8796113",
    "license": "cc by-nc",
-   "oa": true
+   "oa": true,
+   "license_xml": "cc by-nc",
+   "figs": [
+    {
+     "label": "Figure 1.",
+     "title": "",
+     "caption": "Receiver operating characteristic (ROC) analysis and the threshold calculated with Youden's index.",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8796113.1/10.1177_15330338221075172-fig1.jpg"
+    },
+    {
+     "label": "Figure 2.",
+     "title": "",
+     "caption": "Risk score distributions for each cancer subgroup.",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8796113.1/10.1177_15330338221075172-fig2.jpg"
+    },
+    {
+     "label": "Figure 3.",
+     "title": "",
+     "caption": "Cancer detection rates for each group.",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8796113.1/10.1177_15330338221075172-fig3.jpg"
+    },
+    {
+     "label": "Figure 4.",
+     "title": "",
+     "caption": "CC and MLO mammograms show a lesion presented with architectural distortion in the retroglandular space of the upper quadrant of the right breast which was assessed as true positive by a radiologist. However, the AI system calculated the risk score as 17% and assessed as a negative mammogram.",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8796113.1/10.1177_15330338221075172-fig4.jpg"
+    },
+    {
+     "label": "Figure 5.",
+     "title": "",
+     "caption": "CC and MLO mammograms evaluated as a negative mammogram by radiologist; however, the AI system detected the missed cancer with a risk score of 45%.",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8796113.1/10.1177_15330338221075172-fig5.jpg"
+    }
+   ],
+   "url": "https://europepmc.org/article/PMC/PMC8796113",
+   "cite": "Kizildag Yirgin et al., Technology in Cancer Research & Treatment 2022"
   },
   "10.1183/13993003.03061-2020": {
    "pmcid": "PMC8134811",
    "license": "cc by-nc",
-   "oa": true
+   "oa": true,
+   "license_xml": "cc by",
+   "figs": [
+    {
+     "label": "FIGURE 1",
+     "title": "",
+     "caption": "Development and validation of DLAD-10. SNUH: Seoul National University Hospital; ILD: interstitial lung disease; CT: computed tomography. See main text and supplementary figure E1 for details of the training stage.",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8134811.1/ERJ-03061-2020.01.jpg"
+    },
+    {
+     "label": "FIGURE 2",
+     "title": "",
+     "caption": "Examples of DLAD-10 output. a) Each of 10 possible abnormalities was localised and displayed with its probability score. Urgency categorisation was performed based on the most urgent abnormality. This image was categorised as critical as it contained pneumothorax (Ptx) (in addition to nodule (Ndl) and pleural effusion (PEf)). b) A 47-year-old female patient visited the emergency department complaining of vague chest pain. A small pneumoperitoneum (Ppm) was detected by DLAD-10, while no readers detected the lesion in the conventional reading session. In the DLAD-10-aided reading session, all readers detected pneumoperitoneum. c) A 24-year-old male patient visited the emergency department due …",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8134811.1/ERJ-03061-2020.02.jpg"
+    },
+    {
+     "label": "FIGURE 3",
+     "title": "",
+     "caption": "Results of DLAD-10 and three thoracic radiologists for the Seoul National University Hospital external validation dataset: the area under the receiver operating characteristic curve (AUROC) of DLAD-10 and the performance of each radiologist are presented for each abnormality. a) Pneumothorax, b) pneumoperitoneum, c) mediastinal widening, d) nodule, e) consolidation, f) pleural effusion, g) atelectasis or fibrosis, h) calcification and i) cardiomegaly.",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8134811.1/ERJ-03061-2020.03.jpg"
+    }
+   ],
+   "url": "https://europepmc.org/article/PMC/PMC8134811",
+   "cite": "Nam et al., The European Respiratory Journal 2021"
   },
   "10.1186/s12880-023-01018-1": {
    "pmcid": "PMC10193688",
@@ -1391,17 +2032,96 @@
    "license": "cc by",
    "oa": true,
    "cite": "Wallert ED et al., European radiology experimental 2026",
-   "url": "https://europepmc.org/article/PMC/PMC13769795"
+   "url": "https://europepmc.org/article/PMC/PMC13769795",
+   "license_xml": "cc by",
+   "figs": [
+    {
+     "label": "",
+     "title": "",
+     "caption": "",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13769795.1/41747_2026_832_Figa_HTML.webp"
+    },
+    {
+     "label": "Fig. 1",
+     "title": "",
+     "caption": "Flow diagram of included patients and number of correct, incorrect, and unclear results per rater, without and with AI support",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13769795.1/41747_2026_832_Fig1_HTML.webp"
+    },
+    {
+     "label": "Fig. 2",
+     "title": "",
+     "caption": "Representative images of (A) planning of SMWI slices, coronal-transversal oblique plane perpendicular to the mesencephalon, covering the posterior commissure to the top of the pons, (B) participant without neurodegeneration with white arrows pointing at the visible nigrosome-1, with a normal DAT-SPECT, (C) participant with PD with loss of visibility of nigrosome-1 and an abnormal DAT-SPECT. DAT-SPECT, Dopamine transporter single-photon emission computed tomography; PD, Parkinson’s disease; SMWI, Susceptibility map-weighted imaging",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13769795.1/41747_2026_832_Fig2_HTML.webp"
+    },
+    {
+     "label": "Fig. 3",
+     "title": "",
+     "caption": "Bar chart of the diagnostic accuracy, sensitivity, and specificity per rater, with and without the availability of the AI diagnostic software assistance",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13769795.1/41747_2026_832_Fig3_HTML.webp"
+    },
+    {
+     "label": "Fig. 4",
+     "title": "",
+     "caption": "Example of the rating form with the consecutive SMWI images and a 5-point Likert scale, with the options of normal, likely normal, unclear, likely abnormal, or abnormal. The quality of the scan was rated as very poor, poor, sufficient, or good. SMWI, Susceptibility map-weighted imaging",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13769795.1/41747_2026_832_Fig4_HTML.webp"
+    }
+   ]
   },
   "10.1200/cci-24-00200": {
    "pmcid": "PMC11634085",
    "license": "cc by-nc-nd",
-   "oa": true
+   "oa": true,
+   "license_xml": "cc by-nc-nd",
+   "figs": [
+    {
+     "label": "FIG 1.",
+     "title": "",
+     "caption": "Illustration of dynamic risk prediction in a moving window fashion for three theoretical women. (A) Static (one time) mmg only; (B) up to 1 year of previous mmg; and (C) up to 3 years of previous mmgs. Future prediction window (5 years from the current visit) is illustrated with yellow rectangular boxes. mmg, mammogram.",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11634085.1/cci-8-e2400200-g001.jpg"
+    },
+    {
+     "label": "FIG 2.",
+     "title": "",
+     "caption": "Distribution of BC risk at clinic visit estimated from the past 3 years of mammograms in the Emory external validation cohort, stratified by BC status at the end of 5-year follow-up from today: dynamic MRS. BC, breast cancer; MRS, mammogram risk score.",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11634085.1/cci-8-e2400200-g002.jpg"
+    },
+    {
+     "label": "FIG 3.",
+     "title": "",
+     "caption": "Distribution of BC risk at clinic visit estimated from the past 3 years of mammograms in the Emory external validation cohort, stratified by BC status at the end of 5-year follow-up from today: SEER calibration and cut points defined by NICE and US guidelines. BC, breast cancer.",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11634085.1/cci-8-e2400200-g003.jpg"
+    },
+    {
+     "label": "FIG 4.",
+     "title": "",
+     "caption": "Calibration plot of observed versus predicted 5-year BC risk in the Emory external validation cohort. BC, breast cancer.",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11634085.1/cci-8-e2400200-g004.jpg"
+    }
+   ],
+   "url": "https://europepmc.org/article/PMC/PMC11634085",
+   "cite": "Jiang et al., JCO Clinical Cancer Informatics 2024"
   },
   "10.1259/bjr.20230210": {
    "pmcid": "PMC10607417",
    "license": "cc by-nc",
-   "oa": true
+   "oa": true,
+   "license_xml": "cc by-nc",
+   "figs": [
+    {
+     "label": "Figure 1.",
+     "title": "",
+     "caption": "Study population flowchart.",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10607417.1/bjr.20230210.g001.jpg"
+    },
+    {
+     "label": "Figure 2.",
+     "title": "",
+     "caption": "FN assessments flowchart. Al, artificial intelligence system; FN, false negative; RAD 1, first reader radiologist; RAD 2, second reader radiologist.",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10607417.1/bjr.20230210.g002.jpg"
+    }
+   ],
+   "url": "https://europepmc.org/article/PMC/PMC10607417",
+   "cite": "Salim et al., The British Journal of Radiology 2023"
   },
   "10.12809/hkmj2310920": {
    "pmcid": null,
@@ -1783,34 +2503,224 @@
   "10.14366/usg.24171": {
    "pmcid": "PMC11938798",
    "license": "cc by-nc",
-   "oa": true
+   "oa": true,
+   "license_xml": "cc by-nc",
+   "figs": [
+    {
+     "label": "Fig. 1.",
+     "title": "Image of a display presented by the web-based system for image review in Session 3.",
+     "caption": "A grayscale ultrasonography is on the left. Artificial intelligence (AI) analysis results are simultaneously displayed on the right, with a semi-transparent colored heatmap, AI score, and AI-provided Breast Imaging Reporting and Data System (BI-RADS) final assessment shown in the bottom corner. Participants were asked to mark their interpretations according to (1) binary scale (non-cancer vs. cancer), and (2) BI-RADS final assessment with subcategorizations for BI-RADS 4.",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11938798.1/usg-24171f1.jpg"
+    },
+    {
+     "label": "Fig. 2.",
+     "title": "Flowchart of the image review sessions.",
+     "caption": "Participants reviewed the test set before education in session 1 (S1). The education course proceeded with educational material containing definitions and examples of Breast Imaging Reporting and Data System descriptors and final assessments made available with the education image set. After the education session, readers conducted sessions 2 (S2) and 3 (S3) using the same test set. In S3, the artificial intelligence (AI) results were shown simultaneously with the ultrasonography (US) images.",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11938798.1/usg-24171f2.jpg"
+    },
+    {
+     "label": "Fig. 3.",
+     "title": "Receiver operative characteristic (ROC) curve of standalone artificial intelligence (AI), expert reader, and the 42 readers according to reading sessions using binary assessment (A) and Breast Imaging Reporting and Data System assessment (B).",
+     "caption": "Compared to the performance before education (S1, green dots), the areas under the curves of the 42 readers increased as sessions passed (S2: blue dots, S3: red dots).",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11938798.1/usg-24171f3.jpg"
+    },
+    {
+     "label": "Fig. 4.",
+     "title": "Spaghetti plots showing the changes in sensitivity (A) and specificity (B) of readers according to the reading session, based on Breast Imaging Reporting and Data System (BI-RADS) assessments.",
+     "caption": "Gray lines illustrate the change in interpretive skills of each reader according to the reading session, and red lines show the mean sensitivity and specificity of the 42 readers. Binary assessments showed a similar trend to the BI-RADS assessments (given as Supplementary Fig. 3).",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11938798.1/usg-24171f4.jpg"
+    },
+    {
+     "label": "",
+     "title": "",
+     "caption": "",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11938798.1/usg-24171f5.jpg"
+    }
+   ],
+   "url": "https://europepmc.org/article/PMC/PMC11938798",
+   "cite": "Lee et al., Ultrasonography 2025"
   },
   "10.14366/usg.26033": {
    "pmcid": "PMC13554587",
    "license": "cc by-nc",
-   "oa": true
+   "oa": true,
+   "license_xml": "cc by-nc",
+   "figs": [
+    {
+     "label": "Fig. 1.",
+     "title": "Representative image of the web-based system used for reader evaluation in the two sessions.",
+     "caption": "Grayscale ultrasound images were presented to the reader (left panel), followed by the artificial intelligence (AI)–assisted results (right panel). The AI output included a semitransparent colored heatmap delineating the breast lesion, a probability score (CadAI Score, 28% for this case), and a calibrated Breast Imaging Reporting and Data System (BI-RADS) category (CadAI BI-RADS, 4B for this case).",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13554587.1/usg-26033f1.webp"
+    },
+    {
+     "label": "Fig. 2.",
+     "title": "Localization receiver operating characteristic (LROC) curves for readers and artificial intelligence (AI) using Breast Imaging Reporting and Data System (BI-RADS) assessment.",
+     "caption": "Thin curves represent LROC for each of the 15 readers. The bold red curve shows the average reader LROC for session 1, and the bold green curve shows the average reader LROC for session 2. In session 2, the average area under the localization receiver operating characteristic curve (AULROC) for BI-RADS was significantly higher than in session 1 (0.910 vs. 0.864, P=0.002). The bold blue curve represents the standalone AI AULROC (0.909).",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13554587.1/usg-26033f2.webp"
+    },
+    {
+     "label": "",
+     "title": "",
+     "caption": "",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13554587.1/usg-26033f3.webp"
+    }
+   ],
+   "url": "https://europepmc.org/article/PMC/PMC13554587",
+   "cite": "Park et al., Ultrasonography 2026"
   },
   "10.21037/jtd-2025-604": {
    "pmcid": "PMC12170011",
    "license": "cc by-nc-nd",
-   "oa": true
+   "oa": true,
+   "license_xml": "cc by-nc-nd",
+   "figs": [
+    {
+     "label": "Figure 1",
+     "title": "",
+     "caption": "Flowchart of literature selection.",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12170011.1/jtd-17-05-3223-f1.jpg"
+    },
+    {
+     "label": "Figure 2",
+     "title": "",
+     "caption": "Bar graph of risk assessment of the QUADAS-2 scale for the included articles. QUADAS-2, Quality Assessment of Diagnostic Accuracy Studies 2.",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12170011.1/jtd-17-05-3223-f2.jpg"
+    },
+    {
+     "label": "Figure 3",
+     "title": "",
+     "caption": "The combined sensitivity and specificity of JF CXR-1 in the diagnosis of PTB. CI, confidence interval; PTB, pulmonary tuberculosis.",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12170011.1/jtd-17-05-3223-f3.jpg"
+    },
+    {
+     "label": "Figure 4",
+     "title": "",
+     "caption": "The combined sensitivity and specificity of qXR in the diagnosis of PTB. CI, confidence interval; PTB, pulmonary tuberculosis.",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12170011.1/jtd-17-05-3223-f4.jpg"
+    },
+    {
+     "label": "Figure 5",
+     "title": "",
+     "caption": "The combined sensitivity and specificity of Lunit INSIGHT CXR in the diagnosis of PTB. CI, confidence interval; PTB, pulmonary tuberculosis.",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12170011.1/jtd-17-05-3223-f5.jpg"
+    },
+    {
+     "label": "Figure 6",
+     "title": "",
+     "caption": "The combined sensitivity and specificity of CAD4TB in the diagnosis of PTB. CI, confidence interval; PTB, pulmonary tuberculosis.",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12170011.1/jtd-17-05-3223-f6.jpg"
+    },
+    {
+     "label": "Figure 7",
+     "title": "",
+     "caption": "The combined sensitivity and specificity of InferRead DR Chest in the diagnosis of PTB. CI, confidence interval; PTB, pulmonary tuberculosis.",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12170011.1/jtd-17-05-3223-f7.jpg"
+    }
+   ],
+   "url": "https://europepmc.org/article/PMC/PMC12170011",
+   "cite": "Han et al., Journal of Thoracic Disease 2025"
   },
   "10.21037/jtd-21-1342": {
    "pmcid": "PMC8743417",
    "license": "cc by-nc-nd",
-   "oa": true
+   "oa": true,
+   "license_xml": "cc by-nc-nd",
+   "figs": [
+    {
+     "label": "Figure 1",
+     "title": "",
+     "caption": "Implementation of AI CAD into a PACS system for prioritization of chest radiographs. An AI-integrated PACS system can display the results of analysis by AI CAD on the exam list (A). It can provide not only the presence of any abnormal finding, but also the presence of urgent findings requiring timely interpretation (e.g., pneumothorax), along with the corresponding probability scores. An interpreting radiologist can sort chest radiographs by the presence and type of urgent findings or corresponding probability scores to interpret chest radiographs with urgent findings first. A chest radiograph of a 73-year-old female patient shows left hydropneumothorax (B). The AI CAD system identified the …",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8743417.1/jtd-13-12-6943-f1.jpg"
+    },
+    {
+     "label": "Figure 2",
+     "title": "",
+     "caption": "Identification of a lung nodule on chest radiograph using an AI CAD system A chest radiograph of a 71-year-old male patient shows a nodular opacity in the right upper lung field (A, arrow). The AI CAD system identified the nodule with a probability score of 90% (B). Chest CT of the patient shows an irregular nodule with air-bronchogram and a ground-glass opacity component in the right upper lobe of the lung (C,D). The nodule was proven to be lung cancer after surgery. CAD, computer aided diagnosis.",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8743417.1/jtd-13-12-6943-f2.jpg"
+    },
+    {
+     "label": "Figure 3",
+     "title": "",
+     "caption": "Fully automated quantification of non-enhanced chest CT using AI software in a 67-year-old man with chronic obstructive pulmonary disease (FEV1/FVC =33%, FEV1 =37%). (A) Axial, sagittal, coronal, and volume rendering images of fully automated lung and lobe segmentation results using an AI engine (Aview, version 1.1.39.6; Coreline Soft, Seoul, South Korea). (B) Coronal image with a LAA (under −950 HU) mask (red box) and a results table (red box) of the quantification analysis, with results such as volume, the LAA under −950 HU, mean lung density, and percentile index based on the lung and lobe segmentation. (C) Volume-rendering image (red box) and results table (yellow box) of a segmented air…",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8743417.1/jtd-13-12-6943-f3.jpg"
+    },
+    {
+     "label": "Figure 4",
+     "title": "",
+     "caption": "Fully automated quantification of non-enhanced chest CT using AI software in 66-year-old man with usual interstitial pneumonia (FEV1/FVC =74%, FVC =53%, FEV1 =56%). (A) Axial, sagittal, coronal, and volume-rendering images of fully automated lung and lobe segmentation results using an AI engine (Aview, version 1.1.39.6; Coreline Soft, Seoul, South Korea). (B) Axial images with/without a lung texture segmentation mask [red = honeycombing (H), orange = reticular opacity (R), cyan = ground glass opacity (G), blue = consolidation (C), yellow = emphysema (E)]. (C) Pie chart (red box) and results table (yellow box) with quantification of texture analysis, based on the lung and lobe segmentation. F…",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8743417.1/jtd-13-12-6943-f4.jpg"
+    },
+    {
+     "label": "Figure 5",
+     "title": "",
+     "caption": "Identification of a chest radiograph from a patient with active pulmonary tuberculosis using an AI CAD system. (A) chest radiograph of a 52-year-old male patient with a cough shows clustered consolidation and nodules at the left lung apex (A, arrows). The AI CAD system identified the lesion with a probability score of 86% (B). Chest CT of the patient shows irregular consolidation and micronodules with bronchiectasis in the left upper lobe of the lung (C,D). The patient was diagnosed with active pulmonary tuberculosis by sputum acid-fast bacilli culture. CAD, computer aided diagnosis.",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8743417.1/jtd-13-12-6943-f5.jpg"
+    },
+    {
+     "label": "Figure 6",
+     "title": "",
+     "caption": "Identification and classification of a lung nodule on screening low-dose chest CT using an AI system. A screening low-dose chest CT scan of a 57-year-old ex-smoker (45 pack-years, quit smoking 7 years before) shows a small nodule with a cystic appearance at the left lower lobe of the lung (A). An AI system automatically identified the nodule. The average diameter of the nodule measured by the AI system was 10.2 mm, corresponding to Lung-RADS category 4A (B). A chest CT obtained 2 years later shows growth of the nodule, which was proven to be lung cancer (C).",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8743417.1/jtd-13-12-6943-f6.jpg"
+    },
+    {
+     "label": "Figure 7",
+     "title": "",
+     "caption": "Identification of pneumonia associated with COVID-19 on chest radiograph using an AI CAD system. A chest radiograph of a 54-year-old male patient with COVID-19 shows diffusely increased opacities in both lung fields (A). The AI CAD system identified the opacities with a probability score of 99% (B). Chest CT of the patient shows regions of ground-glass opacities in both peripheral lungs, suggesting pneumonia associated with COVID-19 (C,D). COVID-19, coronavirus disease 2019; CAD, computer aided diagnosis.",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8743417.1/jtd-13-12-6943-f7.jpg"
+    }
+   ],
+   "url": "https://europepmc.org/article/PMC/PMC8743417",
+   "cite": "Kim et al., Journal of Thoracic Disease 2021"
   },
   "10.21037/qims-2026-0880": {
    "pmcid": "PMC13545582",
    "license": "cc by-nc-nd",
-   "oa": true
+   "oa": true,
+   "license_xml": "cc by-nc-nd",
+   "figs": [
+    {
+     "label": "Figure 1",
+     "title": "",
+     "caption": "Flowchart depicting case selection and image analysis process. CAD, computer-aided detection; GGO, ground-glass opacity.",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13545582.1/qims-16-09-740-f1.webp"
+    },
+    {
+     "label": "Figure 2",
+     "title": "",
+     "caption": "Comparison of AI-assisted CAD performance between original thick-slice and converted thin-slice images. AI, artificial intelligence; CAD, computer-aided detection; NPV, negative predictive value; PPV, positive predictive value.",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13545582.1/qims-16-09-740-f2.webp"
+    },
+    {
+     "label": "Figure 3",
+     "title": "",
+     "caption": "Representative case of pulmonary nodule detection across different image sets. (A) Original thin-section chest CT image (1.0 mm) shows a small pulmonary nodule (arrow), measuring 5.2 mm in diameter, which was detected by the AI-based CAD system. The image noise level was 26.17 HU. (B) Corresponding original thick-section image (5.0 mm) demonstrates reduced conspicuity, and the nodule was not detected by the AI-based CAD system (arrow). (C) SR-converted thin-section image (1.0 mm) reconstructed from the 5-mm thick-section data improves structural conspicuity, enabling detection of the same nodule by the AI-based CAD system (arrow). The measured nodule size was 4.9 mm, with reduced image noise…",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13545582.1/qims-16-09-740-f3.webp"
+    }
+   ],
+   "url": "https://europepmc.org/article/PMC/PMC13545582",
+   "cite": "Kang et al., Quantitative Imaging in Medicine and Surgery 2026"
   },
   "10.2196/77335": {
    "pmcid": "PMC13488915",
    "license": "cc by",
    "oa": true,
    "cite": "Han C et al., JMIR medical informatics 2026",
-   "url": "https://europepmc.org/article/PMC/PMC13488915"
+   "url": "https://europepmc.org/article/PMC/PMC13488915",
+   "license_xml": "cc by",
+   "figs": [
+    {
+     "label": "Figure 1.",
+     "title": "Participant flow diagram. CAC: coronary artery calcium; CT: computed tomography; DL-FAS: deep-learning funduscopic atherosclerosis score.",
+     "caption": "",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13488915.1/medinform-v14-e77335-g001.webp"
+    },
+    {
+     "label": "Figure 2.",
+     "title": "ROC curve showing overall external validation performance of deep-learning funduscopic atherosclerosis score for carotid artery atherosclerosis. AUROC: area under the receiver operating characteristic curve; ROC: receiver operating characteristic.",
+     "caption": "",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13488915.1/medinform-v14-e77335-g002.webp"
+    }
+   ]
   },
   "10.2214/ajr.17.18224": {
    "pmcid": null,
@@ -1840,12 +2750,14 @@
   "10.3174/ajnr.a4412": {
    "pmcid": "PMC7964859",
    "license": null,
-   "oa": false
+   "oa": false,
+   "pmc_s3": false
   },
   "10.3174/ajnr.a8585": {
    "pmcid": "PMC12091983",
    "license": null,
-   "oa": false
+   "oa": false,
+   "pmc_s3": false
   },
   "10.3310/jytw8921": {
    "pmcid": null,
@@ -1855,67 +2767,444 @@
   "10.3348/jksr.2021.0128": {
    "pmcid": "PMC9574274",
    "license": "cc by-nc",
-   "oa": true
+   "oa": true,
+   "license_xml": "cc by-nc",
+   "figs": [
+    {
+     "label": "Fig. 1",
+     "title": "Elbow bone age according to the Sauvegrain method.",
+     "caption": "",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9574274.1/jksr-83-1081-g001.jpg"
+    },
+    {
+     "label": "Fig. 2",
+     "title": "Manual analysis of elbow lateral radiographs according to the Sauvegrain method: age and sex distribution of bone ages.",
+     "caption": "",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9574274.1/jksr-83-1081-g002.jpg"
+    },
+    {
+     "label": "Fig. 3",
+     "title": "Screenshot of bone age assessment by VUNOmed-BoneAge software program. On the right column, three most likely estimated bone ages and each probability of an 11-year-old girl are shown. The 1st-rank bone age of this patient is 12 years with a probability of 61.03%. The 2nd- and 3rd-rank bone ages are 11 years with a probability of 38.88% and 13 years with a probability of 0.09%, respectively. The program also reports the optimal bone age as 11 years 7 months using the VUNO score.",
+     "caption": "",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9574274.1/jksr-83-1081-g003.jpg"
+    },
+    {
+     "label": "Fig. 4",
+     "title": "Bland-Altman plots for average difference between elbow bone age with 1st-bone age and VUNO score.",
+     "caption": "F = female, M = male, SD = standard deviation",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9574274.1/jksr-83-1081-g004.jpg"
+    }
+   ],
+   "url": "https://europepmc.org/article/PMC/PMC9574274",
+   "cite": "et al., Journal of the Korean Society of Radiology 2022"
   },
   "10.3348/jksr.2024.0061": {
    "pmcid": "PMC12149878",
    "license": "cc by-nc",
-   "oa": true
+   "oa": true,
+   "license_xml": "cc by-nc",
+   "figs": [
+    {
+     "label": "Fig. 1",
+     "title": "The figure presents the flow chart of the study population.",
+     "caption": "",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12149878.1/jksr-86-391-g001.jpg"
+    },
+    {
+     "label": "Fig. 2",
+     "title": "A 59-year-old woman with a mass showing calcifications on screening mammography.",
+     "caption": "A. Artificial intelligence-computer aided diagnosis correctly identified the left upper inner breast as the location of a mass with calcifications with an abnormality score of 96% on the craniocaudal view and 83% on the mediolateral oblique view.B. Radiologists detected a 1.9 cm-sized mass with internal calcifications (arrows) that was assessed as BI-RADS category 4C. Biopsy and subsequent surgery confirmed a diagnosis of invasive ductal carcinoma.BI-RADS = breast imaging reporting and data system",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12149878.1/jksr-86-391-g002.jpg"
+    },
+    {
+     "label": "Fig. 3",
+     "title": "A 54-year-old woman with a mammographically occult lesion on screening mammography.",
+     "caption": "A. Artificial intelligence-computer aided diagnosis correctly marked the left inner breast as the location of architectural distortion with an abnormality score of 59% on the craniocaudal view. The marked area with an abnormality score of 10% on the mediolateral oblique view was a false positive finding.B. Radiologists detected newly developed architectural distortion (arrow) on retrospective review.C. US reveals an indistinct, non-parallel hypoechoic mass with posterior shadowing (arrow) at the corresponding site. Biopsy and subsequent surgery confirmed a diagnosis of invasive lobular carcinoma.",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12149878.1/jksr-86-391-g003.jpg"
+    },
+    {
+     "label": "Fig. 4",
+     "title": "A 53-year-old woman with focal asymmetry detected on screening mammography.",
+     "caption": "A. No area was marked by artificial intelligence-computer aided diagnosis.B. Radiologists detected a 0.6 cm-sized mass (arrows) at the left subareolar region that was assessed as BI-RADS category 4B.C. US shows a complex solid and cystic mass (arrow). Biopsy and subsequent surgery confirmed a diagnosis of ductal carcinoma in situ.",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12149878.1/jksr-86-391-g004.jpg"
+    },
+    {
+     "label": "Fig. 5",
+     "title": "A 58-year-old woman with a mass, calcifications, architectural distortion, skin thickening, and axillary lymphadenopathy on screening mammography.",
+     "caption": "A. Artificial intelligence-computer aided diagnosis correctly marked the right upper central breast as the location of the mass, calcifications, and architectural distortion with an abnormality score of 97% on the craniocaudal view and of 99% on the MLO view, with additional axillary lymphadenopathy with an abnormality score of 36% on the MLO view.B. Radiologists detected a mass, calcifications, architectural distortion, skin thickening and axillary lymphadenopathy (arrows) that were assessed as BI-RADS category 5. Biopsy and subsequent surgery confirmed a diagnosis of invasive ductal carcinoma with axillary lymph node metastasis.BI-RADS = breast imaging reporting and data system, MLO = medi…",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12149878.1/jksr-86-391-g005.jpg"
+    }
+   ],
+   "url": "https://europepmc.org/article/PMC/PMC12149878",
+   "cite": "et al., Journal of the Korean Society of Radiology 2025"
   },
   "10.3348/jksr.2024.0144": {
    "pmcid": "PMC13062396",
    "license": "cc by-nc",
-   "oa": true
+   "oa": true,
+   "license_xml": "cc by-nc",
+   "figs": [
+    {
+     "label": "Fig. 1",
+     "title": "Representative image of the web system used for US image review in session 2. For each case, the original grayscale US (left) and the AI analysis result (right) are simultaneously displayed in the web system. AI results are displayed using a semi-transparent colored heatmap overlay, an AI-provided BI-RADS assessment, and an AI-generated probability score for malignancy (CadAI Score) displayed in the bottom left corner. After reviewing the original grayscale US and AI results, readers recorded their assessment using the input system in the upper right corner, according to BI-RADS category, probability of malignancy, and confidence level for the AI results.",
+     "caption": "BI-RADS = Breast Imaging Reporting and Data System, US = ultrasonography",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13062396.1/jksr-87-314-g001.jpg"
+    },
+    {
+     "label": "Fig. 2",
+     "title": "A diagram illustrating the AUC values for the five readers and the AI system. Curves for the experienced readers are displayed in green, inexperienced readers in blue, and AI in red. When compared to the AUC of readers interpreting ultrasonography images without AI (Session 1), the AUC for the inexperienced readers (R4-5, blue line) significantly improved (Session 2), reaching levels comparable to those of the experienced readers (R1-3, green line) using AI.",
+     "caption": "AUC = area under the curve, FPR = false positive rate, TPR = true positive rate",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13062396.1/jksr-87-314-g002.jpg"
+    },
+    {
+     "label": "Fig. 3",
+     "title": "Diagnostic performances of standalone AI and readers in breast ultrasonography interpretation stratified by AI support and reader experience level. Mean values and 95% confidence intervals (error bars) are displayed. * p < 0.05, † p < 0.001.",
+     "caption": "NPV = negative predictive value, PPV = positive predictive value",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13062396.1/jksr-87-314-g003.jpg"
+    }
+   ],
+   "url": "https://europepmc.org/article/PMC/PMC13062396",
+   "cite": "et al., Journal of the Korean Society of Radiology 2026"
   },
   "10.3348/kjr.2020.0536": {
    "pmcid": "PMC7458860",
    "license": "cc by-nc",
-   "oa": true
+   "oa": true,
+   "license_xml": "cc by-nc",
+   "figs": [
+    {
+     "label": "Fig. 1",
+     "title": "Representative case of COVID-19 with true positive CXR.",
+     "caption": "A. CXR of patient with COVID-19 showing diffuse bilateral pulmonary opacities. B. Computer-aided detection system classified CXR as abnormal with probability score of 86%, with localization of increased opacities in both lungs. C. Formal radiology report suggested that opacities were likely indicative of pneumonia. Chest computed tomography image obtained on same day shows multifocal patchy ground-glass opacities in bilateral peripheral lungs. COVID-19 = coronavirus disease, CXR = chest X-ray radiograph",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7458860.1/kjr-21-1150-g001.jpg"
+    },
+    {
+     "label": "Fig. 2",
+     "title": "Representative case of COVID-19 with false negative CXR.",
+     "caption": "A. CXR of patient with COVID-19 shows no definite pulmonary opacity. B, C. Computer-aided detection system classified CXR as normal, with probability score below 15% (threshold for visualization). Formal radiology report indicated no abnormal finding on CXR. Chest computed tomography images obtained on same day show multifocal patchy consolidations and ground-glass opacities in bilateral lungs.",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7458860.1/kjr-21-1150-g002.jpg"
+    },
+    {
+     "label": "Fig. 3",
+     "title": "Representative case of false positive identification on CXR.",
+     "caption": "A. CXR of patient with negative real-time reverse transcriptase-polymerase chain reaction result shows increased opacities at both lower lung fields. B. Computer-aided detection system classified CXR as abnormal with probability score of 63%, and localized opacities in both lower lung fields. C, D. Formal radiology report indicated presence of parenchymal infiltration at right lower lung and possibility of pneumonia. Chest computed tomography images obtained on same day exhibited bilateral pleural effusion, without relevant parenchymal abnormality.",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7458860.1/kjr-21-1150-g003.jpg"
+    }
+   ],
+   "url": "https://europepmc.org/article/PMC/PMC7458860",
+   "cite": "Hwang et al., Korean Journal of Radiology 2020"
   },
   "10.3348/kjr.2021.0476": {
    "pmcid": "PMC9081685",
    "license": "cc by-nc",
-   "oa": true
+   "oa": true,
+   "license_xml": "cc by-nc",
+   "figs": [
+    {
+     "label": "Fig. 1",
+     "title": "Schematic of the workflow for the multi-reader study.",
+     "caption": "The squares in sessions 1 and 2 represent readers. AI = artificial intelligence",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9081685.1/kjr-23-505-g001.jpg"
+    },
+    {
+     "label": "Fig. 2",
+     "title": "Performance of the AI alone and BSR and GR groups with and without AI.",
+     "caption": "A. ROC curves of radiologists with and without AI. B. Difference of AUROC between AI and radiologists. AI = artificial intelligence, AUROC = area under the ROC curve, BSR = breast specialist radiologist, GR = general radiologist, ROC = receiver operating characteristic",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9081685.1/kjr-23-505-g002.jpg"
+    },
+    {
+     "label": "Fig. 3",
+     "title": "Examples of breast cancer detected with the aid of AI.",
+     "caption": "A. Mammograms in 47-year-old female with invasive ductal carcinoma. B. Heatmap and abnormality score are shown as in the viewer of the AI-based software. C. The patient was recalled by three of 10 radiologists when reading without AI assistance and by nine of 10 radiologists using AI-based software for support. AI = artificial intelligence",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9081685.1/kjr-23-505-g003.jpg"
+    },
+    {
+     "label": "Fig. 4",
+     "title": "Reading time pooled across radiologists with and without AI assistance.",
+     "caption": "AI = artificial intelligence",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9081685.1/kjr-23-505-g004.jpg"
+    }
+   ],
+   "url": "https://europepmc.org/article/PMC/PMC9081685",
+   "cite": "Lee et al., Korean Journal of Radiology 2022"
   },
   "10.3348/kjr.2022.0189": {
    "pmcid": "PMC9523233",
    "license": "cc by-nc",
-   "oa": true
+   "oa": true,
+   "license_xml": "cc by-nc",
+   "figs": [
+    {
+     "label": "Fig. 1",
+     "title": "Flow chart for selecting CXRs to be included in the whole dataset and OPT dataset.",
+     "caption": "BRMH = Boramae Hospital, CXR = chest radiography, GUGMC = Gachon University Gil Medical Center, KYUH = Konyang University Hospital, OPT = observer performance test",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9523233.1/kjr-23-1009-g001.jpg"
+    },
+    {
+     "label": "Fig. 2",
+     "title": "A 70-year-old male patient who underwent chest radiography and CT in health screening center.",
+     "caption": "A. Bronchiectasis (circle) was a clearly visible abnormality (two of three radiologists annotated this as an abnormality). The score of triage artificial intelligence was 0.07. Therefore, this abnormality was misclassified as normal by the triaging efficiency-weighted threshold (0.10) but was correctly classified as an abnormality by the sensitivity-weighted threshold (0.05). B. Low-dose CT shows bronchiectasis in the left lower lobe (arrows).",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9523233.1/kjr-23-1009-g002.jpg"
+    }
+   ],
+   "url": "https://europepmc.org/article/PMC/PMC9523233",
+   "cite": "Yoo et al., Korean Journal of Radiology 2022"
   },
   "10.3348/kjr.2022.0193": {
    "pmcid": "PMC9434734",
    "license": "cc by-nc",
-   "oa": true
+   "oa": true,
+   "license_xml": "cc by-nc",
+   "figs": [
+    {
+     "label": "Fig. 1",
+     "title": "Chest radiographs analyzed with AI-CAD version 2.",
+     "caption": "A. Chest radiography of a 52-year-old male who visited the outpatient clinic of the cardiology department for a follow-up of arrhythmia. B. AI-CAD presenting a focal abnormal lesion in the right lung with a total abnormality score of 43%. Note that the color heatmap does not have any annotation or separate abnormality score on version 2. C. On chest CT scan, irregular shaped part-solid nodule was noted in the right lower lobe. The pathology confirmed adenocarcinoma, stage lA3, after surgical resection. The patient is now routinely followed for resectable lung cancer. AI-CAD = artificial intelligence-based computer-aided diagnosis",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9434734.1/kjr-23-847-g001.jpg"
+    },
+    {
+     "label": "Fig. 2",
+     "title": "Chest radiographs analyzed with AI-CAD version 3.",
+     "caption": "A. Chest radiograph of an 88-year-old male admitted to the intensive care unit for traumatic brain injury. B. AI-CAD showing the left Ptx with an abnormality score of 98% depicted with a contour map. Emergency thoracotomy was performed immediately after the image was taken. Note the separate contour map with abbreviations; Csn, Ndl, and right PEf on version 3. AI-CAD = artificial intelligence-based computer-aided diagnosis, Csn = consolidation, Ndl = nodule, PEf = pleural effusion, Ptx = pneumothorax",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9434734.1/kjr-23-847-g002.jpg"
+    },
+    {
+     "label": "Fig. 3",
+     "title": "Examples of triage with the advanced search function on the worklist and an actual related clinical case.",
+     "caption": "A. Radiologists can arrange the worklist to show chest radiography in order of high abnormality scores and with this triage, can read cases of higher priority first. Note scores of abnormal findings (CSN, ATL, NDL, PTX, PPM) following the highest abnormality score. B. Based on the abnormality score, the radiologist could immediately report an unexpected PPM from the chest radiograph of a 74-year-old male admitted to the psychiatric ward due to obsessive compulsive disorder. The radiologist was able to sort the worklist to show radiographies not ordered by the department of pulmonology or thoracic surgery, and found an image ordered by the psychiatrist that was high on the worklist with an ab…",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9434734.1/kjr-23-847-g003.jpg"
+    }
+   ],
+   "url": "https://europepmc.org/article/PMC/PMC9434734",
+   "cite": "Lee et al., Korean Journal of Radiology 2022"
   },
   "10.3348/kjr.2022.0263": {
    "pmcid": "PMC9747265",
    "license": "cc by-nc",
-   "oa": true
+   "oa": true,
+   "license_xml": "cc by-nc",
+   "figs": [
+    {
+     "label": "Fig. 1",
+     "title": "Study flow diagram.",
+     "caption": "AI = artificial intelligence",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9747265.1/kjr-23-1241-g001.jpg"
+    },
+    {
+     "label": "Fig. 2",
+     "title": "Receiver operating characteristic curves for AI-unaided and AI-aided reader studies according to each radiologist.",
+     "caption": "AI = artificial intelligence, R = radiologist",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9747265.1/kjr-23-1241-g002.jpg"
+    },
+    {
+     "label": "Fig. 3",
+     "title": "Images of a 61-year-old woman with ductal carcinoma in situ that was not detected using AI software.",
+     "caption": "A. Digital mammography screening in a 61-year-old woman with a mass (arrows) in the left upper inner quadrant. B. Spot compression magnification images of the mass in the left upper inner quadrant (arrows) at the initial assessment. C. AI software assessed the cancer site as normal, but incorrectly identified an asymmetry in the left lower area and assessed a score of 32% on the mediolateral oblique view. D. Mammography after ultrasound-guided wire localization revealed true cancer that presented as a mass (empty arrows) in the left upper inner quadrant area recalled in the spot compression magnification view. In the AI-unaided study, one of the three radiologists correctly recalled a mass i…",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9747265.1/kjr-23-1241-g003.jpg"
+    },
+    {
+     "label": "Fig. 4",
+     "title": "Images of a 54-year-old woman with asymmetry assessed as negative using AI software.",
+     "caption": "A. Screening digital mammography showing asymmetry (arrow) in the upper left breast. B. The AI software assessed this as negative. C. Digital breast tomosynthesis images were obtained for the left breast and no definite lesions were identified at the site of asymmetry on digital mammography. This finding was stable for more than three years. In the AI-unaided reading, all three radiologists recalled this case because of asymmetry; none of them recalled after AI aid. AI = artificial intelligence",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9747265.1/kjr-23-1241-g004.jpg"
+    }
+   ],
+   "url": "https://europepmc.org/article/PMC/PMC9747265",
+   "cite": "Kim et al., Korean Journal of Radiology 2022"
   },
   "10.3348/kjr.2022.0651": {
    "pmcid": "PMC9971841",
    "license": "cc by-nc",
-   "oa": true
+   "oa": true,
+   "license_xml": "cc by-nc",
+   "figs": [
+    {
+     "label": "Fig. 1",
+     "title": "Flow diagram. A total of 3576 participants who met the eligibility criteria were enrolled in the trial. As a result of random allocation, 1761 and 1815 participants were allocated to the intervention group and control group, respectively. We also conducted three post-hoc subgroup analyses for participants with and without acute thoracic diseases (post-hoc subgroup analysis 1), participants with positive and negative artificial intelligence-based computer-aided detection (AI-CAD) results (post-hoc subgroup anslysis 2), and participants with chest radiographs from fixed and portable scanners (post-hoc subgroup analysis 3).",
+     "caption": "",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9971841.1/kjr-24-259-g001.jpg"
+    },
+    {
+     "label": "Fig. 2",
+     "title": "Images of a 57-year-old male who visited the emergency department with a fever. A. Chest radiograph showing increased focal opacity in the left lower lung field (arrow). B. The artificial intelligence-based computer-aided detection identified the abnormality with a probability score of 21%. A duty radiologist also reported the abnormality and suggested the possibility of pneumonia. C. Chest computed tomography image obtained on the same day in the emergency department showing corresponding multifocal consolidations in the left lower lobe of the lung (open arrows). The patient was diagnosed with pneumonia.",
+     "caption": "",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9971841.1/kjr-24-259-g002.jpg"
+    },
+    {
+     "label": "Fig. 3",
+     "title": "Images of a 62-year-old female who visited the emergency department with a fever. A. Chest radiograph showing vaguely increased opacities in both lower lung fields. B. The artificial intelligence-based computer-aided detection identified the findings with a probability score of 52%. The duty radiologist rejected the results of the computer-aided detection and reported that there was no significant abnormality suggesting the presence of an acute thoracic disease. C, D. Chest computed tomography image obtained on the same day in the emergency department showing patchy ground-glass opacities in the right middle lobe and left lower lobe of the lung (arrows) (C) and a small amount of left pleural effusion (asterisk) (D). The patient was diagnosed with pneumonia.",
+     "caption": "",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9971841.1/kjr-24-259-g003.jpg"
+    },
+    {
+     "label": "Fig. 4",
+     "title": "Images of a 40-year-old male who visited the emergency department with a fever. A. Chest radiograph shows no definite abnormality, even after a retrospective correlation with chest CT. The artificial-intelligence-based computer-aided detection identified no abnormality on chest radiograph (probability score: 1%). B. Chest CT obtained on the same day in the emergency department showing patchy ground-glass opacity in the left lower lobe of the lung (arrow). The patient was diagnosed with pneumonia. CT = computed tomography",
+     "caption": "",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9971841.1/kjr-24-259-g004.jpg"
+    },
+    {
+     "label": "Fig. 5",
+     "title": "Scheme of trial implementation. Patients who visited the emergency department (ED) with acute respiratory symptoms and underwent chest radiographs (CRs) with the dedicated exam protocol were systematically enrolled for the trial. After the transfer of the CR image to the institutional picture archiving and communication system (PACS), a random number for allocation of the CR was automatically generated by the PACS. For the CRs allocated to the intervention group, artificial intelligence-based computer-aided detection (AI-CAD) analyses were automatically processed. All CRs in both the intervention and control groups were evaluated by duty trainee radiologists and or ED physicians, and other patient managements followed existing practice in the ED. After at least 30 days after discharge from the ED, a thoracic radiologist reviewed medical records to confirm the diagnosis of any acute thoracic disease. CT = computed tomography",
+     "caption": "",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9971841.1/kjr-24-259-g005.jpg"
+    },
+    {
+     "label": "Fig. 6",
+     "title": "Template for preparing standardized reports for chest radiographs (CRs). CRs were interpreted using a standardized reporting format for both the intervention and control groups. A duty radiologist could call a simple dedicated program to enter the standardized report from the picture archiving and communication system (PACS). The standardized report had the following components: 1) presence versus absence of any abnormality suggesting acute thoracic diseases; 2) description of an abnormality suggesting acute thoracic diseases in three subcategories: pulmonary parenchymal abnormalities, pleural abnormalities, and other abnormalities; and 3) any recommendations for emergency department physicians. The radiologist could easily transfer the generated report from the program to the PACS. ID = identification, RN = random number, CT = computed tomography",
+     "caption": "",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9971841.1/kjr-24-259-g006.jpg"
+    }
+   ],
+   "url": "https://europepmc.org/article/PMC/PMC9971841",
+   "cite": "Hwang et al., Korean Journal of Radiology 2023"
   },
   "10.3348/kjr.2023.0092": {
    "pmcid": "PMC10613838",
    "license": "cc by-nc",
-   "oa": true
+   "oa": true,
+   "license_xml": "cc by-nc",
+   "figs": [
+    {
+     "label": "Fig. 1",
+     "title": "Flow diagram of patient selection and dataset organization with a schematic illustration of the development of the deep convolutional neural network model (Korean model). Among the 62113 radiographs identified through the computerized search, 21036 were used for model development. A convolutional neural network was trained to predict choronologic age (reference standard) at 1-month intervals. Two separate external datasets consisting of Korean children and adolescents with healthy bone development were used to test the model performance. HRNet = high-resolution net",
+     "caption": "",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10613838.1/kjr-24-1151-g001.jpg"
+    },
+    {
+     "label": "Fig. 2",
+     "title": "Histograms showing the chronological age distributions in the datasets for model development (A) and external validation (B for Institution 1 and C for Institution 2). Datasets for model development included 21036 radiographs, with a median age of 9 years (interquartile range, 7–12 years; male: female, 11794:9242). External validation dataset from Institution 1 included 343 radiographs, with a median age of 10 years (interquartile range, 4–15 years; male: female, 183:160), and dataset from Institution 2 included 321 radiographs, with a median age of 9 years (interquartile range, 5–14 years; male: female, 164:157).",
+     "caption": "",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10613838.1/kjr-24-1151-g002.jpg"
+    },
+    {
+     "label": "Fig. 3",
+     "title": "Bivariate scatterplots showing associations between reference (chronological age) and bone ages predicted by the Greulich-Pyle (GP) (red dots) and Korean (blue dots) models, and Bland–Altman plots showing the difference between chronological and predicted bone ages in datasets from Institution 1 (A) and Institution 2 (B). In the bivariate scatter plot, perfect concordance is represented by a 45° line (black line). In the Bland–Altman plot, the top and bottom dashed lines denote 1.96 standard deviations above and below the mean difference, respectively. The dotted lines represent 95% confidence intervals for these three values. The black line at 0 is the reference representing the situation with no bias (mean or slope) existing. The blue line represents the estimated bias from 0 with respect to age, with 95% confidence intervals (gray shaded area). Note that the root mean square error (RMSE) of the Korean model is significantly lower for Institution 1 (P = 0.004), and the mean absolute error (MAE) of the Korean model is significantly lower for both institutions (Institution 1, P = 0.002; Institution 2, P = 0.022).",
+     "caption": "",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10613838.1/kjr-24-1151-g003.jpg"
+    },
+    {
+     "label": "Fig. 4",
+     "title": "Bivariate scatterplots showing associations between reference (chronological age) and bone ages predicted by the Greulich-Pyle (GP)-based (red dots) and Korean (blue dots) models for males aged 2–16 years and females aged 2–14 years. Bland–Altman plots show the difference between chronological and predicted bone ages in data from Institution 1 (A) and Institution 2 (B). In the bivariate scatter plot, perfect concordance is represented by a 45° line (black line). In the Bland–Altman plot, the top and bottom dashed lines denote 1.96 standard deviations above and below the mean difference, respectively. The dotted lines represent 95% confidence intervals for these three values. The black line at 0 is the reference representing the situation with no bias (mean or slope) existing. The blue line represents the estimated bias from 0 with respect to age, with 95% confidence intervals (gray shaded area). Note that the magnitude of age-dependent bias (underestimation of bone age before the age of 8 years and overestimation of it after the age of 8 years) is reduced with the Korean model than that with the GP model for Institution 1 (slope, -0.017 [Korean] vs. 0.15 [GP model]; P < 0.001) and Institution 2 (slope, 0.03 [Korean] vs. 0.15 [GP model]; P < 0.001). RMSE = root mean square error, MAE = mean absolute error",
+     "caption": "",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10613838.1/kjr-24-1151-g004.jpg"
+    }
+   ],
+   "url": "https://europepmc.org/article/PMC/PMC10613838",
+   "cite": "Kim et al., Korean Journal of Radiology 2023"
   },
   "10.3348/kjr.2025.0208": {
    "pmcid": "PMC12318656",
    "license": "cc by-nc",
-   "oa": true
+   "oa": true,
+   "license_xml": "cc by-nc",
+   "figs": [
+    {
+     "label": "Fig. 1",
+     "title": "Patient selection flow diagram. PD = Parkinson’s disease, NC = normal control, DaT = dopamine transporter",
+     "caption": "",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12318656.1/kjr-26-771-g001.jpg"
+    },
+    {
+     "label": "Fig. 2",
+     "title": "Automatic detection and classification of nigrosome 1 abnormalities using deep learning models. Output from the deep learning model shows the analysis results for detecting abnormalities. SMwI = susceptibility map-weighted imaging",
+     "caption": "",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12318656.1/kjr-26-771-g002.jpg"
+    },
+    {
+     "label": "Fig. 3",
+     "title": "Representative cases of normal and abnormal nigrosome 1. A: In a clinically normal 57-year-old female without neurological symptoms, the AI software detected bilateral normal nigrosome 1 region (arrowheads). The three-layer structure- hypointense inner, hyperintense middle, and hypointense outer- is clearly distinguishable anterior and inferior to the red nucleus. B: In a 67-year-old male clinically diagnosed with Parkinson’s disease and evaluated with SMwI, the AI software detected bilateral abnormalities in the nigrosome 1 region, characterized by disruption of the three distinct layers (arrowheads). AI = artificial intelligence, SMwI = susceptibility map-weighted imaging",
+     "caption": "",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12318656.1/kjr-26-771-g003.jpg"
+    },
+    {
+     "label": "Fig. 4",
+     "title": "Representative cases showing incorrect interpretations by the AI software. A: In the SMwI image of a 41-year-old male with no neurological symptoms, the AI software classified the right side as abnormal and the left side as normal. However, the SMwI clearly shows a well-defined hyperintense structure corresponding to nigrosome 1 on both sides (arrowheads). The reason for the AI’s misclassification of the right side remains unclear. B: In the SMwI image of an 82-year-old female diagnosed with Parkinson’s disease, the AI software classified the right side as normal and the left side as abnormal. A focal hyperintensity was observed in the right substantia nigra (arrowheads), which the AI likely interpreted as a normal nigrosome 1. However, it is considered a false-negative finding as it is located lateral rather than anterior to the red nucleus and lacks a clearly distinguishable three-layer structure. AI = artificial intelligence, SMwI = susceptibility map-weighted imaging",
+     "caption": "",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12318656.1/kjr-26-771-g004.jpg"
+    },
+    {
+     "label": "Fig. 5",
+     "title": "Representative cases showing ambiguous SMwI findings for nigrosome 1. A, B: In the SMwI image of an 80-year-old male diagnosed with PD, the AI software classified both sides as normal. In the patient’s SMwI (A) and the magnified images (B), the bilateral substantia nigra shows relatively heterogeneous intensity, making interpretation challenging (arrows). Notably, an indistinct linear hyperintensity band is observed in the right substantia nigra (arrowheads). Three out of four radiologists initially identified an abnormality on the right side without AI but later interpreted it as normal with AI assistance. C, D: In the SMwI image of an 88-year-old female diagnosed with PD, the AI software classified both sides as normal. In the patient’s SMwI (C) and the magnified image (D), an indistinct band-like hyperintensity is observed in the right substantia nigra (arrowheads), suggesting an ambiguous finding, while a partially heterogeneous portion is seen in the left substantia nigra (arrow). Two out of four radiologists interpreted the findings as bilateral abnormalities without AI but as bilateral normal with AI assistance. SMwI = susceptibility map-weighted imaging, PD = Parkinson’s disease, AI = artificial intelligence",
+     "caption": "",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12318656.1/kjr-26-771-g005.jpg"
+    },
+    {
+     "label": "Fig. 6",
+     "title": "Representative case showing a discrepancy between SMwI and DaT PET findings. A 80-year-old female clinically diagnosed with Parkinson’s disease was interpreted by the AI software as having bilateral normal findings in the nigrosome 1 region (arrowheads). All four radiologists also assessed the findings as normal, both with and without AI. SMwI = susceptibility map-weighted imaging, DaT = dopamine transporter, AI = artificial intelligence",
+     "caption": "",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12318656.1/kjr-26-771-g006.jpg"
+    }
+   ],
+   "url": "https://europepmc.org/article/PMC/PMC12318656",
+   "cite": "Park et al., Korean Journal of Radiology 2025"
   },
   "10.3348/kjr.2025.0237": {
    "pmcid": "PMC12394822",
    "license": "cc by-nc",
-   "oa": true
+   "oa": true,
+   "license_xml": "cc by-nc",
+   "figs": [
+    {
+     "label": "Fig. 1",
+     "title": "Distribution of results of AI analysis of chest radiographs. The density plot of the AI analysis results (probability score for the presence of any abnormality) shows a two-tailed non-normal distribution with peaks at both ends. The probability score was significantly higher among participants with major adverse events than those without them. AI = artificial intelligence",
+     "caption": "",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12394822.1/kjr-26-877-g001.jpg"
+    },
+    {
+     "label": "Fig. 2",
+     "title": "Receiver operating characteristic curves for the prediction of major adverse events. A: AI analysis of CXRs shows AUC of 0.795 for the prediction of major adverse events due to acute cardiopulmonary diseases, which was significantly higher than that of the KTAS (0.610; P < 0.001). The combination model (logistic regression model with the continuous probability score assigned in the AI analysis and the KTAS level as input) also showed significant higher AUC than that of the KTAS (0.799; P < 0.001). B: For the prediction of major adverse events due to any diagnosis, the AI analysis of CXRs also showed significantly higher AUC than that of the KTAS (0.674 vs. 0.638; P = 0.002). The combination model (logistic regression model with the continuous probability score assigned in the AI analysis and the KTAS level as input) showed AUC of 0.705, which was significantly higher than those of the KTAS and AI analysis (P < 0.001). AI = artificial intelligence, CXR = chest radiograph, AUC = area under the receiver operating characteristic curve, KTAS = Korean Triage and Acuity Scale",
+     "caption": "",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12394822.1/kjr-26-877-g002.jpg"
+    },
+    {
+     "label": "Fig. 3",
+     "title": "Representative cases in which AI analysis of CXRs correctly predicted an adverse event, whereas the triage level was falsely low. A: CXR of a 55-year-old male patient who visited the ED with fever shows increased opacity of left lung field (arrows). B: In the AI analysis, the probability score for the presence of Csn was 92%, whereas the probability scores for other abnormalities were <15%, leading to a final AI score of 92%. The AI analysis detected Csn of left lung. Although the patient was initially classified into the KTAS level 4 (less urgent), he was clinically diagnosed with pneumonia and transferred to another institution for hospitalization. C: CXR of a 68-year-old male patient who visited the ED with dyspnea shows bilateral PEf (arrows) and cardiomegaly (*). D: The AI analysis identified PEf (93%), Csn (85%), and cardiomegaly (45%) on the CXR, with a final AI score of 93%. Although the patient was initially classified into a KTAS level of 4 (less urgent), he was diagnosed with acute decompensated heart failure due to constrictive pericarditis and hospitalized for surgical treatment. AI = artificial intelligence, CXR = chest radiograph, ED = emergency department, Csn = consolidation, KTAS = Korean Triage and Acuity Scale, PEf = pleural effusion",
+     "caption": "",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12394822.1/kjr-26-877-g003.jpg"
+    },
+    {
+     "label": "Fig. 4",
+     "title": "Representative cases in which AI analysis of CXRs were negative. A: CXR of a 20-year-old male patient who visited the ED with fever shows no abnormal finding. Although the patient was classified into the KTAS level 3 (urgent) upon ED visit, the AI analysis did not identify any abnormality on the CXR (AI score of 0.5%). The patient was diagnosed with acute pharyngitis and discharged to home, showing that the AI analysis can defer the patient from urgent management. B: CXR of a 40-year-old female patient who visited the ED with fever shows no abnormal finding. The patient was classified into a KTAS level of 3 (urgent) upon ED visit, whereas the AI analysis did not identify any abnormality on the CXR (AI score of 2%). The patient was diagnosed as acute pyelonephritis and hospitalized for treatment, suggesting that the AI analysis may produce false-negative prediction in patients with non-cardiopulmonary diseases. AI = artificial intelligence, CXR = chest radiograph, ED = emergency department, KTAS = Korean Triage and Acuity Scale",
+     "caption": "",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12394822.1/kjr-26-877-g004.jpg"
+    }
+   ],
+   "url": "https://europepmc.org/article/PMC/PMC12394822",
+   "cite": "Rhee et al., Korean Journal of Radiology 2025"
   },
   "10.3349/ymj.2022.63.7.683": {
    "pmcid": "PMC9226834",
    "license": "cc by-nc",
-   "oa": true
+   "oa": true,
+   "license_xml": "cc by-nc",
+   "figs": [
+    {
+     "label": "Fig. 1",
+     "title": "Number of included children per age and sex (A: boys, B: girls) from two hospitals. PNUYH, Pusan National University Yangsan Hospital.",
+     "caption": "",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9226834.1/ymj-63-683-g001.jpg"
+    },
+    {
+     "label": "Fig. 2",
+     "title": "Bland-Altman plots and trend curve for comparison between chronological age (CA) and estimated bone age by radiologist 1 (A), radiologist 2 (B), original model of deep learning-based bone age assessment (DLBAA) system (C), and modified model of DLBAA system (D). Limits of agreement are shown as the top and bottom dashed lines and average bias (the center dashed line) with 95% confidence intervals of each value (dotted line). The regression fit of the differences on the means are shown as solid blue lines with 95% confidence intervals (gray shaded area).",
+     "caption": "",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9226834.1/ymj-63-683-g002.jpg"
+    },
+    {
+     "label": "Fig. 3",
+     "title": "Linear regression scatter plots between chronological age (CA) and estimated bone age by radiologist 1 (A), radiologist 2 (B), original model of deep learning-based bone age assessment (DLBAA) system (C), and modified model of DLBAA system (D). Lines represent the line of linear regression (blue line) and identity line (black line).",
+     "caption": "",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9226834.1/ymj-63-683-g003.jpg"
+    },
+    {
+     "label": "Fig. 4",
+     "title": "Screenshot result of the original model of DLBAA system in a girl with chronological age of 6 years 9 months. Among the top three GP-assigned bone ages, the estimated bone age with the highest probability was 5 years 9 months. In this patient, the estimated bone ages by radiologist 1, radiologist 2, and modified model of DLBAA system were 5 years 9 months, 5 years, and 6 years 3 months, respectively. DLBAA, deep learning-based bone age assessment.",
+     "caption": "",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9226834.1/ymj-63-683-g004.jpg"
+    }
+   ],
+   "url": "https://europepmc.org/article/PMC/PMC9226834",
+   "cite": "Hwang et al., Yonsei Medical Journal 2022"
   },
   "10.3389/fcvm.2023.1137892": {
    "pmcid": "PMC10133724",
@@ -2021,17 +3310,84 @@
    "license": "cc by",
    "oa": true,
    "cite": "Sohn B et al., Frontiers in neurology 2026",
-   "url": "https://europepmc.org/article/PMC/PMC13561941"
+   "url": "https://europepmc.org/article/PMC/PMC13561941",
+   "license_xml": "cc by",
+   "figs": [
+    {
+     "label": "Figure 1",
+     "title": "",
+     "caption": "Patient enrollment flowchart. DAT, Dopamine transporter; PET, Positron emission tomography; SMwI, Susceptibility map-weighted imaging; MRI, Magnetic resonance imaging; iRBD, Idiopathic rapid eye movement sleep behavior disorder; PSG, Polysomnography; ICSD-3, International Classification of Sleep Disorders, third edition; UPDRS III, Unified Parkinson’s Disease Rating Scale part III.",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13561941.1/fneur-17-1756028-g001.webp"
+    },
+    {
+     "label": "Figure 2",
+     "title": "",
+     "caption": "Automatic classification and segmentation of the dorsal nigral hyperintensity (DNH) using deep learning models. SMwI, susceptibility map-weighted imaging; SN, substantia nigra; DNH, dorsal nigral hyperintensity.",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13561941.1/fneur-17-1756028-g002.webp"
+    },
+    {
+     "label": "Figure 3",
+     "title": "",
+     "caption": "Representative concordant and discordant susceptibility map-weighted imaging (SMwI) and dopamine transporter (DAT) positron emission tomography images. (A) A 64-year-old woman with bilateral dorsal nigral hyperintensity (DNH) loss on SMwI (arrows) shows reduced DAT uptake bilaterally (true positive). (B) A 61-year-old woman with preserved DNH on SMwI exhibits a unilateral left DAT deficit (false negative). (C) A 62-year-old man with preserved DNH on SMwI demonstrates normal DAT uptake bilaterally (true negative). (D) A 72-year-old man with bilateral DNH loss on SMwI (arrow) shows preserved DAT uptake bilaterally (false positive).",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13561941.1/fneur-17-1756028-g003.webp"
+    },
+    {
+     "label": "Figure 4",
+     "title": "",
+     "caption": "ROC comparison: DNH volume vs. SMwI AI result. Receiver operating characteristic (ROC) curve comparing the diagnostic performance of artificial intelligence (AI)-derived minimum dorsal nigral hyperintensity volume (blue curve) and binary susceptibility map-weighted imaging (SMwI) AI interpretation (red point) for predicting DAT PET abnormalities in patients with iRBD. The DNH volume yielded an AUC of 0.685. The red point represents the performance of the SMwI AI output (sensitivity, 78.0%; specificity, 66.7%).",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13561941.1/fneur-17-1756028-g004.webp"
+    }
+   ]
   },
   "10.3389/fonc.2022.989250": {
    "pmcid": "PMC9530804",
    "license": "cc by",
-   "oa": true
+   "oa": true,
+   "license_xml": "cc by",
+   "figs": [
+    {
+     "label": "Figure 1",
+     "title": "",
+     "caption": "Flow chart of patient enrollment.",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9530804.1/fonc-12-989250-g001.jpg"
+    },
+    {
+     "label": "Figure 2",
+     "title": "",
+     "caption": "Bland–Altman analysis for Agatston scores obtained by manual and fully automated methods. Graphs for (A) Total Agatston score (mean difference, 12.08; 95% limits of agreement [LOA], -133.59 and 157.74), (B) left main (mean difference, -18.70; 95% LOA, -145.23 and 107.83), (C) left anterior descending (mean difference, 23.56; 95% LOA, -115.14 and 162.27), (D) left circumflex (mean difference, 4.55; 95% LOA, -59.88 and 68.97), and (E) right coronary (mean difference, 2.09; 95% LOA, 87.73 and 91.91) arteries.",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9530804.1/fonc-12-989250-g002.jpg"
+    },
+    {
+     "label": "Figure 3",
+     "title": "",
+     "caption": "Representative mismatched coronary artery calcium lesions. (A) A false-negative finding was noted in the left anterior descending artery (arrow). False-positive lesions were annotated with arrows in the (B) mitral annulus and (C) aorta wall. (D) CAC on the left circumflex artery was mislabeled as the left main artery (arrow).",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9530804.1/fonc-12-989250-g003.jpg"
+    }
+   ],
+   "url": "https://europepmc.org/article/PMC/PMC9530804",
+   "cite": "Choi et al., Frontiers in Oncology 2022"
   },
   "10.3389/fpubh.2025.1723829": {
    "pmcid": "PMC12756354",
    "license": "cc by",
-   "oa": true
+   "oa": true,
+   "license_xml": "cc by",
+   "figs": [
+    {
+     "label": "Figure 1",
+     "title": "",
+     "caption": "PET scan impact by patient subgroup (A1-D2) defined by PD status, economic burden, and sensitivity.",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12756354.1/fpubh-13-1723829-g001.jpg"
+    },
+    {
+     "label": "Figure 2",
+     "title": "",
+     "caption": "Projected annual and cumulative net benefits of AI-assisted diagnosis in Korea, 2025–2050 (unit: million USD).",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12756354.1/fpubh-13-1723829-g002.jpg"
+    }
+   ],
+   "url": "https://europepmc.org/article/PMC/PMC12756354",
+   "cite": "Kim et al., Frontiers in Public Health 2025"
   },
   "10.3390/cancers18030536": {
    "pmcid": "PMC12897095",
@@ -2323,7 +3679,22 @@
    "license": "cc by",
    "oa": true,
    "cite": "Heo YR et al., Diagnostics (Basel, Switzerland) 2026",
-   "url": "https://europepmc.org/article/PMC/PMC13664515"
+   "url": "https://europepmc.org/article/PMC/PMC13664515",
+   "license_xml": "cc by",
+   "figs": [
+    {
+     "label": "Figure 1",
+     "title": "",
+     "caption": "Modified 10-point scoring system. The red symbols marked on each photo are the ilium, labrum, triradiated cartilage, and femoral head, and the orange cross mark indicates cases where the gross configuration is not visible.",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13664515.1/diagnostics-16-03093-g001.webp"
+    },
+    {
+     "label": "Figure 2",
+     "title": "",
+     "caption": "Visualization of six key points. 1; anterior superior iliac spine, 2; a nterior inferior iliac spine, 3; triradiated cartilage, 4; labrum, 5; lateral aspect of the femoral head, 6; medial aspect of the femoral head.",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13664515.1/diagnostics-16-03093-g002.webp"
+    }
+   ]
   },
   "10.3390/jcm9061981": {
    "pmcid": "PMC7356293",
@@ -2394,29 +3765,139 @@
   "10.3988/jcn.2022.0147": {
    "pmcid": "PMC9982185",
    "license": "cc by-nc",
-   "oa": true
+   "oa": true,
+   "license_xml": "cc by-nc",
+   "figs": [
+    {
+     "label": "Fig. 1",
+     "title": "The substriatal regions of interest consisted of the anterior caudate nucleus, posterior caudate nucleus, ventral striatum, anterior putamen, and posterior putamen. Each region is overlaid on the Montreal Neurological Institute template. R, right; L, left, A, anterior; P, posterior.",
+     "caption": "",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9982185.1/jcn-19-156-g001.jpg"
+    },
+    {
+     "label": "Fig. 2",
+     "title": "Two areas in each side of the substantia nigra with significant differences on neuromelanin-sensitive magnetic resonance imaging (NM-MRI) between healthy subjects and patients with early-stage Parkinson’s disease were determined and overlaid on a susceptibility map-weighted imaging template to determine their anatomical locations (A). These areas were noted in the nigrosome 1 and nigrosome 2 (N1 and N2, respectively) regions (orange and yellow dashed ovals, respectively) (B), which were defined as the regions of interest (ROIs) of N1 and N2. Right-left flipped ROIs were also created to measure the contrast ratios (C). CN III, third cranial nerve. Fig. 2A and B: adapted from Sung et al. Hum Brain Mapp 2021;42:2823-2832.10",
+     "caption": "",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9982185.1/jcn-19-156-g002.jpg"
+    },
+    {
+     "label": "Fig. 3",
+     "title": "The combined N1 and N2 regions of interest (ROIs) were defined as the composite N1 and N2 ROIs. The ROIs are depicted on the neuromelanin-sensitive MRI template.",
+     "caption": "",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9982185.1/jcn-19-156-g003.jpg"
+    }
+   ],
+   "url": "https://europepmc.org/article/PMC/PMC9982185",
+   "cite": "Park et al., Journal of Clinical Neurology (Seoul, Korea) 2023"
   },
   "10.4048/jbc.2024.0303": {
    "pmcid": "PMC12230290",
    "license": "cc by-nc",
-   "oa": true
+   "oa": true,
+   "license_xml": "cc by-nc",
+   "figs": [
+    {
+     "label": "Figure 1",
+     "title": "Overview of the artificial intelligence-based computer-aided detection/diagnosis system and study design.",
+     "caption": "(A) Clinical setup showing AI-CAD connected to the ultrasound device via HDMI, operating through a tablet PC to process real-time image streams. The AI-CAD analyzes ultrasound video frames in real time at approximately 30 frames per second and highlights suspicious lesions using heatmaps. When the user freezes the ultrasound image, the system provides malignancy probabilities (0%–100%) and assigns one of six ACR BI-RADS categories: C1/2, C3, C4A, C4B, C4C, or C5. It also automatically calculates the longest and shortest lesion diameters and provides standardized BI-RADS descriptors, including shape, orientation, margin, and echo pattern. (B) The user interface of the AI-CAD software. (C) Stu…",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12230290.1/jbc-28-206-g001.jpg"
+    },
+    {
+     "label": "Figure 2",
+     "title": "Sixteen discordant cases and performance value of CadAI-B and experts.",
+     "caption": "(A) The discrepancies included one normal, eleven benign, and four malignant cases. In 11 cases of benign disease, AI-CAD assigned categories 1–3 more frequently than the experts. (B) Radial graph of performance indicators based on AI-CAD and decisions made by experts in diagnosing breast conditions.AI-CAD = artificial intelligence-based computer-aided detection/diagnosis; BI-RADS = Breast Imaging Reporting and Data System; AUC = area under the curve; NPV = negative predictive value; PPV = positive predictive value.",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12230290.1/jbc-28-206-g002.jpg"
+    }
+   ],
+   "url": "https://europepmc.org/article/PMC/PMC12230290",
+   "cite": "Lee et al., Journal of Breast Cancer 2025"
   },
   "10.4274/dir.2024.242790": {
    "pmcid": "PMC12591090",
    "license": "cc by-nc",
-   "oa": true
+   "oa": true,
+   "license_xml": "cc by-nc",
+   "figs": [
+    {
+     "label": "Figure 1",
+     "title": "",
+     "caption": "BoneXpert and VUNO images of a patient. In the 7.4-year-old female case, BoneXpert showed the bone age as 7.54 years (a) and VUNO indicated the bone age as 7 years 2 months (b). As illustrated in the accompanying image, the BoneXpert version 3.0.3 system additionally evaluates carpal bones and provides separate carpal bone age, whereas the VUNO system assesses carpal bones as well as tubular bones and provides one bone age accordingly.Upon receipt of the image to be analysed, VUNO Med-Bone Age suggests three probable estimated bone ages (i.e., first- and second-rank artificial intelligence bone ages) based on probabilities, accompanied by similar images for comparison, while BoneXpert provid…",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12591090.1/DiagnIntervRadiol-31-6-630-figure-1.jpg"
+    },
+    {
+     "label": "Figure 2",
+     "title": "",
+     "caption": "Flowchart of the study.",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12591090.1/DiagnIntervRadiol-31-6-630-figure-2.jpg"
+    },
+    {
+     "label": "Figure 3",
+     "title": "",
+     "caption": "Bland–Altman plot. Difference between radiological bone age and automated bone age in boys and girls.",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12591090.1/DiagnIntervRadiol-31-6-630-figure-3.jpg"
+    },
+    {
+     "label": "Figure 4",
+     "title": "",
+     "caption": "Bland–Altman plot. Difference between radiological bone age and automated bone age in BoneXpert and VUNO.",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12591090.1/DiagnIntervRadiol-31-6-630-figure-4.jpg"
+    }
+   ],
+   "url": "https://europepmc.org/article/PMC/PMC12591090",
+   "cite": "Özmen et al., Diagnostic and Interventional Radiology 2025"
   },
   "10.4274/dir.2025.253301": {
    "pmcid": "PMC12417916",
    "license": null,
-   "oa": true
+   "oa": true,
+   "figs": [
+    {
+     "label": "Figure 1",
+     "title": "",
+     "caption": "Flowchart of study enrollment. AI, artificial intelligence; AIH, acute intracranial hemorrhage; CT, computed tomography.",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12417916.1/DiagnIntervRadiol-31-5-518-figure-1.jpg"
+    },
+    {
+     "label": "Figure 2",
+     "title": "",
+     "caption": "This figure provides examples of the worklists used in the study. The left worklist during the pre-AI period shows the radiologists’ routine worklists before AI software implementation. By contrast, in the SK_BRAIN column, the AIH probability scores generated by the software were added to the worklist during the post-AI period. Consequently, the radiologists could use the score to predict that the cases with a blue background (*) were less likely to exhibit AIH, whereas the cases with a red background were more likely to exhibit AIH (†) after the implementation. AI, artificial intelligence; AIH, acute intracranial hemorrhage.",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12417916.1/DiagnIntervRadiol-31-5-518-figure-2.jpg"
+    },
+    {
+     "label": "Figure 3",
+     "title": "",
+     "caption": "This figure presents a schematic representation of the statistical analyses used in this study. To assess the AI software’s impact on the radiologists’ diagnostic performance (a) in AIH detection, performance was compared before and after implementation. To assess the impact of the software on the radiologists’ workflow, Kendall’s Tau (b) was used to compare the correlation between the daily chronological order of the CT scan and the radiologists’ reading order before and after the implementation. The median reading order of AIH (c) and the early diagnosis rate for AIH (d) (defined as the proportion of AIH cases read rapidly within the top quarter by radiologists) were compared before and af…",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12417916.1/DiagnIntervRadiol-31-5-518-figure-3.jpg"
+    },
+    {
+     "label": "Figure 4",
+     "title": "",
+     "caption": "In each figure, the left image shows a non-contrast brain CT scan, whereas the right image shows an overlaid heatmap of AIH generated by the AI software. The red box below depicts the AIH probability score (hemo. score) for both the slice- and patient-wise levels, as well as the model and version information of the AI software. (a) AIH is not visible on the CT scan, resulting in an AIH probability score of less than 50%, with no heatmap. (b) There is AIH in the left basal ganglia, extending to the left lateral ventricle, resulting in a probability score of over 50% with a visible heatmap. AI, artificial intelligence; AIH, acute intracranial hemorrhage; CT, computed tomography.",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12417916.1/DiagnIntervRadiol-31-5-518-figure-4.jpg"
+    },
+    {
+     "label": "Figure 5",
+     "title": "",
+     "caption": "This figure illustrates box and whisker plot charts comparing TAT between the pre-AI (blue box) and post-AI (red box) periods. In the overall case (a), the mean TAT considerably decreased after AI software implementation. The mean TATs of cases without (b) and with AIH (c) in the post-AI period were considerably shorter than those in the pre-AI period. An asterisk (*) indicates a statistically significant difference. AI, artificial intelligence; AIH, acute intracranial hemorrhage; TAT, turnaround time.",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12417916.1/DiagnIntervRadiol-31-5-518-figure-5.jpg"
+    },
+    {
+     "label": "Figure 6",
+     "title": "",
+     "caption": "This figure illustrates box and whisker plot charts comparing variables between the pre-AI (blue box) and post-AI (red box) periods. (a) Kendall’s Tau between the chronological order and (b) the radiologists’ reading order considerably decreased, whereas the early diagnosis rate for AIH considerably increased after AI software implementation. (c) The median reading order of AIH decreased substantially after implementation. An asterisk (*) indicates a statistically significant difference. AI, artificial intelligence; AIH, acute intracranial hemorrhage.",
+     "img": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12417916.1/DiagnIntervRadiol-31-5-518-figure-6.jpg"
+    }
+   ],
+   "url": "https://europepmc.org/article/PMC/PMC12417916",
+   "cite": "Kim et al., Diagnostic and Interventional Radiology 2025"
   },
   "10.5588/ijtld.22.0687": {
    "pmcid": "PMC10171486",
    "license": "cc by",
    "oa": true,
    "cite": "Geric C et al., The international journal of tuberculosis and lung disease : the official journal of the International Union against Tuberculosis and Lung Disease 2023",
-   "url": "https://europepmc.org/article/PMC/PMC10171486"
+   "url": "https://europepmc.org/article/PMC/PMC10171486",
+   "license_xml": "cc by"
   },
   "10.5588/ijtldopen.24.0428": {
    "pmcid": "PMC11636493",
