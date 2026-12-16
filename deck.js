@@ -1,7 +1,7 @@
 /* 근거 피치덱: data/decks.json → 전체 화면 슬라이드 (16:9 · ←/→ 이동 · PDF 저장·인쇄) */
 window.KT_DECK_IDS = ['768', '508'];
 window.KT_INTERNAL_IDS = ['508']; // 내부용 버튼 표시 제품. 비우면 버튼이 사라짐 (파일은 brief/*-internal.html 별도 삭제)
-const KT_BRIEF = { '508i': ['brief/508-internal.html?v=20261217-2', 'mai:BoneAge Evidence Brief 내부용'], 508: ['brief/508.html?v=20261217-2', 'mai:BoneAge Evidence Brief'] }; // 단독 HTML (외부용)
+const KT_BRIEF = { '508i': ['brief/508-internal.html?v=20261217-2', 'mai:BoneAge Evidence Brief 내부용'], 508: ['brief/508.html?v=20261217-2', 'mai:BoneAge Evidence Brief'], 768: ['brief/768.html?v=20261217-1', 'Lunit INSIGHT CXR Evidence Brief'] }; // 단독 HTML (외부용)
 (function () {
   let DJ = null;
   const load = () => DJ || (DJ = fetch('data/decks.json?v=20261217-1').then(r => { if (!r.ok) throw r.status; return r.json(); }));
