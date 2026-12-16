@@ -3693,6 +3693,11 @@
        "t": "폐암 검진 흉부 X-ray 10,285건: AUROC 0.99, 민감도 90% (판독의 60%)",
        "src": "Radiology 2020",
        "url": "https://doi.org/10.1148/radiol.2020201240"
+      },
+      {
+       "t": "남아공 결핵 유병률 조사 774명 (v4.9): AUROC 0.902, 비교한 12개 제품 중 가장 높음",
+       "src": "Lancet Digital Health 2024",
+       "url": "https://doi.org/10.1016/S2589-7500(24)00118-3"
       }
      ],
      "note": "임상시험 결과보고서에 사용 버전 미기재"
@@ -15498,7 +15503,19 @@
        "url": "https://doi.org/10.1038/s41598-022-05282-z"
       }
      ],
-     "note": "VUNO Med-BoneAge 명칭 시기 연구"
+     "note": "VUNO Med-BoneAge 명칭 시기 연구",
+     "more": [
+      {
+       "t": "네덜란드 7개 병원 326명: 평균 차이(bias) 0.01년 · 상관계수 0.99",
+       "src": "Radiology 2024",
+       "url": "https://doi.org/10.1148/radiol.230981"
+      },
+      {
+       "t": "AI 참고 판독 200명, 판독자 2명: 일치율 63.0→72.5% · 49.5→57.5%",
+       "src": "American Journal of Roentgenology 2017",
+       "url": "https://doi.org/10.2214/AJR.17.18224"
+      }
+     ]
     },
     "key_features_source": {
      "url": "https://maihub.ai/ko/mailink",

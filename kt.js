@@ -237,7 +237,9 @@ function ktAside(p){
  const r1=T.filter(t=>(t.r||1)===1),G=[];r1.forEach(t=>{const x=(KT_MHINT.find(([re])=>re.test(t.k))||[])[1]||'',g=G.find(g=>g.x===x);g?g.t.push(t):G.push({x,t:[t]})});
  const doi=(ref?.url||'').replace(/^https?:\/\/(dx\.)?doi\.org\//i,'').toLowerCase(),rs=doi&&(p.evidence.studies||[]).find(s=>(s.doi||'').toLowerCase()===doi),km=rs&&ktKey(rs,p);
  const perf=r1.length?`${G.map(g=>`<div class="asv"><b>${g.t.map(t=>`${esc(t.k)} ${esc(t.v)}`).join(' · ')}</b>${g.x?`<small>${g.x}</small>`:''}</div>`).join('')}${ref?`<small class="asr">${ktText(ref.t)} · ${ktText(ref.src)}</small>`:''}${km?`<small class="asr">의미: ${esc(km)}</small>`:''}`:`<b>${l==='E'?'공개 성능 수치 미확인':ktText(p.evidence.headline||'공개 성능 수치 미확인')}</b>`;
- return `<div class="ash"><span>근거 수준</span><a href="#/about">사이트 자체 분류 · 기준</a></div>${scale}<p class="asd">${KT_LVS[l]||''}</p><dl class="asl"><dt>동료심사 논문</dt><dd>${lit}</dd><dt>대표 성능</dt><dd>${perf}</dd></dl><a href="#" class="asm" data-jump="ev">Evidence에서 전체 근거 보기 →</a>`;
+ const oth=[...T.filter(t=>t.r>1).map(t=>({v:`${t.k} ${t.v}`,d:f.refs?.[t.r-1]?.t||'',src:f.refs?.[t.r-1]?.src||''})),...(f.more||[]).map(m=>{const i=m.t.indexOf(': ');return i>0?{v:m.t.slice(i+2),d:m.t.slice(0,i),src:m.src}:{v:m.t,d:'',src:m.src}})].slice(0,4);
+ const othH=oth.length?`<dt>다른 평가 결과</dt><dd>${oth.map(o=>`<div class="asv"><b>${ktText(o.v)}</b><small>${[o.d,o.src].filter(Boolean).map(ktText).join(' · ')}</small></div>`).join('')}</dd>`:'';
+ return `<div class="ash"><span>근거 수준</span><a href="#/about">사이트 자체 분류 · 기준</a></div>${scale}<p class="asd">${KT_LVS[l]||''}</p><dl class="asl"><dt>동료심사 논문</dt><dd>${lit}</dd><dt>대표 성능</dt><dd>${perf}</dd>${othH}</dl><a href="#" class="asm" data-jump="ev">Evidence에서 전체 근거 보기 →</a>`;
 }
 function detail(p){
  CURP=p;const g=p.general,t=p.technical,e=p.evidence,l=lvOf(p),f=t.perf||{},tiles=f.tiles||[];
