@@ -782,11 +782,13 @@ function list(){
   rows();
 }
 
+/* EUDAMED 기기 검색. 한글이 섞인 제품명은 영문 부분만 사용한다. */
+const eudamedUrl=t=>`https://ec.europa.eu/tools/eudamed/#/screen/search-device?tradeName=${encodeURIComponent(String(t||'').replace(/[가-힣]+/g,'').trim())}&deviceStatusCode=refdata.device-model-status.on-the-market&submitted=true`;
 function regulatoryHtml(r,key){
   const x=r.official_registry?.[key];if(!x)return has(r[key])?esc(r[key]):null;
   const link=(url,label)=>`<a href="${esc(url)}" target="_blank" rel="noopener">${label} ↗</a>`;
   const records=x.records.map(v=>key==='fda'?`<p><b>${esc(v.number)}</b> · ${esc(v.device)}${v.decision_date?' · 결정일 '+esc(v.decision_date):''} · ${esc(v.classification)}<br>${link(v.url,'FDA 공식 DB')} · <button type="button" class="pdfb" data-pdf="fda/${esc(v.number)}.pdf" data-pdfs="미국 FDA" data-pdft="${esc(v.device)} · ${esc(v.number)} FDA 결정문">FDA 원문 보기</button>${v.gudid_url?' · '+link(v.gudid_url,'AccessGUDID 공식 모델 정보'):''}${v.scope?`<span class="ius">${esc(v.scope)}</span>`:''}</p>`:`<p><b>${esc(v.number)}</b> · 인증서 보유자 ${esc(v.holder)}<br>원등록 ${esc(v.original_registration_date)} · 개정 ${esc(v.last_revision_date)} · 만료 ${esc(v.expiry_date)}<br>${esc(v.scheme)}<br>공개 범위: ${esc(v.scope)} · ${esc(v.classification)}<br>${link(v.url,'BSI 공식 인증서 DB')} · ${link(v.document_url,'공개 Scope 원문')}</p>`).join('');
-  return `<div class="registry-entry"><p>${esc(x.summary)}</p>${records}<div class="ius">${esc(x.note)} · 확인일 2026-12-16<br>${link(x.registry_url,key==='ce'?'EUDAMED 공식 기기 DB':'FDA 공식 검색 DB')} · 검색 제품명: ${esc(x.search_term)}</div></div>`;
+  return `<div class="registry-entry"><p>${esc(x.summary)}</p>${records}<div class="ius">${esc(x.note)} · 확인일 2026-12-16<br>${key==='ce'?link(eudamedUrl(x.search_term),'EUDAMED에서 이 제품 검색'):link(x.registry_url,'FDA 공식 검색 DB')} · 검색 제품명: ${esc(x.search_term)}</div></div>`;
 }
 
 const regs=p=>['MFDS','CE','FDA'].filter(k=>ktStatus(p,k)==='보유');
