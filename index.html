@@ -671,11 +671,11 @@ function edBar(){let b=document.getElementById("edBar");if(!ED.on){if(b)b.remove
   document.body.classList.add("editing");const x=document.getElementById("edBtn");if(x)x.textContent="✏️ 편집 중";
   if(!b){b=document.createElement("div");b.id="edBar";document.querySelector("header.top").after(b);b.addEventListener("click",edBarClick)}
   const mine=ED.list.length;b.innerHTML=`<div class="wrap"><b>편집 모드</b><span>글자를 눌러 바로 고치세요. 고친 내용은 이 브라우저에 자동 저장됩니다 · 내 변경 ${mine}건${ED.remote.length?` · 사이트 반영 ${ED.remote.length}건`:""}</span><span class="sp"></span><button type="button" class="btn" data-ed-act="push">사이트에 저장</button><button type="button" class="btn" data-ed-act="export">파일로 내보내기</button><button type="button" class="btn" data-ed-act="reset">내 변경 지우기</button><button type="button" class="btn" data-ed-act="off">편집 끝내기</button></div>`}
-function edAsk(title,opt={}){return new Promise(res=>{let d=document.getElementById("edDlg");if(!d){d=document.createElement("dialog");d.id="edDlg";document.body.append(d)}
-  d.innerHTML=`<form method="dialog"><b>${esc(title)}</b>${opt.msg?`<p class="ius">${esc(opt.msg)}</p>`:""}${opt.input?`<input name="v" type="${opt.input}" autocomplete="off" required>`:""}<div class="eda"><button value="cancel" class="btn" formnovalidate>취소</button><button value="ok" class="btn pri">${esc(opt.ok||"확인")}</button></div></form>`;
+function edAsk(title,opt={}){return new Promise(res=>{let d=document.getElementById("edDlg");if(!d){d=document.createElement("dialog");d.id="edDlg";document.body.append(d)}if(d.open){d.onclose=null;d.close()}
+  d.innerHTML=`<form method="dialog"><b>${esc(title)}</b>${opt.msg?`<p class="ius">${esc(opt.msg)}</p>`:""}${opt.input?`<input name="v" type="${opt.input}" autocomplete="off" required>`:""}<div class="eda"><button type="button" class="btn" data-x>취소</button><button type="submit" value="ok" class="btn pri">${esc(opt.ok||"확인")}</button></div></form>`;d.querySelector("[data-x]").onclick=()=>d.close("cancel");d.returnValue="";
   d.onclose=()=>res(d.returnValue==="ok"?(opt.input?d.querySelector("input").value:true):null);d.showModal();const i=d.querySelector("input");if(i)i.focus()})}
 async function edToggle(){if(ED.on){edCollect();ED.on=false;edBar();route();return}
-  if(sessionStorage.getItem("mlEdOk")!=="1"){const v=await edAsk("편집 비밀번호",{input:"password",ok:"편집 시작"});if(v==null)return;if(v!==ED_PW){await edAsk("비밀번호가 맞지 않습니다.");return}sessionStorage.setItem("mlEdOk","1")}
+  if(sessionStorage.getItem("mlEdOk")!=="1"){const v=await edAsk("편집 비밀번호",{input:"password",ok:"편집 시작"});if(v==null)return;if(v.trim()!==ED_PW){await edAsk("비밀번호가 맞지 않습니다.");return}sessionStorage.setItem("mlEdOk","1")}
   route();edApply();ED.on=true;edMark();edBar()}
 async function edPush(){edCollect();if(!ED.list.length){await edAsk("사이트에 저장할 내 변경이 없습니다.");return}
   let t=localStorage.getItem(ED_TOK);if(!t){t=await edAsk("GitHub 토큰 입력",{input:"password",ok:"저장",msg:`저장소 ${ED_REPO}의 Contents 쓰기 권한이 있는 토큰. 이 브라우저에만 보관되고 사이트에는 올라가지 않습니다.`});if(!t)return}
@@ -696,7 +696,7 @@ app.addEventListener("input",()=>{if(ED.on)edSoon()});
 app.addEventListener("click",e=>{if(ED.on&&e.target.closest("[data-ed] a"))e.preventDefault()},true);
 fetch(ED_FILE+"?v="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():[]).then(j=>{ED.remote=Array.isArray(j)?j:[];edApply()}).catch(()=>{});
 /* 숨은 단축키: E 키를 5번 연속 누르면 편집 모드 (입력칸·편집 중인 글자 안에서는 세지 않음) */
-let edK=0,edKT=0;addEventListener("keydown",e=>{const t=e.target;if(e.ctrlKey||e.metaKey||e.altKey||t.isContentEditable||/^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName))return;if(e.code!=="KeyE"){edK=0;return}const now=Date.now();edK=now-edKT<1500?edK+1:1;edKT=now;if(edK>=5){edK=0;edToggle()}});
+let edK=0,edKT=0;addEventListener("keydown",e=>{const t=e.target;if(e.ctrlKey||e.metaKey||e.altKey||t.isContentEditable||t.closest("dialog")||/^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName))return;if(e.code!=="KeyE"){edK=0;return}const now=Date.now();edK=now-edKT<1500?edK+1:1;edKT=now;if(edK>=5){edK=0;e.preventDefault();setTimeout(edToggle,0)}});
 
 
 fetch("products.json?v=20261216a",{cache:"no-cache"}).then(r=>r.json()).then(d=>{P=d.products;route()}).catch(()=>{app.innerHTML='<div class="wrap"><p class="empty">데이터를 불러오지 못했습니다.</p></div>'});
