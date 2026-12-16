@@ -141,3 +141,10 @@
 .dkb2{margin-top:10px;width:100%;padding:8px 12px;border:1px solid var(--pri);border-radius:8px;background:var(--pri);color:var(--card);font:inherit;font-size:13px;font-weight:600;cursor:pointer}
 .dkb2:hover{opacity:.9}
 .dkb2.int{margin-top:6px;background:transparent;color:var(--pri)}
+/* 상단 근거 요약 */
+.compact-evidence .ash{display:flex;justify-content:space-between;align-items:baseline;gap:8px;font-size:13px;font-weight:700}.compact-evidence .ash a{font-size:11.5px;font-weight:500;color:var(--fg3)}
+.compact-evidence .asc{display:grid;grid-template-columns:repeat(5,1fr);gap:4px;margin:8px 0 6px}.compact-evidence .asc i{font-style:normal;text-align:center;font-size:12px;font-weight:600;padding:5px 0;border-radius:6px;background:var(--sec);color:var(--fg3)}.compact-evidence .asc i.lv{width:auto;height:auto;font-size:13px;font-weight:800;box-shadow:inset 0 0 0 1.5px currentColor}.compact-evidence .asc i.lv.A{background:var(--lA-bg);color:var(--lA)}.compact-evidence .asc i.lv.B{background:var(--lB-bg);color:var(--lB)}.compact-evidence .asc i.lv.C{background:var(--lC-bg);color:var(--lC)}.compact-evidence .asc i.lv.D{background:var(--lD-bg);color:var(--lD)}.compact-evidence .asc i.lv.E{background:var(--lE-bg);color:var(--lE)}
+.compact-evidence p.asd{margin:0 0 10px;font-size:12.5px;line-height:1.5;color:var(--fg2)}
+.compact-evidence .asl{display:grid;grid-template-columns:76px minmax(0,1fr);gap:8px 10px;margin:0;padding-top:10px;border-top:1px solid var(--line);font-size:13px;line-height:1.5}.compact-evidence .asl dt{color:var(--fg3);font-size:12px;padding-top:1px}.compact-evidence .asl dd{margin:0}.compact-evidence .asl small{display:block;color:var(--fg3);font-size:12px;line-height:1.45;margin-top:2px}
+.compact-evidence .asm{display:block;margin-top:12px;font-size:12.5px;font-weight:600;color:var(--pri-t)}
+.compact-evidence .asv+.asv{margin-top:6px}.compact-evidence small.asr{margin-top:6px;padding-top:6px;border-top:1px dashed var(--line)}.compact-evidence small.asr+small.asr{border-top:0;padding-top:0;margin-top:4px;color:var(--fg2)}
