@@ -1,0 +1,2695 @@
+{
+ "products": 25,
+ "unit_errors": [],
+ "missing_local_assets": [],
+ "local_assets": 148,
+ "product_checks": [
+  {
+   "id": "256",
+   "product": "AVIEW LCS",
+   "metrics": {
+    "other": "UKLS(EJC 2025): 조직학적 기준 NPV 99.8% (민감도 아님) · 조직 확진 폐암 31건 모두 AI 양성 분류 · 판독 업무 최대 79% 감소는 연구 기반 추정치 / HANSE(Sci Rep 2024, AVIEW v2.5, 946건): Lung-RADS 최종 판독 일치율 75%",
+    "basis": "폐암 검진 저선량 CT 4,104건, Lung-RADS 분류를 2년 내 폐암 진단(68명)과 비교 (European Journal of Radiology 2026) · 두 연구 모두 사용 버전 미기재",
+    "url": "https://doi.org/10.1016/j.ejrad.2025.112561",
+    "sens": 91.2,
+    "spec": 75.7
+   },
+   "pending": [
+    "식약처 제출 임상시험 결과보고서 전체 원문·공개 요약: 확인 필요"
+   ]
+  },
+  {
+   "id": "768",
+   "product": "Lunit INSIGHT CXR",
+   "metrics": {
+    "basis": "확증 임상시험, 흉부 X-ray 700장, 주요 이상소견 기준 (보고서 표기 2023) (제출 임상자료 공개 요약 · 신의료기술평가보고서 PV-2023-13 14쪽) · 임상시험 결과보고서에 사용 버전 미기재",
+    "other": "같은 연구 후향 판독 비교 AUC 0.94 · 폐결절 제품 비교(Radiology 2024, PMID 38193833) AUC 0.93은 제조사 보도 수치",
+    "outcome": "결핵 IPD 메타분석: 민감도 90% 시 특이도 54.1% (v3.1.0.0)",
+    "reader": "응급실 RCT 3,576명: 민감도 AI군 67.2% vs 대조군 66.0% (유의차 없음, v2.0.2.0)",
+    "url": "hta/NECA_PV-2023-13.pdf#page=14",
+    "auroc": 0.972,
+    "sens": 94.9,
+    "spec": 88.2
+   },
+   "pending": [
+    "식약처 제출 임상시험 결과보고서 전체 원문: 미확보. 아래 문서는 공개 평가보고서의 요약이며 제출보고서 전체와 구분됩니다."
+   ]
+  },
+  {
+   "id": "9004",
+   "product": "VUNO Med-Chest X-ray",
+   "metrics": {
+    "time": "의료진 판독 시간 18.85초→9.44초 (제조사 사이트, 원본 연구 미확인 · AI 처리시간 아님)",
+    "reader": "AUC 0.93→0.98, 민감도 80%→89%, 특이도 89.3%→96.6% (판독자 6명)",
+    "basis": "흉부 X-ray 시험 200장 (정상 100 · 이상 100), 판독자 대비 비교 (European Radiology 2020) · European Radiology 2020 초록에 제품명 미기재 (뷰노 게시 논문 목록 수록)",
+    "url": "https://doi.org/10.1007/s00330-019-06532-x",
+    "auroc": 0.985,
+    "spec": 99.0
+   },
+   "pending": [
+    "식약처 제출 임상시험 결과보고서 전체 원문: 미확보. 아래 문서는 공개 평가보고서의 요약이며 제출보고서 전체와 구분됩니다.",
+    "기존 출처 링크 HTTP 404: 대체 원문 확인 필요 (캡처·수치는 보존, 깨진 링크는 비활성화)"
+   ]
+  },
+  {
+   "id": "293",
+   "product": "CadAI-B",
+   "metrics": {
+    "basis": "확증 임상시험, 유방 초음파 1,000장, AI 단독 검출 성능 (경력 전문의 3명 AUROC 0.935~0.951과 유의한 차이 없음) (제출 임상자료 공개 요약 · NECA PV-2025-7 PDF 17~18쪽) · 대표값: 확증 임상 1,000장, AI 단독 성능. AUROC는 17쪽, 민감도·특이도는 18쪽. 제출보고서 전체 원문은 미확보.",
+    "other": "대표값은 국내 확증 임상 1,000장의 AI 단독 성능입니다. FDA CadAI-B Dx와 국내 판독 보조 결과는 시험·지표가 다릅니다.",
+    "reader": "국내 확증 임상 1,000장·판독자 15명: AUROC 0.891→0.937 (PV-2025-7, 17쪽). 별도 미국 허가 품목 CadAI-B Dx, 797건·판독자 16명: AULROC 0.766→0.873 (FDA K260086, 17쪽).",
+    "url": "hta/NECA_PV-2025-7.pdf#page=17",
+    "auroc": 0.939,
+    "sens": 96.0,
+    "spec": 80.0
+   },
+   "pending": [
+    "식약처 제출 임상시험 결과보고서 전체 원문: 미확보. 아래 문서는 공개 평가보고서의 요약이며 제출보고서 전체와 구분됩니다.",
+    "국내 확증 임상 ROC 결과와 2026 Ultrasonography 논문 AULROC 결과의 데이터 중복·분석 차이: 확인 필요",
+    "출력 파일 형식: 확인 필요"
+   ]
+  },
+  {
+   "id": "9001",
+   "product": "Lunit INSIGHT DBT",
+   "metrics": {
+    "basis": "FDA 단독 성능 3,277건 (v1.2) (FDA 510(k) K253796)",
+    "other": "판독자 비교 258건: AI 0.943 vs 판독의 평균 0.898 (p=0.0083) · v1.0 단독 0.928 (2,202건)",
+    "reader": "v1.0 판독의 AUROC 0.897→0.915 (p=0.0498, 15명·258건)",
+    "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf25/K253796.pdf",
+    "auroc": 0.939,
+    "sens": 91.1,
+    "spec": 77.6
+   },
+   "pending": [
+    "식약처 제출 임상시험 결과보고서 전체 원문·공개 요약: 확인 필요",
+    "DBT 학습 데이터 약 18만 장 항목의 변경 허가일·수집기간 및 개발 논문 데이터와의 중복 여부: 확인 필요",
+    "처리 시간: 확인 필요"
+   ]
+  },
+  {
+   "id": "854",
+   "product": "Lunit INSIGHT MMG",
+   "metrics": {
+    "basis": "FDA 단독 성능, 선별 유방촬영 2,412건 (FDA 510(k) K211678)",
+    "other": "AI+판독의 1명 암 검출 4.7/1,000 · PERFORMS 비교 AI AUC 0.93",
+    "outcome": "암 검출 AI+판독의 1명 4.7/1,000 vs 판독의 2명 4.5/1,000 (비열등)",
+    "reader": "PERFORMS 비교: AI AUC 0.93 vs 판독자 0.88 (P=.15, 유의차 없음)",
+    "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf21/K211678.pdf",
+    "auroc": 0.903,
+    "sens": 85.7,
+    "spec": 75.6
+   },
+   "pending": [
+    "식약처 제출 임상시험 결과보고서 전체 원문·공개 요약: 확인 필요",
+    "처리 시간: 확인 필요"
+   ]
+  },
+  {
+   "id": "236",
+   "product": "AVIEW CAC",
+   "metrics": {
+    "type": "reg",
+    "agree": "ICC 0.982",
+    "other": "위험 범주 kappa 0.946 (Frontiers 2022, 913명)",
+    "basis": "기준 판독 대비 844명 (1.5mm)"
+   },
+   "pending": [
+    "자료별 범위: 해당 제품의 AI 단독 점추정치·평가 기준을 확인할 자료 추가 확인 필요",
+    "식약처 제출 임상시험 결과보고서 전체 원문·공개 요약: 확인 필요",
+    "기존 출처 링크 HTTP 404: 대체 원문 확인 필요 (캡처·수치는 보존, 깨진 링크는 비활성화)"
+   ]
+  },
+  {
+   "id": "309",
+   "product": "SmartECG-AFrisk",
+   "metrics": {
+    "vendor": false,
+    "basis": "확증 임상시험, 심전도 964건 (발작성 심방세동 323 · 대조 641) (제출 임상자료 공개 요약 · 신의료기술평가보고서 PV-2024-2 14쪽)",
+    "url": "hta/NECA_PV-2024-2.pdf#page=14",
+    "auroc": 0.907,
+    "sens": 74.6,
+    "spec": 88.1
+   },
+   "pending": [
+    "식약처 제출 임상시험 결과보고서 전체 원문: 미확보. 아래 문서는 공개 평가보고서의 요약이며 제출보고서 전체와 구분됩니다.",
+    "처리 시간: 확인 필요"
+   ]
+  },
+  {
+   "id": "653",
+   "product": "SmartECG-CV Risk",
+   "metrics": {
+    "other": "심장나이 MAE 5.8년 · 6세 이상 많을 때 사망 HR 1.60, MACE HR 1.91",
+    "basis": "Frontiers Cardiovasc Med 2023 (관련 모델 논문, 제품 동일성 확인 필요)",
+    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10133724/"
+   },
+   "pending": [
+    "자료별 범위: 해당 제품의 AI 단독 점추정치·평가 기준을 확인할 자료 추가 확인 필요",
+    "처리 시간: 확인 필요"
+   ]
+  },
+  {
+   "id": "1",
+   "product": "SmartECG-EF",
+   "metrics": {
+    "auroc": 0.91
+   },
+   "pending": [
+    "자료별 범위: 해당 제품의 AI 단독 점추정치·평가 기준을 확인할 자료 추가 확인 필요",
+    "식약처 제출 임상시험 결과보고서 전체 원문·공개 요약: 확인 필요",
+    "처리 시간: 확인 필요"
+   ]
+  },
+  {
+   "id": "686",
+   "product": "XAIMED Retina AI DL-FAS",
+   "metrics": {
+    "other": "개발 논문 AUROC 0.713·민감도 89.1%·특이도 40.4% · 심혈관 사망 HR 8.33은 예후 지표",
+    "basis": "경동맥 죽상경화 판별, 5개 건강증진센터 108,982명 외부 검증 (JMIR Medical Informatics 2026)",
+    "url": "https://doi.org/10.2196/77335",
+    "auroc": 0.7
+   },
+   "pending": [
+    "식약처 제출 임상시험 결과보고서 전체 원문·공개 요약: 확인 필요",
+    "출력 파일 형식: 확인 필요",
+    "처리 시간: 확인 필요"
+   ]
+  },
+  {
+   "id": "936",
+   "product": "Heuron AD",
+   "metrics": {
+    "other": "Heuron AD(MRI) 자체 성능 지표는 공개 자료에서 확인되지 않음. 휴런 아밀로이드 PET 분석 논문(Sci Rep 2023)은 별도 PET 제품 계열이라 제외",
+    "basis": "제조사 사이트·논문 확인 (2026-12-14)"
+   },
+   "pending": [
+    "자료별 범위: 해당 제품의 AI 단독 점추정치·평가 기준을 확인할 자료 추가 확인 필요",
+    "식약처 제출 임상시험 결과보고서 전체 원문·공개 요약: 확인 필요",
+    "출력 파일 형식: 확인 필요",
+    "처리 시간: 확인 필요"
+   ]
+  },
+  {
+   "id": "820",
+   "product": "Heuron IPD",
+   "metrics": {
+    "basis": "AJNR 2025, 검증 237명(파킨슨병 168명), Heuron IPD 분류 성능. 좌우 흑질 단위 결과이며 Heuron NI 정량 결과와 구분.",
+    "other": "제조사 내부 평가: 민감도 ≥93.3% / 특이도 ≥95% (별도 자료)",
+    "auroc_display": "좌 0.967 / 우 0.976",
+    "auroc": null
+   },
+   "pending": [
+    "식약처 제출 임상시험 결과보고서 전체 원문·공개 요약: 확인 필요",
+    "AJNR 2025 연구 버전과 현재 maiLink 연동 버전의 동일 여부: 확인 필요",
+    "출력 파일 형식: 확인 필요",
+    "처리 시간: 확인 필요"
+   ]
+  },
+  {
+   "id": "137",
+   "product": "Medical Insight-CTA Aneurysm",
+   "metrics": {
+    "other": "3mm 미만 민감도 74.57% · 10mm 이상 100%",
+    "basis": "식약처 허가 임상 872건 (제조사 공개 자료) (제조사 홈페이지)",
+    "reader": "비영상의학과 의사 민감도 +22.28%p",
+    "url": "https://www.purple-ai.co",
+    "vendor": true,
+    "auroc": 0.858
+   },
+   "pending": [
+    "자료별 범위: 해당 제품의 AI 단독 점추정치·평가 기준을 확인할 자료 추가 확인 필요",
+    "식약처 제출 임상시험 결과보고서 전체 원문·공개 요약: 확인 필요",
+    "출력 파일 형식: 확인 필요",
+    "처리 시간: 확인 필요",
+    "알고리즘: 확인 필요"
+   ]
+  },
+  {
+   "id": "493",
+   "product": "Medical Insight-ICH",
+   "metrics": {
+    "other": "참고: Hyper Insight-ICH(FDA K240353)는 다른 품목이라 제외",
+    "basis": "외부 검증 49,841명, 환자 단위 (Medical Insight+ Brain Hemorrhage) (npj Digital Medicine 2023)",
+    "reader": "정확도 94.7%→97.0%, 민감도 94.4%→97.2% (9명·296명)",
+    "url": "https://doi.org/10.1038/s41746-023-00798-8",
+    "auroc": 0.992,
+    "sens": 94.4,
+    "spec": 98.2
+   },
+   "pending": [
+    "식약처 제출 임상시험 결과보고서 전체 원문: 미확보. 아래 문서는 공개 평가보고서의 요약이며 제출보고서 전체와 구분됩니다."
+   ]
+  },
+  {
+   "id": "456",
+   "product": "Medical Insight-LVO (Infarct)",
+   "metrics": {
+    "other": "AI 보조 시 판독 정확도 +3.6%p (917례)",
+    "basis": "단독 성능, 외부 검증 1,400명 (Scientific Reports 2026)",
+    "url": "https://doi.org/10.1038/s41598-026-55530-9",
+    "auroc": 0.814,
+    "sens": 75.8,
+    "spec": 72.6
+   },
+   "pending": [
+    "식약처 제출 임상시험 결과보고서 전체 원문·공개 요약: 확인 필요"
+   ]
+  },
+  {
+   "id": "941",
+   "product": "Wisky",
+   "metrics": {
+    "other": "녹내장 민감도 93.9%·특이도 98.7% / 황반변성 95.2%·99.6% / 당뇨망막병증 91.4%·99.3%",
+    "basis": "질환별 확증 임상시험 3건 (2020) (제출 임상자료 공개 요약 · 신의료기술평가보고서 PV-2023-10 17~19쪽)",
+    "url": "hta/NECA_PV-2023-10.pdf#page=17"
+   },
+   "pending": [
+    "식약처 제출 임상시험 결과보고서 전체 원문: 미확보. 아래 문서는 공개 평가보고서의 요약이며 제출보고서 전체와 구분됩니다.",
+    "출력 파일 형식: 확인 필요"
+   ]
+  },
+  {
+   "id": "531",
+   "product": "닥터아이 X-EYE",
+   "metrics": {
+    "basis": "다기관 전향 임상 평가, 4개 질환 평균 (원문 Table 1) (AAAI 2026 (REMEDIS)) · 저자 전원 제조사 소속 · 대상자 수 미기재 · 논문에 제품명 미기재",
+    "url": "https://doi.org/10.1609/aaai.v40i47.41470",
+    "auroc": 0.93,
+    "sens": 89.0,
+    "spec": 87.0
+   },
+   "pending": [
+    "자료별 범위: 해당 제품의 AI 단독 점추정치·평가 기준을 확인할 자료 추가 확인 필요",
+    "식약처 제출 임상시험 결과보고서 전체 원문·공개 요약: 확인 필요",
+    "입력 파일 형식: 확인 필요",
+    "출력 파일 형식: 확인 필요",
+    "처리 시간: 확인 필요"
+   ]
+  },
+  {
+   "id": "508",
+   "product": "mai:BoneAge",
+   "metrics": {
+    "type": "reg",
+    "mae": "7.2~10.1개월",
+    "other": "기준 골연령과 상관 r=0.992·일치율 69.5% (AJR 2017, 200명) · 튀르키예 292명 ICC 남 0.995/여 0.994. 기존 표기 11.5개월은 실제 나이와의 차이라 판독 오차가 아님",
+    "basis": "Sci Rep 2022, 소아 474명, 판독자 3명 대비",
+    "url": "https://doi.org/10.1038/s41598-022-05282-z",
+    "rmse": "10.1~13.1개월"
+   },
+   "pending": [
+    "자료별 범위: 해당 제품의 AI 단독 점추정치·평가 기준을 확인할 자료 추가 확인 필요",
+    "식약처 제출 임상시험 결과보고서 전체 원문·공개 요약: 확인 필요",
+    "기존 출처 링크 HTTP 404: 대체 원문 확인 필요 (캡처·수치는 보존, 깨진 링크는 비활성화)"
+   ]
+  },
+  {
+   "id": "536",
+   "product": "Pine-DXC",
+   "metrics": {
+    "type": "reg"
+   },
+   "pending": [
+    "자료별 범위: 해당 제품의 AI 단독 점추정치·평가 기준을 확인할 자료 추가 확인 필요",
+    "식약처 제출 임상시험 결과보고서 전체 원문·공개 요약: 확인 필요",
+    "출력 파일 형식: 확인 필요"
+   ]
+  },
+  {
+   "id": "893",
+   "product": "The A DDH",
+   "metrics": {
+    "reader": "의대생의 전문의 일치도(ICC): α각 0.593→0.855, β각 0.760→0.892, 피복률 0.722→0.882",
+    "other": "AI 단독 정확도 97.4% · 민감도 92.9% · 특이도 100% (38장)",
+    "basis": "AI 단독 판정, 고관절 초음파 38장 (환자 28명, 화질 7점 이상) (Diagnostics 2026)",
+    "url": "https://doi.org/10.3390/diagnostics16193093",
+    "sens": 92.9,
+    "spec": 100.0
+   },
+   "pending": [
+    "식약처 제출 임상시험 결과보고서 전체 원문·공개 요약: 확인 필요",
+    "출력 파일 형식: 확인 필요",
+    "처리 시간: 확인 필요"
+   ]
+  },
+  {
+   "id": "9003",
+   "product": "The A F&A",
+   "metrics": {},
+   "pending": [
+    "자료별 범위: 해당 제품의 AI 단독 점추정치·평가 기준을 확인할 자료 추가 확인 필요",
+    "식약처 제출 임상시험 결과보고서 전체 원문·공개 요약: 확인 필요",
+    "출력 파일 형식: 확인 필요",
+    "처리 시간: 확인 필요",
+    "알고리즘: 확인 필요"
+   ]
+  },
+  {
+   "id": "9002",
+   "product": "The A TELE&EOS",
+   "metrics": {},
+   "pending": [
+    "자료별 범위: 해당 제품의 AI 단독 점추정치·평가 기준을 확인할 자료 추가 확인 필요",
+    "식약처 제출 임상시험 결과보고서 전체 원문·공개 요약: 확인 필요",
+    "출력 파일 형식: 확인 필요",
+    "처리 시간: 확인 필요"
+   ]
+  },
+  {
+   "id": "656",
+   "product": "ANRISK",
+   "metrics": {
+    "other": "[개발·내부 시험, Sci Rep 2020, 건보공단 표본 코호트 시험군 128,181명] XGBoost AUROC 0.765 (95% CI 0.742–0.788) · 민감도 0.805 · 특이도 0.613 · 비교 모델 AUROC: 로지스틱 회귀 0.762, 랜덤포레스트 0.757, DNN 0.748 · 최고/최저 위험군 발생률비 49.85 (95% CI 15.90–156.22) · 3년 누적 발생률 최고 위험군 0.62% vs 최저 0.01% · 뇌동맥류 환자의 53.8%(292명 중 157명)가 최고 위험군(전체의 20%)에 속함 · 민감도+특이도 최적 절단값에서 정밀도(PPV) 0.0048 (발생률이 매우 낮아 양성 예측의 대부분이 위양성) / [외부 검증, Sci Rep 2023, 화순전남대병원 검진 CTA] 유병 예측 AUC 0.70 (95% CI 0.69–0.70, 최적 위험점수 60.5) · 연령·성 표준화 유병률 최고 위험군 6.44% vs 최저 0.18%, 오즈비 38.50 (95% CI 8.78–169.0) · 뇌동맥류 환자의 78.1%가 상위 2개 위험군 · 두 논문 모두 F1 점수는 보고하지 않음",
+    "basis": "건강보험공단 표본 코호트 시험 128,181명, 뇌동맥류 발생 예측 (XGBoost). 표 2: AUROC 0.765 (95% CI 0.742–0.788), 민감도 0.805, 특이도 0.613. 정밀도(PPV)는 최적 절단값에서 0.0048 (Scientific Reports 2020) · 두 논문 모두 F1 점수는 보고하지 않음. 1은 개발 논문 내부 시험, 2는 외부 검증",
+    "url": "https://doi.org/10.1038/s41598-020-63906-8",
+    "auroc": 0.765,
+    "sens": 80.5,
+    "spec": 61.3
+   },
+   "pending": [
+    "입력 파일 형식: 확인 필요",
+    "출력 파일 형식: 확인 필요",
+    "처리 시간: 확인 필요"
+   ]
+  },
+  {
+   "id": "655",
+   "product": "Selvy Checkup",
+   "metrics": {
+    "other": "심혈관질환 2년 예측 AUROC 남 0.96 / 여 0.94 (초록, 본문은 여 0.90) — 10개 질환 대표 성능 아님 · 제조사 정확도 93%는 정의·근거 미확인",
+    "basis": "질환별 성능 확인 필요",
+    "url": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0222809"
+   },
+   "pending": [
+    "자료별 범위: 해당 제품의 AI 단독 점추정치·평가 기준을 확인할 자료 추가 확인 필요",
+    "입력 파일 형식: 확인 필요",
+    "출력 파일 형식: 확인 필요",
+    "처리 시간: 확인 필요"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "url": "https://academic.oup.com/europace/article/25/Supplement_1/euad122.614/7177126",
+   "status": 403,
+   "final_url": "https://academic.oup.com/europace/article/25/Supplement_1/euad122.614/7177126",
+   "result": "access_restricted"
+  },
+  {
+   "url": "https://accessgudid.nlm.nih.gov/devices/08800086200408",
+   "status": 200,
+   "final_url": "https://accessgudid.nlm.nih.gov/devices/08800086200408",
+   "result": "ok"
+  },
+  {
+   "url": "https://aiark.io/services",
+   "status": 200,
+   "final_url": "https://aiark.io/services",
+   "result": "ok"
+  },
+  {
+   "url": "https://aiark.io/wisky",
+   "status": 200,
+   "final_url": "https://aiark.io/wisky",
+   "result": "ok"
+  },
+  {
+   "url": "https://archive.rsna.org/2017/17040815.html",
+   "status": 200,
+   "final_url": "https://archive.rsna.org/2017/17040815.html",
+   "result": "ok"
+  },
+  {
+   "url": "https://archive.rsna.org/2018/18019967.html",
+   "status": 200,
+   "final_url": "https://archive.rsna.org/2018/18019967.html",
+   "result": "ok"
+  },
+  {
+   "url": "https://archive.rsna.org/2018/18020389.html",
+   "status": 200,
+   "final_url": "https://archive.rsna.org/2018/18020389.html",
+   "result": "ok"
+  },
+  {
+   "url": "https://archive.rsna.org/2019/19018810.html",
+   "status": 200,
+   "final_url": "https://archive.rsna.org/2019/19018810.html",
+   "result": "ok"
+  },
+  {
+   "url": "https://arxiv.org/pdf/1811.08840",
+   "status": 200,
+   "final_url": "https://arxiv.org/pdf/1811.08840",
+   "result": "ok"
+  },
+  {
+   "url": "https://beamworks.co.kr/",
+   "status": 200,
+   "final_url": "https://beamworks.co.kr/",
+   "result": "ok"
+  },
+  {
+   "url": "https://clinicaltrials.gov/study/NCT04334902",
+   "status": 200,
+   "final_url": "https://clinicaltrials.gov/study/NCT04334902",
+   "result": "ok"
+  },
+  {
+   "url": "https://clinicaltrials.gov/study/NCT04778670",
+   "status": 200,
+   "final_url": "https://clinicaltrials.gov/study/NCT04778670",
+   "result": "ok"
+  },
+  {
+   "url": "https://clinicaltrials.gov/study/NCT05024591",
+   "status": 200,
+   "final_url": "https://clinicaltrials.gov/study/NCT05024591",
+   "result": "ok"
+  },
+  {
+   "url": "https://clinicaltrials.gov/study/NCT05489471",
+   "status": 200,
+   "final_url": "https://clinicaltrials.gov/study/NCT05489471",
+   "result": "ok"
+  },
+  {
+   "url": "https://clinicaltrials.gov/study/NCT05513794",
+   "status": 200,
+   "final_url": "https://clinicaltrials.gov/study/NCT05513794",
+   "result": "ok"
+  },
+  {
+   "url": "https://clinicaltrials.gov/study/NCT05614232",
+   "status": 200,
+   "final_url": "https://clinicaltrials.gov/study/NCT05614232",
+   "result": "ok"
+  },
+  {
+   "url": "https://clinicaltrials.gov/study/NCT05615298",
+   "status": 200,
+   "final_url": "https://clinicaltrials.gov/study/NCT05615298",
+   "result": "ok"
+  },
+  {
+   "url": "https://clinicaltrials.gov/study/NCT05619029",
+   "status": 200,
+   "final_url": "https://clinicaltrials.gov/study/NCT05619029",
+   "result": "ok"
+  },
+  {
+   "url": "https://clinicaltrials.gov/study/NCT05716958",
+   "status": 200,
+   "final_url": "https://clinicaltrials.gov/study/NCT05716958",
+   "result": "ok"
+  },
+  {
+   "url": "https://clinicaltrials.gov/study/NCT05725187",
+   "status": 200,
+   "final_url": "https://clinicaltrials.gov/study/NCT05725187",
+   "result": "ok"
+  },
+  {
+   "url": "https://clinicaltrials.gov/study/NCT06059300",
+   "status": 200,
+   "final_url": "https://clinicaltrials.gov/study/NCT06059300",
+   "result": "ok"
+  },
+  {
+   "url": "https://clinicaltrials.gov/study/NCT06075836",
+   "status": 200,
+   "final_url": "https://clinicaltrials.gov/study/NCT06075836",
+   "result": "ok"
+  },
+  {
+   "url": "https://clinicaltrials.gov/study/NCT06232070",
+   "status": 200,
+   "final_url": "https://clinicaltrials.gov/study/NCT06232070",
+   "result": "ok"
+  },
+  {
+   "url": "https://clinicaltrials.gov/study/NCT06352684",
+   "status": 200,
+   "final_url": "https://clinicaltrials.gov/study/NCT06352684",
+   "result": "ok"
+  },
+  {
+   "url": "https://clinicaltrials.gov/study/NCT06401434",
+   "status": 200,
+   "final_url": "https://clinicaltrials.gov/study/NCT06401434",
+   "result": "ok"
+  },
+  {
+   "url": "https://clinicaltrials.gov/study/NCT06622967",
+   "status": 200,
+   "final_url": "https://clinicaltrials.gov/study/NCT06622967",
+   "result": "ok"
+  },
+  {
+   "url": "https://clinicaltrials.gov/study/NCT06777056",
+   "status": 200,
+   "final_url": "https://clinicaltrials.gov/study/NCT06777056",
+   "result": "ok"
+  },
+  {
+   "url": "https://clinicaltrials.gov/study/NCT07173673",
+   "status": 200,
+   "final_url": "https://clinicaltrials.gov/study/NCT07173673",
+   "result": "ok"
+  },
+  {
+   "url": "https://clinicaltrials.gov/study/NCT07287111",
+   "status": 200,
+   "final_url": "https://clinicaltrials.gov/study/NCT07287111",
+   "result": "ok"
+  },
+  {
+   "url": "https://clinicaltrials.gov/study/NCT07347691",
+   "status": 200,
+   "final_url": "https://clinicaltrials.gov/study/NCT07347691",
+   "result": "ok"
+  },
+  {
+   "url": "https://clinicaltrials.gov/study/NCT07686562",
+   "status": 200,
+   "final_url": "https://clinicaltrials.gov/study/NCT07686562",
+   "result": "ok"
+  },
+  {
+   "url": "https://clinicaltrials.gov/study/NCT07712952",
+   "status": 200,
+   "final_url": "https://clinicaltrials.gov/study/NCT07712952",
+   "result": "ok"
+  },
+  {
+   "url": "https://clinicaltrials.gov/study/NCT07766538",
+   "status": 200,
+   "final_url": "https://clinicaltrials.gov/study/NCT07766538",
+   "result": "ok"
+  },
+  {
+   "url": "https://clinicaltrials.gov/study/NCT07844434",
+   "status": 200,
+   "final_url": "https://clinicaltrials.gov/study/NCT07844434",
+   "result": "ok"
+  },
+  {
+   "url": "https://clinicaltrials.gov/study/NCT07879937",
+   "status": 200,
+   "final_url": "https://clinicaltrials.gov/study/NCT07879937",
+   "result": "ok"
+  },
+  {
+   "url": "https://clinicaltrials.gov/study/NCT07981246",
+   "status": 200,
+   "final_url": "https://clinicaltrials.gov/study/NCT07981246",
+   "result": "ok"
+  },
+  {
+   "url": "https://corelinesoft.com/aview/cardiovascular/cac/",
+   "status": 200,
+   "final_url": "https://corelinesoft.com/aview/cardiovascular/cac/",
+   "result": "ok"
+  },
+  {
+   "url": "https://corelinesoft.com/en-us/aview/cardiovascular/cac/",
+   "status": 200,
+   "final_url": "https://corelinesoft.com/en-us/aview/cardiovascular/cac/",
+   "result": "ok"
+  },
+  {
+   "url": "https://corelinesoft.com/en-us/aview/thoracic/lcs/",
+   "status": 200,
+   "final_url": "https://corelinesoft.com/en-us/aview/thoracic/lcs/",
+   "result": "ok"
+  },
+  {
+   "url": "https://corelinesoft.com/en/aview/cardiovascular/cac/",
+   "status": 200,
+   "final_url": "https://corelinesoft.com/en/aview/cardiovascular/cac/",
+   "result": "ok"
+  },
+  {
+   "url": "https://corelinesoft.com/en/aview/thoracic/lcs/",
+   "status": 200,
+   "final_url": "https://corelinesoft.com/en/aview/thoracic/lcs/",
+   "result": "ok"
+  },
+  {
+   "url": "https://corelinesoft.com/en/publications/coronary-calcium-lung-cancer-radiotherapy-mace/",
+   "status": 200,
+   "final_url": "https://corelinesoft.com/en/publications/coronary-calcium-lung-cancer-radiotherapy-mace/",
+   "result": "ok"
+  },
+  {
+   "url": "https://ctv.veeva.com/study/multi-reader-multi-case-retrospective-study-to-evaluate-effectiveness-of-cadai-b-for-breast",
+   "status": 200,
+   "final_url": "https://ctv.veeva.com/study/multi-reader-multi-case-retrospective-study-to-evaluate-effectiveness-of-cadai-b-for-breast",
+   "result": "ok"
+  },
+  {
+   "url": "https://dailymedi.com/news/news_view.php?wr_id=943135",
+   "status": 200,
+   "final_url": "https://dailymedi.com/news/news_view.php?wr_id=943135",
+   "result": "ok"
+  },
+  {
+   "url": "https://deepcardio.com/en/product/smartecg-af",
+   "result": "check_required",
+   "error": "TooManyRedirects"
+  },
+  {
+   "url": "https://deepcardio.com/en/product/smartecg-cv",
+   "result": "check_required",
+   "error": "TooManyRedirects"
+  },
+  {
+   "url": "https://deepcardio.com/en/product/smartecg-ef",
+   "result": "check_required",
+   "error": "TooManyRedirects"
+  },
+  {
+   "url": "https://dhnet.kodhia.or.kr/core/?cid=100&dSeq=126",
+   "status": 200,
+   "final_url": "https://dhnet.kodhia.or.kr/core/?cid=100&dSeq=126",
+   "result": "ok"
+  },
+  {
+   "url": "https://doaj.org/article/f6c380f1a88b4eea8dc933d343769728",
+   "status": 403,
+   "final_url": "https://doaj.org/article/f6c380f1a88b4eea8dc933d343769728",
+   "result": "access_restricted"
+  },
+  {
+   "url": "https://doi.org/10.1001/jamanetworkopen.2019.1095",
+   "status": 403,
+   "final_url": "https://jamanetwork.com/article.aspx?doi=10.1001/jamanetworkopen.2019.1095",
+   "result": "access_restricted"
+  },
+  {
+   "url": "https://doi.org/10.1001/jamanetworkopen.2020.17135",
+   "status": 403,
+   "final_url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2770952",
+   "result": "access_restricted"
+  },
+  {
+   "url": "https://doi.org/10.1001/jamanetworkopen.2022.29289",
+   "status": 403,
+   "final_url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2795798",
+   "result": "access_restricted"
+  },
+  {
+   "url": "https://doi.org/10.1001/jamanetworkopen.2024.37402",
+   "status": 403,
+   "final_url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2824353",
+   "result": "access_restricted"
+  },
+  {
+   "url": "https://doi.org/10.1001/jamanetworkopen.2025.12681",
+   "status": 403,
+   "final_url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2835061",
+   "result": "access_restricted"
+  },
+  {
+   "url": "https://doi.org/10.1001/jamaoncol.2020.3321",
+   "status": 403,
+   "final_url": "https://jamanetwork.com/journals/jamaoncology/fullarticle/2769894",
+   "result": "access_restricted"
+  },
+  {
+   "url": "https://doi.org/10.1002/jum.70439",
+   "status": 403,
+   "final_url": "https://onlinelibrary.wiley.com/doi/10.1002/jum.70439",
+   "result": "access_restricted"
+  },
+  {
+   "url": "https://doi.org/10.1007/s00330-019-06532-x",
+   "status": 200,
+   "final_url": "https://link.springer.com/10.1007/s00330-019-06532-x",
+   "result": "ok"
+  },
+  {
+   "url": "https://doi.org/10.1007/s00330-019-06589-8",
+   "status": 200,
+   "final_url": "https://link.springer.com/10.1007/s00330-019-06589-8",
+   "result": "ok"
+  },
+  {
+   "url": "https://doi.org/10.1007/s00330-020-06771-3",
+   "status": 200,
+   "final_url": "https://link.springer.com/10.1007/s00330-020-06771-3",
+   "result": "ok"
+  },
+  {
+   "url": "https://doi.org/10.1007/s00330-020-07062-7",
+   "status": 200,
+   "final_url": "https://link.springer.com/10.1007/s00330-020-07062-7",
+   "result": "ok"
+  },
+  {
+   "url": "https://doi.org/10.1007/s00330-020-07219-4",
+   "status": 200,
+   "final_url": "https://link.springer.com/10.1007/s00330-020-07219-4",
+   "result": "ok"
+  },
+  {
+   "url": "https://doi.org/10.1007/s00330-021-08074-7",
+   "status": 200,
+   "final_url": "https://link.springer.com/10.1007/s00330-021-08074-7",
+   "result": "ok"
+  },
+  {
+   "url": "https://doi.org/10.1007/s00330-021-08162-8",
+   "status": 200,
+   "final_url": "https://link.springer.com/10.1007/s00330-021-08162-8",
+   "result": "ok"
+  },
+  {
+   "url": "https://doi.org/10.1007/s00330-021-08454-z",
+   "status": 200,
+   "final_url": "https://link.springer.com/10.1007/s00330-021-08454-z",
+   "result": "ok"
+  },
+  {
+   "url": "https://doi.org/10.1007/s00330-022-08593-x",
+   "status": 200,
+   "final_url": "https://link.springer.com/10.1007/s00330-022-08593-x",
+   "result": "ok"
+  },
+  {
+   "url": "https://doi.org/10.1007/s00330-022-08718-2",
+   "status": 200,
+   "final_url": "https://link.springer.com/10.1007/s00330-022-08718-2",
+   "result": "ok"
+  },
+  {
+   "url": "https://doi.org/10.1007/s00330-023-09692-z",
+   "status": 200,
+   "final_url": "https://link.springer.com/10.1007/s00330-023-09692-z",
+   "result": "ok"
+  },
+  {
+   "url": "https://doi.org/10.1007/s00330-023-10422-8",
+   "status": 200,
+   "final_url": "https://link.springer.com/10.1007/s00330-023-10422-8",
+   "result": "ok"
+  },
+  {
+   "url": "https://doi.org/10.1007/s00330-023-10423-7",
+   "status": 200,
+   "final_url": "https://link.springer.com/10.1007/s00330-023-10423-7",
+   "result": "ok"
+  },
+  {
+   "url": "https://doi.org/10.1007/s00330-024-10661-3",
+   "status": 200,
+   "final_url": "https://link.springer.com/10.1007/s00330-024-10661-3",
+   "result": "ok"
+  },
+  {
+   "url": "https://doi.org/10.1007/s00330-024-10718-3",
+   "status": 200,
+   "final_url": "https://link.springer.com/10.1007/s00330-024-10718-3",
+   "result": "ok"
+  },
+  {
+   "url": "https://doi.org/10.1007/s00330-024-10794-5",
+   "status": 200,
+   "final_url": "https://link.springer.com/10.1007/s00330-024-10794-5",
+   "result": "ok"
+  },
+  {
+   "url": "https://doi.org/10.1007/s00330-024-11254-w",
+   "status": 200,
+   "final_url": "https://link.springer.com/10.1007/s00330-024-11254-w",
+   "result": "ok"
+  },
+  {
+   "url": "https://doi.org/10.1007/s00330-026-12493-9",
+   "status": 200,
+   "final_url": "https://link.springer.com/10.1007/s00330-026-12493-9",
+   "result": "ok"
+  },
+  {
+   "url": "https://doi.org/10.1007/s00330-026-12825-9",
+   "status": 200,
+   "final_url": "https://link.springer.com/10.1007/s00330-026-12825-9",
+   "result": "ok"
+  },
+  {
+   "url": "https://doi.org/10.1007/s10278-022-00608-9",
+   "status": 200,
+   "final_url": "https://link.springer.com/10.1007/s10278-022-00608-9",
+   "result": "ok"
+  },
+  {
+   "url": "https://doi.org/10.1007/s10278-023-00863-4",
+   "status": 200,
+   "final_url": "https://link.springer.com/10.1007/s10278-023-00863-4",
+   "result": "ok"
+  },
+  {
+   "url": "https://doi.org/10.1007/s10278-024-01323-3",
+   "status": 200,
+   "final_url": "https://link.springer.com/10.1007/s10278-024-01323-3",
+   "result": "ok"
+  },
+  {
+   "url": "https://doi.org/10.1007/s11682-026-01176-0",
+   "status": 200,
+   "final_url": "https://link.springer.com/10.1007/s11682-026-01176-0",
+   "result": "ok"
+  },
+  {
+   "url": "https://doi.org/10.1016/j.acra.2025.05.025",
+   "status": 200,
+   "final_url": "https://linkinghub.elsevier.com/retrieve/pii/S1076633225004532",
+   "result": "ok"
+  },
+  {
+   "url": "https://doi.org/10.1016/j.ajo.2020.03.027",
+   "status": 200,
+   "final_url": "https://linkinghub.elsevier.com/retrieve/pii/S0002939420301276",
+   "result": "ok"
+  },
+  {
+   "url": "https://doi.org/10.1016/j.ejca.2024.115214",
+   "status": 200,
+   "final_url": "https://linkinghub.elsevier.com/retrieve/pii/S0959804924018215",
+   "result": "ok"
+  },
+  {
+   "url": "https://doi.org/10.1016/j.ejca.2025.115324",
+   "status": 200,
+   "final_url": "https://linkinghub.elsevier.com/retrieve/pii/S0959804925001054",
+   "result": "ok"
+  },
+  {
+   "url": "https://doi.org/10.1016/j.ejrad.2021.109976",
+   "status": 200,
+   "final_url": "https://linkinghub.elsevier.com/retrieve/pii/S0720048X21004575",
+   "result": "ok"
+  },
+  {
+   "url": "https://doi.org/10.1016/j.ejrad.2023.111241",
+   "status": 200,
+   "final_url": "https://linkinghub.elsevier.com/retrieve/pii/S0720048X23005557",
+   "result": "ok"
+  },
+  {
+   "url": "https://doi.org/10.1016/j.ejrad.2025.112101",
+   "status": 200,
+   "final_url": "https://linkinghub.elsevier.com/retrieve/pii/S0720048X25001871",
+   "result": "ok"
+  },
+  {
+   "url": "https://doi.org/10.1016/j.ejrad.2025.112561",
+   "status": 200,
+   "final_url": "https://linkinghub.elsevier.com/retrieve/pii/S0720048X25006473",
+   "result": "ok"
+  },
+  {
+   "url": "https://doi.org/10.1016/j.ejro.2024.100629",
+   "status": 200,
+   "final_url": "https://linkinghub.elsevier.com/retrieve/pii/S2352047724000844",
+   "result": "ok"
+  },
+  {
+   "url": "https://doi.org/10.1016/j.fas.2024.09.003",
+   "status": 200,
+   "final_url": "https://linkinghub.elsevier.com/retrieve/pii/S1268773124002212",
+   "result": "ok"
+  },
+  {
+   "url": "https://doi.org/10.1016/j.hroo.2026.07.009",
+   "status": 200,
+   "final_url": "https://linkinghub.elsevier.com/retrieve/pii/S2666501826003144",
+   "result": "ok"
+  },
+  {
+   "url": "https://doi.org/10.1016/j.ijid.2022.05.037",
+   "status": 200,
+   "final_url": "https://linkinghub.elsevier.com/retrieve/pii/S1201971222002983",
+   "result": "ok"
+  },
+  {
+   "url": "https://doi.org/10.1016/j.jacr.2024.11.009",
+   "status": 200,
+   "final_url": "https://linkinghub.elsevier.com/retrieve/pii/S1546144024009190",
+   "result": "ok"
+  },
+  {
+   "url": "https://doi.org/10.1016/j.lungcan.2022.01.002",
+   "status": 200,
+   "final_url": "https://linkinghub.elsevier.com/retrieve/pii/S0169500222000022",
+   "result": "ok"
+  },
+  {
+   "url": "https://doi.org/10.1016/j.neuroimage.2022.119706",
+   "status": 200,
+   "final_url": "https://linkinghub.elsevier.com/retrieve/pii/S1053811922008278",
+   "result": "ok"
+  },
+  {
+   "url": "https://doi.org/10.1016/j.parkreldis.2021.03.004",
+   "status": 200,
+   "final_url": "https://linkinghub.elsevier.com/retrieve/pii/S1353802021000973",
+   "result": "ok"
+  },
+  {
+   "url": "https://doi.org/10.1016/j.parkreldis.2026.108198",
+   "status": 200,
+   "final_url": "https://linkinghub.elsevier.com/retrieve/pii/S1353802026000246",
+   "result": "ok"
+  },
+  {
+   "url": "https://doi.org/10.1016/j.radi.2025.01.011",
+   "status": 200,
+   "final_url": "https://linkinghub.elsevier.com/retrieve/pii/S1078817425000148",
+   "result": "ok"
+  },
+  {
+   "url": "https://doi.org/10.1016/j.rxeng.2022.11.007",
+   "status": 200,
+   "final_url": "https://linkinghub.elsevier.com/retrieve/pii/S2173510723001350",
+   "result": "ok"
+  },
+  {
+   "url": "https://doi.org/10.1016/j.socscimed.2023.115949",
+   "status": 200,
+   "final_url": "https://linkinghub.elsevier.com/retrieve/pii/S0277953623003064",
+   "result": "ok"
+  },
+  {
+   "url": "https://doi.org/10.1016/s2589-7500(20)30003-0",
+   "status": 200,
+   "final_url": "https://linkinghub.elsevier.com/retrieve/pii/S2589750020300030",
+   "result": "ok"
+  },
+  {
+   "url": "https://doi.org/10.1016/s2589-7500(20)30185-0",
+   "status": 200,
+   "final_url": "https://linkinghub.elsevier.com/retrieve/pii/S2589750020301850",
+   "result": "ok"
+  },
+  {
+   "url": "https://doi.org/10.1016/s2589-7500(23)00153-x",
+   "status": 200,
+   "final_url": "https://linkinghub.elsevier.com/retrieve/pii/S258975002300153X",
+   "result": "ok"
+  },
+  {
+   "url": "https://doi.org/10.1038/s41467-025-57469-3",
+   "status": 200,
+   "final_url": "https://www.nature.com/articles/s41467-025-57469-3",
+   "result": "ok"
+  },
+  {
+   "url": "https://doi.org/10.1038/s41467-026-70637-3",
+   "status": 200,
+   "final_url": "https://www.nature.com/articles/s41467-026-70637-3",
+   "result": "ok"
+  },
+  {
+   "url": "https://doi.org/10.1038/s41591-024-03093-5",
+   "status": 200,
+   "final_url": "https://www.nature.com/articles/s41591-024-03093-5",
+   "result": "ok"
+  },
+  {
+   "url": "https://doi.org/10.1038/s41598-018-21215-1",
+   "status": 200,
+   "final_url": "https://www.nature.com/articles/s41598-018-21215-1",
+   "result": "ok"
+  },
+  {
+   "url": "https://doi.org/10.1038/s41598-020-63906-8",
+   "status": 200,
+   "final_url": "https://www.nature.com/articles/s41598-020-63906-8",
+   "result": "ok"
+  },
+  {
+   "url": "https://doi.org/10.1038/s41598-021-92172-5",
+   "status": 200,
+   "final_url": "https://www.nature.com/articles/s41598-021-92172-5",
+   "result": "ok"
+  },
+  {
+   "url": "https://doi.org/10.1038/s41598-022-05282-z",
+   "status": 200,
+   "final_url": "https://www.nature.com/articles/s41598-022-05282-z",
+   "result": "ok"
+  },
+  {
+   "url": "https://doi.org/10.1038/s41598-022-14519-w",
+   "status": 200,
+   "final_url": "https://www.nature.com/articles/s41598-022-14519-w",
+   "result": "ok"
+  },
+  {
+   "url": "https://doi.org/10.1038/s41598-023-41986-6",
+   "status": 200,
+   "final_url": "https://www.nature.com/articles/s41598-023-41986-6",
+   "result": "ok"
+  },
+  {
+   "url": "https://doi.org/10.1038/s41598-024-70780-1",
+   "status": 200,
+   "final_url": "https://www.nature.com/articles/s41598-024-70780-1",
+   "result": "ok"
+  },
+  {
+   "url": "https://doi.org/10.1038/s41598-024-78568-z",
+   "status": 200,
+   "final_url": "https://www.nature.com/articles/s41598-024-78568-z",
+   "result": "ok"
+  },
+  {
+   "url": "https://doi.org/10.1038/s41598-024-82775-z",
+   "status": 200,
+   "final_url": "https://www.nature.com/articles/s41598-024-82775-z",
+   "result": "ok"
+  },
+  {
+   "url": "https://doi.org/10.1038/s41598-025-06164-w",
+   "status": 200,
+   "final_url": "https://www.nature.com/articles/s41598-025-06164-w",
+   "result": "ok"
+  },
+  {
+   "url": "https://doi.org/10.1038/s41598-026-55530-9",
+   "status": 200,
+   "final_url": "https://www.nature.com/articles/s41598-026-55530-9",
+   "result": "ok"
+  },
+  {
+   "url": "https://doi.org/10.1038/s41746-023-00798-8",
+   "status": 200,
+   "final_url": "https://www.nature.com/articles/s41746-023-00798-8",
+   "result": "ok"
+  },
+  {
+   "url": "https://doi.org/10.1038/s41746-023-00829-4",
+   "status": 200,
+   "final_url": "https://www.nature.com/articles/s41746-023-00829-4",
+   "result": "ok"
+  },
+  {
+   "url": "https://doi.org/10.1093/cid/ciab639",
+   "status": 403,
+   "final_url": "https://academic.oup.com/cid/article/74/8/1390/6324830",
+   "result": "access_restricted"
+  },
+  {
+   "url": "https://doi.org/10.1097/md.0000000000025663",
+   "status": 403,
+   "final_url": "https://journals.lww.com/10.1097/MD.0000000000025663",
+   "result": "access_restricted"
+  },
+  {
+   "url": "https://doi.org/10.1097/rti.0000000000000746",
+   "status": 403,
+   "final_url": "https://journals.lww.com/10.1097/RTI.0000000000000746",
+   "result": "access_restricted"
+  },
+  {
+   "url": "https://doi.org/10.1109/ACCESS.2024.3502629",
+   "status": 202,
+   "final_url": "https://ieeexplore.ieee.org/document/10763512/",
+   "result": "ok"
+  },
+  {
+   "url": "https://doi.org/10.1109/mlsp68619.2026.11772568",
+   "status": 202,
+   "final_url": "https://ieeexplore.ieee.org/document/11772568/",
+   "result": "ok"
+  },
+  {
+   "url": "https://doi.org/10.1117/1.jmi.10.s2.s22405",
+   "status": 200,
+   "final_url": "https://www.spiedigitallibrary.org/journals/journal-of-medical-imaging/volume-10/issue-S2/S22405/Implications-for-downstream-workload-based-on-calibrating-an-artificial-intelligence/10.1117/1.JMI.10.S2.S22405.full",
+   "result": "ok"
+  },
+  {
+   "url": "https://doi.org/10.1136/bmjdh-2026-000053",
+   "status": 403,
+   "final_url": "https://bmjdigitalhealth.bmj.com/lookup/doi/10.1136/bmjdh-2026-000053",
+   "result": "access_restricted"
+  },
+  {
+   "url": "https://doi.org/10.1136/bmjopen-2023-080554",
+   "status": 403,
+   "final_url": "https://bmjopen.bmj.com/lookup/doi/10.1136/bmjopen-2023-080554",
+   "result": "access_restricted"
+  },
+  {
+   "url": "https://doi.org/10.1148/radiol.2019191225",
+   "status": 403,
+   "final_url": "https://pubs.rsna.org/doi/10.1148/radiol.2019191225",
+   "result": "access_restricted"
+  },
+  {
+   "url": "https://doi.org/10.1148/radiol.2020201240",
+   "status": 403,
+   "final_url": "https://pubs.rsna.org/doi/10.1148/radiol.2020201240",
+   "result": "access_restricted"
+  },
+  {
+   "url": "https://doi.org/10.1148/radiol.2021202818",
+   "status": 403,
+   "final_url": "https://pubs.rsna.org/doi/10.1148/radiol.2021202818",
+   "result": "access_restricted"
+  },
+  {
+   "url": "https://doi.org/10.1148/radiol.2021210578",
+   "status": 403,
+   "final_url": "https://pubs.rsna.org/doi/10.1148/radiol.2021210578",
+   "result": "access_restricted"
+  },
+  {
+   "url": "https://doi.org/10.1148/radiol.211706",
+   "status": 403,
+   "final_url": "https://pubs.rsna.org/doi/10.1148/radiol.211706",
+   "result": "access_restricted"
+  },
+  {
+   "url": "https://doi.org/10.1148/radiol.221894",
+   "status": 403,
+   "final_url": "https://pubs.rsna.org/doi/10.1148/radiol.221894",
+   "result": "access_restricted"
+  },
+  {
+   "url": "https://doi.org/10.1148/radiol.222976",
+   "status": 403,
+   "final_url": "https://pubs.rsna.org/doi/10.1148/radiol.222976",
+   "result": "access_restricted"
+  },
+  {
+   "url": "https://doi.org/10.1148/radiol.230981",
+   "status": 403,
+   "final_url": "https://pubs.rsna.org/doi/10.1148/radiol.230981",
+   "result": "access_restricted"
+  },
+  {
+   "url": "https://doi.org/10.1148/radiol.231173",
+   "status": 403,
+   "final_url": "https://pubs.rsna.org/doi/10.1148/radiol.231173",
+   "result": "access_restricted"
+  },
+  {
+   "url": "https://doi.org/10.1148/radiol.232303",
+   "status": 403,
+   "final_url": "https://pubs.rsna.org/doi/10.1148/radiol.232303",
+   "result": "access_restricted"
+  },
+  {
+   "url": "https://doi.org/10.1148/radiol.232535",
+   "status": 403,
+   "final_url": "https://pubs.rsna.org/doi/10.1148/radiol.232535",
+   "result": "access_restricted"
+  },
+  {
+   "url": "https://doi.org/10.1148/radiol.233147",
+   "status": 403,
+   "final_url": "https://pubs.rsna.org/doi/10.1148/radiol.233147",
+   "result": "access_restricted"
+  },
+  {
+   "url": "https://doi.org/10.1148/ryai.220159",
+   "status": 403,
+   "final_url": "https://pubs.rsna.org/doi/10.1148/ryai.220159",
+   "result": "access_restricted"
+  },
+  {
+   "url": "https://doi.org/10.1148/ryai.230318",
+   "status": 403,
+   "final_url": "https://pubs.rsna.org/doi/10.1148/ryai.230318",
+   "result": "access_restricted"
+  },
+  {
+   "url": "https://doi.org/10.1148/ryai.230529",
+   "status": 403,
+   "final_url": "https://pubs.rsna.org/doi/10.1148/ryai.230529",
+   "result": "access_restricted"
+  },
+  {
+   "url": "https://doi.org/10.1148/ryai.240039",
+   "status": 403,
+   "final_url": "https://pubs.rsna.org/doi/10.1148/ryai.240039",
+   "result": "access_restricted"
+  },
+  {
+   "url": "https://doi.org/10.1148/ryai.240804",
+   "status": 403,
+   "final_url": "https://pubs.rsna.org/doi/10.1148/ryai.240804",
+   "result": "access_restricted"
+  },
+  {
+   "url": "https://doi.org/10.1148/ryai.250281",
+   "status": 403,
+   "final_url": "https://pubs.rsna.org/doi/10.1148/ryai.250281",
+   "result": "access_restricted"
+  },
+  {
+   "url": "https://doi.org/10.1148/ryct.2020190222",
+   "status": 403,
+   "final_url": "https://pubs.rsna.org/doi/10.1148/ryct.2020190222",
+   "result": "access_restricted"
+  },
+  {
+   "url": "https://doi.org/10.1158/1940-6207.capr-24-0427",
+   "status": 403,
+   "final_url": "https://aacrjournals.org/cancerpreventionresearch/article/18/6/347/762555/Deriving-a-Mammogram-Based-Risk-Score-from",
+   "result": "access_restricted"
+  },
+  {
+   "url": "https://doi.org/10.1177/15330338221075172",
+   "status": 403,
+   "final_url": "https://journals.sagepub.com/doi/10.1177/15330338221075172",
+   "result": "access_restricted"
+  },
+  {
+   "url": "https://doi.org/10.1183/13993003.03061-2020",
+   "status": 200,
+   "final_url": "https://publications.ersnet.org/content/erj/57/5/2003061",
+   "result": "ok"
+  },
+  {
+   "url": "https://doi.org/10.1186/s12890-021-01768-0",
+   "status": 200,
+   "final_url": "https://link.springer.com/article/10.1186/s12890-021-01768-0",
+   "result": "ok"
+  },
+  {
+   "url": "https://doi.org/10.1186/s12911-021-01679-4",
+   "status": 200,
+   "final_url": "https://link.springer.com/article/10.1186/s12911-021-01679-4",
+   "result": "ok"
+  },
+  {
+   "url": "https://doi.org/10.1186/s13058-024-01821-w",
+   "status": 200,
+   "final_url": "https://link.springer.com/article/10.1186/s13058-024-01821-w",
+   "result": "ok"
+  },
+  {
+   "url": "https://doi.org/10.1186/s13244-022-01183-x",
+   "status": 200,
+   "final_url": "https://link.springer.com/article/10.1186/s13244-022-01183-x",
+   "result": "ok"
+  },
+  {
+   "url": "https://doi.org/10.1200/cci-24-00200",
+   "status": 403,
+   "final_url": "https://ascopubs.org/doi/10.1200/CCI-24-00200",
+   "result": "access_restricted"
+  },
+  {
+   "url": "https://doi.org/10.12809/hkmj2310920",
+   "status": 403,
+   "final_url": "https://www.hkmj.org/abstracts/v30n6/468.htm",
+   "result": "access_restricted"
+  },
+  {
+   "url": "https://doi.org/10.1371/journal.pgph.0000402",
+   "status": 200,
+   "final_url": "https://journals.plos.org/globalpublichealth/article?id=10.1371/journal.pgph.0000402",
+   "result": "ok"
+  },
+  {
+   "url": "https://doi.org/10.1371/journal.pone.0222809",
+   "status": 200,
+   "final_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0222809",
+   "result": "ok"
+  },
+  {
+   "url": "https://doi.org/10.1371/journal.pone.0242759",
+   "status": 200,
+   "final_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0242759",
+   "result": "ok"
+  },
+  {
+   "url": "https://doi.org/10.1371/journal.pone.0246472",
+   "status": 200,
+   "final_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0246472",
+   "result": "ok"
+  },
+  {
+   "url": "https://doi.org/10.1371/journal.pone.0252440",
+   "status": 200,
+   "final_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0252440",
+   "result": "ok"
+  },
+  {
+   "url": "https://doi.org/10.1371/journal.pone.0282123",
+   "status": 200,
+   "final_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0282123",
+   "result": "ok"
+  },
+  {
+   "url": "https://doi.org/10.1371/journal.pone.0317251",
+   "status": 200,
+   "final_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0317251",
+   "result": "ok"
+  },
+  {
+   "url": "https://doi.org/10.1371/journal.pone.0322925",
+   "status": 200,
+   "final_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0322925",
+   "result": "ok"
+  },
+  {
+   "url": "https://doi.org/10.1371/journal.pone.0328295",
+   "status": 200,
+   "final_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0328295",
+   "result": "ok"
+  },
+  {
+   "url": "https://doi.org/10.14366/usg.24171",
+   "status": 200,
+   "final_url": "https://www.e-ultrasonography.org/journal/view.php?doi=10.14366/usg.24171",
+   "result": "ok"
+  },
+  {
+   "url": "https://doi.org/10.1609/aaai.v40i47.41470",
+   "status": 200,
+   "final_url": "https://ojs.aaai.org/index.php/AAAI/article/view/41470",
+   "result": "ok"
+  },
+  {
+   "url": "https://doi.org/10.21037/jtd-2025-604",
+   "status": 200,
+   "final_url": "https://jtd.amegroups.org/article/view/100658/html",
+   "result": "ok"
+  },
+  {
+   "url": "https://doi.org/10.21037/jtd-21-1342",
+   "status": 200,
+   "final_url": "https://jtd.amegroups.org/article/view/59579/html",
+   "result": "ok"
+  },
+  {
+   "url": "https://doi.org/10.21037/qims-2026-0880",
+   "status": 200,
+   "final_url": "https://qims.amegroups.org/article/view/158258/html",
+   "result": "ok"
+  },
+  {
+   "url": "https://doi.org/10.2196/77335",
+   "status": 202,
+   "final_url": "https://medinform.jmir.org/2026/1/e77335",
+   "result": "ok"
+  },
+  {
+   "url": "https://doi.org/10.2214/ajr.21.26682",
+   "status": 403,
+   "final_url": "https://www.ajronline.org/doi/10.2214/AJR.21.26682",
+   "result": "access_restricted"
+  },
+  {
+   "url": "https://doi.org/10.2214/ajr.23.29769",
+   "status": 403,
+   "final_url": "https://ajronline.org/doi/10.2214/AJR.23.29769",
+   "result": "access_restricted"
+  },
+  {
+   "url": "https://doi.org/10.2214/ajr.24.32470",
+   "status": 403,
+   "final_url": "https://www.ajronline.org/doi/10.2214/AJR.24.32470",
+   "result": "access_restricted"
+  },
+  {
+   "url": "https://doi.org/10.3174/ajnr.a8585",
+   "status": 403,
+   "final_url": "https://www.ajnr.org/lookup/doi/10.3174/ajnr.A8585",
+   "result": "access_restricted"
+  },
+  {
+   "url": "https://doi.org/10.3310/jytw8921",
+   "status": 200,
+   "final_url": "https://journalslibrary.nihr.ac.uk/hta/JYTW8921",
+   "result": "ok"
+  },
+  {
+   "url": "https://doi.org/10.3348/jksr.2021.0128",
+   "status": 200,
+   "final_url": "https://jksronline.org/DOIx.php?id=10.3348/jksr.2021.0128",
+   "result": "ok"
+  },
+  {
+   "url": "https://doi.org/10.3348/jksr.2024.0061",
+   "status": 200,
+   "final_url": "https://jksronline.org/DOIx.php?id=10.3348/jksr.2024.0061",
+   "result": "ok"
+  },
+  {
+   "url": "https://doi.org/10.3348/jksr.2024.0144",
+   "status": 200,
+   "final_url": "https://jksronline.org/DOIx.php?id=10.3348/jksr.2024.0144",
+   "result": "ok"
+  },
+  {
+   "url": "https://doi.org/10.3348/kjr.2020.0536",
+   "status": 200,
+   "final_url": "https://kjronline.org/DOIx.php?id=10.3348/kjr.2020.0536",
+   "result": "ok"
+  },
+  {
+   "url": "https://doi.org/10.3348/kjr.2021.0148",
+   "status": 200,
+   "final_url": "https://kjronline.org/DOIx.php?id=10.3348/kjr.2021.0148",
+   "result": "ok"
+  },
+  {
+   "url": "https://doi.org/10.3348/kjr.2021.0476",
+   "status": 200,
+   "final_url": "https://kjronline.org/DOIx.php?id=10.3348/kjr.2021.0476",
+   "result": "ok"
+  },
+  {
+   "url": "https://doi.org/10.3348/kjr.2022.0189",
+   "status": 200,
+   "final_url": "https://kjronline.org/DOIx.php?id=10.3348/kjr.2022.0189",
+   "result": "ok"
+  },
+  {
+   "url": "https://doi.org/10.3348/kjr.2022.0193",
+   "status": 200,
+   "final_url": "https://kjronline.org/DOIx.php?id=10.3348/kjr.2022.0193",
+   "result": "ok"
+  },
+  {
+   "url": "https://doi.org/10.3348/kjr.2022.0651",
+   "status": 200,
+   "final_url": "https://kjronline.org/DOIx.php?id=10.3348/kjr.2022.0651",
+   "result": "ok"
+  },
+  {
+   "url": "https://doi.org/10.3348/kjr.2023.0092",
+   "status": 200,
+   "final_url": "https://kjronline.org/DOIx.php?id=10.3348/kjr.2023.0092",
+   "result": "ok"
+  },
+  {
+   "url": "https://doi.org/10.3348/kjr.2025.0208",
+   "status": 200,
+   "final_url": "https://kjronline.org/DOIx.php?id=10.3348/kjr.2025.0208",
+   "result": "ok"
+  },
+  {
+   "url": "https://doi.org/10.3348/kjr.2025.0237",
+   "status": 200,
+   "final_url": "https://kjronline.org/DOIx.php?id=10.3348/kjr.2025.0237",
+   "result": "ok"
+  },
+  {
+   "url": "https://doi.org/10.3349/ymj.2022.63.7.683",
+   "status": 200,
+   "final_url": "https://eymj.org/DOIx.php?id=10.3349/ymj.2022.63.7.683",
+   "result": "ok"
+  },
+  {
+   "url": "https://doi.org/10.3389/fcvm.2023.1137892",
+   "status": 200,
+   "final_url": "https://www.frontiersin.org/journals/cardiovascular-medicine/articles/10.3389/fcvm.2023.1137892/full",
+   "result": "ok"
+  },
+  {
+   "url": "https://doi.org/10.3389/fcvm.2023.1258167",
+   "status": 200,
+   "final_url": "https://www.frontiersin.org/journals/cardiovascular-medicine/articles/10.3389/fcvm.2023.1258167/full",
+   "result": "ok"
+  },
+  {
+   "url": "https://doi.org/10.3389/fnagi.2024.1425095",
+   "status": 200,
+   "final_url": "https://www.frontiersin.org/journals/aging-neuroscience/articles/10.3389/fnagi.2024.1425095/full",
+   "result": "ok"
+  },
+  {
+   "url": "https://doi.org/10.3389/fneur.2026.1756028",
+   "status": 200,
+   "final_url": "https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2026.1756028/full",
+   "result": "ok"
+  },
+  {
+   "url": "https://doi.org/10.3389/fonc.2022.989250",
+   "status": 200,
+   "final_url": "https://www.frontiersin.org/journals/oncology/articles/10.3389/fonc.2022.989250/full",
+   "result": "ok"
+  },
+  {
+   "url": "https://doi.org/10.3390/cancers18030536",
+   "status": 200,
+   "final_url": "https://www.mdpi.com/2072-6694/18/3/536",
+   "result": "ok"
+  },
+  {
+   "url": "https://doi.org/10.3390/diagnostics11071174",
+   "status": 200,
+   "final_url": "https://www.mdpi.com/2075-4418/11/7/1174",
+   "result": "ok"
+  },
+  {
+   "url": "https://doi.org/10.3390/diagnostics11081409",
+   "status": 200,
+   "final_url": "https://www.mdpi.com/2075-4418/11/8/1409",
+   "result": "ok"
+  },
+  {
+   "url": "https://doi.org/10.3390/diagnostics12020387",
+   "status": 200,
+   "final_url": "https://www.mdpi.com/2075-4418/12/2/387",
+   "result": "ok"
+  },
+  {
+   "url": "https://doi.org/10.3390/diagnostics12051052",
+   "status": 200,
+   "final_url": "https://www.mdpi.com/2075-4418/12/5/1052",
+   "result": "ok"
+  },
+  {
+   "url": "https://doi.org/10.3390/diagnostics13061089",
+   "status": 200,
+   "final_url": "https://www.mdpi.com/2075-4418/13/6/1089",
+   "result": "ok"
+  },
+  {
+   "url": "https://doi.org/10.3390/diagnostics13122090",
+   "status": 200,
+   "final_url": "https://www.mdpi.com/2075-4418/13/12/2090",
+   "result": "ok"
+  },
+  {
+   "url": "https://doi.org/10.3390/diagnostics14121212",
+   "status": 200,
+   "final_url": "https://www.mdpi.com/2075-4418/14/12/1212",
+   "result": "ok"
+  },
+  {
+   "url": "https://doi.org/10.3390/diagnostics15121566",
+   "status": 200,
+   "final_url": "https://www.mdpi.com/2075-4418/15/12/1566",
+   "result": "ok"
+  },
+  {
+   "url": "https://doi.org/10.3390/diagnostics16193093",
+   "status": 200,
+   "final_url": "https://www.mdpi.com/2075-4418/16/19/3093",
+   "result": "ok"
+  },
+  {
+   "url": "https://doi.org/10.3390/jcm9061981",
+   "status": 200,
+   "final_url": "https://www.mdpi.com/2077-0383/9/6/1981",
+   "result": "ok"
+  },
+  {
+   "url": "https://doi.org/10.3390/s22135007",
+   "status": 200,
+   "final_url": "https://www.mdpi.com/1424-8220/22/13/5007",
+   "result": "ok"
+  },
+  {
+   "url": "https://doi.org/10.4048/jbc.2024.0303",
+   "status": 200,
+   "final_url": "https://ejbc.kr/DOIx.php?id=10.4048/jbc.2024.0303",
+   "result": "ok"
+  },
+  {
+   "url": "https://doi.org/10.4274/dir.2024.242790",
+   "status": 200,
+   "final_url": "https://dirjournal.org/article/10.4274/dir.2024.242790",
+   "result": "ok"
+  },
+  {
+   "url": "https://doi.org/10.4274/dir.2025.253301",
+   "status": 200,
+   "final_url": "https://dirjournal.org/article/10.4274/dir.2025.253301",
+   "result": "ok"
+  },
+  {
+   "url": "https://doi.org/10.5588/ijtldopen.24.0428",
+   "status": 200,
+   "final_url": "https://journals.theunion.org/content/ijtldo/1/12/533",
+   "result": "ok"
+  },
+  {
+   "url": "https://ec.europa.eu/tools/eudamed/",
+   "status": 200,
+   "final_url": "https://ec.europa.eu/tools/eudamed/eudamed",
+   "result": "ok"
+  },
+  {
+   "url": "https://hta.neca.re.kr/evlprstservice/common/nmdltchevlpstpPrstList.do?searchType=title&searchKeyword=%EC%95%88%EC%A0%80%20%EC%98%81%EC%83%81",
+   "result": "check_required",
+   "error": "SSLError"
+  },
+  {
+   "url": "https://hta.neca.re.kr/evlprstservice/common/nmdltchevlpstpPrstList.do?searchType=title&searchKeyword=%EC%9C%A0%EB%B0%A9%EC%B4%AC%EC%98%81%EC%88%A0",
+   "result": "check_required",
+   "error": "SSLError"
+  },
+  {
+   "url": "https://hta.neca.re.kr/evlprstservice/common/nmdltchevlpstpPrstList.do?searchType=title&searchKeyword=%EC%A2%8C%EC%8B%AC%EC%8B%A4%EC%88%98%EC%B6%95%EA%B8%B0%EB%8A%A5%EB%B6%80%EC%A0%84",
+   "result": "check_required",
+   "error": "SSLError"
+  },
+  {
+   "url": "https://hta.neca.re.kr/evlprstservice/common/nmdltchevlpstpPrstList.do?searchType=title&searchKeyword=%ED%8F%90%EC%95%94%20%EC%A7%84%EB%8B%A8%20%EB%B3%B4%EC%A1%B0",
+   "result": "check_required",
+   "error": "SSLError"
+  },
+  {
+   "url": "https://hta.neca.re.kr/publicationservice/pblcnmdltchevl/pblcNmdltchEvlRptpDetail.do?pblctnSeq=1014",
+   "result": "check_required",
+   "error": "SSLError"
+  },
+  {
+   "url": "https://hta.neca.re.kr/publicationservice/pblcnmdltchevl/pblcNmdltchEvlRptpDetail.do?pblctnSeq=1026",
+   "result": "check_required",
+   "error": "SSLError"
+  },
+  {
+   "url": "https://hta.neca.re.kr/publicationservice/pblcnmdltchevl/pblcNmdltchEvlRptpDetail.do?pblctnSeq=1046",
+   "result": "check_required",
+   "error": "SSLError"
+  },
+  {
+   "url": "https://hta.neca.re.kr/publicationservice/pblcnmdltchevl/pblcNmdltchEvlRptpDetail.do?pblctnSeq=1079",
+   "result": "check_required",
+   "error": "SSLError"
+  },
+  {
+   "url": "https://hta.neca.re.kr/publicationservice/pblcnmdltchevl/pblcNmdltchEvlRptpDetail.do?pblctnSeq=1112",
+   "result": "check_required",
+   "error": "SSLError"
+  },
+  {
+   "url": "https://hta.neca.re.kr/publicationservice/pblcnmdltchevl/pblcNmdltchEvlRptpDetail.do?pblctnSeq=1132",
+   "result": "check_required",
+   "error": "SSLError"
+  },
+  {
+   "url": "https://iheuron.com/contents/resources_publications_detail?no=24",
+   "status": 200,
+   "final_url": "https://iheuron.com/contents/resources_publications_detail?no=24",
+   "result": "ok"
+  },
+  {
+   "url": "https://iheuron.com/contents/resources_publications_detail?no=32",
+   "status": 200,
+   "final_url": "https://iheuron.com/contents/resources_publications_detail?no=32",
+   "result": "ok"
+  },
+  {
+   "url": "https://iheuron.com/contents/resources_publications_detail?no=34",
+   "status": 200,
+   "final_url": "https://iheuron.com/contents/resources_publications_detail?no=34",
+   "result": "ok"
+  },
+  {
+   "url": "https://iheuron.com/contents/resources_publications_detail?no=38",
+   "status": 200,
+   "final_url": "https://iheuron.com/contents/resources_publications_detail?no=38",
+   "result": "ok"
+  },
+  {
+   "url": "https://iheuron.com/contents/resources_publications_detail?no=41",
+   "status": 200,
+   "final_url": "https://iheuron.com/contents/resources_publications_detail?no=41",
+   "result": "ok"
+  },
+  {
+   "url": "https://iheuron.com/contents/resources_publications_detail?no=45",
+   "status": 200,
+   "final_url": "https://iheuron.com/contents/resources_publications_detail?no=45",
+   "result": "ok"
+  },
+  {
+   "url": "https://iheuron.com/contents/resources_publications_detail?no=48",
+   "status": 200,
+   "final_url": "https://iheuron.com/contents/resources_publications_detail?no=48",
+   "result": "ok"
+  },
+  {
+   "url": "https://iheuron.com/contents/resources_publications_detail?no=50",
+   "status": 200,
+   "final_url": "https://iheuron.com/contents/resources_publications_detail?no=50",
+   "result": "ok"
+  },
+  {
+   "url": "https://iheuron.com/en/contents/neurodegenerative_ad",
+   "status": 200,
+   "final_url": "https://iheuron.com/en/contents/neurodegenerative_ad",
+   "result": "ok"
+  },
+  {
+   "url": "https://iheuron.com/en/contents/neurodegenerative_ipd",
+   "status": 200,
+   "final_url": "https://iheuron.com/en/contents/neurodegenerative_ipd",
+   "result": "ok"
+  },
+  {
+   "url": "https://iheuron.com/en/contents/resources_publications_detail?no=54",
+   "status": 200,
+   "final_url": "https://iheuron.com/en/contents/resources_publications_detail?no=54",
+   "result": "ok"
+  },
+  {
+   "url": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0222809",
+   "status": 200,
+   "final_url": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0222809",
+   "result": "ok"
+  },
+  {
+   "url": "https://kmdet.or.kr/common/promo/promo_file_down.php?op_idx=23",
+   "status": 200,
+   "final_url": "https://kmdet.or.kr/common/promo/promo_file_down.php?op_idx=23",
+   "result": "ok"
+  },
+  {
+   "url": "https://kmdet.or.kr/common/promo/promo_file_down.php?op_idx=24",
+   "status": 200,
+   "final_url": "https://kmdet.or.kr/common/promo/promo_file_down.php?op_idx=24",
+   "result": "ok"
+  },
+  {
+   "url": "https://kmdet.or.kr/exhibit/?op_idx=23&page_code=2EC789",
+   "status": 200,
+   "final_url": "https://kmdet.or.kr/exhibit/?op_idx=23&page_code=2EC789",
+   "result": "ok"
+  },
+  {
+   "url": "https://kmdet.or.kr/exhibit/?op_idx=24&page_code=2EC789",
+   "status": 200,
+   "final_url": "https://kmdet.or.kr/exhibit/?op_idx=24&page_code=2EC789",
+   "result": "ok"
+  },
+  {
+   "url": "https://kormedi.com/2904958/",
+   "status": 200,
+   "final_url": "https://kormedi.com/2904958/",
+   "result": "ok"
+  },
+  {
+   "url": "https://link.springer.com/article/10.1007/s00259-024-06948-8",
+   "status": 200,
+   "final_url": "https://link.springer.com/article/10.1007/s00259-024-06948-8",
+   "result": "ok"
+  },
+  {
+   "url": "https://link.springer.com/article/10.1007/s00330-019-06532-x",
+   "status": 200,
+   "final_url": "https://link.springer.com/article/10.1007/s00330-019-06532-x",
+   "result": "ok"
+  },
+  {
+   "url": "https://link.springer.com/article/10.1007/s00330-025-11949-8",
+   "status": 200,
+   "final_url": "https://link.springer.com/article/10.1007/s00330-025-11949-8",
+   "result": "ok"
+  },
+  {
+   "url": "https://link.springer.com/article/10.1007/s12350-022-02940-7",
+   "status": 200,
+   "final_url": "https://link.springer.com/article/10.1007/s12350-022-02940-7",
+   "result": "ok"
+  },
+  {
+   "url": "https://maihub.ai/ko/mailink",
+   "status": 200,
+   "final_url": "https://maihub.ai/ko/mailink",
+   "result": "ok"
+  },
+  {
+   "url": "https://maithealth.com",
+   "status": 200,
+   "final_url": "https://maithealth.com/",
+   "result": "ok"
+  },
+  {
+   "url": "https://maithealth.com/solution",
+   "status": 200,
+   "final_url": "https://maithealth.com/solution",
+   "result": "ok"
+  },
+  {
+   "url": "https://maithealth.com/solution?sw=r",
+   "status": 200,
+   "final_url": "https://maithealth.com/solution?sw=r",
+   "result": "ok"
+  },
+  {
+   "url": "https://medigatenews.com/news/3282787257",
+   "status": 200,
+   "final_url": "https://www.medigatenews.com:443/news/3282787257",
+   "result": "ok"
+  },
+  {
+   "url": "https://medinform.jmir.org/2026/1/e77335",
+   "status": 202,
+   "final_url": "https://medinform.jmir.org/2026/1/e77335",
+   "result": "ok"
+  },
+  {
+   "url": "https://pie-healthcare.com/",
+   "status": 200,
+   "final_url": "https://pie-healthcare.com/",
+   "result": "ok"
+  },
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10138086/",
+   "status": 403,
+   "final_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10138086/",
+   "result": "access_restricted"
+  },
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11116413/",
+   "status": 403,
+   "final_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11116413/",
+   "result": "access_restricted"
+  },
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13700359/",
+   "status": 403,
+   "final_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13700359/",
+   "result": "access_restricted"
+  },
+  {
+   "url": "https://portal.myesr.org/esr/membership/publicposter/a4ffca32-60b0-4603-a549-1f33e3ffff43/show",
+   "status": 200,
+   "final_url": "https://portal.myesr.org/esr/membership/publicposter/a4ffca32-60b0-4603-a549-1f33e3ffff43/show",
+   "result": "ok"
+  },
+  {
+   "url": "https://portal.myesr.org/esr/membership/publicposter/ef48d0f9-348e-443d-8a33-9f3f300e6f65/show",
+   "status": 200,
+   "final_url": "https://portal.myesr.org/esr/membership/publicposter/ef48d0f9-348e-443d-8a33-9f3f300e6f65/show",
+   "result": "ok"
+  },
+  {
+   "url": "https://proceedings.mlr.press/v172/kim22a/kim22a.pdf",
+   "status": 200,
+   "final_url": "https://proceedings.mlr.press/v172/kim22a/kim22a.pdf",
+   "result": "ok"
+  },
+  {
+   "url": "https://pub-mediabox-storage.rxweb-prd.com/exhibitor/document/exh-db14b9a7-0ebf-499e-b6f6-a280ce473ecf/3c549994-4f0a-4297-98b1-2f76112ad82e.pdf",
+   "status": 200,
+   "final_url": "https://pub-mediabox-storage.rxweb-prd.com/exhibitor/document/exh-db14b9a7-0ebf-499e-b6f6-a280ce473ecf/3c549994-4f0a-4297-98b1-2f76112ad82e.pdf",
+   "result": "ok"
+  },
+  {
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32222370/",
+   "status": 203,
+   "final_url": "https://pubmed.ncbi.nlm.nih.gov/32222370/",
+   "result": "ok"
+  },
+  {
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Computerized+Bone+Age+Estimation+Using+Deep+Learning+Based+Program+Evaluation+of+the+Accuracy+and+Efficiency",
+   "status": 203,
+   "final_url": "https://pubmed.ncbi.nlm.nih.gov/28898126/",
+   "result": "ok"
+  },
+  {
+   "url": "https://pure.korea.ac.kr/en/publications/artificial-intelligence-enhanced-12-lead-electrocardiography-for-/",
+   "status": 403,
+   "final_url": "https://pure.korea.ac.kr/en/publications/artificial-intelligence-enhanced-12-lead-electrocardiography-for-/",
+   "result": "access_restricted"
+  },
+  {
+   "url": "https://taloscorp.io",
+   "status": 200,
+   "final_url": "https://taloscorp.io/",
+   "result": "ok"
+  },
+  {
+   "url": "https://taloscorp.io/",
+   "status": 200,
+   "final_url": "https://taloscorp.io/",
+   "result": "ok"
+  },
+  {
+   "url": "https://taloscorp.io/privacy-cookie-policy/",
+   "status": 200,
+   "final_url": "https://taloscorp.io/privacy-cookie-policy/",
+   "result": "ok"
+  },
+  {
+   "url": "https://taloscorp.io/wp-content/uploads/2025/08/ANRISK%C2%AE-App-User-Guide_EN.pdf",
+   "status": 200,
+   "final_url": "https://taloscorp.io/wp-content/uploads/2025/08/ANRISK%C2%AE-App-User-Guide_EN.pdf",
+   "result": "ok"
+  },
+  {
+   "url": "https://vuno.co/en/products/chest-xray",
+   "status": 200,
+   "final_url": "https://vuno.co/en/products/chest-xray",
+   "result": "ok"
+  },
+  {
+   "url": "https://vuno.co/products/chest-xray",
+   "status": 200,
+   "final_url": "https://vuno.co/products/chest-xray",
+   "result": "ok"
+  },
+  {
+   "url": "https://vuno.co/publications/142",
+   "status": 200,
+   "final_url": "https://vuno.co/publications/142",
+   "result": "ok"
+  },
+  {
+   "url": "https://vuno.co/publications/155",
+   "status": 200,
+   "final_url": "https://vuno.co/publications/155",
+   "result": "ok"
+  },
+  {
+   "url": "https://vuno.co/publications/194",
+   "status": 200,
+   "final_url": "https://vuno.co/publications/194",
+   "result": "ok"
+  },
+  {
+   "url": "https://vuno.co/publications/200",
+   "status": 200,
+   "final_url": "https://vuno.co/publications/200",
+   "result": "ok"
+  },
+  {
+   "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf19/K193220.pdf",
+   "status": 200,
+   "final_url": "https://www.accessdata.fda.gov/cdrh_docs/pdf19/K193220.pdf",
+   "result": "ok"
+  },
+  {
+   "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf20/K201710.pdf",
+   "status": 200,
+   "final_url": "https://www.accessdata.fda.gov/cdrh_docs/pdf20/K201710.pdf",
+   "result": "ok"
+  },
+  {
+   "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf20/K203279.pdf",
+   "status": 200,
+   "final_url": "https://www.accessdata.fda.gov/cdrh_docs/pdf20/K203279.pdf",
+   "result": "ok"
+  },
+  {
+   "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf21/K211678.pdf",
+   "status": 200,
+   "final_url": "https://www.accessdata.fda.gov/cdrh_docs/pdf21/K211678.pdf",
+   "result": "ok"
+  },
+  {
+   "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf21/K211733.pdf",
+   "status": 200,
+   "final_url": "https://www.accessdata.fda.gov/cdrh_docs/pdf21/K211733.pdf",
+   "result": "ok"
+  },
+  {
+   "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf23/K231470.pdf",
+   "status": 200,
+   "final_url": "https://www.accessdata.fda.gov/cdrh_docs/pdf23/K231470.pdf",
+   "result": "ok"
+  },
+  {
+   "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf23/K231642.pdf",
+   "status": 200,
+   "final_url": "https://www.accessdata.fda.gov/cdrh_docs/pdf23/K231642.pdf",
+   "result": "ok"
+  },
+  {
+   "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf23/K233211.pdf",
+   "status": 200,
+   "final_url": "https://www.accessdata.fda.gov/cdrh_docs/pdf23/K233211.pdf",
+   "result": "ok"
+  },
+  {
+   "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf24/K240353.pdf",
+   "status": 200,
+   "final_url": "https://www.accessdata.fda.gov/cdrh_docs/pdf24/K240353.pdf",
+   "result": "ok"
+  },
+  {
+   "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf24/K241439.pdf",
+   "status": 200,
+   "final_url": "https://www.accessdata.fda.gov/cdrh_docs/pdf24/K241439.pdf",
+   "result": "ok"
+  },
+  {
+   "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf24/K242652.pdf",
+   "status": 200,
+   "final_url": "https://www.accessdata.fda.gov/cdrh_docs/pdf24/K242652.pdf",
+   "result": "ok"
+  },
+  {
+   "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf24/K243696.pdf",
+   "status": 200,
+   "final_url": "https://www.accessdata.fda.gov/cdrh_docs/pdf24/K243696.pdf",
+   "result": "ok"
+  },
+  {
+   "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf25/K251203.pdf",
+   "status": 200,
+   "final_url": "https://www.accessdata.fda.gov/cdrh_docs/pdf25/K251203.pdf",
+   "result": "ok"
+  },
+  {
+   "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf25/K253796.pdf",
+   "status": 200,
+   "final_url": "https://www.accessdata.fda.gov/cdrh_docs/pdf25/K253796.pdf",
+   "result": "ok"
+  },
+  {
+   "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf26/K260086.pdf",
+   "status": 200,
+   "final_url": "https://www.accessdata.fda.gov/cdrh_docs/pdf26/K260086.pdf",
+   "result": "ok"
+  },
+  {
+   "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf26/K260320.pdf",
+   "status": 200,
+   "final_url": "https://www.accessdata.fda.gov/cdrh_docs/pdf26/K260320.pdf",
+   "result": "ok"
+  },
+  {
+   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm",
+   "status": 200,
+   "final_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm",
+   "result": "ok"
+  },
+  {
+   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K193220",
+   "status": 200,
+   "final_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K193220",
+   "result": "ok"
+  },
+  {
+   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K201710",
+   "status": 200,
+   "final_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K201710",
+   "result": "ok"
+  },
+  {
+   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K203279",
+   "status": 200,
+   "final_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K203279",
+   "result": "ok"
+  },
+  {
+   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K211678",
+   "status": 400,
+   "final_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K211678",
+   "result": "check_required"
+  },
+  {
+   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K211733",
+   "status": 200,
+   "final_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K211733",
+   "result": "ok"
+  },
+  {
+   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K231470",
+   "status": 200,
+   "final_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K231470",
+   "result": "ok"
+  },
+  {
+   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K231642",
+   "status": 200,
+   "final_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K231642",
+   "result": "ok"
+  },
+  {
+   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K233211",
+   "status": 200,
+   "final_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K233211",
+   "result": "ok"
+  },
+  {
+   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K240353",
+   "status": 200,
+   "final_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K240353",
+   "result": "ok"
+  },
+  {
+   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K241439",
+   "status": 200,
+   "final_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K241439",
+   "result": "ok"
+  },
+  {
+   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K242652",
+   "status": 200,
+   "final_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K242652",
+   "result": "ok"
+  },
+  {
+   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K243696",
+   "status": 200,
+   "final_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K243696",
+   "result": "ok"
+  },
+  {
+   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K251203",
+   "status": 200,
+   "final_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K251203",
+   "result": "ok"
+  },
+  {
+   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K253796",
+   "status": 200,
+   "final_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K253796",
+   "result": "ok"
+  },
+  {
+   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K260086",
+   "status": 200,
+   "final_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K260086",
+   "result": "ok"
+  },
+  {
+   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K260320",
+   "status": 200,
+   "final_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K260320",
+   "result": "ok"
+  },
+  {
+   "url": "https://www.ahajournals.org/doi/10.1161/CIRCOUTCOMES.124.011656",
+   "status": 403,
+   "final_url": "https://www.ahajournals.org/doi/10.1161/CIRCOUTCOMES.124.011656",
+   "result": "access_restricted"
+  },
+  {
+   "url": "https://www.aiark.io/default/products/01.php",
+   "status": 200,
+   "final_url": "https://aiark.io/services",
+   "result": "ok"
+  },
+  {
+   "url": "https://www.ajnr.org/content/46/5/999",
+   "status": 403,
+   "final_url": "https://www.ajnr.org/content/46/5/999",
+   "result": "access_restricted"
+  },
+  {
+   "url": "https://www.asco.org/abstracts-presentations/252122",
+   "status": 200,
+   "final_url": "https://www.asco.org/abstracts-presentations/252122",
+   "result": "ok"
+  },
+  {
+   "url": "https://www.asiae.co.kr/en/article/2023062809155074714",
+   "status": 200,
+   "final_url": "https://www.asiae.co.kr/en/article/2023062809155074714",
+   "result": "ok"
+  },
+  {
+   "url": "https://www.beamworks.co.kr/",
+   "status": 200,
+   "final_url": "https://www.beamworks.co.kr/",
+   "result": "ok"
+  },
+  {
+   "url": "https://www.bsigroup.com/en-IE/products-and-services/assessment-and-certification/validation-and-verification/client-directory-certificate/MDR%20731765/",
+   "status": 200,
+   "final_url": "https://www.bsigroup.com/en-IE/products-and-services/assessment-and-certification/validation-and-verification/client-directory-certificate/MDR%20731765/",
+   "result": "ok"
+  },
+  {
+   "url": "https://www.bsigroup.com/en-IE/products-and-services/assessment-and-certification/validation-and-verification/client-directory-certificate/MDR%20784228/",
+   "status": 200,
+   "final_url": "https://www.bsigroup.com/en-IE/products-and-services/assessment-and-certification/validation-and-verification/client-directory-certificate/MDR%20784228/",
+   "result": "ok"
+  },
+  {
+   "url": "https://www.bsigroup.com/en-IE/products-and-services/assessment-and-certification/validation-and-verification/client-directory-certificate/MDR%20799957/",
+   "status": 200,
+   "final_url": "https://www.bsigroup.com/en-IE/products-and-services/assessment-and-certification/validation-and-verification/client-directory-certificate/MDR%20799957/",
+   "result": "ok"
+  },
+  {
+   "url": "https://www.bsigroup.com/v1/V1CDCertificateDetailsPage/DownloadPDF/?certMaterialID=200731765&isProfile=False",
+   "status": 200,
+   "final_url": "https://www.bsigroup.com/v1/V1CDCertificateDetailsPage/DownloadPDF/?certMaterialID=200731765&isProfile=False",
+   "result": "ok"
+  },
+  {
+   "url": "https://www.bsigroup.com/v1/V1CDCertificateDetailsPage/DownloadPDF/?certMaterialID=200784228&isProfile=False",
+   "status": 200,
+   "final_url": "https://www.bsigroup.com/v1/V1CDCertificateDetailsPage/DownloadPDF/?certMaterialID=200784228&isProfile=False",
+   "result": "ok"
+  },
+  {
+   "url": "https://www.bsigroup.com/v1/V1CDCertificateDetailsPage/DownloadPDF/?certMaterialID=200799957&isProfile=False",
+   "status": 200,
+   "final_url": "https://www.bsigroup.com/v1/V1CDCertificateDetailsPage/DownloadPDF/?certMaterialID=200799957&isProfile=False",
+   "result": "ok"
+  },
+  {
+   "url": "https://www.clinicalradiologyonline.net/article/S0009-9260(22)00492-5/pdf",
+   "status": 403,
+   "final_url": "https://www.clinicalradiologyonline.net/article/S0009-9260(22)00492-5/pdf",
+   "result": "access_restricted"
+  },
+  {
+   "url": "https://www.dailymedi.com/news/news_view.php?wr_id=911911",
+   "status": 200,
+   "final_url": "https://www.dailymedi.com/news/news_view.php?wr_id=911911",
+   "result": "ok"
+  },
+  {
+   "url": "https://www.deepcardio.com/resource/news/40",
+   "result": "check_required",
+   "error": "TooManyRedirects"
+  },
+  {
+   "url": "https://www.e-ultrasonography.org/journal/view.php?doi=10.14366%2Fusg.26033",
+   "status": 200,
+   "final_url": "https://www.e-ultrasonography.org/journal/view.php?doi=10.14366%2Fusg.26033",
+   "result": "ok"
+  },
+  {
+   "url": "https://www.hira.or.kr/bbsDummy.do?brdBltNo=14&brdScnBltNo=4&pgmid=HIRAA030051000017",
+   "status": 200,
+   "final_url": "https://www.hira.or.kr/bbsDummy.do?brdBltNo=14&brdScnBltNo=4&pgmid=HIRAA030051000017",
+   "result": "ok"
+  },
+  {
+   "url": "https://www.hira.or.kr/bbsDummy.do?brdBltNo=15&brdScnBltNo=4&pgmid=HIRAA030051000017",
+   "status": 200,
+   "final_url": "https://www.hira.or.kr/bbsDummy.do?brdBltNo=15&brdScnBltNo=4&pgmid=HIRAA030051000017",
+   "result": "ok"
+  },
+  {
+   "url": "https://www.hira.or.kr/bbsDummy.do?brdBltNo=18&brdScnBltNo=4&pgmid=HIRAA030051000017",
+   "status": 200,
+   "final_url": "https://www.hira.or.kr/bbsDummy.do?brdBltNo=18&brdScnBltNo=4&pgmid=HIRAA030051000017",
+   "result": "ok"
+  },
+  {
+   "url": "https://www.hira.or.kr/bbsDummy.do?brdBltNo=21&brdScnBltNo=4&pgmid=HIRAA030051000017",
+   "status": 200,
+   "final_url": "https://www.hira.or.kr/bbsDummy.do?brdBltNo=21&brdScnBltNo=4&pgmid=HIRAA030051000017",
+   "result": "ok"
+  },
+  {
+   "url": "https://www.hira.or.kr/bbsDummy.do?brdBltNo=4&brdScnBltNo=4&pgmid=HIRAA030051000017",
+   "result": "check_required",
+   "error": "ConnectTimeout"
+  },
+  {
+   "url": "https://www.hira.or.kr/rb/dmt/npayinfo/dmtNpayInfoList.do?pgmid=HIRAA030009300000",
+   "status": 200,
+   "final_url": "https://www.hira.or.kr/rb/dmt/npayinfo/dmtNpayInfoList.do?pgmid=HIRAA030009300000",
+   "result": "ok"
+  },
+  {
+   "url": "https://www.iheuron.com/en/contents/neurodegenerative_ad",
+   "status": 200,
+   "final_url": "https://www.iheuron.com/en/contents/neurodegenerative_ad",
+   "result": "ok"
+  },
+  {
+   "url": "https://www.iheuron.com/en/contents/neurodegenerative_ipd",
+   "status": 200,
+   "final_url": "https://www.iheuron.com/en/contents/neurodegenerative_ipd",
+   "result": "ok"
+  },
+  {
+   "url": "https://www.ixaimed.com/product",
+   "status": 200,
+   "final_url": "https://www.ixaimed.com/product",
+   "result": "ok"
+  },
+  {
+   "url": "https://www.lunit.io/en/ai-radiology-software/insight-cxr/",
+   "status": 200,
+   "final_url": "https://www.lunit.io/en/ai-radiology-software/insight-cxr/",
+   "result": "ok"
+  },
+  {
+   "url": "https://www.lunit.io/en/breast-cancer-ecosystem/insight-dbt/",
+   "status": 200,
+   "final_url": "https://www.lunit.io/en/breast-cancer-ecosystem/insight-dbt/",
+   "result": "ok"
+  },
+  {
+   "url": "https://www.lunit.io/en/breast-cancer-ecosystem/insight-mmg/",
+   "status": 200,
+   "final_url": "https://www.lunit.io/en/breast-cancer-ecosystem/insight-mmg/",
+   "result": "ok"
+  },
+  {
+   "url": "https://www.lunit.io/ko/publication/ai-to-reduce-the-interval-cancer-rate-of-screening-digitalbreast-tomosynthesis/",
+   "status": 200,
+   "final_url": "https://www.lunit.io/ko/publication/ai-to-reduce-the-interval-cancer-rate-of-screening-digitalbreast-tomosynthesis/",
+   "result": "ok"
+  },
+  {
+   "url": "https://www.lunit.io/ko/publication/application-of-artificial-intelligence-based-computer-assisted-diagnosis-on-synthetic-mammograms-from-breast-tomosynthesis-comparison-with-digital-mammograms/",
+   "status": 200,
+   "final_url": "https://www.lunit.io/ko/publication/application-of-artificial-intelligence-based-computer-assisted-diagnosis-on-synthetic-mammograms-from-breast-tomosynthesis-comparison-with-digital-mammograms/",
+   "result": "ok"
+  },
+  {
+   "url": "https://www.lunit.io/ko/publication/artificial-intelligence-as-an-initial-reader-for-double-reading-in-breast-cancer-screening-a-prospective-initial-study-of-32822-mammograms-of-the-egyptian-population/",
+   "status": 200,
+   "final_url": "https://www.lunit.io/ko/publication/artificial-intelligence-as-an-initial-reader-for-double-reading-in-breast-cancer-screening-a-prospective-initial-study-of-32822-mammograms-of-the-egyptian-population/",
+   "result": "ok"
+  },
+  {
+   "url": "https://www.lunit.io/ko/publication/artificial-intelligence-assistance-for-women-who-had-spot-compression-view-reducing-recall-rates-for-digital-mammography/",
+   "status": 200,
+   "final_url": "https://www.lunit.io/ko/publication/artificial-intelligence-assistance-for-women-who-had-spot-compression-view-reducing-recall-rates-for-digital-mammography/",
+   "result": "ok"
+  },
+  {
+   "url": "https://www.lunit.io/ko/publication/artificial-intelligence-assisted-chest-radiograph-interpretation-in-role-2-military-field-hospital-settings-a-controlled-experimental-study/",
+   "status": 200,
+   "final_url": "https://www.lunit.io/ko/publication/artificial-intelligence-assisted-chest-radiograph-interpretation-in-role-2-military-field-hospital-settings-a-controlled-experimental-study/",
+   "result": "ok"
+  },
+  {
+   "url": "https://www.lunit.io/ko/publication/computer-aided-detection-of-tuberculosis-from-chest-radiographs-in-a-tuberculosis-prevalence-survey-in-south-africa-external-validation-and-modelled-impacts-of-commercially-available-artificial-intel/",
+   "status": 200,
+   "final_url": "https://www.lunit.io/ko/publication/computer-aided-detection-of-tuberculosis-from-chest-radiographs-in-a-tuberculosis-prevalence-survey-in-south-africa-external-validation-and-modelled-impacts-of-commercially-available-artificial-intel/",
+   "result": "ok"
+  },
+  {
+   "url": "https://www.lunit.io/ko/publication/deep-learning-based-automatic-detection-algorithm-for-reducing-overlooked-lung-cancers-on-chest-radiographs/",
+   "status": 200,
+   "final_url": "https://www.lunit.io/ko/publication/deep-learning-based-automatic-detection-algorithm-for-reducing-overlooked-lung-cancers-on-chest-radiographs/",
+   "result": "ok"
+  },
+  {
+   "url": "https://www.lunit.io/ko/publication/deep-learning-based-computer-aided-detection-system-for-preoperative-chest-radiographs-to-predict-postoperative-pneumonia/",
+   "status": 200,
+   "final_url": "https://www.lunit.io/ko/publication/deep-learning-based-computer-aided-detection-system-for-preoperative-chest-radiographs-to-predict-postoperative-pneumonia/",
+   "result": "ok"
+  },
+  {
+   "url": "https://www.lunit.io/ko/publication/development-and-validation-of-a-deep-learning-based-automatic-detection-algorithm-for-active-pulmonary-tuberculosis-on-chest-radiographs/",
+   "status": 200,
+   "final_url": "https://www.lunit.io/ko/publication/development-and-validation-of-a-deep-learning-based-automatic-detection-algorithm-for-active-pulmonary-tuberculosis-on-chest-radiographs/",
+   "result": "ok"
+  },
+  {
+   "url": "https://www.lunit.io/ko/publication/development-and-validation-of-a-deep-learning-based-automatic-detection-algorithm-for-malignant-pulmonary-nodules-on-chest-radiographs/",
+   "status": 200,
+   "final_url": "https://www.lunit.io/ko/publication/development-and-validation-of-a-deep-learning-based-automatic-detection-algorithm-for-malignant-pulmonary-nodules-on-chest-radiographs/",
+   "result": "ok"
+  },
+  {
+   "url": "https://www.lunit.io/ko/publication/diagnostic-effect-of-artificial-intelligence-solution-for-referable-thoracic-abnormalities-on-chest-radiography-a-multicenter-respiratory-outpatient-diagnostic-cohort-study/",
+   "status": 200,
+   "final_url": "https://www.lunit.io/ko/publication/diagnostic-effect-of-artificial-intelligence-solution-for-referable-thoracic-abnormalities-on-chest-radiography-a-multicenter-respiratory-outpatient-diagnostic-cohort-study/",
+   "result": "ok"
+  },
+  {
+   "url": "https://www.lunit.io/ko/publication/differences-and-similarities-in-false-interpretations-by-ai-cad-and-radiologists-in-screening-mammography/",
+   "status": 200,
+   "final_url": "https://www.lunit.io/ko/publication/differences-and-similarities-in-false-interpretations-by-ai-cad-and-radiologists-in-screening-mammography/",
+   "result": "ok"
+  },
+  {
+   "url": "https://www.lunit.io/ko/publication/does-artificial-intelligence-aid-in-the-detection-of-different-types-of-breast-cancer/",
+   "status": 200,
+   "final_url": "https://www.lunit.io/ko/publication/does-artificial-intelligence-aid-in-the-detection-of-different-types-of-breast-cancer/",
+   "result": "ok"
+  },
+  {
+   "url": "https://www.lunit.io/ko/publication/economic-analysis-of-different-throughput-scenarios-and-implementation-strategies-of-computer-aided-detection-software-as-a-screening-and-triage-test-for-pulmonary-tb/",
+   "status": 200,
+   "final_url": "https://www.lunit.io/ko/publication/economic-analysis-of-different-throughput-scenarios-and-implementation-strategies-of-computer-aided-detection-software-as-a-screening-and-triage-test-for-pulmonary-tb/",
+   "result": "ok"
+  },
+  {
+   "url": "https://www.lunit.io/ko/publication/evaluation-of-chest-x-ray-with-automated-interpretation-algorithms-for-mass-tuberculosis-screening-in-prisons-a-cross-sectional-study/",
+   "status": 200,
+   "final_url": "https://www.lunit.io/ko/publication/evaluation-of-chest-x-ray-with-automated-interpretation-algorithms-for-mass-tuberculosis-screening-in-prisons-a-cross-sectional-study/",
+   "result": "ok"
+  },
+  {
+   "url": "https://www.lunit.io/ko/publication/extravalidation-and-reproducibility-results-of-a-commercial-deep-learning-based-automatic-detection-algorithm-for-pulmonary-nodules-on-chest-radiographs-at-tertiary-hospital/",
+   "status": 200,
+   "final_url": "https://www.lunit.io/ko/publication/extravalidation-and-reproducibility-results-of-a-commercial-deep-learning-based-automatic-detection-algorithm-for-pulmonary-nodules-on-chest-radiographs-at-tertiary-hospital/",
+   "result": "ok"
+  },
+  {
+   "url": "https://www.lunit.io/ko/publication/human-ai-interaction-in-the-screentrustcad-trial-recall-proportion-and-positive-predictive-value-related-to-screening-mammograms-flagged-by-ai-cad-versus-a-human-reader/",
+   "status": 200,
+   "final_url": "https://www.lunit.io/ko/publication/human-ai-interaction-in-the-screentrustcad-trial-recall-proportion-and-positive-predictive-value-related-to-screening-mammograms-flagged-by-ai-cad-versus-a-human-reader/",
+   "result": "ok"
+  },
+  {
+   "url": "https://www.lunit.io/ko/publication/incidentally-found-resectable-lung-cancer-with-the-usage-of-artificial-intelligence-on-chest-radiographs/",
+   "status": 200,
+   "final_url": "https://www.lunit.io/ko/publication/incidentally-found-resectable-lung-cancer-with-the-usage-of-artificial-intelligence-on-chest-radiographs/",
+   "result": "ok"
+  },
+  {
+   "url": "https://www.lunit.io/ko/publication/independent-evaluation-of-12-artifcial-intelligence-solutions-for-the-detection-of-tuberculosis/",
+   "status": 200,
+   "final_url": "https://www.lunit.io/ko/publication/independent-evaluation-of-12-artifcial-intelligence-solutions-for-the-detection-of-tuberculosis/",
+   "result": "ok"
+  },
+  {
+   "url": "https://www.lunit.io/ko/publication/mammographic-surveillance-after-breast-conserving-therapy-impact-of-digital-breast-tomosynthesis-and-artificial-intelligence-based-computer-aided-detection/",
+   "status": 200,
+   "final_url": "https://www.lunit.io/ko/publication/mammographic-surveillance-after-breast-conserving-therapy-impact-of-digital-breast-tomosynthesis-and-artificial-intelligence-based-computer-aided-detection/",
+   "result": "ok"
+  },
+  {
+   "url": "https://www.lunit.io/ko/publication/one-on-one-comparison-between-conventional-cad-and-ai-cad-applied-to-screening-mammography/",
+   "status": 200,
+   "final_url": "https://www.lunit.io/ko/publication/one-on-one-comparison-between-conventional-cad-and-ai-cad-applied-to-screening-mammography/",
+   "result": "ok"
+  },
+  {
+   "url": "https://www.lunit.io/ko/publication/performance-of-a-breast-cancer-detection-ai-algorithm-using-the-personal-performance-in-mammographic-screening-scheme/",
+   "status": 200,
+   "final_url": "https://www.lunit.io/ko/publication/performance-of-a-breast-cancer-detection-ai-algorithm-using-the-personal-performance-in-mammographic-screening-scheme/",
+   "result": "ok"
+  },
+  {
+   "url": "https://www.lunit.io/ko/publication/performance-of-an-ai-system-for-breast-cancer-detection-on-screening-mammograms-from-breastscreen-norway/",
+   "status": 200,
+   "final_url": "https://www.lunit.io/ko/publication/performance-of-an-ai-system-for-breast-cancer-detection-on-screening-mammograms-from-breastscreen-norway/",
+   "result": "ok"
+  },
+  {
+   "url": "https://www.lunit.io/ko/publication/real-world-evaluation-of-an-ai-triaging-system-for-chest-x-rays-a-prospective-clinical-study/",
+   "status": 200,
+   "final_url": "https://www.lunit.io/ko/publication/real-world-evaluation-of-an-ai-triaging-system-for-chest-x-rays-a-prospective-clinical-study/",
+   "result": "ok"
+  },
+  {
+   "url": "https://www.lunit.io/ko/publication/the-rise-of-artificial-intelligence-reading-of-chest-x-rays-for-enhanced-tb-diagnosis-and-elimination/",
+   "status": 200,
+   "final_url": "https://www.lunit.io/ko/publication/the-rise-of-artificial-intelligence-reading-of-chest-x-rays-for-enhanced-tb-diagnosis-and-elimination/",
+   "result": "ok"
+  },
+  {
+   "url": "https://www.lunit.io/ko/publication/use-of-artificial-intelligence-for-reducing-unnecessary-recalls-at-screening-mammography-a-simulation-study/",
+   "status": 200,
+   "final_url": "https://www.lunit.io/ko/publication/use-of-artificial-intelligence-for-reducing-unnecessary-recalls-at-screening-mammography-a-simulation-study/",
+   "result": "ok"
+  },
+  {
+   "url": "https://www.lunit.io/ko/publication/using-artificial-intelligence-to-read-chest-radiographs-for-tuberculosis-detection-a-multi-site-evaluation-of-the-diagnostic-accuracy-of-three-deep-learning-systems/",
+   "status": 200,
+   "final_url": "https://www.lunit.io/ko/publication/using-artificial-intelligence-to-read-chest-radiographs-for-tuberculosis-detection-a-multi-site-evaluation-of-the-diagnostic-accuracy-of-three-deep-learning-systems/",
+   "result": "ok"
+  },
+  {
+   "url": "https://www.mdpi.com/2072-6694/18/3/536",
+   "status": 200,
+   "final_url": "https://www.mdpi.com/2072-6694/18/3/536",
+   "result": "ok"
+  },
+  {
+   "url": "https://www.medigatenews.com/news/1281593610",
+   "status": 200,
+   "final_url": "https://www.medigatenews.com/news/1281593610",
+   "result": "ok"
+  },
+  {
+   "url": "https://www.mt.co.kr/tech/2025/11/25/2025111007453426455",
+   "status": 200,
+   "final_url": "https://www.mt.co.kr/tech/2025/11/25/2025111007453426455",
+   "result": "ok"
+  },
+  {
+   "url": "https://www.nature.com/articles/s41598-019-55373-7",
+   "status": 200,
+   "final_url": "https://www.nature.com/articles/s41598-019-55373-7",
+   "result": "ok"
+  },
+  {
+   "url": "https://www.nature.com/articles/s41598-026-55530-9",
+   "status": 200,
+   "final_url": "https://www.nature.com/articles/s41598-026-55530-9",
+   "result": "ok"
+  },
+  {
+   "url": "https://www.nature.com/articles/s41746-023-00798-8",
+   "status": 200,
+   "final_url": "https://www.nature.com/articles/s41746-023-00798-8",
+   "result": "ok"
+  },
+  {
+   "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10133724/",
+   "status": 403,
+   "final_url": "https://pmc.ncbi.nlm.nih.gov:443/articles/PMC10133724/",
+   "result": "access_restricted"
+  },
+  {
+   "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10138086/",
+   "status": 403,
+   "final_url": "https://pmc.ncbi.nlm.nih.gov:443/articles/PMC10138086/",
+   "result": "access_restricted"
+  },
+  {
+   "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10480195/",
+   "status": 403,
+   "final_url": "https://pmc.ncbi.nlm.nih.gov:443/articles/PMC10480195/",
+   "result": "access_restricted"
+  },
+  {
+   "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11335519/",
+   "status": 403,
+   "final_url": "https://pmc.ncbi.nlm.nih.gov:443/articles/PMC11335519/",
+   "result": "access_restricted"
+  },
+  {
+   "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11999130/",
+   "status": 403,
+   "final_url": "https://pmc.ncbi.nlm.nih.gov:443/articles/PMC11999130/",
+   "result": "access_restricted"
+  },
+  {
+   "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7181629/",
+   "status": 403,
+   "final_url": "https://pmc.ncbi.nlm.nih.gov:443/articles/PMC7181629/",
+   "result": "access_restricted"
+  },
+  {
+   "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8211689/",
+   "status": 403,
+   "final_url": "https://pmc.ncbi.nlm.nih.gov:443/articles/PMC8211689/",
+   "result": "access_restricted"
+  },
+  {
+   "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9530804/",
+   "status": 403,
+   "final_url": "https://pmc.ncbi.nlm.nih.gov:443/articles/PMC9530804/",
+   "result": "access_restricted"
+  },
+  {
+   "url": "https://www.pie-healthcare.com/eye",
+   "status": 200,
+   "final_url": "https://www.pie-healthcare.com/eye",
+   "result": "ok"
+  },
+  {
+   "url": "https://www.purple-ai.co",
+   "status": 200,
+   "final_url": "https://www.purple-ai.co/",
+   "result": "ok"
+  },
+  {
+   "url": "https://www.purple-ai.co/brochure/ALL_SOLUTIONS.pdf",
+   "status": 200,
+   "final_url": "https://www.purple-ai.co/brochure/ALL_SOLUTIONS.pdf",
+   "result": "ok"
+  },
+  {
+   "url": "https://www.purple-ai.co/solutions/cta-aneurysm",
+   "status": 200,
+   "final_url": "https://www.purple-ai.co/solutions/cta-aneurysm",
+   "result": "ok"
+  },
+  {
+   "url": "https://www.purple-ai.co/solutions/ich",
+   "status": 200,
+   "final_url": "https://www.purple-ai.co/solutions/ich",
+   "result": "ok"
+  },
+  {
+   "url": "https://www.purple-ai.co/solutions/infarct",
+   "status": 200,
+   "final_url": "https://www.purple-ai.co/solutions/infarct",
+   "result": "ok"
+  },
+  {
+   "url": "https://www.selvycheckup.com/",
+   "status": 200,
+   "final_url": "https://www.selvycheckup.com/",
+   "result": "ok"
+  },
+  {
+   "url": "https://www.sillasystem.com/pdf/Pine-DX_Catalog_2024.pdf",
+   "result": "check_required",
+   "error": "SSLError"
+  },
+  {
+   "url": "https://zdnet.co.kr/view/?no=20170109093901",
+   "status": 200,
+   "final_url": "https://zdnet.co.kr/view/?no=20170109093901",
+   "result": "ok"
+  }
+ ],
+ "screen_checks": {
+  "pc": {
+   "width": 1366,
+   "height": 900,
+   "products": 25,
+   "horizontal_overflow": 0,
+   "section_order_failures": 0
+  },
+  "mobile": {
+   "width": 390,
+   "height": 844,
+   "products": 25,
+   "horizontal_overflow": 0
+  },
+  "spec_list": {
+   "products": 25,
+   "wide_comparison_tables": 0
+  },
+  "source_pdf_sample": "CadAI-B 공개 평가보고서 PDF 17쪽 모달 열람",
+  "paper_details": "전체 보기 및 한계점 표시 확인"
+ },
+ "checked_at": "2026-12-16",
+ "range_policy": "출처·대상이 확인된 AI 단독 점추정치만 집계. 확인된 대표자료 포함. 동일 출처 중복 제거. 신뢰구간·하위군·AI 보조·별도 품목 제외.",
+ "mfds_attachment_search": {
+  "source": "https://emedi.mfds.go.kr/atfileSrch/MNU20238",
+  "permit_queries": [
+   "24-470",
+   "25-184",
+   "21-554",
+   "20-896",
+   "19-493",
+   "19-551",
+   "24-22",
+   "26-3000",
+   "24-436",
+   "21-257",
+   "25-5",
+   "21-720",
+   "24-61",
+   "21-974",
+   "26-1",
+   "18-360",
+   "24-1177",
+   "26-71",
+   "26-125",
+   "26-46"
+  ],
+  "result": "추가 제출 임상시험 결과보고서 전체 원문 미확보. 미공개 여부 자체를 확정한 것은 아님."
+ }
+}

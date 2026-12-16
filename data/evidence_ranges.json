@@ -1,0 +1,673 @@
+{
+ "256": {
+  "records": [
+   {
+    "metric": "민감도",
+    "values": [
+     91.2
+    ],
+    "source": "European Journal of Radiology 2026",
+    "url": "https://doi.org/10.1016/j.ejrad.2025.112561",
+    "target": "폐암 검진 저선량 CT 4,104건, Lung-RADS 분류를 2년 내 폐암 진단(68명)과 비교",
+    "label": "민감도",
+    "representative": true
+   },
+   {
+    "metric": "특이도",
+    "values": [
+     75.7
+    ],
+    "source": "European Journal of Radiology 2026",
+    "url": "https://doi.org/10.1016/j.ejrad.2025.112561",
+    "target": "폐암 검진 저선량 CT 4,104건, Lung-RADS 분류를 2년 내 폐암 진단(68명)과 비교",
+    "label": "특이도",
+    "representative": true
+   }
+  ],
+  "note": "동일 출처는 지표별 1건으로 집계합니다. 확인된 대표값을 포함하며 신뢰구간·하위군·AI 보조 판독·별도 품목은 제외합니다. 이 범위는 메타분석이 아닙니다."
+ },
+ "768": {
+  "records": [
+   {
+    "metric": "AUROC",
+    "values": [
+     0.972
+    ],
+    "source": "제출 임상자료 공개 요약 · 신의료기술평가보고서 PV-2023-13 14쪽",
+    "url": "hta/NECA_PV-2023-13.pdf#page=14",
+    "target": "확증 임상시험, 흉부 X-ray 700장, 주요 이상소견 기준 (보고서 표기 2023)",
+    "label": "AUROC",
+    "representative": true
+   },
+   {
+    "metric": "민감도",
+    "values": [
+     94.9
+    ],
+    "source": "제출 임상자료 공개 요약 · 신의료기술평가보고서 PV-2023-13 14쪽",
+    "url": "hta/NECA_PV-2023-13.pdf#page=14",
+    "target": "확증 임상시험, 흉부 X-ray 700장, 주요 이상소견 기준 (보고서 표기 2023)",
+    "label": "민감도",
+    "representative": true
+   },
+   {
+    "metric": "특이도",
+    "values": [
+     88.2
+    ],
+    "source": "제출 임상자료 공개 요약 · 신의료기술평가보고서 PV-2023-13 14쪽",
+    "url": "hta/NECA_PV-2023-13.pdf#page=14",
+    "target": "확증 임상시험, 흉부 X-ray 700장, 주요 이상소견 기준 (보고서 표기 2023)",
+    "label": "특이도",
+    "representative": true
+   },
+   {
+    "metric": "AUROC",
+    "values": [
+     0.84
+    ],
+    "source": "Diagnostics 2023",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10138086/",
+    "target": "모스크바 4,752건, CXR3 v3.1 실사용 전향",
+    "representative": false
+   },
+   {
+    "metric": "민감도",
+    "values": [
+     77
+    ],
+    "source": "Diagnostics 2023",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10138086/",
+    "target": "모스크바 4,752건, CXR3 v3.1 실사용 전향",
+    "representative": false
+   },
+   {
+    "metric": "특이도",
+    "values": [
+     81
+    ],
+    "source": "Diagnostics 2023",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10138086/",
+    "target": "모스크바 4,752건, CXR3 v3.1 실사용 전향",
+    "representative": false
+   }
+  ],
+  "note": "동일 출처는 지표별 1건으로 집계합니다. 확인된 대표값을 포함하며 신뢰구간·하위군·AI 보조 판독·별도 품목은 제외합니다. 이 범위는 메타분석이 아닙니다."
+ },
+ "9004": {
+  "records": [
+   {
+    "metric": "AUROC",
+    "values": [
+     0.985
+    ],
+    "source": "European Radiology 2020",
+    "url": "https://doi.org/10.1007/s00330-019-06532-x",
+    "target": "흉부 X-ray 시험 200장 (정상 100 · 이상 100), 판독자 대비 비교",
+    "label": "AUROC",
+    "representative": true
+   },
+   {
+    "metric": "특이도",
+    "values": [
+     99.0
+    ],
+    "source": "European Radiology 2020",
+    "url": "https://doi.org/10.1007/s00330-019-06532-x",
+    "target": "흉부 X-ray 시험 200장 (정상 100 · 이상 100), 판독자 대비 비교",
+    "label": "특이도",
+    "representative": true
+   }
+  ],
+  "note": "동일 출처는 지표별 1건으로 집계합니다. 확인된 대표값을 포함하며 신뢰구간·하위군·AI 보조 판독·별도 품목은 제외합니다. 이 범위는 메타분석이 아닙니다."
+ },
+ "293": {
+  "records": [
+   {
+    "metric": "AUROC",
+    "values": [
+     0.939
+    ],
+    "source": "제출 임상자료 공개 요약 · NECA PV-2025-7 PDF 17~18쪽",
+    "url": "hta/NECA_PV-2025-7.pdf#page=17",
+    "target": "확증 임상시험, 유방 초음파 1,000장, AI 단독 검출 성능 (경력 전문의 3명 AUROC 0.935~0.951과 유의한 차이 없음)",
+    "label": "AUROC",
+    "representative": true
+   },
+   {
+    "metric": "민감도",
+    "values": [
+     96.0
+    ],
+    "source": "제출 임상자료 공개 요약 · NECA PV-2025-7 PDF 17~18쪽",
+    "url": "hta/NECA_PV-2025-7.pdf#page=17",
+    "target": "확증 임상시험, 유방 초음파 1,000장, AI 단독 검출 성능 (경력 전문의 3명 AUROC 0.935~0.951과 유의한 차이 없음)",
+    "label": "민감도",
+    "representative": true
+   },
+   {
+    "metric": "특이도",
+    "values": [
+     80.0
+    ],
+    "source": "제출 임상자료 공개 요약 · NECA PV-2025-7 PDF 17~18쪽",
+    "url": "hta/NECA_PV-2025-7.pdf#page=17",
+    "target": "확증 임상시험, 유방 초음파 1,000장, AI 단독 검출 성능 (경력 전문의 3명 AUROC 0.935~0.951과 유의한 차이 없음)",
+    "label": "특이도",
+    "representative": true
+   },
+   {
+    "metric": "AUROC",
+    "values": [
+     0.835,
+     0.85
+    ],
+    "source": "Journal of Breast Cancer 2025",
+    "url": "https://doi.org/10.4048/jbc.2024.0303",
+    "target": "33명, AI 단독 환자 단위. AUROC는 점수·BI-RADS 각각의 결과",
+    "representative": false
+   },
+   {
+    "metric": "민감도",
+    "values": [
+     100
+    ],
+    "source": "Journal of Breast Cancer 2025",
+    "url": "https://doi.org/10.4048/jbc.2024.0303",
+    "target": "33명, AI 단독 환자 단위. AUROC는 점수·BI-RADS 각각의 결과",
+    "representative": false
+   },
+   {
+    "metric": "특이도",
+    "values": [
+     52.6
+    ],
+    "source": "Journal of Breast Cancer 2025",
+    "url": "https://doi.org/10.4048/jbc.2024.0303",
+    "target": "33명, AI 단독 환자 단위. AUROC는 점수·BI-RADS 각각의 결과",
+    "representative": false
+   },
+   {
+    "metric": "민감도",
+    "values": [
+     81.3
+    ],
+    "source": "Cancers 2026",
+    "url": "https://doi.org/10.3390/cancers18030536",
+    "target": "BI-RADS C4 병변 110건, 전체 대상 AI 단독. 치밀도 하위군 제외",
+    "representative": false
+   },
+   {
+    "metric": "특이도",
+    "values": [
+     53.8
+    ],
+    "source": "Cancers 2026",
+    "url": "https://doi.org/10.3390/cancers18030536",
+    "target": "BI-RADS C4 병변 110건, 전체 대상 AI 단독. 치밀도 하위군 제외",
+    "representative": false
+   }
+  ],
+  "note": "동일 출처는 지표별 1건으로 집계합니다. 확인된 대표값을 포함하며 신뢰구간·하위군·AI 보조 판독·별도 품목은 제외합니다. 이 범위는 메타분석이 아닙니다."
+ },
+ "9001": {
+  "records": [
+   {
+    "metric": "AUROC",
+    "values": [
+     0.939
+    ],
+    "source": "FDA 510(k) K253796",
+    "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf25/K253796.pdf",
+    "target": "FDA 단독 성능 3,277건 (v1.2)",
+    "label": "AUROC",
+    "representative": true
+   },
+   {
+    "metric": "민감도",
+    "values": [
+     91.1
+    ],
+    "source": "FDA 510(k) K253796",
+    "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf25/K253796.pdf",
+    "target": "FDA 단독 성능 3,277건 (v1.2)",
+    "label": "민감도",
+    "representative": true
+   },
+   {
+    "metric": "특이도",
+    "values": [
+     77.6
+    ],
+    "source": "FDA 510(k) K253796",
+    "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf25/K253796.pdf",
+    "target": "FDA 단독 성능 3,277건 (v1.2)",
+    "label": "특이도",
+    "representative": true
+   }
+  ],
+  "note": "동일 출처는 지표별 1건으로 집계합니다. 확인된 대표값을 포함하며 신뢰구간·하위군·AI 보조 판독·별도 품목은 제외합니다. 이 범위는 메타분석이 아닙니다."
+ },
+ "854": {
+  "records": [
+   {
+    "metric": "AUROC",
+    "values": [
+     0.903
+    ],
+    "source": "FDA 510(k) K211678",
+    "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf21/K211678.pdf",
+    "target": "FDA 단독 성능, 선별 유방촬영 2,412건",
+    "label": "AUROC",
+    "representative": true
+   },
+   {
+    "metric": "민감도",
+    "values": [
+     85.7
+    ],
+    "source": "FDA 510(k) K211678",
+    "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf21/K211678.pdf",
+    "target": "FDA 단독 성능, 선별 유방촬영 2,412건",
+    "label": "민감도",
+    "representative": true
+   },
+   {
+    "metric": "특이도",
+    "values": [
+     75.6
+    ],
+    "source": "FDA 510(k) K211678",
+    "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf21/K211678.pdf",
+    "target": "FDA 단독 성능, 선별 유방촬영 2,412건",
+    "label": "특이도",
+    "representative": true
+   }
+  ],
+  "note": "동일 출처는 지표별 1건으로 집계합니다. 확인된 대표값을 포함하며 신뢰구간·하위군·AI 보조 판독·별도 품목은 제외합니다. 이 범위는 메타분석이 아닙니다."
+ },
+ "236": {
+  "records": [],
+  "note": "동일 출처는 지표별 1건으로 집계합니다. 확인된 대표값을 포함하며 신뢰구간·하위군·AI 보조 판독·별도 품목은 제외합니다. 이 범위는 메타분석이 아닙니다."
+ },
+ "309": {
+  "records": [
+   {
+    "metric": "AUROC",
+    "values": [
+     0.907
+    ],
+    "source": "제출 임상자료 공개 요약 · 신의료기술평가보고서 PV-2024-2 14쪽",
+    "url": "hta/NECA_PV-2024-2.pdf#page=14",
+    "target": "확증 임상시험, 심전도 964건 (발작성 심방세동 323 · 대조 641)",
+    "label": "AUROC",
+    "representative": true
+   },
+   {
+    "metric": "민감도",
+    "values": [
+     74.6
+    ],
+    "source": "제출 임상자료 공개 요약 · 신의료기술평가보고서 PV-2024-2 14쪽",
+    "url": "hta/NECA_PV-2024-2.pdf#page=14",
+    "target": "확증 임상시험, 심전도 964건 (발작성 심방세동 323 · 대조 641)",
+    "label": "민감도",
+    "representative": true
+   },
+   {
+    "metric": "특이도",
+    "values": [
+     88.1
+    ],
+    "source": "제출 임상자료 공개 요약 · 신의료기술평가보고서 PV-2024-2 14쪽",
+    "url": "hta/NECA_PV-2024-2.pdf#page=14",
+    "target": "확증 임상시험, 심전도 964건 (발작성 심방세동 323 · 대조 641)",
+    "label": "특이도",
+    "representative": true
+   },
+   {
+    "metric": "AUROC",
+    "values": [
+     0.79,
+     0.75
+    ],
+    "source": "Scientific Reports 2021",
+    "url": "https://doi.org/10.1038/s41598-021-92172-5",
+    "target": "내부 2,412건·외부 1,291건, 초기 모델",
+    "representative": false
+   },
+   {
+    "metric": "민감도",
+    "values": [
+     82,
+     77
+    ],
+    "source": "Scientific Reports 2021",
+    "url": "https://doi.org/10.1038/s41598-021-92172-5",
+    "target": "내부 2,412건·외부 1,291건, 초기 모델",
+    "representative": false
+   },
+   {
+    "metric": "특이도",
+    "values": [
+     78,
+     72
+    ],
+    "source": "Scientific Reports 2021",
+    "url": "https://doi.org/10.1038/s41598-021-92172-5",
+    "target": "내부 2,412건·외부 1,291건, 초기 모델",
+    "representative": false
+   }
+  ],
+  "note": "동일 출처는 지표별 1건으로 집계합니다. 확인된 대표값을 포함하며 신뢰구간·하위군·AI 보조 판독·별도 품목은 제외합니다. 이 범위는 메타분석이 아닙니다."
+ },
+ "653": {
+  "records": [],
+  "note": "동일 출처는 지표별 1건으로 집계합니다. 확인된 대표값을 포함하며 신뢰구간·하위군·AI 보조 판독·별도 품목은 제외합니다. 이 범위는 메타분석이 아닙니다."
+ },
+ "1": {
+  "records": [],
+  "note": "확인된 AI 단독 점추정치가 없습니다. 확인 필요"
+ },
+ "686": {
+  "records": [
+   {
+    "metric": "AUROC",
+    "values": [
+     0.7
+    ],
+    "source": "JMIR Medical Informatics 2026",
+    "url": "https://doi.org/10.2196/77335",
+    "target": "경동맥 죽상경화 판별, 5개 건강증진센터 108,982명 외부 검증",
+    "label": "AUROC",
+    "representative": true
+   }
+  ],
+  "note": "동일 출처는 지표별 1건으로 집계합니다. 확인된 대표값을 포함하며 신뢰구간·하위군·AI 보조 판독·별도 품목은 제외합니다. 이 범위는 메타분석이 아닙니다."
+ },
+ "936": {
+  "records": [],
+  "note": "동일 출처는 지표별 1건으로 집계합니다. 확인된 대표값을 포함하며 신뢰구간·하위군·AI 보조 판독·별도 품목은 제외합니다. 이 범위는 메타분석이 아닙니다."
+ },
+ "820": {
+  "records": [
+   {
+    "metric": "AUROC",
+    "values": [
+     0.976
+    ],
+    "source": "American Journal of Neuroradiology 2025",
+    "url": "https://doi.org/10.3174/ajnr.a8585",
+    "target": "나이그로좀 과신호 평가, 검증 237명 (파킨슨병 168명)",
+    "label": "AUROC (우)",
+    "representative": true
+   },
+   {
+    "metric": "AUROC",
+    "values": [
+     0.967
+    ],
+    "source": "American Journal of Neuroradiology 2025",
+    "url": "https://doi.org/10.3174/ajnr.a8585",
+    "target": "나이그로좀 과신호 평가, 검증 237명 (파킨슨병 168명)",
+    "label": "AUROC (좌)",
+    "representative": true
+   },
+   {
+    "metric": "AUROC",
+    "values": [
+     0.92
+    ],
+    "source": "Frontiers in Aging Neuroscience 2024",
+    "url": "https://doi.org/10.3389/fnagi.2024.1425095",
+    "target": "Heuron IPD, 싱가포르 189명 외부 후향 검증",
+    "representative": false
+   }
+  ],
+  "note": "동일 출처는 지표별 1건으로 집계합니다. 확인된 대표값을 포함하며 신뢰구간·하위군·AI 보조 판독·별도 품목은 제외합니다. 이 범위는 메타분석이 아닙니다."
+ },
+ "137": {
+  "records": [],
+  "note": "확인된 AI 단독 점추정치가 없습니다. 확인 필요"
+ },
+ "493": {
+  "records": [
+   {
+    "metric": "AUROC",
+    "values": [
+     0.992
+    ],
+    "source": "npj Digital Medicine 2023",
+    "url": "https://doi.org/10.1038/s41746-023-00798-8",
+    "target": "외부 검증 49,841명, 환자 단위 (Medical Insight+ Brain Hemorrhage)",
+    "label": "AUROC",
+    "representative": true
+   },
+   {
+    "metric": "민감도",
+    "values": [
+     94.4
+    ],
+    "source": "npj Digital Medicine 2023",
+    "url": "https://doi.org/10.1038/s41746-023-00798-8",
+    "target": "외부 검증 49,841명, 환자 단위 (Medical Insight+ Brain Hemorrhage)",
+    "label": "민감도",
+    "representative": true
+   },
+   {
+    "metric": "특이도",
+    "values": [
+     98.2
+    ],
+    "source": "npj Digital Medicine 2023",
+    "url": "https://doi.org/10.1038/s41746-023-00798-8",
+    "target": "외부 검증 49,841명, 환자 단위 (Medical Insight+ Brain Hemorrhage)",
+    "label": "특이도",
+    "representative": true
+   }
+  ],
+  "note": "동일 출처는 지표별 1건으로 집계합니다. 확인된 대표값을 포함하며 신뢰구간·하위군·AI 보조 판독·별도 품목은 제외합니다. 이 범위는 메타분석이 아닙니다."
+ },
+ "456": {
+  "records": [
+   {
+    "metric": "AUROC",
+    "values": [
+     0.814
+    ],
+    "source": "Scientific Reports 2026",
+    "url": "https://doi.org/10.1038/s41598-026-55530-9",
+    "target": "단독 성능, 외부 검증 1,400명",
+    "label": "AUROC",
+    "representative": true
+   },
+   {
+    "metric": "민감도",
+    "values": [
+     75.8
+    ],
+    "source": "Scientific Reports 2026",
+    "url": "https://doi.org/10.1038/s41598-026-55530-9",
+    "target": "단독 성능, 외부 검증 1,400명",
+    "label": "민감도",
+    "representative": true
+   },
+   {
+    "metric": "특이도",
+    "values": [
+     72.6
+    ],
+    "source": "Scientific Reports 2026",
+    "url": "https://doi.org/10.1038/s41598-026-55530-9",
+    "target": "단독 성능, 외부 검증 1,400명",
+    "label": "특이도",
+    "representative": true
+   }
+  ],
+  "note": "동일 출처는 지표별 1건으로 집계합니다. 확인된 대표값을 포함하며 신뢰구간·하위군·AI 보조 판독·별도 품목은 제외합니다. 이 범위는 메타분석이 아닙니다."
+ },
+ "941": {
+  "records": [
+   {
+    "metric": "민감도",
+    "values": [
+     93.86
+    ],
+    "source": "NECA PV-2023-10, 질환별 확증 임상 공개 요약",
+    "url": "hta/NECA_PV-2023-10.pdf#page=17",
+    "target": "녹내장 594안",
+    "representative": false
+   },
+   {
+    "metric": "민감도",
+    "values": [
+     95.24
+    ],
+    "source": "NECA PV-2023-10, 질환별 확증 임상 공개 요약",
+    "url": "hta/NECA_PV-2023-10.pdf#page=18",
+    "target": "황반변성 500안",
+    "representative": false
+   },
+   {
+    "metric": "민감도",
+    "values": [
+     91.39
+    ],
+    "source": "NECA PV-2023-10, 질환별 확증 임상 공개 요약",
+    "url": "hta/NECA_PV-2023-10.pdf#page=19",
+    "target": "당뇨망막병증 584안",
+    "representative": false
+   },
+   {
+    "metric": "특이도",
+    "values": [
+     98.65
+    ],
+    "source": "NECA PV-2023-10, 질환별 확증 임상 공개 요약",
+    "url": "hta/NECA_PV-2023-10.pdf#page=17",
+    "target": "녹내장 594안",
+    "representative": false
+   },
+   {
+    "metric": "특이도",
+    "values": [
+     99.6
+    ],
+    "source": "NECA PV-2023-10, 질환별 확증 임상 공개 요약",
+    "url": "hta/NECA_PV-2023-10.pdf#page=18",
+    "target": "황반변성 500안",
+    "representative": false
+   },
+   {
+    "metric": "특이도",
+    "values": [
+     99.29
+    ],
+    "source": "NECA PV-2023-10, 질환별 확증 임상 공개 요약",
+    "url": "hta/NECA_PV-2023-10.pdf#page=19",
+    "target": "당뇨망막병증 584안",
+    "representative": false
+   }
+  ],
+  "note": "동일 출처는 지표별 1건으로 집계합니다. 확인된 대표값을 포함하며 신뢰구간·하위군·AI 보조 판독·별도 품목은 제외합니다. 이 범위는 메타분석이 아닙니다."
+ },
+ "531": {
+  "records": [],
+  "note": "확인된 AI 단독 점추정치가 없습니다. 확인 필요"
+ },
+ "508": {
+  "records": [],
+  "note": "동일 출처는 지표별 1건으로 집계합니다. 확인된 대표값을 포함하며 신뢰구간·하위군·AI 보조 판독·별도 품목은 제외합니다. 이 범위는 메타분석이 아닙니다."
+ },
+ "536": {
+  "records": [],
+  "note": "동일 출처는 지표별 1건으로 집계합니다. 확인된 대표값을 포함하며 신뢰구간·하위군·AI 보조 판독·별도 품목은 제외합니다. 이 범위는 메타분석이 아닙니다."
+ },
+ "893": {
+  "records": [
+   {
+    "metric": "민감도",
+    "values": [
+     92.9
+    ],
+    "source": "Diagnostics 2026",
+    "url": "https://doi.org/10.3390/diagnostics16193093",
+    "target": "AI 단독 판정, 고관절 초음파 38장 (환자 28명, 화질 7점 이상)",
+    "label": "민감도",
+    "representative": true
+   },
+   {
+    "metric": "특이도",
+    "values": [
+     100.0
+    ],
+    "source": "Diagnostics 2026",
+    "url": "https://doi.org/10.3390/diagnostics16193093",
+    "target": "AI 단독 판정, 고관절 초음파 38장 (환자 28명, 화질 7점 이상)",
+    "label": "특이도",
+    "representative": true
+   }
+  ],
+  "note": "동일 출처는 지표별 1건으로 집계합니다. 확인된 대표값을 포함하며 신뢰구간·하위군·AI 보조 판독·별도 품목은 제외합니다. 이 범위는 메타분석이 아닙니다."
+ },
+ "9003": {
+  "records": [],
+  "note": "동일 출처는 지표별 1건으로 집계합니다. 확인된 대표값을 포함하며 신뢰구간·하위군·AI 보조 판독·별도 품목은 제외합니다. 이 범위는 메타분석이 아닙니다."
+ },
+ "9002": {
+  "records": [],
+  "note": "동일 출처는 지표별 1건으로 집계합니다. 확인된 대표값을 포함하며 신뢰구간·하위군·AI 보조 판독·별도 품목은 제외합니다. 이 범위는 메타분석이 아닙니다."
+ },
+ "656": {
+  "records": [
+   {
+    "metric": "AUROC",
+    "values": [
+     0.765
+    ],
+    "source": "Scientific Reports 2020",
+    "url": "https://doi.org/10.1038/s41598-020-63906-8",
+    "target": "건강보험공단 표본 코호트 시험 128,181명, 뇌동맥류 발생 예측 (XGBoost). 표 2: AUROC 0.765 (95% CI 0.742–0.788), 민감도 0.805, 특이도 0.613. 정밀도(PPV)는 최적 절단값에서 0.0048",
+    "label": "AUROC",
+    "representative": true
+   },
+   {
+    "metric": "민감도",
+    "values": [
+     80.5
+    ],
+    "source": "Scientific Reports 2020",
+    "url": "https://doi.org/10.1038/s41598-020-63906-8",
+    "target": "건강보험공단 표본 코호트 시험 128,181명, 뇌동맥류 발생 예측 (XGBoost). 표 2: AUROC 0.765 (95% CI 0.742–0.788), 민감도 0.805, 특이도 0.613. 정밀도(PPV)는 최적 절단값에서 0.0048",
+    "label": "민감도",
+    "representative": true
+   },
+   {
+    "metric": "특이도",
+    "values": [
+     61.3
+    ],
+    "source": "Scientific Reports 2020",
+    "url": "https://doi.org/10.1038/s41598-020-63906-8",
+    "target": "건강보험공단 표본 코호트 시험 128,181명, 뇌동맥류 발생 예측 (XGBoost). 표 2: AUROC 0.765 (95% CI 0.742–0.788), 민감도 0.805, 특이도 0.613. 정밀도(PPV)는 최적 절단값에서 0.0048",
+    "label": "특이도",
+    "representative": true
+   },
+   {
+    "metric": "AUROC",
+    "values": [
+     0.7
+    ],
+    "source": "Scientific Reports 2023",
+    "url": "https://doi.org/10.1038/s41598-023-41986-6",
+    "target": "CTA 검진 5,942건 외부 검증. 유병 예측으로 개발 논문의 발생 예측과 평가 목적이 다름",
+    "representative": false
+   }
+  ],
+  "note": "동일 출처는 지표별 1건으로 집계합니다. 확인된 대표값을 포함하며 신뢰구간·하위군·AI 보조 판독·별도 품목은 제외합니다. 이 범위는 메타분석이 아닙니다."
+ },
+ "655": {
+  "records": [],
+  "note": "확인된 AI 단독 점추정치가 없습니다. 확인 필요"
+ }
+}

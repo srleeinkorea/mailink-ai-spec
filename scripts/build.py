@@ -109,9 +109,9 @@ def detail_page(p):
         ]),
         section("Evidence", [
             ("근거 수준", e.get("level")), ("대표 성능", e.get("headline")),
-            ("AUROC", (e.get("metrics") or {}).get("auroc")),
-            ("Sensitivity", f"{e['metrics']['sens']}%" if (e.get("metrics") or {}).get("sens") else None),
-            ("Specificity", f"{e['metrics']['spec']}%" if (e.get("metrics") or {}).get("spec") else None),
+            ("AUROC", (e.get("metrics") or {}).get("auroc_display") or (e.get("metrics") or {}).get("auroc")),
+            ("민감도", f"{e['metrics']['sens']}%" if (e.get("metrics") or {}).get("sens") else None),
+            ("특이도", f"{e['metrics']['spec']}%" if (e.get("metrics") or {}).get("spec") else None),
             ("기타 지표", (e.get("metrics") or {}).get("other")),
             ("독립·논문 근거 수", e.get("papers")),
             *[(f"연구: {s['title']}", f"{s.get('venue') or ''} {s.get('year') or ''} — {s.get('result') or ''}")
@@ -524,6 +524,9 @@ def main():
             if feature:
                 p.setdefault("technical", {})["key_features"] = feature["features"]
                 p["technical"]["key_features_source"] = {k:v for k,v in feature.items() if k != "features"}
+    # 출처별 임상문서, 지표 단위 및 자료 분류를 모든 기존 병합 이후 일관되게 적용한다.
+    import kt_review
+    kt_review.apply(products)
     for p in products:  # README·상세 문서를 최종 값으로 다시 생성
         (DETAIL_DIR / f"{p['id']}.md").write_text(detail_page(p), encoding="utf-8")
     README.write_text(f"{pre}{START}\n{summary_table(products)}{END}{post}", encoding="utf-8")

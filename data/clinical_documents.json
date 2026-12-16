@@ -1,0 +1,184 @@
+{
+ "256": [],
+ "768": [
+  {
+   "title": "흉부 단순촬영 영상의 이상소견 검출에 대한 임상시험용 의료기기(Lunit INSIGHT CXR) 유효성 평가 확증 임상시험",
+   "year": 2023,
+   "target": "흉부 X-ray 700장",
+   "design": "후향 · 단일기관 확증 임상시험",
+   "result": "AI 단독 주요 이상 소견 AUROC 0.9719 · 민감도 94.90% · 특이도 88.18%. 결핵 의심 AUROC 0.9776 · 민감도 98.70% · 특이도 78.97%.",
+   "file": "hta/NECA_PV-2023-13.pdf",
+   "page": 14,
+   "source": "한국보건의료연구원 PV-2023-13",
+   "type": "제출 임상시험 결과 공개 요약",
+   "full_report_available": false,
+   "source_url": "https://hta.neca.re.kr/publicationservice/pblcnmdltchevl/pblcNmdltchEvlRptpDetail.do?pblctnSeq=1026",
+   "note": "공개 신의료기술평가보고서에 수록된 요약입니다. 식약처에 제출한 임상시험 결과보고서 전체 원문은 확보되지 않았습니다."
+  }
+ ],
+ "9004": [
+  {
+   "title": "식약처 임상시험 결과보고서 기반 문헌 공개 요약 (Sung et al., 2021)",
+   "target": "흉부 X-ray 228장(정상 114·비정상 114), 평가자 6명",
+   "design": "후향·다중판독·교차 시험",
+   "result": "평가자 통합 AUROC 0.895→0.953 (p=0.002). NECA 표 3.1의 통합 분석이며, 논문의 다른 집계 AUROC 0.932→0.978과 구분됩니다.",
+   "file": "hta/NECA_PV-2025-1.pdf",
+   "page": 18,
+   "source": "한국보건의료연구원 PV-2025-1, 표 3.1",
+   "type": "허가 임상시험 기반 문헌의 공개 평가 요약",
+   "full_report_available": false,
+   "note": "성능시험성적서 제출 사실은 PDF 17쪽에 기재됐으나, 성적서 전체 원문과 제출 임상시험 결과보고서 전체는 미확보입니다."
+  }
+ ],
+ "293": [
+  {
+   "title": "유방 초음파 영상에서 이상 부위와 유방암 확률을 제공하는 소프트웨어(CadAI-B)의 유효성 평가 확증 임상시험",
+   "year": 2024,
+   "target": "유방 초음파 1,000장(악성 500·양성 250·정상 250), 판독자 15명",
+   "design": "후향 · 다판독자·다증례 확증 임상시험 (세브란스병원 수행, 영상은 3개 병원)",
+   "result": "AI 단독 AUROC 0.939 · 민감도 96% · 특이도 80%. 판독자 15명 보조 전후 AUROC 0.891→0.937 (p<0.001).",
+   "file": "hta/NECA_PV-2025-7.pdf",
+   "page": 17,
+   "source": "한국보건의료연구원 PV-2025-7",
+   "type": "제출 임상시험 결과 공개 요약",
+   "full_report_available": false,
+   "source_url": "https://hta.neca.re.kr/publicationservice/pblcnmdltchevl/pblcNmdltchEvlRptpDetail.do?pblctnSeq=1132",
+   "note": "공개 신의료기술평가보고서에 수록된 요약입니다. 식약처에 제출한 임상시험 결과보고서 전체 원문은 확보되지 않았습니다.",
+   "end_page": 18
+  },
+  {
+   "title": "CadAI-B 탐색 임상시험 결과보고서 (2023) 공개 요약",
+   "target": "유방 병변 285개, 판독자 5명",
+   "design": "후향·단일기관·다중판독·다중증례 탐색 임상",
+   "result": "전체 판독자 AUROC 0.885→0.927 (p<0.001). 비숙련자 0.809→0.911, 숙련자 0.936→0.938(유의차 없음). 민감도 79.5%→86.8%, 특이도 85.8%→85.7%.",
+   "file": "hta/NECA_PV-2025-7.pdf",
+   "page": 18,
+   "source": "한국보건의료연구원 PV-2025-7, 표 3.1",
+   "type": "제출 임상시험 결과 공개 요약",
+   "full_report_available": false,
+   "note": "제출 결과보고서 전체 원문은 미확보입니다."
+  }
+ ],
+ "9001": [],
+ "854": [],
+ "236": [],
+ "309": [
+  {
+   "title": "정상동율동 심전도로 발작성 심방세동 확률을 표시하는 소프트웨어(SmartECG-AF)의 안전성·유효성 평가 확증 임상시험",
+   "year": 2023,
+   "target": "심전도 964건 (발작성 심방세동 323, 대조 641)",
+   "design": "후향 · 단일기관 확증 임상시험 (인하대병원)",
+   "result": "AUROC 0.9071 · 민감도 74.61% · 특이도 88.14% · F1 0.7531.",
+   "file": "hta/NECA_PV-2024-2.pdf",
+   "page": 14,
+   "source": "한국보건의료연구원 PV-2024-2",
+   "type": "제출 임상시험 결과 공개 요약",
+   "full_report_available": false,
+   "source_url": "https://hta.neca.re.kr/publicationservice/pblcnmdltchevl/pblcNmdltchEvlRptpDetail.do?pblctnSeq=1046",
+   "note": "공개 신의료기술평가보고서에 수록된 요약입니다. 식약처에 제출한 임상시험 결과보고서 전체 원문은 확보되지 않았습니다."
+  }
+ ],
+ "653": [],
+ "1": [],
+ "686": [],
+ "936": [],
+ "820": [],
+ "137": [],
+ "493": [
+  {
+   "title": "뇌 CT에서 뇌출혈 여부와 위치 진단을 보조하는 소프트웨어(SKH-BCH-001)의 유효성 평가 확증 임상시험",
+   "year": 2021,
+   "target": "뇌 CT 296명 (12,663장), 판독자 9명",
+   "design": "후향 · 다기관 · 무작위 교차 판독 · 우월성 확증 임상시험 (아주대병원·서울대병원)",
+   "result": "AI 보조 시 민감도 94.36%→97.18%, 특이도 95.04%→96.88%",
+   "file": "hta/NECA_PV-2024-8.pdf",
+   "page": 14,
+   "source": "한국보건의료연구원 PV-2024-8",
+   "type": "제출 임상시험 결과 공개 요약",
+   "full_report_available": false,
+   "source_url": "https://hta.neca.re.kr/publicationservice/pblcnmdltchevl/pblcNmdltchEvlRptpDetail.do?pblctnSeq=1079",
+   "note": "공개 신의료기술평가보고서에 수록된 요약입니다. 식약처에 제출한 임상시험 결과보고서 전체 원문은 확보되지 않았습니다."
+  },
+  {
+   "title": "뇌 CT 영상으로 의료진의 뇌출혈 진단을 보조하는 소프트웨어의 임상적 성능 평가 (서울대병원 실증 연구)",
+   "year": 2023,
+   "target": "응급실 환자 6,057명",
+   "design": "후향 · 단일기관 실사용 자료 분석 (서울대병원)",
+   "result": "실제 응급실 자료에서 민감도 94.7%, 특이도 95.7%, AUROC 0.967",
+   "file": "hta/NECA_PV-2024-8.pdf",
+   "page": 20,
+   "source": "한국보건의료연구원 PV-2024-8",
+   "type": "신청자 제출 실사용 임상자료 공개 요약",
+   "full_report_available": false,
+   "source_url": "https://hta.neca.re.kr/publicationservice/pblcnmdltchevl/pblcNmdltchEvlRptpDetail.do?pblctnSeq=1079",
+   "note": "공개 신의료기술평가보고서에 수록된 요약입니다. 식약처에 제출한 임상시험 결과보고서 전체 원문은 확보되지 않았습니다."
+  },
+  {
+   "title": "의료AI 클리닉 사업 뇌출혈 AI 도입 전후 비교 (아주대병원)",
+   "year": 2023,
+   "target": "정확도 397명, 시간 분석 242명",
+   "design": "후향 · 단일기관 도입 전후 비교 (아주대병원)",
+   "result": "도입 후 신경외과 진단 요청까지 걸린 시간 중앙값 11분→8분, 70분 이상 지연 4.4%→0%",
+   "file": "hta/NECA_PV-2024-8.pdf",
+   "page": 19,
+   "source": "한국보건의료연구원 PV-2024-8",
+   "type": "신청자 제출 실사용 임상자료 공개 요약",
+   "full_report_available": false,
+   "source_url": "https://hta.neca.re.kr/publicationservice/pblcnmdltchevl/pblcNmdltchEvlRptpDetail.do?pblctnSeq=1079",
+   "note": "공개 신의료기술평가보고서에 수록된 요약입니다. 식약처에 제출한 임상시험 결과보고서 전체 원문은 확보되지 않았습니다."
+  }
+ ],
+ "456": [],
+ "941": [
+  {
+   "title": "인공지능 기반 녹내장 진단보조 소프트웨어(Wisky-GLC)의 유효성 평가 확증 임상시험",
+   "year": 2020,
+   "target": "안저사진 594안 (594명분 여부 미기재)",
+   "design": "후향 · 다기관 · 단일군 확증 임상시험 (부산대병원·양산부산대병원)",
+   "result": "민감도 93.86%, 특이도 98.65%, 정확도 96.26%",
+   "file": "hta/NECA_PV-2023-10.pdf",
+   "page": 17,
+   "source": "한국보건의료연구원 PV-2023-10",
+   "type": "제출 임상시험 결과 공개 요약",
+   "full_report_available": false,
+   "source_url": "https://hta.neca.re.kr/publicationservice/pblcnmdltchevl/pblcNmdltchEvlRptpDetail.do?pblctnSeq=1014",
+   "note": "공개 신의료기술평가보고서에 수록된 요약입니다. 식약처에 제출한 임상시험 결과보고서 전체 원문은 확보되지 않았습니다."
+  },
+  {
+   "title": "인공지능 기반 나이관련 황반변성 진단보조 소프트웨어(Wisky-AMD)의 유효성 평가 확증 임상시험",
+   "year": 2020,
+   "target": "안저사진 500안",
+   "design": "후향 · 다기관 · 단일군 확증 임상시험 (부산대병원·양산부산대병원)",
+   "result": "민감도 95.24%, 특이도 99.60%, 정확도 97.40%",
+   "file": "hta/NECA_PV-2023-10.pdf",
+   "page": 18,
+   "source": "한국보건의료연구원 PV-2023-10",
+   "type": "제출 임상시험 결과 공개 요약",
+   "full_report_available": false,
+   "source_url": "https://hta.neca.re.kr/publicationservice/pblcnmdltchevl/pblcNmdltchEvlRptpDetail.do?pblctnSeq=1014",
+   "note": "공개 신의료기술평가보고서에 수록된 요약입니다. 식약처에 제출한 임상시험 결과보고서 전체 원문은 확보되지 않았습니다."
+  },
+  {
+   "title": "인공지능 기반 당뇨망막병증 진단보조 소프트웨어(Wisky-DR)의 유효성 평가 확증 임상시험",
+   "year": 2020,
+   "target": "안저사진 584안",
+   "design": "후향 · 다기관 · 단일군 확증 임상시험 (부산대병원·양산부산대병원)",
+   "result": "민감도 91.39%, 특이도 99.29%, 정확도 95.21%",
+   "file": "hta/NECA_PV-2023-10.pdf",
+   "page": 19,
+   "source": "한국보건의료연구원 PV-2023-10",
+   "type": "제출 임상시험 결과 공개 요약",
+   "full_report_available": false,
+   "source_url": "https://hta.neca.re.kr/publicationservice/pblcnmdltchevl/pblcNmdltchEvlRptpDetail.do?pblctnSeq=1014",
+   "note": "공개 신의료기술평가보고서에 수록된 요약입니다. 식약처에 제출한 임상시험 결과보고서 전체 원문은 확보되지 않았습니다."
+  }
+ ],
+ "531": [],
+ "508": [],
+ "536": [],
+ "893": [],
+ "9003": [],
+ "9002": [],
+ "656": [],
+ "655": []
+}
