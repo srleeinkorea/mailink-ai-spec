@@ -503,7 +503,7 @@ footer{background:var(--sec);border-top:1px solid var(--line)}
 </div></footer>
 <div class="cmpbar" id="cmpbar"><span id="cmpTxt" style="font-size:13px"></span><button class="btn sm" id="cmpClr">해제</button><button class="btn sm pri" id="cmpGo">비교하기</button></div>
 
-<link rel="stylesheet" href="kt.css?v=20261217-v11">
+<link rel="stylesheet" href="kt.css?v=20261217-v12">
 <script src="journals.js?v=20261217"></script>
 <script src="paper_notes.js?v=20261217-2"></script>
 <script src="mfds_docs.js?v=20261217"></script>
@@ -1110,7 +1110,7 @@ function autoRev(s,p,B){const b=s.doi&&B.works?B.works[s.doi.toLowerCase()]:null
   return{title:s.title,checked:`자동 구성 · 연구 정보: 초록·공개 자료 기준 (원문 전체 대조 전) · 서지 정보: ${B.source||"OpenAlex"}${B.asof?` (${B.asof} 조회)`:""}`,sections:sec}}
 function openRev(key){let m=document.getElementById("revM");if(!m){m=document.createElement("dialog");m.id="revM";m.setAttribute("aria-labelledby","revT");document.body.append(m);m.addEventListener("click",e=>{if(e.target===m||e.target.closest("[data-close]"))m.close()})}
   m.innerHTML=`<div class="mh"><b id="revT">논문 요약</b><button type="button" data-close aria-label="닫기">×</button></div><div class="mb"><p class="ius">불러오는 중…</p></div>`;if(!m.open)m.showModal();
-  Promise.all([revData().catch(()=>({})),bibData()]).then(([R,B])=>{const X=STK.get(key),doi=X?.s.doi?.toLowerCase();const r=R[doi]||(X?autoRev(X.s,X.p,B):null);if(!r)throw 0;m.querySelector("#revT").textContent=r.title;
+  Promise.all([revData().catch(()=>({})),bibData(),window.ktFigs?ktFigs():{works:{}}]).then(([R,B,F])=>{const X=STK.get(key),doi=X?.s.doi?.toLowerCase();if(X&&!R[doi]&&window.ktRev){m.querySelector("#revT").textContent="논문 요약";m.querySelector(".mb").innerHTML=ktRev(X.s,X.p,B,F);return}const r=R[doi]||(X?autoRev(X.s,X.p,B):null);if(!r)throw 0;m.querySelector("#revT").textContent=r.title;
     m.querySelector(".mb").innerHTML=`<div class="rvc">검토 근거 · ${esc(r.checked)}</div>${r.sections.map(x=>`<section>${x.h?`<h4>${esc(x.h)}</h4>`:""}${x.blocks.map(b=>revBlock(b,r)).join("")}</section>`).join("")}<p class="ius">${r.pdf?`<a href="${esc(r.pdf)}" target="_blank" rel="noopener">원문 PDF ↗</a> · `:""}${doi?`<a href="https://doi.org/${esc(doi)}" target="_blank" rel="noopener">DOI ${esc(doi)} ↗</a>`:X?.s.url?`<a href="${esc(X.s.url)}" target="_blank" rel="noopener">원문·공개 요약 ↗</a>`:"원문 확인 필요"}</p>`}).catch(()=>{m.querySelector(".mb").innerHTML='<p class="ius">논문 요약을 불러오지 못했습니다.</p>'})}
 const STK=new Map();let CURP=null;
 const revKey=s=>s.doi?s.doi.toLowerCase():"t:"+String(s.title||"").toLowerCase().replace(/[^a-z0-9가-힣]+/g,"").slice(0,60);

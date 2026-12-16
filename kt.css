@@ -91,34 +91,49 @@
 .kt-detail dl.sub{display:block;margin:0}.sub>div{display:grid;grid-template-columns:56px minmax(0,1fr);gap:10px;padding:5px 0}.sub>div+div{border-top:1px dashed var(--line)}
 .kt-detail .sub dt,.kt-detail .sub dd{margin:0;padding:0;border:0}.kt-detail .sub dt{color:var(--fg3);font-size:12.5px;font-weight:600}
 .nbox{display:block;padding:6px 9px;border-radius:6px;background:var(--sec);color:var(--fg2)}
-/* 근거 섹션 구조·대표 논문·Key message */
-.ev-toc{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 6px}
-.ev-toc button{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:16px;padding:3px 11px 3px 4px;font:inherit;font-size:12.5px;cursor:pointer}
-.ev-toc button:hover{border-color:var(--pri)}
-.evn{display:inline-grid;place-items:center;min-width:20px;height:20px;border-radius:50%;background:var(--pri);color:var(--card);font-size:11.5px;font-weight:700;flex:none;line-height:1}
-.ds h3.evh{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px;margin:30px 0 12px;padding-top:16px;border-top:1px solid var(--line);font-size:17px;scroll-margin-top:110px}
+/* 근거 섹션: 소제목 + 대표 논문 카드 + 논문 목록 (세부는 요약 모달) */
+.evs{padding:22px 0 6px;border-top:1px solid var(--line);scroll-margin-top:110px}
+.evs:first-of-type{border-top:0;padding-top:4px}
+.ds h3.evh{display:flex;align-items:baseline;gap:8px;margin:0 0 12px;font-size:16px}
 .evh small{font-size:12.5px;font-weight:400;color:var(--fg3)}
-.evh .cp3{margin-left:auto;font-size:12px}
-.top3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
-.top3 article{display:flex;flex-direction:column;gap:9px;min-width:0;padding:14px 15px;border:1px solid var(--line);border-top:3px solid var(--pri);border-radius:8px;background:var(--card);font-size:13px;line-height:1.6}
-.top3 p{margin:0}
-.t3h{display:flex;gap:8px;align-items:flex-start}
-.t3h h4{margin:0;font-size:15px;line-height:1.45}
-.t3r{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:3px 10px;margin:0;padding:8px 10px;border-radius:6px;background:var(--bg)}
-.t3r dt{color:var(--fg2);font-size:12.5px}
+.evx{margin-left:auto;border:0;background:none;color:var(--pri);font:inherit;font-size:12.5px;cursor:pointer;padding:2px 0}
+.evx:hover{text-decoration:underline}
+.top3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.top3 article{display:flex;flex-direction:column;gap:8px;min-width:0;padding:16px;border:1px solid var(--line);border-radius:10px;background:var(--card)}
+.top3 p,.top3 dl{margin:0}
+.t3s{font-size:12px;color:var(--fg3)}
+.top3 h4{margin:0;font-size:15.5px;line-height:1.45}
+.t3r{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;font-size:12.5px}
+.t3r dt{color:var(--fg2)}
 .t3r dd{margin:0;text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums;color:var(--fg3)}
 .t3r b{font-size:14px;color:var(--fg)}
-.top3 em{font-style:normal;font-weight:700;margin-right:6px;color:var(--fg)}
-.t3l{color:var(--fg2);font-size:12px}
-.t3s{color:var(--fg3);font-size:12px}
-.t3t{color:var(--fg3);font-size:11.5px;line-height:1.45}
-.t3a{border:1px solid var(--line2);border-radius:4px;padding:0 5px;font-size:11px}
-.t3b{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:8px;padding-top:4px}
-.km{margin:0 0 3px;font-size:13px;line-height:1.6;color:var(--fg)}
-.km b{display:inline-block;margin-right:6px;padding:0 6px;border-radius:4px;background:var(--pri);color:var(--card);font-size:10.5px;font-weight:700;vertical-align:1px}
-.paper-content>.ptl{color:var(--fg3);font-size:12px;margin-top:2px}
-.kt-ben{border:0;margin:0;padding:0}
+.t3m{font-size:13px;line-height:1.6;color:var(--fg2)}
+.pl2b{justify-self:end;align-self:flex-start;border:1px solid var(--line2);background:var(--card);color:var(--fg);border-radius:6px;padding:4px 10px;font:inherit;font-size:12px;cursor:pointer;white-space:nowrap;text-decoration:none}
+.pl2b:hover{border-color:var(--pri);color:var(--pri)}
+.top3 .pl2b{margin-top:auto;align-self:flex-start}
+.pl2{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:16px;padding:12px 0;border-top:1px solid var(--line)}
+.pl2>p{grid-column:1;margin:0;min-width:0;overflow-wrap:anywhere}
+.pl2b{grid-column:2;grid-row:1/span 3}
+.pl2m{font-size:12px;color:var(--fg3)}
+.pl2k{font-size:14px;line-height:1.6;color:var(--fg);margin-top:2px!important}
+.pl2t{font-size:12px;line-height:1.5;color:var(--fg3);margin-top:2px!important}
+.kt-ben,.evs .kt-performance{border:0;margin:0;padding:0}
 .ben-q>summary small{font-weight:400;color:var(--fg3);margin-left:6px}
 .ben-q .bng{margin-top:10px}
-.paper-link .rvb{display:block;margin:6px 0 0 auto;padding:3px 7px;font-size:11px;white-space:nowrap}
+/* 논문 요약 모달 */
+.rv2m{margin:14px 0 4px;font-size:12.5px;color:var(--fg3)}
+.rv2k{margin:0 0 6px;font-size:19px;line-height:1.45}
+.rv2t{margin:0 0 6px;font-size:13px;color:var(--fg2)}
+#revM .rv2s{padding:12px 0}
+#revM .rv2s h4{margin:0 0 6px;font-size:14px;color:var(--fg)}
+.rv2s p,.rv2s ul{margin:0}.rv2s ul{padding-left:18px}
+.rv2d{display:grid;grid-template-columns:90px minmax(0,1fr);gap:4px 12px;margin:0;font-size:13px}
+.rv2d dt{color:var(--fg3)}.rv2d dd{margin:0;overflow-wrap:anywhere}
+.rv2r{max-width:520px;margin-bottom:8px!important}
+.rv2f{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,380px),1fr));gap:16px}
+.rv2f figure{margin:0;min-width:0}
+.rv2f img{display:block;width:100%;height:auto;max-height:420px;object-fit:contain;background:#fff;border:1px solid var(--line);border-radius:6px}
+.rv2f figcaption{margin-top:6px;font-size:12.5px;line-height:1.5}
+.rv2f figcaption small{display:block;margin-top:3px;color:var(--fg3);font-size:11.5px;max-height:6.2em;overflow:auto}
 @media(max-width:1000px){.top3{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.rv2d{grid-template-columns:72px minmax(0,1fr)}.pl2{grid-template-columns:minmax(0,1fr)}.pl2b{grid-column:1;grid-row:auto;justify-self:start;margin-top:8px}}
