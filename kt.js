@@ -106,7 +106,7 @@ function ktOriginal(s){
 }
 function ktPaperRow(s,p){
  CURP=p;const detail=study(s);
- return `<article class="paper-line" data-material="${esc(s.material_type)}"><span class="paper-year">${s.year||'연도 확인 필요'}</span><div class="paper-journal"><b>${ktText(s.venue||'출처 확인 필요')}</b><small>${ktSourceLabel(s)} · ${ktDesign(s)}</small></div><div class="paper-content"><b>${esc(s.title)}</b><span>대상: ${ktText(s.n||s.subj||'확인 필요')}</span><span>주요 결과: ${ktText(s.result||'확인 필요')}</span><details class="paper-detail"><summary>상세 · 한계점·이해관계</summary>${detail}</details></div><div class="paper-link">${ktOriginal(s)}</div></article>`;
+ return `<article class="paper-line" data-material="${esc(s.material_type)}"><span class="paper-year">${s.year||'연도 확인 필요'}</span><div class="paper-journal"><b>${ktText(s.venue||'출처 확인 필요')}</b><small>${ktSourceLabel(s)} · ${ktDesign(s)}</small></div><div class="paper-content"><b>${esc(s.title)}</b><span>대상: ${ktText(s.n||s.subj||'확인 필요')}</span><span>주요 결과: ${ktText(s.result||'확인 필요')}</span><details class="paper-detail"><summary>상세 · 참고·이해관계</summary>${detail}</details></div><div class="paper-link">${ktOriginal(s)}</div></article>`;
 }
 function ktPaperList(p,other=false){
  const S=other?ktOther(p):ktPapers(p);if(!S.length)return `<p class="ius">${other?'등록된 기타 자료가 없습니다.':'동료심사 논문 확인 필요'}</p>`;
@@ -126,11 +126,11 @@ function ktTraining(p){
 function ktSpec(p){
  const t=p.technical,r=p.regulatory,g=p.general,LM=t.limits||{};
  return kv([
- ['사용목적',r.intended_use||g.task],['대상',[g.disease,t.age,t.population].filter(has).join(' · '),0,LM.population],
- ['입력',[g.input_data,t.input_format].filter(has).join(' · ')||'확인 필요'],['입력 항목',inItems(t.input_items),1],
- ['출력',t.output||'확인 필요',0,LM.output],['처리 시간',t.processing_time||'확인 필요',0,LM.processing_time],
+ ['사용목적',r.intended_use||g.task],['대상',ktSub([['질환',g.disease],['연령',t.age],['환자군',t.population]]),1,LM.population],
+ ['입력',ktSub([['검사',g.input_data],['형식',t.input_format,1]]),1],['입력 항목',inItems(t.input_items),1],
+ ['출력',ktLines(t.output),1,LM.output],['처리 시간',ktLines(t.processing_time),1,LM.processing_time],
  ['알고리즘',algoV(p)||'확인 필요',1,LM.algorithm],['학습 데이터',ktTraining(p),1,LM.training],
- ['연동 사양',kv([['입력 형식',t.input_format||'확인 필요'],['출력 형식',t.output_format||'확인 필요'],['배포 방식',t.deployment||'확인 필요',0,LM.deployment],['연동 방식',t.integration||'확인 필요'],['분석 시작 조건',t.trigger||'확인 필요',0,LM.trigger],['연동 버전',p.evidence.current_version||'확인 필요'],['버전 참고',p.evidence.version_note]]),1]
+ ['연동 사양',kv([['입력 형식',ktLines(t.input_format,1),1],['출력 형식',ktLines(t.output_format,1),1],['배포 방식',ktLines(t.deployment,1),1,LM.deployment],['연동 방식',ktLines(t.integration,1),1],['분석 시작 조건',ktLines(t.trigger,1),1,LM.trigger],['연동 버전',p.evidence.current_version||'확인 필요'],['버전 참고',p.evidence.version_note]]),1]
  ])+ (t.output_items?`<details class="kt-fold"><summary>출력 항목 상세</summary>${outItems(t.output_items)}</details>`:'');
 }
 function ktClinicalDocs(p){
@@ -198,6 +198,24 @@ function ktJif(s){
  const x=KT_JIF[String(s.venue||'').replace(/\s+20\d\d$/,'')];
  return x?`<a class="jif" href="${x[2]}" target="_blank" rel="noopener" title="${x[1]}년 Journal Impact Factor · 출처 열기">IF ${x[0].toFixed(1)}${x[1]===2025?'':` (${x[1]})`}</a>`:'<span class="jif none">IF 미확인</span>';
 }
+/* 연동·형식 용어 설명 */
+const KT_FMT=[['Encapsulated PDF','PDF 문서를 DICOM 파일로 감싸 영상과 같은 검사 안에 PACS로 저장하는 방식'],['DICOM Secondary Capture','AI 결과를 그림 한 장으로 만들어 원본 검사에 추가하는 DICOM 영상. 어느 PACS에서나 보이지만 표시를 끄거나 고칠 수 없음'],['Secondary Capture','AI 결과를 그림 한 장으로 만들어 원본 검사에 추가하는 DICOM 영상. 어느 PACS에서나 보이지만 표시를 끄거나 고칠 수 없음'],['DICOM SC','Secondary Capture. AI 결과를 그림 한 장으로 만들어 원본 검사에 추가하는 DICOM 영상'],['Basic Text SR','글자로 된 판독 결과를 정해진 구조로 담는 DICOM 문서(Structured Report). 판독문에 자동으로 옮길 수 있음'],['Private tag','DICOM 파일에 제조사가 따로 정한 정보 칸. 값을 활용하려면 PACS에서 별도 설정이 필요할 수 있음'],['DICOM Gateway','촬영 장비·PACS와 AI 서버 사이에서 영상을 자동으로 받아 전달하는 중계 프로그램'],['DICOM gateway','촬영 장비·PACS와 AI 서버 사이에서 영상을 자동으로 받아 전달하는 중계 프로그램'],['GSPS','Grayscale Softcopy Presentation State. 원본 영상 위에 AI 표시(윤곽선·화살표·글자)를 덧씌우는 DICOM 정보. 원본은 그대로 두고 PACS에서 표시를 켜고 끌 수 있으나, PACS가 지원해야 함'],['SC','Secondary Capture. AI 결과를 그림 한 장으로 만들어 원본 검사에 추가하는 DICOM 영상'],['HL7','병원 정보시스템끼리 검사 결과 같은 글자 정보를 주고받는 국제 표준'],['DICOM','의료영상을 저장하고 주고받는 국제 표준 형식(.dcm). 영상과 함께 환자·촬영 정보가 들어 있음'],['PACS','병원의 의료영상 저장·조회 시스템'],['HIS','병원정보시스템. 접수·처방·검사 결과 등을 관리'],['EMR','전자의무기록'],['NIfTI','뇌 MRI 연구에서 많이 쓰는 3차원 영상 파일 형식'],['XML','데이터를 항목별 태그로 구분해 저장하는 글자 파일. 심전도 장비의 파형 저장에 쓰임'],['CSV','값을 쉼표로 구분한 표 형식 파일. 엑셀에서 열 수 있음'],['FFDM','Full-Field Digital Mammography. 유방 전체를 한 번에 찍는 디지털 유방촬영'],['B-mode','초음파의 기본 흑백 단면 영상'],['On-premise','병원 안에 서버를 두고 쓰는 설치형'],['Cloud-based','병원 밖 클라우드 서버에서 분석하는 방식'],['SaaS','설치 없이 인터넷으로 접속해 쓰는 구독형 서비스'],['Hybrid solution','병원 내 서버와 클라우드를 함께 쓰는 방식'],['Locally on dedicated hardware','병원 안에 둔 전용 서버(장비)에 설치하는 방식'],['Locally virtualized','병원 서버 안에 가상 컴퓨터를 만들어 설치하는 방식'],['On-device','촬영 장비 옆의 전용 PC에서 바로 분석하는 방식'],['Standalone PC','다른 시스템과 연결하지 않고 PC 한 대에서 쓰는 방식'],['On demand','사용자가 요청할 때만 분석'],['워크리스트','판독할 검사 목록 화면. AI 점수로 순서를 정하는 데 쓰임']];
+const KT_FMTM=new Map(KT_FMT),KT_FMTX=new RegExp('(?<![A-Za-z])(?:'+KT_FMT.map(x=>x[0].replace(/[-.]/g,'\\$&')).sort((a,b)=>b.length-a.length).join('|')+')(?![A-Za-z])','g');
+function ktTerms(v,seen){
+ let o='',i=0;for(const m of String(v).matchAll(KT_FMTX)){o+=esc(v.slice(i,m.index));i=m.index+m[0].length;
+  o+=seen.has(m[0])?esc(m[0]):`<span class="gl" tabindex="0" data-tip-t="${esc(m[0])}" data-tip="${esc(KT_FMTM.get(m[0]))}">${esc(m[0])}</span>`;seen.add(m[0])}
+ return o+esc(v.slice(i));
+}
+/* ' · '로 이어진 긴 문장을 줄로 나누고, 끝의 출처 괄호는 작은 글씨로 분리한다. 괄호 안의 ' · '는 나누지 않는다. */
+function ktLines(v,terms){
+ if(!has(v))return '<span class="spec-none">확인 필요</span>';
+ const s=ktText(v).replace(/&lt;/g,'<').replace(/&gt;/g,'>').replace(/&quot;/g,'"').replace(/&#39;/g,"'").replace(/&amp;/g,'&'),A=[];let d=0,b='';
+ for(let i=0;i<s.length;i++){const c=s[i];if('([{'.includes(c))d++;if(')]}'.includes(c))d=Math.max(0,d-1);if(!d&&s.startsWith(' · ',i)){A.push(b);b='';i+=2}else b+=c}A.push(b);
+ const seen=new Set(),f=x=>terms?ktTerms(x,seen):esc(x),SRC=/제조사|식약처|매뉴얼|설명서|카탈로그|브로슈어|규격서|소개|안내|교육자료|허가|신고|고시|평가|기준|연구|FDA|20\d\d/;
+ const li=A.map(x=>x.trim()).filter(Boolean).map(x=>{const m=x.match(/^(.+?)\s*\(([^()]*(?:\([^()]*\)[^()]*)*)\)(\.?)$/);return m&&SRC.test(m[2])?`${f(m[1])}<small class="ln-src">${f(m[2])}</small>`:f(x)});
+ return li.length>1?`<ul class="ln">${li.map(x=>`<li>${x}</li>`).join('')}</ul>`:li[0];
+}
+function ktSub(rows){const R=rows.filter(r=>has(r[1]));return R.length?`<dl class="sub">${R.map(([l,v,t])=>`<div><dt>${l}</dt><dd>${ktLines(v,t)}</dd></div>`).join('')}</dl>`:'확인 필요'}
 /* 식약처 공개 문서를 항목별로 연다. 식약처가 외부 사이트 안에 띄우는 것을 막아 두어 새 창의 공식 뷰어로 연결한다. */
 const KT_MFDS_ITEMS=[['p','모양 및 구조 · 작용원리','모양및구조-작용원리'],['o','모양 및 구조 · 외형','모양및구조-외형'],['d','모양 및 구조 · 치수','모양및구조-치수(공개)'],['c','모양 및 구조 · 특성','모양및구조-특성(공개)'],['m','원재료','원재료(공개)'],['f','성능','성능'],['u','사용방법','사용방법'],['w','사용 시 주의사항','사용시주의사항'],['e','사용기한','사용기한'],['s','저장방법','저장방법']];
 function ktMfdsDocs(p){
@@ -239,7 +257,7 @@ function ktAppraise(s){
 }
 function ktTitleLink(s){const u=s.doi?'https://doi.org/'+s.doi:s.url;return u?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(s.title)} ↗</a>`:`${esc(s.title)} <small>원문 확인 필요</small>`;}
 function ktLimits(s){
- return [s.expert?ktText(s.expert):'',s.coi?`<span class="coi"><b>이해관계</b> ${ktText(s.coi)}</span>`:''].filter(Boolean).join('')||'<span class="spec-none">—</span>';
+ return [s.expert?`<span class="nbox">${ktText(s.expert)}</span>`:'',s.coi?`<span class="coi"><b>이해관계</b> ${ktText(s.coi)}</span>`:''].filter(Boolean).join('')||'<span class="spec-none">—</span>';
 }
 function ktNote(s,p){
  const k=s.knowledge_ids?.study_id?s.knowledge_ids.study_id.slice(6,14):'NOID',N=window.KT_NOTES||{},v=N[k+'@'+p.id]||N[k];
@@ -260,5 +278,5 @@ function ktSpecGroup(p){
  return `<tbody>${S.map((s,i)=>`<tr${i>=MAX?' data-extra hidden':''}>${i?'':info}<td class="p-ti">${ktTitleLink(s)}</td><td>${ktJournal(s)}${ktJif(s)}</td><td class="p-yr">${s.year||'—'}</td><td class="p-ap">${ktAppraise(s)}</td><td>${ktText(s.n||s.subj||'확인 필요')}</td><td>${ktText(s.result||'확인 필요')}${ktNote(s,p)}</td><td class="p-li">${ktLimits(s)}</td></tr>`).join('')}${more>0?`<tr class="spec-more"><td colspan="7"><button type="button" aria-expanded="false" data-n="${more}" onclick="ktSpecMore(this)">나머지 ${more}건 더 보기</button></td></tr>`:''}</tbody>`;
 }
 function resView(L){
- return `<div class="vertical-spec"><p class="ius spec-note">위양성률은 공개된 특이도로 계산한 값입니다(100 − 특이도). 제품마다 평가 대상과 기준이 달라 수치로 제품 간 우열을 비교할 수 없습니다.<br>평가: ○ 해당 · × 해당 없음 · – 미기재(연구 설계 문구와 제목 기준). IF는 출판사·학회가 공개한 2025년 값이며 연도가 다르면 표시했습니다. 저널 단위 지표로, 개별 논문의 질을 뜻하지 않습니다. 저널명에 마우스를 올리면 발행처, h-index, 전문가 등급(JUFO), MEDLINE 색인 여부가 나옵니다. 의의는 정리된 요약을 바탕으로 작성한 해석이며 저자의 결론과 다를 수 있습니다.</p><div class="spec-wrap"><table class="spec-table"><thead><tr>${[['제품','c-prod'],['논문명','p-ti'],['저널 · IF','p-jo'],['연도','p-yr'],['평가','p-ap'],['대상','p-n'],['주요 결과 · 의의','p-re'],['한계점','p-li']].map(([t,c])=>`<th scope="col" class="${c}">${t}</th>`).join('')}</tr></thead>${L.map(ktSpecGroup).join('')}</table></div></div>`;
+ return `<div class="vertical-spec"><p class="ius spec-note">위양성률은 공개된 특이도로 계산한 값입니다(100 − 특이도). 제품마다 평가 대상과 기준이 달라 수치로 제품 간 우열을 비교할 수 없습니다.<br>평가: ○ 해당 · × 해당 없음 · – 미기재(연구 설계 문구와 제목 기준). IF는 출판사·학회가 공개한 2025년 값이며 연도가 다르면 표시했습니다. 저널 단위 지표로, 개별 논문의 질을 뜻하지 않습니다. 저널명에 마우스를 올리면 발행처, h-index, 전문가 등급(JUFO), MEDLINE 색인 여부가 나옵니다. 의의는 정리된 요약을 바탕으로 작성한 해석이며 저자의 결론과 다를 수 있습니다.</p><div class="spec-wrap"><table class="spec-table"><thead><tr>${[['제품','c-prod'],['논문명','p-ti'],['저널 · IF','p-jo'],['연도','p-yr'],['평가','p-ap'],['대상','p-n'],['주요 결과 · 의의','p-re'],['참고','p-li']].map(([t,c])=>`<th scope="col" class="${c}">${t}</th>`).join('')}</tr></thead>${L.map(ktSpecGroup).join('')}</table></div></div>`;
 }

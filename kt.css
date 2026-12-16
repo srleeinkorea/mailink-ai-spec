@@ -86,3 +86,8 @@
 .md-tab thead th{background:var(--sec);color:var(--fg);font-weight:600}.md-tab thead small{display:block;font-weight:400;font-size:11.5px}
 .md-tab tbody th{background:none;color:var(--fg);font-weight:500;width:34%}
 .md-tab .regdocs{display:flex;flex-wrap:wrap;gap:6px;margin:0}.md-tab a.pdfb{text-decoration:none}
+.ln{margin:0;padding-left:16px}.ln li{margin:0 0 5px;line-height:1.6}.ln li:last-child{margin-bottom:0}.ln li::marker{color:var(--fg3)}
+.ln-src{display:block;font-size:11.5px;line-height:1.5;color:var(--fg3)}
+.kt-detail dl.sub{display:block;margin:0}.sub>div{display:grid;grid-template-columns:56px minmax(0,1fr);gap:10px;padding:5px 0}.sub>div+div{border-top:1px dashed var(--line)}
+.kt-detail .sub dt,.kt-detail .sub dd{margin:0;padding:0;border:0}.kt-detail .sub dt{color:var(--fg3);font-size:12.5px;font-weight:600}
+.nbox{display:block;padding:6px 9px;border-radius:6px;background:var(--sec);color:var(--fg2)}
