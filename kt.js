@@ -175,12 +175,11 @@ function ktEvidence(p){
  const perf=`${ktMetrics(p)}${refs.map((x,i)=>`<p class="ius"><b>${i+1}. 지표 기준</b> ${ktText(x.t)} · ${x.url?`<a href="${esc(x.url)}" target="_blank" rel="noopener">${ktText(x.src)} ↗</a>`:ktText(x.src)}</p>`).join('')}${f.table?`<details class="kt-fold"><summary>질환별·항목별 성능</summary><div class="tbl"><table><thead><tr>${f.table.head.map(x=>`<th>${ktText(x)}</th>`).join('')}</tr></thead><tbody>${f.table.rows.map(row=>`<tr>${row.map(x=>`<td>${ktText(x)}</td>`).join('')}</tr>`).join('')}</tbody></table></div></details>`:''}${f.none?`<p>${ktText(f.none)}</p>`:''}${f.note?`<p class="ius">${ktText(f.note)}</p>`:''}${f.more?.length?`<details class="kt-fold"><summary>추가 성능·연구별 결과</summary>${f.more.map(x=>`<p>${ktText(x.t)}<br><span class="ius">${x.url?`<a href="${esc(x.url)}" target="_blank" rel="noopener">${ktText(x.src)} ↗</a>`:ktText(x.src)}</span></p>`).join('')}</details>`:''}${ktRanges(p)}`;
  const etc=`${O.length?`<details class="kt-fold other-materials"><summary>학회 초록·허가 자료·제조사 자료·보도·간접 연구 · ${O.length}건</summary>${ktPaperList(p,true)}</details>`:''}${ct.length?`<details class="kt-fold"><summary>등록 임상시험 · ${ct.length}건</summary>${ctBlock(ct)}</details>`:''}${e.notes?`<p class="ius">${ktText(e.notes)}</p>`:''}`;
  const sec=[
-  ['ev-dash','요약 대시보드','성능 · 논문 전체',ktDash(p)],
   ['ev-top','대표 논문',T.length?`${T.length}편`:'',T.length?ktTop3Html(p,T):`<p class="ius">동료심사 논문 미확인${O.length?` · 아래 기타 자료 ${O.length}건 참고`:''}</p>`,`${(window.KT_DECK_IDS||[]).includes(p.id)?`<button type="button" class="evx dkb" data-deck="${esc(p.id)}">Evidence Brief</button>`:''}${(window.KT_INTERNAL_IDS||[]).includes(p.id)?`<button type="button" class="evx dkb" data-deck="${esc(p.id)}i">내부용</button>`:''}${T.length?`<button type="button" class="evx" data-copy3="${esc(p.id)}">요약 복사</button>`:''}`],
   ['ev-perf','성능 지표','',`<div class="kt-performance">${perf}</div>`],
   e.benefit?['ev-ben','주제별 임상적 유용성','AI 사용 전후 비교',ktBenefit(e.benefit)]:null,
   ['ev-docs','허가 임상자료','',ktClinicalDocs(p).replace('<h4>임상시험 결과·제출 임상자료</h4>','')],
-  S.length?['ev-all','전체 논문',`${S.length}건 · 소개 순서 (대표 논문 → 독립 검증 → 연구 설계 → 표본 규모)`,ktPaperList(p)]:null,
+  S.length?['ev-all','전체 논문',`${S.length}편 · ${[['META','메타분석'],['RCT','RCT'],['PRO','전향'],['RET','후향']].map(([k,t])=>[t,S.filter(s=>s.design_type===k).length]).filter(x=>x[1]).map(([t,n])=>t+' '+n).join(' · ')} · 대표 논문·독립 검증·설계·표본 순`,ktPaperList(p)]:null,
   etc?['ev-etc','기타 자료','',etc]:null
  ].filter(Boolean);
  return sec.map(([id,t,sub,html,extra])=>`<div class="evs" id="${id}"><h3 class="evh">${t}${sub?`<small>${sub}</small>`:''}${extra||''}</h3>${html}</div>`).join('');
