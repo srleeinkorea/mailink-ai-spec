@@ -104,6 +104,25 @@ function detail(p){
  const ss=[...document.querySelectorAll('.kt-intro,.kt-detail>.ds,.kt-detail .ds')],links=[...document.querySelectorAll('#tabs a')];
  const io=new IntersectionObserver(entries=>entries.forEach(x=>{if(x.isIntersecting)links.forEach(a=>a.classList.toggle('on','s-'+a.dataset.jump===x.target.id))}),{rootMargin:'-60px 0px -65% 0px'});ss.forEach(x=>io.observe(x));
 }
+function ktSpecPerf(p){
+ const T=p.technical.perf?.tiles||[],pick=re=>T.filter(x=>re.test(x.k));
+ const sub=x=>x.k.replace(/\s*민감도\s*/,'').replace(/[()]/g,'').trim();
+ const sens=pick(/민감도/),spec=pick(/특이도/);
+ // 위양성률은 원자료의 특이도에서만 계산: 100 - 특이도. 범위는 순서를 뒤집고 소수 자릿수는 유지.
+ const fpr=v=>{const n=String(v).match(/\d+(?:\.\d+)?/g);if(!n)return null;const d=Math.max(...n.map(x=>(x.split('.')[1]||'').length));return n.map(x=>(100-Number(x)).toFixed(d)).reverse().join('~')+'%'};
+ const none='<span class="spec-none">—<span class="sr">공개 수치 없음</span></span>';
+ return {
+  sens:sens.length?sens.map(x=>`<div><b>${ktText(x.v)}</b>${sub(x)?`<small>${ktText(sub(x))}</small>`:''}</div>`).join(''):none,
+  fpr:spec.length&&fpr(spec[0].v)?`<b>${fpr(spec[0].v)}</b><small>특이도 ${ktText(spec[0].v)}</small>`:none,
+  other:sens.length||spec.length?'':T.slice(0,2).map(x=>`${ktText(x.k)} ${ktText(x.v)}`).join(' · ')
+ };
+}
+function ktSpecRow(p){
+ const f=ktSpecPerf(p),r=p.technical.perf?.refs?.[0],n=ktPapers(p).length,o=ktOther(p).length,na='<span class="spec-none">확인 필요</span>',val=v=>v?ktText(v):na,id='sp-'+p.id;
+ const src=r?(r.url?`<a href="${esc(r.url)}" target="_blank" rel="noopener">${ktText(r.src)} ↗</a>`:ktText(r.src)):'';
+ const td=(k,c,html)=>`<td class="${c}" data-k="${k}"><div>${html}</div></td>`;
+ return `<tbody><tr class="spec-row"><th scope="row" class="c-name"><a href="#/p/${esc(p.id)}">${esc(p.product)}</a></th>${td('회사','c-co',vLink(p.vendor))}${td('입력','c-in',val(p.general.input_data))}${td('대상','c-pop',val(p.technical.population))}${td('출력','c-out',val(p.technical.output))}${td('민감도','c-num',f.sens)}${td('위양성률','c-num',f.fpr)}${td('평가 기준','c-ref',`${f.other?`<b class="spec-other">${f.other}</b>`:''}${r?`<span>${ktText(r.t)}</span><span>${src}</span>`:'<span class="spec-none">공개 성능 수치 없음</span>'}`)}${td('논문','c-pap',n+o?`<button type="button" aria-expanded="false" aria-controls="${id}" onclick="const t=document.getElementById('${id}');t.hidden=!t.hidden;this.setAttribute('aria-expanded',String(!t.hidden))">${n?n+'건':'기타 '+o+'건'}</button>`:'—')}</tr><tr class="spec-papers" id="${id}" hidden><td colspan="9"><div class="spec-pw"><h3>${esc(p.product)} · 관련 논문 ${n}건</h3>${ktPaperList(p)}${o?`<details class="kt-fold"><summary>기타 자료 · ${o}건</summary>${ktPaperList(p,true)}</details>`:''}</div></td></tr></tbody>`;
+}
 function resView(L){
- return `<div class="vertical-spec"><p class="ius">제품 이해 → 사양 → 관련 논문 순서입니다. 상세 정보와 인증·급여는 제품명을 선택해 확인하세요.</p>${L.map(p=>`<article class="spec-product"><header><h2><a href="#/p/${p.id}">${esc(p.product)}</a></h2><span>${vLink(p.vendor)}</span></header><p>${ktText(p.general.summary_line||p.general.task)}</p><div class="kt-reg-badges">${ktBadges(p)}</div>${kv([['입력',p.general.input_data],['대상',p.technical.population||'확인 필요'],['출력',p.technical.output],['처리 시간',p.technical.processing_time||'확인 필요'],['연동',p.technical.integration||p.technical.deployment||'확인 필요']])}<h3>관련 논문 · ${ktPapers(p).length}건</h3>${ktPaperList(p)}${ktOther(p).length?`<details class="kt-fold"><summary>기타 자료 · ${ktOther(p).length}건</summary>${ktPaperList(p,true)}</details>`:''}<a href="#/p/${p.id}">제품 상세·전체 근거 보기 ↗</a></article>`).join('')}</div>`;
+ return `<div class="vertical-spec"><p class="ius spec-note">위양성률은 공개된 특이도로 계산한 값입니다(100 − 특이도). 제품마다 평가 대상과 기준이 달라 수치로 제품 간 우열을 비교할 수 없습니다. 논문 건수를 누르면 목록이 열립니다.</p><div class="spec-wrap"><table class="spec-table"><thead><tr>${[['제품','c-name'],['회사','c-co'],['입력','c-in'],['대상','c-pop'],['출력','c-out'],['민감도','c-num'],['위양성률','c-num'],['평가 기준','c-ref'],['논문','c-pap']].map(([t,c])=>`<th scope="col" class="${c}">${t}</th>`).join('')}</tr></thead>${L.map(ktSpecRow).join('')}</table></div></div>`;
 }
