@@ -318,6 +318,18 @@ function ktMfdsDocs(p){
 function ktWosOf(s){const v=String(s?.venue||'').replace(/\s+20\d\d$/,''),I=window.KT_JOURNALS?.items||{};return (I[v]||I[v==='PLoS ONE'?'PLOS ONE':'']||{}).wos||null;}
 function ktWos(s){const w=ktWosOf(s);if(!w)return '';const sc=/SCIE/.test(w);return ` <span class="wosb ${sc?'wos-scie':'wos-esci'}" title="Web of Science 색인: ${w.replace('+',' · ')} (Clarivate Master Journal List ${window.KT_JOURNALS?.wos_asof||''} 조회)">${sc?'SCIE':w}</span>`;}
 /* 저널명에 마우스를 올리거나 누르면 뜨는 저널 정보. 자체 점수를 만들지 않고 외부 지표만 나열한다. */
+function ktJcr(s){
+ const q=s.jcr_quartile||s.jcr_q||null,field=s.jcr_category||s.jcr_field||null,year=s.jcr_year||null;
+ const v=q?String(q).toUpperCase():'미확인';
+ const tip=[field?'JCR 분야: '+field:'JCR 분야: 미확인',year?'JCR 기준 연도: '+year:'JCR 기준 연도: 미확인','JCR 사분위는 분야별 저널 순위이며 개별 논문의 품질 점수가 아닙니다.'].join(' · ');
+ return `<span class="jif ${q?'':'none'}" title="${esc(tip)}">${q?esc(v):'JCR Q 미확인'}</span>`;
+}
+function ktAuthorRole(s){
+ const r=s.author_role||s.author_position||s.contributor_role||'';
+ const map={first:'제1저자',first_author:'제1저자','제1저자':'제1저자',corresponding:'교신저자',corresponding_author:'교신저자','교신저자':'교신저자','co-first':'공동 제1저자',co_first:'공동 제1저자','공동제1저자':'공동 제1저자','co-author':'공동저자',coauthor:'공동저자','공동저자':'공동저자'};
+ const v=map[String(r).toLowerCase()]||r;
+ return v?`<span class="ius">${esc(v)}</span>`:'<span class="ius">미확인</span>';
+}
 function ktJournal(s){
  const v=String(s.venue||'확인 필요'),key=v.replace(/\s+20\d\d$/,''),I=window.KT_JOURNALS?.items||{},x=I[key]||I[key==='PLoS ONE'?'PLOS ONE':''],f=KT_JIF[key],L=[];
  if(x){
@@ -362,10 +374,10 @@ function ktSpecGroup(p){
  const src=r?.url?` <a href="${esc(r.url)}" target="_blank" rel="noopener" title="${ktText(r.t)} · ${ktText(r.src)}">출처 ↗</a>`:'';
  const info=`<th scope="rowgroup" class="c-prod" rowspan="${Math.max(S.length,1)+(more>0?1:0)}"><div class="prod"><a class="prod-n" href="#/p/${esc(p.id)}">${esc(p.product)}</a><dl>${row('회사',vLink(p.vendor))}${row('입력',txt(p.general.input_data))}${row('대상',txt(p.technical.population))}${row('출력',txt(p.technical.output))}${row('민감도',f.sens)}${row('위양성률',f.fpr)}${f.other?row('기타 지표',f.other):''}${src?row('수치',src):''}${row('논문',S.length+'건')}</dl></div></th>`;
  if(!S.length)return `<tbody><tr>${info}<td colspan="7" class="spec-none">등록된 논문 없음${o?` · <a href="#/p/${esc(p.id)}">기타 자료 ${o}건 보기</a>`:''}</td></tr></tbody>`;
- return `<tbody>${S.map((s,i)=>`<tr${i>=MAX?' data-extra hidden':''}>${i?'':info}<td class="p-ti">${ktTitleLink(s)}</td><td>${ktJournal(s)}${ktWos(s)}${ktJif(s)}</td><td class="p-yr">${s.year||'—'}</td><td class="p-ap">${ktAppraise(s)}</td><td>${ktText(s.n||s.subj||'확인 필요')}</td><td>${ktText(s.result||'확인 필요')}${ktNote(s,p)}</td><td class="p-li">${ktLimits(s)}</td></tr>`).join('')}${more>0?`<tr class="spec-more"><td colspan="7"><button type="button" aria-expanded="false" data-n="${more}" onclick="ktSpecMore(this)">나머지 ${more}건 더 보기</button></td></tr>`:''}</tbody>`;
+ return `<tbody>${S.map((s,i)=>`<tr${i>=MAX?' data-extra hidden':''}>${i?'':info}<td class="p-ti">${ktTitleLink(s)}</td><td>${ktJournal(s)}${ktWos(s)}${ktJif(s)}<div class="jcr-cell">${ktJcr(s)}</div></td><td class="p-yr">${s.year||'—'}</td><td>${ktAuthorRole(s)}</td><td class="p-ap">${ktAppraise(s)}</td><td>${ktText(s.n||s.subj||'확인 필요')}</td><td>${ktText(s.result||'확인 필요')}${ktNote(s,p)}</td><td class="p-li">${ktLimits(s)}</td></tr>`).join('')}${more>0?`<tr class="spec-more"><td colspan="9"><button type="button" aria-expanded="false" data-n="${more}" onclick="ktSpecMore(this)">나머지 ${more}건 더 보기</button></td></tr>`:''}</tbody>`;
 }
 function resView(L){
- return `<div class="vertical-spec"><p class="ius spec-note">위양성률은 공개된 특이도로 계산한 값입니다(100 − 특이도). 제품마다 평가 대상과 기준이 달라 수치로 제품 간 우열을 비교할 수 없습니다.<br>평가: ○ 해당 · × 해당 없음 · – 미기재(연구 설계 문구와 제목 기준). IF는 출판사·학회가 공개한 2025년 값이며 연도가 다르면 표시했습니다. 저널 단위 지표로, 개별 논문의 질을 뜻하지 않습니다. 저널명에 마우스를 올리면 발행처, h-index, 전문가 등급(JUFO), MEDLINE 색인 여부가 나옵니다. 의의는 정리된 요약을 바탕으로 작성한 해석이며 저자의 결론과 다를 수 있습니다.</p><div class="spec-wrap"><table class="spec-table"><thead><tr>${[['제품','c-prod'],['논문명','p-ti'],['저널 · IF','p-jo'],['연도','p-yr'],['평가','p-ap'],['대상','p-n'],['주요 결과 · 의의','p-re'],['참고','p-li']].map(([t,c])=>`<th scope="col" class="${c}">${t}</th>`).join('')}</tr></thead>${L.map(ktSpecGroup).join('')}</table></div></div>`;
+ return `<div class="vertical-spec"><p class="ius spec-note">위양성률은 공개된 특이도로 계산한 값입니다(100 − 특이도). 제품마다 평가 대상과 기준이 달라 수치로 제품 간 우열을 비교할 수 없습니다.<br>평가: ○ 해당 · × 해당 없음 · – 미기재(연구 설계 문구와 제목 기준). 색인과 JIF는 저널 기준 정보이며 JIF·JCR Q는 논문 자체의 품질 점수가 아닙니다. JIF는 공개 출처와 기준 연도를 함께 표시합니다. JCR Q와 저자 역할은 논문별 근거가 확인된 경우에만 표시하고, 확인되지 않은 값은 미확인으로 남깁니다. 저널명에 마우스를 올리면 발행처, h-index, 전문가 등급(JUFO), MEDLINE 색인 여부가 나옵니다. 의의는 정리된 요약을 바탕으로 작성한 해석이며 저자의 결론과 다를 수 있습니다.</p><div class="spec-wrap"><table class="spec-table"><thead><tr>${[['제품','c-prod'],['논문명','p-ti'],['저널 · 색인 · JIF · JCR Q','p-jo'],['출판연도','p-yr'],['저자 역할','p-role'],['평가','p-ap'],['대상','p-n'],['주요 결과 · 의의','p-re'],['참고','p-li']].map(([t,c])=>`<th scope="col" class="${c}">${t}</th>`).join('')}</tr></thead>${L.map(ktSpecGroup).join('')}</table></div></div>`;
 }
 /* 논문 요약 모달 (index.html openRev에서 호출). 비어 있는 항목은 표시하지 않는다. */
 let KT_FIG=null;function ktFigs(){const j=u=>fetch(u).then(r=>r.ok?r.json():{works:{}}).catch(()=>({works:{}}));return KT_FIG||(KT_FIG=Promise.all([j('data/figures.json?v=20261217-3'),j('data/figure_redraw.json?v=20261217-2')]).then(([a,b])=>({...a,redraw:b.works||{},redraw_asof:b.asof})));}
