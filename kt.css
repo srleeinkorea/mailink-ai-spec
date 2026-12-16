@@ -158,3 +158,10 @@
 .rcr i,.rcb i{position:relative;display:block;height:14px;background:var(--sec);border-radius:3px}.rcr em,.rcb em{display:block;height:100%;border-radius:3px}.rcb s{position:absolute;top:50%;height:2px;margin-top:-1px;background:var(--fg)}
 .rcr b,.rcb b,.rcf b{font-size:13px;font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap}.rch b small{font-weight:400;font-size:11px;color:var(--fg3)}
 .rcf{display:grid;grid-template-columns:minmax(70px,.9fr) 1.6fr 112px;gap:8px;align-items:center;height:28px}.rcf span{font-size:12.5px;color:var(--fg2)}.rcf i{position:relative;height:100%}.rcf u{position:absolute;top:0;bottom:0;width:1px;background:var(--fg3)}.rcf s{position:absolute;top:50%;height:2px;margin-top:-1px}.rcf em{position:absolute;top:50%;width:10px;height:10px;margin:-5px 0 0 -5px;border-radius:50%}.rcx{height:16px}.rcx small{position:absolute;transform:translateX(-50%);font-size:11px;color:var(--fg3)}
+/* 새로 그린 도표: 긴 행 이름 줄바꿈 시 겹침 방지 */
+.rcf{height:auto;min-height:28px;padding:3px 0}
+.rcf i{align-self:stretch;min-height:22px}
+.rcf span,.rcb span{line-height:1.3}
+.rcf b{white-space:normal;line-height:1.25}
+.rcf b small{display:block}
+.rcf.rcx{min-height:18px;padding:0}
