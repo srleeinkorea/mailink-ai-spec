@@ -129,6 +129,7 @@
     mfds: 2등급 심전도분석소프트웨어 (E01020.01, 2024-11), 혁신의료기기 2023-10
   technical:
     population: Adults aged 30+ with suspected paroxysmal AF
+    processing_time: "< 10 sec (제조사 카탈로그: '정상 심전도에서도 단 10초 만에')"
 '1':
   regulatory:
     mfds: 식약처 허가 (2026-01-30 보도)

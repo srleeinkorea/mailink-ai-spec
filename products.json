@@ -5813,7 +5813,7 @@
     "input_format": null,
     "output": "발작성 심방세동 위험 점수",
     "output_format": null,
-    "processing_time": null,
+    "processing_time": "< 10 sec (제조사 카탈로그: '정상 심전도에서도 단 10초 만에')",
     "population": "Adults aged 30+ with suspected paroxysmal AF",
     "key_features": [
      "정상 동율동 심전도로 발작성 심방세동 위험 예측",
@@ -5838,7 +5838,7 @@
     "perf_pdf": "mfds/309_24-22.pdf",
     "training_src": [
      {
-      "v": "학습 1,677건(426명), 검증 238건(60명), 시험 497건(124명), 외부 검증 1,291건 — 초기 모델, 인하대병원",
+      "v": "총 3,703건 = 개발 2,412건(610명 · 학습 1,677건·426명, 검증 238건·60명, 시험 497건·124명) + 외부 검증 1,291건 — 초기 모델, 인하대병원",
       "src": "논문 (Sci Rep 2021)",
       "url": "https://doi.org/10.1038/s41598-021-92172-5"
      },
@@ -5881,7 +5881,7 @@
      {
       "file": "309-official.webp",
       "caption": "SmartECG-AF risk · 제조사 등록 자료의 분석 화면 예시",
-      "source": "딥카디오 제품 자료 · 인천 국산의료기기 교육훈련지원센터 게시",
+      "source": "딥카디오 제품 자료",
       "source_url": "https://kmdet.or.kr/exhibit/?op_idx=23&page_code=2EC789",
       "asset_url": "https://kmdet.or.kr/data/promo/23/20260805150557_06835503.png",
       "captured_at": "2026-12-14"
@@ -5889,7 +5889,7 @@
      {
       "file": "309-catalog-analysis.webp",
       "caption": "SmartECG-AF risk · 제조사 카탈로그의 심전도 분석 원리 설명",
-      "source": "딥카디오 SmartECG-AFrisk 카탈로그 · 인천 국산의료기기 교육훈련지원센터 게시",
+      "source": "딥카디오 SmartECG-AFrisk 카탈로그",
       "source_url": "https://kmdet.or.kr/common/promo/promo_file_down.php?op_idx=23",
       "asset_url": "https://kmdet.or.kr/common/promo/promo_file_down.php?op_idx=23",
       "pdf": "catalog/deepcardio_SmartECG-AFrisk_catalog.pdf",
@@ -5898,7 +5898,7 @@
      {
       "file": "309-catalog-workflow.webp",
       "caption": "SmartECG-AF risk · 제조사 카탈로그의 도입·검사 흐름 설명",
-      "source": "딥카디오 SmartECG-AFrisk 카탈로그 · 인천 국산의료기기 교육훈련지원센터 게시",
+      "source": "딥카디오 SmartECG-AFrisk 카탈로그",
       "source_url": "https://kmdet.or.kr/common/promo/promo_file_down.php?op_idx=23",
       "asset_url": "https://kmdet.or.kr/common/promo/promo_file_down.php?op_idx=23",
       "pdf": "catalog/deepcardio_SmartECG-AFrisk_catalog.pdf",
@@ -6205,7 +6205,7 @@
      {
       "file": "1-official.webp",
       "caption": "SmartECG-EF · 제조사 등록 자료의 분석 화면 예시",
-      "source": "딥카디오 제품 자료 · 인천 국산의료기기 교육훈련지원센터 게시",
+      "source": "딥카디오 제품 자료",
       "source_url": "https://kmdet.or.kr/exhibit/?op_idx=24&page_code=2EC789",
       "asset_url": "https://kmdet.or.kr/data/promo/24/20260805150845_16520594.png",
       "captured_at": "2026-12-14"
@@ -6213,7 +6213,7 @@
      {
       "file": "1-catalog-clinical.webp",
       "caption": "SmartECG-EF · 제조사 카탈로그의 진료과별 활용 설명 (제품 화면 아님)",
-      "source": "딥카디오 SmartECG-EF 카탈로그 · 인천 국산의료기기 교육훈련지원센터 게시",
+      "source": "딥카디오 SmartECG-EF 카탈로그",
       "source_url": "https://kmdet.or.kr/common/promo/promo_file_down.php?op_idx=24",
       "asset_url": "https://kmdet.or.kr/common/promo/promo_file_down.php?op_idx=24",
       "pdf": "catalog/deepcardio_SmartECG-EF_catalog.pdf",
@@ -6222,7 +6222,7 @@
      {
       "file": "1-catalog-workflow.webp",
       "caption": "SmartECG-EF · 제조사 카탈로그의 도입·검사 흐름 설명",
-      "source": "딥카디오 SmartECG-EF 카탈로그 · 인천 국산의료기기 교육훈련지원센터 게시",
+      "source": "딥카디오 SmartECG-EF 카탈로그",
       "source_url": "https://kmdet.or.kr/common/promo/promo_file_down.php?op_idx=24",
       "asset_url": "https://kmdet.or.kr/common/promo/promo_file_down.php?op_idx=24",
       "pdf": "catalog/deepcardio_SmartECG-EF_catalog.pdf",
