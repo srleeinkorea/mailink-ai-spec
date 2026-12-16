@@ -12,12 +12,49 @@ function ktBadges(p){
  if(/비해당/.test(p.regulatory.kr_status||''))return '<span class="reg-badge">의료기기 비해당</span>';
  return ['MFDS','CE','FDA'].map(k=>{const s=ktStatus(p,k);return `<span class="reg-badge ${s==='보유'?'held':s==='별도 품목'?'separate':''}" title="${k==='CE'&&s==='미확인'?'해당 제품의 인증 범위 미확인. 제조사 인증서만으로 보유로 표시하지 않습니다.':k==='FDA'&&s==='보유'?'공식 DB의 제품명·버전 기준. 현재 연동 버전과의 동일 여부는 상세 근거를 확인하세요.':''}">${k} · ${s}</span>`}).join('');
 }
-/* 같은 지표의 자료가 둘 이상이고 값이 다르면 지표 아래에 범위를 표시한다. */
-function ktTileRange(p,label){
- const key=(String(label).match(/^(AUROC|민감도|특이도)/)||[])[1],R=(p.evidence.range_data?.records||[]).filter(x=>x.metric===key);
- if(!key||!R.length)return '';
- const v=R.flatMap(x=>x.values),lo=Math.min(...v),hi=Math.max(...v),pct=key==='AUROC'?'':'%',n=new Set(R.map(x=>(x.url||x.source).split('#')[0])).size;
- return lo===hi?'':`<span class="m-range" title="확인된 자료 ${n}건의 최저~최고">범위 ${lo}~${hi}${pct}</span>`;
+/* Overview 범위 막대. 자료(논문·제출 임상자료·허가자료)마다 AI 단독 대표값 1개를 골라 집계했다.
+   제외: 의사+AI 병용값, 예후 예측, 하위군, 메타분석 통합값, 정상 배제 등 다른 용도의 기준점, 익명 제품.
+   [지표, 최저, 최고, 자료 수, 최저 출처, 최고 출처] */
+const KT_RANGE={
+ 768:[['AUROC',.714,.99,21,'코로나19 폐렴, RT-PCR 기준 (2020)','건강검진 10,285건, 폐암 10건'],['민감도',58.3,97,14,'응급실 폐렴 377명','비결핵 흉부 이상 517건'],['특이도',64.3,97.7,11,'파키스탄 결핵, 배양 기준','폐 조직검사 후 기흉 1,757명']],
+ 854:[['AUROC',.745,.959,12,'생검한 미세석회화 435건','한국·미국·영국 개발 검증'],['민감도',67.1,96.6,11,'한국 검진 89,855명','유방암 환자 123명 (암 환자만 포함)'],['특이도',75.6,96.3,10,'FDA 단독 성능 2,412건','홍콩 유증상 환자 398명']],
+ 9001:[['AUROC',.91,.939,4,'실제 검진 167,860건','FDA 단독 성능 3,277건'],['민감도',73,91.1,2,'실제 검진 167,860건','FDA 단독 성능 3,277건']],
+ 9004:[['AUROC',.985,.99,2,'시험 영상 200장','학회 초록'],['민감도',97.6,98,2,'학회 초록','간질성 폐질환'],['특이도',97.9,99,3,'학회 초록','시험 영상 200장 · 간질성 폐질환']],
+ 293:[['AUROC',.835,.939,2,'대만 33명','확증 임상 1,000장'],['민감도',81.3,100,3,'C4 병변 110건','대만 33명'],['특이도',52.6,80,3,'대만 33명','확증 임상 1,000장']],
+ 820:[['AUROC',.92,.976,2,'싱가포르 189명','검증 237명 (우측)'],['민감도',78,92.7,2,'수면장애 환자 74명','불확실한 파킨슨증 176명'],['특이도',66.7,81.9,2,'수면장애 환자 74명','불확실한 파킨슨증 176명']],
+ 309:[['AUROC',.75,.907,2,'초기 모델 외부 검증','확증 임상 964건'],['민감도',74.6,77,2,'확증 임상 964건','초기 모델 외부 검증'],['특이도',72,88.1,2,'초기 모델 외부 검증','확증 임상 964건']],
+ 493:[['AUROC',.967,.992,2,'실제 응급실 자료','외부 검증 49,841명'],['민감도',94.4,94.7,2,'외부 검증 49,841명','실제 응급실 자료'],['특이도',95.7,98.2,2,'실제 응급실 자료','외부 검증 49,841명']],
+ 941:[['민감도',91.4,95.2,3,'당뇨망막병증','황반변성'],['특이도',98.7,99.6,3,'녹내장','황반변성']],
+ 686:[['AUROC',.7,.713,2,'외부 검증 108,982명','개발 연구']],
+ 656:[['AUROC',.7,.765,2,'외부 검증 5,942건','개발 연구 128,181명']],
+ 531:[['AUROC',.912,.93,2,'공개 데이터셋','다기관 전향 평가']]
+};
+function ktRangeBars(p){
+ const R=KT_RANGE[p.id];if(!R)return '';
+ return `<div class="ktrg"><div class="ktrg-h">자료별 범위 (최저~최고)</div>${R.map(([m,lo,hi,n,a,b])=>{
+  const au=m==='AUROC',f=v=>au?(v<1?String(+v.toFixed(3)):'1.0'):v+'%',pos=v=>au?(v-.5)/.5*100:v;
+  const tip=`최저 ${f(lo)}: ${a}\n최고 ${f(hi)}: ${b}\n자료 ${n}건의 AI 단독 성능입니다. 대상·질환·기준이 서로 달라 제품 간 순위로 볼 수 없습니다.`;
+  return `<div class="ktrg-r gl" tabindex="0" data-tip-t="${m} 범위" data-tip="${esc(tip)}"><span>${m}</span><b>${f(lo)}</b><i><u style="left:${pos(lo).toFixed(1)}%;width:${Math.max(3,pos(hi)-pos(lo)).toFixed(1)}%"></u></i><b>${f(hi)}</b><em>${n}건</em></div>`;
+ }).join('')}</div>`;
+}
+/* 지표 이름과 실제 값을 쉬운 말로 푼다. */
+function ktExplain(k,v){
+ const N=(String(v).match(/\d+(?:\.\d+)?/g)||[]).map(Number),x=N[0],t=(f=n=>n)=>N.length>1&&/~/.test(v)?`${f(N[0])}~${f(N[1])}`:`${f(x)}`,R=n=>Math.round(n),c=n=>Math.round(100-n);
+ const cnt=()=>t(R),les=/병변/.test(k)?'병변':'경우';
+ if(/95% CI/.test(k))return '결과의 불확실성을 감안한 범위(95% 신뢰구간)의 가장 낮은 값입니다. 실제 성능이 이보다 낮을 가능성은 크지 않다는 뜻입니다.';
+ if(/AUROC/.test(k)){const a=N.length?N.map(n=>R(n*100)).join('·'):'';return `이상이 있는 경우와 없는 경우를 구분하는 능력입니다. 0.5는 우연, 1.0은 완벽한 구분입니다.${a?`\n${v}: 이상이 있는 쪽과 없는 쪽을 하나씩 뽑으면 100번 중 약 ${a}번 이상이 있는 쪽에 더 높은 점수를 줍니다.`:''}`;}
+ if(/민감도/.test(k))return `실제로 이상이 있는 ${les}를 AI가 찾아내는 비율입니다. 높을수록 놓침이 적습니다.\n${v}: 이상이 있는 ${les} 100건 중 ${x===100&&N.length<2?'':'약 '}${cnt()}건을 찾습니다.`;
+ if(/특이도/.test(k))return `실제로 이상이 없는 경우를 AI가 정상으로 판정하는 비율입니다. 높을수록 불필요한 추가 검사가 적습니다.\n${v}: 정상 100건 중 ${x===100&&N.length<2?'':'약 '}${cnt()}건을 정상으로 판정합니다.`;
+ if(/위양성률/.test(k))return `이상이 없는데 AI가 이상으로 표시하는 비율입니다(100 − 특이도). 낮을수록 좋습니다.\n${v}: 정상 100건 중 ${x===100&&N.length<2?'':'약 '}${cnt()}건을 이상으로 표시합니다.`;
+ if(/정확도/.test(k))return `정상과 이상을 합쳐 맞게 판정한 비율입니다. 대상 중 환자 비율에 따라 달라집니다.\n${v}: 100건 중 ${x===100&&N.length<2?'':'약 '}${cnt()}건을 맞게 판정합니다.`;
+ if(/NPV/.test(k))return `AI가 음성으로 판정했을 때 실제로도 음성일 확률(음성예측도)입니다. 질환이 드문 집단에서는 높게 나옵니다.\n${v}: 음성 판정 1,000건 중 약 ${R(x*10)}건이 실제 음성입니다.`;
+ if(/ICC/.test(k))return `AI와 사람의 측정값이 얼마나 일치하는지 나타냅니다. 1에 가까울수록 일치하며, 보통 0.9 이상이면 매우 높은 일치로 봅니다.`;
+ if(/κ/.test(k))return `우연히 일치할 가능성을 뺀 분류 일치도입니다. 1은 완전 일치, 0은 우연 수준이며, 보통 0.8을 넘으면 매우 높은 일치로 봅니다.`;
+ if(/MAE/.test(k))return `AI 값과 기준 값의 차이를 평균한 오차입니다. 낮을수록 정확합니다.\n${v}: 기준과 평균 ${v} 차이가 납니다.`;
+ if(/HR/.test(k))return `기준 집단과 비교한 사건 발생 위험의 비율(위험비)입니다. 1보다 크면 위험이 높습니다.\n${v}: 기준 집단의 약 ${v}배입니다. AI의 정확도를 뜻하는 값은 아닙니다.`;
+ if(/발생률비/.test(k))return `가장 위험한 집단의 발생률이 가장 낮은 집단의 몇 배인지 나타냅니다.\n${v}: 약 ${R(x)}배입니다.`;
+ if(/오즈비/.test(k))return `가장 위험한 집단과 가장 낮은 집단의 질환 오즈(있을 확률÷없을 확률)를 비교한 값입니다. 클수록 집단 구분이 뚜렷합니다.`;
+ return '';
 }
 /* Overview용 짧은 처리 시간. 조건·출처는 상세 페이지의 원문을 따른다. */
 function ktShortTime(v){
@@ -30,9 +67,14 @@ function ktMetrics(p){
  const m=M(p),f=p.technical.perf||{},tiles=f.tiles||[];
  if(!tiles.length)return '<p class="ius">공개 성능 수치 확인 필요</p>';
  const label=m.auroc_display;
- return `<div class="kt-metrics">${label?`<div><small>AUROC</small><b>${esc(label)}</b>${ktTileRange(p,'AUROC')}</div>`:''}${tiles.filter(x=>!label||!/^AUROC/.test(x.k)).map(x=>`<div><small>${ktText(x.k)}</small><b>${ktText(x.v)}</b><sup>${x.r||''}</sup>${/~/.test(x.v)?'':ktTileRange(p,x.k)}</div>`).join('')}</div>`;
+ return `<div class="kt-metrics">${label?`<div class="gl" tabindex="0" data-tip-t="AUROC" data-tip="${esc(ktExplain('AUROC',label))}"><small>AUROC</small><b>${esc(label)}</b></div>`:''}${tiles.filter(x=>!label||!/^AUROC/.test(x.k)).map(x=>{const e=ktExplain(x.k,x.v);return `<div${e?` class="gl" tabindex="0" data-tip-t="${ktText(x.k)}" data-tip="${esc(e)}"`:''}><small>${ktText(x.k)}</small><b>${ktText(x.v)}</b><sup>${x.r||''}</sup></div>`}).join('')}</div>`;
 }
-function ktMetricBasis(p){const x=p.technical.perf?.refs?.[0];return x?`<p class="ius metric-basis"><b>지표 기준</b> ${ktText(x.t)} · ${ktText(x.src)}</p>`:'';}
+/* Overview용: 보유는 채움, 없음은 흐린 테두리, 별도 품목은 점선. */
+function ktBadgesShort(p){
+ if(/비해당/.test(p.regulatory.kr_status||''))return '<span class="rg">의료기기 비해당</span>';
+ return ['MFDS','CE','FDA'].map(k=>{const s=ktStatus(p,k);return `<span class="rg ${s==='보유'?'on':s==='별도 품목'?'sep':''}" title="${k}: ${s==='별도 품목'?'이 제품이 아닌 별도 품목으로 허가됨':s}" aria-label="${k} ${s}">${k}</span>`}).join('');
+}
+function ktMetricBasis(p){const x=p.technical.perf?.refs?.[0];return x?`<p class="ius metric-basis" title="${ktText(x.t)} · ${ktText(x.src)}"><b>지표 기준</b> ${ktText(x.t)} · ${ktText(x.src)}</p>`:'';}
 function ktRanges(p){
  const data=p.evidence.range_data||{},R=data.records||[];
  if(!R.length)return `<p class="ius">자료별 범위: 확인 필요 · 출처와 평가 기준이 확인된 AI 단독 수치만 집계합니다.</p>`;
@@ -174,6 +216,10 @@ function ktTitleLink(s){const u=s.doi?'https://doi.org/'+s.doi:s.url;return u?`<
 function ktLimits(s){
  return [s.expert?ktText(s.expert):'',s.coi?`<span class="coi"><b>이해관계</b> ${ktText(s.coi)}</span>`:''].filter(Boolean).join('')||'<span class="spec-none">—</span>';
 }
+function ktNote(s,p){
+ const k=s.knowledge_ids?.study_id?s.knowledge_ids.study_id.slice(6,14):'NOID',N=window.KT_NOTES||{},v=N[k+'@'+p.id]||N[k];
+ return v?`<span class="sig"><b>의의</b> ${esc(v)}</span>`:'';
+}
 function ktSpecMore(b){
  const g=b.closest('tbody'),open=b.getAttribute('aria-expanded')!=='true';
  g.querySelectorAll('tr[data-extra]').forEach(x=>x.hidden=!open);b.setAttribute('aria-expanded',String(open));
@@ -182,12 +228,12 @@ function ktSpecMore(b){
 /* 논문 1편 = 1행. 제품 정보는 왼쪽 칸 하나로 병합한다. */
 function ktSpecGroup(p){
  const MAX=10,S=ktPapers(p),o=ktOther(p).length,f=ktSpecPerf(p),r=p.technical.perf?.refs?.[0],more=S.length-MAX;
- const row=(k,v)=>`<div><dt>${k}</dt><dd>${v||'<span class="spec-none">확인 필요</span>'}</dd></div>`,txt=v=>v?ktText(v):'';
+ const row=(k,v)=>`<div><dt>${/^(민감도|위양성률)$/.test(k)?`<span class="gl" tabindex="0" data-tip-t="${k}" data-tip="${esc(ktExplain(k,String(v).replace(/<small>.*?<\/small>/g,'').replace(/<[^>]+>/g,' ').trim().match(/^[\d.~]+%$/)?.[0]||'').replace(/\n:.*$/,''))}">${k}</span>`:k}</dt><dd>${v||'<span class="spec-none">확인 필요</span>'}</dd></div>`,txt=v=>v?ktText(v):'';
  const src=r?.url?` <a href="${esc(r.url)}" target="_blank" rel="noopener" title="${ktText(r.t)} · ${ktText(r.src)}">출처 ↗</a>`:'';
  const info=`<th scope="rowgroup" class="c-prod" rowspan="${Math.max(S.length,1)+(more>0?1:0)}"><div class="prod"><a class="prod-n" href="#/p/${esc(p.id)}">${esc(p.product)}</a><dl>${row('회사',vLink(p.vendor))}${row('입력',txt(p.general.input_data))}${row('대상',txt(p.technical.population))}${row('출력',txt(p.technical.output))}${row('민감도',f.sens)}${row('위양성률',f.fpr)}${f.other?row('기타 지표',f.other):''}${src?row('수치',src):''}${row('논문',S.length+'건')}</dl></div></th>`;
  if(!S.length)return `<tbody><tr>${info}<td colspan="7" class="spec-none">등록된 논문 없음${o?` · <a href="#/p/${esc(p.id)}">기타 자료 ${o}건 보기</a>`:''}</td></tr></tbody>`;
- return `<tbody>${S.map((s,i)=>`<tr${i>=MAX?' data-extra hidden':''}>${i?'':info}<td class="p-ti">${ktTitleLink(s)}</td><td>${ktJournal(s)}${ktJif(s)}</td><td class="p-yr">${s.year||'—'}</td><td class="p-ap">${ktAppraise(s)}</td><td>${ktText(s.n||s.subj||'확인 필요')}</td><td>${ktText(s.result||'확인 필요')}</td><td class="p-li">${ktLimits(s)}</td></tr>`).join('')}${more>0?`<tr class="spec-more"><td colspan="7"><button type="button" aria-expanded="false" data-n="${more}" onclick="ktSpecMore(this)">나머지 ${more}건 더 보기</button></td></tr>`:''}</tbody>`;
+ return `<tbody>${S.map((s,i)=>`<tr${i>=MAX?' data-extra hidden':''}>${i?'':info}<td class="p-ti">${ktTitleLink(s)}</td><td>${ktJournal(s)}${ktJif(s)}</td><td class="p-yr">${s.year||'—'}</td><td class="p-ap">${ktAppraise(s)}</td><td>${ktText(s.n||s.subj||'확인 필요')}</td><td>${ktText(s.result||'확인 필요')}${ktNote(s,p)}</td><td class="p-li">${ktLimits(s)}</td></tr>`).join('')}${more>0?`<tr class="spec-more"><td colspan="7"><button type="button" aria-expanded="false" data-n="${more}" onclick="ktSpecMore(this)">나머지 ${more}건 더 보기</button></td></tr>`:''}</tbody>`;
 }
 function resView(L){
- return `<div class="vertical-spec"><p class="ius spec-note">위양성률은 공개된 특이도로 계산한 값입니다(100 − 특이도). 제품마다 평가 대상과 기준이 달라 수치로 제품 간 우열을 비교할 수 없습니다.<br>평가: ○ 해당 · × 해당 없음 · – 미기재(연구 설계 문구와 제목 기준). IF는 출판사·학회가 공개한 2025년 값이며 연도가 다르면 표시했습니다. 저널 단위 지표로, 개별 논문의 질을 뜻하지 않습니다. 저널명에 마우스를 올리면 발행처, h-index, 전문가 등급(JUFO), MEDLINE 색인 여부가 나옵니다.</p><div class="spec-wrap"><table class="spec-table"><thead><tr>${[['제품','c-prod'],['논문명','p-ti'],['저널 · IF','p-jo'],['연도','p-yr'],['평가','p-ap'],['대상','p-n'],['주요 결과','p-re'],['한계점','p-li']].map(([t,c])=>`<th scope="col" class="${c}">${t}</th>`).join('')}</tr></thead>${L.map(ktSpecGroup).join('')}</table></div></div>`;
+ return `<div class="vertical-spec"><p class="ius spec-note">위양성률은 공개된 특이도로 계산한 값입니다(100 − 특이도). 제품마다 평가 대상과 기준이 달라 수치로 제품 간 우열을 비교할 수 없습니다.<br>평가: ○ 해당 · × 해당 없음 · – 미기재(연구 설계 문구와 제목 기준). IF는 출판사·학회가 공개한 2025년 값이며 연도가 다르면 표시했습니다. 저널 단위 지표로, 개별 논문의 질을 뜻하지 않습니다. 저널명에 마우스를 올리면 발행처, h-index, 전문가 등급(JUFO), MEDLINE 색인 여부가 나옵니다. 의의는 정리된 요약을 바탕으로 작성한 해석이며 저자의 결론과 다를 수 있습니다.</p><div class="spec-wrap"><table class="spec-table"><thead><tr>${[['제품','c-prod'],['논문명','p-ti'],['저널 · IF','p-jo'],['연도','p-yr'],['평가','p-ap'],['대상','p-n'],['주요 결과 · 의의','p-re'],['한계점','p-li']].map(([t,c])=>`<th scope="col" class="${c}">${t}</th>`).join('')}</tr></thead>${L.map(ktSpecGroup).join('')}</table></div></div>`;
 }
