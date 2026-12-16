@@ -5863,6 +5863,12 @@
    },
    "sources": [],
    "image": {
+    "catalog": {
+     "pdf": "catalog/deepcardio_SmartECG-AFrisk_catalog.pdf",
+     "title": "SmartECG-AFrisk 카탈로그",
+     "source": "딥카디오",
+     "source_url": "https://kmdet.or.kr/common/promo/promo_file_down.php?op_idx=23"
+    },
     "file": "viewer/deepcardio-af-risk-report.jpg",
     "caption": "심방세동 위험도 리포트",
     "source": "maiLink",
@@ -5884,24 +5890,6 @@
       "source": "딥카디오 제품 자료",
       "source_url": "https://kmdet.or.kr/exhibit/?op_idx=23&page_code=2EC789",
       "asset_url": "https://kmdet.or.kr/data/promo/23/20260805150557_06835503.png",
-      "captured_at": "2026-12-14"
-     },
-     {
-      "file": "309-catalog-analysis.webp",
-      "caption": "SmartECG-AF risk · 제조사 카탈로그의 심전도 분석 원리 설명",
-      "source": "딥카디오 SmartECG-AFrisk 카탈로그",
-      "source_url": "https://kmdet.or.kr/common/promo/promo_file_down.php?op_idx=23",
-      "asset_url": "https://kmdet.or.kr/common/promo/promo_file_down.php?op_idx=23",
-      "pdf": "catalog/deepcardio_SmartECG-AFrisk_catalog.pdf",
-      "captured_at": "2026-12-14"
-     },
-     {
-      "file": "309-catalog-workflow.webp",
-      "caption": "SmartECG-AF risk · 제조사 카탈로그의 도입·검사 흐름 설명",
-      "source": "딥카디오 SmartECG-AFrisk 카탈로그",
-      "source_url": "https://kmdet.or.kr/common/promo/promo_file_down.php?op_idx=23",
-      "asset_url": "https://kmdet.or.kr/common/promo/promo_file_down.php?op_idx=23",
-      "pdf": "catalog/deepcardio_SmartECG-AFrisk_catalog.pdf",
       "captured_at": "2026-12-14"
      }
     ]
@@ -6187,6 +6175,12 @@
    },
    "sources": [],
    "image": {
+    "catalog": {
+     "pdf": "catalog/deepcardio_SmartECG-EF_catalog.pdf",
+     "title": "SmartECG-EF 카탈로그",
+     "source": "딥카디오",
+     "source_url": "https://kmdet.or.kr/common/promo/promo_file_down.php?op_idx=24"
+    },
     "file": "viewer/deepcardio-ef-report.jpg",
     "caption": "심전도 분석과 심기능 저하 위험도 리포트",
     "source": "maiLink",
@@ -6208,24 +6202,6 @@
       "source": "딥카디오 제품 자료",
       "source_url": "https://kmdet.or.kr/exhibit/?op_idx=24&page_code=2EC789",
       "asset_url": "https://kmdet.or.kr/data/promo/24/20260805150845_16520594.png",
-      "captured_at": "2026-12-14"
-     },
-     {
-      "file": "1-catalog-clinical.webp",
-      "caption": "SmartECG-EF · 제조사 카탈로그의 진료과별 활용 설명 (제품 화면 아님)",
-      "source": "딥카디오 SmartECG-EF 카탈로그",
-      "source_url": "https://kmdet.or.kr/common/promo/promo_file_down.php?op_idx=24",
-      "asset_url": "https://kmdet.or.kr/common/promo/promo_file_down.php?op_idx=24",
-      "pdf": "catalog/deepcardio_SmartECG-EF_catalog.pdf",
-      "captured_at": "2026-12-14"
-     },
-     {
-      "file": "1-catalog-workflow.webp",
-      "caption": "SmartECG-EF · 제조사 카탈로그의 도입·검사 흐름 설명",
-      "source": "딥카디오 SmartECG-EF 카탈로그",
-      "source_url": "https://kmdet.or.kr/common/promo/promo_file_down.php?op_idx=24",
-      "asset_url": "https://kmdet.or.kr/common/promo/promo_file_down.php?op_idx=24",
-      "pdf": "catalog/deepcardio_SmartECG-EF_catalog.pdf",
       "captured_at": "2026-12-14"
      }
     ]
