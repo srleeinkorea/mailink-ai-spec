@@ -962,10 +962,10 @@
 '531':
   update:
     'REMEDIS: A Clinical AI Framework for Retinal Disease Diagnosis with Explainable Fundus Image Analysis':
-      expert: 공저자 소속과 제품명이 공개 초록에 없어 닥터아이 X-EYE와 동일 시스템인지 제조사 확인이 필요합니다.
+      expert: 원문 확인 결과 저자 전원 파이헬스케어 소속이며 대상 질환 4종이 같지만, 논문에 제품명(X-EYE)·버전 기재가 없어 동일 시스템 여부는 제조사 확인이 필요합니다. 대상자 수·기관 수도 적혀 있지 않습니다.
   set:
     evidence:
-      headline: 국내 다기관 전향적 임상 평가를 수행한 것으로 보고되었으며, 평균 AUC 0.93, 민감도 89%, 특이도 87%의 성능 확인. AI가 분석 과정에서 주목한 영역을 시각적으로 표시하여 의료진의 판독 및 의사결정을 지원하는 시스템 구축 (AAAI 2026 REMEDIS, 제품 동일성 확인 필요)
+      headline: 국내 다기관 전향적 임상 평가를 수행한 것으로 보고되었으며, 평균 AUC 0.93, 민감도 89%, 특이도 87%의 성능 확인. AI가 분석 과정에서 주목한 영역을 시각적으로 표시하여 의료진의 판독 및 의사결정을 지원하는 시스템 구축 (AAAI 2026 REMEDIS 본문 Table 1 · 제조사 저자 연구, 논문에 제품명 미기재)
     general:
       disease: 당뇨병성 망막병증, 황반변성, 녹내장, 망막앞막
       task: 안저 영상 기반 4개 안질환 유무 판별
@@ -973,8 +973,8 @@
       training_n: 안저 영상 약 100만 장
       limits:
         training: 제조사 발표. 독립 검증 없음
-        algorithm: REMEDIS 논문 기준. 제품과 같은 시스템인지 미확인
-        deployment: REMEDIS 논문 기준. 제품과 같은 시스템인지 미확인
+        algorithm: REMEDIS 논문(제조사 저자) 기준. 논문에 제품명 미기재로 제품과 같은 시스템인지 미확인
+        deployment: REMEDIS 논문(제조사 저자) 기준. 논문에 제품명 미기재로 제품과 같은 시스템인지 미확인
       algorithm:
         v: Swin-Large 기반 다중 질환 분류 + Grad-CAM 시각화
         src: 논문 (AAAI 2026, REMEDIS)

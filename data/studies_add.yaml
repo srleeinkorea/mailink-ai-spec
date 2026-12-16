@@ -1611,10 +1611,12 @@
     venue: Proceedings of the AAAI Conference on Artificial Intelligence (AAAI 2026, IAAI 트랙)
     year: 2026
     doi: 10.1609/aaai.v40i47.41470
-    design: 전향 · 다기관 · IRB 승인 실사용 임상 평가 (학회 논문)
-    result: '4대 망막질환(황반변성·당뇨망막병증·망막앞막·녹내장) 평균 AUC 0.94 초과, 전문의 진단과 높은 일치'
-    plain: 안저 사진으로 황반변성·당뇨망막병증·망막앞막·녹내장 4가지 망막질환을 자동 판별하는 클라우드(SaaS) AI 체계를 개발하고, 여러 병원에서 전향적으로 평가했습니다. 4개 질환 평균 AUC는 0.94를 넘었고 전문의 진단과 잘 일치했습니다. 판독 근거는 Grad-CAM 히트맵으로 표시합니다.
-    expert: 'Swin-Large 기반 다질환 분류, Youden 지수로 질환별 임계값 설정. 학회 논문(AAAI IAAI 트랙)으로 질환별 AUC·민감도·특이도와 대상자 수는 초록에 없음. 저자 전원 제조사 소속(이해상충). 대상 질환 4종이 식약처 허가 사용목적과 같으나 논문에 상용 제품명(X-EYE)·버전 명시 여부는 원문 확인 필요'
+    design: 전향 · 다기관 · IRB 승인 1차 의료기관 임상 평가 (학회 논문, 대상자 수 미기재)
+    result: '4대 망막질환 평균 AUC 0.93 · 민감도 0.89 · 특이도 0.87 · 정확도 0.88 (본문 Table 1). 초록은 평균 AUC 0.94 초과'
+    fulltext: '2026-12-16'
+    plain: 안저 사진으로 황반변성·당뇨망막병증·망막앞막·녹내장 4가지 망막질환을 자동 판별하는 클라우드(SaaS) AI 체계를 개발하고, 여러 병원에서 전향적으로 평가했습니다. 본문 표 기준 4개 질환 평균 AUC 0.93, 민감도 0.89, 특이도 0.87이며(초록은 0.94 초과로 기재), 전문의 진단과 잘 일치했다고 보고했습니다. 판독 근거는 Grad-CAM 히트맵으로 표시합니다.
+    expert: 'Swin-Large 기반 다질환 분류, Youden 지수로 질환별 임계값 설정. 원문 확인 결과 대상자 수·기관 수·신뢰구간 미기재. 저자 전원 제조사(파이헬스케어) 소속(이해상충). 대상 질환 4종이 식약처 허가 사용목적과 같으나 논문에 상용 제품명(X-EYE)·버전 기재 없음'
+    coi: 저자 4명 전원 파이헬스케어 소속 (1명 고려대 겸직)
     url: https://doi.org/10.1609/aaai.v40i47.41470
     vendor_list: 파이헬스케어
   - title: Disentangling Co-Occurring Retinal Pathologies With Saliency-Guided Sparse Expert Routing
