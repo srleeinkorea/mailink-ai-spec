@@ -3925,6 +3925,98 @@
    ],
    "cite": "Sebastian J et al., IJTLD open 2024",
    "url": "https://europepmc.org/article/PMC/PMC11636493"
+  },
+  "10.1186/s43055-024-01353-5": {
+   "pmcid": null,
+   "license": "cc by 4.0",
+   "oa": true,
+   "figs": [
+    {
+     "label": "Fig. 1",
+     "title": "",
+     "caption": "Flow chart of the study population selection of eligible and excluded cases",
+     "img": "https://media.springernature.com/lw900/springer-static/image/art%3A10.1186%2Fs43055-024-01353-5/MediaObjects/43055_2024_1353_Fig1_HTML.png"
+    },
+    {
+     "label": "Fig. 2",
+     "title": "",
+     "caption": "Right breast multicentric invasive ductal carcinoma grade II was overlooked by the radiologist and AI in the primary screening mammogram and detected by only by the radiologist in the annual follow-up mammogram. A Screening digital mammogram revealed right breast upper outer asymmetry (arrow) that represented no markings by in AI-MMG four view image ( B ). On recall, the abnormality was diagnosed as prominent glandular tissue by complementary ultrasound examination and recommended for annual mammographic follow-up. C Follow-up digital mammogram showed upper outer suspicious mass in place of the previously detected asymmetry and another deep central tiny area of distortion (arrows). D AI-MMG …",
+     "img": "https://media.springernature.com/lw900/springer-static/image/art%3A10.1186%2Fs43055-024-01353-5/MediaObjects/43055_2024_1353_Fig2_HTML.jpg"
+    },
+    {
+     "label": "Fig. 3",
+     "title": "",
+     "caption": "A Right breast carcinoma was overlooked by the radiologist and presented as a deeply seated lobulated mass (arrow) that, on recall, was found to be a cluster of simple cysts. B AI-scanned mammograms marked the carcinoma with a precision of 75%. Double reading with AI prevented a delay in diagnosis and, consequently, treatment of the patient, which will potentially be subjected to an altered and unsuitable prognosis",
+     "img": "https://media.springernature.com/lw900/springer-static/image/art%3A10.1186%2Fs43055-024-01353-5/MediaObjects/43055_2024_1353_Fig3_HTML.jpg"
+    },
+    {
+     "label": "Fig. 4",
+     "title": "",
+     "caption": "Right breast deeply seated early invasive ductal carcinoma in a 49-year-old female A . Four-view digital mammogram displayed upper inner tiny area of distortion partly obscured by glandular tissue and was missed by the radiologist. B The carcinoma was easily targeted by the algorithm in ( B ), assigned a very high “probably cancer” scoring percentage of 96%",
+     "img": "https://media.springernature.com/lw900/springer-static/image/art%3A10.1186%2Fs43055-024-01353-5/MediaObjects/43055_2024_1353_Fig4_HTML.jpg"
+    },
+    {
+     "label": "Fig. 5",
+     "title": "",
+     "caption": "Screening mammogram of a 52-year-old female. The left breast lower inner suspicious lesion (arrow) proved to be proliferative fibrocystic disease and usual ductal hyperplasia (UDH). A A four-image mammogram showed a left lower inner tiny indistinct lesion (arrow) at the pre-mammary fat with calcific foci. B AI-scanned four images; a mammogram marked the left suspicious lesion and gave it a score of 17% (probably non-cancer). C and D Magnification view of the left breast lesion of concern, cranio-caudal ( C ) and medio-lateral oblique ( D ). E: A stereotactic biopsy of the left breast lesion proved to be benign pathology with no evidence of malignancy. Note that the AI marked two areas at the…",
+     "img": "https://media.springernature.com/lw900/springer-static/image/art%3A10.1186%2Fs43055-024-01353-5/MediaObjects/43055_2024_1353_Fig5_HTML.jpg"
+    },
+    {
+     "label": "Fig. 6",
+     "title": "",
+     "caption": "Right breast upper outer invasive ductal carcinoma grade II-associated DCIS component 5% solid type in a 55-year-old female (ACR b). A A screening mammogram displayed a suspicious cluster of coarse heterogeneous microcalcifications (arrow). B The low AI scoring percentage of 11% for the lesion of concern (i.e., probably non-cancer). C Magnification view of the microcalcific cluster. D Ultrasound of the calcific cluster showed an indistinct soft tissue non-mass with calcifications, which confirmed the suggestion of suspicion for the radiologist and warranted a biopsy",
+     "img": "https://media.springernature.com/lw900/springer-static/image/art%3A10.1186%2Fs43055-024-01353-5/MediaObjects/43055_2024_1353_Fig6_HTML.jpg"
+    },
+    {
+     "label": "Fig. 7",
+     "title": "",
+     "caption": "Left breast invasive ductal carcinoma in a 54-year-old female with dense breast (ACR c). A Bilateral breast diseases; right lower inner asymmetry and left upper outer mass were seen on the digital mammogram. B AI marked the left breast mass with a score of less than 50%, although it fulfilled the criteria of malignancy on the mammogram for the radiologist. C Contrast-enhanced mammogram: the left breast showed malignant-looking upper outer mass, non-mass enhancement, and lower inner focus (multicentric distribution arrows). N.B., the right breast asymmetry was correlated on ultrasound with a simple cyst.",
+     "img": "https://media.springernature.com/lw900/springer-static/image/art%3A10.1186%2Fs43055-024-01353-5/MediaObjects/43055_2024_1353_Fig7_HTML.jpg"
+    },
+    {
+     "label": "Fig. 8",
+     "title": "",
+     "caption": "A postmenopausal 63-year-old female, whose first screening mammogram was in 2017, showed right breast lower inner asymmetry with grouped macrocalcifications, and on recall ultrasound, she displayed clustered microcysts. A A digital mammogram in 2021 showed the previously reported right lower inner asymmetry (arrow). B A high AI score of 67%, which implied probably cancer and required recalling the patient for an ultrasound and biopsy. On recall, C digital breast tomosynthesis examination showed benign features of lobulated contour and macrocalcifications (arrow), and D the ultrasound images presented a focal area of adenosis and grouped cysts. There were no suspicious features that warranted…",
+     "img": "https://media.springernature.com/lw900/springer-static/image/art%3A10.1186%2Fs43055-024-01353-5/MediaObjects/43055_2024_1353_Fig8_HTML.jpg"
+    }
+   ],
+   "cite": "Mansour et al., Egyptian Journal of Radiology and Nuclear Medicine 2024",
+   "url": "https://doi.org/10.1186/s43055-024-01353-5",
+   "source": "SpringerOpen"
+  },
+  "10.1186/s43055-022-00868-z": {
+   "pmcid": null,
+   "license": "cc by 4.0",
+   "oa": true,
+   "figs": [
+    {
+     "label": "Fig. 1",
+     "title": "",
+     "caption": "Screening mammogram of a 60-year-old female patient. A Digital mammography cranio-caudal views of both breasts. Left breast upper outer focal area of increased density and distortion (arrow). B AI heatmap showed left breast upper outer high intense color hue of 91% score of malignancy suspicion. C On ultrasound, a small indistinct solid mass was detected. Wire localization and excision biopsy revealed IDC. Localization of the disease was more feasible by the aid of the AI and the suspicion of malignancy was confirmed",
+     "img": "https://media.springernature.com/lw900/springer-static/image/art%3A10.1186%2Fs43055-022-00868-z/MediaObjects/43055_2022_868_Fig1_HTML.jpg"
+    },
+    {
+     "label": "Fig. 2",
+     "title": "",
+     "caption": "A 43-year-old female patient presenting with mastalgia. A , B Digital mammography in cranio-audal and mediolateral oblique views respectively of both breasts. They show extremely dense breasts (ACR d) with asymmetries and subtle distortions (arrows). C AI: showing right breast large UOQ suspicious area with 92% score of malignancy. The left breast also shows UOQ as well as retro areolar suspicious areas, with 89% score of malignancy. Both breast lesions elicit red and green heat maps which reflected high probability of malignancy on the color-coded scale. Ultrasound guided True-cut biopsy was performed and revealed bilateral ILC. In this case AI was able to illustrate the disease bilateralit…",
+     "img": "https://media.springernature.com/lw900/springer-static/image/art%3A10.1186%2Fs43055-022-00868-z/MediaObjects/43055_2022_868_Fig2_HTML.jpg"
+    },
+    {
+     "label": "Fig. 3",
+     "title": "",
+     "caption": "A 58-year-old female patient with left breast proved micropapillary carcinoma. A Digital mammography of the left breast. There is focal large circumscribed mass in the lower inner quadrant and related indistinct asymmetrical densities. B Ultrasound image showed purely solid mass. C Contrast enhnaced mammogram of the left breast showed rim enhancement of the mass suggestive of being malignant and suspicious enhancment of the related asymmetries (i.e. likely multifocal carcinoma). D AI- scanned four images mammogram that represent high intensity red color hue that involved the mass and the nearby minions comparable to the features at the contrast enhanced mammogram with definite cancer suggest…",
+     "img": "https://media.springernature.com/lw900/springer-static/image/art%3A10.1186%2Fs43055-022-00868-z/MediaObjects/43055_2022_868_Fig3_HTML.jpg"
+    },
+    {
+     "label": "Fig. 4",
+     "title": "",
+     "caption": "Screening mammogram of a 45-year-old female patient with left breast proved invasive ductal carcinoma. A Digital mammography medio-lateral and cranio-caudal views of both breasts. There is a left breast axillary tail tiny lobulated mass (arrow). B AI- scanned four images mammogram that showed no color demarcation and “Low” scoring percentage. C Ultrasound image showed tiny lobulated solid mass in plane with the breast tissue. The detected left breast mass showed no suspicion of malignancy and was false negative by the sono-mammogram and AI",
+     "img": "https://media.springernature.com/lw900/springer-static/image/art%3A10.1186%2Fs43055-022-00868-z/MediaObjects/43055_2022_868_Fig4_HTML.jpg"
+    }
+   ],
+   "cite": "Raafat et al., Egyptian Journal of Radiology and Nuclear Medicine 2022",
+   "url": "https://doi.org/10.1186/s43055-022-00868-z",
+   "source": "SpringerOpen"
   }
  },
  "image_source": "PMC Article Datasets (AWS Open Data, pmc-oa-opendata)"
