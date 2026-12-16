@@ -5818,7 +5818,7 @@
     ]
    },
    "technical": {
-    "input_format": "정상동율동 표준 12유도 심전도 (식약처 허가사항) · 8개 리드(I, II, V1~V6) 사용 (식약처 작용원리) · XML 원시 심전도 데이터 (신의료기술평가 신청자료 · DEEP-AF 2026 연구 기준) · 리드별 10초 신호 (AIAFib 2023 연구 기준)",
+    "input_format": "정상동율동 표준 12유도 심전도 10초 · 8개 리드(I, II, V1~V6) 사용 (식약처 허가사항 '작용원리') · XML 파일 업로드 (신의료기술평가 신청자료 · DEEP-AF 2026 연구)",
     "output": "발작성 심방세동 잠재 확률(%) (식약처 허가사항 기준)",
     "output_format": null,
     "processing_time": null,
@@ -5835,19 +5835,44 @@
     },
     "algorithm": [
      {
-      "v": "순환신경망(RNN) 인공지능 알고리즘 · 양방향(Bi-directional) 학습 · 8개 리드(I, II, V1~V6) 시계열 분석 — 허가 제품(제허 24-22호, 모델명 SmartECG-AF). 허가사항에 'LSTM'·'Ensemble' 표기 없음",
-      "src": "식약처 허가사항 '사용목적·작용원리' (제허 24-22호) · 신의료기술평가보고서 PV-2024-2 표 1.2 인용",
+      "tag": "허가 제품 · 현행 식약처 허가사항",
+      "v": "인공지능 알고리즘(RNN) 기반 딥러닝 · 지도학습 — 10초 심전도에서 심장 박동(QRS)을 하나씩 찾아 8개 리드(I, II, V1~V6) 신호로 분석하고 발작성 심방세동 점수(PAF score)를 산출",
+      "src": "식약처 허가사항 '사용목적'(RNN 표기)·'모양 및 구조 – 작용원리'(Deep Neural Network·지도학습 표기) (제허 24-22호 · 의료기기안심책방 2026-12-16 조회)",
+      "pdf": "mfds/309_24-22_mechanism.pdf"
+     },
+     {
+      "tag": "허가 제품 · 2024 평가보고서 인용본",
+      "v": "순환신경망(RNN) · 양방향(Bi-directional) 학습 — '양방향' 설명은 이 인용본에만 있고 현행 작용원리 문서에는 없음",
+      "src": "신의료기술평가보고서 PV-2024-2 표 1.2 (원 출처 표기 '식약처 의료기기전자민원창구')",
       "url": "hta/NECA_PV-2024-2.pdf#page=9"
      },
      {
-      "v": "Bidirectional LSTM (Bi-LSTM) 기반 딥러닝 · Ensemble · Supervised Learning — 2026 DEEP-AF 연구 모델 (허가 버전 V1.0.X와 같은 버전인지 미확인). 'Supervised Learning'은 원문 용어가 아니라 '의사 판정 라벨로 학습' 기술에 근거한 표기",
-      "src": "Heart Rhythm O2 2026 (DEEP-AF 프로토콜) · Methods 'AI-ECG algorithm'·'Model architecture and training'·'Validation and performance', Figure 1",
-      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13700359/"
+      "tag": "연구 모델 · 허가 버전과 같은지 미확인",
+      "v": "양방향 LSTM(Bi-LSTM) · 앙상블 — 제조사 연구진의 임상시험·연구 계획서에 기재된 모델",
+      "links": [
+       {
+        "t": "DEEP-AF 계획서 (Heart Rhythm O2 2026) Methods·Figure 1",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13700359/"
+       },
+       {
+        "t": "AIAFib 계획서 (Front Cardiovasc Med 2023) Methods 2.1",
+        "url": "https://doi.org/10.3389/fcvm.2023.1258167"
+       }
+      ]
+     }
+    ],
+    "mechanism_docs": [
+     {
+      "title": "현행 식약처 허가사항 '모양 및 구조 – 작용원리' (의료기기안심책방, 2026-12-16 조회)",
+      "pdf": "mfds/309_24-22_mechanism.pdf",
+      "text": "본 심전도분석소프트웨어는 12리드 심전도 측정 장치에서 만들어진 환자의 심전도 데이터를 전송받아 8개 리드 (I, II, V1, V2, V3, V4, V5, V6)의 데이터를 활용하여 정상동율동 (Normal sinus rhythm)에서 발작성 심방세동(Paroxysmal Atrial Fibrillation)의 선제적 감별(Screen)을 위해 사용되는 의료기기이다. 심전도는 심장의 전기적 활성을 전압 변화량으로 측정하여 나타내는 그래프이다.\n본 제품은 딥러닝을 활용하여 심전도를 학습시켰다. 본 알고리즘은 심전도 중 관심 영역 리듬에 특화하여 학습을 진행하였고, 이를 기반하여 지도학습을 통해 발작성 심방세동 환자의 정상 심전도(PAF-NSR)와 일반 건강 성인의 정상 심전도(healthy-NSR)로 구분하여 학습하였다.\n본 제품의 구성은 기본적으로 데이터 입력 모듈, 데이터 전처리 모듈, 추론 모듈, 출력 모듈 등으로 구성되어 있으며, 각 모듈은 다음과 같은 세부 모듈들로 구성된다.\n1) 데이터 입력 모듈: 심전도 데이터(10초간 측정)를 정형화된 SQL DB로 업로드하는 모듈 · SQL DB로부터 분석 대상 환자 데이터를 읽어오는 모듈\n2) 데이터 전처리 모듈: 환자의 움직임으로 인해 발생된 파형의 전역적 변형을 보정하기 위한 De-trending 모듈 · Pan Tompkins QRS detector를 이용한 단일 wave 추출 모듈 (일반적으로 약 10초간 측정 시 10~15개의 wave 추출) · 단일 Wave 별 관심 영역 추출모듈\n3) 추론모듈: 추출된 관심영역 신호기반 8 채널 데이터를 Deep Neural Network에 입력하여 추론 수행하고, 출력값은 PAF score 및 Healthy normal score로 구성됨 · PAF score를 출력모듈로 전송\n4) 출력모듈: 추론 모듈에서 계산된 지표를 출력모듈로 전송",
+      "note": "원문의 글머리 기호는 ' · '로, 줄바꿈은 문단 단위로 정리함. 문구는 원문 그대로"
      },
      {
-      "v": "Bi-LSTM 사용 — 2023 AIAFib 다기관 후향 연구 계획서의 SmartECG-AF® 분석 방법. 같은 계획서의 CNN·softmax·CAM은 상용 제품 적용이 확인되지 않아 명세에 넣지 않음",
-      "src": "Front Cardiovasc Med 2023 (AIAFib 프로토콜) · Methods 2.1 'Study design and the AI modeling process', Figure 1",
-      "url": "https://doi.org/10.3389/fcvm.2023.1258167"
+      "title": "신의료기술평가보고서 PV-2024-2 표 1.2가 인용한 작용원리 (2024, 출처 표기 '식품의약품안전처 의료기기전자민원창구 홈페이지')",
+      "url": "hta/NECA_PV-2024-2.pdf#page=9",
+      "text": "본 심전도분석소프트웨어는 12리드 심전도측정장치에서 만들어진 환자의 데이터를 전송받아 8개 리드 (I, II, V1, V2, V3, V4, V5, V6)의 데이터를 활용하여 정상동율동(Normal sinus rithm)에서 발작성 심방세동(Paroxysmal Atrial Fibrillation, KCD-code; I48.0)의 선제적 감별(Screen)을 위해 사용되는 의료기기임\n- 발작성 심방세동을 진단하기 위한 알고리즘은 순환신경망(Recurrent Neural network, RNN)을 활용하여 시계열적 심전도를 학습시킴\n- 심전도는 심장의 전기적 활성을 전압 변화량으로 측정하여 나타내는 그래프이며, 이중방향성(Bi-directional) 연결을 통해 심전도를 정방향 및 역방향으로도 학습시켜 RNN의 단점을 보완함",
+      "note": "보고서 원문 표기 그대로 옮김('rithm' 포함). 같은 표의 사용목적에도 '인공지능 알고리즘(RNN)'으로 적혀 있음"
      }
     ],
     "mfds_names": {
@@ -5884,10 +5909,11 @@
     "training_data": "허가 제품에 쓰인 최종 학습 데이터 규모는 공개되지 않음",
     "limits": {
      "training": "허가 버전(V1.0.X)의 최종 학습 데이터 규모는 공개되지 않음. 2021년 초기 모델(Sci Rep)과 2026년 연구 모델(DEEP-AF)은 규모·수집 기간이 서로 다르며, 어느 쪽이 허가 버전인지 공개 자료로 확인되지 않음",
-     "mfds_perf": "허가를 위한 최소 기준이며 실제 성능값이 아님"
+     "mfds_perf": "허가를 위한 최소 기준이며 실제 성능값이 아님",
+     "algorithm": "현행 작용원리 문서는 'Deep Neural Network'로, 사용목적과 2024년 평가보고서 인용본은 'RNN'으로 적혀 있음. '양방향(Bi-directional)' 설명은 2024 인용본에만 있음. 문서가 바뀐 시점과 경위는 공개 자료로 확인되지 않음"
     },
     "training_asof": "초기 모델 2015-03~2019-03 수집 (Sci Rep 2021) · 2026 연구 모델 2005~2025 수집 (DEEP-AF)",
-    "algorithm_easy": "심전도 파형을 시간 순서에 따라 양방향(앞→뒤, 뒤→앞)으로 분석하여, 정상 심전도에서도 발작성 심방세동과 관련된 미세한 신호 특징을 찾아냅니다."
+    "algorithm_easy": "10초 심전도에서 심장 박동을 하나씩 찾아 잘라낸 뒤, 8개 리드의 박동 신호를 딥러닝 모델에 넣어 '발작성 심방세동 환자의 정상 심전도'와 '건강한 사람의 정상 심전도' 중 어느 쪽에 가까운지 점수로 계산합니다."
    },
    "market": {
     "on_market_since": null
