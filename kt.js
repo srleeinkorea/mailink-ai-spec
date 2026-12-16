@@ -69,10 +69,20 @@ function ktMetrics(p){
  const label=m.auroc_display;
  return `<div class="kt-metrics">${label?`<div class="gl" tabindex="0" data-tip-t="AUROC" data-tip="${esc(ktExplain('AUROC',label))}"><small>AUROC</small><b>${esc(label)}</b></div>`:''}${tiles.filter(x=>!label||!/^AUROC/.test(x.k)).map(x=>{const e=ktExplain(x.k,x.v);return `<div${e?` class="gl" tabindex="0" data-tip-t="${ktText(x.k)}" data-tip="${esc(e)}"`:''}><small>${ktText(x.k)}</small><b>${ktText(x.v)}</b><sup>${x.r||''}</sup></div>`}).join('')}</div>`;
 }
-/* Overview용: 보유는 채움, 없음은 흐린 테두리, 별도 품목은 점선. */
+/* Overview용 허가 배지. 보유는 채움, 근거 없음은 흐린 테두리.
+   별도 품목 허가(!): 같은 제품 계열인데 허가 기능·모델이 다르면 채움+!, 같은 회사의 다른 제품이면 테두리+!. */
+const KT_FDA_OTHER_PRODUCT=new Set(['936','820']);
 function ktBadgesShort(p){
- if(/비해당/.test(p.regulatory.kr_status||''))return '<span class="rg">의료기기 비해당</span>';
- return ['MFDS','CE','FDA'].map(k=>{const s=ktStatus(p,k);return `<span class="rg ${s==='보유'?'on':s==='별도 품목'?'sep':''}" title="${k}: ${s==='별도 품목'?'이 제품이 아닌 별도 품목으로 허가됨':s}" aria-label="${k} ${s}">${k}</span>`}).join('');
+ const r=p.regulatory;if(/비해당/.test(r.kr_status||''))return '<span class="rg">의료기기 비해당</span>';
+ const reg=r.official_registry||{},ds=x=>`${x.number} · ${x.device}${x.decision_date?` (${x.decision_date})`:''}${x.scope?`\n  범위: ${x.scope}`:''}`;
+ const b=(k,cls,warn,t,tip)=>`<span class="rg gl ${cls}" tabindex="0" data-tip-t="${esc(t)}" data-tip="${esc(tip)}">${k}${warn?'<i class="warn" aria-label="확인 필요">!</i>':''}</span>`;
+ const kr=ktStatus(p,'MFDS')==='보유',F=reg.fda?.records||[],own=F.filter(x=>x.relation!=='separate_product'),sep=F.filter(x=>x.relation==='separate_product'),ce=ktStatus(p,'CE'),cr=reg.ce?.records||[];
+ const other=KT_FDA_OTHER_PRODUCT.has(String(p.id));
+ const fda=own.length?b('FDA','on',false,'FDA 허가',own.map(ds).join('\n')+(sep.length?'\n별도 품목: '+sep.map(ds).join('\n'):''))
+  :sep.length?b('FDA',other?'sep':'on',true,other?'FDA: 같은 회사의 다른 제품이 허가됨':'FDA 허가 있음 · 연동 제품과 범위가 다름',sep.map(ds).join('\n')+(other?'\n연동 제품 자체의 FDA 허가는 확인되지 않았습니다.':'\n연동 제품의 기능 전체가 허가된 것은 아닙니다.'))
+  :b('FDA','',false,'FDA','공식 등록 근거를 확인하지 못했습니다. 미허가로 확정한 것은 아닙니다.');
+ return b('MFDS',kr?'on':'',false,kr?`식약처 ${r.kr_status||''}`:'식약처',kr?(r.mfds||'보유'):'허가·인증·신고 근거를 확인하지 못했습니다.')
+  +b('CE',ce==='보유'?'on':'',false,'CE',ce==='보유'?cr.filter(x=>x.product_match).map(x=>`${x.number} · ${x.holder}`).join('\n'):cr.length?`제조사 인증서(${cr[0].number})는 확인했으나, 이 제품이 인증 범위에 포함되는지는 확인되지 않았습니다.`:'공식 인증서 근거를 확인하지 못했습니다. 미보유로 확정한 것은 아닙니다.')+fda;
 }
 function ktMetricBasis(p){const x=p.technical.perf?.refs?.[0];return x?`<p class="ius metric-basis" title="${ktText(x.t)} · ${ktText(x.src)}"><b>지표 기준</b> ${ktText(x.t)} · ${ktText(x.src)}</p>`:'';}
 function ktRanges(p){

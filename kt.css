@@ -77,3 +77,5 @@
 :root[data-theme=dark] .ktrg-r u{background:linear-gradient(90deg,#4a6b96,#9fc0ef)}.ktrg-r em{font-style:normal;text-align:right;color:var(--fg3);font-size:10.5px;white-space:nowrap}
 .rb span.rg{color:var(--fg3);border-color:var(--line2);background:none;font-weight:600}.rb span.rg.on{background:var(--pri);border-color:var(--pri);color:#fff}.rb span.rg.sep{border-style:dashed;color:var(--fg2)}
 .sig{display:block;margin-top:6px;padding-top:6px;border-top:1px dashed var(--line2);color:var(--fg)}.sig b{color:var(--acc);margin-right:3px}
+.rb span.rg.gl{cursor:help;border-width:1px}.rb span.rg:not(.on):not(.sep){border-style:solid}
+.rg .warn{display:inline-block;width:13px;height:13px;margin-left:4px;border-radius:50%;background:#f2b233;color:#3b2a00;font-style:normal;font-size:10px;font-weight:800;line-height:13px;text-align:center;vertical-align:1px}
