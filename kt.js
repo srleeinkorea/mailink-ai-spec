@@ -235,9 +235,9 @@ function ktAside(p){
  const yrs=S.map(s=>parseInt(s.year)).filter(Boolean),ind=S.filter(s=>typeof indep==='function'&&indep(s)).length;
  const lit=S.length?`<b>${S.length}편</b><small>${[D.map(([t,n])=>`${t} ${n}`).join(' · '),ind?`독립·외부 검증 ${ind}`:'',yrs.length?(Math.min(...yrs)===Math.max(...yrs)?`${yrs[0]}년`:`${Math.min(...yrs)}–${Math.max(...yrs)}년`):''].filter(Boolean).join(' · ')}</small>`:`<b>미확인</b>${O.length?`<small>기타 자료 ${O.length}건 (학회 초록·규제 자료 등)</small>`:''}`;
  const r1=T.filter(t=>(t.r||1)===1),G=[];r1.forEach(t=>{const x=(KT_MHINT.find(([re])=>re.test(t.k))||[])[1]||'',g=G.find(g=>g.x===x);g?g.t.push(t):G.push({x,t:[t]})});
- const doi=(ref?.url||'').replace(/^https?:\/\/(dx\.)?doi\.org\//i,'').toLowerCase(),rs=doi&&(p.evidence.studies||[]).find(s=>(s.doi||'').toLowerCase()===doi),km=rs&&ktKey(rs,p),c0=ktTop3(p)[0],c0k=c0&&c0.s!==rs&&(c0.h?.t||ktKey(c0.s||{},p)),c0m=c0k&&c0.s?[c0.s.venue||ktSourceLabel(c0.s),c0.s.year,ktDesign(c0.s)].filter(Boolean).join(' · '):'';
+ const doi=(ref?.url||'').replace(/^https?:\/\/(dx\.)?doi\.org\//i,'').toLowerCase(),rs=doi&&(p.evidence.studies||[]).find(s=>(s.doi||'').toLowerCase()===doi),km=rs&&ktKey(rs,p);
  const perf=r1.length?`${G.map(g=>`<div class="asv"><b>${g.t.map(t=>`${esc(t.k)} ${esc(t.v)}`).join(' · ')}</b>${g.x?`<small>${g.x}</small>`:''}</div>`).join('')}${ref?`<small class="asr">${ktText(ref.t)} · ${ktText(ref.src)}</small>`:''}${km?`<small class="asr">의미: ${esc(km)}</small>`:''}`:`<b>${l==='E'?'공개 성능 수치 미확인':ktText(p.evidence.headline||'공개 성능 수치 미확인')}</b>`;
- return `<div class="ash"><span>근거 수준</span><a href="#/about">사이트 자체 분류 · 기준</a></div>${scale}<p class="asd">${KT_LVS[l]||''}</p><dl class="asl"><dt>동료심사 논문</dt><dd>${lit}</dd><dt>대표 성능</dt><dd>${perf}</dd>${c0k?`<dt>대표 논문</dt><dd><b>${esc(c0k)}</b>${c0m?`<small>${ktText(c0m)}</small>`:''}</dd>`:''}</dl><a href="#" class="asm" data-jump="ev">Evidence에서 전체 근거 보기 →</a>`;
+ return `<div class="ash"><span>근거 수준</span><a href="#/about">사이트 자체 분류 · 기준</a></div>${scale}<p class="asd">${KT_LVS[l]||''}</p><dl class="asl"><dt>동료심사 논문</dt><dd>${lit}</dd><dt>대표 성능</dt><dd>${perf}</dd></dl><a href="#" class="asm" data-jump="ev">Evidence에서 전체 근거 보기 →</a>`;
 }
 function detail(p){
  CURP=p;const g=p.general,t=p.technical,e=p.evidence,l=lvOf(p),f=t.perf||{},tiles=f.tiles||[];
