@@ -168,3 +168,6 @@
 /* 요약 대시보드 안 성능 지표 */
 .evdash .kt-metrics sup:not(:empty)::before{content:"기준 "}
 .evdash .kt-metrics sup{font-size:11px;color:var(--fg3)}
+/* 인증·급여 고시 접힘: 평가보고서·원문·공식 출처 버튼 묶음 */
+.kt-docrow{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:4px 0 14px}
+.kt-docrow .pdfb{margin:0}
