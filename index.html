@@ -472,7 +472,6 @@ footer{background:var(--sec);border-top:1px solid var(--line)}
 <header class="top"><div class="wrap">
   <a class="logo" href="#/"><i>m</i>maiLink AI Evidence<small>연동 AI의 임상 근거 · Spec</small></a>
   <div class="sp"></div>
-  <button class="btn" id="edBtn" type="button">✏️ 편집</button>
   <button class="btn" id="themeBtn" aria-label="테마 전환">◐</button>
 </div></header>
 <main id="app"></main>
@@ -696,7 +695,8 @@ new MutationObserver(()=>{clearTimeout(ED.mo);ED.mo=setTimeout(()=>{edApply();if
 app.addEventListener("input",()=>{if(ED.on)edSoon()});
 app.addEventListener("click",e=>{if(ED.on&&e.target.closest("[data-ed] a"))e.preventDefault()},true);
 fetch(ED_FILE+"?v="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():[]).then(j=>{ED.remote=Array.isArray(j)?j:[];edApply()}).catch(()=>{});
-document.getElementById("edBtn").addEventListener("click",edToggle);
+/* 숨은 단축키: E 키를 5번 연속 누르면 편집 모드 (입력칸·편집 중인 글자 안에서는 세지 않음) */
+let edK=0,edKT=0;addEventListener("keydown",e=>{const t=e.target;if(e.ctrlKey||e.metaKey||e.altKey||t.isContentEditable||/^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName))return;if(e.code!=="KeyE"){edK=0;return}const now=Date.now();edK=now-edKT<1500?edK+1:1;edKT=now;if(edK>=5){edK=0;edToggle()}});
 
 
 fetch("products.json?v=20261216a",{cache:"no-cache"}).then(r=>r.json()).then(d=>{P=d.products;route()}).catch(()=>{app.innerHTML='<div class="wrap"><p class="empty">데이터를 불러오지 못했습니다.</p></div>'});
