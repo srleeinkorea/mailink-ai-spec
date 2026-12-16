@@ -124,7 +124,7 @@ function ktTraining(p){
  return S.length?S.map(x=>`<div class="training-item">${x.basis_label?`<b>${esc(x.basis_label)}</b><br>`:''}${ktText(x.v)}<div class="ius">${x.url?`<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.src)} ↗</a>`:esc(x.src||'출처 확인 필요')}${x.yr?' · '+esc(x.yr)+'년':''}${x.yb?' · '+esc(x.yb):''}</div></div>`).join(''):'확인 필요';
 }
 /* GP 방식 골연령 모델 설명. 마우스를 올리거나 눌러서 본다. */
-const KT_GP='왼손과 손목 X-ray를 성별·나이별 표준 영상을 모은 도감(Greulich-Pyle 도감)과 비교해, 가장 비슷한 영상의 나이를 골연령으로 정하는 방식입니다.\n골연령 모델: 이 방식으로 골연령이 매겨진 X-ray를 학습해, 새 영상의 골연령을 추정하는 AI입니다.\n참고: 도감은 20세기 전반 미국 아동의 영상을 바탕으로 만들어져, 한국 소아의 실제 나이와 차이가 날 수 있습니다.';
+const KT_GP='왼손·손목 X-ray를 성별·나이별 표준 영상 도감과 비교해, 가장 비슷한 영상의 나이를 골연령으로 정하는 방식입니다. 이 제품은 GP 방식으로 학습한 AI가 골연령을 추정합니다.\n참고: 도감은 1931~1942년 미국 아동 영상이 바탕이라, 한국 소아의 실제 나이와 차이가 날 수 있습니다.\n\n다른 골연령 평가 방식\n· TW(Tanner-Whitehouse, TW2·TW3): 손·손목 뼈를 하나씩 등급으로 매기고 점수를 합산\n· Fels: 손·손목 뼈의 여러 성숙 지표를 통계적으로 계산\n· Sauvegrain: 팔꿈치 X-ray로 평가하며, 주로 사춘기에 사용';
 function ktGp(v){return has(v)?ktText(v).replace(/Greulich-Pyle \(GP\) 방식의 골연령 모델|GP 방식/,m=>`<span class="gl" tabindex="0" data-tip-t="${m}" data-tip="${esc(KT_GP)}">${m}</span>`):v;}
 function ktSpec(p){
  const t=p.technical,r=p.regulatory,g=p.general,LM=t.limits||{};
