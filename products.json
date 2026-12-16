@@ -9754,7 +9754,7 @@
       "file": "9002-scene-01.webp",
       "caption": "시연 영상 1 · 원본 영상 열기",
       "scene": "원본 영상 열기",
-      "note": "하지 전장 X-ray를 불러온 상태. Artificial Intelligence Reading을 켜면 계측을 시작",
+      "note": "하지 전장 X-ray가 표시된 상태. 우측 중단의 Artificial Intelligence Reading 스위치를 켜면 계측 결과를 확인할 수 있습니다.",
       "source": "MaiT",
       "source_url": "https://maithealth.com/solution",
       "asset_url": "https://maithealth.com/assets/solution_tele-CMRtLIls.mp4",
