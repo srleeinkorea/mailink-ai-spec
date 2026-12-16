@@ -131,6 +131,17 @@
         - [임계값 설정, "Youden's Index", 검증 데이터에서 질환별로 Youden 지수가 최대인 임계값 선택 (안과 전문의 협업)]
         - [설명가능 AI, Grad-CAM, 병변 관련 영역 히트맵·윤곽 표시, EMR 보고서에 자동 첨부]
         - [배포 방식, Cloud-based SaaS, '중앙 GPU 서버 실시간 추론, PACS/EMR 연동']
+    - h5: 용어 설명
+    - terms:
+      - [Swin Transformer, 이미지를 작은 구역으로 나누어 분석하고, 각 구역의 연관성을 파악하는 딥러닝 모델]
+      - [Large (L), Swin Transformer 모델 중 규모가 큰 버전]
+      - [다중 질환 분류 (Multi-disease Classification), 하나의 의료영상에서 여러 질환을 분류하는 기능]
+      - [Grad-CAM, AI가 특정 결과를 예측할 때 중요하게 참고한 영상 영역을 히트맵(Heatmap)으로 표시하는 기술]
+      - ["Youden's Index", 민감도와 특이도의 합이 가장 커지는 판정 기준점을 찾는 지표]
+      - [SaaS, 프로그램을 병원에 설치하지 않고 인터넷(클라우드)으로 이용하는 방식]
+      - [EMR, 병원의 전자의무기록 시스템]
+      - [PACS, 의료영상을 저장·전송·조회하는 병원 시스템]
+      - [ImageNet 사전학습, 일반 사진 대규모 데이터로 먼저 학습한 모델을 출발점으로 쓰는 방법]
     - h5: "Youden's Index 적용 방식"
     - formula: J = Sensitivity + Specificity − 1
     - p: 검증 데이터에서 Youden 지수가 최대가 되는 지점을 질환별 판정 임계값으로 선정 (원문 Algorithm 2).

@@ -8782,7 +8782,7 @@
     "training_n": "안저 영상 약 100만 장",
     "limits": {
      "training": "제조사 발표. 독립 검증 없음",
-     "algorithm": "REMEDIS 논문(제조사 저자) 기준. 논문에 제품명 미기재로 제품과 같은 시스템인지 미확인",
+     "algorithm": null,
      "deployment": "REMEDIS 논문(제조사 저자) 기준. 논문에 제품명 미기재로 제품과 같은 시스템인지 미확인"
     },
     "algorithm": {
@@ -8792,6 +8792,25 @@
     },
     "deployment": "Cloud-based (SaaS)",
     "algorithm_easy": "눈 안쪽 사진 한 장으로 여러 질환을 동시에 확인하고, AI가 어느 부위를 보고 판단했는지 색으로 표시합니다.",
+    "algorithm_terms": [
+     [
+      "Swin Transformer",
+      "이미지를 작은 구역으로 나누어 분석하고",
+      "각 구역의 연관성을 파악하는 딥러닝 모델"
+     ],
+     [
+      "Large (L)",
+      "Swin Transformer 모델 중 규모가 큰 버전"
+     ],
+     [
+      "다중 질환 분류 (Multi-disease Classification)",
+      "하나의 의료영상에서 여러 질환을 분류하는 기능"
+     ],
+     [
+      "Grad-CAM",
+      "AI가 특정 결과를 예측할 때 중요하게 참고한 영상 영역을 히트맵(Heatmap)으로 표시하는 기술"
+     ]
+    ],
     "training_yr": null,
     "training_yb": "제조사 홈페이지는 작성 연도가 표시되지 않음"
    },

@@ -229,6 +229,7 @@ body.editing [data-ed]{outline:1px dashed #e0b400;outline-offset:2px;border-radi
 .rvw{display:flex;flex-wrap:wrap;align-items:center;gap:6px;font-size:13px;margin:4px 0 8px}.rvw span{color:var(--fg3)}
 .rvx{overflow-x:auto}
 .rvs{font-size:11.5px;color:var(--fg3);margin:0 0 8px}
+.trm{margin-top:8px;font-size:12.5px}.trm td:first-child{white-space:nowrap;font-weight:600;width:1%}.trm th{font-size:12px}
 .rvg{margin:8px 0 12px;border:1px solid var(--line);border-radius:10px;padding:10px 12px;background:var(--card)}.rvg figcaption{font-size:13px;margin-bottom:8px}.rvg figcaption a{font-size:12px;margin-left:6px}
 .fgl{display:flex;flex-wrap:wrap;align-items:stretch;gap:8px}.fgb{flex:1 1 150px;display:flex;flex-direction:column;gap:4px;border:1px solid #cfd9ea;background:#f3f7fd;border-radius:8px;padding:8px 10px;font-size:12.5px}.fgb b{font-size:12.5px;color:var(--pri)}.fgb span{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:3px 7px}
 .fga{flex:0 1 130px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:3px;font-size:11.5px;color:var(--fg2);text-align:center}.fga i{font-style:normal;font-size:20px;color:var(--fg3);order:-1}
@@ -894,7 +895,24 @@ const GLS=[["Detectron2","메타(페이스북)가 공개한 영상 분석용 AI 
  ["객체 탐지","사진에서 찾으려는 대상이 어디 있는지 상자로 표시하는 작업"],
  ["SMwI","철분에 민감한 MRI 영상을 합쳐 뇌 속 작은 구조가 더 잘 보이게 만드는 기법"],
  ["Swin-Large","사진을 작은 창으로 나누어 보고 창 사이의 관계까지 파악하는 대형 영상 AI"],
- ["Grad-CAM","AI가 사진의 어느 부분을 보고 판단했는지 색으로 보여 주는 방법. 빨갈수록 중요하게 본 곳"],
+ ["Grad-CAM","AI가 특정 결과를 예측할 때 중요하게 참고한 영상 영역을 히트맵(Heatmap)으로 표시하는 기술"],
+ ["Swin Transformer","이미지를 작은 구역으로 나누어 분석하고, 각 구역의 연관성을 파악하는 딥러닝 모델"],
+ ["다중 질환 분류","하나의 의료영상에서 여러 질환을 분류하는 기능"],
+ ["결정 트리","예/아니오 질문을 단계적으로 이어 가며 결과를 분류하는 규칙 기반 방법"],
+ ["Lung-RADS","미국영상의학회(ACR)의 폐암 검진 CT 결절 분류 체계. 결절 크기·형태에 따라 범주(0~4X)를 정하고 추적·추가 검사 권고와 연결"],
+ ["순환신경망","앞 시점의 정보를 기억하며 시간 순서대로 이어진 신호(예: 심전도)를 분석하는 딥러닝 모델. 영어 약자로 RNN"],
+ ["RNN","앞 시점의 정보를 기억하며 시간 순서대로 이어진 신호(예: 심전도)를 분석하는 딥러닝 모델 (순환신경망)"],
+ ["Bi-LSTM","신호를 앞→뒤, 뒤→앞 양방향으로 읽어 앞뒤 맥락을 함께 반영하는 LSTM"],
+ ["LSTM","긴 시간 신호에서 중요한 정보를 오래 기억하도록 개선한 순환신경망(RNN)의 한 종류"],
+ ["앙상블","여러 AI 모델의 예측을 합쳐 최종 판단을 내리는 방법"],
+ ["심층신경망","여러 층의 인공신경망을 깊게 쌓아 복잡한 특징을 학습하는 딥러닝 모델"],
+ ["Mask R-CNN","영상에서 대상을 찾아 상자로 표시하고, 대상의 경계를 픽셀 단위로 함께 그려 내는 딥러닝 모델"],
+ ["ResNet","층을 깊게 쌓아도 학습이 잘 되도록 지름길 연결을 넣은 대표적 영상 인식 모델"],
+ ["FPN","크기가 다른 대상을 함께 잘 찾도록 여러 해상도의 특징을 결합하는 구조"],
+ ["HRNet","영상을 고해상도로 유지하며 분석해 신체 기준점(키포인트) 위치를 정밀하게 찾는 딥러닝 모델"],
+ ["Detectron2","Meta AI 연구소가 공개한 객체 탐지·분할용 오픈소스 소프트웨어 라이브러리"],
+ ["인스턴스 분할","같은 종류의 대상이라도 하나하나를 구분해 각각의 경계를 그려 내는 작업"],
+ ["키포인트","각도·길이 측정의 기준이 되는 영상 속 특정 지점 (예: 뼈의 끝점)"],
  ["XGBoost","간단한 예/아니오 판단 규칙을 여러 개 이어 붙여 앞의 실수를 뒤에서 고쳐 가는 방식. 표 형태의 숫자 자료에 강함"],
  ["130 HU","HU는 CT에서 단단한 정도를 나타내는 숫자. 130을 넘으면 석회(칼슘)로 보는 것이 일반적인 기준"],
  ["Agatston","심장 혈관에 쌓인 석회의 양을 나타내는 대표 점수. 높을수록 동맥경화가 진행된 상태"],
@@ -915,7 +933,9 @@ const gls=s=>{let o="",i=0;const seen=new Set();for(const m of String(s).matchAl
 const algoEasy=p=>has(p.technical.algorithm_easy)?`<span class="gl ez" tabindex="0" role="button" aria-label="알고리즘 설명 보기" data-tip-t="알고리즘 설명" data-tip="${esc(p.technical.algorithm_easy)}">?</span>`:"";
 const algoSrc=x=>x.pdf?`<button type="button" class="pdfb sm2" data-pdf="${esc(x.pdf)}" data-pdft="${esc(x.src||"")}">📄 ${esc(x.src||"원문")}</button>`:x.links?x.links.map(l=>`<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.t)} ↗</a>`).join(" · "):x.url?`<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.src)} ↗</a>`:esc(x.src||"");
 const mechDocs=p=>{const D=p.technical.mechanism_docs;if(!D||!D.length)return"";return`<details class="spd mech"><summary>작용원리 원문 보기 (${D.length}개 판본)</summary>${D.map(d=>`<div class="mq"><b>${esc(d.title)}</b><blockquote>${esc(d.text)}</blockquote><div class="ius">${d.pdf?`<button type="button" class="pdfb sm2" data-pdf="${esc(d.pdf)}" data-pdft="${esc(d.title)}">📄 원문 PDF 보기</button>`:d.url?`<a href="${esc(d.url)}" target="_blank" rel="noopener">원문 보기 ↗</a>`:""}${d.note?` · ${esc(d.note)}`:""}</div></div>`).join("")}</details>`};
-const algoV=p=>{const a=p.technical.algorithm;if(!a)return null;const h=[].concat(a).filter(x=>x&&has(x.v)).map((x,i)=>`<div class="sv">${x.tag?`<span class="atg">${esc(x.tag)}</span>`:""}${gls(x.v)} ${i?"":algoEasy(p)}<div class="ius">출처: ${algoSrc(x)}</div></div>`).join("");return h?h+mechDocs(p):null};
+const glTerms=t=>{const o=[];for(const m of String(t||"").matchAll(GLX))if(!o.some(x=>x[0]===m[0]))o.push([m[0],GLM.get(m[0])]);return o};
+const termTbl=L=>L&&L.length?`<table class="rvt trm"><thead><tr><th>용어</th><th>쉽게 설명하면</th></tr></thead><tbody>${L.map(([k,v])=>`<tr><td>${esc(k)}</td><td>${esc(v)}</td></tr>`).join("")}</tbody></table>`:"";
+const algoV=p=>{const a=p.technical.algorithm;if(!a)return null;const T=p.technical.algorithm_terms||glTerms([].concat(a).filter(Boolean).map(x=>x.v).join(" "));const h=[].concat(a).filter(x=>x&&has(x.v)).map((x,i)=>`<div class="sv">${x.tag?`<span class="atg">${esc(x.tag)}</span>`:""}${gls(x.v)} ${i?"":algoEasy(p)}<div class="ius">출처: ${algoSrc(x)}</div></div>`).join("");return h?h+termTbl(T)+mechDocs(p):null};
 (()=>{let tip=null,cur=null,y0=0;const hide=()=>{if(tip)tip.hidden=true;if(cur)cur.removeAttribute("aria-describedby");cur=null};
  const show=el=>{if(!tip){tip=document.createElement("div");tip.id="glTip";tip.setAttribute("role","tooltip");document.body.append(tip)}
   cur=el;y0=el.getBoundingClientRect().top;tip.innerHTML=`<b>${esc(el.dataset.tipT)}</b>${esc(el.dataset.tip)}`;tip.hidden=false;el.setAttribute("aria-describedby","glTip");
@@ -1025,27 +1045,53 @@ const DFL=[["다기관",/다기관|multi-?(cent|site|institution)|\d+\s*개\s*(�
  ["눈가림",/눈가림|맹검|blind/i,/공개\s*라벨|open-?label|비맹검|unblind/i],
  ["대조군",/대조|비교군|control|versus|\bvs\.?\b|판독의\s*단독/i,/대조군\s*(없|부재)|single-?arm|단일군/i],
  ["외부 검증",/외부\s*검증|독립\s*검증|external|independent/i,/내부\s*검증만|internal validation only/i]];
-const dFlags=s=>{const t=[s.design,s.title,s.plain,s.result,s.expert].filter(Boolean).join(" ");if(/리뷰|총설|review|메타분석|meta-analysis/i.test(s.design||""))return"";
- return`<div class="dfl">${DFL.map(([l,p,n])=>{const d=s.design||"";const v=l==="무작위배정"&&s.dt&&s.dt!=="RCT"?"x":p.test(d)?"o":n.test(d)?"x":p.test(t)?"o":n.test(t)?"x":"u";if(l==="전향"&&v==="x")return`<span class="df rt" title="이미 수집된 자료를 분석한 연구">후향</span>`;return`<span class="df ${v}" title="${v==="o"?"해당":v==="x"?"해당 안 됨":"초록·정보에서 확인 안 됨"}">${v==="o"?"O":v==="x"?"X":"–"} ${l}</span>`}).join("")}</div>`};
+const dVals=s=>{const t=[s.design,s.title,s.plain,s.result,s.expert].filter(Boolean).join(" "),d=s.design||"";return DFL.map(([l,p,n])=>[l,l==="무작위배정"&&s.dt&&s.dt!=="RCT"?"x":p.test(d)?"o":n.test(d)?"x":p.test(t)?"o":n.test(t)?"x":"u"])};
+const dFlags=s=>{if(/리뷰|총설|review|메타분석|meta-analysis/i.test(s.design||""))return"";
+ return`<div class="dfl">${dVals(s).map(([l,v])=>{if(l==="전향"&&v==="x")return`<span class="df rt" title="이미 수집된 자료를 분석한 연구">후향</span>`;return`<span class="df ${v}" title="${v==="o"?"해당":v==="x"?"해당 안 됨":"초록·정보에서 확인 안 됨"}">${v==="o"?"O":v==="x"?"X":"–"} ${l}</span>`}).join("")}</div>`};
 let REVJ=null;const revData=()=>REVJ||(REVJ=fetch("data/paper_reviews.json").then(r=>{if(!r.ok)throw r.status;return r.json()}));
 function revBlock(b,R){if(b.p)return`<p>${esc(b.p)}</p>`;if(b.h5)return`<h5>${esc(b.h5)}</h5>`;if(b.note)return`<p class="rvn">※ ${esc(b.note)}</p>`;if(b.formula)return`<div class="rvf">${esc(b.formula)}</div>`;
   if(b.flow)return`<div class="rvw">${b.flow.map(esc).join('<span aria-hidden="true">→</span>')}</div>`;
   if(b.kv)return`<table class="rvt kv2"><tbody>${b.kv.map(([k,v])=>`<tr><th>${esc(k)}</th><td>${esc(v)}</td></tr>`).join("")}</tbody></table>`;
   if(b.table)return`<div class="rvx"><table class="rvt"><thead><tr>${b.table.head.map(h=>`<th>${esc(h)}</th>`).join("")}</tr></thead><tbody>${b.table.rows.map(r=>`<tr>${r.map(c=>`<td>${esc(c)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>${b.table.src?`<p class="rvs">출처: ${esc(b.table.src)}</p>`:""}`;
+  if(b.terms)return termTbl(b.terms);
   if(b.fig){const f=b.fig;return`<figure class="rvg"><figcaption><b>${esc(f.t)}</b>${R&&R.pdf&&f.page?` <a href="${esc(R.pdf)}#page=${f.page}" target="_blank" rel="noopener">원문 그림 보기 (${f.page}쪽) ↗</a>`:""}</figcaption><div class="fgl">${f.lanes.map(l=>l.arrow?`<div class="fga">${l.items.map(x=>`<span>${esc(x)}</span>`).join("")}<i aria-hidden="true">${l.both?"⇄":"→"}</i></div>`:`<div class="fgb">${l.h?`<b>${esc(l.h)}</b>`:""}${l.items.map(x=>`<span>${esc(x)}</span>`).join("")}</div>`).join("")}</div>${f.cap?`<p class="rvs">${esc(f.cap)}</p>`:""}<p class="rvs">원문 그림 내용을 다시 그린 도식 (원본 그림은 저작권상 원문에서 확인)</p></figure>`}
   return""}
+let BIBJ=null;const bibData=()=>BIBJ||(BIBJ=fetch("data/biblio_oa.json").then(r=>r.ok?r.json():{works:{}}).catch(()=>({works:{}})));
+const OAK={gold:"공개 (Gold OA)",diamond:"공개 (Diamond OA)",green:"공개 (Green OA, 저장소 사본)",hybrid:"공개 (Hybrid OA)",bronze:"무료 열람 (Bronze)",closed:"구독 필요"};
+function autoRev(s,p,B){const b=s.doi&&B.works?B.works[s.doi.toLowerCase()]:null,cut=(L,n,u)=>L.length>n?L.slice(0,n).join(", ")+` 외 ${L.length-n}${u}`:L.join(", ");
+  const pub=[s.venue,b&&[b.vol&&`Vol. ${b.vol}`,b.iss&&`No. ${b.iss}`,b.pg&&`pp. ${b.pg}`].filter(Boolean).join(", ")].filter(has).join(" · ");
+  const ver=s.version?s.version+(s.version_detail&&s.version_detail!==s.version?` (${s.version_detail})`:""):null;
+  const kvB=L=>({kv:L.filter(x=>has(x[1]))});
+  const sec=[];
+  if(has(s.plain)||has(s.result))sec.push({h:"1. 핵심 요약",blocks:[{p:has(s.plain)?s.plain:s.result}]});
+  sec.push({h:"2. 논문 기본 정보",blocks:[kvB([["논문명",s.title],["학술지·출처",pub],["게재 연도",[s.year,b&&b.date].filter(has).join(" · ")],["저자",b&&b.au.length?cut(b.au,8,"명"):null],["저자 소속 기관",b&&b.inst.length?cut(b.inst,8,"곳")+" (OpenAlex 등록 기준)":null],["DOI",s.doi],["PMID",s.pmid||(b&&b.pmid)],["열람",b&&OAK[b.oa]],["라이선스",b&&b.lic&&String(b.lic).toUpperCase()],["관련 제품",p?`${p.product} (${p.vendor})`:null],["제품 버전",ver]])]});
+  sec.push({h:"3. 연구 개요",blocks:[kvB([["연구 유형",RT[rtype(s)][1]],["연구 설계",s.design],["연구 대상",s.subj],["대상자 수",s.n],["연구 방법",s.method]])]});
+  const D=(s.detail||[]).filter(has);
+  if(D.length)sec.push({h:"4. 주요 연구 결과",blocks:[{table:{head:["항목","결과"],rows:D.map(x=>{const i=x.indexOf(": ");return i>0&&i<30?[x.slice(0,i),x.slice(i+2)]:["",x]})}}]});
+  else if(has(s.result))sec.push({h:"4. 주요 연구 결과",blocks:[{p:s.result}]});
+  if(!/리뷰|총설|review|메타분석|meta-analysis/i.test(s.design||""))sec.push({h:"5. 연구 설계 항목",blocks:[{table:{head:["항목","해당 여부"],rows:dVals(s).map(([l,v])=>l==="전향"&&v==="x"?["전향 / 후향","후향 (이미 수집된 자료 분석)"]:[l,v==="o"?"해당":v==="x"?"해당 안 됨":"자료에서 확인 안 됨"])}},{note:"초록·공개 자료에 적힌 표현을 기준으로 표시"}]});
+  const TM=glTerms([s.design,s.method,s.result,s.plain,...(s.detail||[])].filter(Boolean).join(" ")).slice(0,10);
+  if(TM.length)sec.push({h:"용어 설명",blocks:[{terms:TM}]});
+  const H=s.hta?`신의료기술평가보고서 ${s.hta.no} ${s.hta.page}쪽${s.hta.cite?` (별첨 문헌 ${s.hta.cite}번)`:""}`:null;
+  sec.push({h:"6. 기타 정보",blocks:[kvB([["이해관계",s.coi],["수록 보고서",H],["자료 구분",s.bg?"참고 자료 · "+s.bg:srcOf(s)],["서지 확인",s.biblio_checked]])]});
+  sec.push({h:"",blocks:[{note:"등록된 연구 정보(초록·공개 자료 기준)와 서지 정보로 구성한 요약이며 별도의 평가 의견을 포함하지 않음."}]});
+  return{title:s.title,checked:`자동 구성 · 연구 정보: 초록·공개 자료 기준 (원문 전체 대조 전) · 서지 정보: ${B.source||"OpenAlex"}${B.asof?` (${B.asof} 조회)`:""}`,sections:sec}}
 function openRev(doi){let m=document.getElementById("revM");if(!m){m=document.createElement("dialog");m.id="revM";m.setAttribute("aria-labelledby","revT");document.body.append(m);m.addEventListener("click",e=>{if(e.target===m||e.target.closest("[data-close]"))m.close()})}
   m.innerHTML=`<div class="mh"><b id="revT">논문 상세 리뷰</b><button type="button" data-close aria-label="닫기">×</button></div><div class="mb"><p class="ius">불러오는 중…</p></div>`;if(!m.open)m.showModal();
-  revData().then(R=>{const r=R[doi];if(!r)throw 0;m.querySelector("#revT").textContent=r.title;
-    m.querySelector(".mb").innerHTML=`<div class="rvc">검토 근거 · ${esc(r.checked)}</div>${r.sections.map(x=>`<section><h4>${esc(x.h)}</h4>${x.blocks.map(b=>revBlock(b,r)).join("")}</section>`).join("")}<p class="ius">${r.pdf?`<a href="${esc(r.pdf)}" target="_blank" rel="noopener">원문 PDF ↗</a> · `:""}<a href="https://doi.org/${esc(doi)}" target="_blank" rel="noopener">DOI ${esc(doi)} ↗</a></p>`}).catch(()=>{m.querySelector(".mb").innerHTML='<p class="ius">상세 리뷰를 불러오지 못했습니다.</p>'})}
+  Promise.all([revData().catch(()=>({})),bibData()]).then(([R,B])=>{const X=STK.get(doi);const r=R[doi]||(X?autoRev(X.s,X.p,B):null);if(!r)throw 0;m.querySelector("#revT").textContent=r.title;
+    m.querySelector(".mb").innerHTML=`<div class="rvc">검토 근거 · ${esc(r.checked)}</div>${r.sections.map(x=>`<section>${x.h?`<h4>${esc(x.h)}</h4>`:""}${x.blocks.map(b=>revBlock(b,r)).join("")}</section>`).join("")}<p class="ius">${r.pdf?`<a href="${esc(r.pdf)}" target="_blank" rel="noopener">원문 PDF ↗</a> · `:""}<a href="https://doi.org/${esc(doi)}" target="_blank" rel="noopener">DOI ${esc(doi)} ↗</a></p>`}).catch(()=>{m.querySelector(".mb").innerHTML='<p class="ius">상세 리뷰를 불러오지 못했습니다.</p>'})}
+const STK=new Map();let CURP=null;
+const revKey=s=>s.doi?s.doi.toLowerCase():"t:"+String(s.title||"").toLowerCase().replace(/[^a-z0-9가-힣]+/g,"").slice(0,60);
+const srcOf=s=>s.csr?"임상시험 결과보고서":s.vendor||dtype(s)==="VND"?"제조사 발표·보도":(s.vendor_list||s.lunit_list)?`${s.vendor_list||"루닛"} 게시 논문 목록${s.fulltext?" · 원문 확인":s.lunit_list==="초록 확인"?" · 초록 확인":" · 초록 미확인"}`:/FDA|510\(k\)|식약처/.test(s.venue||"")?"규제기관 제출 자료":"동료심사 논문·공식 자료";
 function study(s){
+  const rk=revKey(s);STK.set(rk,{s,p:CURP});
   const src=s.csr?"임상시험 결과보고서":s.vendor||dtype(s)==="VND"?"제조사 발표·보도":(s.vendor_list||s.lunit_list)?`${s.vendor_list||"루닛"} 게시 논문 목록${s.fulltext?" · 원문 확인":s.lunit_list==="초록 확인"?" · 초록 확인":" · 초록 미확인"}`:/FDA|510\(k\)|식약처/.test(s.venue||"")?"규제기관 제출 자료":"동료심사 논문·공식 자료";
   const ver=s.version?esc(s.version)+(s.version_detail&&s.version_detail!==s.version?` (${esc(s.version_detail)})`:""):null;
   const row=(k,v)=>v==null||v===""?"":`<dt>${k}</dt><dd>${v}</dd>`;
   return`<div class="st ctc"><div class="top"><h3>${s.url?`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)} ↗</a>`:esc(s.title)}</h3></div>
-  <dl class="ctd">${row("학술지·출처",[s.venue,s.year].filter(has).map(esc).join(" · "))+(s.doi||s.pmid?row("식별자",[s.doi?`<a href="https://doi.org/${esc(s.doi)}" target="_blank" rel="noopener">DOI ${esc(s.doi)} ↗</a>`:"",s.pmid?`<a href="https://pubmed.ncbi.nlm.nih.gov/${esc(s.pmid)}/" target="_blank" rel="noopener">PMID ${esc(s.pmid)} ↗</a>`:""].filter(Boolean).join(" · ")+(s.biblio_checked?` <span class="ius" style="display:inline">· 서지 확인 ${esc(s.biblio_checked)}</span>`:"")):"")}${row("연구 설계",`${rChip(s)}${has(s.design)?` <span class="ius" style="display:inline">${esc(s.design)}</span>`:""}${dFlags(s)}`)}${row("대상자 수",has(s.n)?esc(s.n):null)}${row("연구 대상",has(s.subj)?esc(s.subj):null)}${row("연구 방법",has(s.method)?esc(s.method):null)}${row("제품 버전",ver)}${s.detail?row("연구 결과",`<ul class="rdl">${s.detail.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`):has(s.plain)?"":row("주요 결과",has(s.result)?esc(s.result):null)}${row("논문 요약",has(s.plain)?esc(s.plain):null)}${s.review?row("상세 리뷰",`<button type="button" class="pdfb" data-rev="${esc((s.doi||"").toLowerCase())}">📑 논문 상세 보기</button>`):""}${row("한계",has(s.expert)?`<span class="exn">${esc(s.expert)}</span>`:null)}${row("이해관계",has(s.coi)?esc(s.coi):null)}${s.hta?row("수록 보고서",`<button class="pdfb" data-pdf="${esc(s.hta.pdf)}#page=${s.hta.page}" data-pdfs="한국보건의료연구원" data-pdft="신의료기술평가보고서 ${esc(s.hta.no)} · ${s.hta.page}쪽">📄 신의료기술평가보고서 ${esc(s.hta.no)} ${s.hta.page}쪽${s.hta.cite?` (별첨 문헌 ${s.hta.cite}번)`:""}</button>`):""}${row("자료 구분",esc(s.bg?"참고 자료 · "+s.bg:src))}${row("원문",s.url&&!s.csr?`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.url.replace(/^https?:\/\//,"").slice(0,70))} ↗</a>`:null)}</dl></div>`;
+  <dl class="ctd">${row("학술지·출처",[s.venue,s.year].filter(has).map(esc).join(" · "))+(s.doi||s.pmid?row("식별자",[s.doi?`<a href="https://doi.org/${esc(s.doi)}" target="_blank" rel="noopener">DOI ${esc(s.doi)} ↗</a>`:"",s.pmid?`<a href="https://pubmed.ncbi.nlm.nih.gov/${esc(s.pmid)}/" target="_blank" rel="noopener">PMID ${esc(s.pmid)} ↗</a>`:""].filter(Boolean).join(" · ")+(s.biblio_checked?` <span class="ius" style="display:inline">· 서지 확인 ${esc(s.biblio_checked)}</span>`:"")):"")}${row("연구 설계",`${rChip(s)}${has(s.design)?` <span class="ius" style="display:inline">${esc(s.design)}</span>`:""}${dFlags(s)}`)}${row("대상자 수",has(s.n)?esc(s.n):null)}${row("연구 대상",has(s.subj)?esc(s.subj):null)}${row("연구 방법",has(s.method)?esc(s.method):null)}${row("제품 버전",ver)}${s.detail?row("연구 결과",`<ul class="rdl">${s.detail.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`):has(s.plain)?"":row("주요 결과",has(s.result)?esc(s.result):null)}${row("논문 요약",has(s.plain)?esc(s.plain):null)}${row("상세 보기",`<button type="button" class="pdfb" data-rev="${esc(rk)}">📑 논문 상세 보기</button>${s.review?` <span class="ius" style="display:inline">원문 대조 리뷰</span>`:""}`)}${row("한계",has(s.expert)?`<span class="exn">${esc(s.expert)}</span>`:null)}${row("이해관계",has(s.coi)?esc(s.coi):null)}${s.hta?row("수록 보고서",`<button class="pdfb" data-pdf="${esc(s.hta.pdf)}#page=${s.hta.page}" data-pdfs="한국보건의료연구원" data-pdft="신의료기술평가보고서 ${esc(s.hta.no)} · ${s.hta.page}쪽">📄 신의료기술평가보고서 ${esc(s.hta.no)} ${s.hta.page}쪽${s.hta.cite?` (별첨 문헌 ${s.hta.cite}번)`:""}</button>`):""}${row("자료 구분",esc(s.bg?"참고 자료 · "+s.bg:src))}${row("원문",s.url&&!s.csr?`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.url.replace(/^https?:\/\//,"").slice(0,70))} ↗</a>`:null)}</dl></div>`;
 }
-function detail(p){
+function detail(p){CURP=p;
   const g=p.general,t=p.technical,e=p.evidence,r=p.regulatory,l=lvOf(p),S=e.studies||[],T=e.trials||[];
   const feats=t.key_features||[],LM=t.limits||{};
   const src=srcList(p,S);
