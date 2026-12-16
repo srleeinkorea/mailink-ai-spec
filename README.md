@@ -1,4 +1,4 @@
-# maiLink AI Evidence
+# MAI-EVIDENCE HUB
 
 maiLink 연동 의료 AI 제품의 임상 근거와 기술 사양을 공개 자료로 정리한 사이트입니다.
 
