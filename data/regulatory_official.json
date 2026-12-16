@@ -553,10 +553,23 @@
       "search_term": "Medical Insight-ICH"
     },
     "fda": {
-      "status": "unverified",
-      "summary": "공식 FDA 등록 근거 미확보",
-      "records": [],
-      "note": "등록 근거 미확보는 FDA 미허가를 뜻하지 않습니다.",
+      "status": "records_verified",
+      "summary": "별도 품목: Hyper Insight - ICH — K240353",
+      "records": [
+        {
+          "number": "K240353",
+          "device": "Hyper Insight - ICH",
+          "decision_date": "2024-07-01",
+          "classification": "Class II",
+          "relation": "separate_product",
+          "scope": "신청자 SK, Inc.의 뇌출혈 의심 CT 판독 우선순위 지정·알림 소프트웨어. maiLink의 Medical Insight-ICH와 별도 품목",
+          "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K240353",
+          "document_url": "https://www.accessdata.fda.gov/cdrh_docs/pdf24/K240353.pdf",
+          "source": "FDA 510(k) Premarket Notification Database",
+          "checked_at": "2026-12-16"
+        }
+      ],
+      "note": "미국 등록 제품명·버전·사용목적을 기준으로 기재했습니다.",
       "registry_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm",
       "search_term": "Medical Insight-ICH"
     }
