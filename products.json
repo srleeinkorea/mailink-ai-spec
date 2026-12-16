@@ -3678,8 +3678,8 @@
    "technical": {
     "input_format": "DICOM 흉부 X-ray, PACS 연동 (제조사 사이트)",
     "output": "소견별 존재 확률(%)·위치, 윤곽선·색상 표시",
-    "output_format": null,
-    "processing_time": "< 10 sec",
+    "output_format": "DICOM SC(Secondary Capture) 리포트 2종 + Encapsulated PDF 리포트, PACS 전송 (제조사 제품소개 2025)",
+    "processing_time": "15초 이내 (영상 해상도·검출 소견 수에 따라 차이, 제조사 제품소개 2025)",
     "population": "만 19세 이상 성인",
     "integration": null,
     "training_data": "한국·인도 4개 기관(영상센터·데이터 제공사·병원), 13개 이상 장비 제조사(GE·Philips·Fuji·Canon·Samsung·Siemens 등). 테스트셋은 학습셋과 다른 국가 자료로 독립 (FDA K241439)",
@@ -3697,6 +3697,12 @@
       "src": "식약처 허가사항 '성능' (제허 19-551호)",
       "yr": "2019",
       "yb": "식약처 허가일 2019-08-20 기준"
+     },
+     {
+      "v": "흉부 X-ray 12만 장 (CT 확진 영상·흉부영상의학 전문의 이중 판독 포함), 국내 다기관·15개 이상 제조사 장비 영상",
+      "src": "제조사 제품소개 (2025)",
+      "yr": "2025",
+      "yb": "자료 연도"
      }
     ],
     "mfds_names": {
@@ -3720,6 +3726,7 @@
      "심흉곽비(CTR) 선택 기능"
     ],
     "algorithm_easy": "사진을 보기 좋게 다듬은 뒤, 이상한 부위를 색칠하듯 구분하고 정상인지 비정상인지 나눕니다. 마지막에 결과를 정리해 보여 줍니다.",
+    "deployment": "Cloud (서버 설치 불필요, 원본 미저장) · On-premise · Standalone PC (제조사 제품소개 2025)",
     "training_yr": "2019",
     "training_yb": "식약처 허가일 2019-08-20 기준",
     "training_note": "한국·인도 4개 기관(영상센터·데이터 제공사·병원), 13개 이상 장비 제조사(GE·Philips·Fuji·Canon·Samsung·Siemens 등). 테스트셋은 학습셋과 다른 국가 자료로 독립 (FDA K241439)",
@@ -4354,8 +4361,8 @@
     ]
    },
    "technical": {
-    "input_format": "B-mode 초음파 영상 (DICOM/RGB), 동적 영상 지원",
-    "output": "CadAI-score(0~100%), BI-RADS 범주, 병변 위치",
+    "input_format": "초음파 장비 영상 출력을 캡처보드로 실시간 수신 (B-mode, 제조사 용도설명서·규격서)",
+    "output": "악성 확률(CadAI Score 0~100%), 악성 의심 영역(CadAI Map), ACR BI-RADS 범주, 용어 표준(Lexicon Descriptor), 병변 크기 · 실시간 검출·측정·진단 3가지 모드 (용도설명서·제조사 브로슈어)",
     "output_format": null,
     "processing_time": "≈ 0.02 sec / frame",
     "population": "성인 여성",
@@ -4364,7 +4371,7 @@
      "악성 가능성 점수",
      "BI-RADS 제시"
     ],
-    "deployment": "Locally on dedicated hardware (on-device)",
+    "deployment": "초음파 장비 옆 미니PC·포터블 모니터·캡처보드 구성 (On-device), Windows 10 이상, 병원 인트라넷 (제조사 규격서)",
     "training_data": "기관별 구성과 양성·악성 비율은 공개되지 않음",
     "integration": null,
     "algorithm": {
@@ -4379,6 +4386,12 @@
       "url": "https://hta.neca.re.kr/publicationservice/pblcnmdltchevl/pblcNmdltchEvlRptpDetail.do?pblctnSeq=1132",
       "yr": "2025",
       "yb": "신의료기술평가보고서 발간 연도"
+     },
+     {
+      "v": "유방 초음파 76만 건 (진단 모드 학습)",
+      "src": "제조사 브로슈어 (작성 연도 미표기)",
+      "yr": null,
+      "yb": "허가·발행 연도 미확인"
      }
     ],
     "mfds_names": {
@@ -6741,9 +6754,9 @@
     ]
    },
    "technical": {
-    "input_format": null,
-    "output": "관상동맥 칼슘 점수(Agatston·질량 점수), 위험 평가 관련 수치",
-    "output_format": null,
+    "input_format": "DICOM 심장 CT·흉부 CT, 영상 장비·PACS에서 DICOM 전송 (제조사 브로슈어)",
+    "output": "관상동맥 4개 혈관(LM·LAD·LCX·RCA)별·전체 Agatston·Volume·Mass score, 연령대별 위험 분포, 혈관 나이 (제조사 브로슈어)",
+    "output_format": "PDF 리포트·CSV 추출, PACS 전송, 웹 브라우저 조회 (제조사 브로슈어)",
     "processing_time": "57 sec (41–80 sec)",
     "population": null,
     "key_features": [
@@ -8283,8 +8296,8 @@
     ]
    },
    "technical": {
-    "input_format": "안저 영상, DICOM 규약 전송 (ARK BRIDGE 신고 D 제신 26-14호에 상호운용기기로 명시)",
-    "output": "DL-FAS 점수(0~100), 경동맥 죽상경화·관상동맥 석회화 위험(높음/낮음)",
+    "input_format": "표준 45° 컬러 안저사진 (양안). 광각·초광각 영상, 화면 캡처본, 초점·노출 불량 영상은 재촬영 권장 (제조사 의료진 설명자료) · DICOM 규약 전송 (ARK BRIDGE 신고 D 제신 26-14호에 상호운용기기로 명시)",
+    "output": "DL-FAS 동맥경화 점수(0~100) · 위험 단계 낮음(40점 이하)/중간(40~70점)/높음(70점 이상) · 경동맥 죽상경화·관상동맥 석회화(CACS 100 이상) 예측 확률 (제조사 의료진 설명자료)",
     "output_format": null,
     "processing_time": null,
     "population": "건강검진 성인 (30–80세)",
@@ -8326,6 +8339,7 @@
      "mfds_perf": "허가를 위한 최소 기준이며 실제 성능값이 아님"
     },
     "algorithm_easy": "눈 안쪽(안저) 사진에서 혈관 모양 같은 특징을 뽑아 심혈관 위험을 0~100점으로 나타냅니다.",
+    "deployment": "Web 기반, 안저 영상 DICOM 업로드, PACS 연동 저장 (제조사 카탈로그)",
     "training_yr": "2020",
     "training_yb": "논문 게재 연도",
     "training_note": null,
@@ -9368,7 +9382,7 @@
     }
    },
    "technical": {
-    "input_format": null,
+    "input_format": "뇌 CT 혈관조영(CTA) 영상 (제조사 카탈로그)",
     "output": "뇌동맥류 의심 부위 위치 표시",
     "output_format": null,
     "processing_time": null,
@@ -9397,6 +9411,7 @@
     "limits": {
      "training": "영상 종류만 확인. 학습 건수 미공개. 872건은 확증 임상 규모이며 학습 데이터가 아님"
     },
+    "deployment": "On-premise 또는 Cloud 선택 (제조사 카탈로그)",
     "training_yr": "2025",
     "training_yb": "식약처 허가일 2025-07-29 기준",
     "perf": {
@@ -9925,15 +9940,15 @@
    },
    "technical": {
     "input_format": "비조영 뇌 CT (DICOM)",
-    "output": "뇌출혈 의심 부위 위치, 뇌출혈 판정 확률",
-    "output_format": null,
+    "output": "뇌출혈 의심 부위 히트맵, 슬라이스·환자 단위 출혈 확률(0~100%, 50% 이상 '출혈 의심' 표시), 출혈 부피, 출혈 의심 슬라이스, 환자 단위 요약 리포트 (사용자 매뉴얼 Ver. 2.1.7) · 판독 우선순위 7단계 분류 (제조사 카탈로그)",
+    "output_format": "PACS 연계 'AI Result' 영상(원본 영상과 나란히 배치) · 환자 단위 결과 리포트 · PACS 워크리스트 표시 (제품사양서 2026-09, 사용자 매뉴얼 Ver. 2.1.7). PACS 종류·버전에 따라 화면 차이",
     "processing_time": "슬라이스당 1초 이내",
     "population": null,
     "key_features": [
      "비조영 뇌 CT 뇌출혈 의심 부위 검출",
      "뇌출혈 위치와 판정 확률 표시"
     ],
-    "deployment": "On-premise (병원 내 설치, PACS 연동)",
+    "deployment": "On-premise (병원 전산실) 또는 Cloud SaaS (제조사 제품사양서 2026-09)",
     "integration": null,
     "mfds_perf": {
      "v": "AUC 0.9 이상 · 환자 단위 민감도 85% 이상 · 특이도 85% 이상 · 슬라이스당 1초 이내",
@@ -10231,8 +10246,8 @@
    },
    "technical": {
     "input_format": "DICOM 비조영 뇌 CT (식약처 제허 24-61호)",
-    "output": "급성 뇌경색 의심 병변 위치 표시",
-    "output_format": null,
+    "output": "뇌경색 의심 부위 히트맵, 슬라이스·환자 단위 경색 확률(0~100%, 50% 이상 '경색 의심' 표시), ASPECTS 점수, 경색 의심 슬라이스, 환자 단위 요약 리포트 (사용자 매뉴얼 Ver. 1.0.5)",
+    "output_format": "PACS 연계 'AI Result' 영상(원본 영상과 나란히 배치) · 환자 단위 결과 리포트 (사용자 매뉴얼 Ver. 1.0.5). PACS 종류·버전에 따라 화면 차이",
     "processing_time": "슬라이스당 1초 이내",
     "population": "급성 뇌경색 의심 환자",
     "key_features": [
@@ -10275,6 +10290,7 @@
     },
     "training_asof": "2011~2017년 · 2020~2021년 수집",
     "algorithm_easy": "뇌 CT에서 뇌경색의 특징을 찾아 환자에게 뇌경색이 의심되는지 먼저 판단하고, 이어서 몇 번째 단면에 있는지 찾습니다.",
+    "deployment": "On-premise 또는 Cloud 선택 (제조사 카탈로그)",
     "training_yr": "2026",
     "training_yb": "논문 게재 연도",
     "training_note": "판독자 시험 917례와 외부 검증 1,400명은 학습 데이터와 별도",
