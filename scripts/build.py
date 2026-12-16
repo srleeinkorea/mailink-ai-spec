@@ -489,6 +489,13 @@ def main():
                 r["fda"] = official["fda"]["summary"]
                 if r.get("overseas"):
                     r["overseas"] = " · ".join(x for x in r["overseas"].split(" · ") if not re.match(r"^CE(?:\s|$)",x)) or None
+    # 심평원 공개 가격을 재빌드 시에도 유지한다.
+    price_path = ROOT / "data" / "hira_prices.json"
+    if price_path.exists():
+        price_map = json.loads(price_path.read_text(encoding="utf-8"))
+        for p in products:
+            if str(p["id"]) in price_map:
+                p.setdefault("regulatory", {}).setdefault("reimb", {})["price"] = price_map[str(p["id"])]
     for p in products:  # README·상세 문서를 최종 값으로 다시 생성
         (DETAIL_DIR / f"{p['id']}.md").write_text(detail_page(p), encoding="utf-8")
     README.write_text(f"{pre}{START}\n{summary_table(products)}{END}{post}", encoding="utf-8")

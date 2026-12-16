@@ -722,7 +722,7 @@ fetch(ED_FILE+"?v="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():[]).the
 let edK=0,edKT=0;addEventListener("keydown",e=>{const t=e.target;if(e.ctrlKey||e.metaKey||e.altKey||t.isContentEditable||t.closest("dialog")||/^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName))return;if(e.code!=="KeyE"){edK=0;return}const now=Date.now();edK=now-edKT<1500?edK+1:1;edKT=now;if(edK>=5){edK=0;e.preventDefault();setTimeout(edToggle,0)}});
 
 
-fetch("products.json?v=gallery-20261216-3",{cache:"no-cache"}).then(r=>r.json()).then(d=>{P=d.products;route()}).catch(()=>{app.innerHTML='<div class="wrap"><p class="empty">데이터를 불러오지 못했습니다.</p></div>'});
+fetch("products.json?v=gallery-prices-20261216-4",{cache:"no-cache"}).then(r=>r.json()).then(d=>{P=d.products;route()}).catch(()=>{app.innerHTML='<div class="wrap"><p class="empty">데이터를 불러오지 못했습니다.</p></div>'});
 addEventListener("hashchange",route);
 function route(){
   const m=location.hash.match(/^#\/p\/(.+)$/);
@@ -977,12 +977,18 @@ const htaBox=(h,p)=>h?`<div class="htab"><b>${esc(h.title)}</b> <span class="ius
   <dl><dt>고시</dt><dd>${esc(h.notice)}</dd><dt>사용기간</dt><dd>${esc(h.period)}${h.period_note?` <span class="lmi">${esc(h.period_note)}</span>`:""}</dd><dt>사용대상</dt><dd>${esc(h.target)}</dd><dt>제품 대조</dt><dd>${esc(h.match)} (보고서 본문 기재)</dd><dt>위원회 의견</dt><dd>${esc(h.opinion)}</dd><dt>한계점</dt><dd>${esc(h.caution)}</dd></dl>
   ${htaBtn(h,p,"보고서 전문 보기")} <a class="ius" href="${esc(h.url)}" target="_blank" rel="noopener">출처: 한국보건의료연구원 신의료기술평가보고서 ↗</a></div>`:null;
 const RBC={"혁신의료기술":"i","평가유예 신의료기술":"y","해당 없음":"n"};
+function hiraPriceHtml(x){
+  if(!x)return null;
+  const source=`<a href="${esc(x.query_url)}" target="_blank" rel="noopener">심평원 공개 가격 조회 ↗</a>${x.review_url?` · <a href="${esc(x.review_url)}" target="_blank" rel="noopener">수가 결정 근거 ↗</a>`:''}`;
+  if(x.status!=='verified')return `${esc(x.summary)}<div class="ius">${esc(x.note)}<br>${source} · 확인 ${esc(x.checked_at)}</div>`;
+  return `<b>비급여 상한 ${Number(x.ceiling_krw).toLocaleString('ko-KR')}원</b> · ${esc(x.code)}<div class="ius">${esc(x.payment)} · 적용 시작 ${esc(x.effective_from)}<br>신고 예시: ${x.examples.map(v=>`${esc(v.hospital)} ${Number(v.amount_krw).toLocaleString('ko-KR')}원`).join(' · ')}<br>${source} · 확인 ${esc(x.checked_at)}<br>${esc(x.note)}</div>`;
+}
 const reimBox=p=>{const b=p.regulatory.reimb;if(!b||!b.type)return"";const yy=b.type==="평가유예 신의료기술";
   const li=v=>{const a=[].concat(v).filter(has);return a.map(x=>`<div>${a.length>1&&!/^※/.test(x)?"• ":""}${esc(x)}</div>`).join("")};
   const G=b.gongpyo?Object.entries(b.gongpyo):[];
   const sum=[b.status,b.notice,has(b.period)?(yy?"평가 유예 기간 ":"사용기간 ")+b.period:""].filter(has).map(esc).join(" · ");
   const box=G.length?`<div class="htab rbx">${has(b.intro)?`<p class="rbi">${esc(b.intro)}</p>`:""}<dl>${G.map(([k,v])=>`<dt>${esc(k)}</dt><dd>${li(v)}</dd>`).join("")}</dl><div class="ius">${b.pdf?`<button type="button" class="pdfb sm2" data-pdf="${esc(b.pdf)}#page=${esc(b.page||1)}" data-pdfs="한국보건의료연구원" data-pdft="${esc(p.product)} · 신의료기술평가보고서 ${esc(b.no)} · 평가결과 공표">📄 보고서 원문 보기 (평가결과 공표)</button> `:""}${b.url?`<a href="${esc(b.url)}" target="_blank" rel="noopener">출처: ${esc(b.src||"")} ↗</a>`:""}</div></div>`:"";
-  return`<h4 class="sph">급여화</h4>${kv([["급여화 구분",`<span class="rbt ${RBC[b.type]||"u"}">${esc(b.type)}</span>${sum?` ${sum}`:""}${has(b.note)?`<div class="ius">${esc(b.note)}</div>`:""}`,1],[b.box_label||(yy?"평가 유예 고시 내용":"평가결과 공표"),box,1]])}`};
+  return`<h4 class="sph">급여화</h4>${kv([["급여화 구분",`<span class="rbt ${RBC[b.type]||"u"}">${esc(b.type)}</span>${sum?` ${sum}`:""}${has(b.note)?`<div class="ius">${esc(b.note)}</div>`:""}`,1],["심평원 가격",hiraPriceHtml(b.price),1],[b.box_label||(yy?"평가 유예 고시 내용":"평가결과 공표"),box,1]])}`};
 function kv(rows){rows=rows.filter(([l,v])=>has(v)&&v!==false);return`<dl class="kv">${rows.map(([l,v,raw,lm])=>`<dt>${l}</dt><dd${has(lm)?' class="lmr"':""}>${has(lm)?`<div>${raw?v:val(v)}</div><div class="lmb"><b>한계점</b>${esc(lm).replace(/\n/g,"<br>")}</div>`:raw?v:val(v)}</dd>`).join("")}</dl>`}
 let EG="design",RTF="";
 const indep=s=>/독립|independent|외부/i.test((s.design||"")+(s.title||""))&&!s.vendor;
