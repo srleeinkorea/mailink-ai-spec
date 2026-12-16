@@ -503,10 +503,11 @@ footer{background:var(--sec);border-top:1px solid var(--line)}
 </div></footer>
 <div class="cmpbar" id="cmpbar"><span id="cmpTxt" style="font-size:13px"></span><button class="btn sm" id="cmpClr">해제</button><button class="btn sm pri" id="cmpGo">비교하기</button></div>
 
-<link rel="stylesheet" href="kt.css?v=20261217-v7">
+<link rel="stylesheet" href="kt.css?v=20261217-v8">
 <script src="journals.js?v=20261217"></script>
 <script src="paper_notes.js?v=20261217"></script>
-<script src="kt.js?v=20261217-v7"></script>
+<script src="mfds_docs.js?v=20261217"></script>
+<script src="kt.js?v=20261217-v8"></script>
 <script>
 const CATS=["흉부","유방","심혈관","신경","안과","근골격","영상 처리","검진 데이터"];
 const LV={A:"다기관·전향/독립 검증",B:"논문·외부 검증",C:"규제자료·소규모 연구",D:"회사 발표·보도 위주",E:"성능 근거 미확인"};
@@ -517,7 +518,7 @@ const MFDS_REG="https://emedi.mfds.go.kr/brd/MNU30115";
 const mfdsUrl=n=>/^D/.test(n)?MFDS_REG:`https://emedi.mfds.go.kr/search/data/MNU20237?itemNoFullname=${encodeURIComponent(n.replace(/\s/g,""))}&searchYn=true`;
 const pdfFor=(p,no)=>{const f=p.technical.perf_pdf,k=(String(no||"").match(/\d+-\d+/)||[])[0];return has(f)&&k&&f.endsWith("_"+k+".pdf")?f:null};
 const regDocs=p=>{const f=p.technical.perf_pdf,b=[];if(has(f))b.push(`<button type="button" class="pdfb" data-pdf="${esc(f)}" data-pdft="${esc(p.product)} · 식약처 허가사항 '성능'">📄 식약처 허가사항 '성능'</button>`);const l=mfdsLink(p);if(l)b.push(l);return b.length?`<div class="regdocs">${b.join("")}</div>`:""};
-const mfdsDocuments=p=>{const d=p.regulatory.mfds_documents;if(!d)return"";const L=d.documents||[];return `<div class="mfds-document-list">${L.map(x=>`<div class="mfds-document"><b>${esc(x.title)}</b>${x.pages?` <span class="ius">${x.pages}페이지</span>`:""}<div>${esc(x.result)}</div><div class="regdocs"><button type="button" class="pdfb" data-pdf="${esc(x.file)}#page=${x.result_page||1}" data-pdft="${esc(p.product)} · ${esc(x.title)}">결과 항목 보기</button><button type="button" class="pdfb" data-pdf="${esc(x.file)}" data-pdft="${esc(p.product)} · ${esc(x.title)} 전체 공개본">전체 공개본 보기</button><a href="${esc(x.file)}" target="_blank" rel="noopener">PDF ↗</a></div><div class="ius">${esc(x.source)}${x.note?" · "+esc(x.note):""}</div></div>`).join("")}${L.length?"":`<p class="ius">공개 제출문서 원문 미확보${p.regulatory.mfds_lookup?" · 아래 조회 결과에서 허가사항을 확인할 수 있습니다.":""}</p>`}${mfdsLink(p)}<p class="ius">${esc(d.notice)}</p></div>`};
+const mfdsDocuments=p=>ktMfdsDocs(p);
 const mfdsLink=p=>{const L=p.regulatory.mfds_lookup;if(!L)return"";return`<button type="button" class="pdfb" data-mfds="${esc(p.id)}">🔍 식약처 조회 결과 보기${L.length>1?` (${L.length}건)`:""}</button>`};
 function openMfds(p){let m=document.getElementById("mfdsM");if(!m){m=document.createElement("dialog");m.id="mfdsM";m.setAttribute("aria-labelledby","mfdsT");document.body.append(m);m.addEventListener("click",e=>{if(e.target===m||e.target.closest("[data-close]"))m.close()})}
   const row=(k,v)=>has(v)?`<dt>${k}</dt><dd>${esc(v)}</dd>`:"";
@@ -581,22 +582,22 @@ const aucLine=p=>ktRangeBars(p);
 
 const mx=p=>ktMetrics(p)+ktMetricBasis(p);
 let P=[],st={q:"",cat:"",mod:"",lv:"",sort:["lv",1],pick:[]};if(location.hash==="#/spec")st.view="res";
-const galleryPosition={},galleryReportMode={};
-const imageCaptureLabel=image=>image.is_mock?'MOCK · 시연 데이터':image.capture_type==='report_page'?'AI 결과지 예시':'';
+const galleryPosition={};
+const imageCaptureLabel=image=>image.is_mock?'MOCK · 시연 데이터':'';
 const productImages=p=>{
   const images=p.image?.gallery?.length?p.image.gallery:(p.image?.file?[p.image]:[]);
   const reports=(p.analysis_reports?.reports||[]).flatMap(r=>(r.pages||[]).map(page=>({...page,report_pdf:r.pdf,report_title:r.title})));
-  return galleryReportMode[p.id]&&reports.length?reports:images;
+  return [...images,...reports];
 };
 function productGallery(p,compact=false){
   const images=productImages(p);if(!images.length)return '';
   const index=((galleryPosition[p.id]||0)%images.length+images.length)%images.length,image=images[index];
   const caption=image.caption||'제품 화면 예시',src=esc(image.remote_url||`img/${image.file}`);
-  return `<figure class="gallery ${compact?'compact':'shot'}" data-gallery="${esc(p.id)}" data-compact="${compact?'1':'0'}" role="group" aria-roledescription="이미지 갤러리" aria-label="${esc(p.product)} 제품 이미지" tabindex="0">${!compact&&p.analysis_reports?.reports?.length?`<div class="gallery-modes"><button type="button" data-gallery-mode="images" aria-pressed="${!galleryReportMode[p.id]}">제품 화면</button><button type="button" data-gallery-mode="reports" aria-pressed="${!!galleryReportMode[p.id]}">AI 결과지 예시 · ${p.analysis_reports.reports.reduce((n,r)=>n+r.pages.length,0)}페이지</button></div>`:''}<div class="gallery-stage">
+  return `<figure class="gallery ${compact?'compact':'shot'}" data-gallery="${esc(p.id)}" data-compact="${compact?'1':'0'}" role="group" aria-roledescription="이미지 갤러리" aria-label="${esc(p.product)} 제품 이미지" tabindex="0"><div class="gallery-stage">
     ${imageCaptureLabel(image)?`<span class="capture-label ${image.is_mock?'mock':''}">${esc(imageCaptureLabel(image))}</span>`:''}
     <button type="button" class="shot-open" data-gallery-open aria-haspopup="dialog" aria-label="${esc(p.product)} 이미지 크게 보기"><img src="${src}" alt="${esc(p.product)} · ${esc(caption)}" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.style.display='none';this.nextElementSibling.hidden=false"><span class="gallery-missing" hidden>이미지를 불러오지 못했습니다. 제조사 원문을 확인해 주세요.</span></button>
     ${images.length>1?`<button type="button" class="gallery-arrow prev" data-gallery-step="-1" aria-label="이전 이미지">‹</button><button type="button" class="gallery-arrow next" data-gallery-step="1" aria-label="다음 이미지">›</button><span class="gallery-count" aria-live="polite" aria-atomic="true">${index+1} / ${images.length}</span>`:''}</div>
-    ${compact?'':`<figcaption>${esc(caption)}${image.pdf?` · 출처: ${esc(image.source||'제조사 자료')} <button type="button" class="pdfb" data-pdf="${esc(image.pdf)}" data-pdfs="${esc(image.source||'제조사 자료')}" data-pdft="${esc(p.product)} · 카탈로그 원문">📄 카탈로그 PDF 보기</button>`:image.source_url?` · 출처: <a href="${esc(image.source_url)}" target="_blank" rel="noopener">${esc(image.source||'공식 페이지')} ↗</a>`:''}</figcaption>${p.analysis_reports?.reports?.length?`<div class="gallery-pdfs">${p.analysis_reports.reports.map((r,i)=>`<a href="${esc(r.pdf)}" target="_blank" rel="noopener">${p.analysis_reports.reports.length>1?esc(r.title):'AI 결과지 예시'} PDF · ${r.pages.length}페이지 ↗</a>`).join(' · ')}</div>`:''}`}</figure>`;
+    ${compact?'':`<figcaption>${esc(caption)}${image.pdf?` · 출처: ${esc(image.source||'제조사 자료')} <button type="button" class="pdfb" data-pdf="${esc(image.pdf)}" data-pdfs="${esc(image.source||'제조사 자료')}" data-pdft="${esc(p.product)} · 카탈로그 원문">📄 카탈로그 PDF 보기</button>`:image.source_url?` · 출처: <a href="${esc(image.source_url)}" target="_blank" rel="noopener">${esc(image.source||'공식 페이지')} ↗</a>`:''}</figcaption>${p.analysis_reports?.reports?.length?`<div class="gallery-pdfs">${p.analysis_reports.reports.map((r,i)=>`<a href="${esc(r.pdf)}" target="_blank" rel="noopener">${p.analysis_reports.reports.length>1?esc(r.title):'AI 결과지'} PDF · ${r.pages.length}페이지 ↗</a>`).join(' · ')}</div>`:''}`}</figure>`;
 }
 function moveProductGallery(container,step){
   const p=P.find(x=>x.id===container.dataset.gallery);if(!p)return;
@@ -1181,7 +1182,6 @@ document.addEventListener("click",e=>{
   {const c=e.target.closest&&e.target.closest(".rest .clp,.sp2 .clp");if(c){c.classList.toggle("open");return}}
   const t=e.target;
   const rv=t.closest("[data-rev]");if(rv){e.preventDefault();openRev(rv.dataset.rev);return}const ld=t.closest("[data-ledger]");if(ld){e.preventDefault();openLedger(+ld.dataset.ledger);return}const mf=t.closest("[data-mfds]");if(mf){e.preventDefault();openMfds(P.find(x=>x.id===mf.dataset.mfds));return}const galleryOpen=t.closest('[data-gallery-open]');if(galleryOpen){e.preventDefault();openImageModal(galleryOpen);return}
-  const galleryMode=t.closest('[data-gallery-mode]');if(galleryMode){e.preventDefault();const g=galleryMode.closest('[data-gallery]'),p=P.find(x=>x.id===g.dataset.gallery);if(p){galleryReportMode[p.id]=galleryMode.dataset.galleryMode==='reports';galleryPosition[p.id]=0;g.outerHTML=productGallery(p,false);}return}
   const galleryButton=t.closest('[data-gallery-step]');if(galleryButton){e.preventDefault();moveProductGallery(galleryButton.closest('[data-gallery]'),Number(galleryButton.dataset.galleryStep));return}
   if(!t.closest("details.fg")){document.querySelectorAll("details.fg[open]").forEach(x=>x.open=false);st.open=null}
   if(t.dataset.rtf!==undefined){RTF=t.dataset.rtf;t.dataset.eg="design"}

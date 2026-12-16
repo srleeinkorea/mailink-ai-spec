@@ -198,6 +198,21 @@ function ktJif(s){
  const x=KT_JIF[String(s.venue||'').replace(/\s+20\d\d$/,'')];
  return x?`<a class="jif" href="${x[2]}" target="_blank" rel="noopener" title="${x[1]}년 Journal Impact Factor · 출처 열기">IF ${x[0].toFixed(1)}${x[1]===2025?'':` (${x[1]})`}</a>`:'<span class="jif none">IF 미확인</span>';
 }
+/* 식약처 공개 문서를 항목별로 연다. 식약처가 외부 사이트 안에 띄우는 것을 막아 두어 새 창의 공식 뷰어로 연결한다. */
+const KT_MFDS_ITEMS=[['p','모양 및 구조 · 작용원리','모양및구조-작용원리'],['o','모양 및 구조 · 외형','모양및구조-외형'],['d','모양 및 구조 · 치수','모양및구조-치수(공개)'],['c','모양 및 구조 · 특성','모양및구조-특성(공개)'],['m','원재료','원재료(공개)'],['f','성능','성능'],['u','사용방법','사용방법'],['w','사용 시 주의사항','사용시주의사항'],['e','사용기한','사용기한'],['s','저장방법','저장방법']];
+function ktMfdsDocs(p){
+ const d=p.regulatory.mfds_documents||{},docs=d.documents||[],M=(window.KT_MFDS||{})[p.id],base='https://emedi.mfds.go.kr';
+ const here=c=>docs.find(x=>c==='p'?/작용원리/.test(x.title):c==='f'?/성능/.test(x.title):false);
+ const view=(f,n)=>`${base}/frontend/common/pdfjs/web/viewer.html?file=/search/data/item/t/${f.join('/')}/${encodeURI(n)}`;
+ const page=(no,k)=>`${base}/${k==='D'?'digitSearch':'search'}/data/MNU20237?itemNoFullname=${encodeURIComponent(no.replace(/^D /,'').replace(/\s/g,''))}`;
+ const perf=docs.filter(x=>/성능/.test(x.title)).map(x=>`<p class="md-sum"><b>허가 성능 기준</b> ${esc(x.result)}</p>`).join('');
+ if(!M)return `<div class="mfds-document-list">${perf}<p class="ius">식약처에 공개된 항목별 문서를 확인하지 못했습니다.</p>${mfdsLink(p)}</div>`;
+ const K=['D','L'].filter(k=>M[k]),head=k=>k==='D'?'현행 허가':M.D?'전환 전 허가':'허가';
+ const cell=(k,c,n)=>{const f=M[k].f[c],x=k==='L'||!M.L?here(c):null;
+  const a=x?`<button type="button" class="pdfb" data-pdf="${esc(x.file)}" data-pdft="${esc(p.product)} · ${esc(x.title)}">바로 보기</button>`:'';
+  return f||a?`<div class="regdocs">${a}${f?`<a class="pdfb" href="${esc(view(f,n))}" target="_blank" rel="noopener">식약처에서 보기 ↗</a>`:''}</div>`:'<span class="spec-none">공개 안 됨</span>'};
+ return `<div class="mfds-document-list">${perf}<div class="md-wrap"><table class="md-tab"><thead><tr><th scope="col">공개 항목</th>${K.map(k=>`<th scope="col">${head(k)}<small><a href="${esc(page(M[k].no,k))}" target="_blank" rel="noopener">${esc(M[k].no)} ↗</a></small></th>`).join('')}</tr></thead><tbody>${KT_MFDS_ITEMS.filter(([c])=>K.some(k=>M[k].f[c])||here(c)).map(([c,t,n])=>`<tr><th scope="row">${t}</th>${K.map(k=>`<td>${cell(k,c,n)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>${mfdsLink(p)}<p class="ius">${M.note?esc(M.note)+'입니다. ':''}${M.D&&M.L?'작용원리·외형·성능 등은 디지털의료기기로 전환되기 전 허가번호로 공개되어 있습니다. ':''}식약처가 공개한 항목만 표시합니다. 문서가 비어 보이면 식약처 서버 문제일 수 있으니 허가번호를 눌러 원본 화면에서 확인하세요. 임상시험·시험검사 성적서 원문은 공개되지 않습니다. 2026-12-17 조회</p></div>`;
+}
 /* 저널명에 마우스를 올리거나 누르면 뜨는 저널 정보. 자체 점수를 만들지 않고 외부 지표만 나열한다. */
 function ktJournal(s){
  const v=String(s.venue||'확인 필요'),key=v.replace(/\s+20\d\d$/,''),I=window.KT_JOURNALS?.items||{},x=I[key]||I[key==='PLoS ONE'?'PLOS ONE':''],f=KT_JIF[key],L=[];
