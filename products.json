@@ -183,7 +183,12 @@
       "doi": "10.1016/j.lungcan.2022.01.002",
       "pmid": "35123156",
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_8c5a55b26b23402a",
+       "link_id": "study_link_d38141cc162055ea",
+       "source_id": "src_8c5a55b26b23402a"
+      }
      },
      {
       "title": "Comparison of AI software tools for automated detection, quantification and categorization of pulmonary nodules in the HANSE LCS trial",
@@ -196,7 +201,12 @@
       "doi": "10.1038/s41598-024-78568-z",
       "biblio_checked": "2026-12-15",
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_b2c024f4494383dd",
+       "link_id": "study_link_8ab0040ea6b91348",
+       "source_id": "src_b2c024f4494383dd"
+      }
      },
      {
       "title": "Software with AI-derived algorithms for detecting and analysing lung nodules in CT scans: systematic review and economic evaluation",
@@ -211,7 +221,12 @@
       "biblio_checked": "2026-12-15",
       "n": "연구 27편",
       "material_type": "paper",
-      "design_type": "META"
+      "design_type": "META",
+      "knowledge_ids": {
+       "study_id": "study_7b1acb2f69f07a50",
+       "link_id": "study_link_9d2b559cce7b10b5",
+       "source_id": "src_7b1acb2f69f07a50"
+      }
      },
      {
       "title": "Histological proven AI performance in the UKLS CT lung cancer screening study: Potential for workload reduction",
@@ -230,7 +245,12 @@
       "doi": "10.1016/j.ejca.2025.115324",
       "biblio_checked": "2026-12-15",
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_821009f6818aeb91",
+       "link_id": "study_link_cc809311a23abfbc",
+       "source_id": "src_821009f6818aeb91"
+      }
      },
      {
       "title": "Feasibility of AI as first reader in the 4-IN-THE-LUNG-RUN lung cancer screening trial: impact on negative-misclassifications and clinical referral rate",
@@ -249,7 +269,12 @@
       "doi": "10.1016/j.ejca.2024.115214",
       "biblio_checked": "2026-12-15",
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_a624667935a5aada",
+       "link_id": "study_link_635697cd8e4554ed",
+       "source_id": "src_a624667935a5aada"
+      }
      },
      {
       "title": "Potential for AI as first reader in lung cancer screening",
@@ -268,7 +293,12 @@
       "doi": "10.1016/j.ejrad.2025.112561",
       "biblio_checked": "2026-12-15",
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_2c44c0cf36004a6a",
+       "link_id": "study_link_1c0e1070e8b8e6ca",
+       "source_id": "src_2c44c0cf36004a6a"
+      }
      },
      {
       "title": "Prognostic implications of the volume doubling time of the solid component in lung adenocarcinomas",
@@ -285,7 +315,12 @@
       "doi": "10.2214/ajr.24.32470",
       "biblio_checked": "2026-12-15",
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_69fa3575753ac44d",
+       "link_id": "study_link_b6377d2bd389849b",
+       "source_id": "src_69fa3575753ac44d"
+      }
      },
      {
       "title": "Prognostic performance in lung cancer according to tumor size: Comparison of axial, multiplanar, and 3-dimensional measurements",
@@ -303,7 +338,12 @@
       "plain": null,
       "lunit_list": "초록 확인",
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_0cf889f660ac9dd2",
+       "link_id": "study_link_c0ec04b0929de474",
+       "source_id": "src_0cf889f660ac9dd2"
+      }
      },
      {
       "title": "Automated artificial intelligence performance for longitudinal pulmonary nodule matching in lung cancer screening",
@@ -322,7 +362,12 @@
       "doi": "10.1007/s00330-026-12825-9",
       "biblio_checked": "2026-12-15",
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_e17dee2c180ab5f0",
+       "link_id": "study_link_ee58c404191c21c3",
+       "source_id": "src_e17dee2c180ab5f0"
+      }
      },
      {
       "title": "Impact of CT slice thickness reduction algorithm on AI-based lung nodule detection in chest CTs of colorectal cancer patients",
@@ -339,7 +384,12 @@
       "doi": "10.21037/qims-2026-0880",
       "biblio_checked": "2026-12-15",
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_cb9d85361edc8604",
+       "link_id": "study_link_da954f123b7907eb",
+       "source_id": "src_cb9d85361edc8604"
+      }
      }
     ],
     "notes": "영국 NICE DG55 폐결절 AI 평가 대상 제품.",
@@ -457,9 +507,10 @@
        "representative": true
       }
      ],
-     "note": "동일 출처는 지표별 1건으로 집계합니다. 확인된 대표값을 포함하며 신뢰구간·하위군·AI 보조 판독·별도 품목은 제외합니다. 이 범위는 메타분석이 아닙니다."
+     "note": "동일 출처는 지표별 1건으로 집계합니다. 확인된 대표값을 포함하며 신뢰구간·하위군·AI 보조 판독·별도 품목은 제외합니다. 이 범위는 메타분석이 아닙니다.",
+     "include_primary": true
     },
-    "range_policy": "자료별 범위는 출처·평가 대상이 확인된 AI 단독 점추정치만 집계합니다. 대표값은 별도로 표시하며, 같은 출처가 등록된 경우 한 번만 집계합니다. 판독 보조·비교 제품·신뢰구간·하위군 값은 별도 항목입니다."
+    "range_policy": "자료별 범위는 출처·평가 대상이 확인된 AI 단독 점추정치와 확인된 대표자료를 포함합니다. 동일 출처는 한 번만 집계하며 판독 보조·비교 제품·신뢰구간·하위군은 제외합니다."
    },
    "technical": {
     "input_format": "DICOM 흉부 CT (식약처 제허 25-184호)",
@@ -772,7 +823,65 @@
    "verification_needed": [
     "식약처 제출 임상시험 결과보고서 전체 원문·공개 요약: 확인 필요"
    ],
-   "kt_reviewed_at": "2026-12-16"
+   "kt_reviewed_at": "2026-12-16",
+   "knowledge_ids": {
+    "product_id": "256",
+    "study_link_ids": [
+     "study_link_d38141cc162055ea",
+     "study_link_8ab0040ea6b91348",
+     "study_link_9d2b559cce7b10b5",
+     "study_link_cc809311a23abfbc",
+     "study_link_635697cd8e4554ed",
+     "study_link_1c0e1070e8b8e6ca",
+     "study_link_b6377d2bd389849b",
+     "study_link_c0ec04b0929de474",
+     "study_link_ee58c404191c21c3",
+     "study_link_da954f123b7907eb"
+    ],
+    "metric_ids": [
+     "metric_ed14ffc831a5751d",
+     "metric_1f0fdddf9e58058d",
+     "metric_46839b30810e1255"
+    ],
+    "range_metric_ids": [
+     "metric_ed14ffc831a5751d",
+     "metric_1f0fdddf9e58058d"
+    ],
+    "regulation_ids": [
+     "reg_d78ef63ed61e64fc",
+     "reg_9b25002ed3d18bed",
+     "reg_2b251c578785b74e",
+     "reg_f0b0c95eeec78361",
+     "reg_0d148b5f8fbf1dd7"
+    ],
+    "source_ids": [
+     "src_06d6dbe7b8bcb2d3",
+     "src_0cf889f660ac9dd2",
+     "src_212d168635e162bb",
+     "src_2c44c0cf36004a6a",
+     "src_6213aa59a48c92bf",
+     "src_64477023b6cd1f2b",
+     "src_66174c488868c267",
+     "src_69fa3575753ac44d",
+     "src_6dd464364ec4ad70",
+     "src_7b1acb2f69f07a50",
+     "src_821009f6818aeb91",
+     "src_8c5a55b26b23402a",
+     "src_9247165fbf81e193",
+     "src_99047fb5b110c5b8",
+     "src_a3808d020cf9914a",
+     "src_a624667935a5aada",
+     "src_ae6cd3d16c04de0b",
+     "src_b1d57ea29560fe86",
+     "src_b2c024f4494383dd",
+     "src_be1524adc24395e8",
+     "src_c5f72829b5b1a916",
+     "src_cb9d85361edc8604",
+     "src_e17dee2c180ab5f0",
+     "src_ecad33867ff5f6fc",
+     "src_f9492003c02a9c2c"
+    ]
+   }
   },
   {
    "id": "768",
@@ -993,7 +1102,12 @@
       "plain": "러시아(모스크바)에서 실제 진료 중 4,752건에 AI를 1차 판독자로 적용했습니다. AUROC 0.84, 민감도 77%, 특이도 81%로, 같은 제품의 후향 평가보다 낮았습니다.",
       "expert": "이전 버전(v3.1) 기준이라 현재 연동 버전에 그대로 적용하기 어렵습니다. 한 지역 자료입니다.",
       "material_type": "paper",
-      "design_type": "PRO"
+      "design_type": "PRO",
+      "knowledge_ids": {
+       "study_id": "study_12008a3468a35da7",
+       "link_id": "study_link_70a7663d900d254e",
+       "source_id": "src_8dc605696b5f2486"
+      }
      },
      {
       "title": "Validation study of machine-learning chest radiograph software in primary and emergency medicine",
@@ -1027,7 +1141,12 @@
        "cite": 35
       },
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_160c09667aa1ca1f",
+       "link_id": "study_link_31432ff4fe434a31",
+       "source_id": "src_dc97ac52aafb1124"
+      }
      },
      {
       "title": "Impact of AI-assisted CXR analysis in detecting incidental lung nodules and lung cancers in non-respiratory outpatient clinics",
@@ -1045,7 +1164,12 @@
       "biblio_checked": "2026-12-15",
       "n": "AI 결절 검출 1,615명 (비호흡기 외래 40,191건 중)",
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_74be4e2f3b03b854",
+       "link_id": "study_link_fab1921afc2bb5f0",
+       "source_id": "src_67dba2aa21ff15af"
+      }
      },
      {
       "title": "Comparison of different Lunit INSIGHT CXR software versions when reading chest radiographs for tuberculosis",
@@ -1063,7 +1187,12 @@
       "biblio_checked": "2026-12-15",
       "n": "2,708명 (결핵 10.3%)",
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_9b5e5f48861a336e",
+       "link_id": "study_link_f2b673c704f81232",
+       "source_id": "src_b5241d298ccd9fbb"
+      }
      },
      {
       "title": "Artificial intelligence-assisted chest radiograph interpretation in Role 2 military field hospital settings: a controlled experimental study",
@@ -1079,7 +1208,12 @@
       "n": "흉부 X선 159건, 비영상의학과 군의관 9명",
       "plain": null,
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_77e045fd42322a35",
+       "link_id": "study_link_0359eaec1d3a03e2",
+       "source_id": "src_5b89f32bc27b04e9"
+      }
      },
      {
       "title": "Artificial Intelligence Analysis of Chest Radiographs for Predicting Major Adverse Events in Patients Visiting the Emergency Department With Acute Cardiopulmonary Symptoms",
@@ -1095,7 +1229,12 @@
       "doi": "10.3348/kjr.2025.0237",
       "biblio_checked": "2026-12-15",
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_62fea6828666a707",
+       "link_id": "study_link_7f047dd799a0349e",
+       "source_id": "src_62fea6828666a707"
+      }
      },
      {
       "title": "Deep learning for pediatric chest x-ray diagnosis: Repurposing a commercial tool developed for adults",
@@ -1111,7 +1250,12 @@
       "doi": "10.1371/journal.pone.0328295",
       "biblio_checked": "2026-12-15",
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_e2954a11325db6b2",
+       "link_id": "study_link_e34ac6fcfbf32645",
+       "source_id": "src_e2954a11325db6b2"
+      }
      },
      {
       "title": "Comparing the accuracy of computer-aided detection (CAD) software and radiologists from multiple countries for tuberculosis detection in chest X-Rays",
@@ -1128,7 +1272,12 @@
       "biblio_checked": "2026-12-15",
       "product_used": "Lunit INSIGHT CXR v4.9",
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_5bb4260aa7ef1868",
+       "link_id": "study_link_7ce17c08a6ad9af2",
+       "source_id": "src_5bb4260aa7ef1868"
+      }
      },
      {
       "title": "A systematic review and meta-analysis of artificial intelligence software for tuberculosis diagnosis using chest X-ray imaging",
@@ -1145,7 +1294,12 @@
       "doi": "10.21037/jtd-2025-604",
       "biblio_checked": "2026-12-15",
       "material_type": "paper",
-      "design_type": "META"
+      "design_type": "META",
+      "knowledge_ids": {
+       "study_id": "study_ba56c22fe837208d",
+       "link_id": "study_link_3770e0e77da591e7",
+       "source_id": "src_ba56c22fe837208d"
+      }
      },
      {
       "title": "The use of artificial intelligence to aid the diagnosis of lung cancer - A retrospective-cohort study",
@@ -1161,7 +1315,12 @@
       "doi": "10.1016/j.radi.2025.01.011",
       "biblio_checked": "2026-12-15",
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_0abeebea3d3db04c",
+       "link_id": "study_link_3a22027132146ae5",
+       "source_id": "src_0abeebea3d3db04c"
+      }
      },
      {
       "title": "Impact of Deep Learning-Based Computer-Aided Detection and Electronic Notification System for Pneumothorax on Time to Treatment: Clinical Implementation",
@@ -1177,7 +1336,12 @@
       "doi": "10.1016/j.jacr.2024.11.009",
       "biblio_checked": "2026-12-15",
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_f30108a5a233ef5f",
+       "link_id": "study_link_2353a76e0516fb07",
+       "source_id": "src_f30108a5a233ef5f"
+      }
      },
      {
       "title": "Optimizing adult-oriented artificial intelligence for pediatric chest radiographs by adjusting operating points",
@@ -1194,7 +1358,12 @@
       "biblio_checked": "2026-12-15",
       "product_used": "Lunit INSIGHT CXR v3.1.2",
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_1c6acf4f3b5cea6f",
+       "link_id": "study_link_f372237774dbf7e2",
+       "source_id": "src_1c6acf4f3b5cea6f"
+      }
      },
      {
       "title": "AI-assisted detection for chest X-rays (AID-CXR): a multi-reader multi-case study protocol",
@@ -1210,7 +1379,12 @@
       "doi": "10.1136/bmjopen-2023-080554",
       "biblio_checked": "2026-12-15",
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_b5787569739aaaba",
+       "link_id": "study_link_465050700bb3c114",
+       "source_id": "src_b5787569739aaaba"
+      }
      },
      {
       "title": "Real-World evaluation of an AI triaging system for chest X-rays: A prospective clinical study",
@@ -1227,7 +1401,12 @@
       "biblio_checked": "2026-12-15",
       "bg": "다른 품목 (Lunit INSIGHT CXR Triage)",
       "material_type": "background",
-      "design_type": "PRO"
+      "design_type": "PRO",
+      "knowledge_ids": {
+       "study_id": "study_89cf70acf86c6b7f",
+       "link_id": "study_link_ef284ea5ad36d3d9",
+       "source_id": "src_e78e1f0718eab1fa"
+      }
      },
      {
       "title": "Detection of other pathologies when utilising computer-assisted digital solutions for TB screening",
@@ -1243,7 +1422,12 @@
       "doi": "10.5588/ijtldopen.24.0428",
       "biblio_checked": "2026-12-15",
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_fad9668db5b007c1",
+       "link_id": "study_link_e51e31dfd910a968",
+       "source_id": "src_fad9668db5b007c1"
+      }
      },
      {
       "title": "Factors for increasing positive predictive value of pneumothorax detection on chest radiographs using artificial intelligence",
@@ -1260,7 +1444,12 @@
       "biblio_checked": "2026-12-15",
       "product_used": "Lunit INSIGHT CXR v3",
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_efcf9b2fbc43e2f3",
+       "link_id": "study_link_59096258499f9858",
+       "source_id": "src_efcf9b2fbc43e2f3"
+      }
      },
      {
       "title": "Computer-aided detection of tuberculosis from chest radiographs in a tuberculosis prevalence survey in South Africa: external validation and modelled impacts of commercially available artificial intelligence software",
@@ -1276,7 +1465,12 @@
       "n": "774명(결핵 양성 258 · 음성 516)",
       "plain": null,
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_d6e055f631041870",
+       "link_id": "study_link_da21fde8890e7c4d",
+       "source_id": "src_c6160596772130b7"
+      }
      },
      {
       "title": "Performance of AI to exclude normal chest radiographs to reduce radiologists’ workload",
@@ -1293,7 +1487,12 @@
       "biblio_checked": "2026-12-15",
       "product_used": "Lunit INSIGHT CXR v3.1.4.4",
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_c8af454a23972a73",
+       "link_id": "study_link_fc26c05ead20f277",
+       "source_id": "src_c8af454a23972a73"
+      }
      },
      {
       "title": "Retrospectively assessing evaluation and management of artificial-intelligence detected nodules on uninterpreted chest radiographs in the era of radiologists shortage",
@@ -1309,7 +1508,12 @@
       "doi": "10.1016/j.ejrad.2023.111241",
       "biblio_checked": "2026-12-15",
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_12abb04ab8aa8a56",
+       "link_id": "study_link_da430f10c3f409b8",
+       "source_id": "src_12abb04ab8aa8a56"
+      }
      },
      {
       "title": "Comparison of Commercial AI Software Performance for Radiograph Lung Nodule Detection and Bone Age Prediction",
@@ -1326,7 +1530,12 @@
       "doi": "10.1148/radiol.230981",
       "biblio_checked": "2026-12-15",
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_9aeac866632f8641",
+       "link_id": "study_link_0d68328d4fc9e5b6",
+       "source_id": "src_9aeac866632f8641"
+      }
      },
      {
       "title": "Deep Learning for Detection of Pneumothorax and Pleural Effusion on Chest Radiographs Validation Against Computed Tomography, Impact on Resident Reading Time, and Interreader Concordance",
@@ -1342,7 +1551,12 @@
       "doi": "10.1097/rti.0000000000000746",
       "biblio_checked": "2026-12-15",
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_3901e232077cf1ab",
+       "link_id": "study_link_6b00e2f004c5f852",
+       "source_id": "src_3901e232077cf1ab"
+      }
      },
      {
       "title": "Deep Learning-Based Computer-Aided Detection System for Preoperative Chest Radiographs to Predict Postoperative Pneumonia",
@@ -1364,7 +1578,12 @@
        "cite": 44
       },
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_266d5c2a5d7bd18b",
+       "link_id": "study_link_314e2c18b052fb7b",
+       "source_id": "src_c4eed28a11d733fd"
+      }
      },
      {
       "title": "Performance in prognostic capacity and efficiency of the Thoracic Care Suite GE AI tool applied to chest radiography of patients with COVID-19 pneumonia",
@@ -1380,7 +1599,12 @@
       "doi": "10.1016/j.rxeng.2022.11.007",
       "biblio_checked": "2026-12-15",
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_5b90803afc189e44",
+       "link_id": "study_link_beff1ea46504551f",
+       "source_id": "src_5b90803afc189e44"
+      }
      },
      {
       "title": "Artificial Intelligence for Assessment of Endotracheal Tube Position on Chest Radiographs: Validation in Patients From Two Institutions",
@@ -1396,7 +1620,12 @@
       "doi": "10.2214/ajr.23.29769",
       "biblio_checked": "2026-12-15",
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_d848bab90d7c7cf9",
+       "link_id": "study_link_b92a71282b72ad9e",
+       "source_id": "src_d848bab90d7c7cf9"
+      }
      },
      {
       "title": "Diagnostic accuracy of three computer-aided detection systems for detecting pulmonary tuberculosis on chest radiography when used for screening: Analysis of an international, multicenter migrants screening study.",
@@ -1412,7 +1641,12 @@
       "doi": "10.1371/journal.pgph.0000402",
       "biblio_checked": "2026-12-15",
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_a3a84229c59226b5",
+       "link_id": "study_link_3fc22098599d6ddb",
+       "source_id": "src_a3a84229c59226b5"
+      }
      },
      {
       "title": "Effect of Human-AI Interaction on Detection of Malignant Lung Nodules on Chest Radiographs",
@@ -1434,7 +1668,12 @@
        "cite": 49
       },
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_50fd40ed05056c0f",
+       "link_id": "study_link_9febd536c19731bc",
+       "source_id": "src_50fd40ed05056c0f"
+      }
      },
      {
       "title": "Clinical Implication and Prognostic Value of Artificial-Intelligence-Based Results of Chest Radiographs for Assessing Clinical Outcomes of COVID-19 Patients",
@@ -1457,7 +1696,12 @@
        "cite": 48
       },
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_56782cef9ddf8caa",
+       "link_id": "study_link_ff17be45f2bd0197",
+       "source_id": "src_56782cef9ddf8caa"
+      }
      },
      {
       "title": "Artificial intelligence-based computer aided detection (AI-CAD) in the fight against tuberculosis: Effects of moving health technologies in global health",
@@ -1478,7 +1722,12 @@
        "cite": 50
       },
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_9736c496ea74b6ad",
+       "link_id": "study_link_76570db8821bfd08",
+       "source_id": "src_9736c496ea74b6ad"
+      }
      },
      {
       "title": "The rise of artificial intelligence reading of chest X-rays for enhanced TB diagnosis and elimination",
@@ -1499,7 +1748,12 @@
        "cite": 46
       },
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_2beb8347d66949b9",
+       "link_id": "study_link_ce8bd5d082f9f4d8",
+       "source_id": "src_0abbab5e6c7660c9"
+      }
      },
      {
       "title": "The impact of artificial intelligence on the reading times of radiologists for chest radiographs",
@@ -1522,7 +1776,12 @@
        "cite": 47
       },
       "material_type": "paper",
-      "design_type": "PRO"
+      "design_type": "PRO",
+      "knowledge_ids": {
+       "study_id": "study_931b774007fafdeb",
+       "link_id": "study_link_3f53ebfa73eaf79a",
+       "source_id": "src_931b774007fafdeb"
+      }
      },
      {
       "title": "Conventional Versus Artificial Intelligence-Assisted Interpretation of Chest Radiographs in Patients With Acute Respiratory Symptoms in Emergency Department: A Pragmatic Randomized Clinical Trial",
@@ -1538,7 +1797,12 @@
       "doi": "10.3348/kjr.2022.0651",
       "biblio_checked": "2026-12-15",
       "material_type": "paper",
-      "design_type": "RCT"
+      "design_type": "RCT",
+      "knowledge_ids": {
+       "study_id": "study_95094830748dc30e",
+       "link_id": "study_link_30b8f2ce0cf2dc2a",
+       "source_id": "src_95094830748dc30e"
+      }
      },
      {
       "title": "Methods of Visualizing the Results of an Artificial-Intelligence- Based Computer-Aided Detection System for Chest Radiographs: Effect on the Diagnostic Performance of Radiologists",
@@ -1561,7 +1825,12 @@
        "cite": 43
       },
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_9656ca22d08bbc01",
+       "link_id": "study_link_bc263f721e0f4c83",
+       "source_id": "src_9656ca22d08bbc01"
+      }
      },
      {
       "title": "Incidentally found resectable lung cancer with the usage of artificial intelligence on chest radiographs",
@@ -1583,7 +1852,12 @@
        "cite": 42
       },
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_06ddbff17f83f9d2",
+       "link_id": "study_link_99361045dc07dc51",
+       "source_id": "src_600431a45855ac8f"
+      }
      },
      {
       "title": "Hospital-wide survey of clinical experience with artificial intelligence applied to daily chest radiographs",
@@ -1606,7 +1880,12 @@
        "cite": 41
       },
       "material_type": "paper",
-      "design_type": "PRO"
+      "design_type": "PRO",
+      "knowledge_ids": {
+       "study_id": "study_b517a94c863cfdaa",
+       "link_id": "study_link_287bb454989e0a59",
+       "source_id": "src_b517a94c863cfdaa"
+      }
      },
      {
       "title": "AI Improves Nodule Detection on Chest Radiographs in a Health Screening Population: A Randomized Controlled Trial",
@@ -1628,7 +1907,12 @@
        "cite": 40
       },
       "material_type": "paper",
-      "design_type": "RCT"
+      "design_type": "RCT",
+      "knowledge_ids": {
+       "study_id": "study_4c389d2750e84ee7",
+       "link_id": "study_link_4a6e894fcbf8696f",
+       "source_id": "src_4c389d2750e84ee7"
+      }
      },
      {
       "title": "Evaluation of chest X-ray with automated interpretation algorithms for mass tuberculosis screening in prisons: A cross-sectional study",
@@ -1650,7 +1934,12 @@
        "cite": 37
       },
       "material_type": "paper",
-      "design_type": "PRO"
+      "design_type": "PRO",
+      "knowledge_ids": {
+       "study_id": "study_3c6c238d8f1fbd00",
+       "link_id": "study_link_b934f351bdee6678",
+       "source_id": "src_6fa7b9cbbbfc683a"
+      }
      },
      {
       "title": "Economic analysis of different throughput scenarios and implementation strategies of computer-aided detection software as a screening and triage test for pulmonary TB",
@@ -1671,7 +1960,12 @@
        "cite": 38
       },
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_34e7caf508a10fea",
+       "link_id": "study_link_cf750a75541d50e1",
+       "source_id": "src_ba451d58d03e027a"
+      }
      },
      {
       "title": "Successful Implementation of an Artificial Intelligence-Based Computer-Aided Detection System for Chest Radiography in Daily Clinical Practice",
@@ -1692,7 +1986,12 @@
        "cite": 30
       },
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_01c2e934597ab5c5",
+       "link_id": "study_link_6329c1ad93bfced1",
+       "source_id": "src_01c2e934597ab5c5"
+      }
      },
      {
       "title": "Diagnostic accuracy of a commercially available, deep learning-based chest X-ray interpretation software for detecting culture-confirmed pulmonary tuberculosis",
@@ -1708,7 +2007,12 @@
       "doi": "10.1016/j.ijid.2022.05.037",
       "biblio_checked": "2026-12-15",
       "material_type": "paper",
-      "design_type": "PRO"
+      "design_type": "PRO",
+      "knowledge_ids": {
+       "study_id": "study_66593d2b5ffd3e4a",
+       "link_id": "study_link_7721bdf546fefcb9",
+       "source_id": "src_66593d2b5ffd3e4a"
+      }
      },
      {
       "title": "Artificial Intelligence-Based Identification of Normal Chest Radiographs: A Simulation Study in a Multicenter Health Screening Cohort",
@@ -1730,7 +2034,12 @@
        "cite": 36
       },
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_f2db88b8e373d974",
+       "link_id": "study_link_2678bef97a237c32",
+       "source_id": "src_f2db88b8e373d974"
+      }
      },
      {
       "title": "Association of Artificial Intelligence–Aided Chest Radiograph Interpretation With Reader Performance and Efficiency",
@@ -1753,7 +2062,12 @@
        "cite": 34
       },
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_cf2a4ba2d34a4b27",
+       "link_id": "study_link_d32442a984bef743",
+       "source_id": "src_cf2a4ba2d34a4b27"
+      }
      },
      {
       "title": "Diagnostic performance of artificial intelligence approved for adults for the interpretation of pediatric chest radiographs",
@@ -1776,7 +2090,12 @@
        "cite": 45
       },
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_6441c121db674e21",
+       "link_id": "study_link_fa6d57c5f611c338",
+       "source_id": "src_6441c121db674e21"
+      }
      },
      {
       "title": "Artificial intelligence system for identification of false-negative interpretations in chest radiographs",
@@ -1798,7 +2117,12 @@
        "cite": 32
       },
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_a2220a0e171ffe6f",
+       "link_id": "study_link_026095080e0b1702",
+       "source_id": "src_a2220a0e171ffe6f"
+      }
      },
      {
       "title": "Deep Learning for Detecting Pneumothorax on Chest Radiographs after Needle Biopsy: Clinical Implementation",
@@ -1820,7 +2144,12 @@
        "cite": 28
       },
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_7c344f71ca1b2beb",
+       "link_id": "study_link_a8fc99640d615567",
+       "source_id": "src_7c344f71ca1b2beb"
+      }
      },
      {
       "title": "Diagnostic effect of artificial intelligence solution for referable thoracic abnormalities on chest radiography: a multicenter respiratory outpatient diagnostic cohort study",
@@ -1842,7 +2171,12 @@
        "cite": 25
       },
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_d71a9b93cded0205",
+       "link_id": "study_link_0d544a526d4d4106",
+       "source_id": "src_4a87a07a09e42d4e"
+      }
      },
      {
       "title": "Effect of deep learning-based assistive technology use on chest radiograph interpretation by emergency department physicians: a prospective interventional simulation-based study",
@@ -1865,7 +2199,12 @@
        "cite": 26
       },
       "material_type": "paper",
-      "design_type": "PRO"
+      "design_type": "PRO",
+      "knowledge_ids": {
+       "study_id": "study_b447cd339b94ccb6",
+       "link_id": "study_link_0d3e39524ebd652d",
+       "source_id": "src_b447cd339b94ccb6"
+      }
      },
      {
       "title": "Chest X-ray Analysis With Deep Learning-Based Software as a Triage Test for Pulmonary Tuberculosis: An Individual Patient Data Meta-Analysis of Diagnostic Accuracy",
@@ -1882,7 +2221,12 @@
       "doi": "10.1093/cid/ciab639",
       "biblio_checked": "2026-12-15",
       "material_type": "paper",
-      "design_type": "META"
+      "design_type": "META",
+      "knowledge_ids": {
+       "study_id": "study_5c9127de06c20529",
+       "link_id": "study_link_9192f2ca913fe035",
+       "source_id": "src_5c9127de06c20529"
+      }
      },
      {
       "title": "Value of a deep learning-based algorithm for detecting Lung-RADS category 4 nodules on chest radiographs in a health checkup population: estimation of the sample size for a randomized controlled tria",
@@ -1905,7 +2249,12 @@
        "cite": 29
       },
       "material_type": "paper",
-      "design_type": "RCT"
+      "design_type": "RCT",
+      "knowledge_ids": {
+       "study_id": "study_3caf40f6c064e051",
+       "link_id": "study_link_01408592b42f2dea",
+       "source_id": "src_3caf40f6c064e051"
+      }
      },
      {
       "title": "Independent evaluation of 12 artificial intelligence solutions for the detection of tuberculosis",
@@ -1925,7 +2274,12 @@
        "cite": 23
       },
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_ae82a2109960fbb3",
+       "link_id": "study_link_c977c17723e223d6",
+       "source_id": "src_f958c89e983eabe1"
+      }
      },
      {
       "title": "Deep learning computer-aided detection system for pneumonia in febrile neutropenia patients: a diagnostic cohort study",
@@ -1948,7 +2302,12 @@
        "cite": 22
       },
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_2dbc5f8bbaa42143",
+       "link_id": "study_link_c8644ecfd69abf55",
+       "source_id": "src_2dbc5f8bbaa42143"
+      }
      },
      {
       "title": "Deep Learning for Detection of Pulmonary Metastasis on Chest Radiographs",
@@ -1970,7 +2329,12 @@
        "cite": 20
       },
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_ea8bbe676f3bfcc9",
+       "link_id": "study_link_e240c16f0f039a8e",
+       "source_id": "src_ea8bbe676f3bfcc9"
+      }
      },
      {
       "title": "COVID-19 pneumonia on chest X-rays: Performance of a deep learning-based computer-aided detection system",
@@ -1991,7 +2355,12 @@
        "cite": 19
       },
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_f2706cbdd13caaed",
+       "link_id": "study_link_27c5cb7ce7cfb8b9",
+       "source_id": "src_f2706cbdd13caaed"
+      }
      },
      {
       "title": "AI-based improvement in lung cancer detection on chest radiographs: results of a multi-reader study in NLST dataset",
@@ -2013,7 +2382,12 @@
        "cite": 18
       },
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_84e5a2d2750aa2d2",
+       "link_id": "study_link_98f54d14fbcbd368",
+       "source_id": "src_84e5a2d2750aa2d2"
+      }
      },
      {
       "title": "Evaluation of a deep learning-based computer-aided detection algorithm on chest radiographs: Case-control study",
@@ -2035,7 +2409,12 @@
        "cite": 24
       },
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_11cfc05ba60e5be1",
+       "link_id": "study_link_642822b7a1087c6d",
+       "source_id": "src_11cfc05ba60e5be1"
+      }
      },
      {
       "title": "Performance of a deep-learning algorithm for referable thoracic abnormalities on chest radiographs: A multicenter study of a health screening cohort",
@@ -2057,7 +2436,12 @@
        "cite": 17
       },
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_6e164d3a3bfce6c8",
+       "link_id": "study_link_0838d1d4f87bf17a",
+       "source_id": "src_6e164d3a3bfce6c8"
+      }
      },
      {
       "title": "Extravalidation and reproducibility results of a commercial deep learning-based automatic detection algorithm for pulmonary nodules on chest radiographs at tertiary hospital",
@@ -2078,7 +2462,12 @@
        "cite": 27
       },
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_0c3fb65b7980750c",
+       "link_id": "study_link_dcbec1956999059d",
+       "source_id": "src_e857ba2cf2fc3603"
+      }
      },
      {
       "title": "Development and validation of a deep learning algorithm detecting 10 common abnormalities on chest radiographs",
@@ -2110,7 +2499,12 @@
        "cite": 16
       },
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_19aaf03877d64667",
+       "link_id": "study_link_6057125fe66781bd",
+       "source_id": "src_19aaf03877d64667"
+      }
      },
      {
       "title": "Deep-learning algorithms for the interpretation of chest radiographs to aid in the triage of COVID-19 patients: A multicenter retrospective study",
@@ -2132,7 +2526,12 @@
        "cite": 14
       },
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_7b9f31120e2fc7f6",
+       "link_id": "study_link_97892b3c91f61ed6",
+       "source_id": "src_7b9f31120e2fc7f6"
+      }
      },
      {
       "title": "Implementation of a Deep Learning-Based Computer-Aided Detection System for the Interpretation of Chest Radiographs in Patients Suspected for COVID-19",
@@ -2155,7 +2554,12 @@
        "cite": 10
       },
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_0827f6aef13f7455",
+       "link_id": "study_link_5a330a3245cdb3c3",
+       "source_id": "src_0827f6aef13f7455"
+      }
      },
      {
       "title": "Undetected Lung Cancer at Posteroanterior Chest Radiography: Potential Role of a Deep Learning–based Detection Algorithm",
@@ -2177,7 +2581,12 @@
        "cite": 15
       },
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_77658863c29ed213",
+       "link_id": "study_link_14908d2ee766812a",
+       "source_id": "src_77658863c29ed213"
+      }
      },
      {
       "title": "Validation of a Deep Learning Algorithm for the Detection of Malignant Pulmonary Nodules in Chest Radiographs",
@@ -2199,7 +2608,12 @@
        "cite": 13
       },
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_d09e2fc954eac4b7",
+       "link_id": "study_link_cee9e161783ef500",
+       "source_id": "src_d09e2fc954eac4b7"
+      }
      },
      {
       "title": "Performance of a Deep-learning Algorithm Compared to Radiologic Interpretation for Lung Cancer Detection on Chest Radiographs in a Health Screening Population",
@@ -2221,7 +2635,12 @@
        "cite": 11
       },
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_c0f11dabb57ff612",
+       "link_id": "study_link_fabb154ddb0ef0b8",
+       "source_id": "src_c0f11dabb57ff612"
+      }
      },
      {
       "title": "Deep-learning Based Automated Detection Algorithm for Active Pulmonary Tuberculosis on Chest Radiographs: Diagnostic Performance in Systematic Screening of Asymptomatic Individuals",
@@ -2243,7 +2662,12 @@
        "cite": 12
       },
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_95278ceaf1ef4fa1",
+       "link_id": "study_link_2b5b18ddbd542457",
+       "source_id": "src_95278ceaf1ef4fa1"
+      }
      },
      {
       "title": "Deep Learning–based Automatic Detection Algorithm for Reducing Overlooked Lung Cancers on Chest Radiographs",
@@ -2264,7 +2688,12 @@
        "cite": 9
       },
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_c9d467b3e34e1efb",
+       "link_id": "study_link_13e6063794dfb49e",
+       "source_id": "src_a951696eabc4ba4e"
+      }
      },
      {
       "title": "Automated identification of chest radiographs with referable abnormality with deep learning: need for recalibration",
@@ -2286,7 +2715,12 @@
        "cite": 8
       },
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_85579ee8489bdc11",
+       "link_id": "study_link_899a1a05c113c3b9",
+       "source_id": "src_85579ee8489bdc11"
+      }
      },
      {
       "title": "Clinical Validation of a Deep Learning Algorithm for Detection of Pneumonia on Chest Radiographs in Emergency Department Patients with Acute Febrile Respiratory Illness",
@@ -2309,7 +2743,12 @@
        "cite": 7
       },
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_732a0516d55429c5",
+       "link_id": "study_link_63f4bf0ab8efdfce",
+       "source_id": "src_732a0516d55429c5"
+      }
      },
      {
       "title": "Deep learning algorithm for surveillance of pneumothorax after lung biopsy: a multicenter diagnostic cohort study",
@@ -2331,7 +2770,12 @@
        "cite": 6
       },
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_7f823f41a3c4225e",
+       "link_id": "study_link_2d19c80ebd3c619c",
+       "source_id": "src_7f823f41a3c4225e"
+      }
      },
      {
       "title": "Test-retest reproducibility of a deep learning–based automatic detection algorithm for the chest radiograph",
@@ -2353,7 +2797,12 @@
        "cite": 5
       },
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_22189b69e32814d9",
+       "link_id": "study_link_41f6e5718592d9c2",
+       "source_id": "src_22189b69e32814d9"
+      }
      },
      {
       "title": "Deep Learning for Chest Radiograph Diagnosis in the Emergency Department",
@@ -2375,7 +2824,12 @@
        "cite": 4
       },
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_761fae3445c0cbf3",
+       "link_id": "study_link_fd55b757bba84bfd",
+       "source_id": "src_761fae3445c0cbf3"
+      }
      },
      {
       "title": "Using artificial intelligence to read chest radiographs for tuberculosis detection: A multi-site evaluation of the diagnostic accuracy of three deep learning systems",
@@ -2396,7 +2850,12 @@
        "cite": 21
       },
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_bf51e72733b14c1e",
+       "link_id": "study_link_3d1ae780c985103c",
+       "source_id": "src_82a20e53133395e2"
+      }
      },
      {
       "title": "Development and Validation of a Deep Learning–Based Automated Detection Algorithm for Major Thoracic Diseases on Chest Radiographs",
@@ -2418,7 +2877,12 @@
        "cite": 3
       },
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_a8c20b94f4b4d0c7",
+       "link_id": "study_link_c92eb3d2ce0bd64d",
+       "source_id": "src_a8c20b94f4b4d0c7"
+      }
      },
      {
       "title": "Development and Validation of a Deep Learning–based Automatic Detection Algorithm for Active Pulmonary Tuberculosis on Chest Radiographs",
@@ -2440,7 +2904,12 @@
        "cite": 2
       },
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_0130ccf12072f2c9",
+       "link_id": "study_link_03cf3470a653a92f",
+       "source_id": "src_8a2e1f55a8d1ce1c"
+      }
      },
      {
       "title": "Development and Validation of a Deep Learning–based Automatic Detection Algorithm for Malignant Pulmonary Nodules on Chest Radiographs",
@@ -2462,7 +2931,12 @@
        "cite": 1
       },
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_e06f92042dfbbf47",
+       "link_id": "study_link_98cb702198025473",
+       "source_id": "src_d9c8ab7e31b9eee5"
+      }
      },
      {
       "title": "Development and Validation of a Multimodal-Based Prognosis and Intervention Prediction Model for COVID-19 Patients in a Multicenter Cohort",
@@ -2493,7 +2967,12 @@
       "dt": "RET",
       "biblio_checked": "2026-12-15",
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_ac60a97824c7c043",
+       "link_id": "study_link_536369b6290e8832",
+       "source_id": "src_ac60a97824c7c043"
+      }
      },
      {
       "title": "Performance in prognostic capacity and efficiency of the Thoracic Care Suite GE AI tool applied to chest radiography of patients with COVID-19 pneumonia",
@@ -2546,7 +3025,12 @@
       "dt": "RET",
       "biblio_checked": "2026-12-15",
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_e39100fea2bde07a",
+       "link_id": "study_link_ab5ab4b7baf0d26c",
+       "source_id": "src_e39100fea2bde07a"
+      }
      },
      {
       "title": "흉부 단순촬영 영상의 이상소견 검출에 대한 임상시험용 의료기기(Lunit INSIGHT CXR) 유효성 평가 확증 임상시험",
@@ -2578,7 +3062,12 @@
       "material_type": "clinical_report_summary",
       "design_type": "RET",
       "source_label": "신의료기술평가보고서에 공개된 제출 임상자료 요약",
-      "source_note": "NECA PV-2023-13 표 3.1의 보고서 표기 연도. 시험 수행연도와 구분."
+      "source_note": "NECA PV-2023-13 표 3.1의 보고서 표기 연도. 시험 수행연도와 구분.",
+      "knowledge_ids": {
+       "study_id": "study_920e5c7f6872673f",
+       "link_id": "study_link_ed9baaaab799652f",
+       "source_id": "src_e2674a0e0bce3b15"
+      }
      }
     ],
     "notes": "논문 상당수는 이전 버전(INSIGHT CXR) 기준. CXR4 전용 독립 검증은 미확인.",
@@ -3029,6 +3518,36 @@
       {
        "metric": "AUROC",
        "values": [
+        0.84
+       ],
+       "source": "Diagnostics 2023",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10138086/",
+       "target": "모스크바 4,752건, CXR3 v3.1 실사용 전향",
+       "representative": false
+      },
+      {
+       "metric": "민감도",
+       "values": [
+        77
+       ],
+       "source": "Diagnostics 2023",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10138086/",
+       "target": "모스크바 4,752건, CXR3 v3.1 실사용 전향",
+       "representative": false
+      },
+      {
+       "metric": "특이도",
+       "values": [
+        81
+       ],
+       "source": "Diagnostics 2023",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10138086/",
+       "target": "모스크바 4,752건, CXR3 v3.1 실사용 전향",
+       "representative": false
+      },
+      {
+       "metric": "AUROC",
+       "values": [
         0.972
        ],
        "source": "제출 임상자료 공개 요약 · 신의료기술평가보고서 PV-2023-13 14쪽",
@@ -3058,41 +3577,12 @@
        "target": "확증 임상시험, 흉부 X-ray 700장, 주요 이상소견 기준 (보고서 표기 2023)",
        "label": "특이도",
        "representative": true
-      },
-      {
-       "metric": "AUROC",
-       "values": [
-        0.84
-       ],
-       "source": "Diagnostics 2023",
-       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10138086/",
-       "target": "모스크바 4,752건, CXR3 v3.1 실사용 전향",
-       "representative": false
-      },
-      {
-       "metric": "민감도",
-       "values": [
-        77
-       ],
-       "source": "Diagnostics 2023",
-       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10138086/",
-       "target": "모스크바 4,752건, CXR3 v3.1 실사용 전향",
-       "representative": false
-      },
-      {
-       "metric": "특이도",
-       "values": [
-        81
-       ],
-       "source": "Diagnostics 2023",
-       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10138086/",
-       "target": "모스크바 4,752건, CXR3 v3.1 실사용 전향",
-       "representative": false
       }
      ],
-     "note": "동일 출처는 지표별 1건으로 집계합니다. 확인된 대표값을 포함하며 신뢰구간·하위군·AI 보조 판독·별도 품목은 제외합니다. 이 범위는 메타분석이 아닙니다."
+     "note": "동일 출처는 지표별 1건으로 집계합니다. 확인된 대표값을 포함하며 신뢰구간·하위군·AI 보조 판독·별도 품목은 제외합니다. 이 범위는 메타분석이 아닙니다.",
+     "include_primary": true
     },
-    "range_policy": "자료별 범위는 출처·평가 대상이 확인된 AI 단독 점추정치만 집계합니다. 대표값은 별도로 표시하며, 같은 출처가 등록된 경우 한 번만 집계합니다. 판독 보조·비교 제품·신뢰구간·하위군 값은 별도 항목입니다."
+    "range_policy": "자료별 범위는 출처·평가 대상이 확인된 AI 단독 점추정치와 확인된 대표자료를 포함합니다. 동일 출처는 한 번만 집계하며 판독 보조·비교 제품·신뢰구간·하위군은 제외합니다."
    },
    "technical": {
     "input_format": "DICOM (.dcm), 정면 흉부 X-ray, PACS 자동 수신 (FDA K211733 기준)",
@@ -3364,7 +3854,204 @@
    "verification_needed": [
     "식약처 제출 임상시험 결과보고서 전체 원문: 미확보. 아래 문서는 공개 평가보고서의 요약이며 제출보고서 전체와 구분됩니다."
    ],
-   "kt_reviewed_at": "2026-12-16"
+   "kt_reviewed_at": "2026-12-16",
+   "knowledge_ids": {
+    "product_id": "768",
+    "study_link_ids": [
+     "study_link_70a7663d900d254e",
+     "study_link_31432ff4fe434a31",
+     "study_link_fab1921afc2bb5f0",
+     "study_link_f2b673c704f81232",
+     "study_link_0359eaec1d3a03e2",
+     "study_link_7f047dd799a0349e",
+     "study_link_e34ac6fcfbf32645",
+     "study_link_7ce17c08a6ad9af2",
+     "study_link_3770e0e77da591e7",
+     "study_link_3a22027132146ae5",
+     "study_link_2353a76e0516fb07",
+     "study_link_f372237774dbf7e2",
+     "study_link_465050700bb3c114",
+     "study_link_ef284ea5ad36d3d9",
+     "study_link_e51e31dfd910a968",
+     "study_link_59096258499f9858",
+     "study_link_da21fde8890e7c4d",
+     "study_link_fc26c05ead20f277",
+     "study_link_da430f10c3f409b8",
+     "study_link_0d68328d4fc9e5b6",
+     "study_link_6b00e2f004c5f852",
+     "study_link_314e2c18b052fb7b",
+     "study_link_beff1ea46504551f",
+     "study_link_b92a71282b72ad9e",
+     "study_link_3fc22098599d6ddb",
+     "study_link_9febd536c19731bc",
+     "study_link_ff17be45f2bd0197",
+     "study_link_76570db8821bfd08",
+     "study_link_ce8bd5d082f9f4d8",
+     "study_link_3f53ebfa73eaf79a",
+     "study_link_30b8f2ce0cf2dc2a",
+     "study_link_bc263f721e0f4c83",
+     "study_link_99361045dc07dc51",
+     "study_link_287bb454989e0a59",
+     "study_link_4a6e894fcbf8696f",
+     "study_link_b934f351bdee6678",
+     "study_link_cf750a75541d50e1",
+     "study_link_6329c1ad93bfced1",
+     "study_link_7721bdf546fefcb9",
+     "study_link_2678bef97a237c32",
+     "study_link_d32442a984bef743",
+     "study_link_fa6d57c5f611c338",
+     "study_link_026095080e0b1702",
+     "study_link_a8fc99640d615567",
+     "study_link_0d544a526d4d4106",
+     "study_link_0d3e39524ebd652d",
+     "study_link_9192f2ca913fe035",
+     "study_link_01408592b42f2dea",
+     "study_link_c977c17723e223d6",
+     "study_link_c8644ecfd69abf55",
+     "study_link_e240c16f0f039a8e",
+     "study_link_27c5cb7ce7cfb8b9",
+     "study_link_98f54d14fbcbd368",
+     "study_link_642822b7a1087c6d",
+     "study_link_0838d1d4f87bf17a",
+     "study_link_dcbec1956999059d",
+     "study_link_6057125fe66781bd",
+     "study_link_97892b3c91f61ed6",
+     "study_link_5a330a3245cdb3c3",
+     "study_link_14908d2ee766812a",
+     "study_link_cee9e161783ef500",
+     "study_link_fabb154ddb0ef0b8",
+     "study_link_2b5b18ddbd542457",
+     "study_link_13e6063794dfb49e",
+     "study_link_899a1a05c113c3b9",
+     "study_link_63f4bf0ab8efdfce",
+     "study_link_2d19c80ebd3c619c",
+     "study_link_41f6e5718592d9c2",
+     "study_link_fd55b757bba84bfd",
+     "study_link_3d1ae780c985103c",
+     "study_link_c92eb3d2ce0bd64d",
+     "study_link_03cf3470a653a92f",
+     "study_link_98cb702198025473",
+     "study_link_536369b6290e8832",
+     "study_link_ab5ab4b7baf0d26c",
+     "study_link_ed9baaaab799652f"
+    ],
+    "metric_ids": [
+     "metric_1bc246853e3bf8b7",
+     "metric_0a5f1801ac20d1a7",
+     "metric_78ca665cd11a9171"
+    ],
+    "range_metric_ids": [
+     "metric_1f1f4c1ee068b940",
+     "metric_5cf49587e05368ab",
+     "metric_4453074e84524962",
+     "metric_1bc246853e3bf8b7",
+     "metric_0a5f1801ac20d1a7",
+     "metric_78ca665cd11a9171"
+    ],
+    "regulation_ids": [
+     "reg_0d5de5c8c9f3def0",
+     "reg_0ecee8b3ae68c71d",
+     "reg_4259580a93debb0e",
+     "reg_1f9514a9ec755fa6",
+     "reg_41c610d2440892ca"
+    ],
+    "source_ids": [
+     "src_01c2e934597ab5c5",
+     "src_02eb3be638ed4376",
+     "src_06d6dbe7b8bcb2d3",
+     "src_0827f6aef13f7455",
+     "src_0abbab5e6c7660c9",
+     "src_0abeebea3d3db04c",
+     "src_0c3f362e4f95cba3",
+     "src_10a0d0b096d72166",
+     "src_11cfc05ba60e5be1",
+     "src_12abb04ab8aa8a56",
+     "src_19aaf03877d64667",
+     "src_1c6acf4f3b5cea6f",
+     "src_22189b69e32814d9",
+     "src_2dbc5f8bbaa42143",
+     "src_3901e232077cf1ab",
+     "src_3caf40f6c064e051",
+     "src_46d58b30bb7f1d1d",
+     "src_4a87a07a09e42d4e",
+     "src_4b4a94f094cf3d11",
+     "src_4c389d2750e84ee7",
+     "src_50fd40ed05056c0f",
+     "src_56782cef9ddf8caa",
+     "src_5b89f32bc27b04e9",
+     "src_5b90803afc189e44",
+     "src_5bb4260aa7ef1868",
+     "src_5c9127de06c20529",
+     "src_600431a45855ac8f",
+     "src_60b8d1672ec8ab52",
+     "src_621217622ad8d738",
+     "src_62fea6828666a707",
+     "src_6441c121db674e21",
+     "src_64477023b6cd1f2b",
+     "src_66593d2b5ffd3e4a",
+     "src_67dba2aa21ff15af",
+     "src_6e164d3a3bfce6c8",
+     "src_6fa7b9cbbbfc683a",
+     "src_732a0516d55429c5",
+     "src_761fae3445c0cbf3",
+     "src_77658863c29ed213",
+     "src_7b9f31120e2fc7f6",
+     "src_7c344f71ca1b2beb",
+     "src_7f823f41a3c4225e",
+     "src_82a20e53133395e2",
+     "src_836aa9dd35f18130",
+     "src_84e5a2d2750aa2d2",
+     "src_85579ee8489bdc11",
+     "src_893615816355d225",
+     "src_8a2e1f55a8d1ce1c",
+     "src_8b3245cba5bf59ec",
+     "src_8dc605696b5f2486",
+     "src_931b774007fafdeb",
+     "src_95094830748dc30e",
+     "src_95278ceaf1ef4fa1",
+     "src_9656ca22d08bbc01",
+     "src_9736c496ea74b6ad",
+     "src_9aeac866632f8641",
+     "src_9d0d284b6faebbe2",
+     "src_a21f20fe0a4e2228",
+     "src_a2220a0e171ffe6f",
+     "src_a3a84229c59226b5",
+     "src_a56af5a8ffa467cb",
+     "src_a8c20b94f4b4d0c7",
+     "src_a951696eabc4ba4e",
+     "src_ac60a97824c7c043",
+     "src_b447cd339b94ccb6",
+     "src_b517a94c863cfdaa",
+     "src_b5241d298ccd9fbb",
+     "src_b5787569739aaaba",
+     "src_ba451d58d03e027a",
+     "src_ba56c22fe837208d",
+     "src_c0f11dabb57ff612",
+     "src_c4eed28a11d733fd",
+     "src_c6160596772130b7",
+     "src_c8af454a23972a73",
+     "src_cf2a4ba2d34a4b27",
+     "src_d09e2fc954eac4b7",
+     "src_d2d542fd68839205",
+     "src_d848bab90d7c7cf9",
+     "src_d9c8ab7e31b9eee5",
+     "src_dc97ac52aafb1124",
+     "src_df7e29f1d08cf139",
+     "src_e2674a0e0bce3b15",
+     "src_e2954a11325db6b2",
+     "src_e39100fea2bde07a",
+     "src_e78e1f0718eab1fa",
+     "src_e857ba2cf2fc3603",
+     "src_ea8bbe676f3bfcc9",
+     "src_efcf9b2fbc43e2f3",
+     "src_f2706cbdd13caaed",
+     "src_f2db88b8e373d974",
+     "src_f30108a5a233ef5f",
+     "src_f958c89e983eabe1",
+     "src_fad9668db5b007c1",
+     "src_fca6d4f21f465a26"
+    ]
+   }
   },
   {
    "id": "9004",
@@ -3550,7 +4237,12 @@
       "lunit_list": "초록 확인",
       "material_type": "conference_abstract",
       "design_type": "RET",
-      "source_label": "학회 초록"
+      "source_label": "학회 초록",
+      "knowledge_ids": {
+       "study_id": "study_10c10f7c85a66ba4",
+       "link_id": "study_link_8b9684deee4a0420",
+       "source_id": "src_a927c33f7b5a0411"
+      }
      },
      {
       "title": "Deep Learning-Based Automatic Chest PA Screening System for Various Devices and Hospitals",
@@ -3566,7 +4258,12 @@
       "lunit_list": "초록 확인",
       "material_type": "conference_abstract",
       "design_type": "RET",
-      "source_label": "학회 초록"
+      "source_label": "학회 초록",
+      "knowledge_ids": {
+       "study_id": "study_b0fc0a326e64ecab",
+       "link_id": "study_link_bc5d50a1e188aeed",
+       "source_id": "src_a886639ca728120d"
+      }
      },
      {
       "title": "Integrating Reinforcement Learning to Self Training for Pulmonary Nodule Segmentation in Chest X-rays",
@@ -3581,7 +4278,12 @@
       "plain": null,
       "lunit_list": "초록 확인",
       "material_type": "background",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_3752d672426935aa",
+       "link_id": "study_link_2e2edff5d812b10a",
+       "source_id": "src_a3832c8e54f864fd"
+      }
      },
      {
       "title": "Short-term Reproducibility of Pulmonary Nodule and Mass Detection in Chest Radiographs: Comparison among Radiologists and Four Different Computer-Aided Detections with Convolutional Neural Net",
@@ -3598,7 +4300,12 @@
       "plain": null,
       "lunit_list": "초록 확인",
       "material_type": "background",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_57354842d5a31ec7",
+       "link_id": "study_link_fee40b309d2aea26",
+       "source_id": "src_bae76e11f128ddef"
+      }
      },
      {
       "title": "Evaluation of the Performance of Deep Learning Models Trained on a Combination of Major Abnormal Patterns on Chest Radiographs for Major Chest Diseases at International Multi-Centers",
@@ -3614,7 +4321,12 @@
       "lunit_list": "초록 확인",
       "material_type": "conference_abstract",
       "design_type": "RET",
-      "source_label": "학회 초록"
+      "source_label": "학회 초록",
+      "knowledge_ids": {
+       "study_id": "study_75d111a22e9ab611",
+       "link_id": "study_link_a6e7442973ccdbb9",
+       "source_id": "src_9ee31e5ce641aa13"
+      }
      },
      {
       "title": "Deep Learning-based Detection System for Multiclass Lesions on Chest Radiographs: Comparison with Observer Readings",
@@ -3644,7 +4356,12 @@
        "page": 19
       },
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_132ffcdd68154d86",
+       "link_id": "study_link_f086394e4a4e6f62",
+       "source_id": "src_aa9697b686b2e86f"
+      }
      },
      {
       "title": "Localizing Nodules in Chest Radiographs: Deep Learning-based Image Processing for Multi-Center, Multi-Device Validation",
@@ -3655,7 +4372,12 @@
       "url": "",
       "vendor_list": "뷰노",
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_6b2fe1272abec3c7",
+       "link_id": "study_link_9b4d02090a87d483",
+       "source_id": "src_b66d9a72ef5d1763"
+      }
      },
      {
       "title": "A Deep Learning Framework for Interpretable Diagnoses of Pulmonary Diseases through Odds-Ratio Analysis in Radiographic Findings",
@@ -3666,7 +4388,12 @@
       "url": "",
       "vendor_list": "뷰노",
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_0c25e1429b690947",
+       "link_id": "study_link_60f1268686feeb12",
+       "source_id": "src_b66d9a72ef5d1763"
+      }
      },
      {
       "title": "Automatic Windowing Parameter Estimation For Chest Radiographs: A Deep Learning Approach",
@@ -3677,7 +4404,12 @@
       "url": "",
       "vendor_list": "뷰노",
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_25cc302fd429b785",
+       "link_id": "study_link_cdf43c03a9451542",
+       "source_id": "src_90278d0cdb0cf47c"
+      }
      },
      {
       "title": "Utility of a Deep Learning Algorithm for Detection of Reticular Opacity on Chest Radiography in Patients With Interstitial Lung Disease",
@@ -3694,7 +4426,12 @@
       "doi": "10.2214/ajr.21.26682",
       "biblio_checked": "2026-12-15",
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_5620ae54ff87a435",
+       "link_id": "study_link_6ee954aea910d706",
+       "source_id": "src_5620ae54ff87a435"
+      }
      },
      {
       "title": "Added Value of Deep Learning–based Detection System for Multiple Major Findings on Chest Radiographs: A Randomized Crossover Study",
@@ -3729,7 +4466,12 @@
        "page": 18
       },
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_81c73a9f1edda7e2",
+       "link_id": "study_link_6c671f28bbd55615",
+       "source_id": "src_81c73a9f1edda7e2"
+      }
      },
      {
       "title": "PILLET-GAN: Pixel-Level Lesion Traversal Generative Adversarial Network for Pneumonia Localization",
@@ -3743,7 +4485,12 @@
       "plain": null,
       "lunit_list": "초록 확인",
       "material_type": "background",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_6caab9470264f389",
+       "link_id": "study_link_781503685ff72910",
+       "source_id": "src_85cc87e4bb77e699"
+      }
      },
      {
       "title": "Utilizing Synthetic Nodules for Improving Nodule Detection in Chest Radiographs",
@@ -3759,7 +4506,12 @@
       "doi": "10.1007/s10278-022-00608-9",
       "biblio_checked": "2026-12-15",
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_80ebd6c0f5f411b1",
+       "link_id": "study_link_841c286095a0933b",
+       "source_id": "src_80ebd6c0f5f411b1"
+      }
      },
      {
       "title": "ASSESSMENT OF THE EFFICACY OF USING A DEEP LEARNING-BASED MODEL TO SCREEN FOR HEART FAILURE ON CHEST RADIOGRAPHS IN EARLY DIAGNOSIS: PRELIMINARY STUDY",
@@ -3770,7 +4522,12 @@
       "url": "https://vuno.co/publications/155",
       "vendor_list": "뷰노",
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_d5e191ef965b3238",
+       "link_id": "study_link_b2b871d4781c93ca",
+       "source_id": "src_911c984a08f1b915"
+      }
      },
      {
       "title": "A Comparative Study of Deep Learning Models for Pneumonia Detection: CNN, VUNO, LUIT Models",
@@ -3781,7 +4538,12 @@
       "url": "https://vuno.co/publications/142",
       "vendor_list": "뷰노",
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_0ba421bd381506f9",
+       "link_id": "study_link_bfc8c3d686337831",
+       "source_id": "src_2d42d91f24d69b48"
+      }
      },
      {
       "title": "Comparison of the Accuracy of Artificial Intelligence Software for the Detection of Pneumothorax on Chest Radiographs",
@@ -3796,7 +4558,12 @@
       "plain": null,
       "lunit_list": "초록 확인",
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_a9830a5a96251967",
+       "link_id": "study_link_fc7d5b7a9fe52cb9",
+       "source_id": "src_daac14e36848ba04"
+      }
      },
      {
       "title": "Real-World Performance of AI-Based Chest X-Ray Analysis for Incidental Detection of Interstitial Lung Disease: A Retrospective Study",
@@ -3807,7 +4574,12 @@
       "url": "https://vuno.co/publications/194",
       "vendor_list": "뷰노",
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_2baff55dd39e2948",
+       "link_id": "study_link_aed089442851bccf",
+       "source_id": "src_19aa98d5f27ae11f"
+      }
      },
      {
       "title": "Retrospective Longitudinal Study on the Utility of Serial Chest X-rays for Early AI-Based Screening of Idiopathic Pulmonary Fibrosis in a Triage Setting",
@@ -3818,7 +4590,12 @@
       "url": "https://portal.myesr.org/esr/membership/publicposter/ef48d0f9-348e-443d-8a33-9f3f300e6f65/show",
       "vendor_list": "뷰노",
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_2ee21ce1d2acde52",
+       "link_id": "study_link_396b7cea56921e8f",
+       "source_id": "src_8da434d29576929e"
+      }
      },
      {
       "title": "High-Suspicion Pulmonary Nodule Detection on Chest Radiographs: Single-Center Retrospective Performance and Additional Detection Analysis of an AI System",
@@ -3829,7 +4606,12 @@
       "url": "https://portal.myesr.org/esr/membership/publicposter/a4ffca32-60b0-4603-a549-1f33e3ffff43/show",
       "vendor_list": "뷰노",
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_46ba6a75878ccbb5",
+       "link_id": "study_link_02aae593e4ff2881",
+       "source_id": "src_2d0eea349a72fb27"
+      }
      }
     ],
     "metrics": {
@@ -4112,9 +4894,10 @@
        "representative": true
       }
      ],
-     "note": "동일 출처는 지표별 1건으로 집계합니다. 확인된 대표값을 포함하며 신뢰구간·하위군·AI 보조 판독·별도 품목은 제외합니다. 이 범위는 메타분석이 아닙니다."
+     "note": "동일 출처는 지표별 1건으로 집계합니다. 확인된 대표값을 포함하며 신뢰구간·하위군·AI 보조 판독·별도 품목은 제외합니다. 이 범위는 메타분석이 아닙니다.",
+     "include_primary": true
     },
-    "range_policy": "자료별 범위는 출처·평가 대상이 확인된 AI 단독 점추정치만 집계합니다. 대표값은 별도로 표시하며, 같은 출처가 등록된 경우 한 번만 집계합니다. 판독 보조·비교 제품·신뢰구간·하위군 값은 별도 항목입니다."
+    "range_policy": "자료별 범위는 출처·평가 대상이 확인된 AI 단독 점추정치와 확인된 대표자료를 포함합니다. 동일 출처는 한 번만 집계하며 판독 보조·비교 제품·신뢰구간·하위군은 제외합니다."
    },
    "technical": {
     "input_format": "DICOM 흉부 X-ray, PACS 연동 (제조사 사이트)",
@@ -4276,7 +5059,80 @@
     "식약처 제출 임상시험 결과보고서 전체 원문: 미확보. 아래 문서는 공개 평가보고서의 요약이며 제출보고서 전체와 구분됩니다.",
     "기존 출처 링크 HTTP 404: 대체 원문 확인 필요 (캡처·수치는 보존, 깨진 링크는 비활성화)"
    ],
-   "kt_reviewed_at": "2026-12-16"
+   "kt_reviewed_at": "2026-12-16",
+   "knowledge_ids": {
+    "product_id": "9004",
+    "study_link_ids": [
+     "study_link_8b9684deee4a0420",
+     "study_link_bc5d50a1e188aeed",
+     "study_link_2e2edff5d812b10a",
+     "study_link_fee40b309d2aea26",
+     "study_link_a6e7442973ccdbb9",
+     "study_link_f086394e4a4e6f62",
+     "study_link_9b4d02090a87d483",
+     "study_link_60f1268686feeb12",
+     "study_link_cdf43c03a9451542",
+     "study_link_6ee954aea910d706",
+     "study_link_6c671f28bbd55615",
+     "study_link_781503685ff72910",
+     "study_link_841c286095a0933b",
+     "study_link_b2b871d4781c93ca",
+     "study_link_bfc8c3d686337831",
+     "study_link_fc7d5b7a9fe52cb9",
+     "study_link_aed089442851bccf",
+     "study_link_396b7cea56921e8f",
+     "study_link_02aae593e4ff2881"
+    ],
+    "metric_ids": [
+     "metric_54ed1e365102a1df",
+     "metric_d08068a13c1d6c4f",
+     "metric_eb8441ebcb1f9e46"
+    ],
+    "range_metric_ids": [
+     "metric_54ed1e365102a1df",
+     "metric_d08068a13c1d6c4f"
+    ],
+    "regulation_ids": [
+     "reg_a6b7cf6e4711add5",
+     "reg_91a2704783042259",
+     "reg_fb3b10af28ff67ba"
+    ],
+    "source_ids": [
+     "src_039f056b69743a1b",
+     "src_06d6dbe7b8bcb2d3",
+     "src_08e8a801f507b6bb",
+     "src_132ffcdd68154d86",
+     "src_19aa98d5f27ae11f",
+     "src_1b686197824068fc",
+     "src_2d0eea349a72fb27",
+     "src_2d42d91f24d69b48",
+     "src_5620ae54ff87a435",
+     "src_5cfd3ca04763dcac",
+     "src_64477023b6cd1f2b",
+     "src_76ec6243367bdbd0",
+     "src_7f3cb5f510993eac",
+     "src_80ebd6c0f5f411b1",
+     "src_81c73a9f1edda7e2",
+     "src_85cc87e4bb77e699",
+     "src_8da434d29576929e",
+     "src_90278d0cdb0cf47c",
+     "src_911c984a08f1b915",
+     "src_99d614a44b906721",
+     "src_9ee31e5ce641aa13",
+     "src_a144f71bd8f24e50",
+     "src_a3832c8e54f864fd",
+     "src_a886639ca728120d",
+     "src_a927c33f7b5a0411",
+     "src_aa9697b686b2e86f",
+     "src_b66d9a72ef5d1763",
+     "src_b7d013dbc0803a76",
+     "src_bae76e11f128ddef",
+     "src_d0f359e34e2aabca",
+     "src_da00b1fafafe49c7",
+     "src_daac14e36848ba04",
+     "src_df7e29f1d08cf139"
+    ]
+   }
   },
   {
    "id": "293",
@@ -4432,7 +5288,12 @@
       "expert": "75명 학회 초록 수준입니다. 정식 논문과 세부 수치를 확인해야 합니다.",
       "material_type": "conference_abstract",
       "design_type": "PRO",
-      "source_label": "학회 초록"
+      "source_label": "학회 초록",
+      "knowledge_ids": {
+       "study_id": "study_26f0c1609eb979d7",
+       "link_id": "study_link_6f41b0a92593671c",
+       "source_id": "src_67f87c948d7a670e"
+      }
      },
      {
       "title": "Effect of an annotation-free AI system for simultaneous detection and diagnosis on breast ultrasonography: MRMC study",
@@ -4449,7 +5310,12 @@
       "product_used": "CadAI-B for Breast",
       "coi": "저자 중 2명이 제조사 빔웍스의 대표와 기술책임자로 AI와 판독 플랫폼을 제공. 연구비는 정부 의료기기 개발사업",
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_2024df17f69c22be",
+       "link_id": "study_link_82b8a2ee01eadc34",
+       "source_id": "src_2c2413a5f5ba3781"
+      }
      },
      {
       "title": "Effect of a real-time AI-assisted ultrasound system on BI-RADS C4 breast lesions based on breast density",
@@ -4464,7 +5330,12 @@
       "pmid": "41682007",
       "n": "BI-RADS C4 병변 110건",
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_cb4ab2901720fa0d",
+       "link_id": "study_link_e14ea6803b25fc4a",
+       "source_id": "src_d53e025bf9e55abd"
+      }
      },
      {
       "title": "Efficacy of a Real-Time Artificial Intelligence Ultrasound System With Computer-Aided Detection and Diagnosis for Breast Cancer: A Feasibility Study",
@@ -4496,7 +5367,12 @@
        "page": 19
       },
       "material_type": "paper",
-      "design_type": "PRO"
+      "design_type": "PRO",
+      "knowledge_ids": {
+       "study_id": "study_6cf557dfd5f01019",
+       "link_id": "study_link_184a0dce731bfd90",
+       "source_id": "src_6cf557dfd5f01019"
+      }
      },
      {
       "title": "Defining the Clinical Indication for Real-Time Artificial Intelligence-Assisted Ultrasound in Breast Lesions with Low Suspicion of Malignancy",
@@ -4512,7 +5388,12 @@
       "expert": "악성이 26건뿐인 단일기관 후향 연구입니다. AI 단독 사용은 안전하지 않다는 결과를 함께 표시해야 합니다.",
       "biblio_checked": "2026-12-15",
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_0957cf44a8113c89",
+       "link_id": "study_link_293dbaabec051c8f",
+       "source_id": "src_0957cf44a8113c89"
+      }
      },
      {
       "title": "유방 초음파 영상에서 이상 부위와 유방암 확률을 제공하는 소프트웨어(CadAI-B)의 유효성 평가 확증 임상시험",
@@ -4544,7 +5425,12 @@
       "biblio_checked": "2026-12-15",
       "material_type": "clinical_report_summary",
       "design_type": "RET",
-      "source_label": "신의료기술평가보고서에 공개된 제출 임상자료 요약"
+      "source_label": "신의료기술평가보고서에 공개된 제출 임상자료 요약",
+      "knowledge_ids": {
+       "study_id": "study_39738091bab49a37",
+       "link_id": "study_link_df32381a08e5d63b",
+       "source_id": "src_a7980b7f637b8ae2"
+      }
      },
      {
       "title": "Feasibility of Using an AI System for Breast Ultrasonography Interpretation According to Clinical Expertise: Results of a Pilot Study",
@@ -4577,7 +5463,12 @@
       "rt": "CLN",
       "biblio_checked": "2026-12-15",
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_f4da80442c611e9f",
+       "link_id": "study_link_c2772732fc0e97f4",
+       "source_id": "src_f4da80442c611e9f"
+      }
      },
      {
       "title": "Improving breast ultrasonography education: the impact of AI-based decision support on the performance of non-specialist medical professionals",
@@ -4607,7 +5498,12 @@
       "rt": "CLN",
       "biblio_checked": "2026-12-15",
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_049cf3a965115861",
+       "link_id": "study_link_b20e2022eb13c98d",
+       "source_id": "src_049cf3a965115861"
+      }
      }
     ],
     "trials": [
@@ -4872,39 +5768,6 @@
       {
        "metric": "AUROC",
        "values": [
-        0.939
-       ],
-       "source": "제출 임상자료 공개 요약 · NECA PV-2025-7 PDF 17~18쪽",
-       "url": "hta/NECA_PV-2025-7.pdf#page=17",
-       "target": "확증 임상시험, 유방 초음파 1,000장, AI 단독 검출 성능 (경력 전문의 3명 AUROC 0.935~0.951과 유의한 차이 없음)",
-       "label": "AUROC",
-       "representative": true
-      },
-      {
-       "metric": "민감도",
-       "values": [
-        96.0
-       ],
-       "source": "제출 임상자료 공개 요약 · NECA PV-2025-7 PDF 17~18쪽",
-       "url": "hta/NECA_PV-2025-7.pdf#page=17",
-       "target": "확증 임상시험, 유방 초음파 1,000장, AI 단독 검출 성능 (경력 전문의 3명 AUROC 0.935~0.951과 유의한 차이 없음)",
-       "label": "민감도",
-       "representative": true
-      },
-      {
-       "metric": "특이도",
-       "values": [
-        80.0
-       ],
-       "source": "제출 임상자료 공개 요약 · NECA PV-2025-7 PDF 17~18쪽",
-       "url": "hta/NECA_PV-2025-7.pdf#page=17",
-       "target": "확증 임상시험, 유방 초음파 1,000장, AI 단독 검출 성능 (경력 전문의 3명 AUROC 0.935~0.951과 유의한 차이 없음)",
-       "label": "특이도",
-       "representative": true
-      },
-      {
-       "metric": "AUROC",
-       "values": [
         0.835,
         0.85
        ],
@@ -4952,11 +5815,45 @@
        "url": "https://doi.org/10.3390/cancers18030536",
        "target": "BI-RADS C4 병변 110건, 전체 대상 AI 단독. 치밀도 하위군 제외",
        "representative": false
+      },
+      {
+       "metric": "AUROC",
+       "values": [
+        0.939
+       ],
+       "source": "제출 임상자료 공개 요약 · NECA PV-2025-7 PDF 17~18쪽",
+       "url": "hta/NECA_PV-2025-7.pdf#page=17",
+       "target": "확증 임상시험, 유방 초음파 1,000장, AI 단독 검출 성능 (경력 전문의 3명 AUROC 0.935~0.951과 유의한 차이 없음)",
+       "label": "AUROC",
+       "representative": true
+      },
+      {
+       "metric": "민감도",
+       "values": [
+        96.0
+       ],
+       "source": "제출 임상자료 공개 요약 · NECA PV-2025-7 PDF 17~18쪽",
+       "url": "hta/NECA_PV-2025-7.pdf#page=17",
+       "target": "확증 임상시험, 유방 초음파 1,000장, AI 단독 검출 성능 (경력 전문의 3명 AUROC 0.935~0.951과 유의한 차이 없음)",
+       "label": "민감도",
+       "representative": true
+      },
+      {
+       "metric": "특이도",
+       "values": [
+        80.0
+       ],
+       "source": "제출 임상자료 공개 요약 · NECA PV-2025-7 PDF 17~18쪽",
+       "url": "hta/NECA_PV-2025-7.pdf#page=17",
+       "target": "확증 임상시험, 유방 초음파 1,000장, AI 단독 검출 성능 (경력 전문의 3명 AUROC 0.935~0.951과 유의한 차이 없음)",
+       "label": "특이도",
+       "representative": true
       }
      ],
-     "note": "동일 출처는 지표별 1건으로 집계합니다. 확인된 대표값을 포함하며 신뢰구간·하위군·AI 보조 판독·별도 품목은 제외합니다. 이 범위는 메타분석이 아닙니다."
+     "note": "동일 출처는 지표별 1건으로 집계합니다. 확인된 대표값을 포함하며 신뢰구간·하위군·AI 보조 판독·별도 품목은 제외합니다. 이 범위는 메타분석이 아닙니다.",
+     "include_primary": true
     },
-    "range_policy": "자료별 범위는 출처·평가 대상이 확인된 AI 단독 점추정치만 집계합니다. 대표값은 별도로 표시하며, 같은 출처가 등록된 경우 한 번만 집계합니다. 판독 보조·비교 제품·신뢰구간·하위군 값은 별도 항목입니다."
+    "range_policy": "자료별 범위는 출처·평가 대상이 확인된 AI 단독 점추정치와 확인된 대표자료를 포함합니다. 동일 출처는 한 번만 집계하며 판독 보조·비교 제품·신뢰구간·하위군은 제외합니다."
    },
    "technical": {
     "input_format": "초음파 장비 영상 출력을 캡처보드로 실시간 수신 (B-mode, 제조사 용도설명서·규격서)",
@@ -5165,7 +6062,64 @@
     "국내 확증 임상 ROC 결과와 2026 Ultrasonography 논문 AULROC 결과의 데이터 중복·분석 차이: 확인 필요",
     "출력 파일 형식: 확인 필요"
    ],
-   "kt_reviewed_at": "2026-12-16"
+   "kt_reviewed_at": "2026-12-16",
+   "knowledge_ids": {
+    "product_id": "293",
+    "study_link_ids": [
+     "study_link_6f41b0a92593671c",
+     "study_link_82b8a2ee01eadc34",
+     "study_link_e14ea6803b25fc4a",
+     "study_link_184a0dce731bfd90",
+     "study_link_293dbaabec051c8f",
+     "study_link_df32381a08e5d63b",
+     "study_link_c2772732fc0e97f4",
+     "study_link_b20e2022eb13c98d"
+    ],
+    "metric_ids": [
+     "metric_711d2d2dcd3d47bd",
+     "metric_6496bfe980a16f13",
+     "metric_2149b95fc95e0d83"
+    ],
+    "range_metric_ids": [
+     "metric_1f7dda4d6ca470f8",
+     "metric_35c495fdfd50edd9",
+     "metric_4c6bac557392e143",
+     "metric_b1ee3b439d1c6551",
+     "metric_6345ba166e4a11c8",
+     "metric_94b016c49edfe135",
+     "metric_711d2d2dcd3d47bd",
+     "metric_6496bfe980a16f13",
+     "metric_2149b95fc95e0d83"
+    ],
+    "regulation_ids": [
+     "reg_b28063a66b4a3244",
+     "reg_411ca1a52ffd19a9"
+    ],
+    "source_ids": [
+     "src_049cf3a965115861",
+     "src_06d6dbe7b8bcb2d3",
+     "src_0957cf44a8113c89",
+     "src_1b6c40081e8c32b9",
+     "src_244c747ce032eec6",
+     "src_260b345297b64199",
+     "src_2c2413a5f5ba3781",
+     "src_5605873d0e97eb47",
+     "src_64477023b6cd1f2b",
+     "src_67f87c948d7a670e",
+     "src_6cf557dfd5f01019",
+     "src_6dc00e07e7e9cbfd",
+     "src_997dbede51d00d07",
+     "src_a2d965735dfad49b",
+     "src_a7980b7f637b8ae2",
+     "src_b1ab9c7f87a40f92",
+     "src_cb4ab2901720fa0d",
+     "src_d53e025bf9e55abd",
+     "src_df7e29f1d08cf139",
+     "src_f03933b91640d170",
+     "src_f0ab3c24c4c49546",
+     "src_f4da80442c611e9f"
+    ]
+   }
   },
   {
    "id": "9001",
@@ -5333,7 +6287,12 @@
       "plain": "단독 성능은 2,202건에서 AUROC 0.928이었습니다. 판독 연구(258건, 암 65건, 판독의 15명)에서는 AI 보조 시 판독의 AUROC가 0.897에서 0.915로 높아졌습니다(p=0.0498).",
       "expert": "판독 향상 폭이 작고 p값이 유의 경계선입니다. 제조사가 제출한 허가 자료입니다.",
       "material_type": "regulatory",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_6d62e625c3d30181",
+       "link_id": "study_link_19b0959f117bb248",
+       "source_id": "src_d3db754bc28ace58"
+      }
      },
      {
       "title": "FDA 510(k) K253796 (v1.2) Comparative Analysis",
@@ -5346,7 +6305,12 @@
       "plain": null,
       "expert": "AI 단독과 판독의 비교는 실제 사용 방식(AI 보조)과 다릅니다. 258건으로 규모가 작습니다.",
       "material_type": "regulatory",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_67ce91ff169f24cd",
+       "link_id": "study_link_1e43cdd65973e6d1",
+       "source_id": "src_35b4b2e3f852c208"
+      }
      },
      {
       "title": "Subgroup Performance of a Commercial Digital Breast Tomosynthesis Model for Breast Cancer Detection",
@@ -5363,7 +6327,12 @@
       "doi": "10.1038/s41467-026-70637-3",
       "biblio_checked": "2026-12-15",
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_dea38511b0312d21",
+       "link_id": "study_link_3e3b971966e9c346",
+       "source_id": "src_dea38511b0312d21"
+      }
      },
      {
       "title": "AI to Reduce the Interval Cancer Rate of Screening Digital Breast Tomosynthesis",
@@ -5379,7 +6348,12 @@
       "plain": null,
       "lunit_list": "초록 확인",
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_291ed7d432478e5f",
+       "link_id": "study_link_44733a44f4dd5894",
+       "source_id": "src_8ca2ab665e5bd1fe"
+      }
      },
      {
       "title": "Deriving a mammogram-based risk score from screening digital breast tomosynthesis for 5-year breast cancer risk prediction",
@@ -5397,7 +6371,12 @@
       "biblio_checked": "2026-12-15",
       "bg": "위험 예측 모델 (본문에 Lunit 제품명 없음)",
       "material_type": "background",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_993bf63111826ab0",
+       "link_id": "study_link_634c6622516bb726",
+       "source_id": "src_993bf63111826ab0"
+      }
      },
      {
       "title": "Impact of AI for Digital Breast Tomosynthesis on Breast Cancer Detection and Interpretation Time",
@@ -5414,7 +6393,12 @@
       "doi": "10.1148/ryai.230318",
       "biblio_checked": "2026-12-15",
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_83be2543a9bae137",
+       "link_id": "study_link_3ab6bfaaef265d59",
+       "source_id": "src_83be2543a9bae137"
+      }
      },
      {
       "title": "Transformer-based Deep Neural Network for Breast Cancer Classification on Digital Breast Tomosynthesis Images",
@@ -5431,7 +6415,12 @@
       "doi": "10.1148/ryai.220159",
       "biblio_checked": "2026-12-15",
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_164969d8773984c6",
+       "link_id": "study_link_df1610d2ecd4aac8",
+       "source_id": "src_164969d8773984c6"
+      }
      },
      {
       "title": "Mammographic Surveillance After Breast Conserving Therapy: Impact of Digital Breast Tomosynthesis and Artificial Intelligence-Based Computer-Aided Detection",
@@ -5448,7 +6437,12 @@
       "plain": null,
       "lunit_list": "초록 확인",
       "material_type": "background",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_a2ed1d34e7f67c10",
+       "link_id": "study_link_05c0fb53587ea3f7",
+       "source_id": "src_728268fbf5db1728"
+      }
      },
      {
       "title": "Application of artificial intelligence-based computer-assisted diagnosis on synthetic mammograms from breast tomosynthesis: comparison with digital mammograms",
@@ -5465,7 +6459,12 @@
       "plain": null,
       "lunit_list": "초록 확인",
       "material_type": "background",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_502198943c26efd6",
+       "link_id": "study_link_d56f45b311fd8268",
+       "source_id": "src_c008115367794ee2"
+      }
      }
     ],
     "metrics": {
@@ -5625,9 +6624,10 @@
        "representative": true
       }
      ],
-     "note": "동일 출처는 지표별 1건으로 집계합니다. 확인된 대표값을 포함하며 신뢰구간·하위군·AI 보조 판독·별도 품목은 제외합니다. 이 범위는 메타분석이 아닙니다."
+     "note": "동일 출처는 지표별 1건으로 집계합니다. 확인된 대표값을 포함하며 신뢰구간·하위군·AI 보조 판독·별도 품목은 제외합니다. 이 범위는 메타분석이 아닙니다.",
+     "include_primary": true
     },
-    "range_policy": "자료별 범위는 출처·평가 대상이 확인된 AI 단독 점추정치만 집계합니다. 대표값은 별도로 표시하며, 같은 출처가 등록된 경우 한 번만 집계합니다. 판독 보조·비교 제품·신뢰구간·하위군 값은 별도 항목입니다."
+    "range_policy": "자료별 범위는 출처·평가 대상이 확인된 AI 단독 점추정치와 확인된 대표자료를 포함합니다. 동일 출처는 한 번만 집계하며 판독 보조·비교 제품·신뢰구간·하위군은 제외합니다."
    },
    "technical": {
     "input_format": "DICOM 유방단층촬영(DBT) 4뷰 (RCC·LCC·RMLO·LMLO), 촬영 장비 제한 없음 (제조사 제품 안내 2025-08)",
@@ -5834,7 +6834,61 @@
     "DBT 학습 데이터 약 18만 장 항목의 변경 허가일·수집기간 및 개발 논문 데이터와의 중복 여부: 확인 필요",
     "처리 시간: 확인 필요"
    ],
-   "kt_reviewed_at": "2026-12-16"
+   "kt_reviewed_at": "2026-12-16",
+   "knowledge_ids": {
+    "product_id": "9001",
+    "study_link_ids": [
+     "study_link_19b0959f117bb248",
+     "study_link_1e43cdd65973e6d1",
+     "study_link_3e3b971966e9c346",
+     "study_link_44733a44f4dd5894",
+     "study_link_634c6622516bb726",
+     "study_link_3ab6bfaaef265d59",
+     "study_link_df1610d2ecd4aac8",
+     "study_link_05c0fb53587ea3f7",
+     "study_link_d56f45b311fd8268"
+    ],
+    "metric_ids": [
+     "metric_df88eb11ef1733d2",
+     "metric_e0a556bbbafbe731",
+     "metric_393b35d1e48f8937"
+    ],
+    "range_metric_ids": [
+     "metric_df88eb11ef1733d2",
+     "metric_e0a556bbbafbe731",
+     "metric_393b35d1e48f8937"
+    ],
+    "regulation_ids": [
+     "reg_7e7120e20c01bc5c",
+     "reg_e3afe3c45f9665ae",
+     "reg_1f9514a9ec755fa6",
+     "reg_2be1b3cd46553716",
+     "reg_c11c844e868e2dff",
+     "reg_4ad41cc2bf684334"
+    ],
+    "source_ids": [
+     "src_06d6dbe7b8bcb2d3",
+     "src_164969d8773984c6",
+     "src_260a003ed717e44c",
+     "src_35b4b2e3f852c208",
+     "src_621217622ad8d738",
+     "src_64477023b6cd1f2b",
+     "src_6c0d1a6bf0e0b9cd",
+     "src_728268fbf5db1728",
+     "src_7e180e4357cab463",
+     "src_83be2543a9bae137",
+     "src_8ca2ab665e5bd1fe",
+     "src_993bf63111826ab0",
+     "src_a56af5a8ffa467cb",
+     "src_c008115367794ee2",
+     "src_c1d22610517f197f",
+     "src_c21613ecb0033aec",
+     "src_d2548947a2f18ae8",
+     "src_d3db754bc28ace58",
+     "src_dea38511b0312d21",
+     "src_eac44493d97d210d"
+    ]
+   }
   },
   {
    "id": "854",
@@ -5999,7 +7053,12 @@
       "plain": "검진 유방촬영 2,412건에서 단독 AUROC 0.903, 민감도 85.7%, 특이도 75.6%였습니다. 판독 연구(240건, 판독의 12명)도 함께 제출됐고, 평가 데이터는 개발 데이터와 독립입니다.",
       "expert": "제조사 제출 허가 자료입니다. 미국 장비(Hologic·GE) 자료 중심입니다.",
       "material_type": "regulatory",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_5c5af57f81d224ec",
+       "link_id": "study_link_7dfa4f247efa5933",
+       "source_id": "src_ce7222a182188e9e"
+      }
      },
      {
       "title": "Long-term prognostic implications of AI-detected versus AI-undetected breast cancers on mammography: a propensity score-matched analysis",
@@ -6016,7 +7075,12 @@
       "doi": "10.1007/s00330-026-12493-9",
       "biblio_checked": "2026-12-15",
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_53d5edaa21e5b768",
+       "link_id": "study_link_030155b40f7033fc",
+       "source_id": "src_53d5edaa21e5b768"
+      }
      },
      {
       "title": "Validation of a dynamic risk prediction model incorporating prior mammograms in a diverse population",
@@ -6034,7 +7098,12 @@
       "biblio_checked": "2026-12-15",
       "bg": "위험 예측 모델 (본문에 Lunit 제품명 없음)",
       "material_type": "background",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_92d7a9b185f69172",
+       "link_id": "study_link_9db54ec2982cd9fe",
+       "source_id": "src_92d7a9b185f69172"
+      }
      },
      {
       "title": "Breast Cancers Detected and Missed by AI-CAD: Results from the AI-STREAM Trial",
@@ -6052,7 +7121,12 @@
       "biblio_checked": "2026-12-15",
       "dt": "RET",
       "material_type": "paper",
-      "design_type": "PRO"
+      "design_type": "PRO",
+      "knowledge_ids": {
+       "study_id": "study_769d84b587d0eba0",
+       "link_id": "study_link_b6cfcea50bbf5dfa",
+       "source_id": "src_769d84b587d0eba0"
+      }
      },
      {
       "title": "Radiologist and AI Concordance in Screening Mammography and Association with Future Breast Cancer Risk",
@@ -6069,7 +7143,12 @@
       "doi": "10.1148/ryai.240804",
       "biblio_checked": "2026-12-15",
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_70109414c15d61b1",
+       "link_id": "study_link_9fcbf0f7f6715d4c",
+       "source_id": "src_70109414c15d61b1"
+      }
      },
      {
       "title": "Clinical Application of AI in Mammography: Insights from a Prospective Study",
@@ -6086,7 +7165,12 @@
       "doi": "10.1016/j.acra.2025.05.025",
       "biblio_checked": "2026-12-15",
       "material_type": "paper",
-      "design_type": "PRO"
+      "design_type": "PRO",
+      "knowledge_ids": {
+       "study_id": "study_6678a79311d54bb0",
+       "link_id": "study_link_a70f4950c9571797",
+       "source_id": "src_6678a79311d54bb0"
+      }
      },
      {
       "title": "An Exploration of Discrepant Recalls Between AI and Human Readers of Malignant Lesions in Digital Mammography Screening",
@@ -6104,7 +7188,12 @@
       "biblio_checked": "2026-12-15",
       "product_used": "Lunit INSIGHT MMG 버전 미기재",
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_213487c9625c2830",
+       "link_id": "study_link_2b0eaa8510895bff",
+       "source_id": "src_213487c9625c2830"
+      }
      },
      {
       "title": "AI-supported approaches for mammography single and double reading: A controlled multireader study",
@@ -6121,7 +7210,12 @@
       "doi": "10.1016/j.ejrad.2025.112101",
       "biblio_checked": "2026-12-15",
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_026a5e16b26c6650",
+       "link_id": "study_link_73571d6356a538da",
+       "source_id": "src_026a5e16b26c6650"
+      }
      },
      {
       "title": "Enhancing detection of previously missed non-palpable breast carcinomas through artificial intelligence",
@@ -6139,7 +7233,12 @@
       "biblio_checked": "2026-12-15",
       "product_used": "Lunit INSIGHT MMG 버전 미기재",
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_7ade8b57200335c2",
+       "link_id": "study_link_29f6b5f092072653",
+       "source_id": "src_7ade8b57200335c2"
+      }
      },
      {
       "title": "Exploring the Efficacy of Artificial Intelligence-Based Computer-Aided Detection for Breast Cancer Detection",
@@ -6157,7 +7256,12 @@
       "biblio_checked": "2026-12-15",
       "product_used": "Lunit INSIGHT MMG v1.1.4.3",
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_def6727c1329e2d7",
+       "link_id": "study_link_01d45fbc8dabc469",
+       "source_id": "src_def6727c1329e2d7"
+      }
      },
      {
       "title": "Comparative analysis of diagnostic performance in mammography: A reader study on the impact of AI assistance",
@@ -6174,7 +7278,12 @@
       "doi": "10.1371/journal.pone.0322925",
       "biblio_checked": "2026-12-15",
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_4bba31b38bdfa2c6",
+       "link_id": "study_link_08f205cd35dd67a7",
+       "source_id": "src_4bba31b38bdfa2c6"
+      }
      },
      {
       "title": "Human-AI Interaction in the ScreenTrustCAD Trial: Recall Proportion and Positive Predictive Value Related to Screening Mammograms Flagged by AI CAD versus a Human Reader",
@@ -6191,7 +7300,12 @@
       "lunit_list": "초록 확인",
       "plain": null,
       "material_type": "paper",
-      "design_type": "PRO"
+      "design_type": "PRO",
+      "knowledge_ids": {
+       "study_id": "study_0765c952e8155dd6",
+       "link_id": "study_link_2d4f3e20afef47cc",
+       "source_id": "src_717a4aeab26f11b4"
+      }
      },
      {
       "title": "Artificial intelligence for breast cancer screening in mammography (AI-STREAM): preliminary analysis of a prospective multicenter cohort study",
@@ -6209,7 +7323,12 @@
       "biblio_checked": "2026-12-15",
       "product_used": "Lunit INSIGHT MMG v1.1.7.1",
       "material_type": "paper",
-      "design_type": "PRO"
+      "design_type": "PRO",
+      "knowledge_ids": {
+       "study_id": "study_1c94b99d54783393",
+       "link_id": "study_link_beea51d87efcae4e",
+       "source_id": "src_1c94b99d54783393"
+      }
      },
      {
       "title": "Performance of Two Deep Learning-based AI Models for Breast Cancer Detection and Localization on Screening Mammograms from BreastScreen Norway",
@@ -6226,7 +7345,12 @@
       "doi": "10.1148/ryai.240039",
       "biblio_checked": "2026-12-15",
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_9bc375a894dc5606",
+       "link_id": "study_link_edbc2fd37917ca37",
+       "source_id": "src_9bc375a894dc5606"
+      }
      },
      {
       "title": "Development and validation of dynamic 5-year breast cancer risk model using repeated mammograms",
@@ -6244,7 +7368,12 @@
       "biblio_checked": "2026-12-15",
       "bg": "위험 예측 모델 (본문에 Lunit 제품명 없음)",
       "material_type": "background",
-      "design_type": "PRO"
+      "design_type": "PRO",
+      "knowledge_ids": {
+       "study_id": "study_17058931e5f6ae8a",
+       "link_id": "study_link_c89caf2ad121eb82",
+       "source_id": "src_17058931e5f6ae8a"
+      }
      },
      {
       "title": "Artificial intelligence–based computer-aided diagnosis for breast cancer detection on digital mammography in Hong Kong",
@@ -6261,7 +7390,12 @@
       "doi": "10.12809/hkmj2310920",
       "biblio_checked": "2026-12-15",
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_82b6d68239d87736",
+       "link_id": "study_link_0e720e7eae9f484f",
+       "source_id": "src_82b6d68239d87736"
+      }
      },
      {
       "title": "Deep Learning Algorithms for Breast Cancer Detection in a UK Screening Cohort: As Stand-alone Readers and Combined with Human Readers",
@@ -6278,7 +7412,12 @@
       "biblio_checked": "2026-12-15",
       "n": "26,722건 (검진암 332 · 간격암 174 · 다음 회차암 254)",
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_ee07684621dbe2a4",
+       "link_id": "study_link_ee4bb25876a8865a",
+       "source_id": "src_ee07684621dbe2a4"
+      }
      },
      {
       "title": "Artificial Intelligence Algorithm for Subclinical Breast Cancer Detection",
@@ -6295,7 +7434,12 @@
       "doi": "10.1001/jamanetworkopen.2024.37402",
       "biblio_checked": "2026-12-15",
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_112a838b4a07d239",
+       "link_id": "study_link_c238c3007b7653ca",
+       "source_id": "src_112a838b4a07d239"
+      }
      },
      {
       "title": "Artificial intelligence as an initial reader for double reading in breast cancer screening: a prospective initial study of 32,822 mammograms of the Egyptian population",
@@ -6310,7 +7454,12 @@
       "lunit_list": "초록 확인",
       "plain": null,
       "material_type": "paper",
-      "design_type": "PRO"
+      "design_type": "PRO",
+      "knowledge_ids": {
+       "study_id": "study_a6e84500adff23de",
+       "link_id": "study_link_9faa0281c94e9f06",
+       "source_id": "src_a26c39d1502e27b3"
+      }
      },
      {
       "title": "AI-integrated Screening to Replace Double Reading of Mammograms: A Population-wide Accuracy and Feasibility Study",
@@ -6328,7 +7477,12 @@
       "biblio_checked": "2026-12-15",
       "product_used": "Lunit INSIGHT MMG v1.1.7.1",
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_ce3debccde6edd5f",
+       "link_id": "study_link_b6158d022190665a",
+       "source_id": "src_ce3debccde6edd5f"
+      }
      },
      {
       "title": "Accuracy of an Artificial Intelligence System for Interval Breast Cancer Detection at Screening Mammography",
@@ -6345,7 +7499,12 @@
       "doi": "10.1148/radiol.232303",
       "biblio_checked": "2026-12-15",
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_0aec8965e2b54639",
+       "link_id": "study_link_f6aa45ee54c9b9ef",
+       "source_id": "src_0aec8965e2b54639"
+      }
      },
      {
       "title": "AI-based selection of individuals for supplemental MRI in population-based breast cancer screening: the randomized ScreenTrustMRI trial",
@@ -6362,7 +7521,12 @@
       "biblio_checked": "2026-12-15",
       "bg": "보충 MRI 선별용 연구 AI (INSIGHT MMG는 비교 대상)",
       "material_type": "background",
-      "design_type": "RCT"
+      "design_type": "RCT",
+      "knowledge_ids": {
+       "study_id": "study_3567e71c8a383509",
+       "link_id": "study_link_da0b1d04e894f1d4",
+       "source_id": "src_3567e71c8a383509"
+      }
      },
      {
       "title": "Artificial Intelligence-Powered Imaging Biomarker Based on Mammography for Breast Cancer Risk Prediction",
@@ -6380,7 +7544,12 @@
       "biblio_checked": "2026-12-15",
       "bg": "Lunit 위험 예측 모델 (INSIGHT MMG와 다른 기능)",
       "material_type": "background",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_a3c0eed2a0447405",
+       "link_id": "study_link_12b7d7b92f72336e",
+       "source_id": "src_a3c0eed2a0447405"
+      }
      },
      {
       "title": "Screening mammography performance according to breast density: a comparison between radiologists versus standalone intelligence detection",
@@ -6397,7 +7566,12 @@
       "doi": "10.1186/s13058-024-01821-w",
       "biblio_checked": "2026-12-15",
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_165046cfaf331bf6",
+       "link_id": "study_link_b658df01609cc219",
+       "source_id": "src_165046cfaf331bf6"
+      }
      },
      {
       "title": "Performance of an AI System for Breast Cancer Detection on Screening Mammograms from BreastScreen Norway",
@@ -6413,7 +7587,12 @@
       "lunit_list": "초록 확인",
       "plain": null,
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_74e5427c68d8610d",
+       "link_id": "study_link_aed0ef38f0738162",
+       "source_id": "src_9021273316616235"
+      }
      },
      {
       "title": "Use of an AI Score Combining Cancer Signs, Masking, and Risk to Select Patients for Supplemental Breast Cancer Screening",
@@ -6431,7 +7610,12 @@
       "biblio_checked": "2026-12-15",
       "bg": "AISmartDensity (INSIGHT MMG와 다른 모델)",
       "material_type": "background",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_e43f8cbb134f0e82",
+       "link_id": "study_link_60b9d29971ea4b95",
+       "source_id": "src_e43f8cbb134f0e82"
+      }
      },
      {
       "title": "Use of a commercial artificial intelligence-based mammography analysis software for improving breast ultrasound interpretations",
@@ -6448,7 +7632,12 @@
       "doi": "10.1007/s00330-024-10718-3",
       "biblio_checked": "2026-12-15",
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_1422053b3f8d965e",
+       "link_id": "study_link_55cb2ac5b8b36a0c",
+       "source_id": "src_1422053b3f8d965e"
+      }
      },
      {
       "title": "Diagnostic capabilities of artificial intelligence as an additional reader in a breast cancer screening program",
@@ -6466,7 +7655,12 @@
       "biblio_checked": "2026-12-15",
       "product_used": "Lunit INSIGHT MMG v1.1.7.1",
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_ad4d35312377852f",
+       "link_id": "study_link_df1341785b02f157",
+       "source_id": "src_ad4d35312377852f"
+      }
      },
      {
       "title": "Mammography Breast Cancer Screening Triage Using Deep Learning: A UK Retrospective Study",
@@ -6483,7 +7677,12 @@
       "doi": "10.1148/radiol.231173",
       "biblio_checked": "2026-12-15",
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_75c98439293999f9",
+       "link_id": "study_link_777a60df38b8320f",
+       "source_id": "src_75c98439293999f9"
+      }
      },
      {
       "title": "Improving mammography interpretation for both novice and experienced readers: a comparative study of two commercial artificial intelligence software",
@@ -6500,7 +7699,12 @@
       "doi": "10.1007/s00330-023-10422-8",
       "biblio_checked": "2026-12-15",
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_e31bb50bc0eb0b57",
+       "link_id": "study_link_a8f7200c1fdb2506",
+       "source_id": "src_e31bb50bc0eb0b57"
+      }
      },
      {
       "title": "Population-wide evaluation of artificial intelligence and radiologist assessment of screening mammograms",
@@ -6518,7 +7722,12 @@
       "biblio_checked": "2026-12-15",
       "product_used": "Lunit INSIGHT MMG v1.1.7.1",
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_2f660fa908e8c67b",
+       "link_id": "study_link_a825b3fded687c0b",
+       "source_id": "src_2f660fa908e8c67b"
+      }
      },
      {
       "title": "Differences and similarities in false interpretations by AI CAD and radiologists in screening mammography",
@@ -6535,7 +7744,12 @@
       "lunit_list": "초록 확인",
       "plain": null,
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_258b000096ee0b02",
+       "link_id": "study_link_04c911cebf6b3f1c",
+       "source_id": "src_1f3657f775484333"
+      }
      },
      {
       "title": "Artificial intelligence for breast cancer detection in screening mammography in Sweden: a prospective, population-based, paired-reader, non-inferiority study",
@@ -6552,7 +7766,12 @@
       "doi": "10.1016/s2589-7500(23)00153-x",
       "biblio_checked": "2026-12-15",
       "material_type": "paper",
-      "design_type": "PRO"
+      "design_type": "PRO",
+      "knowledge_ids": {
+       "study_id": "study_21cf5583341f223a",
+       "link_id": "study_link_90990986096eaa74",
+       "source_id": "src_21cf5583341f223a"
+      }
      },
      {
       "title": "Performance of a Breast Cancer Detection AI Algorithm Using the Personal Performance in Mammographic Screening Scheme",
@@ -6568,7 +7787,12 @@
       "lunit_list": "초록 확인",
       "plain": null,
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_37eaac781bd75c60",
+       "link_id": "study_link_2d260d6f523d8238",
+       "source_id": "src_9a22aa3d8f837a24"
+      }
      },
      {
       "title": "One-on-One Comparison Between Conventional CAD and AI-CAD Applied to Screening Mammography",
@@ -6579,7 +7803,12 @@
       "url": "https://www.lunit.io/ko/publication/one-on-one-comparison-between-conventional-cad-and-ai-cad-applied-to-screening-mammography/",
       "vendor_list": "루닛",
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_07ef780475e1f5e5",
+       "link_id": "study_link_54e4f84551798021",
+       "source_id": "src_e227fbc63ea81e66"
+      }
      },
      {
       "title": "Consistency of Artificial Intelligence (AI)‑based Diagnostic Support Software in Short‑term Digital Mammography Reimaging After Core Needle Biopsy",
@@ -6596,7 +7825,12 @@
       "doi": "10.1007/s10278-023-00863-4",
       "biblio_checked": "2026-12-15",
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_17ed3899e5824b5e",
+       "link_id": "study_link_faf299bfe3e495e0",
+       "source_id": "src_17ed3899e5824b5e"
+      }
      },
      {
       "title": "Effect of artificial intelligence–based computer-aided diagnosis on the screening outcomes of digital mammography: a matched cohort study",
@@ -6613,7 +7847,12 @@
       "doi": "10.1007/s00330-023-09692-z",
       "biblio_checked": "2026-12-15",
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_2616239eacc1c0c8",
+       "link_id": "study_link_a93b2cc3bd6b8715",
+       "source_id": "src_2616239eacc1c0c8"
+      }
      },
      {
       "title": "Implications for downstream workload based on calibrating an artificial intelligence detection algorithm by standalone-reader or combined-reader sensitivity matching",
@@ -6630,7 +7869,12 @@
       "doi": "10.1117/1.jmi.10.s2.s22405",
       "biblio_checked": "2026-12-15",
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_606e86b3c80d9579",
+       "link_id": "study_link_39c3d6098e87ad08",
+       "source_id": "src_606e86b3c80d9579"
+      }
      },
      {
       "title": "Use of Artificial Intelligence for Reducing Unnecessary Recalls at Screening Mammography: A Simulation Study",
@@ -6647,7 +7891,12 @@
       "lunit_list": "초록 확인",
       "plain": null,
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_ab08949d11de0df5",
+       "link_id": "study_link_66ca92829428488e",
+       "source_id": "src_a6666ef9f0a88d46"
+      }
      },
      {
       "title": "Artificial intelligence assistance for women who had spot compression view: reducing recall rates for digital mammography",
@@ -6664,7 +7913,12 @@
       "lunit_list": "초록 확인",
       "plain": null,
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_e441863462fe9a5b",
+       "link_id": "study_link_d1fe10d18abea403",
+       "source_id": "src_c89ea1f790a0f409"
+      }
      },
      {
       "title": "Does artificial intelligence aid in the detection of different types of breast cancer?",
@@ -6679,7 +7933,12 @@
       "lunit_list": "초록 확인",
       "plain": null,
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_63128bdd1a7edb52",
+       "link_id": "study_link_0702c0c985b01546",
+       "source_id": "src_785ed7d64c353e5f"
+      }
      },
      {
       "title": "Improving the Performance of Radiologists Using Artificial Intelligence-Based Detection Support Software for Mammography: A Multi-Reader Study",
@@ -6696,7 +7955,12 @@
       "doi": "10.3348/kjr.2021.0476",
       "biblio_checked": "2026-12-15",
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_0e8a109a25bd1466",
+       "link_id": "study_link_2fa1f8356f7200fe",
+       "source_id": "src_0e8a109a25bd1466"
+      }
      },
      {
       "title": "Depiction of breast cancers on digital mammograms by artificial intelligence-based computer-assisted diagnosis according to cancer characteristics",
@@ -6713,7 +7977,12 @@
       "doi": "10.1007/s00330-022-08718-2",
       "biblio_checked": "2026-12-15",
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_62e8465e2a74b545",
+       "link_id": "study_link_56df24596add00de",
+       "source_id": "src_62e8465e2a74b545"
+      }
      },
      {
       "title": "Mammographically occult breast cancers detected with AI-based diagnosis supporting software: clinical and histopathologic characteristics.",
@@ -6731,7 +8000,12 @@
       "biblio_checked": "2026-12-15",
       "product_used": "Lunit INSIGHT MMG v1.1.1.0",
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_5784e2ce70c499f1",
+       "link_id": "study_link_ec5a3da44abc33d0",
+       "source_id": "src_5784e2ce70c499f1"
+      }
      },
      {
       "title": "Retrospective Review of Missed Cancer Detection and Its Mammography Findings with Artificial-Intelligence-Based, Computer-Aided Diagnosis",
@@ -6750,7 +8024,12 @@
       "rt": "TEC",
       "product_used": "Lunit INSIGHT MMG v1.1.4.3",
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_995b26d73ff7f112",
+       "link_id": "study_link_4b1cb9ea1097203e",
+       "source_id": "src_995b26d73ff7f112"
+      }
      },
      {
       "title": "Diagnostic Performance of AI for Cancers Registered in A Mammography Screening Program: A Retrospective Analysis",
@@ -6768,7 +8047,12 @@
       "biblio_checked": "2026-12-15",
       "product_used": "Lunit INSIGHT MMG 버전 미기재",
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_3acf2019861f5dbb",
+       "link_id": "study_link_e397ec7824771893",
+       "source_id": "src_3acf2019861f5dbb"
+      }
      },
      {
       "title": "Diagnostic Performance of Artificial Intelligence-Based Computer-Aided Diagnosis for Breast Microcalcification on Mammography",
@@ -6786,7 +8070,12 @@
       "biblio_checked": "2026-12-15",
       "product_used": "Lunit INSIGHT MMG 버전 미기재",
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_f999e19c0c1e8cab",
+       "link_id": "study_link_5f3cce9ce4ed6d4f",
+       "source_id": "src_f999e19c0c1e8cab"
+      }
      },
      {
       "title": "Effect of artificial intelligence-based triaging of breast cancer screening mammograms on cancer detection and radiologist workload: a retrospective simulation study",
@@ -6803,7 +8092,12 @@
       "doi": "10.1016/s2589-7500(20)30185-0",
       "biblio_checked": "2026-12-15",
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_8e50c8ed5d2bbaab",
+       "link_id": "study_link_106e6525b8a27837",
+       "source_id": "src_8e50c8ed5d2bbaab"
+      }
      },
      {
       "title": "External Evaluation of 3 Commercial Artificial Intelligence Algorithms for Independent Assessment of Screening Mammograms",
@@ -6820,7 +8114,12 @@
       "doi": "10.1001/jamaoncol.2020.3321",
       "biblio_checked": "2026-12-15",
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_b921a72c611d9593",
+       "link_id": "study_link_825c66f0ec01ee3e",
+       "source_id": "src_b921a72c611d9593"
+      }
      },
      {
       "title": "Changes in cancer detection and false-positive recall in mammography using artificial intelligence: a retrospective, multireader study",
@@ -6837,7 +8136,12 @@
       "doi": "10.1016/s2589-7500(20)30003-0",
       "biblio_checked": "2026-12-15",
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_5d38352e040dddd9",
+       "link_id": "study_link_3cd1230e6715e097",
+       "source_id": "src_5d38352e040dddd9"
+      }
      },
      {
       "title": "Applying Data-driven Imaging Biomarker in Mammography for Breast Cancer Screening: Preliminary Study",
@@ -6854,7 +8158,12 @@
       "doi": "10.1038/s41598-018-21215-1",
       "biblio_checked": "2026-12-15",
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_ca787d7f16e08380",
+       "link_id": "study_link_c136276754f4e712",
+       "source_id": "src_ca787d7f16e08380"
+      }
      }
     ],
     "metrics": {
@@ -7126,9 +8435,10 @@
        "representative": true
       }
      ],
-     "note": "동일 출처는 지표별 1건으로 집계합니다. 확인된 대표값을 포함하며 신뢰구간·하위군·AI 보조 판독·별도 품목은 제외합니다. 이 범위는 메타분석이 아닙니다."
+     "note": "동일 출처는 지표별 1건으로 집계합니다. 확인된 대표값을 포함하며 신뢰구간·하위군·AI 보조 판독·별도 품목은 제외합니다. 이 범위는 메타분석이 아닙니다.",
+     "include_primary": true
     },
-    "range_policy": "자료별 범위는 출처·평가 대상이 확인된 AI 단독 점추정치만 집계합니다. 대표값은 별도로 표시하며, 같은 출처가 등록된 경우 한 번만 집계합니다. 판독 보조·비교 제품·신뢰구간·하위군 값은 별도 항목입니다."
+    "range_policy": "자료별 범위는 출처·평가 대상이 확인된 AI 단독 점추정치와 확인된 대표자료를 포함합니다. 동일 출처는 한 번만 집계하며 판독 보조·비교 제품·신뢰구간·하위군은 제외합니다."
    },
    "technical": {
     "input_format": "DICOM 유방촬영 4뷰 (RCC·LCC·RMLO·LMLO), DR·FFDM, 촬영 장비 제한 없음 (제조사 소개자료 2025-08)",
@@ -7356,7 +8666,146 @@
     "식약처 제출 임상시험 결과보고서 전체 원문·공개 요약: 확인 필요",
     "처리 시간: 확인 필요"
    ],
-   "kt_reviewed_at": "2026-12-16"
+   "kt_reviewed_at": "2026-12-16",
+   "knowledge_ids": {
+    "product_id": "854",
+    "study_link_ids": [
+     "study_link_7dfa4f247efa5933",
+     "study_link_030155b40f7033fc",
+     "study_link_9db54ec2982cd9fe",
+     "study_link_b6cfcea50bbf5dfa",
+     "study_link_9fcbf0f7f6715d4c",
+     "study_link_a70f4950c9571797",
+     "study_link_2b0eaa8510895bff",
+     "study_link_73571d6356a538da",
+     "study_link_29f6b5f092072653",
+     "study_link_01d45fbc8dabc469",
+     "study_link_08f205cd35dd67a7",
+     "study_link_2d4f3e20afef47cc",
+     "study_link_beea51d87efcae4e",
+     "study_link_edbc2fd37917ca37",
+     "study_link_c89caf2ad121eb82",
+     "study_link_0e720e7eae9f484f",
+     "study_link_ee4bb25876a8865a",
+     "study_link_c238c3007b7653ca",
+     "study_link_9faa0281c94e9f06",
+     "study_link_b6158d022190665a",
+     "study_link_f6aa45ee54c9b9ef",
+     "study_link_da0b1d04e894f1d4",
+     "study_link_12b7d7b92f72336e",
+     "study_link_b658df01609cc219",
+     "study_link_aed0ef38f0738162",
+     "study_link_60b9d29971ea4b95",
+     "study_link_55cb2ac5b8b36a0c",
+     "study_link_df1341785b02f157",
+     "study_link_777a60df38b8320f",
+     "study_link_a8f7200c1fdb2506",
+     "study_link_a825b3fded687c0b",
+     "study_link_04c911cebf6b3f1c",
+     "study_link_90990986096eaa74",
+     "study_link_2d260d6f523d8238",
+     "study_link_54e4f84551798021",
+     "study_link_faf299bfe3e495e0",
+     "study_link_a93b2cc3bd6b8715",
+     "study_link_39c3d6098e87ad08",
+     "study_link_66ca92829428488e",
+     "study_link_d1fe10d18abea403",
+     "study_link_0702c0c985b01546",
+     "study_link_2fa1f8356f7200fe",
+     "study_link_56df24596add00de",
+     "study_link_ec5a3da44abc33d0",
+     "study_link_4b1cb9ea1097203e",
+     "study_link_e397ec7824771893",
+     "study_link_5f3cce9ce4ed6d4f",
+     "study_link_106e6525b8a27837",
+     "study_link_825c66f0ec01ee3e",
+     "study_link_3cd1230e6715e097",
+     "study_link_c136276754f4e712"
+    ],
+    "metric_ids": [
+     "metric_2017ae55fa857e8d",
+     "metric_a62c0d7356a2a376",
+     "metric_ff945f83f03f7edf"
+    ],
+    "range_metric_ids": [
+     "metric_2017ae55fa857e8d",
+     "metric_a62c0d7356a2a376",
+     "metric_ff945f83f03f7edf"
+    ],
+    "regulation_ids": [
+     "reg_7e7120e20c01bc5c",
+     "reg_1f9514a9ec755fa6",
+     "reg_0dac72537a07062c",
+     "reg_b34b1ca11bb0c892"
+    ],
+    "source_ids": [
+     "src_026a5e16b26c6650",
+     "src_06d6dbe7b8bcb2d3",
+     "src_0aec8965e2b54639",
+     "src_0e8a109a25bd1466",
+     "src_112a838b4a07d239",
+     "src_1422053b3f8d965e",
+     "src_165046cfaf331bf6",
+     "src_17058931e5f6ae8a",
+     "src_175c33efaf5e7e7e",
+     "src_17ed3899e5824b5e",
+     "src_1808ddf84cccb8d3",
+     "src_1c94b99d54783393",
+     "src_1f3657f775484333",
+     "src_213487c9625c2830",
+     "src_21cf5583341f223a",
+     "src_2616239eacc1c0c8",
+     "src_26664cb2644a155f",
+     "src_2f660fa908e8c67b",
+     "src_30cc34ff1ac643c5",
+     "src_3567e71c8a383509",
+     "src_3627f407917a5650",
+     "src_3acf2019861f5dbb",
+     "src_3c2e8cc04d73c440",
+     "src_443d6a3298737598",
+     "src_4bba31b38bdfa2c6",
+     "src_53d5edaa21e5b768",
+     "src_5784e2ce70c499f1",
+     "src_5d38352e040dddd9",
+     "src_606e86b3c80d9579",
+     "src_621217622ad8d738",
+     "src_62e8465e2a74b545",
+     "src_64477023b6cd1f2b",
+     "src_6678a79311d54bb0",
+     "src_70109414c15d61b1",
+     "src_717a4aeab26f11b4",
+     "src_75c98439293999f9",
+     "src_769d84b587d0eba0",
+     "src_785ed7d64c353e5f",
+     "src_7ade8b57200335c2",
+     "src_82b6d68239d87736",
+     "src_8e50c8ed5d2bbaab",
+     "src_9021273316616235",
+     "src_92d7a9b185f69172",
+     "src_995b26d73ff7f112",
+     "src_9a22aa3d8f837a24",
+     "src_9a501d5151a7c81d",
+     "src_9bc375a894dc5606",
+     "src_a26c39d1502e27b3",
+     "src_a3c0eed2a0447405",
+     "src_a56af5a8ffa467cb",
+     "src_a6666ef9f0a88d46",
+     "src_ad4d35312377852f",
+     "src_b921a72c611d9593",
+     "src_c89ea1f790a0f409",
+     "src_ca787d7f16e08380",
+     "src_ce3debccde6edd5f",
+     "src_ce7222a182188e9e",
+     "src_def6727c1329e2d7",
+     "src_e227fbc63ea81e66",
+     "src_e31bb50bc0eb0b57",
+     "src_e43f8cbb134f0e82",
+     "src_e91774c95f25ec11",
+     "src_ee07684621dbe2a4",
+     "src_f233f95d2c4587c4",
+     "src_f999e19c0c1e8cab"
+    ]
+   }
   },
   {
    "id": "236",
@@ -7488,7 +8937,12 @@
       "expert": "단일기관 학위논문입니다. 임상 판단에 쓰이는 위험 범주 일치도가 낮다는 점이 중요합니다.",
       "material_type": "other",
       "design_type": "RET",
-      "unavailable_url": "https://ir.ymlib.yonsei.ac.kr/bitstream/22282913/196026/1/T202304384.pdf"
+      "unavailable_url": "https://ir.ymlib.yonsei.ac.kr/bitstream/22282913/196026/1/T202304384.pdf",
+      "knowledge_ids": {
+       "study_id": "study_2b1120325a890f61",
+       "link_id": "study_link_667947bd090d9a55",
+       "source_id": "src_bc7f0e78a3dc4333"
+      }
      },
      {
       "title": "Fully automated deep learning powered calcium scoring in patients undergoing myocardial perfusion imaging",
@@ -7504,7 +8958,12 @@
       "biblio_checked": "2026-12-15",
       "product_used": "AVIEW CAC",
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_17a1ee7849073793",
+       "link_id": "study_link_682831812b948721",
+       "source_id": "src_80e422c3928601b8"
+      }
      },
      {
       "title": "Validation of deep learning-based fully automated CAC scoring using non-ECG-gated chest CT in patients with cancer",
@@ -7520,7 +8979,12 @@
       "pmid": "36203468",
       "product_used": "AVIEW CAC",
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_b3a75e5cff5321bc",
+       "link_id": "study_link_b04e5dec31a03e84",
+       "source_id": "src_071f38001a2e33bc"
+      }
      },
      {
       "title": "Coronary calcium score and emphysema extent on different CT radiation dose protocols in lung cancer screening",
@@ -7538,7 +9002,12 @@
       "biblio_checked": "2026-12-15",
       "product_used": "AVIEW (Coreline Soft)",
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_61084671bca205c6",
+       "link_id": "study_link_89d7783ac6f44968",
+       "source_id": "src_61084671bca205c6"
+      }
      },
      {
       "title": "Coronary artery calcium measurement on attenuation correction computed tomography using artificial intelligence",
@@ -7554,7 +9023,12 @@
       "plain": null,
       "lunit_list": "초록 확인",
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_79d7fc4f96eff4dd",
+       "link_id": "study_link_052f51d8daa101ca",
+       "source_id": "src_7caf62d8f3eaba75"
+      }
      },
      {
       "title": "Association Between Automated Coronary Artery Calcium From Routine Chest Computed Tomography Scans and Cardiovascular Risk in Patients With Colorectal or Gastric Cancer",
@@ -7570,7 +9044,12 @@
       "plain": null,
       "lunit_list": "초록 확인",
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_e7789987521e838e",
+       "link_id": "study_link_19b6224bda30785d",
+       "source_id": "src_53d4f600f1c424c7"
+      }
      },
      {
       "title": "Coronary Artery Calcifications and Major Adverse Cardiac Events after Radiation Therapy for Locally-Advanced Non-Small Cell Lung Cancer",
@@ -7587,7 +9066,12 @@
       "lunit_list": "초록 확인",
       "material_type": "conference_abstract",
       "design_type": "RET",
-      "source_label": "학회 초록"
+      "source_label": "학회 초록",
+      "knowledge_ids": {
+       "study_id": "study_2dad49fc0c903a9b",
+       "link_id": "study_link_5ac4a7d2847785e8",
+       "source_id": "src_0f2b4eb122481ff7"
+      }
      },
      {
       "title": "Prognostication and clinical opportunities with AI for coronary artery calcium: a scoping review",
@@ -7603,7 +9087,12 @@
       "doi": "10.1136/bmjdh-2026-000053",
       "biblio_checked": "2026-12-15",
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_6bd29d321f097bb1",
+       "link_id": "study_link_f4d838091f1f2fdd",
+       "source_id": "src_6bd29d321f097bb1"
+      }
      }
     ],
     "metrics": {
@@ -7652,9 +9141,10 @@
     "clinical_documents": [],
     "range_data": {
      "records": [],
-     "note": "동일 출처는 지표별 1건으로 집계합니다. 확인된 대표값을 포함하며 신뢰구간·하위군·AI 보조 판독·별도 품목은 제외합니다. 이 범위는 메타분석이 아닙니다."
+     "note": "동일 출처는 지표별 1건으로 집계합니다. 확인된 대표값을 포함하며 신뢰구간·하위군·AI 보조 판독·별도 품목은 제외합니다. 이 범위는 메타분석이 아닙니다.",
+     "include_primary": false
     },
-    "range_policy": "자료별 범위는 출처·평가 대상이 확인된 AI 단독 점추정치만 집계합니다. 대표값은 별도로 표시하며, 같은 출처가 등록된 경우 한 번만 집계합니다. 판독 보조·비교 제품·신뢰구간·하위군 값은 별도 항목입니다."
+    "range_policy": "자료별 범위는 출처·평가 대상이 확인된 AI 단독 점추정치와 확인된 대표자료를 포함합니다. 동일 출처는 한 번만 집계하며 판독 보조·비교 제품·신뢰구간·하위군은 제외합니다."
    },
    "technical": {
     "input_format": "DICOM 심장 CT·흉부 CT, 영상 장비·PACS에서 DICOM 전송 (제조사 브로슈어)",
@@ -7950,7 +9440,54 @@
     "식약처 제출 임상시험 결과보고서 전체 원문·공개 요약: 확인 필요",
     "기존 출처 링크 HTTP 404: 대체 원문 확인 필요 (캡처·수치는 보존, 깨진 링크는 비활성화)"
    ],
-   "kt_reviewed_at": "2026-12-16"
+   "kt_reviewed_at": "2026-12-16",
+   "knowledge_ids": {
+    "product_id": "236",
+    "study_link_ids": [
+     "study_link_667947bd090d9a55",
+     "study_link_682831812b948721",
+     "study_link_b04e5dec31a03e84",
+     "study_link_89d7783ac6f44968",
+     "study_link_052f51d8daa101ca",
+     "study_link_19b6224bda30785d",
+     "study_link_5ac4a7d2847785e8",
+     "study_link_f4d838091f1f2fdd"
+    ],
+    "metric_ids": [
+     "metric_0cd87d308fc6cdef",
+     "metric_73a40c9e4fc075d4"
+    ],
+    "range_metric_ids": [],
+    "regulation_ids": [
+     "reg_288991e6c08a8585",
+     "reg_9b25002ed3d18bed",
+     "reg_c8ab2144290bac32",
+     "reg_df0010386b0bd78b"
+    ],
+    "source_ids": [
+     "src_06d6dbe7b8bcb2d3",
+     "src_071f38001a2e33bc",
+     "src_0f2b4eb122481ff7",
+     "src_139cd4976ead9e29",
+     "src_212d168635e162bb",
+     "src_48088bdf33480dbd",
+     "src_4c79534751135841",
+     "src_53d4f600f1c424c7",
+     "src_61084671bca205c6",
+     "src_64477023b6cd1f2b",
+     "src_66174c488868c267",
+     "src_6bd29d321f097bb1",
+     "src_6c8e7973a59b110c",
+     "src_7caf62d8f3eaba75",
+     "src_80e422c3928601b8",
+     "src_996f2eb2e4788aaf",
+     "src_b3a75e5cff5321bc",
+     "src_b802cb0d2ef29eea",
+     "src_bc7f0e78a3dc4333",
+     "src_db9430282da1d9c5",
+     "src_e7b7cd339fe7e133"
+    ]
+   }
   },
   {
    "id": "309",
@@ -8110,7 +9647,12 @@
       "plain": "인하대병원 자료 검증에서 AUROC 0.940, 정밀도 0.874, 재현율 0.879였다고 보도됐습니다.",
       "expert": "보도자료 수치라 동료심사를 거치지 않았습니다.",
       "material_type": "manufacturer_or_press",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_d7c21c0615186c73",
+       "link_id": "study_link_c02671eb8e237b4a",
+       "source_id": "src_fc102a9cf1b1a7b4"
+      }
      },
      {
       "title": "A new deep learning algorithm of 12-lead electrocardiogram for identifying atrial fibrillation during sinus rhythm",
@@ -8138,7 +9680,12 @@
        "page": 14
       },
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_88d1f15c1cff4dfc",
+       "link_id": "study_link_09c1391ea5ede6f1",
+       "source_id": "src_9b9ae3143b1a8c76"
+      }
      },
      {
       "title": "정상동율동 심전도로 발작성 심방세동 확률을 표시하는 소프트웨어(SmartECG-AF)의 안전성·유효성 평가 확증 임상시험",
@@ -8169,7 +9716,12 @@
       "biblio_checked": "2026-12-15",
       "material_type": "clinical_report_summary",
       "design_type": "RET",
-      "source_label": "신의료기술평가보고서에 공개된 제출 임상자료 요약"
+      "source_label": "신의료기술평가보고서에 공개된 제출 임상자료 요약",
+      "knowledge_ids": {
+       "study_id": "study_a976adb6a5ddd7fd",
+       "link_id": "study_link_4869080fb0b25baa",
+       "source_id": "src_e8a8c73750090783"
+      }
      }
     ],
     "trials": [
@@ -8345,39 +9897,6 @@
       {
        "metric": "AUROC",
        "values": [
-        0.907
-       ],
-       "source": "제출 임상자료 공개 요약 · 신의료기술평가보고서 PV-2024-2 14쪽",
-       "url": "hta/NECA_PV-2024-2.pdf#page=14",
-       "target": "확증 임상시험, 심전도 964건 (발작성 심방세동 323 · 대조 641)",
-       "label": "AUROC",
-       "representative": true
-      },
-      {
-       "metric": "민감도",
-       "values": [
-        74.6
-       ],
-       "source": "제출 임상자료 공개 요약 · 신의료기술평가보고서 PV-2024-2 14쪽",
-       "url": "hta/NECA_PV-2024-2.pdf#page=14",
-       "target": "확증 임상시험, 심전도 964건 (발작성 심방세동 323 · 대조 641)",
-       "label": "민감도",
-       "representative": true
-      },
-      {
-       "metric": "특이도",
-       "values": [
-        88.1
-       ],
-       "source": "제출 임상자료 공개 요약 · 신의료기술평가보고서 PV-2024-2 14쪽",
-       "url": "hta/NECA_PV-2024-2.pdf#page=14",
-       "target": "확증 임상시험, 심전도 964건 (발작성 심방세동 323 · 대조 641)",
-       "label": "특이도",
-       "representative": true
-      },
-      {
-       "metric": "AUROC",
-       "values": [
         0.79,
         0.75
        ],
@@ -8407,11 +9926,45 @@
        "url": "https://doi.org/10.1038/s41598-021-92172-5",
        "target": "내부 2,412건·외부 1,291건, 초기 모델",
        "representative": false
+      },
+      {
+       "metric": "AUROC",
+       "values": [
+        0.907
+       ],
+       "source": "제출 임상자료 공개 요약 · 신의료기술평가보고서 PV-2024-2 14쪽",
+       "url": "hta/NECA_PV-2024-2.pdf#page=14",
+       "target": "확증 임상시험, 심전도 964건 (발작성 심방세동 323 · 대조 641)",
+       "label": "AUROC",
+       "representative": true
+      },
+      {
+       "metric": "민감도",
+       "values": [
+        74.6
+       ],
+       "source": "제출 임상자료 공개 요약 · 신의료기술평가보고서 PV-2024-2 14쪽",
+       "url": "hta/NECA_PV-2024-2.pdf#page=14",
+       "target": "확증 임상시험, 심전도 964건 (발작성 심방세동 323 · 대조 641)",
+       "label": "민감도",
+       "representative": true
+      },
+      {
+       "metric": "특이도",
+       "values": [
+        88.1
+       ],
+       "source": "제출 임상자료 공개 요약 · 신의료기술평가보고서 PV-2024-2 14쪽",
+       "url": "hta/NECA_PV-2024-2.pdf#page=14",
+       "target": "확증 임상시험, 심전도 964건 (발작성 심방세동 323 · 대조 641)",
+       "label": "특이도",
+       "representative": true
       }
      ],
-     "note": "동일 출처는 지표별 1건으로 집계합니다. 확인된 대표값을 포함하며 신뢰구간·하위군·AI 보조 판독·별도 품목은 제외합니다. 이 범위는 메타분석이 아닙니다."
+     "note": "동일 출처는 지표별 1건으로 집계합니다. 확인된 대표값을 포함하며 신뢰구간·하위군·AI 보조 판독·별도 품목은 제외합니다. 이 범위는 메타분석이 아닙니다.",
+     "include_primary": true
     },
-    "range_policy": "자료별 범위는 출처·평가 대상이 확인된 AI 단독 점추정치만 집계합니다. 대표값은 별도로 표시하며, 같은 출처가 등록된 경우 한 번만 집계합니다. 판독 보조·비교 제품·신뢰구간·하위군 값은 별도 항목입니다."
+    "range_policy": "자료별 범위는 출처·평가 대상이 확인된 AI 단독 점추정치와 확인된 대표자료를 포함합니다. 동일 출처는 한 번만 집계하며 판독 보조·비교 제품·신뢰구간·하위군은 제외합니다."
    },
    "technical": {
     "input_format": "정상동율동 표준 12유도 심전도 10초 · 8개 리드(I, II, V1~V6) 사용 (식약처 허가사항 '작용원리') · XML 파일 업로드 (신의료기술평가 신청자료 · DEEP-AF 2026 연구)",
@@ -8653,7 +10206,56 @@
     "식약처 제출 임상시험 결과보고서 전체 원문: 미확보. 아래 문서는 공개 평가보고서의 요약이며 제출보고서 전체와 구분됩니다.",
     "처리 시간: 확인 필요"
    ],
-   "kt_reviewed_at": "2026-12-16"
+   "kt_reviewed_at": "2026-12-16",
+   "knowledge_ids": {
+    "product_id": "309",
+    "study_link_ids": [
+     "study_link_c02671eb8e237b4a",
+     "study_link_09c1391ea5ede6f1",
+     "study_link_4869080fb0b25baa"
+    ],
+    "metric_ids": [
+     "metric_f95870d29ed7066a",
+     "metric_9735c4f7a7fa23d7",
+     "metric_a3d224ee6f32d057"
+    ],
+    "range_metric_ids": [
+     "metric_e4384be6faee7a80",
+     "metric_71a20f8104ef4967",
+     "metric_2adde8304c2a027e",
+     "metric_bf6c0f1791543fb8",
+     "metric_08489190f7426585",
+     "metric_03c070a895ce37f0",
+     "metric_f95870d29ed7066a",
+     "metric_9735c4f7a7fa23d7",
+     "metric_a3d224ee6f32d057"
+    ],
+    "regulation_ids": [
+     "reg_1c06e54ff0935302"
+    ],
+    "source_ids": [
+     "src_06d6dbe7b8bcb2d3",
+     "src_09d6040cd80e529d",
+     "src_1265ab29c5f057d4",
+     "src_14e88f785ece6dd8",
+     "src_283d1a848e12c639",
+     "src_46d50282675d3d34",
+     "src_4f948fc9dfca6b99",
+     "src_64477023b6cd1f2b",
+     "src_88d1f15c1cff4dfc",
+     "src_9b9ae3143b1a8c76",
+     "src_a27073f7a0553796",
+     "src_ab7da04ddb47c1b1",
+     "src_ae409fe50016b5cd",
+     "src_aee372185b2b57dc",
+     "src_ca2936ecfcfe47ba",
+     "src_d691b85aa6473ea2",
+     "src_df7e29f1d08cf139",
+     "src_e8a8c73750090783",
+     "src_f9897e05fdb4feac",
+     "src_fc102a9cf1b1a7b4"
+    ]
+   }
   },
   {
    "id": "653",
@@ -8722,7 +10324,12 @@
       "pmid": "37123475",
       "n": "개발 425,051건, 시험 97,058건",
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_19cd988666ee8a8d",
+       "link_id": "study_link_b26734c087f81c01",
+       "source_id": "src_19cd988666ee8a8d"
+      }
      },
      {
       "title": "AI-estimated biological heart age using 12-lead ECG predicts mortality and cardiovascular outcomes",
@@ -8736,7 +10343,12 @@
       "doi": "10.1093/europace/euad122.614",
       "material_type": "conference_abstract",
       "design_type": "RET",
-      "source_label": "학회 초록"
+      "source_label": "학회 초록",
+      "knowledge_ids": {
+       "study_id": "study_76951203e09fa260",
+       "link_id": "study_link_24f64d3736ac7e33",
+       "source_id": "src_6067b9bf31dc06a2"
+      }
      }
     ],
     "metrics": {
@@ -8769,9 +10381,10 @@
     "clinical_documents": [],
     "range_data": {
      "records": [],
-     "note": "동일 출처는 지표별 1건으로 집계합니다. 확인된 대표값을 포함하며 신뢰구간·하위군·AI 보조 판독·별도 품목은 제외합니다. 이 범위는 메타분석이 아닙니다."
+     "note": "동일 출처는 지표별 1건으로 집계합니다. 확인된 대표값을 포함하며 신뢰구간·하위군·AI 보조 판독·별도 품목은 제외합니다. 이 범위는 메타분석이 아닙니다.",
+     "include_primary": false
     },
-    "range_policy": "자료별 범위는 출처·평가 대상이 확인된 AI 단독 점추정치만 집계합니다. 대표값은 별도로 표시하며, 같은 출처가 등록된 경우 한 번만 집계합니다. 판독 보조·비교 제품·신뢰구간·하위군 값은 별도 항목입니다."
+    "range_policy": "자료별 범위는 출처·평가 대상이 확인된 AI 단독 점추정치와 확인된 대표자료를 포함합니다. 동일 출처는 한 번만 집계하며 판독 보조·비교 제품·신뢰구간·하위군은 제외합니다."
    },
    "technical": {
     "input_format": "표준 12유도 심전도 XML (심전도 장비 → 딥카디오 AI 서버, 제조사 시스템 구성도 2026-11)",
@@ -8931,7 +10544,31 @@
     "자료별 범위: 해당 제품의 AI 단독 점추정치·평가 기준을 확인할 자료 추가 확인 필요",
     "처리 시간: 확인 필요"
    ],
-   "kt_reviewed_at": "2026-12-16"
+   "kt_reviewed_at": "2026-12-16",
+   "knowledge_ids": {
+    "product_id": "653",
+    "study_link_ids": [
+     "study_link_b26734c087f81c01",
+     "study_link_24f64d3736ac7e33"
+    ],
+    "metric_ids": [
+     "metric_704b00cae0702933",
+     "metric_82f9120afcaaeb04",
+     "metric_6335f75320f4b44f"
+    ],
+    "range_metric_ids": [],
+    "regulation_ids": [],
+    "source_ids": [
+     "src_06d6dbe7b8bcb2d3",
+     "src_19cd988666ee8a8d",
+     "src_4ef7e9b73bd7afb6",
+     "src_50aafa3f1af61c9f",
+     "src_6067b9bf31dc06a2",
+     "src_64477023b6cd1f2b",
+     "src_8557e79c28325115",
+     "src_d4786421d85df65e"
+    ]
+   }
   },
   {
    "id": "1",
@@ -9027,7 +10664,12 @@
       "plain": "좌심실 기능 저하를 심전도로 찾는 제품의 식약처 허가 보도입니다.",
       "expert": "성능 수치가 공개되지 않았습니다.",
       "material_type": "manufacturer_or_press",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_6c3589cce4a10332",
+       "link_id": "study_link_de91310b0d49ade1",
+       "source_id": "src_901a37cf7d88219f"
+      }
      }
     ],
     "trials": [],
@@ -9070,9 +10712,10 @@
     "clinical_documents": [],
     "range_data": {
      "records": [],
-     "note": "확인된 AI 단독 점추정치가 없습니다. 확인 필요"
+     "note": "확인된 AI 단독 점추정치가 없습니다. 확인 필요",
+     "include_primary": false
     },
-    "range_policy": "자료별 범위는 출처·평가 대상이 확인된 AI 단독 점추정치만 집계합니다. 대표값은 별도로 표시하며, 같은 출처가 등록된 경우 한 번만 집계합니다. 판독 보조·비교 제품·신뢰구간·하위군 값은 별도 항목입니다.",
+    "range_policy": "자료별 범위는 출처·평가 대상이 확인된 AI 단독 점추정치와 확인된 대표자료를 포함합니다. 동일 출처는 한 번만 집계하며 판독 보조·비교 제품·신뢰구간·하위군은 제외합니다.",
     "metrics": {
      "auroc": 0.91
     }
@@ -9239,7 +10882,33 @@
     "식약처 제출 임상시험 결과보고서 전체 원문·공개 요약: 확인 필요",
     "처리 시간: 확인 필요"
    ],
-   "kt_reviewed_at": "2026-12-16"
+   "kt_reviewed_at": "2026-12-16",
+   "knowledge_ids": {
+    "product_id": "1",
+    "study_link_ids": [
+     "study_link_de91310b0d49ade1"
+    ],
+    "metric_ids": [
+     "metric_50b58be5fb4075f8",
+     "metric_babdb108c8082176"
+    ],
+    "range_metric_ids": [],
+    "regulation_ids": [
+     "reg_5c96f36126d45159"
+    ],
+    "source_ids": [
+     "src_06d6dbe7b8bcb2d3",
+     "src_2cfdec433e9ee7cf",
+     "src_31f1907a26fec760",
+     "src_64477023b6cd1f2b",
+     "src_80be3930a91201c1",
+     "src_901a37cf7d88219f",
+     "src_a6e0bed809e59942",
+     "src_bab50bb7b38b4b44",
+     "src_cac5f2a5f288481e",
+     "src_dc4e559ff0a85d5e"
+    ]
+   }
   },
   {
    "id": "686",
@@ -9359,7 +11028,12 @@
       "doi": "10.1016/j.ajo.2020.03.027",
       "pmid": "32222370",
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_31c0c04991da90e8",
+       "link_id": "study_link_628f2d15532d019a",
+       "source_id": "src_d7cce20fc6b20748"
+      }
      },
      {
       "title": "Multicenter External Validation of an AI-Based Funduscopic Carotid Atherosclerosis Score and Assessment of Its Association With Coronary Artery Calcification",
@@ -9374,7 +11048,12 @@
       "pmid": "42616614",
       "n": "108,982명(5개 건강증진센터)",
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_35019cad1e14ce4d",
+       "link_id": "study_link_de67ae6b5237c7e5",
+       "source_id": "src_a9f8546a8841e2f1"
+      }
      }
     ],
     "metrics": {
@@ -9435,9 +11114,10 @@
        "representative": true
       }
      ],
-     "note": "동일 출처는 지표별 1건으로 집계합니다. 확인된 대표값을 포함하며 신뢰구간·하위군·AI 보조 판독·별도 품목은 제외합니다. 이 범위는 메타분석이 아닙니다."
+     "note": "동일 출처는 지표별 1건으로 집계합니다. 확인된 대표값을 포함하며 신뢰구간·하위군·AI 보조 판독·별도 품목은 제외합니다. 이 범위는 메타분석이 아닙니다.",
+     "include_primary": true
     },
-    "range_policy": "자료별 범위는 출처·평가 대상이 확인된 AI 단독 점추정치만 집계합니다. 대표값은 별도로 표시하며, 같은 출처가 등록된 경우 한 번만 집계합니다. 판독 보조·비교 제품·신뢰구간·하위군 값은 별도 항목입니다."
+    "range_policy": "자료별 범위는 출처·평가 대상이 확인된 AI 단독 점추정치와 확인된 대표자료를 포함합니다. 동일 출처는 한 번만 집계하며 판독 보조·비교 제품·신뢰구간·하위군은 제외합니다."
    },
    "technical": {
     "input_format": "표준 45° 컬러 안저사진 (양안). 광각·초광각 영상, 화면 캡처본, 초점·노출 불량 영상은 재촬영 권장 (제조사 의료진 설명자료) · DICOM 규약 전송 (ARK BRIDGE 신고 D 제신 26-14호에 상호운용기기로 명시)",
@@ -9621,7 +11301,33 @@
     "출력 파일 형식: 확인 필요",
     "처리 시간: 확인 필요"
    ],
-   "kt_reviewed_at": "2026-12-16"
+   "kt_reviewed_at": "2026-12-16",
+   "knowledge_ids": {
+    "product_id": "686",
+    "study_link_ids": [
+     "study_link_628f2d15532d019a",
+     "study_link_de67ae6b5237c7e5"
+    ],
+    "metric_ids": [
+     "metric_3e883eb6e41e9a28"
+    ],
+    "range_metric_ids": [
+     "metric_3e883eb6e41e9a28"
+    ],
+    "regulation_ids": [
+     "reg_92483398d925678e"
+    ],
+    "source_ids": [
+     "src_06d6dbe7b8bcb2d3",
+     "src_2649c32a49399487",
+     "src_31c0c04991da90e8",
+     "src_35019cad1e14ce4d",
+     "src_64477023b6cd1f2b",
+     "src_6f0bafbe651953fe",
+     "src_a9f8546a8841e2f1",
+     "src_d7cce20fc6b20748"
+    ]
+   }
   },
   {
    "id": "936",
@@ -9707,7 +11413,12 @@
       "plain": "휴런의 뇌질환 정량분석 AI 논문 게재 보도자료입니다.",
       "expert": "어떤 제품·데이터인지 불분명하고, PET 분석 논문일 가능성이 있어 Heuron AD 근거로 보기 어렵습니다.",
       "material_type": "manufacturer_or_press",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_89eda7e1ccd48149",
+       "link_id": "study_link_07ba000071d81466",
+       "source_id": "src_382e5b80dd267d1e"
+      }
      },
      {
       "title": "싱가포르 국립대병원 공동연구 (정상·경도인지장애·알츠하이머 판별)",
@@ -9720,7 +11431,12 @@
       "plain": "정상·경도인지장애·알츠하이머를 구분하는 성능을 싱가포르 국립대병원과 검증하는 연구가 진행 중입니다.",
       "expert": "결과가 아직 없습니다.",
       "material_type": "manufacturer_or_press",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_e8d45f869862e1c5",
+       "link_id": "study_link_29e04cb9208dfd78",
+       "source_id": "src_00a9c17c90970339"
+      }
      }
     ],
     "metrics": {
@@ -9730,9 +11446,10 @@
     "clinical_documents": [],
     "range_data": {
      "records": [],
-     "note": "동일 출처는 지표별 1건으로 집계합니다. 확인된 대표값을 포함하며 신뢰구간·하위군·AI 보조 판독·별도 품목은 제외합니다. 이 범위는 메타분석이 아닙니다."
+     "note": "동일 출처는 지표별 1건으로 집계합니다. 확인된 대표값을 포함하며 신뢰구간·하위군·AI 보조 판독·별도 품목은 제외합니다. 이 범위는 메타분석이 아닙니다.",
+     "include_primary": false
     },
-    "range_policy": "자료별 범위는 출처·평가 대상이 확인된 AI 단독 점추정치만 집계합니다. 대표값은 별도로 표시하며, 같은 출처가 등록된 경우 한 번만 집계합니다. 판독 보조·비교 제품·신뢰구간·하위군 값은 별도 항목입니다."
+    "range_policy": "자료별 범위는 출처·평가 대상이 확인된 AI 단독 점추정치와 확인된 대표자료를 포함합니다. 동일 출처는 한 번만 집계하며 판독 보조·비교 제품·신뢰구간·하위군은 제외합니다."
    },
    "technical": {
     "input_format": "DICOM 또는 NIfTI 3D 뇌 MR 영상",
@@ -9863,7 +11580,29 @@
     "출력 파일 형식: 확인 필요",
     "처리 시간: 확인 필요"
    ],
-   "kt_reviewed_at": "2026-12-16"
+   "kt_reviewed_at": "2026-12-16",
+   "knowledge_ids": {
+    "product_id": "936",
+    "study_link_ids": [
+     "study_link_07ba000071d81466",
+     "study_link_29e04cb9208dfd78"
+    ],
+    "metric_ids": [],
+    "range_metric_ids": [],
+    "regulation_ids": [
+     "reg_190097d132b88a8e"
+    ],
+    "source_ids": [
+     "src_00a9c17c90970339",
+     "src_06d6dbe7b8bcb2d3",
+     "src_382e5b80dd267d1e",
+     "src_64477023b6cd1f2b",
+     "src_7f61ac94505fd531",
+     "src_8d5aa92385591623",
+     "src_abd9409e3e76ffb8",
+     "src_bd69a0e545ac7f6e"
+    ]
+   }
   },
   {
    "id": "820",
@@ -9996,7 +11735,12 @@
       "pmid": "39547802",
       "n": "학습 450명, 검증 237명(파킨슨병 168)",
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_eff9274e5b43bf93",
+       "link_id": "study_link_cce451d75a915798",
+       "source_id": "src_57aff0cf12c5cf6b"
+      }
      },
      {
       "title": "Diagnostic accuracy and reliability of susceptibility map-weighted imaging in patients with clinically uncertain parkinsonism",
@@ -10012,7 +11756,12 @@
       "plain": null,
       "lunit_list": "초록 확인",
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_e571ff67e6ae53f9",
+       "link_id": "study_link_ba0b7ff50cb69560",
+       "source_id": "src_3a2927cf2c0bf380"
+      }
      },
      {
       "title": "Deep learning-based susceptibility map-weighted imaging analysis of dorsal nigral hyperintensity",
@@ -10030,7 +11779,12 @@
       "biblio_checked": "2026-12-15",
       "product_used": "Heuron IPD",
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_57be62de6297e55d",
+       "link_id": "study_link_e1cb3f6ff9a8b893",
+       "source_id": "src_57be62de6297e55d"
+      }
      },
      {
       "title": "Automated assessment of susceptibility map-weighted imaging in patients with clinically uncertain parkinsonism",
@@ -10047,7 +11801,12 @@
       "doi": "10.1016/j.parkreldis.2026.108198",
       "biblio_checked": "2026-12-15",
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_22a1b1071602ca9d",
+       "link_id": "study_link_dc5c2f0aac2b4027",
+       "source_id": "src_22a1b1071602ca9d"
+      }
      },
      {
       "title": "Neuromelanin-sensitive MRI for identifying dopamine transporter imaging abnormality risk in idiopathic rapid eye movement sleep behavior disorder",
@@ -10065,7 +11824,12 @@
       "biblio_checked": "2026-12-15",
       "bg": "영상기법 연구 (AI 제품 성능 아님)",
       "material_type": "background",
-      "design_type": "PRO"
+      "design_type": "PRO",
+      "knowledge_ids": {
+       "study_id": "study_a8fad9d966a7f0c5",
+       "link_id": "study_link_b8a0640e349415f1",
+       "source_id": "src_a8fad9d966a7f0c5"
+      }
      },
      {
       "title": "Neuromelanin imaging outperforms free water imaging in diagnosing early Parkinson’s disease: a comparative MRI study",
@@ -10083,7 +11847,12 @@
       "plain": null,
       "lunit_list": "초록 확인",
       "material_type": "background",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_717e91af28e63f38",
+       "link_id": "study_link_e1940754f0193c59",
+       "source_id": "src_44cacf0030c4777d"
+      }
      },
      {
       "title": "Economic value of AI-based MRI triage for Parkinson’s disease: a cost-benefit study in South Korea and the United States",
@@ -10099,7 +11868,12 @@
       "plain": null,
       "lunit_list": "초록 확인",
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_6b794ebb1cc4bde4",
+       "link_id": "study_link_315ba59801a94f6d",
+       "source_id": "src_997114675ac7fed0"
+      }
      },
      {
       "title": "Effect of Deep Learning-Based Artificial Intelligence on Radiologists’ Performance in Identifying Nigrosome 1 Abnormalities on Susceptibility Map-Weighted Imaging",
@@ -10116,7 +11890,12 @@
       "doi": "10.3348/kjr.2025.0208",
       "biblio_checked": "2026-12-15",
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_f53ef4f3d863a134",
+       "link_id": "study_link_3541cdfd47c6d0e6",
+       "source_id": "src_f53ef4f3d863a134"
+      }
      },
      {
       "title": "Classification of Parkinson’s disease by deep learning on midbrain MRI",
@@ -10134,7 +11913,12 @@
       "expert": "후향 단일 국가 자료입니다. 오분류가 모두 정상인이라 위양성 경향을 확인해야 합니다.",
       "lunit_list": "초록 확인",
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_5ab5cd0e738371f5",
+       "link_id": "study_link_397dff3d9f2d5366",
+       "source_id": "src_79b68123699de635"
+      }
      },
      {
       "title": "Diagnostic performance of a high-spatial-resolution voxelwise analysis of neuromelanin-sensitive imaging in early-stage idiopathic Parkinson’s disease",
@@ -10152,7 +11936,12 @@
       "plain": null,
       "lunit_list": "초록 확인",
       "material_type": "background",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_d1eddea6e270a8be",
+       "link_id": "study_link_4b26b89e9a74b839",
+       "source_id": "src_14b2d07417386a62"
+      }
      },
      {
       "title": "Sandwich spatial saturation for neuromelanin-sensitive MRI: Development and multi-center trial",
@@ -10170,7 +11959,12 @@
       "biblio_checked": "2026-12-15",
       "bg": "영상기법 연구 (AI 제품 성능 아님)",
       "material_type": "background",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_7f92841408addd4c",
+       "link_id": "study_link_d1c72807439aa7f6",
+       "source_id": "src_7f92841408addd4c"
+      }
      },
      {
       "title": "Correlation Between Neuromelanin-Sensitive MRI and 18F-FP-CIT PET in Early-Stage Parkinson’s Disease: Utility of a Voxel-Wise Analysis by Using High-Spatial-Resolution MRI",
@@ -10185,7 +11979,12 @@
       "plain": null,
       "lunit_list": "초록 확인",
       "material_type": "background",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_e6746e4f681eaf6b",
+       "link_id": "study_link_30bc4d1f4680357a",
+       "source_id": "src_0381f955a58c5ec6"
+      }
      },
      {
       "title": "A prospective multi-centre study of susceptibility map-weighted MRI for the diagnosis of neurodegenerative parkinsonism",
@@ -10203,7 +12002,12 @@
       "biblio_checked": "2026-12-15",
       "bg": "영상기법 연구 (AI 제품 성능 아님)",
       "material_type": "background",
-      "design_type": "PRO"
+      "design_type": "PRO",
+      "knowledge_ids": {
+       "study_id": "study_815a316d7406da0b",
+       "link_id": "study_link_7857b27490df6ade",
+       "source_id": "src_815a316d7406da0b"
+      }
      },
      {
       "title": "Automated assessment of the substantia nigra on susceptibility map-weighted imaging using deep convolutional neural networks for diagnosis of Idiopathic Parkinson's disease",
@@ -10220,7 +12024,12 @@
       "doi": "10.1016/j.parkreldis.2021.03.004",
       "biblio_checked": "2026-12-15",
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_e03c9645494e3791",
+       "link_id": "study_link_6508d41cd0056f12",
+       "source_id": "src_e03c9645494e3791"
+      }
      },
      {
       "title": "Early-stage Parkinson's disease: Abnormal nigrosome 1 and 2 revealed by a voxelwise analysis of neuromelanin-sensitive MRI",
@@ -10238,7 +12047,12 @@
       "plain": null,
       "lunit_list": "초록 확인",
       "material_type": "background",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_dc6dbe6862d70ecb",
+       "link_id": "study_link_5444fa9e2c51db66",
+       "source_id": "src_eb9e7bf50cc055ab"
+      }
      },
      {
       "title": "Nigrosome 1 Detection at 3T MRI for the Diagnosis of Early-Stage Idiopathic Parkinson Disease: Assessment of Diagnostic Accuracy and Agreement on Imaging Asymmetry and Clinical Laterality",
@@ -10255,7 +12069,12 @@
       "plain": null,
       "lunit_list": "초록 확인",
       "material_type": "background",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_3d0eb56454fa0edf",
+       "link_id": "study_link_c47d9dadfea9fd19",
+       "source_id": "src_15e0f3ef64ec8b1a"
+      }
      },
      {
       "title": "Drug-induced Parkinsonism versus Idiopathic Parkinson Disease: Utility of Nigrosome 1 with 3-T Imaging",
@@ -10273,7 +12092,12 @@
       "plain": null,
       "lunit_list": "초록 확인",
       "material_type": "background",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_e16c2afc739de9ce",
+       "link_id": "study_link_10f001bc4c795d49",
+       "source_id": "src_db5e362c07cff127"
+      }
      }
     ],
     "notes": "초기 개발 검증 AUC 0.95 (Shin et al., 2021). 초기 파킨슨병 코호트 검증은 제한적.",
@@ -10399,6 +12223,16 @@
       {
        "metric": "AUROC",
        "values": [
+        0.92
+       ],
+       "source": "Frontiers in Aging Neuroscience 2024",
+       "url": "https://doi.org/10.3389/fnagi.2024.1425095",
+       "target": "Heuron IPD, 싱가포르 189명 외부 후향 검증",
+       "representative": false
+      },
+      {
+       "metric": "AUROC",
+       "values": [
         0.976
        ],
        "source": "American Journal of Neuroradiology 2025",
@@ -10417,21 +12251,12 @@
        "target": "나이그로좀 과신호 평가, 검증 237명 (파킨슨병 168명)",
        "label": "AUROC (좌)",
        "representative": true
-      },
-      {
-       "metric": "AUROC",
-       "values": [
-        0.92
-       ],
-       "source": "Frontiers in Aging Neuroscience 2024",
-       "url": "https://doi.org/10.3389/fnagi.2024.1425095",
-       "target": "Heuron IPD, 싱가포르 189명 외부 후향 검증",
-       "representative": false
       }
      ],
-     "note": "동일 출처는 지표별 1건으로 집계합니다. 확인된 대표값을 포함하며 신뢰구간·하위군·AI 보조 판독·별도 품목은 제외합니다. 이 범위는 메타분석이 아닙니다."
+     "note": "동일 출처는 지표별 1건으로 집계합니다. 확인된 대표값을 포함하며 신뢰구간·하위군·AI 보조 판독·별도 품목은 제외합니다. 이 범위는 메타분석이 아닙니다.",
+     "include_primary": true
     },
-    "range_policy": "자료별 범위는 출처·평가 대상이 확인된 AI 단독 점추정치만 집계합니다. 대표값은 별도로 표시하며, 같은 출처가 등록된 경우 한 번만 집계합니다. 판독 보조·비교 제품·신뢰구간·하위군 값은 별도 항목입니다."
+    "range_policy": "자료별 범위는 출처·평가 대상이 확인된 AI 단독 점추정치와 확인된 대표자료를 포함합니다. 동일 출처는 한 번만 집계하며 판독 보조·비교 제품·신뢰구간·하위군은 제외합니다."
    },
    "technical": {
     "input_format": "DICOM 3D 뇌 MRI (식약처 제허 21-257호)",
@@ -10579,7 +12404,72 @@
     "출력 파일 형식: 확인 필요",
     "처리 시간: 확인 필요"
    ],
-   "kt_reviewed_at": "2026-12-16"
+   "kt_reviewed_at": "2026-12-16",
+   "knowledge_ids": {
+    "product_id": "820",
+    "study_link_ids": [
+     "study_link_cce451d75a915798",
+     "study_link_ba0b7ff50cb69560",
+     "study_link_e1cb3f6ff9a8b893",
+     "study_link_dc5c2f0aac2b4027",
+     "study_link_b8a0640e349415f1",
+     "study_link_e1940754f0193c59",
+     "study_link_315ba59801a94f6d",
+     "study_link_3541cdfd47c6d0e6",
+     "study_link_397dff3d9f2d5366",
+     "study_link_4b26b89e9a74b839",
+     "study_link_d1c72807439aa7f6",
+     "study_link_30bc4d1f4680357a",
+     "study_link_7857b27490df6ade",
+     "study_link_6508d41cd0056f12",
+     "study_link_5444fa9e2c51db66",
+     "study_link_c47d9dadfea9fd19",
+     "study_link_10f001bc4c795d49"
+    ],
+    "metric_ids": [
+     "metric_d24a10429dc287d9",
+     "metric_6dc50df947d55e28"
+    ],
+    "range_metric_ids": [
+     "metric_22c9aeb89aa4e701",
+     "metric_30505335ebd6fcbc",
+     "metric_ef36a3c197f6727a"
+    ],
+    "regulation_ids": [
+     "reg_0f5b20de88a1125f",
+     "reg_66990d7ea65f9fc8",
+     "reg_632b46816499f24d"
+    ],
+    "source_ids": [
+     "src_0381f955a58c5ec6",
+     "src_06d6dbe7b8bcb2d3",
+     "src_0f8e290e1a090575",
+     "src_14b2d07417386a62",
+     "src_15e0f3ef64ec8b1a",
+     "src_22a1b1071602ca9d",
+     "src_3a2927cf2c0bf380",
+     "src_44cacf0030c4777d",
+     "src_57aff0cf12c5cf6b",
+     "src_57be62de6297e55d",
+     "src_5ab5cd0e738371f5",
+     "src_64477023b6cd1f2b",
+     "src_79b68123699de635",
+     "src_7f92841408addd4c",
+     "src_815a316d7406da0b",
+     "src_8cb610da561fb3ff",
+     "src_9471370da463d40a",
+     "src_997114675ac7fed0",
+     "src_a8fad9d966a7f0c5",
+     "src_c1c13da36f8160be",
+     "src_d123a8c715164baa",
+     "src_d97fdc3447834462",
+     "src_db5e362c07cff127",
+     "src_e03c9645494e3791",
+     "src_eb9e7bf50cc055ab",
+     "src_eff9274e5b43bf93",
+     "src_f53ef4f3d863a134"
+    ]
+   }
   },
   {
    "id": "137",
@@ -10664,7 +12554,12 @@
       "n": "872건",
       "dt": "VND",
       "material_type": "regulatory",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_6c672618b5d156c6",
+       "link_id": "study_link_4de619b204cf8d7e",
+       "source_id": "src_d27563f414726343"
+      }
      }
     ],
     "notes": "근거 수준 C: 공개 자료가 식약처 허가 임상(판독의 민감도 +10%p) 1건뿐이며 동료심사 논문은 미확인",
@@ -10680,9 +12575,10 @@
     "clinical_documents": [],
     "range_data": {
      "records": [],
-     "note": "확인된 AI 단독 점추정치가 없습니다. 확인 필요"
+     "note": "확인된 AI 단독 점추정치가 없습니다. 확인 필요",
+     "include_primary": false
     },
-    "range_policy": "자료별 범위는 출처·평가 대상이 확인된 AI 단독 점추정치만 집계합니다. 대표값은 별도로 표시하며, 같은 출처가 등록된 경우 한 번만 집계합니다. 판독 보조·비교 제품·신뢰구간·하위군 값은 별도 항목입니다."
+    "range_policy": "자료별 범위는 출처·평가 대상이 확인된 AI 단독 점추정치와 확인된 대표자료를 포함합니다. 동일 출처는 한 번만 집계하며 판독 보조·비교 제품·신뢰구간·하위군은 제외합니다."
    },
    "technical": {
     "input_format": "뇌 CT 혈관조영(CTA) 영상 (제조사 카탈로그)",
@@ -10811,7 +12707,29 @@
     "처리 시간: 확인 필요",
     "알고리즘: 확인 필요"
    ],
-   "kt_reviewed_at": "2026-12-16"
+   "kt_reviewed_at": "2026-12-16",
+   "knowledge_ids": {
+    "product_id": "137",
+    "study_link_ids": [
+     "study_link_4de619b204cf8d7e"
+    ],
+    "metric_ids": [
+     "metric_3ff21c2d216be3ea",
+     "metric_9b37cb5f3336fa47",
+     "metric_a5c0ccfec6b44c10"
+    ],
+    "range_metric_ids": [],
+    "regulation_ids": [
+     "reg_7990b8f67b61a5f5"
+    ],
+    "source_ids": [
+     "src_06d6dbe7b8bcb2d3",
+     "src_64477023b6cd1f2b",
+     "src_6c6d24119c486f88",
+     "src_d27563f414726343",
+     "src_fff5f22db32bfea8"
+    ]
+   }
   },
   {
    "id": "493",
@@ -10993,7 +12911,12 @@
        "page": 17
       },
       "material_type": "background",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_b4bb1a1db5340126",
+       "link_id": "study_link_c2c8d8ab5f2c5254",
+       "source_id": "src_2cfee832a0e95941"
+      }
      },
      {
       "title": "Deep learning based automatic detection algorithm for acute intracranial haemorrhage: a pivotal randomized clinical trial",
@@ -11026,7 +12949,12 @@
        "page": 18
       },
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_f43e7bc8be3fe1ed",
+       "link_id": "study_link_40abcf4a3ffc8670",
+       "source_id": "src_3530c3d65f08080f"
+      }
      },
      {
       "title": "Improved differentiation of cavernous malformation and acute intraparenchymal hemorrhage on CT using an AI algorithm",
@@ -11043,7 +12971,12 @@
       "n": "288명(해면상혈관종 173, 뇌내출혈 115), 판독자 6명",
       "product_used": "Medical Insight+ Brain Hemorrhage",
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_6326c742c70663f4",
+       "link_id": "study_link_dfda4e40b10f9368",
+       "source_id": "src_4c18ded819811158"
+      }
      },
      {
       "title": "Impact of a computed tomography-based artificial intelligence software on radiologists' workflow for detecting acute intracranial hemorrhage",
@@ -11060,7 +12993,12 @@
       "expert": "연동 제품이 아닌 Hyper Insight-ICH를 사용한 연구입니다.",
       "biblio_checked": "2026-12-15",
       "material_type": "background",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_3fb54e3286a07b6e",
+       "link_id": "study_link_4f1e2fa7094ba24b",
+       "source_id": "src_3fb54e3286a07b6e"
+      }
      },
      {
       "title": "뇌 CT에서 뇌출혈 여부와 위치 진단을 보조하는 소프트웨어(SKH-BCH-001)의 유효성 평가 확증 임상시험",
@@ -11093,7 +13031,12 @@
       "biblio_checked": "2026-12-15",
       "material_type": "clinical_report_summary",
       "design_type": "RCT",
-      "source_label": "신의료기술평가보고서에 공개된 제출 임상자료 요약"
+      "source_label": "신의료기술평가보고서에 공개된 제출 임상자료 요약",
+      "knowledge_ids": {
+       "study_id": "study_fe2c00e2ae6ebba4",
+       "link_id": "study_link_e64376a8df6ee3b3",
+       "source_id": "src_6746b1ba73c5294b"
+      }
      },
      {
       "title": "뇌 CT 영상으로 의료진의 뇌출혈 진단을 보조하는 소프트웨어의 임상적 성능 평가 (서울대병원 실증 연구)",
@@ -11124,7 +13067,12 @@
       "biblio_checked": "2026-12-15",
       "material_type": "clinical_report_summary",
       "design_type": "RET",
-      "source_label": "신의료기술평가보고서에 공개된 제출 임상자료 요약"
+      "source_label": "신의료기술평가보고서에 공개된 제출 임상자료 요약",
+      "knowledge_ids": {
+       "study_id": "study_337ddddc4b937b0a",
+       "link_id": "study_link_29ef7f84c5974537",
+       "source_id": "src_6746b1ba73c5294b"
+      }
      },
      {
       "title": "의료AI 클리닉 사업 뇌출혈 AI 도입 전후 비교 (아주대병원)",
@@ -11156,7 +13104,12 @@
       "biblio_checked": "2026-12-15",
       "material_type": "clinical_report_summary",
       "design_type": "RET",
-      "source_label": "신의료기술평가보고서에 공개된 제출 임상자료 요약"
+      "source_label": "신의료기술평가보고서에 공개된 제출 임상자료 요약",
+      "knowledge_ids": {
+       "study_id": "study_07814eb9c71a350c",
+       "link_id": "study_link_801ec912c0ac043f",
+       "source_id": "src_6746b1ba73c5294b"
+      }
      }
     ],
     "version_note": "maiLink 연동 제품은 Medical Insight 계열. Hyper Insight(Triage, FDA K240353) 명의 자료는 다른 제품 자료일 수 있음",
@@ -11368,9 +13321,10 @@
        "representative": true
       }
      ],
-     "note": "동일 출처는 지표별 1건으로 집계합니다. 확인된 대표값을 포함하며 신뢰구간·하위군·AI 보조 판독·별도 품목은 제외합니다. 이 범위는 메타분석이 아닙니다."
+     "note": "동일 출처는 지표별 1건으로 집계합니다. 확인된 대표값을 포함하며 신뢰구간·하위군·AI 보조 판독·별도 품목은 제외합니다. 이 범위는 메타분석이 아닙니다.",
+     "include_primary": true
     },
-    "range_policy": "자료별 범위는 출처·평가 대상이 확인된 AI 단독 점추정치만 집계합니다. 대표값은 별도로 표시하며, 같은 출처가 등록된 경우 한 번만 집계합니다. 판독 보조·비교 제품·신뢰구간·하위군 값은 별도 항목입니다."
+    "range_policy": "자료별 범위는 출처·평가 대상이 확인된 AI 단독 점추정치와 확인된 대표자료를 포함합니다. 동일 출처는 한 번만 집계하며 판독 보조·비교 제품·신뢰구간·하위군은 제외합니다."
    },
    "technical": {
     "input_format": "비조영 뇌 CT (DICOM)",
@@ -11566,7 +13520,48 @@
    "verification_needed": [
     "식약처 제출 임상시험 결과보고서 전체 원문: 미확보. 아래 문서는 공개 평가보고서의 요약이며 제출보고서 전체와 구분됩니다."
    ],
-   "kt_reviewed_at": "2026-12-16"
+   "kt_reviewed_at": "2026-12-16",
+   "knowledge_ids": {
+    "product_id": "493",
+    "study_link_ids": [
+     "study_link_c2c8d8ab5f2c5254",
+     "study_link_40abcf4a3ffc8670",
+     "study_link_dfda4e40b10f9368",
+     "study_link_4f1e2fa7094ba24b",
+     "study_link_e64376a8df6ee3b3",
+     "study_link_29ef7f84c5974537",
+     "study_link_801ec912c0ac043f"
+    ],
+    "metric_ids": [
+     "metric_997c214a6bb2771e",
+     "metric_7e7606e6139f72af",
+     "metric_cb95d712bf80746a"
+    ],
+    "range_metric_ids": [
+     "metric_997c214a6bb2771e",
+     "metric_7e7606e6139f72af",
+     "metric_cb95d712bf80746a"
+    ],
+    "regulation_ids": [
+     "reg_a11f61ebd043b670",
+     "reg_847f5ecbb680253c"
+    ],
+    "source_ids": [
+     "src_06d6dbe7b8bcb2d3",
+     "src_2cfee832a0e95941",
+     "src_339e6dbd3454c218",
+     "src_3530c3d65f08080f",
+     "src_3fb54e3286a07b6e",
+     "src_416a7aa85ec5f749",
+     "src_4c18ded819811158",
+     "src_64477023b6cd1f2b",
+     "src_6746b1ba73c5294b",
+     "src_6f109410a921fef2",
+     "src_da96b8f4879a9f55",
+     "src_df7e29f1d08cf139",
+     "src_f43e7bc8be3fe1ed"
+    ]
+   }
   },
   {
    "id": "456",
@@ -11666,7 +13661,12 @@
       "n": "판독자 시험 917례(판독자 9명), 외부 검증 1,400명",
       "product_used": "Medical Insight+ Brain Infarct",
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_737aef96250e453d",
+       "link_id": "study_link_e72be19243edb3b4",
+       "source_id": "src_26d47271514c2329"
+      }
      }
     ],
     "notes": "식약처 사용목적은 비조영 뇌CT의 급성 뇌경색 의심 부위 검출입니다. 제품명에 LVO가 있으나 대혈관폐색 검출 근거는 확인되지 않았습니다.",
@@ -11743,9 +13743,10 @@
        "representative": true
       }
      ],
-     "note": "동일 출처는 지표별 1건으로 집계합니다. 확인된 대표값을 포함하며 신뢰구간·하위군·AI 보조 판독·별도 품목은 제외합니다. 이 범위는 메타분석이 아닙니다."
+     "note": "동일 출처는 지표별 1건으로 집계합니다. 확인된 대표값을 포함하며 신뢰구간·하위군·AI 보조 판독·별도 품목은 제외합니다. 이 범위는 메타분석이 아닙니다.",
+     "include_primary": true
     },
-    "range_policy": "자료별 범위는 출처·평가 대상이 확인된 AI 단독 점추정치만 집계합니다. 대표값은 별도로 표시하며, 같은 출처가 등록된 경우 한 번만 집계합니다. 판독 보조·비교 제품·신뢰구간·하위군 값은 별도 항목입니다."
+    "range_policy": "자료별 범위는 출처·평가 대상이 확인된 AI 단독 점추정치와 확인된 대표자료를 포함합니다. 동일 출처는 한 번만 집계하며 판독 보조·비교 제품·신뢰구간·하위군은 제외합니다."
    },
    "technical": {
     "input_format": "DICOM 비조영 뇌 CT (식약처 제허 24-61호)",
@@ -11941,7 +13942,34 @@
    "verification_needed": [
     "식약처 제출 임상시험 결과보고서 전체 원문·공개 요약: 확인 필요"
    ],
-   "kt_reviewed_at": "2026-12-16"
+   "kt_reviewed_at": "2026-12-16",
+   "knowledge_ids": {
+    "product_id": "456",
+    "study_link_ids": [
+     "study_link_e72be19243edb3b4"
+    ],
+    "metric_ids": [
+     "metric_58cbcef8bb89f9ef",
+     "metric_01560b88e1f620b3",
+     "metric_103e126fdda7b454"
+    ],
+    "range_metric_ids": [
+     "metric_58cbcef8bb89f9ef",
+     "metric_01560b88e1f620b3",
+     "metric_103e126fdda7b454"
+    ],
+    "regulation_ids": [
+     "reg_231204804818722d"
+    ],
+    "source_ids": [
+     "src_06d6dbe7b8bcb2d3",
+     "src_26d47271514c2329",
+     "src_2902396984caec7a",
+     "src_64477023b6cd1f2b",
+     "src_6c6d24119c486f88",
+     "src_737aef96250e453d"
+    ]
+   }
   },
   {
    "id": "941",
@@ -12086,7 +14114,12 @@
       "plain": "사천시보건소 주민 1,059명 중 AI가 167명을 이상으로 선별했고, 그중 62명이 확진됐습니다.",
       "expert": "보도자료이고 정답 기준이 없어 민감도·특이도를 계산할 수 없습니다.",
       "material_type": "manufacturer_or_press",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_3a23b83ce763d191",
+       "link_id": "study_link_4b4f3b8e17614047",
+       "source_id": "src_aefc6d2437e6b6f5"
+      }
      },
      {
       "title": "인공지능 기반 녹내장 진단보조 소프트웨어(Wisky-GLC)의 유효성 평가 확증 임상시험",
@@ -12118,7 +14151,12 @@
       "biblio_checked": "2026-12-15",
       "material_type": "clinical_report_summary",
       "design_type": "RET",
-      "source_label": "신의료기술평가보고서에 공개된 제출 임상자료 요약"
+      "source_label": "신의료기술평가보고서에 공개된 제출 임상자료 요약",
+      "knowledge_ids": {
+       "study_id": "study_1c98025abd064203",
+       "link_id": "study_link_5eeb508dcac009f9",
+       "source_id": "src_3e591151a75c284c"
+      }
      },
      {
       "title": "인공지능 기반 나이관련 황반변성 진단보조 소프트웨어(Wisky-AMD)의 유효성 평가 확증 임상시험",
@@ -12149,7 +14187,12 @@
       "biblio_checked": "2026-12-15",
       "material_type": "clinical_report_summary",
       "design_type": "RET",
-      "source_label": "신의료기술평가보고서에 공개된 제출 임상자료 요약"
+      "source_label": "신의료기술평가보고서에 공개된 제출 임상자료 요약",
+      "knowledge_ids": {
+       "study_id": "study_be3c560a53a959ce",
+       "link_id": "study_link_f576e3c509d5a7ec",
+       "source_id": "src_3e591151a75c284c"
+      }
      },
      {
       "title": "인공지능 기반 당뇨망막병증 진단보조 소프트웨어(Wisky-DR)의 유효성 평가 확증 임상시험",
@@ -12180,7 +14223,12 @@
       "biblio_checked": "2026-12-15",
       "material_type": "clinical_report_summary",
       "design_type": "RET",
-      "source_label": "신의료기술평가보고서에 공개된 제출 임상자료 요약"
+      "source_label": "신의료기술평가보고서에 공개된 제출 임상자료 요약",
+      "knowledge_ids": {
+       "study_id": "study_6c57ff460b33b8cc",
+       "link_id": "study_link_488d2c775caec277",
+       "source_id": "src_3e591151a75c284c"
+      }
      }
     ],
     "notes": "혁신의료기기 제40호.",
@@ -12342,9 +14390,10 @@
        "representative": false
       }
      ],
-     "note": "동일 출처는 지표별 1건으로 집계합니다. 확인된 대표값을 포함하며 신뢰구간·하위군·AI 보조 판독·별도 품목은 제외합니다. 이 범위는 메타분석이 아닙니다."
+     "note": "동일 출처는 지표별 1건으로 집계합니다. 확인된 대표값을 포함하며 신뢰구간·하위군·AI 보조 판독·별도 품목은 제외합니다. 이 범위는 메타분석이 아닙니다.",
+     "include_primary": false
     },
-    "range_policy": "자료별 범위는 출처·평가 대상이 확인된 AI 단독 점추정치만 집계합니다. 대표값은 별도로 표시하며, 같은 출처가 등록된 경우 한 번만 집계합니다. 판독 보조·비교 제품·신뢰구간·하위군 값은 별도 항목입니다."
+    "range_policy": "자료별 범위는 출처·평가 대상이 확인된 AI 단독 점추정치와 확인된 대표자료를 포함합니다. 동일 출처는 한 번만 집계하며 판독 보조·비교 제품·신뢰구간·하위군은 제외합니다."
    },
    "technical": {
     "input_format": "안저 영상, DICOM 규약 전송 (아크 ARK BRIDGE 신고 D 제신 26-14호 기준)",
@@ -12573,7 +14622,43 @@
     "식약처 제출 임상시험 결과보고서 전체 원문: 미확보. 아래 문서는 공개 평가보고서의 요약이며 제출보고서 전체와 구분됩니다.",
     "출력 파일 형식: 확인 필요"
    ],
-   "kt_reviewed_at": "2026-12-16"
+   "kt_reviewed_at": "2026-12-16",
+   "knowledge_ids": {
+    "product_id": "941",
+    "study_link_ids": [
+     "study_link_4b4f3b8e17614047",
+     "study_link_5eeb508dcac009f9",
+     "study_link_f576e3c509d5a7ec",
+     "study_link_488d2c775caec277"
+    ],
+    "metric_ids": [
+     "metric_0f6ad8fa0c6a76b0",
+     "metric_4dd4f59653a232bf",
+     "metric_47976153f20be041"
+    ],
+    "range_metric_ids": [
+     "metric_fb4400e79c69864e",
+     "metric_a30b0d446679ad7b",
+     "metric_9f68fd1f943bff09",
+     "metric_6d14185ff97cd0bc",
+     "metric_ee892ec01a6e231c",
+     "metric_8bb6eb9441b338a2"
+    ],
+    "regulation_ids": [
+     "reg_b375db34fbad9be9"
+    ],
+    "source_ids": [
+     "src_06d6dbe7b8bcb2d3",
+     "src_22ca680cf1e8860a",
+     "src_3e591151a75c284c",
+     "src_5d75ec0294f4dea8",
+     "src_64477023b6cd1f2b",
+     "src_9f898232604569c5",
+     "src_aefc6d2437e6b6f5",
+     "src_df7e29f1d08cf139",
+     "src_fd93a4505c0d347e"
+    ]
+   }
   },
   {
    "id": "531",
@@ -12661,7 +14746,12 @@
       "vendor_list": "파이헬스케어",
       "review": true,
       "material_type": "paper",
-      "design_type": "PRO"
+      "design_type": "PRO",
+      "knowledge_ids": {
+       "study_id": "study_d91ceeeee5e9acbc",
+       "link_id": "study_link_151649f44a8fc108",
+       "source_id": "src_d91ceeeee5e9acbc"
+      }
      },
      {
       "title": "Disentangling Co-Occurring Retinal Pathologies With Saliency-Guided Sparse Expert Routing",
@@ -12675,7 +14765,12 @@
       "url": "https://doi.org/10.1109/mlsp68619.2026.11772568",
       "vendor_list": "파이헬스케어",
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_39b612097a7496dc",
+       "link_id": "study_link_3c8309d99a073f76",
+       "source_id": "src_39b612097a7496dc"
+      }
      }
     ],
     "metrics": {
@@ -12688,9 +14783,10 @@
     "clinical_documents": [],
     "range_data": {
      "records": [],
-     "note": "확인된 AI 단독 점추정치가 없습니다. 확인 필요"
+     "note": "확인된 AI 단독 점추정치가 없습니다. 확인 필요",
+     "include_primary": false
     },
-    "range_policy": "자료별 범위는 출처·평가 대상이 확인된 AI 단독 점추정치만 집계합니다. 대표값은 별도로 표시하며, 같은 출처가 등록된 경우 한 번만 집계합니다. 판독 보조·비교 제품·신뢰구간·하위군 값은 별도 항목입니다."
+    "range_policy": "자료별 범위는 출처·평가 대상이 확인된 AI 단독 점추정치와 확인된 대표자료를 포함합니다. 동일 출처는 한 번만 집계하며 판독 보조·비교 제품·신뢰구간·하위군은 제외합니다."
    },
    "technical": {
     "input_format": null,
@@ -12948,7 +15044,32 @@
     "출력 파일 형식: 확인 필요",
     "처리 시간: 확인 필요"
    ],
-   "kt_reviewed_at": "2026-12-16"
+   "kt_reviewed_at": "2026-12-16",
+   "knowledge_ids": {
+    "product_id": "531",
+    "study_link_ids": [
+     "study_link_151649f44a8fc108",
+     "study_link_3c8309d99a073f76"
+    ],
+    "metric_ids": [
+     "metric_44b2723abc51f06a",
+     "metric_6e4b8cc8cf5bb8b7",
+     "metric_1f0754af6e46cf20",
+     "metric_bfec0e0c0380ecaf"
+    ],
+    "range_metric_ids": [],
+    "regulation_ids": [
+     "reg_1d5551ecb0991c48"
+    ],
+    "source_ids": [
+     "src_06d6dbe7b8bcb2d3",
+     "src_39b612097a7496dc",
+     "src_64477023b6cd1f2b",
+     "src_a24277b10bafabcb",
+     "src_d91ceeeee5e9acbc",
+     "src_db5bf1e1690c0488"
+    ]
+   }
   },
   {
    "id": "508",
@@ -13049,7 +15170,12 @@
       "biblio_checked": "2026-12-15",
       "n": "200명(3~17세)",
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_43240c2e10aa2c24",
+       "link_id": "study_link_659c0810a6faf2f6",
+       "source_id": "src_71bd301445d49c40"
+      }
      },
      {
       "title": "Comparison of Commercial AI Software Performance for Radiograph Lung Nodule Detection and Bone Age Prediction",
@@ -13066,7 +15192,12 @@
       "doi": "10.1148/radiol.230981",
       "biblio_checked": "2026-12-15",
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_9aeac866632f8641",
+       "link_id": "study_link_0a5f3955d173c069",
+       "source_id": "src_9aeac866632f8641"
+      }
      },
      {
       "title": "A comparison of two AI-based methods for assessing bone age in Turkish children: BoneXpert and VUNO Med-Bone Age",
@@ -13083,7 +15214,12 @@
       "doi": "10.4274/dir.2024.242790",
       "biblio_checked": "2026-12-15",
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_9529d90043b39939",
+       "link_id": "study_link_983042ea2b953ae7",
+       "source_id": "src_9529d90043b39939"
+      }
      },
      {
       "title": "A Comparative Study of Automatic Hand Bone Age Assessment Systems",
@@ -13099,7 +15235,12 @@
       "lunit_list": "초록 확인",
       "material_type": "conference_abstract",
       "design_type": "RET",
-      "source_label": "학회 초록"
+      "source_label": "학회 초록",
+      "knowledge_ids": {
+       "study_id": "study_d819e45ba7c149eb",
+       "link_id": "study_link_01239be288b4c24e",
+       "source_id": "src_c66718394d0ba49f"
+      }
      },
      {
       "title": "Re-Assessment of Applicability of Greulich and Pyle-Based Bone Age to Korean Children Using Manual and Deep Learning-Based Automated Method",
@@ -13117,7 +15258,12 @@
       "biblio_checked": "2026-12-15",
       "product_used": "VUNO Med-BoneAge v1.1.0",
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_2af12aa6162f89b3",
+       "link_id": "study_link_024bf9546f5d0821",
+       "source_id": "src_2af12aa6162f89b3"
+      }
      },
      {
       "title": "Comparison of Bone Ages in Early Puberty: Computerized Greulich-Pyle Based Bone Age vs. Sauvegrain Method",
@@ -13134,7 +15280,12 @@
       "doi": "10.3348/jksr.2021.0128",
       "biblio_checked": "2026-12-15",
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_657eba6ec03c9265",
+       "link_id": "study_link_3c1ba81cf69ed1f8",
+       "source_id": "src_657eba6ec03c9265"
+      }
      },
      {
       "title": "External validation of deep learning-based bone-age software: a preliminary study with real world data",
@@ -13152,7 +15303,12 @@
       "biblio_checked": "2026-12-15",
       "product_used": "BoneAge (VUNO)",
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_00771d5cafb344e4",
+       "link_id": "study_link_1a759ad63306025b",
+       "source_id": "src_00771d5cafb344e4"
+      }
      },
      {
       "title": "Bone Age Assessment Using Artificial Intelligence in Korean Pediatric Population: A Comparison of Deep-Learning Models Trained With Healthy Chronological and Greulich-Pyle Ages as Labels",
@@ -13169,7 +15325,12 @@
       "doi": "10.3348/kjr.2023.0092",
       "biblio_checked": "2026-12-15",
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_80e3fe379bf5b4c5",
+       "link_id": "study_link_8317411bc9f0c85e",
+       "source_id": "src_80e3fe379bf5b4c5"
+      }
      },
      {
       "title": "The Impact of Artificial Intelligence on Radiologists' Reading Time in Bone Age Radiograph Assessment: A Preliminary Retrospective Observational Study",
@@ -13186,7 +15347,12 @@
       "doi": "10.1007/s10278-024-01323-3",
       "biblio_checked": "2026-12-15",
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_d99b1587fbe4db35",
+       "link_id": "study_link_1db6f441d39bd859",
+       "source_id": "src_d99b1587fbe4db35"
+      }
      }
     ],
     "current_version": "mai:BoneAge (구 VUNO Med-BoneAge, 식약처 제허 18-360호를 마이허브가 승계)",
@@ -13249,9 +15415,10 @@
     "clinical_documents": [],
     "range_data": {
      "records": [],
-     "note": "동일 출처는 지표별 1건으로 집계합니다. 확인된 대표값을 포함하며 신뢰구간·하위군·AI 보조 판독·별도 품목은 제외합니다. 이 범위는 메타분석이 아닙니다."
+     "note": "동일 출처는 지표별 1건으로 집계합니다. 확인된 대표값을 포함하며 신뢰구간·하위군·AI 보조 판독·별도 품목은 제외합니다. 이 범위는 메타분석이 아닙니다.",
+     "include_primary": false
     },
-    "range_policy": "자료별 범위는 출처·평가 대상이 확인된 AI 단독 점추정치만 집계합니다. 대표값은 별도로 표시하며, 같은 출처가 등록된 경우 한 번만 집계합니다. 판독 보조·비교 제품·신뢰구간·하위군 값은 별도 항목입니다."
+    "range_policy": "자료별 범위는 출처·평가 대상이 확인된 AI 단독 점추정치와 확인된 대표자료를 포함합니다. 동일 출처는 한 번만 집계하며 판독 보조·비교 제품·신뢰구간·하위군은 제외합니다."
    },
    "technical": {
     "input_format": "DICOM",
@@ -13597,7 +15764,44 @@
     "식약처 제출 임상시험 결과보고서 전체 원문·공개 요약: 확인 필요",
     "기존 출처 링크 HTTP 404: 대체 원문 확인 필요 (캡처·수치는 보존, 깨진 링크는 비활성화)"
    ],
-   "kt_reviewed_at": "2026-12-16"
+   "kt_reviewed_at": "2026-12-16",
+   "knowledge_ids": {
+    "product_id": "508",
+    "study_link_ids": [
+     "study_link_659c0810a6faf2f6",
+     "study_link_0a5f3955d173c069",
+     "study_link_983042ea2b953ae7",
+     "study_link_01239be288b4c24e",
+     "study_link_024bf9546f5d0821",
+     "study_link_3c1ba81cf69ed1f8",
+     "study_link_1a759ad63306025b",
+     "study_link_8317411bc9f0c85e",
+     "study_link_1db6f441d39bd859"
+    ],
+    "metric_ids": [
+     "metric_b27b67a74524c7cb",
+     "metric_4d95360823e3c37f",
+     "metric_45a0f3931bb38b1a"
+    ],
+    "range_metric_ids": [],
+    "regulation_ids": [
+     "reg_d48ee6d18692dd9e"
+    ],
+    "source_ids": [
+     "src_00771d5cafb344e4",
+     "src_06d6dbe7b8bcb2d3",
+     "src_2af12aa6162f89b3",
+     "src_43e26ff52420fa5a",
+     "src_64477023b6cd1f2b",
+     "src_657eba6ec03c9265",
+     "src_71bd301445d49c40",
+     "src_80e3fe379bf5b4c5",
+     "src_9529d90043b39939",
+     "src_9aeac866632f8641",
+     "src_c66718394d0ba49f",
+     "src_d99b1587fbe4db35"
+    ]
+   }
   },
   {
    "id": "536",
@@ -13693,7 +15897,12 @@
       "plain": "조달청 혁신제품으로 지정됐다는 소식입니다.",
       "expert": "임상 성능 근거는 아닙니다.",
       "material_type": "manufacturer_or_press",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_443fd6b0b3b84357",
+       "link_id": "study_link_56c966a0218157dc",
+       "source_id": "src_0c65976a9d9e0b75"
+      }
      }
     ],
     "metrics": {
@@ -13702,9 +15911,10 @@
     "clinical_documents": [],
     "range_data": {
      "records": [],
-     "note": "동일 출처는 지표별 1건으로 집계합니다. 확인된 대표값을 포함하며 신뢰구간·하위군·AI 보조 판독·별도 품목은 제외합니다. 이 범위는 메타분석이 아닙니다."
+     "note": "동일 출처는 지표별 1건으로 집계합니다. 확인된 대표값을 포함하며 신뢰구간·하위군·AI 보조 판독·별도 품목은 제외합니다. 이 범위는 메타분석이 아닙니다.",
+     "include_primary": false
     },
-    "range_policy": "자료별 범위는 출처·평가 대상이 확인된 AI 단독 점추정치만 집계합니다. 대표값은 별도로 표시하며, 같은 출처가 등록된 경우 한 번만 집계합니다. 판독 보조·비교 제품·신뢰구간·하위군 값은 별도 항목입니다."
+    "range_policy": "자료별 범위는 출처·평가 대상이 확인된 AI 단독 점추정치와 확인된 대표자료를 포함합니다. 동일 출처는 한 번만 집계하며 판독 보조·비교 제품·신뢰구간·하위군은 제외합니다."
    },
    "technical": {
     "input_format": "PNG, JPG, DICOM 기립 척추 전후방 X-ray (식약처 제인 24-1177호)",
@@ -13879,7 +16089,25 @@
     "식약처 제출 임상시험 결과보고서 전체 원문·공개 요약: 확인 필요",
     "출력 파일 형식: 확인 필요"
    ],
-   "kt_reviewed_at": "2026-12-16"
+   "kt_reviewed_at": "2026-12-16",
+   "knowledge_ids": {
+    "product_id": "536",
+    "study_link_ids": [
+     "study_link_56c966a0218157dc"
+    ],
+    "metric_ids": [],
+    "range_metric_ids": [],
+    "regulation_ids": [
+     "reg_f5cad7d035b766fe"
+    ],
+    "source_ids": [
+     "src_06d6dbe7b8bcb2d3",
+     "src_0c65976a9d9e0b75",
+     "src_4faf24491c730e89",
+     "src_64477023b6cd1f2b",
+     "src_ba9ae404450221e8"
+    ]
+   }
   },
   {
    "id": "893",
@@ -13968,7 +16196,12 @@
       "rt": "CLN",
       "biblio_checked": "2026-12-15",
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_1f23fc6dc68a9efb",
+       "link_id": "study_link_83cd64ac413dbe9f",
+       "source_id": "src_1f23fc6dc68a9efb"
+      }
      },
      {
       "title": "Automated scan quality evaluation for DDH using transfer learning: Development of a novel ensemble system",
@@ -13986,7 +16219,12 @@
       "rt": "TEC",
       "biblio_checked": "2026-12-15",
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_7f054b48a48bf182",
+       "link_id": "study_link_1df932ed696b3cb6",
+       "source_id": "src_7f054b48a48bf182"
+      }
      },
      {
       "title": "Accuracy of New Deep Learning Model-Based Segmentation and Key-Point Multi-Detection Method for Ultrasonographic Developmental Dysplasia of the Hip (DDH) Screening",
@@ -14004,7 +16242,12 @@
       "rt": "TEC",
       "biblio_checked": "2026-12-15",
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_b1536825bc121511",
+       "link_id": "study_link_fd079876b82d4275",
+       "source_id": "src_b1536825bc121511"
+      }
      }
     ],
     "metrics": {
@@ -14063,9 +16306,10 @@
        "representative": true
       }
      ],
-     "note": "동일 출처는 지표별 1건으로 집계합니다. 확인된 대표값을 포함하며 신뢰구간·하위군·AI 보조 판독·별도 품목은 제외합니다. 이 범위는 메타분석이 아닙니다."
+     "note": "동일 출처는 지표별 1건으로 집계합니다. 확인된 대표값을 포함하며 신뢰구간·하위군·AI 보조 판독·별도 품목은 제외합니다. 이 범위는 메타분석이 아닙니다.",
+     "include_primary": true
     },
-    "range_policy": "자료별 범위는 출처·평가 대상이 확인된 AI 단독 점추정치만 집계합니다. 대표값은 별도로 표시하며, 같은 출처가 등록된 경우 한 번만 집계합니다. 판독 보조·비교 제품·신뢰구간·하위군 값은 별도 항목입니다."
+    "range_policy": "자료별 범위는 출처·평가 대상이 확인된 AI 단독 점추정치와 확인된 대표자료를 포함합니다. 동일 출처는 한 번만 집계하며 판독 보조·비교 제품·신뢰구간·하위군은 제외합니다."
    },
    "technical": {
     "input_format": "DICOM, PNG, JPEG 초음파 영상 (식약처 D 제신 26-71호, MaiT-View)",
@@ -14241,7 +16485,38 @@
     "출력 파일 형식: 확인 필요",
     "처리 시간: 확인 필요"
    ],
-   "kt_reviewed_at": "2026-12-16"
+   "kt_reviewed_at": "2026-12-16",
+   "knowledge_ids": {
+    "product_id": "893",
+    "study_link_ids": [
+     "study_link_83cd64ac413dbe9f",
+     "study_link_1df932ed696b3cb6",
+     "study_link_fd079876b82d4275"
+    ],
+    "metric_ids": [
+     "metric_89ac09dad95218fb",
+     "metric_a52e8462057be8a1",
+     "metric_49685971ded91a32",
+     "metric_9875cd51f4284342"
+    ],
+    "range_metric_ids": [
+     "metric_a52e8462057be8a1",
+     "metric_49685971ded91a32"
+    ],
+    "regulation_ids": [
+     "reg_574356faa24ada06"
+    ],
+    "source_ids": [
+     "src_06d6dbe7b8bcb2d3",
+     "src_1f23fc6dc68a9efb",
+     "src_64477023b6cd1f2b",
+     "src_7f054b48a48bf182",
+     "src_89ec8ae1a4af5950",
+     "src_b1536825bc121511",
+     "src_cd2b8babf6108878",
+     "src_e97d8daa748c98ff"
+    ]
+   }
   },
   {
    "id": "9003",
@@ -14326,15 +16601,21 @@
       "bg": "제품 사용 여부 미확인 (제조사 대표 공저)",
       "biblio_checked": "2026-12-15",
       "material_type": "background",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_e043ab5a05af3d7d",
+       "link_id": "study_link_bbef555faf2bc79d",
+       "source_id": "src_e043ab5a05af3d7d"
+      }
      }
     ],
     "clinical_documents": [],
     "range_data": {
      "records": [],
-     "note": "동일 출처는 지표별 1건으로 집계합니다. 확인된 대표값을 포함하며 신뢰구간·하위군·AI 보조 판독·별도 품목은 제외합니다. 이 범위는 메타분석이 아닙니다."
+     "note": "동일 출처는 지표별 1건으로 집계합니다. 확인된 대표값을 포함하며 신뢰구간·하위군·AI 보조 판독·별도 품목은 제외합니다. 이 범위는 메타분석이 아닙니다.",
+     "include_primary": false
     },
-    "range_policy": "자료별 범위는 출처·평가 대상이 확인된 AI 단독 점추정치만 집계합니다. 대표값은 별도로 표시하며, 같은 출처가 등록된 경우 한 번만 집계합니다. 판독 보조·비교 제품·신뢰구간·하위군 값은 별도 항목입니다.",
+    "range_policy": "자료별 범위는 출처·평가 대상이 확인된 AI 단독 점추정치와 확인된 대표자료를 포함합니다. 동일 출처는 한 번만 집계하며 판독 보조·비교 제품·신뢰구간·하위군은 제외합니다.",
     "metrics": {},
     "headline": "성능 근거 미확인 · 참고자료 1건"
    },
@@ -14477,7 +16758,25 @@
     "처리 시간: 확인 필요",
     "알고리즘: 확인 필요"
    ],
-   "kt_reviewed_at": "2026-12-16"
+   "kt_reviewed_at": "2026-12-16",
+   "knowledge_ids": {
+    "product_id": "9003",
+    "study_link_ids": [
+     "study_link_bbef555faf2bc79d"
+    ],
+    "metric_ids": [],
+    "range_metric_ids": [],
+    "regulation_ids": [
+     "reg_9548aa1293547619"
+    ],
+    "source_ids": [
+     "src_06d6dbe7b8bcb2d3",
+     "src_64477023b6cd1f2b",
+     "src_89ec8ae1a4af5950",
+     "src_cd2b8babf6108878",
+     "src_e043ab5a05af3d7d"
+    ]
+   }
   },
   {
    "id": "9002",
@@ -14562,15 +16861,21 @@
       "bg": "촬영 장비 비교 (AI 성능 근거 아님)",
       "biblio_checked": "2026-12-15",
       "material_type": "background",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_ad9bd5f3163fdec1",
+       "link_id": "study_link_972d62af5e4f839b",
+       "source_id": "src_ad9bd5f3163fdec1"
+      }
      }
     ],
     "clinical_documents": [],
     "range_data": {
      "records": [],
-     "note": "동일 출처는 지표별 1건으로 집계합니다. 확인된 대표값을 포함하며 신뢰구간·하위군·AI 보조 판독·별도 품목은 제외합니다. 이 범위는 메타분석이 아닙니다."
+     "note": "동일 출처는 지표별 1건으로 집계합니다. 확인된 대표값을 포함하며 신뢰구간·하위군·AI 보조 판독·별도 품목은 제외합니다. 이 범위는 메타분석이 아닙니다.",
+     "include_primary": false
     },
-    "range_policy": "자료별 범위는 출처·평가 대상이 확인된 AI 단독 점추정치만 집계합니다. 대표값은 별도로 표시하며, 같은 출처가 등록된 경우 한 번만 집계합니다. 판독 보조·비교 제품·신뢰구간·하위군 값은 별도 항목입니다.",
+    "range_policy": "자료별 범위는 출처·평가 대상이 확인된 AI 단독 점추정치와 확인된 대표자료를 포함합니다. 동일 출처는 한 번만 집계하며 판독 보조·비교 제품·신뢰구간·하위군은 제외합니다.",
     "metrics": {},
     "headline": "성능 근거 미확인 · 참고자료 1건"
    },
@@ -15241,7 +17546,25 @@
     "출력 파일 형식: 확인 필요",
     "처리 시간: 확인 필요"
    ],
-   "kt_reviewed_at": "2026-12-16"
+   "kt_reviewed_at": "2026-12-16",
+   "knowledge_ids": {
+    "product_id": "9002",
+    "study_link_ids": [
+     "study_link_972d62af5e4f839b"
+    ],
+    "metric_ids": [],
+    "range_metric_ids": [],
+    "regulation_ids": [
+     "reg_3e2fa9749a85d4da"
+    ],
+    "source_ids": [
+     "src_06d6dbe7b8bcb2d3",
+     "src_64477023b6cd1f2b",
+     "src_89ec8ae1a4af5950",
+     "src_ad9bd5f3163fdec1",
+     "src_cd2b8babf6108878"
+    ]
+   }
   },
   {
    "id": "656",
@@ -15311,7 +17634,12 @@
       "biblio_checked": "2026-12-15",
       "n": "427,269명 (학습 299,088 · 시험 128,181)",
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_76d29cee8794cd06",
+       "link_id": "study_link_fafb027f21b20fab",
+       "source_id": "src_b459d79bc3a2a6f1"
+      }
      },
      {
       "title": "Validation of prediction algorithm for risk estimation of intracranial aneurysm development using real-world data",
@@ -15327,7 +17655,12 @@
       "biblio_checked": "2026-12-15",
       "n": "검진 5,942건",
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_7681d03cc80d37f3",
+       "link_id": "study_link_56c20a92dac88cec",
+       "source_id": "src_6e4fc3054279b50b"
+      }
      }
     ],
     "notes": "약 100개 의료기관 도입 (2026-07 보도).",
@@ -15367,6 +17700,16 @@
       {
        "metric": "AUROC",
        "values": [
+        0.7
+       ],
+       "source": "Scientific Reports 2023",
+       "url": "https://doi.org/10.1038/s41598-023-41986-6",
+       "target": "CTA 검진 5,942건 외부 검증. 유병 예측으로 개발 논문의 발생 예측과 평가 목적이 다름",
+       "representative": false
+      },
+      {
+       "metric": "AUROC",
+       "values": [
         0.765
        ],
        "source": "Scientific Reports 2020",
@@ -15396,21 +17739,12 @@
        "target": "건강보험공단 표본 코호트 시험 128,181명, 뇌동맥류 발생 예측 (XGBoost). 표 2: AUROC 0.765 (95% CI 0.742–0.788), 민감도 0.805, 특이도 0.613. 정밀도(PPV)는 최적 절단값에서 0.0048",
        "label": "특이도",
        "representative": true
-      },
-      {
-       "metric": "AUROC",
-       "values": [
-        0.7
-       ],
-       "source": "Scientific Reports 2023",
-       "url": "https://doi.org/10.1038/s41598-023-41986-6",
-       "target": "CTA 검진 5,942건 외부 검증. 유병 예측으로 개발 논문의 발생 예측과 평가 목적이 다름",
-       "representative": false
       }
      ],
-     "note": "동일 출처는 지표별 1건으로 집계합니다. 확인된 대표값을 포함하며 신뢰구간·하위군·AI 보조 판독·별도 품목은 제외합니다. 이 범위는 메타분석이 아닙니다."
+     "note": "동일 출처는 지표별 1건으로 집계합니다. 확인된 대표값을 포함하며 신뢰구간·하위군·AI 보조 판독·별도 품목은 제외합니다. 이 범위는 메타분석이 아닙니다.",
+     "include_primary": true
     },
-    "range_policy": "자료별 범위는 출처·평가 대상이 확인된 AI 단독 점추정치만 집계합니다. 대표값은 별도로 표시하며, 같은 출처가 등록된 경우 한 번만 집계합니다. 판독 보조·비교 제품·신뢰구간·하위군 값은 별도 항목입니다."
+    "range_policy": "자료별 범위는 출처·평가 대상이 확인된 AI 단독 점추정치와 확인된 대표자료를 포함합니다. 동일 출처는 한 번만 집계하며 판독 보조·비교 제품·신뢰구간·하위군은 제외합니다."
    },
    "technical": {
     "input_format": null,
@@ -15643,7 +17977,41 @@
     "출력 파일 형식: 확인 필요",
     "처리 시간: 확인 필요"
    ],
-   "kt_reviewed_at": "2026-12-16"
+   "kt_reviewed_at": "2026-12-16",
+   "knowledge_ids": {
+    "product_id": "656",
+    "study_link_ids": [
+     "study_link_fafb027f21b20fab",
+     "study_link_56c20a92dac88cec"
+    ],
+    "metric_ids": [
+     "metric_37517dce44756761",
+     "metric_0a96df52f35357f0",
+     "metric_eeb600dae4a859ef",
+     "metric_1b114586b8df2674",
+     "metric_ea9a46190f641fbb",
+     "metric_417ffbdbfdd4b182"
+    ],
+    "range_metric_ids": [
+     "metric_a90e83666bca854b",
+     "metric_37517dce44756761",
+     "metric_0a96df52f35357f0",
+     "metric_eeb600dae4a859ef"
+    ],
+    "regulation_ids": [],
+    "source_ids": [
+     "src_06d6dbe7b8bcb2d3",
+     "src_36f6f8bef90f9be4",
+     "src_3f61f9bb7445a694",
+     "src_64477023b6cd1f2b",
+     "src_6e4fc3054279b50b",
+     "src_7681d03cc80d37f3",
+     "src_76d29cee8794cd06",
+     "src_b459d79bc3a2a6f1",
+     "src_eadd2cf8aa099ecf",
+     "src_ec58797656cdb3d4"
+    ]
+   }
   },
   {
    "id": "655",
@@ -15713,7 +18081,12 @@
       "plain": "건강검진 51만 명 자료로 개발했고 정확도 90% 이상이라고 보도됐습니다(세브란스 공동연구).",
       "expert": "어떤 지표의 정확도인지 공개되지 않았고 동료심사 자료가 아닙니다.",
       "material_type": "manufacturer_or_press",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_dafef77ea3713346",
+       "link_id": "study_link_05e4f4bc339e84ce",
+       "source_id": "src_b6179557d6211996"
+      }
      },
      {
       "title": "Development and verification of prediction models for preventing cardiovascular diseases",
@@ -15728,7 +18101,12 @@
       "biblio_checked": "2026-12-15",
       "n": "361,239명",
       "material_type": "paper",
-      "design_type": "RET"
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_991ab47bf13bd62a",
+       "link_id": "study_link_3b87d45b332846aa",
+       "source_id": "src_5119743dbdc07f71"
+      }
      }
     ],
     "metrics": {
@@ -15761,9 +18139,10 @@
     "clinical_documents": [],
     "range_data": {
      "records": [],
-     "note": "확인된 AI 단독 점추정치가 없습니다. 확인 필요"
+     "note": "확인된 AI 단독 점추정치가 없습니다. 확인 필요",
+     "include_primary": false
     },
-    "range_policy": "자료별 범위는 출처·평가 대상이 확인된 AI 단독 점추정치만 집계합니다. 대표값은 별도로 표시하며, 같은 출처가 등록된 경우 한 번만 집계합니다. 판독 보조·비교 제품·신뢰구간·하위군 값은 별도 항목입니다."
+    "range_policy": "자료별 범위는 출처·평가 대상이 확인된 AI 단독 점추정치와 확인된 대표자료를 포함합니다. 동일 출처는 한 번만 집계하며 판독 보조·비교 제품·신뢰구간·하위군은 제외합니다."
    },
    "technical": {
     "input_format": null,
@@ -16009,7 +18388,29 @@
     "출력 파일 형식: 확인 필요",
     "처리 시간: 확인 필요"
    ],
-   "kt_reviewed_at": "2026-12-16"
+   "kt_reviewed_at": "2026-12-16",
+   "knowledge_ids": {
+    "product_id": "655",
+    "study_link_ids": [
+     "study_link_05e4f4bc339e84ce",
+     "study_link_3b87d45b332846aa"
+    ],
+    "metric_ids": [
+     "metric_1d8dde86c9c52153",
+     "metric_f9e202f1b67b35e3",
+     "metric_72dfb6abd6e95e4e"
+    ],
+    "range_metric_ids": [],
+    "regulation_ids": [],
+    "source_ids": [
+     "src_06d6dbe7b8bcb2d3",
+     "src_5119743dbdc07f71",
+     "src_64477023b6cd1f2b",
+     "src_6688e33bf1fcdf18",
+     "src_991ab47bf13bd62a",
+     "src_b6179557d6211996"
+    ]
+   }
   }
  ]
 }

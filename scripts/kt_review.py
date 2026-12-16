@@ -1,6 +1,7 @@
 """Knowledge transfer presentation metadata. Source-backed corrections only."""
 import json
 import re
+import copy
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -42,8 +43,17 @@ def apply(products):
     for p in products:
         key = str(p['id']);e = p['evidence'];t = p['technical'];r = p['regulatory']
         e['clinical_documents'] = supplemental.get(key, [])
-        e['range_data'] = ranges.get(key, {})
-        e['range_policy'] = '자료별 범위는 출처·평가 대상이 확인된 AI 단독 점추정치만 집계합니다. 대표값은 별도로 표시하며, 같은 출처가 등록된 경우 한 번만 집계합니다. 판독 보조·비교 제품·신뢰구간·하위군 값은 별도 항목입니다.'
+        e['range_data'] = copy.deepcopy(ranges.get(key, {}))
+        if e['range_data'].get('include_primary'):
+            # Representative values have one authored source: performance.yaml.
+            # Range membership is generated, rather than independently typed.
+            for tile in (t.get('perf') or {}).get('tiles',[]):
+                label=re.sub(r' \((좌|우)\)$','',tile['k'])
+                if label not in ('AUROC','민감도','특이도') or not re.fullmatch(r'\d+(\.\d+)?%?',str(tile['v'])):
+                    continue
+                ref=t['perf']['refs'][tile['r']-1]
+                e['range_data'].setdefault('records',[]).append(dict(metric=label,values=[float(str(tile['v']).rstrip('%'))],source=ref['src'],url=ref.get('url'),target=ref['t'],label=tile['k'],representative=True))
+        e['range_policy'] = '자료별 범위는 출처·평가 대상이 확인된 AI 단독 점추정치와 확인된 대표자료를 포함합니다. 동일 출처는 한 번만 집계하며 판독 보조·비교 제품·신뢰구간·하위군은 제외합니다.'
         for s in e.get('studies', []):
             s['material_type'] = material_type(s)
             s['design_type'] = design_type(s)

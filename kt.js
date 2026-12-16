@@ -39,8 +39,8 @@ function ktOriginal(s){
  return u?`<a href="${esc(u)}" target="_blank" rel="noopener">원문 ↗</a>`:'<span class="ius">원문 확인 필요</span>';
 }
 function ktPaperRow(s,p){
- CURP=p;const detail=study(s);
- return `<article class="paper-line" data-material="${esc(s.material_type)}"><span class="paper-year">${s.year||'연도 확인 필요'}</span><div class="paper-journal"><b>${ktText(s.venue||'출처 확인 필요')}</b><small>${ktSourceLabel(s)} · ${ktDesign(s)}</small></div><div class="paper-content"><b>${esc(s.title)}</b><span>대상: ${ktText(s.n||s.subj||'확인 필요')}</span><span>주요 결과: ${ktText(s.result||'확인 필요')}</span><details class="paper-detail"><summary>상세 · 한계점·이해관계</summary>${detail}</details></div><div class="paper-link">${ktOriginal(s)}</div></article>`;
+ CURP=p;const detail=study(s).replace("<h3>","<h4>").replace("</h3>","</h4>");
+ return `<article class="paper-line" data-material="${esc(s.material_type)}" data-study-id="${esc(s.knowledge_ids?.study_id||'')}" data-source-id="${esc(s.knowledge_ids?.source_id||'')}"><span class="paper-year">${s.year||'연도 확인 필요'}</span><div class="paper-journal"><b>${ktText(s.venue||'출처 확인 필요')}</b><small>${ktSourceLabel(s)} · ${ktDesign(s)}</small></div><div class="paper-content"><b>${esc(s.title)}</b><span>대상: ${ktText(s.n||s.subj||'확인 필요')}</span><span>주요 결과: ${ktText(s.result||'확인 필요')}</span><details class="paper-detail"><summary>상세 · 한계점·이해관계</summary>${detail}</details></div><div class="paper-link">${ktOriginal(s)}</div></article>`;
 }
 function ktPaperList(p,other=false){
  const S=other?ktOther(p):ktPapers(p);if(!S.length)return `<p class="ius">${other?'등록된 기타 자료가 없습니다.':'동료심사 논문 확인 필요'}</p>`;
@@ -65,7 +65,7 @@ function ktSpec(p){
  ['출력',t.output||'확인 필요',0,LM.output],['처리 시간',t.processing_time||'확인 필요',0,LM.processing_time],
  ['알고리즘',algoV(p)||'확인 필요',1,LM.algorithm],['학습 데이터',ktTraining(p),1,LM.training],
  ['연동 사양',kv([['입력 형식',t.input_format||'확인 필요'],['출력 형식',t.output_format||'확인 필요'],['배포 방식',t.deployment||'확인 필요',0,LM.deployment],['연동 방식',t.integration||'확인 필요'],['분석 시작 조건',t.trigger||'확인 필요',0,LM.trigger],['연동 버전',p.evidence.current_version||'확인 필요'],['버전 참고',p.evidence.version_note]]),1]
- ])+ (t.output_items?`<details class="kt-fold"><summary>출력 항목 상세</summary>${outItems(t.output_items)}</details>`:'');
+ ])+ (t.output_items?`<details class="kt-fold"><summary>출력 항목 상세</summary>${outItems(t.output_items).replaceAll("<h4","<h3").replaceAll("</h4>","</h3>")}</details>`:'');
 }
 function ktClinicalDocs(p){
  const D=p.evidence.clinical_documents||[];
@@ -80,7 +80,7 @@ function ktAccess(p){
 }
 function ktEvidence(p){
  const f=p.technical.perf||{},m=M(p),refs=f.refs||[];
- return `<h3>핵심 근거</h3>${ktCore(p)}<div class="kt-performance"><h3>성능</h3>${ktMetrics(p)}${refs.map((x,i)=>`<p class="ius"><b>${i+1}. 지표 기준</b> ${ktText(x.t)} · ${x.url?`<a href="${esc(x.url)}" target="_blank" rel="noopener">${ktText(x.src)} ↗</a>`:ktText(x.src)}</p>`).join('')}${f.table?`<details class="kt-fold"><summary>질환별·항목별 성능</summary><div class="tbl"><table><thead><tr>${f.table.head.map(x=>`<th>${ktText(x)}</th>`).join('')}</tr></thead><tbody>${f.table.rows.map(row=>`<tr>${row.map(x=>`<td>${ktText(x)}</td>`).join('')}</tr>`).join('')}</tbody></table></div></details>`:''}${f.none?`<p>${ktText(f.none)}</p>`:''}${f.note?`<p class="ius">${ktText(f.note)}</p>`:''}${f.more?.length?`<details class="kt-fold"><summary>추가 성능·연구별 결과</summary>${f.more.map(x=>`<p>${ktText(x.t)}<br><span class="ius">${x.url?`<a href="${esc(x.url)}" target="_blank" rel="noopener">${ktText(x.src)} ↗</a>`:ktText(x.src)}</span></p>`).join('')}</details>`:''}${ktRanges(p)}</div>
+ return `<h3>핵심 근거</h3>${ktCore(p)}<div class="kt-performance"><h3>성능</h3>${ktMetrics(p)}${f.table?`<details class="kt-fold"><summary>질환별·항목별 성능</summary><div class="tbl"><table><thead><tr>${f.table.head.map(x=>`<th>${ktText(x)}</th>`).join('')}</tr></thead><tbody>${f.table.rows.map(row=>`<tr>${row.map(x=>`<td>${ktText(x)}</td>`).join('')}</tr>`).join('')}</tbody></table></div></details>`:''}${f.none?`<p>${ktText(f.none)}</p>`:''}${f.note?`<p class="ius">${ktText(f.note)}</p>`:''}${f.more?.length?`<details class="kt-fold"><summary>추가 성능·연구별 결과</summary>${f.more.map(x=>`<p>${ktText(x.t)}<br><span class="ius">${x.url?`<a href="${esc(x.url)}" target="_blank" rel="noopener">${ktText(x.src)} ↗</a>`:ktText(x.src)}</span></p>`).join('')}</details>`:''}${ktRanges(p)}</div>
  ${ktClinicalDocs(p)}<h3>전체 논문 <small>${ktPapers(p).length}건</small></h3><p class="ius">메타분석 → RCT → 전향 → 후향·검증 연구, 같은 유형 안에서는 최신순입니다.</p>${ktPaperList(p)}
  <details class="kt-fold other-materials"><summary>기타 자료 · ${ktOther(p).length}건</summary><p class="ius">학회 초록·허가 자료·제조사 자료·언론 보도·간접 연구를 논문과 구분합니다.</p>${ktPaperList(p,true)}</details>
  ${p.evidence.ctgov?.length?`<details class="kt-fold"><summary>등록 임상시험 · ${p.evidence.ctgov.length}건</summary>${ctBlock(p.evidence.ctgov)}</details>`:''}${p.evidence.notes?`<p class="ius">${ktText(p.evidence.notes)}</p>`:''}`;
@@ -94,16 +94,16 @@ function ktPending(p){
  }
  return items.length?`<details class="kt-fold pending-items"><summary>확인 필요 · ${items.length}개 항목</summary><ul>${items.map(x=>`<li>${ktText(x)}</li>`).join('')}</ul></details>`:'';
 }
-function detail(p){
+function renderProductDetail(p){
  CURP=p;const g=p.general,t=p.technical,e=p.evidence,l=lvOf(p),f=t.perf||{},tiles=f.tiles||[];
  const coreMetric=M(p).auroc_display?'AUROC '+M(p).auroc_display:tiles[0]?tiles[0].k+' '+tiles[0].v:'';
  const headline=l==='E'?`성능 근거 미확인 · 참고자료 ${ktOther(p).length}건`:(tiles.length?`${coreMetric} · ${(f.refs?.[0]?.t||'대상 확인 필요').split('(')[0]} · ${f.refs?.[0]?.src||'기준 확인 필요'}`:e.headline||'핵심 결과 확인 필요');
  const sections=[['tech','Spec',ktSpec(p)],['access','인증·급여',ktAccess(p)],['ev','근거',ktEvidence(p)],['src','출처',srcTable(srcList(p,e.studies||[]))+ktPending(p)]];
- app.innerHTML=`<div class="wrap kt-detail"><div class="crumb"><a href="#/">마이링크 연동 AI</a> / ${esc(p.product)}</div><section class="kt-intro" id="s-intro"><div class="dh"><div><span class="ius">${esc(p.category)}</span><h1>${esc(p.product)}</h1><div class="co">${vLink(p.vendor)}</div><p class="psl">${ktText(g.summary_line||g.task||'제품 설명 확인 필요')}</p><dl class="psum"><dt>입력</dt><dd>${ktText(g.input_data||'확인 필요')}</dd><dt>출력</dt><dd>${ktText(t.output||'확인 필요')}</dd></dl></div><aside class="evbox compact-evidence"><div class="t">${lvBadge(l)}<div>근거 수준 ${l}<small>${l==='E'?'성능 근거 미확인':LV[l]}</small></div></div><p>${ktText(headline)}</p></aside></div>${productGallery(p)||'<p>제품 화면 확인 필요</p>'}</section>
+ app.innerHTML=`<div class="wrap kt-detail"><div class="crumb"><a href="#/">마이링크 연동 AI</a> / ${esc(p.product)}</div><section class="kt-intro" id="s-intro"><div class="dh"><div><span class="ius">${esc(p.category)}</span><h1>${esc(p.product)}</h1><div class="co">${vLink(p.vendor)}</div><p class="psl">${ktText(g.summary_line||g.task||'제품 설명 확인 필요')}</p><dl class="psum"><dt>입력</dt><dd>${ktText(g.input_data||'확인 필요')}</dd><dt>출력</dt><dd>${ktText(t.output||'확인 필요')}</dd></dl></div><aside class="evbox compact-evidence">${evidenceBadge(p)}<p>${ktText(headline)}</p></aside></div>${productGallery(p)||'<p>제품 화면 확인 필요</p>'}</section>
  <nav class="tabs" id="tabs"><a href="#" data-jump="intro">제품 소개</a>${sections.map(([k,title])=>`<a href="#" data-jump="${k}">${title}</a>`).join('')}</nav>${sections.map(([k,title,html])=>`<section class="ds" id="s-${k}"><h2>${title}</h2>${html}</section>`).join('')}<p><a href="#/">← 목록으로</a></p></div>`;
  const ss=[...document.querySelectorAll('.kt-intro,.kt-detail>.ds,.kt-detail .ds')],links=[...document.querySelectorAll('#tabs a')];
  const io=new IntersectionObserver(entries=>entries.forEach(x=>{if(x.isIntersecting)links.forEach(a=>a.classList.toggle('on','s-'+a.dataset.jump===x.target.id))}),{rootMargin:'-60px 0px -65% 0px'});ss.forEach(x=>io.observe(x));
 }
 function resView(L){
- return `<div class="vertical-spec"><p class="ius">제품 이해 → 사양 → 관련 논문 순서입니다. 상세 정보와 인증·급여는 제품명을 선택해 확인하세요.</p>${L.map(p=>`<article class="spec-product"><header><h2><a href="#/p/${p.id}">${esc(p.product)}</a></h2><span>${vLink(p.vendor)}</span></header><p>${ktText(p.general.summary_line||p.general.task)}</p><div class="kt-reg-badges">${ktBadges(p)}</div>${kv([['입력',p.general.input_data],['대상',p.technical.population||'확인 필요'],['출력',p.technical.output],['처리 시간',p.technical.processing_time||'확인 필요'],['연동',p.technical.integration||p.technical.deployment||'확인 필요']])}<h3>관련 논문 · ${ktPapers(p).length}건</h3>${ktPaperList(p)}${ktOther(p).length?`<details class="kt-fold"><summary>기타 자료 · ${ktOther(p).length}건</summary>${ktPaperList(p,true)}</details>`:''}<a href="#/p/${p.id}">제품 상세·전체 근거 보기 ↗</a></article>`).join('')}</div>`;
+ return `<div class="vertical-spec"><p class="ius">제품 이해 → 사양 → 관련 논문 순서입니다. 상세 정보와 인증·급여는 제품명을 선택해 확인하세요.</p>${L.map(p=>`<article class="spec-product"><header><label class="meta-text"><input type="checkbox" data-pick="${p.id}"${st.pick.includes(p.id)?' checked':''} aria-label="${esc(p.product)} 비교 선택"> 비교</label><h2><a href="#/p/${p.id}">${esc(p.product)}</a></h2><span>${vLink(p.vendor)}</span></header><p>${ktText(p.general.summary_line||p.general.task)}</p><div class="kt-reg-badges">${ktBadges(p)}</div>${kv([['입력',p.general.input_data],['대상',p.technical.population||'확인 필요'],['출력',p.technical.output],['처리 시간',p.technical.processing_time||'확인 필요'],['연동',p.technical.integration||p.technical.deployment||'확인 필요']])}<h3>관련 논문 · ${ktPapers(p).length}건</h3>${ktPaperList(p)}${ktOther(p).length?`<details class="kt-fold"><summary>기타 자료 · ${ktOther(p).length}건</summary>${ktPaperList(p,true)}</details>`:''}<a href="#/p/${p.id}">제품 상세·전체 근거 보기 ↗</a></article>`).join('')}</div>`;
 }

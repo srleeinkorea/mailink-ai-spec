@@ -527,11 +527,15 @@ def main():
     # 출처별 임상문서, 지표 단위 및 자료 분류를 모든 기존 병합 이후 일관되게 적용한다.
     import kt_review
     kt_review.apply(products)
+    import knowledge
+    knowledge.build(products)
     for p in products:  # README·상세 문서를 최종 값으로 다시 생성
         (DETAIL_DIR / f"{p['id']}.md").write_text(detail_page(p), encoding="utf-8")
     README.write_text(f"{pre}{START}\n{summary_table(products)}{END}{post}", encoding="utf-8")
     (ROOT / "products.json").write_text(
         json.dumps({"products": products}, ensure_ascii=False, indent=1), encoding="utf-8")
+    import releases
+    releases.build()
 
     print(f"{len(products)} products | " + ", ".join(f"{k} {n}" for k, n in
           Counter(p["regulatory"]["kr_status"] for p in products).most_common()))
