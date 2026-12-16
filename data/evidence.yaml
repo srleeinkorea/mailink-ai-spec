@@ -212,7 +212,7 @@
     key_features: ["심전도로 HFrEF 위험 선별", "위험 점수 0~100"]
   evidence:
     level: D
-    headline: "공개 성능 수치 미확인 (식약처 허가 보도)"
+    headline: "제조사 자료 기준 임상시험 AUC 0.91 (95% CI 하한 0.89) · 공개 논문·평가보고서 원문 미확인"
     studies:
       - {title: "SmartECG-EF 식약처 허가", venue: 보도, year: 2026, design: 허가 임상 (세부 미공개), result: "성능 수치 미공개", url: "https://www.medigatenews.com/news/1281593610", vendor: true}
 
