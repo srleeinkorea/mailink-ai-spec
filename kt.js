@@ -157,8 +157,8 @@ const KT_PD_OUTPUT_TIPS = {
  '도파민 신경세포 변성 유무':'흑질의 도파민 신경세포 소실은 파킨슨병의 주요 병리 변화입니다. 나이그로좀 고신호의 감소·소실 같은 MRI 소견을 통해 신경퇴행성 파킨슨증 가능성을 판단하는 데 참고할 수 있습니다. MRI는 신경세포 자체를 직접 관찰하는 검사가 아니며, 이 결과는 변성 유무의 확정 판정이 아닙니다.\n근거: PMID 30363419.',
  '흑질 고신호 정량':'나이그로좀-1에 해당하는 흑질의 고신호(DNH)는 신경퇴행성 파킨슨증에서 감소하거나 소실될 수 있습니다. 영상 신호의 특징을 수치화하면 단순 육안 판정 외에 좌우 차이와 이상 정도를 객관적으로 비교하는 데 도움이 됩니다. 수치가 신경세포 수나 질환 진행 정도를 직접 의미하지는 않습니다.\n근거: PMID 30363419, 37915245.'
 };
-function ktPdOutput(p){
- const html=ktLines(p.technical.output);
+function ktPdOutput(p,compact=false){
+ const html=compact?ktText(p.technical.output||'확인 필요'):ktLines(p.technical.output);
  if(String(p.id)!=='820')return html;
  return html.replace(/나이그로좀 영역 시각화|도파민 신경세포 변성 유무|흑질 고신호 정량/g,m=>`<span class="gl" tabindex="0" data-tip-t="${esc(m)} · 왜 필요한가?" data-tip="${esc(KT_PD_OUTPUT_TIPS[m])}">${esc(m)}</span>`);
 }
@@ -272,7 +272,7 @@ function detail(p){
  const coreMetric=M(p).auroc_display?'AUROC '+M(p).auroc_display:tiles[0]?tiles[0].k+' '+tiles[0].v:'';
  const headline=l==='E'?`성능 근거 미확인 · 참고자료 ${ktOther(p).length}건`:(tiles.length?`${coreMetric} · ${(f.refs?.[0]?.t||'대상 확인 필요').split('(')[0]} · ${f.refs?.[0]?.src||'기준 확인 필요'}`:e.headline||'핵심 결과 확인 필요');
  const sections=[['tech','Spec',ktSpec(p)],['access','인증·급여',ktAccess(p)],['ev','Evidence',ktEvidence(p)],...(p.vendor_claims?.claims?.length?[['vendor','제조사 기재 확인',ktVendorClaims(p)]]:[]),['src','출처',srcTable(srcList(p,e.studies||[]))+ktPending(p)]];
- app.innerHTML=`<div class="wrap kt-detail"><div class="crumb"><a href="#/">마이링크 연동 AI</a> / ${esc(p.product)}</div><section class="kt-intro" id="s-intro"><div class="dh"><div><span class="ius">${esc(p.category)}</span><h1>${esc(p.product)}</h1>${p.aka?`<p class="ius" title="식약처 허가 제품명으로 표기합니다">식약처 허가 제품명 · 이전 표기 ${esc(p.aka)}</p>`:''}<div class="co">${vLink(p.vendor)}</div><p class="psl">${ktGp(g.summary_line||g.task||'제품 설명 확인 필요')}</p><dl class="psum"><dt>입력</dt><dd>${ktText(g.input_data||'확인 필요')}</dd><dt>출력</dt><dd>${ktText(t.output||'확인 필요')}</dd></dl></div><aside class="evbox compact-evidence">${ktAside(p)}<button type="button" class="dkb2" data-deck="${esc(p.id)}">Evidence Brief 보기</button><button type="button" class="dkb2 int" data-deck="${esc(p.id)}i">내부용 보기</button></aside></div>${productGallery(p)||'<p>제품 화면 확인 필요</p>'}</section>
+ app.innerHTML=`<div class="wrap kt-detail"><div class="crumb"><a href="#/">마이링크 연동 AI</a> / ${esc(p.product)}</div><section class="kt-intro" id="s-intro"><div class="dh"><div><span class="ius">${esc(p.category)}</span><h1>${esc(p.product)}</h1>${p.aka?`<p class="ius" title="식약처 허가 제품명으로 표기합니다">식약처 허가 제품명 · 이전 표기 ${esc(p.aka)}</p>`:''}<div class="co">${vLink(p.vendor)}</div><p class="psl">${ktGp(g.summary_line||g.task||'제품 설명 확인 필요')}</p><dl class="psum"><dt>입력</dt><dd>${ktText(g.input_data||'확인 필요')}</dd><dt>${ktOutputLabel(p)}</dt><dd>${ktPdOutput(p,true)}</dd></dl></div><aside class="evbox compact-evidence">${ktAside(p)}<button type="button" class="dkb2" data-deck="${esc(p.id)}">Evidence Brief 보기</button><button type="button" class="dkb2 int" data-deck="${esc(p.id)}i">내부용 보기</button></aside></div>${productGallery(p)||'<p>제품 화면 확인 필요</p>'}</section>
  <nav class="tabs" id="tabs"><a href="#" data-jump="intro">제품 소개</a>${sections.map(([k,title])=>`<a href="#" data-jump="${k}">${title}</a>`).join('')}</nav>${sections.map(([k,title,html])=>`<section class="ds" id="s-${k}"><h2>${title}</h2>${html}</section>`).join('')}<p><a href="#/">← 목록으로</a></p></div>`;
  const ss=[...document.querySelectorAll('.kt-intro,.kt-detail>.ds,.kt-detail .ds')],links=[...document.querySelectorAll('#tabs a')];
  const io=new IntersectionObserver(entries=>entries.forEach(x=>{if(x.isIntersecting)links.forEach(a=>a.classList.toggle('on','s-'+a.dataset.jump===x.target.id))}),{rootMargin:'-60px 0px -65% 0px'});ss.forEach(x=>io.observe(x));
