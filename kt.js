@@ -146,10 +146,15 @@ function ktTraining(p){
 /* GP 방식 골연령 모델 설명. 마우스를 올리거나 눌러서 본다. */
 const KT_GP='왼손·손목 X-ray를 성별·나이별 표준 영상 도감과 비교해, 가장 비슷한 영상의 나이를 골연령으로 정하는 방식입니다. 이 제품은 GP 방식으로 학습한 AI가 골연령을 추정합니다.\n참고: 도감은 1931~1942년 미국 아동 영상이 바탕이라, 한국 소아의 실제 나이와 차이가 날 수 있습니다.\n\n다른 골연령 평가 방식\n· TW(Tanner-Whitehouse, TW2·TW3): 손·손목 뼈를 하나씩 등급으로 매기고 점수를 합산\n· Fels: 손·손목 뼈의 여러 성숙 지표를 통계적으로 계산\n· Sauvegrain: 팔꿈치 X-ray로 평가하며, 주로 사춘기에 사용';
 function ktGp(v){return has(v)?ktText(v).replace(/Greulich-Pyle \(GP\) 방식의 골연령 모델|GP 방식/,m=>`<span class="gl" tabindex="0" data-tip-t="${m}" data-tip="${esc(KT_GP)}">${m}</span>`):v;}
+/* Heuron PD: clinical context, separate from the approved intended use. */
+const KT_PD_PURPOSE = '흑질은 중뇌에서 도파민을 만들어 운동을 조절하는 부위입니다. 파킨슨병에서는 이 부위의 도파민 신경세포가 감소합니다.\n\n① 나이그로좀 자동 분석 — 나이그로좀-1은 흑질 내 작은 신경세포 집단으로, 파킨슨병 등 신경퇴행성 파킨슨증에서는 특정 MRI의 정상 고신호(제비꼬리 징후)가 감소하거나 소실될 수 있습니다. 육안 식별이 어렵고 판독자별 차이가 있어 자동 분석은 일관된 이상 소견 평가를 돕습니다.\n\n② 뉴로멜라닌 정량 분석 — 도파민 신경세포 내 색소인 뉴로멜라닌과 관련된 MRI 신호나 영역의 크기가 신경세포 소실에 따라 감소할 수 있습니다. 정량화하면 육안으로 판단하기 어려운 차이를 수치로 비교할 수 있습니다.\n\n두 결과는 상호 보완적인 영상 정보이며, 단독으로 파킨슨병을 확진하거나 진행 정도를 단정할 수 없습니다.\n근거: PMID 30363419, 33418131, 37915245.';
+function ktPurposeLabel(p){
+ return String(p.id)==='820' ? `사용목적 <button type="button" class="gl ez" style="background:transparent" aria-label="나이그로좀과 뉴로멜라닌의 분석 이유" data-tip-t="왜 이 두 가지를 분석할까?" data-tip="${esc(KT_PD_PURPOSE)}">?</button>` : '사용목적';
+}
 function ktSpec(p){
  const t=p.technical,r=p.regulatory,g=p.general,LM=t.limits||{};
  return kv([
- ['사용목적',ktGp(r.intended_use||g.task),1],['대상',ktSub([['질환',g.disease],['연령',t.age],['환자군',t.population]]),1,LM.population],
+ [ktPurposeLabel(p),ktGp(r.intended_use||g.task),1],['대상',ktSub([['질환',g.disease],['연령',t.age],['환자군',t.population]]),1,LM.population],
  ['입력',ktSub([['검사',g.input_data],['형식',t.input_format,1]]),1],['입력 항목',inItems(t.input_items),1],
  ['출력',ktLines(t.output),1,LM.output],['처리 시간',ktLines(t.processing_time),1,LM.processing_time],
  ['알고리즘',algoV(p)||'확인 필요',1,LM.algorithm],['학습 데이터',ktTraining(p),1,LM.training],
