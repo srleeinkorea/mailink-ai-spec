@@ -50,7 +50,7 @@ function productImage(product) {
     <figcaption>${image.is_mock ? '시연용 데이터 · ' : ''}${esc(image.caption)}${image.source ? ' · ' + esc(image.source) : ''}</figcaption></figure>`;
 }
 
-function buildSlides(product, studies, official) {
+function buildSlides(product, studies, official, visuals) {
   const content = BRIEF_EVIDENCE[product.id] || {};
   const review = BRIEF_REVIEW[product.id];
   const ev = product.evidence;
@@ -94,6 +94,7 @@ function buildSlides(product, studies, official) {
   ];
 
   if (product.id === '493') slides.push(...ichFigureSlides(image, sourceLink));
+  slides.splice(2, 0, ...briefVisualSlides(product, studies, visuals, esc, sourceLink));
 
   studies.forEach((study, number) => slides.push({
     title: study.doi && !study.kind.startsWith('배경') ? '논문 ' + (number + 1) : '자료 ' + (number + 1),
@@ -159,7 +160,7 @@ function buildSlides(product, studies, official) {
   return slides;
 }
 
-function mount(product) {
+async function mount(product) {
   const studies = studyEntries(product);
   const title = product.product + ' Evidence Brief' + (internal ? ' · 내부용' : '');
   document.title = title;
@@ -175,7 +176,7 @@ function mount(product) {
     link.href = internal ? detailedBrief.internal : detailedBrief.public;
     link.hidden = false;
   }
-  const slides = buildSlides(product, studies, official);
+  const slides = buildSlides(product, studies, official, await BRIEF_VISUALS);
   stage.innerHTML = slides.map((slide, index) =>
     `<article class="slide ${slide.style}" aria-label="${index + 1} / ${slides.length} ${slide.title}" hidden>
       ${slide.body}<span class="page-number">${index + 1} / ${slides.length}</span></article>`).join('');

@@ -27,7 +27,7 @@ function ichFigureSlides(image, sourceLink) {
     {
       title: '판독 화면',
       style: '',
-      body: `<header><h2>원본 CT와 출혈 의심 표시를 함께 확인합니다</h2></header>
+      body: `<header><h2>출혈 의심 위치와 확률을 판독 화면에서 확인합니다</h2></header>
         <div class="ich-workflow">
           ${image}
           <ol class="ich-steps">
@@ -44,7 +44,7 @@ function ichFigureSlides(image, sourceLink) {
       style: '',
       body: `<header><h2>같은 CT 판독에서 AI를 참고했을 때의 변화</h2></header>
         <p class="clinical-context">비조영 뇌 CT 296건 · 출혈 146건과 대조 150건 · 판독자 9명의 교차 판독</p>
-        <figure class="ich-plot"><figcaption>AI 없이 판독 → AI 보조 판독 · 90~100% 구간</figcaption>
+        <figure class="ich-plot"><figcaption>빈 점은 AI 없이 판독, 채운 점은 AI 보조 판독 · 90~100% 구간</figcaption>
           ${axis}<ul class="ich-rows">${readerRows}</ul>
         </figure>
         <footer>판독 성능을 비교한 연구입니다. 치료 시작 시간과 환자 예후는 평가하지 않았습니다. · ${journal}</footer>`

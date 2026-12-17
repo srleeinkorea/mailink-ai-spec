@@ -1,0 +1,9 @@
+function renderEvidenceChart(c, esc){
+ const lo=c.min??0,hi=c.max??(Math.max(...(c.rows||[]).flatMap(r=>[r.v??0,r.hi??r.v??0]),...(c.groups||[]).flatMap(g=>[g.a,g.b]))*1.1||1),P=x=>Math.max(0,Math.min(100,c.log?Math.log(x/lo)/Math.log(hi/lo)*100:(x-lo)/(hi-lo)*100)),u=c.u||'';
+ const fmt=(v,s)=>esc(s??(v+u));
+ let b='';
+ if(c.k==='pair'){const L=c.legend||['AI 없이','AI 사용'];b=`<p class="rcl"><span><i class="ra"></i>${esc(L[0])}</span><span><i class="rb"></i>${esc(L[1])}</span></p>`+c.groups.map(g=>`<div class="rcg"><h6>${esc(g.l)}${g.p?` <small>${esc(g.p)}</small>`:''}</h6><div class="rcr"><i><em class="ra" style="width:${P(g.a)}%"></em></i><b>${fmt(g.a,g.as)}</b></div><div class="rcr"><i><em class="rb" style="width:${P(g.b)}%"></em></i><b>${fmt(g.b,g.bs)}</b></div></div>`).join('');}
+ else if(c.k==='forest'){const T=c.ticks||[lo,(lo+hi)/2,hi];b=c.rows.map(r=>`<div class="rcf"><span>${esc(r.l)}</span><i>${c.ref!=null?`<u style="left:${P(c.ref)}%"></u>`:''}${r.lo!=null?`<s class="${r.c||'rb'}" style="left:${P(r.lo)}%;width:${P(r.hi)-P(r.lo)}%"></s>`:''}${r.v!=null?`<em class="${r.c||'rb'}" style="left:${P(r.v)}%"></em>`:''}</i><b>${r.v!=null?fmt(r.v,r.s):esc(r.s??`${r.lo}~${r.hi}${u}`)}${r.v!=null&&r.lo!=null?` <small>(${esc(String(r.lo))}~${esc(String(r.hi))})</small>`:''}</b></div>`).join('')+`<div class="rcf rcx"><span></span><i>${T.map(t=>`<small style="left:${P(t)}%">${t}</small>`).join('')}</i><b></b></div>`;}
+ else b=c.rows.map(r=>`<div class="rcb"><span>${esc(r.l)}</span><i><em class="${r.c||'rb'}" style="width:${P(r.v)}%"></em>${r.lo!=null?`<s style="left:${P(r.lo)}%;width:${P(r.hi)-P(r.lo)}%"></s>`:''}</i><b>${fmt(r.v,r.s)}${r.lo!=null?` <small>(${esc(String(r.lo))}~${esc(String(r.hi))})</small>`:''}</b></div>`).join('');
+ return `<figure class="rch"><h5>${esc(c.t)}</h5>${b}${c.note||lo?`<figcaption>${c.log?'가로축 로그 눈금. ':''}${lo&&c.k!=='forest'?`가로축 ${lo}부터 시작. `:''}${esc(c.note||'')}</figcaption>`:''}</figure>`;
+}
