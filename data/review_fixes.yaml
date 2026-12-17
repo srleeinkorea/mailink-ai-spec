@@ -237,6 +237,7 @@
   set:
     regulatory:
       ce: Veuron-Brain-mN1 명의 CE만 확인. Heuron IPD와 동일 제품 여부 미확인
+      former_name: Heuron IPD (제허 21-257호, 2021-04-05) · Heuron NM (D 제인 24-913호) 기능 통합 → Heuron PD
       reg_note: FDA K203279(2022-07-12)는 Veuron-Brain-mN1(SMWI 영상 재구성·시각화 소프트웨어)로, 파킨슨병 진단보조 기능의 허가가 아니라 표시하지 않음. CE도 같은 명의라 동일 기준 적용
     technical:
       training_n: 뇌 MRI 350명 · 11,200장 (2개 기관)

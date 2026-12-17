@@ -655,7 +655,7 @@
  "820": {
   "ce": {
    "status": "eudamed_registered",
-   "summary": "EUDAMED: MDR Class IIa · Heuron IPD · EU 시장 유통",
+   "summary": "EUDAMED: MDR Class IIa · Heuron IPD(이전 제품명) · EU 시장 유통",
    "records": [],
    "note": "제조사·유통사 표기를 인증서 확인의 근거로 사용하지 않았습니다. 인증 미보유를 뜻하지 않습니다.",
    "registry_url": "https://ec.europa.eu/tools/eudamed/#/screen/search-device",
@@ -673,7 +673,7 @@
      "basic_udi": "88000862PD01LJ",
      "authorised_rep": "KTR Europe GmbH",
      "product_match": true,
-     "relation": "같은 제품명",
+     "relation": "같은 제품명 · EU 등록명은 이전 제품명 Heuron IPD (국내 현재 제품명 Heuron PD)",
      "source": "EUDAMED UDI 공개 데이터 (EU SANTE Data Platform 공식 API, 2026-12-17 내려받음)",
      "checked_at": "2026-12-17"
     },
@@ -689,7 +689,7 @@
      "basic_udi": "B-08800086200033",
      "authorised_rep": "KTR Europe GmbH",
      "product_match": false,
-     "relation": "구 지침(MDD) 등록 기록",
+     "relation": "구 지침(MDD) 등록 기록 · EU 등록명은 이전 제품명 Heuron IPD (국내 현재 제품명 Heuron PD)",
      "source": "EUDAMED UDI 공개 데이터 (EU SANTE Data Platform 공식 API, 2026-12-17 내려받음)",
      "checked_at": "2026-12-17"
     }

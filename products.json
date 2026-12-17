@@ -11809,7 +11809,7 @@
   },
   {
    "id": "820",
-   "product": "Heuron IPD",
+   "product": "Heuron PD",
    "vendor": "휴런",
    "category": "신경",
    "general": {
@@ -11823,12 +11823,12 @@
    },
    "regulatory": {
     "kr_status": "허가",
-    "mfds": "3등급 허가 제허 21-257호 (2021-04-05, Heuron IPD) · 제허 25-368호 (2025-06-02, Heuron PD)",
-    "ce": "EUDAMED: MDR Class IIa · Heuron IPD · EU 시장 유통",
+    "mfds": "3등급 허가 D 제허 25-368호 (2025-06-02, Heuron PD · 모델 PD-PNX01). Heuron IPD(제허 21-257호)와 Heuron NM(D 제인 24-913호)의 기능을 합친 제품",
+    "ce": "EUDAMED: MDR Class IIa · Heuron IPD(이전 제품명) · EU 시장 유통",
     "fda": "별도 품목: Veuron-Brain-mN1 — K203279",
     "overseas": null,
     "intended_use": "뇌 MR 영상에서 나이그로좀을 자동으로 분석하여 의료인의 신경퇴행성 파킨슨증 진단결정을 보조하는데 사용하고, 뉴로멜라닌 영역에 대한 정량적인 분석 정보를 제공하는 소프트웨어",
-    "intended_use_src": "식약처 의료기기 대장 (제허25-368호, (주)휴런·Heuron PD)",
+    "intended_use_src": "식약처 디지털의료기기 제조품목허가 대장 (D 제허 25-368호, 2026-11-09 기준)",
     "mfds_lookup": [
      {
       "no": "제허 21-257호",
@@ -11867,6 +11867,7 @@
     ],
     "reg_note": "FDA K203279(2022-07-12)는 Veuron-Brain-mN1(SMWI 영상 재구성·시각화 소프트웨어)로, 파킨슨병 진단보조 기능의 허가가 아니라 표시하지 않음. CE도 같은 명의라 동일 기준 적용",
     "hta": null,
+    "former_name": "Heuron IPD (제허 21-257호, 2021-04-05) · Heuron NM (D 제인 24-913호) 기능 통합 → Heuron PD",
     "reimb": {
      "type": "공개 자료 미확인",
      "note": "한국보건의료연구원 신의료기술평가보고서·평가 유예 신의료기술 현황에서 이 제품을 찾지 못함 (2026-12-16 조회)"
@@ -11874,7 +11875,7 @@
     "official_registry": {
      "ce": {
       "status": "eudamed_registered",
-      "summary": "EUDAMED: MDR Class IIa · Heuron IPD · EU 시장 유통",
+      "summary": "EUDAMED: MDR Class IIa · Heuron IPD(이전 제품명) · EU 시장 유통",
       "records": [],
       "note": "제조사·유통사 표기를 인증서 확인의 근거로 사용하지 않았습니다. 인증 미보유를 뜻하지 않습니다.",
       "registry_url": "https://ec.europa.eu/tools/eudamed/#/screen/search-device",
@@ -11892,7 +11893,7 @@
         "basic_udi": "88000862PD01LJ",
         "authorised_rep": "KTR Europe GmbH",
         "product_match": true,
-        "relation": "같은 제품명",
+        "relation": "같은 제품명 · EU 등록명은 이전 제품명 Heuron IPD (국내 현재 제품명 Heuron PD)",
         "source": "EUDAMED UDI 공개 데이터 (EU SANTE Data Platform 공식 API, 2026-12-17 내려받음)",
         "checked_at": "2026-12-17"
        },
@@ -11908,7 +11909,7 @@
         "basic_udi": "B-08800086200033",
         "authorised_rep": "KTR Europe GmbH",
         "product_match": false,
-        "relation": "구 지침(MDD) 등록 기록",
+        "relation": "구 지침(MDD) 등록 기록 · EU 등록명은 이전 제품명 Heuron IPD (국내 현재 제품명 Heuron PD)",
         "source": "EUDAMED UDI 공개 데이터 (EU SANTE Data Platform 공식 API, 2026-12-17 내려받음)",
         "checked_at": "2026-12-17"
        }

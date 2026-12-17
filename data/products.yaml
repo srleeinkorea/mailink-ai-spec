@@ -73,7 +73,7 @@ products:
     sources: ["https://www.jodaleconomy.com/news/articleView.html?idxno=3088"]
 
   - id: "820"
-    product: Heuron IPD
+    product: Heuron PD
     vendor: 휴런
     category: 신경
     general: {input_data: 뇌 MRI, body_part: "뇌, 나이그로좀, 뉴로멜라닌 영역", disease: 신경퇴행성 파킨슨증, task: 파킨슨병 진단 보조}
