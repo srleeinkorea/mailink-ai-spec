@@ -77,6 +77,34 @@ function paperFigure(product, study, registries) {
     <p>원문 그림 아님 · ${esc(drawing.src || '공개 논문')} 수치로 다시 그림 · ${sourceLink(study.url, '원문 그림 보기')}</p></div>`;
 }
 
+
+/* Heuron PD, Wallert 2026 only: Figure 3 data and interpretation, without a remote image dependency. */
+function wallertFigure(study) {
+  const rows = [
+    ['1','82.8','85.7','86.8','86.4','79.3','85.1'],
+    ['2','82.6','86.2','96.2','89.3','70.5','83.3'],
+    ['3*','80.1','85.7','70.7','82.5','87.9','88.6'],
+    ['4*','72.6','90.6','97.6','91.1','47.6','90.0']
+  ];
+  return `<div class="paper-figure paper-chart" style="align-self:start;text-align:left;max-width:100%">
+    <h3 style="margin:0 0 8px">Figure 3 · 판독자별 AI 보조 효과</h3>
+    <p style="margin:0 0 8px;font-size:.76em;color:inherit">정확도 (%) · <span style="color:#64748b">■ AI 미사용</span> <span style="color:#0479a9">■ AI 보조</span></p>
+    <div style="display:grid;gap:6px">${rows.map(([r,a,b])=>`<div style="display:grid;grid-template-columns:2.5em 1fr;gap:5px;align-items:center"><b>R${r}</b><div style="display:grid;gap:3px">${[[a,'#64748b'],[b,'#0479a9']].map(([v,c])=>`<div style="display:flex;align-items:center;gap:4px"><div style="width:82%;background:#e2e8f0;height:9px;border-radius:2px"><div style="width:${v}%;height:100%;background:${c};border-radius:2px"></div></div><small>${v}</small></div>`).join('')}</div></div>`).join('')}</div>
+    <table style="width:100%;font-size:.75em;margin-top:10px;border-collapse:collapse;font-variant-numeric:tabular-nums"><thead><tr><th>판독자</th><th>민감도 (%)</th><th>특이도 (%)</th></tr></thead><tbody>${rows.map(([r,a,b,c,d,e,f])=>`<tr><th>R${r}</th><td>${c} → ${d}</td><td>${e} → ${f}</td></tr>`).join('')}</tbody></table>
+    <p style="font-size:.76em;margin:6px 0">* 정확도 향상이 통계적으로 유의한 판독자 3·4. R4의 특이도는 47.6% → 90.0%, 위양성은 43건 → 8건. 반면 R2·4는 민감도가 감소했다.</p>
+    <p style="font-size:.7em;margin:5px 0">출처: Wallert 2026 Figure 3 및 Table 3 수치 재구성(원본 그림 아님). ${sourceLink(study.url, '원문 Figure 3 확인')}</p>
+    </div>`;
+}
+
+function wallertPaperText() {
+  const metrics=[['정확도','79.5%','87.0%','86.0%'],['민감도','87.8%','87.3%','90.5%'],['특이도','71.3%','86.8%','81.9%'],['판단 불가','8.3%','6.0%','–'],['Fleiss κ','0.65','0.86','–']];
+  return `<section><h3>배경 · 연구 목적</h3><p>임상적으로 진단이 불확실한 파킨슨증후군(CUPS)에서 SMWI의 나이그로좀-1 판독 및 AI 보조의 진단 성능을 평가했다.</p></section>
+    <dl>${row('대상','DAT-SPECT 시행 CUPS 180명 (신경퇴행성 84명·비신경퇴행성 96명)')}${row('설계','후향적 환자 선별 후 연구용 3T MRI 촬영 · 전문의 4명 비보조/AI 보조 순차 판독')}${row('연구 모델','Heuron IPD 1.0.1.9 / NI 1.0.0.18')}${row('기준 표준','DAT-SPECT를 반영한 신경과 최종 임상 진단')}</dl>
+    <section><h3>주요 결과</h3><table style="width:100%;font-size:.79em;border-collapse:collapse;font-variant-numeric:tabular-nums"><thead><tr><th>지표</th><th>미사용</th><th>AI 보조</th><th>AI 단독</th></tr></thead><tbody>${metrics.map(([n,a,b,c])=>`<tr><th>${n}</th><td>${a}</td><td><b>${b}</b></td><td>${c}</td></tr>`).join('')}</tbody></table><p style="font-size:.82em">4명 평균. 정확도는 판단 불가 제외; AI 단독은 IPD 평가 결과(178명).</p></section>
+    <section class="meaning"><h3>임상적 의의</h3><p>정확도 +7.5%p는 주로 특이도 +15.5%p 개선에 기인했다. 민감도는 거의 동일하고 판독자 일치도가 개선됐다. DAT 영상의 MRI 기반 대안 후보이나 전향적 검증이 필요하다.</p></section>
+    <section class="limitations"><h3>한계 · 저자 제시</h3><p>MRI와 DAT-SPECT 평균 간격 1.8년, 단일 장비·프로토콜, 판독 사이 지정된 washout 없음, 병리 확진 부재 및 비정형 환자 소수.</p><h3>검토 의견</h3><p>판단 불가를 제외한 정확도는 전체 환자에서의 성능과 다르다. AI 단독과 보조 정확도의 차이는 기술적 비교일 뿐이며, DAT-SPECT가 기준 표준에 포함되어 대체·동등성은 입증되지 않았다.</p></section>`;
+}
+
 /* 820: grouped evidence summary, following the 493 Evidence Brief convention. */
 function pdEvidenceSummary(){
   const ref=(doi,label,no)=>`<a href="https://doi.org/${doi}" target="_blank" rel="noopener">${label}<sup>[${no}]</sup></a>`;
@@ -155,7 +183,7 @@ function buildSlides(product, studies, official, visuals) {
     slides.splice(2, 0, ...briefVisualSlides(product, studies, visuals, esc, sourceLink));
   }
 
-  studies.forEach((study, number) => { const figure = paperFigure(product, study, visuals); slides.push({
+  studies.forEach((study, number) => { const wallert = String(product.id) === '820' && String(study.doi || '').toLowerCase() === '10.1186/s41747-026-00832-w'; const figure = wallert ? wallertFigure(study) : paperFigure(product, study, visuals); slides.push({
     title: study.doi && !study.kind.startsWith('배경') ? '논문 ' + (number + 1) : '자료 ' + (number + 1),
     style: 'paper' + (figure ? ' has-figure' : ''),
     body: `<aside class="paper-rail"><p class="eyebrow">${esc(study.kind)}</p>
@@ -166,10 +194,10 @@ function buildSlides(product, studies, official, visuals) {
         ${study.extra ? sourceLink(study.extra[1], study.extra[0]) : ''}</div></aside>
       <div class="paper-body"><h2>${esc(study.label || study.title)}</h2>
         <div class="paper-cols"><div class="paper-text">
-        <dl>${row('연구 설계', study.designLabel)}${row('평가 대상', study.n || '공개 규모 미확인')}${row('연구 모델', study.version)}</dl>
+        ${wallert ? wallertPaperText() : `<dl>${row('연구 설계', study.designLabel)}${row('평가 대상', study.n || '공개 규모 미확인')}${row('연구 모델', study.version)}</dl>
         <section><h3>주요 결과</h3><p>${esc(study.result)}</p></section>
         ${study.meaning ? `<section class="meaning"><h3>임상적 의미</h3><p>${esc(study.meaning)}</p></section>` : ''}
-        <section class="limitations"><h3>한계 · 해석 시 고려</h3><p>${esc(study.limit)}</p></section>
+        <section class="limitations"><h3>한계 · 해석 시 고려</h3><p>${esc(study.limit)}</p></section>`}
         ${internal && study.verifiedAt ? `<p class="verify-note${study.verified ? '' : ' warn'}">원문 대조 ${esc(study.verifiedAt)} · ${study.verified ? '수치·설계·제품명 확인' : '일부 미확인 — 제품 귀속·본문 수치를 원문에서 다시 확인 필요'}</p>` : ''}</div>${figure}</div></div>`
   }); });
 
