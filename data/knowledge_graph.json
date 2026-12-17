@@ -899,6 +899,7 @@
     "study_link_40abcf4a3ffc8670",
     "study_link_dfda4e40b10f9368",
     "study_link_4f1e2fa7094ba24b",
+    "study_link_30485273533ad762",
     "study_link_e64376a8df6ee3b3",
     "study_link_29ef7f84c5974537",
     "study_link_801ec912c0ac043f"
@@ -928,8 +929,10 @@
     "src_64477023b6cd1f2b",
     "src_6746b1ba73c5294b",
     "src_6f109410a921fef2",
+    "src_ae07321f2de9402f",
     "src_da96b8f4879a9f55",
     "src_df7e29f1d08cf139",
+    "src_e49fd3eae8e04619",
     "src_f43e7bc8be3fe1ed"
    ]
   },
@@ -3137,6 +3140,15 @@
    "venue": "Diagnostic and Interventional Radiology",
    "doi": "10.4274/dir.2025.253301",
    "source_id": "src_3fb54e3286a07b6e",
+   "material_type": "paper"
+  },
+  "study_ae07321f2de9402f": {
+   "id": "study_ae07321f2de9402f",
+   "title": "Real-world multimetric comparison of four commercial artificial intelligence solutions for intracranial hemorrhage detection",
+   "year": 2026,
+   "venue": "Diagnostic and Interventional Radiology",
+   "doi": "10.4274/dir.2026.263984",
+   "source_id": "src_ae07321f2de9402f",
    "material_type": "paper"
   },
   "study_fe2c00e2ae6ebba4": {
@@ -5948,6 +5960,18 @@
    "limitations": "논문은 제품명을 HyperInsight-ICH v2.0.1로 적었지만, 그림 4의 AI 화면에 표시된 모델명은 국내 허가 모델과 같은 SKH-BCH-001입니다. 단일기관의 도입 전후 비교이며 판독 정확도는 달라지지 않았습니다.",
    "conflicts": null,
    "source_id": "src_3fb54e3286a07b6e"
+  },
+  "study_link_30485273533ad762": {
+   "id": "study_link_30485273533ad762",
+   "product_id": "493",
+   "study_id": "study_ae07321f2de9402f",
+   "result": "AUROC 0.99·AUPRC 0.97·민감도 0.90·특이도 1.00·정밀도 0.98. AUROC·민감도는 4종 간 유의차 없음, AUPRC·Brier 점수는 4종 중 유의하게 우수",
+   "sample": "응급실 뇌 CT 436건 (뇌출혈 52)",
+   "condition": "후향 · 단일기관 · 상용 뇌출혈 AI 4종 독립 비교 (HyperInsight-ICH v2.1.3, 모델 SKH-BCH-001)",
+   "version": null,
+   "limitations": "JLK-ICH·HyperInsight-ICH·Heuron-ICH·AVIEW NeuroCAD를 신경영상 전문의 3인 합의 기준으로 비교한 연구자 주도 연구입니다(저자 이해상충 없음, 제조사는 데모 버전만 제공). 그림 4c의 AI 화면 모델명이 국내 허가 모델 SKH-BCH-001(v2.1.3)입니다. 특이도·정밀도·F1은 AVIEW NeuroCAD와 유의차가 없었고, 출혈 부피 일치도는 AVIEW NeuroCAD가 가장 좋았습니다. 4종 모두 놓친 사례는 소량 출혈이었습니다.",
+   "conflicts": null,
+   "source_id": "src_ae07321f2de9402f"
   },
   "study_link_e64376a8df6ee3b3": {
    "id": "study_link_e64376a8df6ee3b3",
@@ -10208,6 +10232,12 @@
    "label": "Diagnostic and Interventional Radiology",
    "availability": "linked"
   },
+  "src_ae07321f2de9402f": {
+   "id": "src_ae07321f2de9402f",
+   "url": "https://doi.org/10.4274/dir.2026.263984",
+   "label": "Diagnostic and Interventional Radiology",
+   "availability": "linked"
+  },
   "src_6746b1ba73c5294b": {
    "id": "src_6746b1ba73c5294b",
    "url": "hta/NECA_PV-2024-8.pdf#page=14",
@@ -10238,10 +10268,16 @@
    "label": "퍼플에이아이 공개 자료",
    "availability": "linked"
   },
+  "src_e49fd3eae8e04619": {
+   "id": "src_e49fd3eae8e04619",
+   "url": "https://www.purple-ai.co/solutions/ich-vol",
+   "label": "제조사 홈페이지 Hyper Insight™ – ICH Plus (국내 식약처 허가 제품 안내)",
+   "availability": "linked"
+  },
   "src_416a7aa85ec5f749": {
    "id": "src_416a7aa85ec5f749",
    "url": "https://www.purple-ai.co/solutions/ich",
-   "label": "제조사 공식 제품 안내",
+   "label": "Purple AI",
    "availability": "linked"
   },
   "src_26d47271514c2329": {

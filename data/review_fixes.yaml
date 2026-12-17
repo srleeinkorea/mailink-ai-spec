@@ -912,6 +912,7 @@
       - 비조영 뇌 CT 뇌출혈 의심 부위 검출
       - 뇌출혈 위치와 판정 확률 표시
       algorithm_easy: 뇌 CT에서 먼저 뇌 영역을 나누고, 출혈처럼 보이는 곳을 골라낸 다음, 실제 출혈로 볼 수 있는지 최종 판단합니다.
+      population: 허가 사용목적에 연령 기재 없음. 혁신의료기술 고시(제2024-203호) 대상은 응급실 내원 만 19세 이상 뇌출혈 의심 환자. 제조사 홈페이지(ICH Plus)는 18세 미만 포함 사용 가능으로 기재. 등록 논문 중 소아 성능을 따로 보고한 논문 없음
     general:
       task: 비조영 뇌 CT 뇌출혈 의심 부위 검출·확률 제시
   add:
@@ -927,6 +928,17 @@
     product_used: SKH-BCH-001 (논문 표기 HyperInsight-ICH v2.0.1)
     plain: AI 도입 후 뇌출혈 환자의 CT를 더 먼저 읽게 됐습니다(중앙값 7.25번째→1.5번째). 판독 정확도는 변하지 않았습니다.
     expert: 논문은 제품명을 HyperInsight-ICH v2.0.1로 적었지만, 그림 4의 AI 화면에 표시된 모델명은 국내 허가 모델과 같은 SKH-BCH-001입니다. 단일기관의 도입 전후 비교이며 판독 정확도는 달라지지 않았습니다.
+  - title: Real-world multimetric comparison of four commercial artificial intelligence solutions for intracranial hemorrhage detection
+    venue: Diagnostic and Interventional Radiology
+    year: 2026
+    n: 응급실 뇌 CT 436건 (뇌출혈 52)
+    design: 후향 · 단일기관 · 상용 뇌출혈 AI 4종 독립 비교 (HyperInsight-ICH v2.1.3, 모델 SKH-BCH-001)
+    result: AUROC 0.99·AUPRC 0.97·민감도 0.90·특이도 1.00·정밀도 0.98. AUROC·민감도는 4종 간 유의차 없음, AUPRC·Brier 점수는 4종 중 유의하게 우수
+    doi: 10.4274/dir.2026.263984
+    url: https://doi.org/10.4274/dir.2026.263984
+    product_used: SKH-BCH-001 (논문 표기 HyperInsight-ICH v2.1.3, solution B)
+    plain: 응급실 환자 436명에서 상용 뇌출혈 AI 4종을 같은 조건으로 비교했습니다. 출혈 검출 능력(AUROC·민감도)은 4종 간 차이가 없었고, AI 양성 중 실제 출혈 비율(정밀도)은 0.98이었습니다.
+    expert: JLK-ICH·HyperInsight-ICH·Heuron-ICH·AVIEW NeuroCAD를 신경영상 전문의 3인 합의 기준으로 비교한 연구자 주도 연구입니다(저자 이해상충 없음, 제조사는 데모 버전만 제공). 그림 4c의 AI 화면 모델명이 국내 허가 모델 SKH-BCH-001(v2.1.3)입니다. 특이도·정밀도·F1은 AVIEW NeuroCAD와 유의차가 없었고, 출혈 부피 일치도는 AVIEW NeuroCAD가 가장 좋았습니다. 4종 모두 놓친 사례는 소량 출혈이었습니다.
 '686':
   update:
     안저 사진 딥러닝 죽상경화 점수(DL-FAS) 개발:
