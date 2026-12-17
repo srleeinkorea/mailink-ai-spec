@@ -514,7 +514,7 @@ footer{background:var(--sec);border-top:1px solid var(--line)}
 <script src="journals.js?v=20261217-wos"></script>
 <script src="paper_notes.js?v=20261217-3"></script>
 <script src="mfds_docs.js?v=20261217c"></script>
-<script src="kt.js?v=20261217-vclaim"></script>
+<script src="kt.js?v=20261217-vclaim2"></script>
 <script src="deck.js?v=20261217-evidence-review"></script>
 <script>
 const CATS=["흉부","유방","심혈관","신경","안과","근골격","영상 처리","검진 데이터"];
@@ -809,10 +809,10 @@ st.f={cat:[],mod:[],lv:[],dt:[],reg:[],vendor:[],prod:[]};
 const passF=(p,skip)=>FG.every(([k,,fn])=>k===skip||!st.f[k].length||fn(p).some(v=>st.f[k].includes(v)));
 function filtered(){
   const q=st.q.trim().toLowerCase();
-  return P.filter(p=>passF(p)&&(!q||[p.product,p.vendor,p.general.disease,p.general.task,p.general.body_part,p.evidence.headline].join(" ").toLowerCase().includes(q)));
+  return P.filter(p=>passF(p)&&(!q||[p.product,p.aka,p.vendor,p.general.disease,p.general.task,p.general.body_part,p.evidence.headline].join(" ").toLowerCase().includes(q)));
 }
 function side(){
-  const q=st.q.trim().toLowerCase(),base=P.filter(p=>!q||[p.product,p.vendor,p.general.disease,p.general.task,p.general.body_part,p.evidence.headline].join(" ").toLowerCase().includes(q));
+  const q=st.q.trim().toLowerCase(),base=P.filter(p=>!q||[p.product,p.aka,p.vendor,p.general.disease,p.general.task,p.general.body_part,p.evidence.headline].join(" ").toLowerCase().includes(q));
   const any=FG.some(([k])=>st.f[k].length);
   document.getElementById("side").innerHTML=FG.map(([k,t,fn])=>{
     const opts=k==="dt"?Object.values(DT).map(x=>x[1]):k==="cat"?CATS:k==="lv"?Object.keys(LV):k==="reg"?["MFDS","CE","FDA"]:[...new Set(P.flatMap(fn))].sort((a,b)=>String(a).localeCompare(String(b),"ko"));
