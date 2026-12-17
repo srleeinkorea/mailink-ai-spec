@@ -493,6 +493,7 @@ footer{background:var(--sec);border-top:1px solid var(--line)}
 .evt{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:8px}.evt>div{background:var(--pri-soft);border-radius:10px;padding:10px 12px}.evt span{display:block;font-size:12px;color:var(--fg2)}.evt b{font-size:20px;color:var(--pri-t)}
 .evdash .er{display:grid;grid-template-columns:80px 1fr 30px;align-items:center;gap:8px;margin:6px 0;font-size:13px}.evdash .eb{background:var(--sec);border-radius:6px;height:10px;overflow:hidden}.evdash .eb i{display:block;height:100%;background:var(--pri)}
 .dlink{all:unset;cursor:pointer;color:var(--pri-t);font-weight:600}.dlink:hover{text-decoration:underline}.evdash .etab td:first-child{white-space:nowrap}.etab td small{display:block;color:var(--fg3);font-size:12px}
+.pc.ktas{display:block;border:0;padding:0;margin:0;background:none;box-shadow:none}.pc.ktas .rt{grid-column:auto;border:0;padding:0;margin:0}.pc.ktas:hover{box-shadow:none;transform:none}
 </style>
 </head>
 <body>
@@ -513,7 +514,7 @@ footer{background:var(--sec);border-top:1px solid var(--line)}
 <script src="journals.js?v=20261217-wos"></script>
 <script src="paper_notes.js?v=20261217-3"></script>
 <script src="mfds_docs.js?v=20261217c"></script>
-<script src="kt.js?v=20261217-aside3"></script>
+<script src="kt.js?v=20261217-aside4"></script>
 <script src="deck.js?v=20261217-ich-p4"></script>
 <script>
 const CATS=["흉부","유방","심혈관","신경","안과","근골격","영상 처리","검진 데이터"];
@@ -587,6 +588,9 @@ const rngR=(p,k)=>{const [n,re0,ok]=RNG[k],A=[];(p.evidence.studies||[]).filter(
 const aucR=p=>rngR(p,0);
 const aucLine=p=>ktRangeBars(p);
 
+const cardRt=p=>`<div class="ev">${lvBadge(lvOf(p))} ${lvOf(p)==="E"?`성능 근거 미확인 · 참고자료 ${ktOther(p).length}건`:`근거 ${lvOf(p)} · 논문 ${ktPapers(p).length}건`}</div><div class="chips" style="margin:0">${dChip(best(p).d)}${fChip(best(p).f)}</div>
+        ${mx(p)}${aucLine(p)||(has(M(p).other)?`<div class="mo">${esc(M(p).other)}${M(p).vendor?" (회사 발표)":""}</div>`:has(M(p).auroc)?"":`<div class="mo dash">성능 지표 ${NA}</div>`)}
+        <div class="rb">${ktBadgesShort(p)}${has(p.technical.processing_time)?`<span title="처리 시간: ${esc(p.technical.processing_time)}">⏱ ${esc(ktShortTime(p.technical.processing_time))}</span>`:""}</div>`;
 const mx=p=>ktMetrics(p)+ktMetricBasis(p);
 let P=[],st={q:"",cat:"",mod:"",lv:"",sort:["lv",1],pick:[]};if(location.hash==="#/spec")st.view="res";
 const galleryPosition={};
@@ -838,11 +842,7 @@ function rows(){
 
         </div>
       </div>
-      <div class="rt">
-        <div class="ev">${lvBadge(lvOf(p))} ${lvOf(p)==="E"?`성능 근거 미확인 · 참고자료 ${ktOther(p).length}건`:`근거 ${lvOf(p)} · 논문 ${ktPapers(p).length}건`}</div><div class="chips" style="margin:0">${dChip(best(p).d)}${fChip(best(p).f)}</div>
-        ${mx(p)}${aucLine(p)||(has(M(p).other)?`<div class="mo">${esc(M(p).other)}${M(p).vendor?" (회사 발표)":""}</div>`:has(M(p).auroc)?"":`<div class="mo dash">성능 지표 ${NA}</div>`)}
-        <div class="rb">${ktBadgesShort(p)}${has(p.technical.processing_time)?`<span title="처리 시간: ${esc(p.technical.processing_time)}">⏱ ${esc(ktShortTime(p.technical.processing_time))}</span>`:""}</div>
-      </div></article>`};
+      <div class="rt">${cardRt(p)}</div></article>`};
   const OG={part:["분야별",p=>p.category||"기타"],mod:["모달리티별",modGroup],lv:["근거 수준별",p=>lvOf(p)+" · "+LV[lvOf(p)]],vendor:["제조사별",p=>p.vendor]};
   const gk=st.og||"",gf=OG[gk];
   let html=`<div class="ogb"><span>묶어 보기</span>${[["","전체 목록"],...Object.entries(OG).map(([k,v])=>[k,v[0]])].map(([k,t])=>`<button data-og="${k}" class="${gk===k?"on":""}">${t}</button>`).join("")}</div>`;
