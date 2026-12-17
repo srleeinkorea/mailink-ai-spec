@@ -227,18 +227,17 @@ function ktPending(p){
 }
 /* 상단 근거 요약: 등급 위치(A~E) · 논문 구성 · 대표 성능과 지표 뜻 · 해당 논문의 의미 */
 const KT_LVS={A:'제품을 직접 쓴 전향 연구·RCT 또는 독립 연구진의 외부 검증이 여러 건',B:'제품을 쓴 동료심사 논문 또는 외부·다기관 검증이 있음',C:'규제기관 제출 자료 또는 소규모·단일기관 연구만 있음',D:'제조사 발표·언론 보도 위주, 연구 설계 확인 불가',E:'공개 논문·규제 자료 미확인 (근거 부재가 아닌 공개 자료 미확인)'};
-const KT_MHINT=[[/AUROC|AUC/i,'1에 가까울수록 정확 (0.5 = 무작위)'],[/ICC/i,'기준 판독과의 일치도 (1 = 완전 일치)'],[/MAE|평균 절대 오차/i,'기준값과의 평균 오차, 작을수록 정확'],[/민감도|sensitivity/i,'질환자를 AI가 양성으로 찾은 비율'],[/특이도|specificity/i,'질환 없는 사람을 AI가 음성으로 맞힌 비율'],[/NPV|음성 예측/i,'AI 음성 중 실제 음성 비율'],[/PPV|양성 예측/i,'AI 양성 중 실제 양성 비율'],[/Dice/i,'영역 겹침 정도 (1 = 완전 일치)'],[/kappa|카파/i,'우연 일치를 뺀 일치도 (1 = 완전 일치)'],[/정확도|accuracy/i,'전체 중 맞게 분류한 비율'],[/F1/i,'정밀도·민감도의 조화평균 (1 = 최고)'],[/\bHR\b|위험비/,'위험비, 1보다 크면 위험 증가'],[/상관|correlation/i,'기준값과의 상관 (1 = 완전 비례)']];
 function ktAside(p){
  const l=lvOf(p),S=ktPapers(p),O=ktOther(p),f=p.technical.perf||{},T=f.tiles||[],ref=f.refs?.[0];
  const scale=`<div class="asc" role="img" aria-label="근거 수준 ${l}, A~E 5단계 중 ${'ABCDE'.indexOf(l)+1}단계">${[...'ABCDE'].map(k=>`<i class="${k===l?'lv '+k:''}">${k}</i>`).join('')}</div>`;
  const D=[['META','메타분석'],['RCT','RCT'],['PRO','전향'],['RET','후향']].map(([k,t])=>[t,S.filter(s=>s.design_type===k).length]).filter(x=>x[1]);
  const yrs=S.map(s=>parseInt(s.year)).filter(Boolean),ind=S.filter(s=>typeof indep==='function'&&indep(s)).length;
  const lit=S.length?`<b>${S.length}편</b><small>${[D.map(([t,n])=>`${t} ${n}`).join(' · '),ind?`독립·외부 검증 ${ind}`:'',yrs.length?(Math.min(...yrs)===Math.max(...yrs)?`${yrs[0]}년`:`${Math.min(...yrs)}–${Math.max(...yrs)}년`):''].filter(Boolean).join(' · ')}</small>`:`<b>미확인</b>${O.length?`<small>기타 자료 ${O.length}건 (학회 초록·규제 자료 등)</small>`:''}`;
- const r1=T.filter(t=>(t.r||1)===1),G=[];r1.forEach(t=>{const x=(KT_MHINT.find(([re])=>re.test(t.k))||[])[1]||'',g=G.find(g=>g.x===x);g?g.t.push(t):G.push({x,t:[t]})});
+ const r1=T.filter(t=>(t.r||1)===1);
  const doi=(ref?.url||'').replace(/^https?:\/\/(dx\.)?doi\.org\//i,'').toLowerCase(),rs=doi&&(p.evidence.studies||[]).find(s=>(s.doi||'').toLowerCase()===doi),km=rs&&ktKey(rs,p);
- const perf=r1.length?`${G.map(g=>`<div class="asv"><b>${g.t.map(t=>`${esc(t.k)} ${esc(t.v)}`).join(' · ')}</b>${g.x?`<small>${g.x}</small>`:''}</div>`).join('')}${ref?`<small class="asr">${ktText(ref.t)} · ${ktText(ref.src)}</small>`:''}${km?`<small class="asr">의미: ${esc(km)}</small>`:''}`:`<b>${l==='E'?'공개 성능 수치 미확인':ktText(p.evidence.headline||'공개 성능 수치 미확인')}</b>`;
+ const perf=r1.length?`<div class="asv"><b>${r1.map(t=>`${esc(t.k)} ${esc(t.v)}`).join(' · ')}</b></div>${ref?`<small class="asr">${ktText(ref.t)} · ${ktText(ref.src)}</small>`:''}${km?`<small class="asr">의미: ${esc(km)}</small>`:''}`:`<b>${l==='E'?'공개 성능 수치 미확인':ktText(p.evidence.headline||'공개 성능 수치 미확인')}</b>`;
  const oth=[...T.filter(t=>t.r>1).map(t=>({v:`${t.k} ${t.v}`,d:f.refs?.[t.r-1]?.t||'',src:f.refs?.[t.r-1]?.src||''})),...(f.more||[]).map(m=>{const i=m.t.indexOf(': ');return i>0?{v:m.t.slice(i+2),d:m.t.slice(0,i),src:m.src}:{v:m.t,d:'',src:m.src}})].slice(0,4);
- const othH=oth.length?`<dt>다른 평가 결과</dt><dd>${oth.map(o=>`<div class="asv"><b>${ktText(o.v)}</b><small>${[o.d,o.src].filter(Boolean).map(ktText).join(' · ')}</small></div>`).join('')}</dd>`:'';
+ const othH=oth.length?`<dt>연구별 성능</dt><dd>${oth.map(o=>`<div class="asv"><b>${ktText(o.v)}</b><small>${[o.d,o.src].filter(Boolean).map(ktText).join(' · ')}</small></div>`).join('')}</dd>`:'';
  return `<div class="ash"><span>근거 수준</span><a href="#/about">사이트 자체 분류 · 기준</a></div>${scale}<p class="asd">${KT_LVS[l]||''}</p><dl class="asl"><dt>동료심사 논문</dt><dd>${lit}</dd><dt>대표 성능</dt><dd>${perf}</dd>${othH}</dl><a href="#" class="asm" data-jump="ev">Evidence에서 전체 근거 보기 →</a>`;
 }
 function detail(p){
