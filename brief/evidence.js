@@ -1,6 +1,30 @@
 // DOI and source selectors refer to the existing product evidence records.
 // Supplemental records include their citation and the scope of the evidence.
 const BRIEF_EVIDENCE = {
+  '768': { entries: [
+    { doi: '10.1148/radiol.221894', url: 'https://pubmed.ncbi.nlm.nih.gov/36749213/', metric: '0.25% → 0.59%', label: '검진에서 추가 조치 필요 폐결절 검출률', n: '건강검진 10,476명 · 두 군 각 5,238명', version: 'Lunit INSIGHT CXR v2.0.2.0', designLabel: '무작위 배정 검진 시험', result: '미보조군 13명(0.25%), AI군 31명(0.59%)에서 추가 조치가 필요한 폐결절을 검출했습니다(OR 2.4, p=0.008).', limit: '특정 검진 집단에서 폐결절 검출을 평가했습니다. 결과는 기타 흉부 이상이나 응급실 판독 성능과 별도로 해석합니다.' },
+    { doi: '10.3348/kjr.2022.0651', url: 'https://pubmed.ncbi.nlm.nih.gov/36788769/', metric: '66.0% → 67.2%', label: '응급실 환자 급성 흉부질환 판독 민감도', n: '3,576명 · AI군 1,761명, 대조군 1,815명', version: 'Lunit INSIGHT CXR v2.0.2.0', designLabel: '응급실 실용 무작위배정 시험', result: 'AI 사용 여부에 따라 응급실 당직의의 민감도와 위양성률이 유의하게 달라지지 않았습니다.', limit: '급성 호흡기 증상으로 응급실을 방문한 환자의 결과입니다. 건강검진 RCT와 적용 맥락과 평가 대상이 다릅니다.' }
+  ] },
+  '493': {
+    coverTitle: '뇌 CT에서 출혈이 의심되는 위치를 표시합니다',
+    topline: '응급 판독에서 출혈 의심 소견을 빠르게 확인할 수 있도록 위치와 확률을 제공합니다.',
+    coverTags: ['비조영 뇌 CT', '의심 부위 히트맵', '출혈 가능성 점수', '초기 판독 보조'],
+    entries: [
+    { doi: '10.1038/s41746-023-00798-8', url: 'https://pubmed.ncbi.nlm.nih.gov/37029272/', metric: '0.992', label: '49,841명 외부 검증 AI 단독 AUROC', result: '다기관 외부 검증에서 환자 단위 민감도 94.4%, 특이도 98.2%였습니다. 별도 296건·9명 판독 연구에서 AI 보조 정확도는 94.7%에서 97.0%로 증가했습니다.', limit: '외부 검증과 판독자 교차 시험은 서로 다른 코호트입니다. 교차 시험은 환자 예후를 평가하지 않았습니다.' },
+    { title: 'Hyper Insight – ICH K240353', venue: 'FDA', kind: '미국 FDA · 별도 용도', n: '미국 13개 기관 · 394건', url: 'https://www.accessdata.fda.gov/cdrh_docs/pdf24/K240353.pdf', metric: '95.45% / 98.47%', label: '우선순위 지정 시험 민감도 / 특이도', designLabel: '후향 다기관 독립 시험 · 환자 단위', result: '의심 영상의 판독 우선순위 지정·알림 성능입니다. AUROC 0.9864였습니다.', limit: '미국 ICH 제품의 용도가 적용됩니다. 국내 ICH Plus의 부피 정량이나 현행 연동 기능에는 별도의 확인이 필요합니다.' },
+    { doi: '10.4274/dir.2026.263984', metric: '0.97', label: '응급실 4개 제품 비교에서 AUPRC', limit: '단일기관 응급실 436건입니다. AUROC와 민감도에서 제품 간 유의차가 확인되지 않았고, 지표별 우열은 달랐습니다.' }
+  ] },
+  '508': {
+    coverTitle: '손 X-ray로 골연령을 판단할 때, AI가 비교할 후보를 먼저 보여 줍니다',
+    topline: 'Greulich–Pyle(GP) 표준 영상과 AI가 제시한 후보를 비교해 골연령을 판독합니다.',
+    summaryTitle: '도입 전에 볼 두 가지, 판독 차이와 소요 시간',
+    summaryNote: '연구는 이전 VUNO Med-BoneAge 버전으로 수행됐습니다. 병원 도입 시 연동 버전으로 기존 판독과의 차이와 소요 시간을 확인할 근거로 활용할 수 있습니다.',
+    entries: [
+      { doi: '10.1038/s41598-022-05282-z', url: 'https://www.nature.com/articles/s41598-022-05282-z.pdf#page=4', metric: '7.2~10.6개월', label: 'AI와 판독자 결과의 평균 절대차', n: '국내 4~17세 소아 474명 · 여아 439명', version: 'VUNO Med-BoneAge v1.0.3', designLabel: '단일기관 실제 진료 자료의 후향 외부 검증', summaryFinding: 'AI와 판독자 3명 사이의 평균 절대차가 7.2~10.6개월이었습니다. 차이의 크기는 비교한 판독자에 따라 달랐습니다.', result: 'AI 골연령과 판독자 3명의 골연령을 각각 비교한 평균 절대차는 7.2, 7.9, 10.6개월이었습니다.', limit: '단일기관 자료이며 여아가 439명(92.6%)이었습니다. 연구는 이전 제품 버전에서 수행됐습니다.' },
+      { doi: '10.1007/s10278-024-01323-3', url: 'https://pubmed.ncbi.nlm.nih.gov/39528879/', title: 'The Impact of Artificial Intelligence on Radiologists’ Reading Time in Bone Age Radiograph Assessment', venue: 'J Imaging Inform Med', year: 2025, metric: '22.3 → 17.2초', label: '도입 전후 전체 평균 판독 시간', n: '국내 단일기관 손 X-ray 3,643건 · 판독자 3명', version: 'VUNO Med-BoneAge v1.0.5', designLabel: '단일기관 후향 도입 전후 관찰 연구', summaryFinding: '전체 평균 판독 시간은 22.3초에서 17.2초로 줄었습니다. 전문의 2명은 단축됐고 전공의 1명은 늘었습니다.', result: '전체 평균 판독 시간은 22.3초에서 17.2초로 줄었습니다. 전문의 2명은 단축됐고 전공의 1명은 늘었습니다.', limit: '판독자 3명을 대상으로 한 단일기관 전후 비교입니다. 해당 수치는 다른 병원의 예상 절감 시간으로 사용하기 어렵습니다.' },
+      { doi: '10.2214/ajr.17.18224', url: 'https://pubmed.ncbi.nlm.nih.gov/28898126/', metric: '+8.0~9.5%p', label: 'AI 참고 후 판독자 2명의 기준 골연령 일치율 변화', n: '국내 3~17세 소아 200명 · 판독자 2명', version: '초기 연구 소프트웨어', summaryFinding: 'AI 참고 후 기준 골연령과의 일치율이 판독자별로 63.0%→72.5%, 49.5%→57.5%로 높아졌습니다.', result: '두 판독자가 AI를 참고했을 때 기준 골연령과의 일치율이 각각 9.5%p, 8.0%p 높아졌습니다.', limit: '초기 버전과 판독자 2명의 결과입니다. 일치율의 변화는 판독자나 기준 골연령 설정에 영향을 받습니다.' }
+    ]
+  },
   '256': { entries: [
     { doi: '10.1016/j.ejca.2024.115214', metric: '0.8% vs 11.1%', label: 'AI와 판독의의 음성 오분류율', result: '기저 저선량 CT 3,678건에서 음성 오분류는 AI 31건(0.8%), 판독의 407건(11.1%)이었고 놓친 의뢰 비율은 2.9%와 11.8%였습니다.', limit: 'AI와 사람의 별도 판독 비교입니다. AI 보조 판독의 효과와 위양성은 평가하지 않았습니다.', extra: ['정정문', 'https://doi.org/10.1016/j.ejca.2025.115294'] },
     { doi: '10.1016/j.lungcan.2022.01.002', metric: '최대 86.7%', label: '업무 감소 추정치', limit: '고형 결절을 포함한 283명의 후향 분석입니다. AI의 양성 오분류는 53건으로 판독의 5명(6~25건)보다 많았습니다. 실제 업무 감소를 측정한 결과와 구분합니다.' }
@@ -11,6 +35,7 @@ const BRIEF_EVIDENCE = {
   ] },
   '293': { entries: [
     { doi: '10.14366/usg.26033', metric: '85.3% → 95.0%', label: 'AI 보조 시 판독 민감도', limit: '초음파 영상 1,000장과 판독자 15명의 실험입니다. 내과계 의사와 방사선사에서는 특이도가 낮아졌습니다.' },
+    { title: 'CadAI-B Dx K260086 판독 시험', venue: 'FDA', kind: 'FDA 공개 자료 · 미국 Dx 버전', n: '797건 · 양성 447, 악성 350 · 판독자 16명', url: 'https://www.accessdata.fda.gov/cdrh_docs/pdf26/K260086.pdf#page=17', metric: '0.766 → 0.873', label: '미국 Dx 버전의 AI 보조 판독 AULROC', result: '정지 B-mode 영상 판독에서 AI 보조 후 민감도 91.29% → 94.23%, 특이도 36.09% → 55.34%였습니다.', limit: '미국 FDA 문서의 CadAI-B Dx와 대상군을 적용한 결과입니다. 국내 연동 실시간 버전의 성능이나 생검 감소 효과로 인용하려면 별도 근거가 필요합니다.' },
     { doi: '10.1002/jum.70439', metric: '43.5%', label: '유방촬영 무소견과 결합 시 생검 감소 추정치', limit: '단일기관 BI-RADS 4A 병변 641건 중 악성은 26건이었습니다. AI만으로 생검을 미루는 기준에서는 악성의 30.8~38.5%를 놓쳤습니다.' }
   ] },
   '9001': { entries: [
@@ -28,14 +53,16 @@ const BRIEF_EVIDENCE = {
     { doi: '10.1161/circoutcomes.124.011656', metric: 'HR 2.33', label: 'CAC 400 초과 대 0점의 주요 심혈관 사건 위험비', limit: '대장암·위암 환자 후향 연구입니다. 400 이하 구간의 유의한 위험 차이는 확인되지 않았습니다.' }
   ] },
   '309': { entries: [
+    { page: 14, kind: 'NECA 공개 평가보고서 · 확증시험', metric: '0.9071', label: 'SmartECG-AF 확증시험 AUROC', n: '964건 · 발작성 심방세동 323, 대조 641', result: 'AUROC 0.9071, 민감도 74.61%, 특이도 88.14%였습니다.', limit: '공개 평가보고서에 수록된 확증시험 결과입니다. 실제 진료의 신규 진단 증가나 임상 예후를 나타내는 수치는 아닙니다.' },
     { doi: '10.1038/s41598-021-92172-5', metric: '0.75', label: '초기 모델 외부 검증 AUROC', limit: '2021년 초기 연구 모델입니다. 현행 허가 버전과의 동일성 및 실제 진료에서 발견율·뇌졸중 결과의 개선 여부는 확인되지 않았습니다.' },
+    { doi: '10.1016/j.hroo.2026.07.009', url: 'https://pubmed.ncbi.nlm.nih.gov/42936621/', title: 'DEEP-AF 다기관 무작위배정 연구계획', kind: '동료심사 논문 · 연구계획', venue: 'Heart Rhythm O²', year: 2026, n: '국내 13개 기관 · 1,230명 계획', label: '6개월 내 신규 심방세동 진단 평가 예정', result: 'SmartECG-AFrisk를 활용한 선별 전략과 통상 진료를 비교하는 시험 설계입니다.', limit: '계획 논문으로 실제 발견율이나 임상 결과는 보고하지 않았습니다.' },
     { doi: '10.3346/jkms.2027.42.e12', title: 'Atrial Fibrillation Risk Score by Artificial Intelligence ECG Predicts 12-Month Recurrence of Atrial Fibrillation After Catheter Ablation', venue: 'Journal of Korean Medical Science', year: '2026 온라인 공개', kind: '동료심사 논문 · 재발 예후', n: '카테터 절제술 환자 144명', designLabel: '단일기관 후향 코호트', metric: 'HR 1.045', label: '절제 전 AI 점수와 12개월 내 심방세동 재발', result: '연구에 명시된 딥카디오 SmartECG-AF 점수가 높을수록 보정 후 12개월 내 재발 위험이 높았습니다(95% CI 1.005~1.086).', limit: '단일기관에서 추적 방식이 환자마다 달랐습니다. 절제술 후 재발 예후의 결과로, 일반인의 신규 심방세동 선별 성능은 평가하지 않았습니다.' }
   ] },
   '653': { entries: [
     { doi: '10.3389/fcvm.2023.1137892', metric: 'HR 1.91', label: '추정 심장나이가 실제보다 6세 이상 높을 때 주요 심혈관 사건 위험비', limit: '후향 관찰 자료에서의 연관성입니다. 판매 버전과 연구 모델의 일치 여부 및 임상 도입에 따른 치료 효과는 확인되지 않았습니다.' }
   ] },
   '1': { entries: [
-    { title: 'SmartECG-EF 제품 카탈로그', venue: '딥카디오', kind: '제조사 자료', url: 'catalog/deepcardio_SmartECG-EF_catalog.pdf', label: '12유도 심전도 기반 좌심실 기능 저하 선별', result: '12유도 심전도로 좌심실 수축기능 저하 위험 점수를 산출하는 제품입니다.', limit: '제품과 일치하는 동료심사 검증 논문은 확인되지 않았습니다. 공개 자료에서 검증 대상군의 규모와 시험 설계를 확인하기 어렵습니다.' }
+    { title: 'SmartECG-EF 제품 카탈로그', venue: '딥카디오', kind: '제조사 자료', url: 'catalog/deepcardio_SmartECG-EF_catalog.pdf', label: '12유도 심전도 기반 좌심실 기능 저하 선별', result: '12유도 심전도로 좌심실 수축기능 저하 위험 점수를 산출합니다. 평가유예 고시 별표에서 제품명과 허가번호를 확인할 수 있습니다.', limit: '확인한 제조사 페이지와 카탈로그에서 시험군과 성능 수치를 뒷받침할 원문을 확보하지 못했습니다.', extra: ['평가유예 고시 별표', 'https://www.law.go.kr/LSW/flDownload.do?flSeq=170546073#page=75'] }
   ] },
   '686': { entries: [
     { doi: '10.2196/77335', metric: '0.700', label: '5개 센터 경동맥 죽상경화 외부 검증 AUROC', limit: '검진센터 관찰 자료입니다. 경동맥 죽상경화의 구분 성능과 관상동맥 석회화의 연관성은 별도 결과이며, 환자 예후 개선은 평가하지 않았습니다.' },
@@ -50,22 +77,93 @@ const BRIEF_EVIDENCE = {
     { doi: '10.3174/ajnr.a8585', metric: '0.967 / 0.976', label: '검증군에서 좌·우 나이그로좀 과신호 판별 AUROC', limit: '파킨슨병 환자와 비교군의 나이그로좀 영상 소견 평가입니다. 환자별 최종 감별진단에 대한 성능과 해석 범위가 다릅니다.' }
   ] },
   '137': { entries: [
-    { title: 'Hyper Insight – CTA Aneurysm 제품 성능', venue: 'Purple AI', kind: '제조사 공개 · 내부 검증', url: 'https://www.purple-ai.co/solutions/cta-aneurysm', metric: '84.36%', label: '제조사 내부 검증의 병변 단위 민감도', result: '제조사 내부 검증에서 병변 단위 민감도 84.36%, 특이도 92.56%, 정확도 86.87%를 공개했습니다.', limit: '제품 페이지에서 이 내부 검증의 표본 규모와 독립 검증 설계는 확인되지 않습니다. 제품이 명시된 동료심사 검증 논문도 확인되지 않았습니다.' }
+    { title: 'Hyper Insight – CTA Aneurysm 제품 성능', venue: 'Purple AI', kind: '제조사 공개 · 내부 검증', url: 'https://www.purple-ai.co/solutions/cta-aneurysm', metric: '84.36%', label: '제조사 내부 검증의 병변 단위 민감도', result: '병변 단위 민감도 84.36%, 특이도 92.56%, 정확도 86.87%를 공개했습니다. 같은 페이지에서 판독자 → AI 비교 민감도를 3–4 mm 66.00% → 87.30%, 5–10 mm 84.00% → 93.07%, ≥10 mm 99.00% → 99.99%로 제시합니다.', limit: '제조사 표기의 비교입니다. 표본 규모, 구간의 경계값 처리, 독립 검증 설계나 판독 지원 전후 효과는 공개 설명만으로 확인하기 어렵습니다.' }
   ] },
-  '456': { entries: [
-    { doi: '10.1038/s41598-026-55530-9', metric: '72.0% → 75.6%', label: 'AI 보조 시 급성 허혈성 뇌졸중 판독 정확도', limit: '5mL 이하 병변은 AI 보조 후에도 판독 민감도가 57.9%였습니다. 연구 결과는 비조영 CT의 급성 뇌경색 검출에 해당하며, 혈관 폐색 검출 성능은 이 연구에서 평가하지 않았습니다.' }
-  ] },
+  '456': {
+    topline: '비조영 뇌 CT에서 급성 뇌경색 의심 부위와 확률을 표시하는 판독 보조 AI',
+    sections: [
+      {
+        title: '탐지 범위',
+        heading: '비조영 CT의 급성 뇌경색 의심 소견',
+        facts: [
+          ['입력과 출력', '비조영 뇌 CT에서 의심 영역을 표시하고, 환자·슬라이스 단위 경색 확률과 히트맵을 제공합니다. 국내 허가 제품명은 Medical Insight+ BI(제허 24-61호)입니다.'],
+          ['제조사 안내 범위', '대혈관 폐색(LVO), 중간혈관 폐색(MeVO), 소혈관 폐색(SVO)에 동반되는 경색과 작거나 미세한 병변, 후방순환 경색을 안내합니다. 공개 수치는 폐색 유형별 검출 성능을 제시하지 않습니다.'],
+          ['CTA 제품', '혈관 자체의 폐색 확인은 별도 영상 평가가 필요한 질문입니다. 제조사는 CTA Infarct (LVO)를 별도의 개발 중 제품으로 안내합니다.']
+        ],
+        links: [['제조사 NCCT 제품 안내', 'https://www.purple-ai.co/solutions/infarct'], ['제조사 CTA 제품 안내', 'https://www.purple-ai.co/solutions/cta-infarct']]
+      },
+      {
+        title: '병변 크기별 결과',
+        heading: '작은 경색에서 보조 판독 민감도 개선',
+        columns: ['DWI 기준 병변 부피', 'AI 미보조', 'AI 보조', '차이'],
+        rows: [
+          ['≤5 mL (187건)', '53.89%', '57.93%', '+4.04%p · p=0.002'],
+          ['>5~10 mL (34건)', '58.82%', '66.67%', '+7.84%p · p=0.007'],
+          ['>10~50 mL (96건)', '80.67%', '80.56%', '−0.10%p · p=0.932'],
+          ['>50 mL (50건)', '83.56%', '94.70%', '+11.11%p · p<0.001']
+        ],
+        links: [['논문 표 4', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC13457881/#Tab4']]
+      },
+      {
+        title: '임상적 의의',
+        heading: '미세한 경색 소견을 재검토하는 단서',
+        facts: [
+          ['PCA 경색 사례', '논문 그림 4c에서 AI가 우측 후대뇌동맥(PCA) 영역의 저음영을 표시했습니다. 미보조 판독에서 놓친 비영상의학과 의사 1명이 AI 보조 후 해당 병변을 확인했습니다. 단일 사례이며 PCA 전체 민감도는 공개되지 않았습니다.'],
+          ['비영상의학과 의사', '정확도 69.97% → 75.35%(+5.38%p), 민감도 62.67% → 69.94%(+7.27%p)로 3개 판독자군 중 증가폭이 가장 컸습니다. 응급 초기 판독에서 의심 영역을 다시 확인하는 데 참고할 수 있습니다.'],
+          ['결과 해석', '5 mL 이하 병변의 보조 판독 민감도는 57.93%였습니다. AI 음성만으로 경색을 배제하기 어렵습니다. 이 후향 연구의 평가 지표는 판독 성능이며 치료 시작 시간과 환자 예후는 평가하지 않았습니다.']
+        ],
+        links: [['논문 표 3', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC13457881/#Tab3'], ['논문 그림 4c', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC13457881/#Fig4']]
+      },
+      {
+        title: '대외 응대 Q&A',
+        heading: '수치와 기능 범위를 설명하는 답변',
+        internal: true,
+        facts: [
+          ['민감도 88.9%를 전체 환자 성능으로 말할 수 있나요?', '제조사는 88.9%를 내부 검증 요약과 ≥30 cc 구간에 표시합니다. 요약 수치의 분모·적용 기준과 특이도 91.4%의 산출 조건이 공개되지 않아 전체 환자 성능으로 일반화하기 어렵습니다. 논문 AI 단독 민감도는 판독 연구군 75.8%, 외부 검증군 75.6%였습니다.'],
+          ['PCA나 LVO를 어느 정도 검출하나요?', 'PCA는 논문 그림 4c의 우측 PCA 영역 경색 사례로 설명할 수 있습니다. LVO·MeVO·SVO는 제조사가 안내한 경색 범위이며 유형별 또는 혈관별 정량 성능은 공개 자료에서 확인되지 않습니다.'],
+          ['연동 버전에서도 같은 성능과 기능을 제공하나요?', '연구 모델과 현행 판매·연동 버전의 일치 여부, 알림·ASPECTS 기능 제공 여부와 적용 허가 범위는 확인이 필요합니다. 제조사에 시험군 구성, 판정 임계값, 신뢰구간, 병변 크기·혈관 영역별 분모 및 모델 버전을 요청할 수 있습니다.']
+        ],
+        links: [['제조사 내부 검증 표기', 'https://www.purple-ai.co/solutions/infarct'], ['논문 전문', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC13457881/']]
+      }
+    ],
+    entries: [
+      {
+        doi: '10.1038/s41598-026-55530-9', metric: '72.03% → 75.63%',
+        label: 'AI 보조 판독 정확도 · +3.60%p', n: '917건 · 경색 367, 정상 대조군 550 · 판독자 9명',
+        designLabel: '다기관 후향 무작위 교차 판독 연구 · DWI/ADC 기준',
+        result: 'AI 미보조 → 보조 시 정확도 72.03% → 75.63%, 민감도 65.40% → 69.66%, 특이도 76.46% → 79.62%로 향상됐습니다(모두 p<0.001, 표 3). 같은 연구군의 AI 단독 성능은 AUROC 0.8144, 민감도 75.8%, 특이도 72.6%였습니다.',
+        limit: '경색 367건 중 187건(51.0%)이 5 mL 이하였습니다. MRI를 받을 수 있었던 환자 중심의 후향 평가이며, 연구 모델과 현행 연동 버전의 일치 여부는 확인이 필요합니다.',
+        extra: ['논문 PDF', 'https://www.nature.com/articles/s41598-026-55530-9.pdf']
+      },
+      {
+        title: 'Yun 등 외부 검증 · 동일 논문의 별도 코호트', venue: 'Scientific Reports', year: 2026,
+        kind: '동일 논문 · 외부 검증', url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC13457881/#Tab2',
+        metric: '75.6% / 71.6%', label: '외부 검증 AI 단독 민감도 / 특이도',
+        n: '개발기관과 다른 4개 기관 · 경색 700, 대조군 700',
+        designLabel: '다기관 외부 검증 · 환자 단위 AI 단독 성능',
+        result: '판정 임계값 50%에서 정확도 73.6%, 민감도 75.6%, 특이도 71.6%였습니다(표 2).',
+        limit: '경색과 대조군을 1:1로 선정한 연구용 표본입니다. 현장 환자 분포나 판독 보조 효과는 이 코호트에서 확인되지 않았습니다.'
+      },
+      {
+        title: 'Hyper Insight™ – Infarct 제조사 공개 내부 검증', venue: 'Purple AI',
+        kind: '제조사 공개 · 내부 검증', url: 'https://www.purple-ai.co/solutions/infarct',
+        metric: '88.9% / 91.4%', label: '제조사 내부 검증 표기 · 민감도 / 특이도',
+        result: '제조사가 공개한 병변 부피 기준별 민감도는 ≥10 cc 79.0%, ≥20 cc 84.8%, ≥30 cc 88.9%입니다.',
+        limit: '각 구간의 분모, 요약 수치 산출 조건, 판정 임계값 및 모델 버전이 공개 페이지에 명시되지 않았습니다. 동일 페이지에 인용된 917건 논문 결과와 직접 비교하기 어렵습니다.'
+      }
+    ]
+  },
   '941': { entries: [
     { page: 17, kind: 'NECA 공개 평가보고서 · 녹내장', metric: '93.86%', label: 'Wisky-GLC 민감도', limit: 'NECA 공개 보고서에 수록된 질환별 제출자료 요약입니다. 공개본으로는 연구의 세부 방법과 독립 외부 검증을 확인하기 어렵습니다.' },
     { page: 18, kind: 'NECA 공개 평가보고서 · 황반변성', metric: '95.24%', label: 'Wisky-AMD 민감도', limit: '황반변성 모듈의 제출자료 요약입니다. 이 수치를 다른 모듈이나 통합 선별 성능에 적용할 수 없습니다.' },
     { page: 19, kind: 'NECA 공개 평가보고서 · 당뇨망막병증', metric: '91.39%', label: 'Wisky-DR 민감도', limit: '당뇨망막병증 모듈의 제출자료 요약입니다. 일차 의료기관에서의 장기 임상 효과는 이 자료에서 확인되지 않습니다.' }
   ] },
   '531': { entries: [
-    { doi: '10.1609/aaai.v40i47.41470', kind: 'AAAI 학술대회 논문', metric: '0.93', label: '4개 질환 평균 AUC · 본문 표 1', result: '본문 표 1에서 4개 질환 평균 AUC 0.93, 민감도 0.89, 특이도 0.87, 정확도 0.88이 보고됐습니다.', limit: '대상자·영상·기관 수와 신뢰구간을 공개하지 않았습니다. 초록과 본문 수치가 다르며 논문에는 X-EYE 상품명 대신 REMEDIS가 기재됐습니다.', extra: ['공개 전문 PDF', 'https://ojs.aaai.org/index.php/AAAI/article/download/41470/45431'] },
+    { doi: '10.1609/aaai.v40i47.41470', kind: 'AAAI 학술대회 논문 · 관련 모델', metric: '0.93', label: 'REMEDIS 4개 질환 평균 AUC · 본문 표 1', result: '본문 표 1에서 4개 질환 평균 AUC 0.93, 민감도 0.89, 특이도 0.87, 정확도 0.88이 보고됐습니다.', limit: '대상자·영상·기관 수와 신뢰구간을 공개하지 않았습니다. 초록과 본문 수치가 다르며 논문에는 X-EYE 상품명 대신 REMEDIS가 기재됐습니다.', extra: ['공개 전문 PDF', 'https://ojs.aaai.org/index.php/AAAI/article/download/41470/45431'] },
     { doi: '10.1109/mlsp68619.2026.11772568', kind: 'IEEE MLSP 학술대회 논문 · 관련 모델', metric: '0.912', label: '공개 안저 데이터 5겹 교차검증 mAUC', result: 'ODIR-2019의 환자 단위 5겹 교차검증에서 mAUC 0.912, mF1 0.653을 보고했습니다.', limit: '공개 데이터의 알고리즘 검증입니다. 상용 X-EYE와 모델 동일성, 외부 임상 성능 및 임상 적용 임계값은 확인되지 않았습니다.', extra: ['공개 사전출판본', 'https://arxiv.org/abs/2608.09752'] }
   ] },
   '536': { entries: [
-    { title: 'Pine-DXC 공식 제조사 카탈로그', venue: '신라시스템', kind: '제조사 자료', url: 'https://www.sillasystem.com/pdf/Pine-DX_Catalog_2024.pdf#page=2', label: '척추 X-ray의 Cobb 각도 측정', result: '제조사 자료에서 척추 측만 Cobb 각도 자동 산출 및 결과 시각화 기능을 설명합니다.', limit: '제품이 명시된 동료심사 성능 논문은 확인되지 않았습니다. 제조사 설명만으로 판독자 대비 측정 오차와 재현성을 판단하기 어렵습니다.' }
+    { title: 'Pine-DX 시리즈 제조사 안내', venue: '신라시스템', kind: '제조사 자료', url: 'https://www.sillasystem.com/business/medicalai.php', label: '척추 X-ray의 Cobb 각도 측정', result: '제조사 안내와 국내 인증 사용목적에서 척추 X-ray의 Cobb 각도 분석을 확인할 수 있습니다.', limit: '제품이 명시된 동료심사 성능 논문은 확인되지 않았습니다. 제조사 설명만으로 판독자 대비 측정 오차와 재현성을 판단하기 어렵습니다.' }
   ] },
   '893': { entries: [
     { doi: '10.3390/diagnostics16193093', metric: '0.593 → 0.855', label: 'AI 보조 시 α각의 전문의 기준 일치도 ICC', limit: '의대생 53명과 환자 28명의 영상 38장을 이용한 연구입니다. 성능은 선별된 영상의 결과이며 교신저자 소속에 제조사가 포함됩니다.' },

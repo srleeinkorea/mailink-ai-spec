@@ -24,14 +24,14 @@ function studyEntries(product) {
     const study = studies.find(item => (
       entry.doi && doiOf(item.doi) === doiOf(entry.doi) ||
       entry.study && item.knowledge_ids?.study_id === entry.study ||
-      entry.page && item.hta?.page === entry.page
+      entry.page && !item.doi && item.hta?.page === entry.page
     ));
     const highlight = (product.evidence.highlights || []).find(item =>
       entry.doi && doiOf(item.doi) === doiOf(entry.doi));
     const record = { ...study, ...entry };
     record.kind ||= '동료심사 논문';
     record.url = entry.url || (record.doi ? 'https://doi.org/' + record.doi : study?.url);
-    record.meaning = highlight?.m;
+    record.meaning ||= highlight?.m;
     record.designLabel ||= ({
       META: '체계적 고찰 또는 메타분석',
       RCT: '무작위 배정 연구',
@@ -51,38 +51,42 @@ function productImage(product) {
 }
 
 function buildSlides(product, studies, official) {
+  const content = BRIEF_EVIDENCE[product.id] || {};
+  const review = BRIEF_REVIEW[product.id];
   const ev = product.evidence;
   const reg = product.regulatory;
   const tech = product.technical;
   const general = product.general;
   const image = productImage(product);
   const row = (heading, value) => value ? `<dt>${heading}</dt><dd>${esc(value)}</dd>` : '';
-  const direct = studies.filter(study => study.kind.startsWith('동료심사 논문') || study.kind === 'AAAI 학술대회 논문');
-  const state = direct.length
-    ? '제품 관련 연구 ' + direct.length + '건'
-    : '제품을 직접 평가한 동료심사 논문 미확인';
-  const source = study => sourceLink(study.url, study.doi && !study.kind.startsWith('배경') ? '논문 원문' : '자료 원문');
+  const state = '대표 근거 자료 ' + studies.length + '건';
+  const source = study => sourceLink(study.url, study.doi ? '논문 확인' : '자료 원문');
   const heading = (label, title) => `<header><p class="eyebrow">${label}</p><h2>${esc(title)}</h2></header>`;
   const listed = (title, content) => ({ title, body: content, style: '' });
 
+  const tags = content.coverTags?.map(tag => `<li>${esc(tag)}</li>`).join('');
   const slides = [{
     title: 'Brief', style: 'cover', body: `<div class="cover-copy">
       <p class="eyebrow">Evidence Brief${internal ? ' · 내부 검토용' : ''}</p>
-      <h1>${esc(product.product)}</h1><p class="cover-lead">${esc(general.summary_line || general.task)}</p>
+      ${content.coverTitle ? `<p class="cover-product">${esc(product.product)}</p>` : ''}
+      <h1>${esc(content.coverTitle || product.product)}</h1><p class="cover-lead">${esc(content.topline || review?.scope || general.summary_line || general.task)}</p>
+      ${tags ? `<ul class="cover-tags" aria-label="주요 기능">${tags}</ul>` : ''}
       <div class="metrics">${studies.slice(0, 2).filter(s => s.metric).map(s =>
         `<div><strong>${esc(s.metric)}</strong><span>${esc(s.label)}</span><small>${esc(s.kind)}</small></div>`).join('')}</div>
       <p class="cover-state">${esc(state)} · ${esc(product.vendor)}</p></div>${image}`
-  }, listed('근거 요약', `${heading('Evidence summary', '대표 근거 요약')}
-    <p class="study-state">${esc(state)}</p>
+  }, listed('근거 요약', `${heading('Evidence summary', content.summaryTitle || '대표 근거 요약')}
+    ${content.summaryTitle ? '' : `<p class="study-state">${esc(state)}</p>`}
     <table><thead><tr><th>연구·자료</th><th>평가 대상</th><th>주요 결과</th></tr></thead>
     <tbody>${studies.map(s => `<tr><td><b>${esc(s.venue || s.kind)} ${esc(s.year)}</b><small>${esc(s.kind)} · ${source(s)}</small></td>
     <td>${esc(s.n || '공개 규모 미확인')}${s.version ? `<small>${esc(s.version)}</small>` : ''}</td>
-    <td>${esc([s.metric, s.label].filter(Boolean).join(' · ') || s.result)}</td></tr>`).join('')}</tbody></table>
-    <footer>연구마다 평가 대상, 지표와 비교 기준이 다릅니다.</footer>`),
-  listed('작동 방식', `${heading('How it works', '사용 목적과 작동 방식')}
-    <div class="workflow">${image}<dl>${row('사용 목적', reg.intended_use || general.task)}
+    <td>${esc(s.summaryFinding || [s.metric, s.label].filter(Boolean).join(' · ') || s.result)}</td></tr>`).join('')}</tbody></table>
+    <footer>${esc(content.summaryNote || '연구마다 평가 대상, 지표와 비교 기준이 다릅니다.')}</footer>`),
+  listed('기능·허가 범위', `<header><h2>제품 기능과 허가 범위</h2></header>
+    <dl class="evidence-facts">${row('허가 사용 목적', reg.intended_use)}
     ${row('입력', general.input_data)}${row('출력', tech.output)}
-    ${row('국내 허가', reg.mfds || reg.kr_status)}${row('연동 버전', ev.current_version)}</dl></div>`)
+    ${row('제조사 안내 기능', tech.key_features?.join(' · '))}
+    ${row('국내 품목 정보', reg.mfds || reg.kr_status)}</dl>
+    <footer>${official}</footer>`)
   ];
 
   studies.forEach((study, number) => slides.push({
@@ -101,12 +105,44 @@ function buildSlides(product, studies, official) {
         <section class="limitations"><h3>한계 · 해석 시 고려</h3><p>${esc(study.limit)}</p></section></div>`
   }));
 
+  for (const section of content.sections || []) {
+    if (section.internal && !internal) continue;
+    const facts = section.facts
+      ? `<dl class="evidence-facts">${section.facts.map(([label, value]) => row(esc(label), value)).join('')}</dl>` : '';
+    const table = section.columns ? `<table><thead><tr>${section.columns.map(label =>
+      `<th scope="col">${esc(label)}</th>`).join('')}</tr></thead><tbody>${section.rows.map(([label, ...values]) =>
+      `<tr><th scope="row">${esc(label)}</th>${values.map(value => `<td>${esc(value)}</td>`).join('')}</tr>`).join('')}</tbody></table>` : '';
+    const links = section.links.map(([label, url]) => sourceLink(url, label)).join(' · ');
+    slides.push(listed(section.title, `<header><h2>${esc(section.heading)}</h2></header>${facts}${table}<footer>${links}</footer>`));
+  }
+
+  if (review) {
+    const evidenceLinks = studies.slice(0, 2).map(source).filter(Boolean).join(' · ');
+    slides.push(listed('임상적 의의', `<header><h2>임상적 의미와 적용 범위</h2></header>
+      <dl class="evidence-facts">${row('설명할 수 있는 기능', review.scope)}
+      ${row('연구 결과의 의미', review.use)}</dl>
+      <footer>${[official, evidenceLinks].filter(Boolean).join(' · ')}</footer>`));
+    if (internal) {
+      slides.push(listed('대외 응대 Q&A', `<header><h2>제품 문의에 답하기</h2></header>
+        <dl class="evidence-facts">${row('질문', review.question)}
+        ${row('답변', review.answer)}</dl>
+        <footer>${[official, evidenceLinks].filter(Boolean).join(' · ')}</footer>`));
+    }
+  }
+
   if (internal) {
+    const reimbursement = reg.reimb;
+    const permitDocument = reg.mfds_documents?.documents?.find(document => document.result_page);
     slides.push(listed('검토 메모', `${heading('Internal review', '제품 버전과 추가 확인 항목')}
-      <dl class="internal-notes">${row('연동 버전', ev.current_version || '확인 필요')}
+      <dl class="evidence-facts">${row('연동 버전', ev.current_version || '확인 필요')}
       ${row('연구 모델과 비교', ev.version_note || '논문의 연구 모델과 허가·연동 버전 대조')}
-      ${row('학습 자료', tech.limits?.training || '학습 자료와 검증 자료의 기관·기간 및 중복 여부 확인')}
-      ${row('허가 성능', tech.limits?.mfds_perf || '임상 목적, 대상군과 비교 기준을 허가 자료와 대조')}</dl>`));
+      ${row('허가 성능 기준', permitDocument?.result || tech.limits?.mfds_perf || '허가 문서의 기준 확인 필요')}
+      ${row('신의료기술·급여 자료', [reimbursement?.type, reimbursement?.period].filter(Boolean).join(' · '))}
+      ${row('추가 확인', reimbursement?.note)}</dl>
+      <footer>${[
+        permitDocument && sourceLink(permitDocument.file + '#page=' + permitDocument.result_page, '식약처 공개 허가사항'),
+        sourceLink(reimbursement?.url, '고시·평가 자료')
+      ].filter(Boolean).join(' · ')}</footer>`));
   }
 
   slides.push(listed('원문', `${heading('References', '참고문헌과 원문')}
@@ -124,9 +160,15 @@ function mount(product) {
   brief.setAttribute('aria-label', title);
   document.querySelector('#brief-title').textContent = title;
   page.innerHTML = `<p><a href="../#/p/${encodeURIComponent(product.id)}">마이링크 연동 AI ↗</a></p>
-    <h1>${esc(product.product)}</h1><p>${esc(product.general.summary_line || product.general.task)}</p>
+    <h1>${esc(product.product)}</h1><p>${esc(BRIEF_EVIDENCE[product.id]?.topline || BRIEF_REVIEW[product.id]?.scope || product.general.summary_line || product.general.task)}</p>
     <button type="button" id="open-brief">브리핑 열기</button>`;
-  const official = sourceLink(product.general.vendor_url || product.image?.source_url, '제조사 제품 자료');
+  const official = sourceLink(product.technical.key_features_source?.url || product.general.vendor_url, '제조사 제품 자료');
+  const detailedBrief = DETAILED_BRIEF[product.id];
+  if (detailedBrief) {
+    const link = brief.querySelector('#detailed-brief');
+    link.href = internal ? detailedBrief.internal : detailedBrief.public;
+    link.hidden = false;
+  }
   const slides = buildSlides(product, studies, official);
   stage.innerHTML = slides.map((slide, index) =>
     `<article class="slide ${slide.style}" aria-label="${index + 1} / ${slides.length} ${slide.title}" hidden>
@@ -135,12 +177,21 @@ function mount(product) {
     `<button type="button" data-slide="${index}" aria-label="${index + 1}장 ${slide.title}">${slide.title}</button>`).join('');
 
   let current = 0;
+  const previousButton = brief.querySelector('[data-action="prev"]');
+  const nextButton = brief.querySelector('[data-action="next"]');
   function go(index) {
     current = Math.max(0, Math.min(index, slides.length - 1));
+    const focused = document.activeElement;
+    const atStart = current === 0;
+    const atEnd = current === slides.length - 1;
     [...stage.children].forEach((slide, number) => { slide.hidden = number !== current; });
     [...tabs.children].forEach((tab, number) => tab.setAttribute('aria-current', String(number === current)));
-    brief.querySelector('[data-action="prev"]').disabled = current === 0;
-    brief.querySelector('[data-action="next"]').disabled = current === slides.length - 1;
+    if (tabs.contains(focused) || (atStart && focused === previousButton) || (atEnd && focused === nextButton)) {
+      tabs.children[current].focus({ preventScroll: true });
+    }
+    tabs.children[current].scrollIntoView({ block: 'nearest', inline: 'nearest' });
+    previousButton.disabled = atStart;
+    nextButton.disabled = atEnd;
     viewport.scrollTop = 0;
   }
   const actions = {
