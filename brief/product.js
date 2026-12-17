@@ -77,6 +77,36 @@ function paperFigure(product, study, registries) {
     <p>원문 그림 아님 · ${esc(drawing.src || '공개 논문')} 수치로 다시 그림 · ${sourceLink(study.url, '원문 그림 보기')}</p></div>`;
 }
 
+/* 820: grouped evidence summary, following the 493 Evidence Brief convention. */
+function pdEvidenceSummary(){
+  const ref=(doi,label,no)=>`<a href="https://doi.org/${doi}" target="_blank" rel="noopener">${label}<sup>[${no}]</sup></a>`;
+  const w=ref('10.1186/s41747-026-00832-w','Wallert 2026',1);
+  const p=ref('10.3348/kjr.2025.0208','Park 2025',2);
+  const s=ref('10.3174/ajnr.a8585','Suh 2025',3);
+  const group=label=>`<tr class="es-group"><th colspan="5" scope="rowgroup">${label}</th></tr>`;
+  const row=(ref,n,version,result,meaning)=>`<tr><td>${ref}</td><td>${n}</td><td class="es-version">${version}</td><td class="es-result">${result}</td><td>${meaning}</td></tr>`;
+  return `<header><p class="eyebrow">Evidence summary</p><h2>판독 보조 · AI 단독 성능 · 흑질 고신호 정량 근거</h2></header>
+    <p class="pd-summary-context">현행 Heuron PD = Heuron IPD(나이그로좀 분석) + Heuron NM(뉴로멜라닌 정량). 아래는 관련 IPD·NI 모듈 연구입니다.</p>
+    <table class="grouped-summary"><colgroup><col style="width:12%"><col style="width:22%"><col style="width:20%"><col style="width:24%"><col style="width:22%"></colgroup>
+    <thead><tr><th scope="col">문헌</th><th scope="col">대상</th><th scope="col">버전</th><th scope="col">결과</th><th scope="col">임상적 의미</th></tr></thead>
+    <tbody>
+    ${group('판독 보조 효과 (AI 없이 → AI 보조)')}
+    ${row(w,'불확실 파킨슨증 180명<br>판독자 4명','IPD v1.0.1.9<br>NI v1.0.0.18','정확도 <b>79.5% → 87.0%</b><br>특이도 71.3% → 86.8%','판독 정확도 개선(4명 중 2명 유의)')}
+    ${row(p,'파킨슨병 59명·정상 80명<br>판독자 4명','IPD v1.0.1.0','판독자 일치도 κ <b>0.73 → 0.87</b><br>특이도 3명 개선','정상 소견의 과판독 감소 및 일관성 향상')}
+    ${group('AI 단독 성능')}
+    ${row(w,'불확실 파킨슨증<br>178건 분석 성공','IPD v1.0.1.9','정확도 <b>86.0%</b><br>민감도 90.5% · 특이도 81.9%','퇴행성·비퇴행성 파킨슨증 구분 지원')}
+    ${row(s,'외부 검증 237명<br>파킨슨병 168·대조 69','IPD v1.0.1.10','좌·우 AUROC <b>0.967 / 0.976</b><br>환자 단위 민감도 97.0% · 특이도 95.7%','본태성 떨림·약물유발 파킨슨증 감별 근거')}
+    ${group('흑질 고신호 부피 정량 (NI)')}
+    ${row(s,'동일 외부 검증 237명','NI v1.0.0.19','좌·우 AUROC <b>0.915 / 0.928</b>','고신호 부피 정량의 진단 정보 확인')}
+    </tbody></table>
+    <footer>IPD·NI 연구 결과이며 현행 PD 통합 제품·NM 정량 성능을 직접 검증한 결과가 아닙니다. NI의 고신호 부피와 NM의 뉴로멜라닌은 별도 지표이며, 비전형 파킨슨증 감별 성능은 확인되지 않았습니다.</footer>`;
+}
+function pdHowItWorks(product, official){
+  return {title:'How it works',style:'pd-how',body:`<header><p class="eyebrow">How it works</p><h2>뇌 MRI에서 나이그로좀과 뉴로멜라닌을 분석합니다</h2></header>
+    <div class="pd-how-grid">${productImage(product)}<div>
+    <dl class="pd-how-facts"><dt>입력</dt><dd>${esc(product.general.input_data)}</dd><dt>IPD</dt><dd>나이그로좀 신호를 자동 분석해 신경퇴행성 파킨슨증 진단 판단을 보조합니다.</dd><dt>NM</dt><dd>뉴로멜라닌 영역을 정량 분석해 MRI에서 육안으로 구분하기 어려운 차이를 수치로 제시합니다.</dd><dt>출력 예시</dt><dd>${esc(product.technical.output)} · 뉴로멜라닌 영역 정량 정보</dd></dl></div></div>
+    <footer><a href="../#/p/820" target="_blank" rel="noopener">제품 상세 · 허가사항 · 전체 화면 보기 ↗</a></footer>`};
+}
 function buildSlides(product, studies, official, visuals) {
   const content = BRIEF_EVIDENCE[product.id] || {};
   const review = BRIEF_REVIEW[product.id];
@@ -105,23 +135,25 @@ function buildSlides(product, studies, official, visuals) {
       ${clinical ? '' : `<div class="metrics">${studies.slice(0, 2).filter(s => s.metric).map(s =>
         `<div><strong>${esc(s.metric)}</strong><span>${esc(s.label)}</span><small>${esc(s.kind)}</small></div>`).join('')}</div>`}
       <p class="cover-state">${esc(clinical ? product.vendor : state + ' · ' + product.vendor)}</p></div>${image}`
-  }, listed('근거 요약', `${heading('Evidence summary', summaryTitle || '대표 근거 요약')}
+  }, String(product.id)==='820' ? {title:'근거 요약', style:'pd-evidence-summary', body:pdEvidenceSummary()} : listed('근거 요약', `${heading('Evidence summary', summaryTitle || '대표 근거 요약')}
     ${clinical ? `<p class="clinical-context">${esc(clinical.context)}</p>` : summaryTitle ? '' : `<p class="study-state">${esc(state)}</p>`}
     <table><thead><tr><th>연구·자료</th><th>평가 대상</th><th>주요 결과</th></tr></thead>
     <tbody>${studies.map(s => `<tr><td><b>${esc(s.venue || s.kind)} ${esc(s.year)}</b><small>${esc(s.kind)} · ${source(s)}</small></td>
     <td>${esc(s.n || '공개 규모 미확인')}${s.version ? `<small>${esc(s.version)}</small>` : ''}</td>
     <td>${esc(s.summaryFinding || [s.metric, s.label].filter(Boolean).join(' · ') || s.result)}</td></tr>`).join('')}</tbody></table>
-    <footer>${esc(clinical?.limit || content.summaryNote || '연구마다 평가 대상, 지표와 비교 기준이 다릅니다.')}</footer>`),
-  listed('기능·허가 범위', `<header><h2>제품 기능과 허가 범위</h2></header>
-    <dl class="evidence-facts">${row('허가 사용 목적', reg.intended_use)}
-    ${row('입력', general.input_data)}${row('출력', tech.output)}
-    ${row('제조사 안내 기능', tech.key_features?.join(' · '))}
-    ${row('국내 품목 정보', reg.mfds || reg.kr_status)}</dl>
-    <footer>${official}</footer>`)
+    <footer>${esc(clinical?.limit || content.summaryNote || '연구마다 평가 대상, 지표와 비교 기준이 다릅니다.')}</footer>`)
   ];
 
-  if (product.id === '493') slides.push(...ichFigureSlides(image, sourceLink));
-  slides.splice(2, 0, ...briefVisualSlides(product, studies, visuals, esc, sourceLink));
+  if (String(product.id)==='493') {
+    // 493 has one dedicated workflow page; avoid repeated generic gallery / evidence graphics.
+    slides.splice(2, 0, ...ichFigureSlides(image, sourceLink, product, official));
+  } else if (String(product.id)==='820') {
+    // Combine product screen and regulatory/function information into one page.
+    const evidenceVisuals=briefVisualSlides(product, studies, visuals, esc, sourceLink).filter(slide=>slide.title!=='제품 화면');
+    slides.splice(2, 0, pdHowItWorks(product, official), ...evidenceVisuals);
+  } else {
+    slides.splice(2, 0, ...briefVisualSlides(product, studies, visuals, esc, sourceLink));
+  }
 
   studies.forEach((study, number) => { const figure = paperFigure(product, study, visuals); slides.push({
     title: study.doi && !study.kind.startsWith('배경') ? '논문 ' + (number + 1) : '자료 ' + (number + 1),
