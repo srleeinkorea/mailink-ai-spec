@@ -188,3 +188,4 @@
 .vclaim .chip.diff{background:#fdecea;color:#a8321f}
 .vclaim .chip.unv{background:#fff4e0;color:#8a5200}
 .vclaim .chip.off{background:#eaf1fa;color:#2f5f94}
+.rcd span small{display:block;font-size:11px;color:var(--fg3)}.rcd i{min-height:30px}.rcd s.rr{background:#c9a35b;opacity:.45;height:8px;margin-top:-4px;border-radius:4px}.rcd em{width:11px;height:11px;margin:-5.5px 0 0 -5.5px;border:1.5px solid var(--card)}.rcd em.rk{background:transparent;border:1.5px solid #a0782d;width:8px;height:8px;margin:-5.5px 0 0 -5.5px}.rch .rk{background:transparent;border:1.5px solid #a0782d}.rch .rv{background:var(--pri)}.rch .rx{background:#8b98a8}.rch .rr{background:#c9a35b;opacity:.45}

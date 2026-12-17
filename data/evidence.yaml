@@ -165,7 +165,7 @@
     headline: "동료심사 논문 3편 (Radiology 2024, AJR 2017 등)"
     studies:
       - {title: "Computerized Bone Age Estimation Using Deep Learning Based Program: Evaluation of the Accuracy and Efficiency", venue: American Journal of Roentgenology, year: 2017, design: 정확도·효율성 평가, result: "정확도·판독 효율 평가 (세부 수치 원문 확인 필요)", url: "https://pubmed.ncbi.nlm.nih.gov/?term=Computerized+Bone+Age+Estimation+Using+Deep+Learning+Based+Program+Evaluation+of+the+Accuracy+and+Efficiency"}
-      - {title: "Comparison of Commercial AI Software Performance for Radiograph Lung Nodule Detection and Bone Age Prediction", venue: Radiology, year: 2024, design: 상용 AI 비교, n: "손 X-ray 326명 (네덜란드 7개 병원)", result: "골연령 AI 2종 RMSE 0.63년·0.57년 vs 판독의 0.68년, 유의차 없음 (제품별 대응은 원문 확인 필요)", url: "https://doi.org/10.1148/radiol.230981"}
+      - {title: "Comparison of Commercial AI Software Performance for Radiograph Lung Nodule Detection and Bone Age Prediction", venue: Radiology, year: 2024, design: "후향 · 네덜란드 7개 병원 · 상용 AI 독립 비교 (Project AIR)", n: "손 X-ray 326명 (평균 10세, 여아 173명), 판독의 14명은 무작위 95장씩", result: "VUNO Med-BoneAge v1.1 평균 차이(bias) 0.01년 (95% CI -0.05~0.07), BoneXpert 0.07년, 판독의 14명 -0.11년. 기준과의 상관 r=0.99. AI 2종 RMSE 0.63·0.57년 vs 판독의 0.68년, 유의차 없음 (제품별 RMSE는 본문 표 확인 필요)", url: "https://doi.org/10.1148/radiol.230981"}
       - {title: "A comparison of two AI-based methods for assessing bone age in Turkish children: BoneXpert and VUNO Med-Bone Age", venue: Diagnostic and Interventional Radiology, year: 2024, design: "외부(튀르키예) 비교", n: "292명 (1~15세)", result: "수동 GP 판독과 높은 일치. 여아 ICC VUNO 0.990 vs BoneXpert 0.982 (VUNO v1.0.3)", url: "https://doi.org/10.4274/dir.2024.242790"}
 
 "655":
