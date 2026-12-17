@@ -15,8 +15,8 @@ const BRIEF_EVIDENCE = {
     { doi: '10.4274/dir.2026.263984', metric: '0.97', label: '응급실 4개 제품 비교에서 AUPRC', limit: '단일기관 응급실 436건입니다. AUROC와 민감도에서 제품 간 유의차가 확인되지 않았고, 지표별 우열은 달랐습니다.' }
   ] },
   '508': {
-    coverTitle: '손 X-ray로 골연령을 판단할 때, AI가 비교할 후보를 먼저 보여 줍니다',
-    topline: 'Greulich–Pyle(GP) 표준 영상과 AI가 제시한 후보를 비교해 골연령을 판독합니다.',
+    coverTitle: '소아 손 X-ray에서 골연령을 추정합니다',
+    topline: 'Greulich–Pyle(GP) 방식의 골연령 후보와 참조 영상을 보여 주어, 의료진이 환자의 X-ray와 대조할 수 있습니다.',
     summaryTitle: '도입 전에 볼 두 가지, 판독 차이와 소요 시간',
     summaryNote: '연구는 이전 VUNO Med-BoneAge 버전으로 수행됐습니다. 병원 도입 시 연동 버전으로 기존 판독과의 차이와 소요 시간을 확인할 근거로 활용할 수 있습니다.',
     entries: [

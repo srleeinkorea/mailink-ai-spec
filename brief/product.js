@@ -64,23 +64,27 @@ function buildSlides(product, studies, official) {
   const heading = (label, title) => `<header><p class="eyebrow">${label}</p><h2>${esc(title)}</h2></header>`;
   const listed = (title, content) => ({ title, body: content, style: '' });
 
-  const tags = content.coverTags?.map(tag => `<li>${esc(tag)}</li>`).join('');
+  const clinical = CLINICAL_BRIEFS[product.id];
+  const title = clinical?.title || content.coverTitle;
+  const tags = (clinical?.tags || content.coverTags)?.map(tag => `<li>${esc(tag)}</li>`).join('');
+  const summaryTitle = clinical?.heading || content.summaryTitle;
   const slides = [{
     title: 'Brief', style: 'cover', body: `<div class="cover-copy">
       <p class="eyebrow">Evidence Brief${internal ? ' · 내부 검토용' : ''}</p>
-      ${content.coverTitle ? `<p class="cover-product">${esc(product.product)}</p>` : ''}
-      <h1>${esc(content.coverTitle || product.product)}</h1><p class="cover-lead">${esc(content.topline || review?.scope || general.summary_line || general.task)}</p>
+      ${title ? `<p class="cover-product">${esc(product.product)}</p>` : ''}
+      <h1>${esc(title || product.product)}</h1>
+      ${clinical ? '' : `<p class="cover-lead">${esc(content.topline || review?.scope || general.summary_line || general.task)}</p>`}
       ${tags ? `<ul class="cover-tags" aria-label="주요 기능">${tags}</ul>` : ''}
-      <div class="metrics">${studies.slice(0, 2).filter(s => s.metric).map(s =>
-        `<div><strong>${esc(s.metric)}</strong><span>${esc(s.label)}</span><small>${esc(s.kind)}</small></div>`).join('')}</div>
-      <p class="cover-state">${esc(state)} · ${esc(product.vendor)}</p></div>${image}`
-  }, listed('근거 요약', `${heading('Evidence summary', content.summaryTitle || '대표 근거 요약')}
-    ${content.summaryTitle ? '' : `<p class="study-state">${esc(state)}</p>`}
+      ${clinical ? '' : `<div class="metrics">${studies.slice(0, 2).filter(s => s.metric).map(s =>
+        `<div><strong>${esc(s.metric)}</strong><span>${esc(s.label)}</span><small>${esc(s.kind)}</small></div>`).join('')}</div>`}
+      <p class="cover-state">${esc(clinical ? product.vendor : state + ' · ' + product.vendor)}</p></div>${image}`
+  }, listed('근거 요약', `${heading('Evidence summary', summaryTitle || '대표 근거 요약')}
+    ${clinical ? `<p class="clinical-context">${esc(clinical.context)}</p>` : summaryTitle ? '' : `<p class="study-state">${esc(state)}</p>`}
     <table><thead><tr><th>연구·자료</th><th>평가 대상</th><th>주요 결과</th></tr></thead>
     <tbody>${studies.map(s => `<tr><td><b>${esc(s.venue || s.kind)} ${esc(s.year)}</b><small>${esc(s.kind)} · ${source(s)}</small></td>
     <td>${esc(s.n || '공개 규모 미확인')}${s.version ? `<small>${esc(s.version)}</small>` : ''}</td>
     <td>${esc(s.summaryFinding || [s.metric, s.label].filter(Boolean).join(' · ') || s.result)}</td></tr>`).join('')}</tbody></table>
-    <footer>${esc(content.summaryNote || '연구마다 평가 대상, 지표와 비교 기준이 다릅니다.')}</footer>`),
+    <footer>${esc(clinical?.limit || content.summaryNote || '연구마다 평가 대상, 지표와 비교 기준이 다릅니다.')}</footer>`),
   listed('기능·허가 범위', `<header><h2>제품 기능과 허가 범위</h2></header>
     <dl class="evidence-facts">${row('허가 사용 목적', reg.intended_use)}
     ${row('입력', general.input_data)}${row('출력', tech.output)}
@@ -88,6 +92,8 @@ function buildSlides(product, studies, official) {
     ${row('국내 품목 정보', reg.mfds || reg.kr_status)}</dl>
     <footer>${official}</footer>`)
   ];
+
+  if (product.id === '493') slides.push(...ichFigureSlides(image, sourceLink));
 
   studies.forEach((study, number) => slides.push({
     title: study.doi && !study.kind.startsWith('배경') ? '논문 ' + (number + 1) : '자료 ' + (number + 1),

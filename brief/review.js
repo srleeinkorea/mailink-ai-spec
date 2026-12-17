@@ -1,7 +1,7 @@
 const DETAILED_BRIEF = {
   '493': { public: '493.html?v=20261217-clinical', internal: '493-internal.html?v=20261217-clinical' },
-  '508': { public: '508.html?v=20261217-clinical', internal: '508-internal.html?v=20261217-clinical' },
-  '768': { public: '768.html?v=20261217-2', internal: '768-internal.html?v=20261217-1' }
+  '508': { public: '508.html?v=20261217-clinical-2', internal: '508-internal.html?v=20261217-clinical-2' },
+  '768': { public: '768.html?v=20261217-clinical-context', internal: '768-internal.html?v=20261217-clinical-context' }
 };
 
 const BRIEF_REVIEW = {

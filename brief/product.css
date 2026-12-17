@@ -104,3 +104,33 @@ dd { margin: 0; }
 .cover .cover-product + h1 { margin-top: 16px; font-size: clamp(32px, 4vw, 45px); }
 .cover-tags { display: flex; flex-wrap: wrap; gap: 8px; padding: 0; margin: 16px 0; list-style: none; }
 .cover-tags li { border: 1px solid #69778a; border-radius: 999px; padding: 3px 10px; color: #e8ecf0; font-size: 14px; }
+
+.slide .clinical-context { margin: 14px 0 0; color: var(--muted); }
+
+.ich-workflow { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 24px; align-items: start; margin-top: 23px; }
+.ich-workflow figure { min-width: 0; }
+.ich-workflow figure img { max-height: 385px; }
+.ich-steps { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.ich-steps li { border-top: 3px solid #527884; padding: 12px; background: #e8eef0; }
+.ich-steps strong, .ich-steps span { display: block; }
+.ich-steps span { margin-top: 5px; font-size: 15px; }
+.slide .ich-plot { --label-width: 210px; --value-width: 140px; margin: 24px 0; }
+.ich-plot figcaption { color: var(--muted); font-size: 14px; margin: 0 0 12px; }
+.ich-axis { display: flex; justify-content: space-between; margin: 0 calc(var(--value-width) + 16px) 2px calc(var(--label-width) + 16px); font-size: 13px; color: var(--muted); }
+.ich-rows { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
+.ich-rows li { display: grid; grid-template-columns: var(--label-width) minmax(0, 1fr) var(--value-width); gap: 16px; align-items: center; min-height: 38px; }
+.ich-rows li > :last-child { text-align: right; font-variant-numeric: tabular-nums; }
+.ich-track { height: 1px; position: relative; background: #afbec6; }
+.ich-dot { width: 12px; height: 12px; position: absolute; top: 50%; transform: translate(-50%, -50%); border-radius: 50%; background: #14656c; }
+.ich-dot.without { border: 2px solid #546373; background: #f5f6f6; }
+.ich-interval { position: absolute; height: 3px; top: -1px; background: #73a1a1; }
+@media screen and (max-width: 820px) {
+  .ich-workflow { grid-template-columns: minmax(0, 1fr); gap: 15px; }
+  .ich-steps { gap: 8px; }
+  .ich-steps li { padding: 9px; }
+  .ich-steps span { font-size: 13px; }
+  .slide .ich-plot { --label-width: 96px; --value-width: 102px; }
+  .ich-axis { margin-right: calc(var(--value-width) + 9px); margin-left: calc(var(--label-width) + 9px); font-size: 11px; }
+  .ich-rows li { gap: 9px; font-size: 13px; }
+  .ich-dot { width: 9px; height: 9px; }
+}
