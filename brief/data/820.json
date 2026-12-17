@@ -1,0 +1,1380 @@
+{
+ "product": "Heuron PD",
+ "vendor": "휴런",
+ "category": "신경",
+ "lead": "SMWI 뇌 MRI에서 좌·우 나이그로좀-1을 자동으로 분석해 신경퇴행성 파킨슨증 진단을 보조하고, 뉴로멜라닌 영역 정량 정보를 제공합니다.",
+ "version": "20261217-820c",
+ "brief": {
+  "headline": "SMWI 뇌 MRI에서 나이그로좀-1 소실을<br>자동으로 판정합니다",
+  "tags": [
+   "SMWI 뇌 MRI",
+   "좌·우 나이그로좀-1 정상/비정상",
+   "뉴로멜라닌 정량",
+   "판독 보조"
+  ],
+  "tiles": [
+   {
+    "value": "87.0",
+    "unit": "%",
+    "metric": "판독 정확도 · AI 보조",
+    "note": "무보조 79.5%, 판독자 4명 평균 · CUPS 180명 [[1]]"
+   },
+   {
+    "value": "0.86",
+    "unit": "",
+    "metric": "판독자 간 일치도 (Fleiss κ)",
+    "note": "무보조 0.65 [[1]]"
+   },
+   {
+    "value": "97.0",
+    "unit": "%",
+    "metric": "환자 단위 민감도 · AI 단독",
+    "note": "특이도 95.7% · FP-CIT PET 기준 237명 [[3]]",
+    "note_internal": "특이도 95.7% · 제조사 공저, 단일 병원 외부 검증 [[3]]"
+   },
+   {
+    "value": "83.2",
+    "unit": "%",
+    "metric": "특이도 · 독립 검증",
+    "note": "민감도 100% · 판독 전문의 특이도 96.3% [[4]]"
+   }
+  ],
+  "ft": "D 제허 25-368 · Heuron PD (PD-PNX01) · 구 Heuron IPD (제허 21-257) · CUPS (Clinically Uncertain Parkinsonian Syndromes, 임상적으로 불확실한 파킨슨증)",
+  "image": {
+   "src": "../img/820.webp",
+   "alt": "Heuron IPD 판독 화면 — 좌·우 나이그로좀 분할과 부피",
+   "cap": "Heuron IPD 판독 화면 — 좌·우 나이그로좀 분할과 부피 (제조사 자료)"
+  }
+ },
+ "summary": {
+  "title": "판독 보조 연구 2편과 AI 단독 성능 연구가 보고됐습니다",
+  "title_internal": "판독 보조의 이득은 위양성 감소에 집중되고, 일부 판독자는 AI 보조 후 위음성이 늘었습니다",
+  "groups": [
+   {
+    "name": "판독 보조 — 판독의가 AI 결과를 함께 볼 때",
+    "cls": "ok",
+    "rows": [
+     {
+      "ref": 1,
+      "label": "Wallert 2026",
+      "target": "CUPS 180명 · 판독자 4명",
+      "version": "IPD 1.0.1.9",
+      "result": "정확도 <b>79.5→87.0%</b> · κ 0.65→0.86",
+      "meaning": "주로 위양성이 줄었습니다."
+     },
+     {
+      "ref": 2,
+      "label": "Park 2025",
+      "target": "PD 59 · 정상 80",
+      "version": "IPD 1.0.1.0",
+      "result": "전공의 정확도 <b>0.86→0.92 · 0.87→0.95</b>",
+      "meaning": "경험이 적은 판독자에서 이득이 컸습니다."
+     }
+    ]
+   },
+   {
+    "name": "AI 단독 성능",
+    "cls": "tm",
+    "rows": [
+     {
+      "ref": 3,
+      "label": "Suh 2025",
+      "target": "외부 237명 · PET 기준",
+      "version": "IPD 1.0.1.10",
+      "result": "민감도 <b>97.0%</b> · 특이도 95.7%",
+      "meaning": "ET·DIP 감별에서 높았습니다. MSA·PSP 제외."
+     },
+     {
+      "ref": 4,
+      "label": "Welton 2024",
+      "target": "PD 82 · 건강인 107",
+      "version": "버전 미기재",
+      "result": "AUC <b>0.916</b> · 민감도 100% · 특이도 83.2%",
+      "meaning": "독립 검증입니다. 판독 전문의보다 위양성이 많았습니다."
+     },
+     {
+      "ref": 6,
+      "label": "Wallert 2026b",
+      "target": "CUPS 176명 (같은 코호트)",
+      "version": "IPD 1.0.1.9",
+      "result": "정확도 <b>86.9%</b> · 민감도 92.7% · 특이도 81.9%",
+      "meaning": "초록만 확인. 독립 검증이 아닙니다."
+     },
+     {
+      "ref": 9,
+      "label": "NCT04334902",
+      "target": "국내 10개 병원 · 218명",
+      "version": "mPDia",
+      "result": "민감도 <b>94.3%</b> · 특이도 91.7%",
+      "meaning": "허가 목표(≥93%, ≥90%)를 넘었습니다."
+     },
+     {
+      "ref": 7,
+      "label": "Shin 2021",
+      "target": "내부 427명 · 외부 51명",
+      "version": "선행 알고리즘",
+      "result": "AUC <b>0.953</b> (내부) · 0.921 (외부)",
+      "meaning": "선행 알고리즘. 전문의와 차이 없음.",
+      "internal": true
+     }
+    ]
+   },
+   {
+    "name": "결과가 제한적인 연구·지표",
+    "cls": "wn",
+    "rows": [
+     {
+      "ref": 5,
+      "label": "Sohn 2026",
+      "target": "iRBD 74명 · PET 기준",
+      "version": "버전 미기재",
+      "result": "민감도 78.0% · 특이도 <b>66.7%</b>",
+      "meaning": "허가 사용목적 밖. 편측 초기 결손을 놓쳤습니다."
+     },
+     {
+      "ref": 1,
+      "label": "Wallert 2026 · 판독자별",
+      "target": "판독자 2·4",
+      "version": "IPD 1.0.1.9",
+      "result": "민감도 <b>96.2→89.3%</b> · 97.6→91.1%",
+      "meaning": "AI 보조 후 위음성이 늘었습니다.",
+      "internal": true
+     },
+     {
+      "ref": 2,
+      "label": "Park 2025 · 판독자 B",
+      "target": "숙련 전문의 1명",
+      "version": "IPD 1.0.1.0",
+      "result": "정확도 <b>0.96→0.93</b> (p=0.201) · NRI −5.7%",
+      "meaning": "모호한 PD를 AI 따라 정상으로 바꾼 예가 있습니다.",
+      "internal": true
+     }
+    ]
+   }
+  ],
+  "footer": "ET (Essential Tremor, 본태성 떨림) · DIP (Drug-Induced Parkinsonism, 약물유발 파킨슨증) · iRBD (idiopathic REM sleep Behavior Disorder, 특발성 렘수면 행동장애) · MSA (Multiple System Atrophy, 다계통 위축증) · PSP (Progressive Supranuclear Palsy, 진행성 핵상마비). 버전은 논문 표기 그대로입니다."
+ },
+ "how": {
+  "title": "SMWI 영상에서 좌·우 나이그로좀-1을 찾아 정상/비정상을 판정합니다",
+  "steps": [
+   [
+    "입력",
+    "SMWI 뇌 MRI",
+    "3T 다중에코 GRE로 얻은 SMWI (Susceptibility Map-Weighted Imaging, 자화율 지도 가중 영상)"
+   ],
+   [
+    "AI 분석",
+    "나이그로좀-1 검출·분할",
+    "중뇌 5개 절편에서 좌·우 나이그로좀-1을 찾고 고신호 부피를 잽니다"
+   ],
+   [
+    "출력",
+    "좌·우 정상/비정상",
+    "판정 결과와 고신호 부피(mm³), 뉴로멜라닌 영역 정량 정보"
+   ],
+   [
+    "의료진 활용",
+    "판독·진단 보조",
+    "임상 소견, 필요 시 DAT 영상과 함께 판단합니다"
+   ]
+  ],
+  "image": {
+   "src": "../img/820-g2.webp",
+   "alt": "Heuron IPD 분석 보고서 예시",
+   "cap": "Heuron IPD 분석 보고서 예시 — 좌·우 나이그로좀 정상 판정 (제조사 자료)"
+  },
+  "h3": "AI 결과를 어떻게 활용하나요?",
+  "outputs": [
+   [
+    "판정",
+    "좌·우 나이그로좀-1 각각 정상/비정상. 한쪽이라도 비정상이면 환자 단위 비정상입니다 [[3]]"
+   ],
+   [
+    "정량",
+    "나이그로좀 고신호 부피(mm³)와 뉴로멜라닌 영역 정량 정보 [[3]]"
+   ],
+   [
+    "보고서",
+    "영상 표시·분석 결과 보고서와 서버-클라이언트 전송 (허가 성능 문서 기재 기능) [[10]]"
+   ]
+  ],
+  "why": "정상 흑질에서는 나이그로좀-1이 고신호로 보여 '제비꼬리(swallow-tail) 징후'가 나타납니다. 파킨슨병에서는 이 부위의 도파민 신경세포가 먼저 소실되면서 고신호가 사라집니다 [[4]]. 숙련 판독자의 SMWI 판독은 FP-CIT PET과 잘 일치했지만(민감도 99.4%, 특이도 95.2%) [[8]], 판독 경험에 따라 결과가 달라집니다 [[2]].",
+  "impact": "DAT 영상(SPECT/PET)은 비용·방사선·접근성 제약이 있습니다. 이미 찍는 MRI에 SMWI를 더하면 퇴행성 여부 판단과 DAT 영상이 필요한 환자 선별을 돕습니다. 진단을 확정하는 도구는 아닙니다.",
+  "footer": "D 제허 25-368 (2025-06-02) · Heuron PD · PD-PNX01 · 사용목적: 뇌 MR 영상에서 나이그로좀을 자동 분석해 의료인의 신경퇴행성 파킨슨증 진단결정을 보조하고 뉴로멜라닌 영역 정량 정보를 제공. 구 Heuron IPD 제허 21-257."
+ },
+ "papers": [
+  {
+   "kind": "Paper",
+   "tag": "판독 보조 · CUPS",
+   "num": "87.0",
+   "unit": "%",
+   "lab": "판독 정확도 (AI 보조, 4명 평균)<br>무보조 79.5%",
+   "bib": {
+    "journal": "Eur Radiol Exp · 2026",
+    "title": "Diagnostic accuracy and reliability of susceptibility map-weighted imaging in patients with clinically uncertain parkinsonian syndromes",
+    "lines": [
+     "Wallert ED, et al. · Amsterdam UMC 외 2개 병원",
+     "CUPS 180명 · 3T Philips 단일 장비 · 판독자 4명",
+     "Heuron IPD 1.0.1.9 · 연구비 Heuron"
+    ]
+   },
+   "h2": "판단이 어려운 파킨슨증에서 AI를 함께 보면 정확도와 판독자 간 일치도가 올랐습니다 [[1]]",
+   "charts": [
+    {
+     "type": "forest",
+     "title": "판독자별 정확도 (%, 95% CI)",
+     "axis": [
+      60,
+      100,
+      [
+       60,
+       70,
+       80,
+       90,
+       100
+      ]
+     ],
+     "legend": [
+      [
+       "rd",
+       "무보조"
+      ],
+      [
+       "ai",
+       "AI 보조"
+      ]
+     ],
+     "rows": [
+      {
+       "label": "판독자 1",
+       "cls": "rd",
+       "v": 82.8,
+       "lo": 76.3,
+       "hi": 87.8,
+       "text": "82.8"
+      },
+      {
+       "label": "",
+       "cls": "ai",
+       "v": 85.7,
+       "lo": 79.6,
+       "hi": 90.2,
+       "text": "85.7"
+      },
+      {
+       "label": "판독자 2",
+       "cls": "rd",
+       "v": 82.6,
+       "lo": 76.2,
+       "hi": 87.6,
+       "text": "82.6"
+      },
+      {
+       "label": "",
+       "cls": "ai",
+       "v": 86.2,
+       "lo": 80.3,
+       "hi": 90.6,
+       "text": "86.2"
+      },
+      {
+       "label": "판독자 3",
+       "cls": "rd",
+       "v": 80.1,
+       "lo": 73.4,
+       "hi": 85.5,
+       "text": "80.1"
+      },
+      {
+       "label": "",
+       "cls": "ai",
+       "v": 85.7,
+       "lo": 79.6,
+       "hi": 90.2,
+       "text": "85.7 *"
+      },
+      {
+       "label": "판독자 4",
+       "cls": "rd",
+       "v": 72.6,
+       "lo": 65.3,
+       "hi": 78.8,
+       "text": "72.6"
+      },
+      {
+       "label": "",
+       "cls": "ai",
+       "v": 90.6,
+       "lo": 85.0,
+       "hi": 94.2,
+       "text": "90.6 *"
+      }
+     ],
+     "cap": "* 무보조 대비 유의 (McNemar). Table 3 수치로 다시 그림."
+    },
+    {
+     "type": "figure",
+     "src": "../img/820-ere-f2.webp",
+     "alt": "SMWI 나이그로좀-1 정상과 소실 예시",
+     "cap": "(B) DAT 정상 환자의 나이그로좀-1(화살표), (C) 파킨슨병에서 소실. Wallert 2026 Fig. 2, CC BY 4.0 [[1]]",
+     "wide": true
+    }
+   ],
+   "tables": [
+    {
+     "head": [
+      "4명 평균",
+      "무보조",
+      "AI 보조"
+     ],
+     "rows": [
+      [
+       "정확도",
+       "79.5%",
+       "<b>87.0%</b>"
+      ],
+      [
+       "특이도",
+       "71.3%",
+       "<b>86.8%</b>"
+      ],
+      [
+       "민감도",
+       "87.8%",
+       "87.3%"
+      ],
+      [
+       "Fleiss κ",
+       "0.65",
+       "<b>0.86</b>"
+      ],
+      [
+       "AI 단독",
+       "—",
+       "정확도 86.0%"
+      ]
+     ]
+    }
+   ],
+   "meaning": "판독의가 AI 결과를 함께 보면 정확도가 79.5%에서 87.0%로, 일치도가 0.65에서 0.86으로 올랐습니다. 주된 이득은 위양성 감소였습니다.",
+   "limit": "MRI를 DAT-SPECT 평균 1.8년 뒤에 찍었고, 휴약 없이 무보조 → 보조 순서로 판독했습니다. 단일 3T 장비입니다.",
+   "limit_internal": "판독자 2·4는 보조 후 민감도가 떨어졌습니다. AI 단독(86.0%)과 보조 판독(87.0%)이 비슷해 AI 결과 수용 효과일 수 있습니다. 연구비는 Heuron 지원입니다.",
+   "footer": "출처: Table 3, Results [[1]]. 정확도 향상은 판독자 3·4에서만 유의했습니다."
+  },
+  {
+   "kind": "Paper",
+   "tag": "판독 보조 · 경험별",
+   "num": "0.95",
+   "unit": "",
+   "lab": "전공의 D 정확도 (AI 보조)<br>무보조 0.87 · p=0.005",
+   "bib": {
+    "journal": "Korean J Radiol · 2025",
+    "title": "Effect of Deep Learning-Based Artificial Intelligence on Radiologists' Performance in Identifying Nigrosome 1 Abnormalities on Susceptibility Map-Weighted Imaging",
+    "lines": [
+     "Park J, …, Sohn B · 삼성서울병원",
+     "PD 59 · 정상 80 · 나이그로좀-1 영역 278곳",
+     "Heuron IPD 1.0.1.0 · 교차 설계, 2개월 휴약"
+    ]
+   },
+   "h2": "경험이 적은 판독자에서 위양성이 줄어 정확도가 올랐습니다 [[2]]",
+   "charts": [
+    {
+     "type": "forest",
+     "title": "판독자별 정확도 (95% CI)",
+     "axis": [
+      0.75,
+      1.0,
+      [
+       0.75,
+       0.8,
+       0.85,
+       0.9,
+       0.95,
+       1.0
+      ]
+     ],
+     "legend": [
+      [
+       "rd",
+       "무보조"
+      ],
+      [
+       "ai",
+       "AI 보조"
+      ]
+     ],
+     "rows": [
+      {
+       "label": "A 전문의",
+       "cls": "rd",
+       "v": 0.89,
+       "lo": 0.83,
+       "hi": 0.93,
+       "text": "0.89"
+      },
+      {
+       "label": "",
+       "cls": "ai",
+       "v": 0.93,
+       "lo": 0.88,
+       "hi": 0.96,
+       "text": "0.93 *"
+      },
+      {
+       "label": "B 전문의",
+       "cls": "rd",
+       "v": 0.96,
+       "lo": 0.91,
+       "hi": 0.98,
+       "text": "0.96"
+      },
+      {
+       "label": "",
+       "cls": "ai",
+       "v": 0.93,
+       "lo": 0.88,
+       "hi": 0.96,
+       "text": "0.93"
+      },
+      {
+       "label": "C 전공의",
+       "cls": "rd",
+       "v": 0.86,
+       "lo": 0.81,
+       "hi": 0.9,
+       "text": "0.86"
+      },
+      {
+       "label": "",
+       "cls": "ai",
+       "v": 0.92,
+       "lo": 0.87,
+       "hi": 0.96,
+       "text": "0.92 *"
+      },
+      {
+       "label": "D 전공의",
+       "cls": "rd",
+       "v": 0.87,
+       "lo": 0.81,
+       "hi": 0.92,
+       "text": "0.87"
+      },
+      {
+       "label": "",
+       "cls": "ai",
+       "v": 0.95,
+       "lo": 0.9,
+       "hi": 0.97,
+       "text": "0.95 *"
+      }
+     ],
+     "cap": "* p&lt;0.05 (GEE). 영역 단위(278곳). Table 2 수치로 다시 그렸습니다."
+    }
+   ],
+   "tables": [
+    {
+     "head": [
+      "특이도",
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "rows": [
+      [
+       "무보조",
+       "0.86",
+       "0.96",
+       "0.91",
+       "0.90"
+      ],
+      [
+       "AI 보조",
+       "<b>0.94</b>",
+       "0.95",
+       "<b>0.97</b>",
+       "<b>0.97</b>"
+      ],
+      [
+       "p",
+       "0.004",
+       "0.764",
+       "0.024",
+       "0.012"
+      ],
+      {
+       "cells": [
+        "민감도",
+        "0.93→0.92",
+        "0.96→0.91",
+        "0.80→0.83",
+        "0.84→0.92"
+       ],
+       "internal": true
+      }
+     ]
+    }
+   ],
+   "meaning": "전공의가 AI 결과를 함께 보면 위양성이 줄어 정확도가 0.86~0.87에서 0.92~0.95로 올랐습니다. Fleiss κ는 0.73에서 0.87이 됐습니다.",
+   "limit": "PD와 무증상 정상인을 비교한 사례-대조 설계입니다. 정상군은 DaT PET을 찍지 않았고, 영역 단위 분석입니다.",
+   "limit_internal": "숙련 판독자 B는 정확도가 0.96→0.93으로 내려갔습니다(NRI −5.7%). AI가 정상이라 한 모호한 PD 2례를 판독자들이 정상으로 바꿨습니다(Fig. 5).",
+   "footer": "출처: Table 2·3, Results [[2]]. CC BY-NC 논문이라 그림은 수치로 다시 그렸습니다."
+  },
+  {
+   "kind": "Paper",
+   "tag": "AI 단독 · 외부 검증",
+   "num": "97.0",
+   "unit": "%",
+   "lab": "환자 단위 민감도<br>특이도 95.7%",
+   "bib": {
+    "journal": "AJNR Am J Neuroradiol · 2025",
+    "title": "Deep Learning–Based Algorithm for Automatic Quantification of Nigrosome-1 and Parkinsonism Classification Using Susceptibility Map–Weighted MRI",
+    "lines": [
+     "Suh PS, …, Kim EY · 서울아산병원 외",
+     "외부 검증 237명 · 기준 FP-CIT PET",
+     "Heuron IPD 1.0.1.10 · 제조사 직원 공저 4명"
+    ]
+   },
+   "h2": "본태성 떨림·약물유발 파킨슨증과의 감별에서 FP-CIT PET과 높게 일치했습니다 [[3]]",
+   "charts": [
+    {
+     "type": "forest",
+     "title": "흑질 단위 AUC (95% CI)",
+     "axis": [
+      0.85,
+      1.0,
+      [
+       0.85,
+       0.9,
+       0.95,
+       1.0
+      ]
+     ],
+     "legend": [
+      [
+       "ai",
+       "Heuron IPD (판정)"
+      ],
+      [
+       "rd",
+       "Heuron NI (부피)"
+      ]
+     ],
+     "rows": [
+      {
+       "label": "IPD 좌측",
+       "cls": "ai",
+       "v": 0.967,
+       "lo": 0.936,
+       "hi": 0.986,
+       "text": "0.967"
+      },
+      {
+       "label": "IPD 우측",
+       "cls": "ai",
+       "v": 0.976,
+       "lo": 0.948,
+       "hi": 0.992,
+       "text": "0.976"
+      },
+      {
+       "label": "NI 좌측",
+       "cls": "rd",
+       "v": 0.915,
+       "lo": 0.872,
+       "hi": 0.947,
+       "text": "0.915"
+      },
+      {
+       "label": "NI 우측",
+       "cls": "rd",
+       "v": 0.928,
+       "lo": 0.887,
+       "hi": 0.957,
+       "text": "0.928"
+      }
+     ],
+     "cap": "Fig. 3의 ROC 곡선 대신 AUC와 95% CI로 다시 그렸습니다."
+    }
+   ],
+   "tables": [
+    {
+     "head": [
+      "구분",
+      "결과"
+     ],
+     "rows": [
+      [
+       "환자 단위",
+       "민감도 <b>97.0%</b> · 특이도 <b>95.7%</b>"
+      ],
+      [
+       "vs 본태성 떨림",
+       "AUC 0.965–0.980"
+      ],
+      [
+       "vs 약물유발",
+       "AUC 0.959–0.968"
+      ],
+      [
+       "H&amp;Y 1–2.5",
+       "AUC 0.957"
+      ]
+     ]
+    }
+   ],
+   "meaning": "Heuron IPD 단독 판정은 FP-CIT PET과 환자 단위 민감도 97.0%, 특이도 95.7%로 일치했고, 초기 H&amp;Y (Hoehn &amp; Yahr, 파킨슨병 진행 단계) 1–2.5에서도 AUC 0.957이었습니다.",
+   "limit": "단일 병원 외부 검증이고 MSA·PSP 62명을 제외했습니다. 민감도·특이도의 신뢰구간이 없습니다.",
+   "limit_internal": "제조사 직원 4명이 공저자입니다. 검증 자료가 학습 자료보다 먼저 수집됐고, 대조군이 비교적 감별이 쉬운 ET·DIP입니다.",
+   "footer": "출처: Results, Fig. 3 [[3]]. 연구비: 한국연구재단, 한국보건산업진흥원."
+  },
+  {
+   "kind": "Paper",
+   "tag": "AI 단독 · 독립 검증",
+   "num": "0.916",
+   "unit": "",
+   "lab": "AUC (Heuron IPD)<br>판독 전문의 0.975",
+   "bib": {
+    "journal": "Front Aging Neurosci · 2024",
+    "title": "Classification of Parkinson's disease by deep learning on midbrain MRI",
+    "lines": [
+     "Welton T, et al. · 싱가포르 National Neuroscience Institute",
+     "PD 82 · 건강인 107 · 3T Siemens",
+     "제조사 소속 저자 없음 · 버전 미기재"
+    ]
+   },
+   "h2": "제조사 밖 독립 검증에서 PD를 모두 찾았지만 건강인 18명을 비정상으로 판정했습니다 [[4]]",
+   "charts": [
+    {
+     "type": "forest",
+     "title": "AUC (환자 단위)",
+     "axis": [
+      0.8,
+      1.0,
+      [
+       0.8,
+       0.85,
+       0.9,
+       0.95,
+       1.0
+      ]
+     ],
+     "legend": [
+      [
+       "ai",
+       "Heuron"
+      ],
+      [
+       "rd",
+       "비교"
+      ]
+     ],
+     "rows": [
+      {
+       "label": "Heuron IPD",
+       "cls": "ai",
+       "v": 0.916,
+       "text": "0.916"
+      },
+      {
+       "label": "Heuron NI",
+       "cls": "ai",
+       "v": 0.898,
+       "text": "0.898"
+      },
+      {
+       "label": "QSM-NMS 복합지표",
+       "cls": "rd",
+       "v": 0.943,
+       "text": "0.943"
+      },
+      {
+       "label": "판독 전문의",
+       "cls": "rd",
+       "v": 0.975,
+       "text": "0.975"
+      }
+     ],
+     "cap": "신뢰구간과 AUC 차이 검정은 보고되지 않았습니다. Table 3 수치."
+    },
+    {
+     "type": "figure",
+     "src": "../img/820-welton-f3.webp",
+     "alt": "AI가 비정상으로 잘못 판정한 건강인 3례",
+     "cap": "AI 위양성 건강인 — (A) 박동 인공물·머리 기울기, (B) V자 인공물, (C) 얇은 나이그로좀-1. Welton 2024 Fig. 3, CC BY 4.0 [[4]]",
+     "wide": true
+    }
+   ],
+   "tables": [
+    {
+     "head": [
+      "",
+      "민감도",
+      "특이도"
+     ],
+     "rows": [
+      [
+       "Heuron IPD",
+       "<b>100%</b>",
+       "83.2%"
+      ],
+      [
+       "Heuron NI",
+       "84.0%",
+       "85.1%"
+      ],
+      [
+       "판독 전문의",
+       "98.8%",
+       "<b>96.3%</b>"
+      ]
+     ]
+    }
+   ],
+   "meaning": "제조사와 무관한 기관에서 PD를 한 명도 놓치지 않았습니다(민감도 100%). 오분류 18명은 모두 건강인 위양성이었습니다.",
+   "limit": "사례-대조 설계이고 기준이 임상진단입니다. 신뢰구간과 AUC 차이 검정이 없습니다.",
+   "limit_internal": "유일한 비제조사 연구이며 특이도가 판독 전문의보다 13%p 낮았습니다. NI 부피는 H&amp;Y·UPDRS와 상관이 없었습니다.",
+   "footer": "출처: Table 3·4, Fig. 3 [[4]]."
+  },
+  {
+   "kind": "Paper",
+   "tag": "AI 단독 · 사용목적 밖",
+   "num": "73.0",
+   "unit": "%",
+   "lab": "정확도 (DAT PET 기준)<br>민감도 78.0% · 특이도 66.7%",
+   "bib": {
+    "journal": "Front Neurol · 2026",
+    "title": "Deep learning-based susceptibility map-weighted imaging analysis of dorsal nigral hyperintensity as a surrogate for dopamine transporter positron emission tomography in patients with idiopathic rapid eye movement sleep behavior disorder",
+    "lines": [
+     "Sohn B, et al. · 삼성서울병원",
+     "iRBD 74명 · 18F-FP-CIT PET 기준",
+     "버전 미기재 · 제조사 직원 공저 2명"
+    ]
+   },
+   "h2": "증상 전 단계(iRBD)에서는 DAT PET 이상 예측 정확도가 중간 수준이었습니다 [[5]]",
+   "charts": [
+    {
+     "type": "forest",
+     "title": "환자 단위 성능 (%, 95% CI)",
+     "axis": [
+      40,
+      100,
+      [
+       40,
+       60,
+       80,
+       100
+      ]
+     ],
+     "rows": [
+      {
+       "label": "민감도",
+       "cls": "ai",
+       "v": 78.0,
+       "lo": 63.3,
+       "hi": 88.0,
+       "text": "78.0"
+      },
+      {
+       "label": "특이도",
+       "cls": "ai",
+       "v": 66.7,
+       "lo": 49.6,
+       "hi": 80.2,
+       "text": "66.7"
+      },
+      {
+       "label": "양성예측도",
+       "cls": "ai",
+       "v": 74.4,
+       "lo": 59.8,
+       "hi": 85.1,
+       "text": "74.4"
+      },
+      {
+       "label": "음성예측도",
+       "cls": "ai",
+       "v": 71.0,
+       "lo": 53.4,
+       "hi": 83.9,
+       "text": "71.0"
+      },
+      {
+       "label": "정확도",
+       "cls": "ai",
+       "v": 73.0,
+       "lo": 61.9,
+       "hi": 81.8,
+       "text": "73.0"
+      }
+     ],
+     "cap": "Wilson 95% CI. Table 2, Results."
+    }
+   ],
+   "tables": [
+    {
+     "head": [
+      "AI 판정",
+      "PET 이상",
+      "PET 정상"
+     ],
+     "rows": [
+      [
+       "비정상",
+       "32",
+       "11"
+      ],
+      [
+       "정상",
+       "9",
+       "22"
+      ]
+     ]
+    }
+   ],
+   "meaning": "증상 없는 iRBD 환자에서 DAT PET 이상 예측 정확도는 73.0%였습니다. AI 양측 비정상이면 92%(24/26)가 PET 이상이었습니다.",
+   "limit": "허가 사용목적 밖의 연구입니다. 위음성 9명 중 8명이 편측 초기 결손이었습니다. 단일기관 74명입니다.",
+   "limit_internal": "초록의 35.5%는 Table 2(9/31=29.0%)와 맞지 않습니다. MRI–PET 간격이 −181~538일로 넓습니다.",
+   "footer": "출처: Table 2, Results, Supplementary Table S2 [[5]]."
+  },
+  {
+   "kind": "Paper",
+   "tag": "선행 알고리즘 · 개발",
+   "internal": true,
+   "num": "0.921",
+   "unit": "",
+   "lab": "외부 검증 AUC<br>판독 전문의 0.937 (p=0.63)",
+   "bib": {
+    "journal": "Parkinsonism Relat Disord · 2021",
+    "title": "Automated assessment of the substantia nigra on susceptibility map-weighted imaging using deep convolutional neural networks for diagnosis of Idiopathic Parkinson's disease",
+    "lines": [
+     "Shin DH, et al. · 가천대 길병원 외",
+     "내부 427명 · 외부 3기관 51명 · DAT 기준",
+     "제품명 미기재 · 제조사 직원 공저 2명"
+    ]
+   },
+   "h2": "제품의 원형 알고리즘이 판독 전문의와 비슷한 AUC를 보였습니다 [[7]]",
+   "charts": [
+    {
+     "type": "forest",
+     "title": "AUC (95% CI)",
+     "axis": [
+      0.85,
+      1.0,
+      [
+       0.85,
+       0.9,
+       0.95,
+       1.0
+      ]
+     ],
+     "legend": [
+      [
+       "ai",
+       "AI"
+      ],
+      [
+       "rd",
+       "판독 전문의"
+      ]
+     ],
+     "rows": [
+      {
+       "label": "내부 검증",
+       "cls": "ai",
+       "v": 0.953,
+       "lo": 0.878,
+       "hi": 0.996,
+       "text": "0.953"
+      },
+      {
+       "label": "",
+       "cls": "rd",
+       "v": 0.962,
+       "lo": 0.891,
+       "hi": 1.0,
+       "text": "0.962"
+      },
+      {
+       "label": "외부 검증",
+       "cls": "ai",
+       "v": 0.921,
+       "lo": 0.863,
+       "hi": 0.969,
+       "text": "0.921"
+      },
+      {
+       "label": "",
+       "cls": "rd",
+       "v": 0.937,
+       "lo": 0.884,
+       "hi": 0.98,
+       "text": "0.937"
+      }
+     ],
+     "cap": "초록 수치. 축 하한 0.85 아래 CI는 잘렸습니다."
+    }
+   ],
+   "tables": [],
+   "meaning": "제품의 원형 알고리즘이 DAT 기준 IPD 판정에서 판독 전문의와 차이 없는 AUC를 보였습니다(내부 p=0.15, 외부 p=0.63).",
+   "limit": "초록만 확인했고 논문에 제품명이 없습니다. 외부 검증은 51명이고 제조사 직원 2명이 공저자입니다.",
+   "footer": "출처: Abstract [[7]]. 전문 미확인."
+  },
+  {
+   "kind": "Report",
+   "tag": "허가 근거 · 확증 임상",
+   "num": "94.3",
+   "unit": "%",
+   "lab": "민감도 (90% CI 90.7–97.9)<br>특이도 91.7% (84.7–98.7)",
+   "bib": {
+    "journal": "ClinicalTrials.gov · NCT04334902",
+    "title": "mPDia 다기관 확증 임상시험 (후향, 국내 10개 병원)",
+    "lines": [
+     "2020.03–2020.10 · 등록 221명 → 분석 218명",
+     "비정상 158 · 정상 60 · 스폰서 Heuron",
+     "허가 성능 기준: 민감도 ≥93%, 특이도 ≥90%"
+    ]
+   },
+   "h2": "확증 임상의 관찰값이 허가 성능 기준을 넘었습니다 [[9]] [[10]]",
+   "charts": [
+    {
+     "type": "forest",
+     "title": "확증 임상 결과 (%, 90% CI)",
+     "axis": [
+      80,
+      100,
+      [
+       80,
+       85,
+       90,
+       95,
+       100
+      ]
+     ],
+     "ref": 90,
+     "rows": [
+      {
+       "label": "민감도",
+       "cls": "ai",
+       "v": 94.3,
+       "lo": 90.69,
+       "hi": 97.92,
+       "text": "94.3",
+       "ci": "기준 ≥93"
+      },
+      {
+       "label": "특이도",
+       "cls": "ai",
+       "v": 91.67,
+       "lo": 84.67,
+       "hi": 98.66,
+       "text": "91.7",
+       "ci": "기준 ≥90"
+      }
+     ],
+     "cap": "진한 세로선은 90%입니다. ClinicalTrials.gov 등록 결과."
+    }
+   ],
+   "tables": [
+    {
+     "head": [
+      "항목",
+      "허가 성능 문서",
+      "확증 임상 결과"
+     ],
+     "rows": [
+      [
+       "민감도",
+       "≥93% (목표)",
+       "<b>94.3%</b>"
+      ],
+      [
+       "특이도",
+       "≥90% (목표)",
+       "<b>91.7%</b>"
+      ],
+      [
+       "대상",
+       "학습 350건",
+       "10개 병원 218명"
+      ]
+     ]
+    }
+   ],
+   "meaning": "허가 문서의 93%·90%는 목표 기준이며 관찰값이 아닙니다. 확증 임상에서 민감도 94.3%, 특이도 91.7%가 관찰됐습니다.",
+   "limit": "ClinicalTrials.gov 등록 결과이며 논문으로 출판되지 않았습니다. Heuron PD(제허 25-368)의 허가 성능 문서는 확인하지 못했습니다.",
+   "limit_internal": "특이도 90% CI 하한(84.7%)은 목표 90%보다 낮습니다. 참여 병원이 Sung 2022와 같아 대상자 중복 확인이 필요합니다.",
+   "footer": "출처: ClinicalTrials.gov Results [[9]], 식약처 허가 성능 문서 (제허 21-257) [[10]]."
+  }
+ ],
+ "limitations": {
+  "title": "AI 보조 후 위음성이 는 판독자가 있고, 독립 검증일수록 특이도가 낮았습니다",
+  "cols": [
+   {
+    "chart": {
+     "type": "forest",
+     "title": "AI 보조 후 떨어진 지표 (%)",
+     "axis": [
+      80,
+      100,
+      [
+       80,
+       85,
+       90,
+       95,
+       100
+      ]
+     ],
+     "legend": [
+      [
+       "rd",
+       "무보조"
+      ],
+      [
+       "ai",
+       "AI 보조"
+      ]
+     ],
+     "rows": [
+      {
+       "label": "판독자 2 민감도",
+       "cls": "rd",
+       "v": 96.2,
+       "text": "96.2"
+      },
+      {
+       "label": "",
+       "cls": "ai",
+       "v": 89.3,
+       "text": "89.3"
+      },
+      {
+       "label": "판독자 4 민감도",
+       "cls": "rd",
+       "v": 97.6,
+       "text": "97.6"
+      },
+      {
+       "label": "",
+       "cls": "ai",
+       "v": 91.1,
+       "text": "91.1"
+      },
+      {
+       "label": "판독자 B 민감도",
+       "cls": "rd",
+       "v": 96,
+       "text": "96"
+      },
+      {
+       "label": "",
+       "cls": "ai",
+       "v": 91,
+       "text": "91"
+      },
+      {
+       "label": "판독자 B 정확도",
+       "cls": "rd",
+       "v": 96,
+       "text": "96"
+      },
+      {
+       "label": "",
+       "cls": "ai",
+       "v": 93,
+       "text": "93"
+      }
+     ]
+    },
+    "src": "출처: 판독자 2·4 [[1]] Table 3 · 판독자 B [[2]] Table 2 (모두 비유의)",
+    "lk": [
+     "AI '정상'을 그대로 따를 위험.",
+     "모호한 PD 2례를 AI 판정에 따라 정상으로 바꾼 예가 있습니다 [[2]]."
+    ]
+   },
+   {
+    "chart": {
+     "type": "forest",
+     "title": "연구별 특이도 (%)",
+     "axis": [
+      60,
+      100,
+      [
+       60,
+       70,
+       80,
+       90,
+       100
+      ]
+     ],
+     "legend": [
+      [
+       "rd",
+       "제조사 공저·지원"
+      ],
+      [
+       "ai",
+       "제조사 무관"
+      ]
+     ],
+     "rows": [
+      {
+       "label": "Suh 2025",
+       "cls": "rd",
+       "v": 95.7,
+       "text": "95.7"
+      },
+      {
+       "label": "확증 임상",
+       "cls": "rd",
+       "v": 91.67,
+       "text": "91.7"
+      },
+      {
+       "label": "Welton 2024",
+       "cls": "ai",
+       "v": 83.18,
+       "text": "83.2"
+      },
+      {
+       "label": "Wallert 2026",
+       "cls": "rd",
+       "v": 81.9,
+       "text": "81.9"
+      },
+      {
+       "label": "Sohn 2026",
+       "cls": "rd",
+       "v": 66.7,
+       "text": "66.7"
+      }
+     ]
+    },
+    "src": "출처: [[3]] [[9]] [[4]] [[1]] [[5]]. AI 단독, 환자 단위.",
+    "lk": [
+     "위양성 원인.",
+     "움직임·박동 인공물, 머리 기울기, 얇은 나이그로좀-1 [[4]]."
+    ]
+   },
+   {
+    "gaps": [
+     "MSA·PSP 등 비전형 파킨슨증 감별 성능 — Suh 2025는 제외, Wallert 2026은 6명뿐 [[3]] [[1]]",
+     "허가 버전(PD-PNX01 v1.0.0.x)으로 수행한 논문 — 논문은 1.0.1.0·1.0.1.9·1.0.1.10",
+     "다기관·다기종 장비 외부 검증 — 대부분 단일 장비",
+     "H&amp;Y·유병기간별 성능 — Suh 2025만 보고 [[3]]",
+     "뉴로멜라닌 정량의 임상 유용성 — 부피가 H&amp;Y·UPDRS와 상관 없음 [[4]]",
+     "판독 시간·업무량 효과 — 측정한 연구 없음",
+     "비용 효과 — 제조사 공저 모델 추정만 있음 [[11]]",
+     "신의료기술평가·급여 — 확인되지 않음"
+    ]
+   }
+  ]
+ },
+ "review": {
+  "title": "이해상충·버전·중복 코호트를 확인한 뒤 인용해야 합니다",
+  "rows": [
+   [
+    "이해상충",
+    "Wallert 2026: Heuron 연구비. Suh 2025: 제조사 직원 4명 공저. Sohn 2026·Shin 2021·비용분석: 직원 2명 공저. 제조사 무관 연구는 Welton 2024 1편 [[4]]",
+    "제조사 무관 근거에서 특이도가 낮았으므로, 대외 자료에서 Suh 2025 수치만 단독 인용하지 않습니다."
+   ],
+   [
+    "버전 불일치",
+    "논문 버전 1.0.1.0 [[2]] · 1.0.1.9 [[1]] · 1.0.1.10 [[3]], 허가 Heuron PD는 PD-PNX01 v1.0.0.x",
+    "제조사에 버전 대응표를 요청해야 합니다."
+   ],
+   [
+    "같은 코호트",
+    "Wallert 2026b(PRD)는 Wallert 2026과 같은 CUPS 코호트 (176명 vs 178명) [[6]]",
+    "독립 검증 2편으로 세지 않습니다. 2명 차이 이유는 전문에서 확인이 필요합니다."
+   ],
+   [
+    "설계 편향",
+    "Park 2025·Welton 2024 사례-대조, Wallert 2026 순차·무휴약, '불명확' 판독 제외 [[1]] [[2]] [[4]]",
+    "실제 진료 성능은 표의 값보다 낮을 수 있습니다."
+   ],
+   [
+    "기준 표준",
+    "Wallert 2026 DAT 포함 임상진단, Park 2025 정상군 DaT 미시행, Welton 2024 임상진단만 [[1]] [[2]] [[4]]",
+    "DAT 영상과 SMWI가 같은 흑질 퇴행을 보므로 일치도가 과대평가될 수 있습니다."
+   ],
+   [
+    "제조사 홈페이지",
+    "민감도 ≥93.3%, 특이도 ≥95% '내부 성능평가' — 어느 논문·임상과도 일치하지 않음. '무증상 단계 평가', '증상 중증도 예측' 문구 [[12]]",
+    "사용목적 밖 표현이므로 대외 자료에 옮기지 않습니다."
+   ],
+   [
+    "비용 분석",
+    "한국 30% 도입 시 연 930만 달러 순편익, B/C 1.48 — 가정 기반 모델, 제조사 공저 [[11]]",
+    "실제 절감 근거로 쓰지 않습니다."
+   ],
+   [
+    "논문 내 수치 오류",
+    "Sohn 2026 초록 35.5% vs Table 2 29.0% [[5]] · 비용분석 NCT 번호 오기 [[11]]",
+    "인용할 때는 표의 수치를 씁니다."
+   ]
+  ],
+  "footer": "검토 의견은 내부 판단이며 논문 내용이 아닙니다."
+ },
+ "clinical": {
+  "title": "DAT 영상 전 선별·판독 보조로 쓰고, 단독 확진에는 쓰지 않습니다",
+  "use": [
+   [
+    "판단이 어려운 파킨슨증",
+    "CUPS 환자에서 판독의가 SMWI와 AI 결과를 함께 보면 위양성이 줄고 판독자 간 일치도가 오릅니다 [[1]]"
+   ],
+   [
+    "SMWI 판독 경험이 적을 때",
+    "전공의 등 비숙련 판독자에서 정확도 향상이 컸습니다 [[2]]"
+   ],
+   [
+    "본태성 떨림·약물유발 감별",
+    "FP-CIT PET과 환자 단위 민감도 97.0%, 특이도 95.7%로 일치했습니다 [[3]]"
+   ]
+  ],
+  "caution": [
+   [
+    "AI '정상' 판정",
+    "일부 판독자는 AI 보조 후 위음성이 늘었고, 편측 초기 결손을 놓친 예가 있습니다 [[1]] [[5]]"
+   ],
+   [
+    "비전형 파킨슨증",
+    "MSA·PSP 감별 근거가 부족합니다 [[3]]"
+   ],
+   [
+    "영상 품질",
+    "움직임·박동 인공물과 머리 기울기가 위양성의 원인이었습니다 [[4]]"
+   ]
+  ],
+  "check": [
+   [
+    "임상 경과·진찰",
+    "AI 결과는 진단 보조 정보입니다"
+   ],
+   [
+    "DAT SPECT/PET",
+    "AI 결과가 임상과 맞지 않거나 애매하면 DAT 영상을 고려합니다"
+   ],
+   [
+    "촬영 프로토콜",
+    "3T 다중에코 SMWI, 중뇌에 수직인 사위 단면이 필요합니다 [[1]]"
+   ]
+  ],
+  "note": "AI 결과만으로 신경퇴행성 파킨슨증을 확진하지 않습니다.",
+  "footer": "사용목적: 신경퇴행성 파킨슨증 진단결정 보조 (D 제허 25-368)."
+ },
+ "refs": [
+  {
+   "text": "Wallert ED, Beudel M, Keil VC, et al. Diagnostic accuracy and reliability of susceptibility map-weighted imaging in patients with clinically uncertain parkinsonian syndromes. <i>Eur Radiol Exp</i>. 2026.",
+   "url": "https://doi.org/10.1186/s41747-026-00832-w",
+   "link": "doi:10.1186/s41747-026-00832-w"
+  },
+  {
+   "text": "Park J, Lim CY, Won SY, et al. Effect of deep learning-based artificial intelligence on radiologists' performance in identifying nigrosome 1 abnormalities on susceptibility map-weighted imaging. <i>Korean J Radiol</i>. 2025.",
+   "url": "https://doi.org/10.3348/kjr.2025.0208",
+   "link": "doi:10.3348/kjr.2025.0208"
+  },
+  {
+   "text": "Suh PS, Heo H, Suh CH, et al. Deep learning–based algorithm for automatic quantification of nigrosome-1 and parkinsonism classification using susceptibility map–weighted MRI. <i>AJNR Am J Neuroradiol</i>. 2025.",
+   "url": "https://doi.org/10.3174/ajnr.A8585",
+   "link": "doi:10.3174/ajnr.A8585"
+  },
+  {
+   "text": "Welton T, Hartono S, Lee W, et al. Classification of Parkinson's disease by deep learning on midbrain MRI. <i>Front Aging Neurosci</i>. 2024;16:1425095.",
+   "url": "https://doi.org/10.3389/fnagi.2024.1425095",
+   "link": "doi:10.3389/fnagi.2024.1425095"
+  },
+  {
+   "text": "Sohn B, Kim JR, Heo H, et al. Deep learning-based susceptibility map-weighted imaging analysis of dorsal nigral hyperintensity as a surrogate for dopamine transporter PET in patients with idiopathic REM sleep behavior disorder. <i>Front Neurol</i>. 2026;17:1756028.",
+   "url": "https://doi.org/10.3389/fneur.2026.1756028",
+   "link": "doi:10.3389/fneur.2026.1756028"
+  },
+  {
+   "text": "Wallert ED, van de Giessen E, Beudel M, et al. Automated assessment of susceptibility map-weighted imaging in patients with clinically uncertain parkinsonism. <i>Parkinsonism Relat Disord</i>. 2026;144:108198.",
+   "url": "https://doi.org/10.1016/j.parkreldis.2026.108198",
+   "link": "doi:10.1016/j.parkreldis.2026.108198"
+  },
+  {
+   "text": "Shin DH, Heo H, Song S, et al. Automated assessment of the substantia nigra on susceptibility map-weighted imaging using deep convolutional neural networks for diagnosis of idiopathic Parkinson's disease. <i>Parkinsonism Relat Disord</i>. 2021;85:84-90.",
+   "url": "https://doi.org/10.1016/j.parkreldis.2021.03.004",
+   "link": "doi:10.1016/j.parkreldis.2021.03.004"
+  },
+  {
+   "text": "Sung YH, et al. A prospective multi-centre study of susceptibility map-weighted imaging for the diagnosis of neurodegenerative parkinsonism. <i>Eur Radiol</i>. 2022.",
+   "url": "https://doi.org/10.1007/s00330-021-08454-z",
+   "link": "doi:10.1007/s00330-021-08454-z"
+  },
+  {
+   "text": "Heuron. mPDia 다기관 확증 임상시험 결과. ClinicalTrials.gov NCT04334902.",
+   "url": "https://clinicaltrials.gov/study/NCT04334902",
+   "link": "clinicaltrials.gov/study/NCT04334902"
+  },
+  {
+   "text": "식품의약품안전처. Heuron IPD (제허 21-257) 성능 문서.",
+   "url": "../mfds/820_21-257.pdf",
+   "link": "mfds/820_21-257.pdf"
+  },
+  {
+   "text": "Kim K, Song S, Kim SS, et al. Economic value of AI-based MRI triage for Parkinson's disease: a cost-benefit study in South Korea and the United States. <i>Front Public Health</i>. 2025;13:1723829.",
+   "url": "https://doi.org/10.3389/fpubh.2025.1723829",
+   "link": "doi:10.3389/fpubh.2025.1723829"
+  },
+  {
+   "text": "Heuron. Heuron IPD 제품 페이지 (2026-06-01 갱신).",
+   "url": "https://iheuron.com/en/contents/neurodegenerative_ipd",
+   "link": "iheuron.com"
+  }
+ ],
+ "refs_note": "그림: Wallert 2026 Fig. 2, Welton 2024 Fig. 3은 CC BY 4.0 원본입니다. Park 2025(CC BY-NC)와 그 밖의 그래프는 논문 수치로 다시 그렸습니다. 제품 화면은 제조사 자료입니다. 확인 기준일 2026-12-17.",
+ "notes": {
+  "Brief": {
+   "public": "Heuron PD는 SMWI 뇌 MRI에서 좌·우 나이그로좀-1을 찾아 정상/비정상을 판정합니다. 판독 보조 연구와 AI 단독 연구를 함께 봅니다.",
+   "internal": "타일 3의 97.0%는 제조사 공저 연구 수치입니다. 독립 검증 특이도 83.2%를 함께 말합니다."
+  },
+  "Evidence Summary": {
+   "public": "판독 보조 2편, AI 단독 4편과 확증 임상 1건입니다. iRBD 연구는 허가 사용목적 밖입니다.",
+   "internal": "Wallert 2026b는 같은 코호트라 독립 근거로 세지 않습니다. 판독자 2·4와 B의 하락 결과를 반드시 언급합니다."
+  },
+  "How it works": {
+   "public": "정상에서는 나이그로좀-1이 제비꼬리처럼 보이고, 파킨슨병에서는 사라집니다. AI는 이 소실을 좌·우 각각 판정합니다."
+  },
+  "Paper 1": {
+   "public": "실제로 감별이 어려운 CUPS 환자 연구입니다. 이득은 주로 특이도 상승에서 나왔습니다.",
+   "internal": "AI 단독 86.0%와 보조 판독 87.0%가 비슷합니다. 판독자가 AI 결과를 따라간 효과일 수 있습니다."
+  },
+  "Paper 2": {
+   "public": "전공의에서 이득이 컸고 숙련 전문의는 변화가 작았습니다.",
+   "internal": "판독자 B 정확도 하락과 Fig. 5 사례를 언급합니다."
+  },
+  "Paper 3": {
+   "public": "FP-CIT PET 기준으로 가장 높은 단독 성능입니다. MSA·PSP가 제외된 점을 함께 말합니다.",
+   "internal": "제조사 직원 4명 공저 연구입니다."
+  },
+  "Paper 4": {
+   "public": "유일한 독립 검증입니다. 민감도 100%이지만 건강인 위양성이 18명 있었습니다."
+  },
+  "Paper 5": {
+   "public": "증상 전 단계 연구라 허가 범위 밖입니다. 편측 초기 결손을 놓치는 한계를 보여줍니다."
+  },
+  "Paper 6": {
+   "internal": "제품명이 논문에 없어 선행 알고리즘으로만 소개합니다."
+  },
+  "Report 1": {
+   "public": "허가 문서의 93%·90%는 목표 기준이고, 확증 임상 관찰값은 94.3%·91.7%입니다.",
+   "internal": "특이도 90% CI 하한이 목표보다 낮습니다."
+  },
+  "Limitations": {
+   "internal": "AI '정상'을 그대로 따르는 위험과 독립 검증에서 낮아지는 특이도를 강조합니다."
+  },
+  "Limitations 2": {
+   "internal": "대외 자료 작성 전 버전 대응표와 PRD 2026 전문을 확인합니다."
+  },
+  "Clinical use": {
+   "public": "판독 보조와 DAT 영상 전 선별로 쓰고, 단독 확진에는 쓰지 않습니다."
+  },
+  "References": {
+   "public": "그림 출처와 라이선스를 확인합니다."
+  }
+ }
+}

@@ -1,0 +1,273 @@
+"""Evidence Brief 공통 생성기 (기준: brief/493.html · 493-internal.html).
+
+brief/data/<id>.json  →  brief/<id>.html (공개용) · brief/<id>-internal.html (내부용)
+
+- 디자인·내비게이션: brief/evidence-brief.css · evidence-brief.js (493에서 그대로 옮김)
+- 장면: Brief → Evidence Summary → How it works → Paper n → Report n
+        → (내부용) Limitations · 검토표 → Clinical use → References
+- 문자열 안의 [[n]] 은 참고문헌 n 링크(위첨자)로 바뀜. <b>, <br> 등 간단한 태그 허용.
+- "internal": true 인 항목은 내부용에만 나옴.
+
+사용: python scripts/build_brief.py 820
+"""
+import html
+import json
+import re
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+E = html.escape
+
+
+class Brief:
+    def __init__(self, data, internal):
+        self.d = data
+        self.internal = internal
+        self.refs = data['refs']
+
+    # ---------- 공통 ----------
+    def show(self, item):
+        return self.internal or not (isinstance(item, dict) and item.get('internal'))
+
+    def ref(self, n):
+        r = self.refs[int(n) - 1]
+        return f'<sup><a href="{E(r["url"])}" target="_blank" rel="noopener" aria-label="참고문헌 {n}">[{n}]</a></sup>'
+
+    def t(self, s):
+        """[[n]] → 참고문헌 링크. 나머지는 그대로(간단한 태그 허용)."""
+        if s is None:
+            return ''
+        return re.sub(r'\[\[(\d+)\]\]', lambda m: self.ref(m.group(1)), str(s))
+
+    def itag(self, item):
+        return '<span class="itag">내부용</span>' if self.internal and isinstance(item, dict) and item.get('internal') else ''
+
+    def fig(self, f, cls=''):
+        if not f:
+            return ''
+        return (f'<figure class="{cls}"><button type="button" class="zm" data-z>'
+                f'<img src="{E(f["src"])}" alt="{E(f.get("alt", ""))}" loading="lazy"></button>'
+                f'<figcaption>{self.t(f.get("cap", ""))}</figcaption></figure>')
+
+    # ---------- 그래프 ----------
+    def forest(self, c):
+        lo, hi = c['axis'][0], c['axis'][1]
+        ticks = c['axis'][2]
+        pos = lambda v: (v - lo) / (hi - lo) * 100
+        grid = ''.join(f'<u class="{"rf" if c.get("ref") == t else ""}" style="left:{pos(t):.1f}%"></u>' for t in ticks)
+        rows = []
+        for r in c['rows']:
+            if not self.show(r):
+                continue
+            bar = ''
+            if r.get('lo') is not None:
+                bar = f'<s class="{r["cls"]}" style="left:{pos(r["lo"]):.1f}%;width:{pos(r["hi"]) - pos(r["lo"]):.1f}%"></s>'
+            ci = f'<small>({r["ci"]})</small>' if r.get('ci') else ''
+            rows.append(f'<div class="fw"><span>{self.t(r["label"])}</span><i>{grid}{bar}'
+                        f'<em class="{r["cls"]}" style="left:{pos(r["v"]):.1f}%"></em></i><b>{r.get("text", r["v"])}{ci}</b></div>')
+        ax = ''.join(f'<small style="left:{pos(t):.1f}%">{t}</small>' for t in ticks)
+        rows.append(f'<div class="fw ax"><span></span><i>{ax}</i><b></b></div>')
+        return self.chart_wrap(c, f'<div class="fo{" dense" if len(rows) > 6 else ""}" role="group" aria-label="{E(c["title"])}">{"".join(rows)}</div>')
+
+    def bars(self, c):
+        mx = c.get('max', 100)
+        rows = ''.join(
+            f'<div class="br"><span>{self.t(r["label"])}</span><i><em class="{r["cls"]}" style="width:{r["v"] / mx * 100:.1f}%"></em></i><b>{r.get("text", r["v"])}</b></div>'
+            for r in c['rows'] if self.show(r))
+        return self.chart_wrap(c, f'<div class="bars">{rows}</div>')
+
+    def chart_wrap(self, c, body):
+        h5 = f'<h5 class="{"t2" if c.get("second") else ""}">{E(c["title"])}</h5>'
+        leg = ''
+        if c.get('legend'):
+            leg = '<p class="leg">' + ''.join(f'<span><i class="{k}"></i>{E(v)}</span>' for k, v in c['legend']) + '</p>'
+        cap = f'<p class="cap">{self.t(c["cap"])}</p>' if c.get('cap') else ''
+        return h5 + leg + body + cap
+
+    def chart(self, c):
+        if not c or not self.show(c):
+            return ''
+        if c['type'] == 'forest':
+            return self.forest(c)
+        if c['type'] == 'bars':
+            return self.bars(c)
+        if c['type'] == 'figure':
+            return self.fig(c, 'fig1' + (' tall' if c.get('tall') else '') + (' wide' if c.get('wide') else ''))
+        raise ValueError(c['type'])
+
+    def table(self, tb, cls='mt'):
+        if not tb:
+            return ''
+        head = ''.join(f'<th>{self.t(h)}</th>' for h in tb['head'])
+        body = []
+        for i, r in enumerate(tb['rows']):
+            if isinstance(r, dict):
+                if not self.show(r):
+                    continue
+                cells, hi = r['cells'], r.get('hi')
+            else:
+                cells, hi = r, i == tb.get('hi')
+            tds = ''.join(f'<td class="na">미보고</td>' if c in (None, '') else f'<td>{self.t(c)}</td>' for c in cells)
+            body.append(f'<tr class="{"hi" if hi else ""}">{tds}</tr>')
+        return f'<table class="{cls}"><thead><tr>{head}</tr></thead><tbody>{"".join(body)}</tbody></table>'
+
+    # ---------- 장면 ----------
+    def s_brief(self):
+        b = self.d['brief']
+        tags = ''.join(f'<li>{E(x)}</li>' for x in b['tags'])
+        tiles = []
+        for m in b['tiles']:
+            if not self.show(m):
+                continue
+            note = m.get('note_internal') if self.internal and m.get('note_internal') else m['note']
+            tiles.append(f'<div><b>{E(m["value"])}<small>{E(m.get("unit", ""))}</small></b><span>{E(m["metric"])}</span><em>{self.t(note)}</em></div>')
+        img = b['image']
+        return ('Brief', 'Brief', 'sl open',
+                f'<div class="ol"><p class="k">{E(self.d["product"])}<span>Evidence Brief</span></p><h1>{b["headline"]}</h1>'
+                f'<ul class="brief-tags" aria-label="주요 기능">{tags}</ul><div class="mts">{"".join(tiles)}</div>'
+                f'<p class="ft">{self.t(b["ft"])}</p></div>'
+                f'<figure class="oh"><img src="{E(img["src"])}" alt="{E(img["alt"])}"><figcaption>{self.t(img["cap"])}</figcaption></figure>')
+
+    def s_summary(self):
+        s = self.d['summary']
+        rows = []
+        for g in s['groups']:
+            grs = [r for r in g['rows'] if self.show(r)]
+            if not grs:
+                continue
+            rows.append(f'<tr class="g {g.get("cls", "")}"><th colspan="5">{E(g["name"])}</th></tr>')
+            for r in grs:
+                url = self.refs[r['ref'] - 1]['url']
+                rows.append(f'<tr><td><a href="{E(url)}" target="_blank" rel="noopener">{E(r["label"])}</a>{self.ref(r["ref"])}{self.itag(r)}</td>'
+                            f'<td>{self.t(r["target"])}</td><td>{E(r["version"])}</td><td class="mx">{self.t(r["result"])}</td><td>{self.t(r["meaning"])}</td></tr>')
+        title = s['title_internal'] if self.internal and s.get('title_internal') else s['title']
+        xd = ' xd' if sum(1 for r in rows if not r.startswith('<tr class="g')) > 8 else ''
+        return ('Evidence Summary', 'Summary', 'sl',
+                f'<header><p class="q">Evidence summary</p><h2>{E(title)}</h2></header>'
+                f'<table class="es dense{xd}"><thead><tr><th>문헌</th><th>대상</th><th>버전</th><th>결과</th><th>임상적 의미</th></tr></thead><tbody>{"".join(rows)}</tbody></table>'
+                f'<footer>{self.t(s.get("footer", ""))}</footer>')
+
+    def s_how(self):
+        h = self.d['how']
+        steps = ''.join(f'<li><b>{E(a)}</b><strong>{E(b)}</strong><span>{E(c)}</span></li>' for a, b, c in h['steps'])
+        outs = ''.join(f'<dt>{E(a)}</dt><dd>{self.t(b)}</dd>' for a, b in h['outputs'])
+        why = f'<div class="flow-impact"><b>왜 이 부위를 보나</b> · {self.t(h["why"])}</div>' if h.get('why') else ''
+        return ('How it works', 'How it works', 'sl flow-page',
+                f'<header><p class="q eyebrow">How it works</p><h2>{E(h["title"])}</h2></header>'
+                f'<ol class="flow-sequence" aria-label="제품 작동 흐름">{steps}</ol>'
+                f'<div class="flow-detail"><div>{self.fig(h["image"])}</div><div><h3>{E(h.get("h3", "AI 결과를 어떻게 활용하나요?"))}</h3>'
+                f'<dl class="flow-outputs">{outs}</dl>{why}<div class="flow-impact"><b>임상적 활용</b> · {self.t(h["impact"])}</div></div></div>'
+                f'<footer>{self.t(h["footer"])}</footer>')
+
+    def s_paper(self, p, n):
+        kind = p.get('kind', 'Paper')
+        bib = p['bib']
+        spans = ''.join(f'<span>{E(x)}</span>' for x in bib.get('lines', []))
+        left = f'<div class="bib"><i>{E(bib["journal"])}</i><b>{E(bib["title"])}</b>{spans}</div>'
+        charts = ''.join(self.chart(c) for c in p.get('charts', []))
+        tables = ''.join(self.table(tb) for tb in p.get('tables', []) if self.show(tb))
+        limit = p['limit_internal'] if self.internal and p.get('limit_internal') else p['limit']
+        title = f'{kind} {n}' if kind == 'Paper' else f'Report {n}'
+        key = str(n) if kind == 'Paper' else f'R{n}'
+        return (title, key, 'sl paper',
+                f'<aside class="dk"><p class="k">{title}<span>{E(p["tag"])}</span></p><p class="num">{E(p["num"])}<small>{E(p.get("unit", ""))}</small></p>'
+                f'<p class="lab">{p["lab"]}</p><div class="pl">{left}</div></aside>'
+                f'<div class="bd"><h2>{self.t(p["h2"])}</h2><div class="pp"><div class="pm">{charts}</div>'
+                f'<div class="pr">{tables}<section class="m"><h4>임상적 의의</h4><p>{self.t(p["meaning"])}</p></section>'
+                f'<section class="l"><h4>해석 시 유의점</h4><p>{self.t(limit)}</p></section></div></div>'
+                f'<footer>{self.t(p["footer"])}</footer></div>')
+
+    def s_limits(self):
+        L = self.d['limitations']
+        cols = []
+        for c in L['cols']:
+            parts = [self.fig(c.get('figure')), self.chart(c.get('chart')), self.table(c.get('table'))]
+            if c.get('src'):
+                parts.append(f'<p class="src">{self.t(c["src"])}</p>')
+            if c.get('lk'):
+                parts.append(f'<p class="lk"><b>{self.t(c["lk"][0])}</b> {self.t(c["lk"][1])}</p>')
+            if c.get('gaps'):
+                lis = ''.join(f'<li>{self.t(x)}</li>' for x in c['gaps'])
+                parts.append(f'<section class="l"><h4>아직 근거가 부족한 부분</h4><ul>{lis}</ul></section>')
+            cols.append('<div>' + ''.join(parts) + '</div>')
+        return ('Limitations', 'Limitations · 내부용', 'sl',
+                f'<header><p class="q">Limitations<span class="itag">내부용</span></p><h2>{E(L["title"])}</h2></header>'
+                f'<div class="lm">{"".join(cols)}</div>')
+
+    def s_review(self):
+        R = self.d['review']
+        rows = ''.join(f'<tr><td>{E(a)}</td><td>{self.t(b)}</td><td><span class="rvw">검토</span>{self.t(c)}</td></tr>' for a, b, c in R['rows'])
+        return ('Limitations 2', '검토표 · 내부용', 'sl',
+                f'<header><p class="q">Limitations<span class="itag">내부용</span></p><h2>{E(R["title"])}</h2></header>'
+                f'<table class="rv"><thead><tr><th>검토 항목</th><th>논문·자료에서 확인된 사실 및 한계</th><th>내부 검토 의견</th></tr></thead><tbody>{rows}</tbody></table>'
+                f'<footer>{self.t(R.get("footer", ""))}</footer>')
+
+    def s_clinical(self):
+        C = self.d['clinical']
+        sec = lambda cls, h, items: (f'<section class="{cls}"><h3>{h}</h3><dl>' +
+                                      ''.join(f'<dt>{E(a)}</dt><dd>{self.t(b)}</dd>' for a, b in items) + '</dl></section>')
+        return ('Clinical use', 'Clinical use', 'sl',
+                f'<header><p class="q">Clinical implications</p><h2>{E(C["title"])}</h2></header>'
+                f'<div class="ci3">{sec("ok", "활용", C["use"])}{sec("wn", "주의", C["caution"])}{sec("", "함께 확인", C["check"])}</div>'
+                f'<p class="note">{E(C["note"])}</p><footer>{self.t(C["footer"])}</footer>')
+
+    def s_refs(self):
+        lis = ''.join(f'<li>{r["text"]} <a href="{E(r["url"])}" target="_blank" rel="noopener">{E(r.get("link", r["url"]))}</a></li>' for r in self.refs)
+        return ('References', 'References', 'sl refs',
+                f'<p class="q">References</p><ol class="rf">{lis}</ol><p class="cap">{self.t(self.d.get("refs_note", ""))}</p>')
+
+    # ---------- 조립 ----------
+    def slides(self):
+        out = [self.s_brief(), self.s_summary(), self.s_how()]
+        np = nr = 0
+        for p in self.d['papers']:
+            if not self.show(p):
+                continue
+            if p.get('kind') == 'Report':
+                nr += 1
+                out.append(self.s_paper(p, nr))
+            else:
+                np += 1
+                out.append(self.s_paper(p, np))
+        if self.internal:
+            out.append(self.s_limits())
+            if self.d.get('review'):
+                out.append(self.s_review())
+        out += [self.s_clinical(), self.s_refs()]
+        return out
+
+    def render(self):
+        d = self.d
+        sl = self.slides()
+        total = len(sl)
+        arts = []
+        notes = []
+        for i, (t, n, cls, body) in enumerate(sl):
+            hid = '' if i == 0 else ' hidden'
+            arts.append(f'<article class="{cls}" data-t="{E(t)}" data-n="{E(n)}" aria-label="{i + 1} / {total} {E(t)}"{hid}>{body}<span class="pg">{i + 1} / {total}</span></article>')
+            nk = d.get('notes', {}).get(t, {})
+            notes.append((nk.get('internal') if self.internal else None) or nk.get('public', '') if isinstance(nk, dict) else nk)
+        title = f'{d["product"]} Evidence Brief' + (' · 내부용' if self.internal else '')
+        int_mark = '<span class="int">내부용</span>' if self.internal else ''
+        notes_btn = '<button type="button" data-a="notes" aria-pressed="false">발표자 메모</button>'
+        return f'''<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{E(title)}</title><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable.min.css"><link rel="stylesheet" href="evidence-brief.css?v={d["version"]}"></head><body>
+<main class="page"><p class="crumb">마이링크 연동 AI / {E(d["product"])}</p><div class="hero"><div><span class="ct">{E(d["category"])}</span><h1>{E(d["product"])}</h1><p class="co">{E(d["vendor"])}</p><p class="lead">{E(d["lead"])}</p></div><img src="{E(d["brief"]["image"]["src"])}" alt="{E(d["brief"]["image"]["alt"])}"></div>
+<h2>Clinical Evidence</h2><section class="band"><div><h3>Evidence Brief</h3><p>핵심 논문의 성능지표와 임상적 의의</p></div><button type="button" id="open">브리핑 열기</button></section></main>
+<dialog id="dk" tabindex="-1" aria-label="{E(title)}"><div class="bar"><b>{E(d["product"])} Evidence Brief</b>{int_mark}<span class="sp"></span>{notes_btn}<button type="button" data-a="print">인쇄·PDF</button><button type="button" data-a="full">전체 화면</button><button type="button" data-a="close" aria-label="닫기">✕</button></div><div class="vp"><div class="stage">
+{chr(10).join(arts)}
+</div></div><aside class="nt" hidden><b>발표자 메모</b><p></p></aside><nav class="ctl"><button type="button" data-a="prev" aria-label="이전 장">←</button><div class="dots"></div><button type="button" data-a="next" aria-label="다음 장">→</button></nav><div class="zoom" hidden><img alt=""><p></p></div></dialog>
+<script>const NOTES={json.dumps(notes, ensure_ascii=False)};</script><script src="evidence-brief.js?v={d["version"]}"></script></body></html>
+'''
+
+
+def main(pid):
+    data = json.loads((ROOT / 'brief' / 'data' / f'{pid}.json').read_text(encoding='utf-8'))
+    for internal, name in ((False, f'{pid}.html'), (True, f'{pid}-internal.html')):
+        (ROOT / 'brief' / name).write_text(Brief(data, internal).render(), encoding='utf-8')
+        print('wrote', name)
+
+
+if __name__ == '__main__':
+    for a in sys.argv[1:]:
+        main(a)
