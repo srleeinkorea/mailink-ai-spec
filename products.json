@@ -4115,7 +4115,8 @@
   },
   {
    "id": "9004",
-   "product": "VUNO Med-Chest X-ray",
+   "product": "VUNO Med - Chest X-ray",
+   "aka": "VUNO Med-Chest X-ray",
    "vendor": "뷰노",
    "category": "흉부",
    "general": {
@@ -5215,7 +5216,8 @@
   },
   {
    "id": "293",
-   "product": "CadAI-B",
+   "product": "CadAI-B for Breast",
+   "aka": "CadAI-B",
    "vendor": "빔웍스",
    "category": "유방",
    "general": {
@@ -12712,7 +12714,8 @@
   },
   {
    "id": "137",
-   "product": "Medical Insight-CTA Aneurysm",
+   "product": "Medical Insight + BA",
+   "aka": "Medical Insight-CTA Aneurysm",
    "vendor": "퍼플에이아이",
    "category": "신경",
    "general": {
@@ -12973,8 +12976,420 @@
    }
   },
   {
+   "id": "456",
+   "product": "Medical Insight+ BI",
+   "aka": "Medical Insight-LVO (Infarct)",
+   "vendor": "퍼플에이아이",
+   "category": "신경",
+   "general": {
+    "input_data": "뇌 CT",
+    "body_part": "뇌",
+    "disease": "뇌졸중, 뇌경색",
+    "task": "비조영 뇌 CT 급성 뇌경색 의심 부위 검출·확률 제시",
+    "summary_line": "조영제 없이 찍은 뇌 CT에서 급성 뇌경색 의심 부위를 표시하고, 뇌경색일 가능성을 확률로 알려 줍니다."
+   },
+   "regulatory": {
+    "kr_status": "허가",
+    "mfds": "3등급 허가 제허 24-61호 (2024-01-23, Medical Insight+ BI) — 허가 사용목적은 비조영 뇌CT",
+    "ce": "EUDAMED 미등록 (2026-12-17 조회)",
+    "fda": "공식 FDA 등록 근거 미확보",
+    "intended_use": "조영제를 사용하지 않은 뇌CT 영상에서 급성 뇌경색으로 의심되는 부위를 검출하여 위치를 표시하고, 해당 부위가 급성 뇌경색으로 판정될 가능성을 확률 값으로 제시하여 의사의 진단 결정을 보조하는 소프트웨어",
+    "intended_use_src": "식약처 의료기기 대장 (제허24-61호, Medical Insight+ BI)",
+    "mfds_lookup": [
+     {
+      "no": "제허 24-61호",
+      "now": "D 제허 24-61호",
+      "date": "2024-01-23",
+      "co": "퍼플에이아이 주식회사",
+      "item": "뇌 영상 검출·진단보조 소프트웨어",
+      "code": "E06090.01",
+      "grade": 3,
+      "model": "SKH-BCI-001",
+      "name": "Medical Insight+ BI",
+      "ver": "1.0.0",
+      "exp": "아니오",
+      "rev": "기술문서·임상자료 심사",
+      "lrow": 91,
+      "lno": "D 제허 24-61호"
+     }
+    ],
+    "hta": null,
+    "reimb": {
+     "type": "공개 자료 미확인",
+     "note": "한국보건의료연구원 신의료기술평가보고서·평가 유예 신의료기술 현황에서 이 제품을 찾지 못함 (2026-12-16 조회)"
+    },
+    "official_registry": {
+     "ce": {
+      "status": "unverified",
+      "summary": "EUDAMED 미등록 (2026-12-17 조회)",
+      "records": [],
+      "note": "제조사·유통사 표기를 인증서 확인의 근거로 사용하지 않았습니다. 인증 미보유를 뜻하지 않습니다.",
+      "registry_url": "https://ec.europa.eu/tools/eudamed/#/screen/search-device",
+      "search_term": "Medical Insight-LVO (Infarct)",
+      "eudamed": [],
+      "eudamed_note": "EUDAMED 기기(UDI) 등록 정보 기준. 인증서 번호는 EUDAMED 공개 데이터에 없어 인증기관 DB로 따로 확인합니다."
+     },
+     "fda": {
+      "status": "unverified",
+      "summary": "공식 FDA 등록 근거 미확보",
+      "records": [],
+      "note": "등록 근거 미확보는 FDA 미허가를 뜻하지 않습니다.",
+      "registry_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm",
+      "search_term": "Medical Insight-LVO (Infarct)"
+     }
+    },
+    "mfds_documents": {
+     "documents": [
+      {
+       "title": "성능·기능 및 특성",
+       "file": "mfds/456_24-61.pdf",
+       "pages": 1,
+       "result": "환자 단위 AUC 0.65 이상 · 민감도 60% 이상 · 특이도 60% 이상 · 슬라이스당 1초 이내",
+       "result_page": 1,
+       "note": "허가사항 중 공개된 성능 항목의 발췌본입니다.",
+       "source": "식약처 공개 허가사항"
+      }
+     ],
+     "checked_at": "2026-12-16",
+     "availability": "공개 원문 확보",
+     "notice": "제출자료 전체가 공개된 것은 아닙니다. 성능 허가 기준과 실제 임상시험 결과는 구분됩니다. 임상시험 성적서·시험검사 성적서·위험관리·소프트웨어 검증 보고서의 공개 원문은 확보되지 않았습니다."
+    }
+   },
+   "evidence": {
+    "papers": 1,
+    "hair_url": null,
+    "level": "B",
+    "headline": "단독 AUROC 0.814 (Sci Rep 2026) · AI 보조 시 정확도 +3.6%p (917례)",
+    "studies": [
+     {
+      "title": "Deep learning algorithm for automatic detection of acute ischemic stroke on noncontrast brain CT",
+      "venue": "Scientific Reports",
+      "year": 2026,
+      "design": "후향 · 다판독자 교차 판독 + 외부 검증",
+      "result": "단독 AUROC 0.814·민감도 75.8%·특이도 72.6%. AI 보조 시 정확도 72.0%→75.6%(+3.6%p), 비영상의학과 +5.4%p",
+      "url": "https://www.nature.com/articles/s41598-026-55530-9",
+      "plain": null,
+      "expert": "단독 성능이 높지 않아 진단보다 보조 용도로 봐야 합니다. 본문에서 제품 확인: Medical Insight+ Brain Infarct.",
+      "doi": "10.1038/s41598-026-55530-9",
+      "pmid": "42225843",
+      "biblio_checked": "2026-12-15",
+      "n": "판독자 시험 917례(판독자 9명), 외부 검증 1,400명",
+      "product_used": "Medical Insight+ Brain Infarct",
+      "material_type": "paper",
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_737aef96250e453d",
+       "link_id": "study_link_e72be19243edb3b4",
+       "source_id": "src_26d47271514c2329"
+      }
+     }
+    ],
+    "notes": "식약처 사용목적은 비조영 뇌CT의 급성 뇌경색 의심 부위 검출입니다. 제품명에 LVO가 있으나 대혈관폐색 검출 근거는 확인되지 않았습니다.",
+    "version_note": "maiLink 연동 제품은 Medical Insight 계열. Hyper Insight(Triage, FDA K240353) 명의 자료는 다른 제품 자료일 수 있음",
+    "metrics": {
+     "other": "AI 보조 시 판독 정확도 +3.6%p (917례)",
+     "basis": "단독 성능, 외부 검증 1,400명 (Scientific Reports 2026)",
+     "url": "https://doi.org/10.1038/s41598-026-55530-9",
+     "auroc": 0.814,
+     "sens": 75.8,
+     "spec": 72.6
+    },
+    "highlights": [
+     {
+      "doi": "10.1038/s41598-026-55530-9",
+      "t": "비조영 CT에서 급성 뇌경색 판독 향상",
+      "r": [
+       [
+        "판독자 9명 정확도",
+        "72.0%",
+        "75.6%"
+       ],
+       [
+        "비영상의학과 의사",
+        "70.0%",
+        "75.4%"
+       ],
+       [
+        "5mL 이하 작은 뇌경색 민감도",
+        "53.9%",
+        "57.9%"
+       ]
+      ],
+      "m": "MRI를 바로 찍기 어려운 응급실에서 초기 뇌경색 의심 환자를 찾는 데 보조",
+      "l": "작은 병변은 AI를 써도 약 42%를 놓침. 대혈관폐색 검출 연구가 아님",
+      "src": "Scientific Reports 2026",
+      "title": "Deep learning algorithm for automatic detection of acute ischemic stroke on noncontrast brain CT"
+     }
+    ],
+    "clinical_documents": [],
+    "range_data": {
+     "records": [
+      {
+       "metric": "AUROC",
+       "values": [
+        0.814
+       ],
+       "source": "Scientific Reports 2026",
+       "url": "https://doi.org/10.1038/s41598-026-55530-9",
+       "target": "단독 성능, 외부 검증 1,400명",
+       "label": "AUROC",
+       "representative": true
+      },
+      {
+       "metric": "민감도",
+       "values": [
+        75.8
+       ],
+       "source": "Scientific Reports 2026",
+       "url": "https://doi.org/10.1038/s41598-026-55530-9",
+       "target": "단독 성능, 외부 검증 1,400명",
+       "label": "민감도",
+       "representative": true
+      },
+      {
+       "metric": "특이도",
+       "values": [
+        72.6
+       ],
+       "source": "Scientific Reports 2026",
+       "url": "https://doi.org/10.1038/s41598-026-55530-9",
+       "target": "단독 성능, 외부 검증 1,400명",
+       "label": "특이도",
+       "representative": true
+      }
+     ],
+     "note": "동일 출처는 지표별 1건으로 집계합니다. 확인된 대표값을 포함하며 신뢰구간·하위군·AI 보조 판독·별도 품목은 제외합니다. 이 범위는 메타분석이 아닙니다.",
+     "include_primary": true
+    },
+    "range_policy": "자료별 범위는 출처·평가 대상이 확인된 AI 단독 점추정치와 확인된 대표자료를 포함합니다. 동일 출처는 한 번만 집계하며 판독 보조·비교 제품·신뢰구간·하위군은 제외합니다."
+   },
+   "technical": {
+    "input_format": "DICOM 비조영 뇌 CT (식약처 제허 24-61호)",
+    "output": "뇌경색 의심 부위 히트맵, 슬라이스·환자 단위 경색 확률(0~100%, 50% 이상 '경색 의심' 표시), ASPECTS 점수, 경색 의심 슬라이스, 환자 단위 요약 리포트 (사용자 매뉴얼 Ver. 1.0.5)",
+    "output_format": "PACS 연계 'AI Result' 영상(원본 영상과 나란히 배치) · 환자 단위 결과 리포트 (사용자 매뉴얼 Ver. 1.0.5). PACS 종류·버전에 따라 화면 차이",
+    "processing_time": "슬라이스당 1초 이내",
+    "population": "급성 뇌경색 의심 환자",
+    "key_features": [
+     "비조영 뇌 CT에서 급성 뇌경색 의심 부위 분석",
+     "의심 영역과 확률을 시각화해 판독 지원",
+     "미세한 허혈성 변화의 추가 검토 지원"
+    ],
+    "integration": null,
+    "input_format_note": "비조영 뇌 CT",
+    "mfds_perf": {
+     "v": "환자 단위 AUC 0.65 이상 · 민감도 60% 이상 · 특이도 60% 이상 · 슬라이스당 1초 이내",
+     "src": "식약처 허가사항 '성능' (제허 24-61호)"
+    },
+    "algorithm": {
+     "v": "CNN 기반 (특징 추출 → 환자 단위 판별 → 슬라이스 위치 검출)",
+     "src": "식약처 허가사항 '작용원리' (제허 24-61호)"
+    },
+    "mfds_names": {
+     "품목명": "뇌 영상 검출·진단보조 소프트웨어",
+     "등급": "3",
+     "모델명": "SKH-BCI-001",
+     "제품명": "Medical Insight+ BI"
+    },
+    "perf_pdf": "mfds/456_24-61.pdf",
+    "training_src": [
+     {
+      "v": "비조영 뇌 CT 71,534장 · 1,972명 (급성 뇌경색 882 · 대조 1,090), 2개 기관, 2011~2017·2020~2021",
+      "src": "논문 (Sci Rep 2026)",
+      "url": "https://doi.org/10.1038/s41598-026-55530-9",
+      "yr": "2026",
+      "yb": "논문 게재 연도"
+     }
+    ],
+    "mailink_status": "연동 완료",
+    "training_n": "뇌 CT 71,534장 · 1,972명 (2개 기관)",
+    "training_data": "판독자 시험 917례와 외부 검증 1,400명은 학습 데이터와 별도",
+    "limits": {
+     "training": "두꺼운 절편 영상이 많아 얇은 절편에서 소형 병변 민감도가 낮음(논문 기재)",
+     "processing_time": "허가 기준값. 연구에서 PACS 결과 확인까지 평균 65.5초 추가 소요",
+     "mfds_perf": "허가를 위한 최소 기준이며 실제 성능값이 아님"
+    },
+    "training_asof": "2011~2017년 · 2020~2021년 수집",
+    "algorithm_easy": "뇌 CT에서 뇌경색의 특징을 찾아 환자에게 뇌경색이 의심되는지 먼저 판단하고, 이어서 몇 번째 단면에 있는지 찾습니다.",
+    "deployment": "On-premise 또는 Cloud 선택 (제조사 카탈로그)",
+    "training_yr": "2026",
+    "training_yb": "논문 게재 연도",
+    "training_note": "판독자 시험 917례와 외부 검증 1,400명은 학습 데이터와 별도",
+    "perf": {
+     "tiles": [
+      {
+       "k": "AUROC",
+       "v": "0.814",
+       "r": 1
+      },
+      {
+       "k": "민감도",
+       "v": "75.8%",
+       "r": 1
+      },
+      {
+       "k": "특이도",
+       "v": "72.6%",
+       "r": 1
+      }
+     ],
+     "refs": [
+      {
+       "t": "단독 성능, 외부 검증 1,400명",
+       "src": "Scientific Reports 2026",
+       "url": "https://doi.org/10.1038/s41598-026-55530-9"
+      }
+     ],
+     "more": [
+      {
+       "t": "AI 보조 판독 (917례, 판독자 9명): 정확도 72.0%→75.6% (+3.6%p)",
+       "src": "Scientific Reports 2026",
+       "url": "https://doi.org/10.1038/s41598-026-55530-9"
+      }
+     ]
+    },
+    "key_features_source": {
+     "url": "https://www.purple-ai.co/solutions/infarct",
+     "source": "제조사 공식 제품 안내",
+     "checked_at": "2026-12-16",
+     "note": "제조사 현행 HyperInsight 안내를 참고하되, 연동 Medical Insight와 공통으로 확인된 기능만 기재했습니다."
+    }
+   },
+   "market": {
+    "on_market_since": null
+   },
+   "sources": [],
+   "image": {
+    "file": "viewer/purpleai-infarct-heatmap.jpg",
+    "caption": "뇌경색 의심 부위 히트맵과 ASPECT 점수 (모델 v1.2.0)",
+    "source": "maiLink",
+    "captured_at": "2026-12-15",
+    "capture_type": "viewer",
+    "is_mock": false,
+    "gallery": [
+     {
+      "file": "viewer/purpleai-infarct-heatmap.jpg",
+      "caption": "뇌경색 의심 부위 히트맵과 ASPECT 점수 (모델 v1.2.0)",
+      "source": "maiLink",
+      "captured_at": "2026-12-15",
+      "capture_type": "viewer",
+      "is_mock": false
+     },
+     {
+      "file": "456-official-analysis.webp",
+      "caption": "뇌경색 병변 분석 예시 · 제조사 현행 Hyper Insight INFARCT 자료의 참고 화면 (maiLink 연동 버전과 동일 여부 미확인)",
+      "source": "퍼플에이아이 공식 카탈로그 · Hyper Insight INFARCT & ASPECTS, 6쪽",
+      "source_url": "https://www.purple-ai.co/brochure/ALL_SOLUTIONS.pdf#page=6",
+      "asset_url": "https://www.purple-ai.co/brochure/ALL_SOLUTIONS.pdf",
+      "captured_at": "2026-12-14"
+     },
+     {
+      "file": "456-official-cases.webp",
+      "caption": "소형·미세·후방순환 뇌경색 분석 사례 · 현행 Hyper Insight INFARCT 참고 자료 (연동 버전과 동일 여부 미확인)",
+      "source": "퍼플에이아이 공식 카탈로그 · Hyper Insight INFARCT & ASPECTS, 6쪽",
+      "source_url": "https://www.purple-ai.co/brochure/ALL_SOLUTIONS.pdf#page=6",
+      "asset_url": "https://www.purple-ai.co/brochure/ALL_SOLUTIONS.pdf",
+      "captured_at": "2026-12-14"
+     },
+     {
+      "file": "456-official-report.webp",
+      "caption": "뇌경색 분석 보고서 예시 · 제조사 현행 Hyper Insight INFARCT 자료의 참고 화면 (maiLink 연동 버전과 동일 여부 미확인)",
+      "source": "퍼플에이아이 공식 카탈로그 · Hyper Insight INFARCT & ASPECTS, 6쪽",
+      "source_url": "https://www.purple-ai.co/brochure/ALL_SOLUTIONS.pdf#page=6",
+      "asset_url": "https://www.purple-ai.co/brochure/ALL_SOLUTIONS.pdf",
+      "captured_at": "2026-12-14"
+     }
+    ]
+   },
+   "analysis_reports": {
+    "status": "captured",
+    "captured_at": "2026-12-16",
+    "reports": [
+     {
+      "title": "통합 뇌경색 분석 보고서",
+      "series": "8000-1",
+      "page_count": 2,
+      "is_mock": false,
+      "pdf": "reports/456-8000-1.pdf",
+      "pages": [
+       {
+        "file": "reports/456-ais-p1.jpg",
+        "caption": "Medical Insight-LVO (Infarct) · 통합 뇌경색 분석 보고서 · 1 / 2페이지",
+        "capture_type": "report_page",
+        "is_mock": false,
+        "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+        "captured_at": "2026-12-16",
+        "page": 1,
+        "page_count": 2
+       },
+       {
+        "file": "reports/456-ais-p2.jpg",
+        "caption": "Medical Insight-LVO (Infarct) · 통합 뇌경색 분석 보고서 · 2 / 2페이지",
+        "capture_type": "report_page",
+        "is_mock": false,
+        "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+        "captured_at": "2026-12-16",
+        "page": 2,
+        "page_count": 2
+       }
+      ]
+     },
+     {
+      "title": "제조사 뇌경색 분석 보고서",
+      "series": "1400-1",
+      "page_count": 1,
+      "is_mock": false,
+      "pdf": "reports/456-1400-1.pdf",
+      "pages": [
+       {
+        "file": "reports/456-ais-vendor-p1.jpg",
+        "caption": "Medical Insight-LVO (Infarct) · 제조사 뇌경색 분석 보고서 · 1 / 1페이지",
+        "capture_type": "report_page",
+        "is_mock": false,
+        "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+        "captured_at": "2026-12-16",
+        "page": 1,
+        "page_count": 1
+       }
+      ]
+     }
+    ]
+   },
+   "verification_needed": [
+    "식약처 제출 임상시험 결과보고서 전체 원문·공개 요약: 확인 필요"
+   ],
+   "kt_reviewed_at": "2026-12-16",
+   "knowledge_ids": {
+    "product_id": "456",
+    "study_link_ids": [
+     "study_link_e72be19243edb3b4"
+    ],
+    "metric_ids": [
+     "metric_58cbcef8bb89f9ef",
+     "metric_01560b88e1f620b3",
+     "metric_103e126fdda7b454"
+    ],
+    "range_metric_ids": [
+     "metric_58cbcef8bb89f9ef",
+     "metric_01560b88e1f620b3",
+     "metric_103e126fdda7b454"
+    ],
+    "regulation_ids": [
+     "reg_231204804818722d"
+    ],
+    "source_ids": [
+     "src_06d6dbe7b8bcb2d3",
+     "src_26d47271514c2329",
+     "src_2902396984caec7a",
+     "src_64477023b6cd1f2b",
+     "src_6c6d24119c486f88",
+     "src_737aef96250e453d"
+    ]
+   }
+  },
+  {
    "id": "493",
-   "product": "Medical Insight-ICH",
+   "product": "Medical Insight+ Brain Hemorrhage",
+   "aka": "Medical Insight-ICH",
    "vendor": "퍼플에이아이",
    "category": "신경",
    "general": {
@@ -13946,416 +14361,6 @@
      "src_df7e29f1d08cf139",
      "src_e49fd3eae8e04619",
      "src_f43e7bc8be3fe1ed"
-    ]
-   }
-  },
-  {
-   "id": "456",
-   "product": "Medical Insight-LVO (Infarct)",
-   "vendor": "퍼플에이아이",
-   "category": "신경",
-   "general": {
-    "input_data": "뇌 CT",
-    "body_part": "뇌",
-    "disease": "뇌졸중, 뇌경색",
-    "task": "비조영 뇌 CT 급성 뇌경색 의심 부위 검출·확률 제시",
-    "summary_line": "조영제 없이 찍은 뇌 CT에서 급성 뇌경색 의심 부위를 표시하고, 뇌경색일 가능성을 확률로 알려 줍니다."
-   },
-   "regulatory": {
-    "kr_status": "허가",
-    "mfds": "3등급 허가 제허 24-61호 (2024-01-23, Medical Insight+ BI) — 허가 사용목적은 비조영 뇌CT",
-    "ce": "EUDAMED 미등록 (2026-12-17 조회)",
-    "fda": "공식 FDA 등록 근거 미확보",
-    "intended_use": "조영제를 사용하지 않은 뇌CT 영상에서 급성 뇌경색으로 의심되는 부위를 검출하여 위치를 표시하고, 해당 부위가 급성 뇌경색으로 판정될 가능성을 확률 값으로 제시하여 의사의 진단 결정을 보조하는 소프트웨어",
-    "intended_use_src": "식약처 의료기기 대장 (제허24-61호, Medical Insight+ BI)",
-    "mfds_lookup": [
-     {
-      "no": "제허 24-61호",
-      "now": "D 제허 24-61호",
-      "date": "2024-01-23",
-      "co": "퍼플에이아이 주식회사",
-      "item": "뇌 영상 검출·진단보조 소프트웨어",
-      "code": "E06090.01",
-      "grade": 3,
-      "model": "SKH-BCI-001",
-      "name": "Medical Insight+ BI",
-      "ver": "1.0.0",
-      "exp": "아니오",
-      "rev": "기술문서·임상자료 심사",
-      "lrow": 91,
-      "lno": "D 제허 24-61호"
-     }
-    ],
-    "hta": null,
-    "reimb": {
-     "type": "공개 자료 미확인",
-     "note": "한국보건의료연구원 신의료기술평가보고서·평가 유예 신의료기술 현황에서 이 제품을 찾지 못함 (2026-12-16 조회)"
-    },
-    "official_registry": {
-     "ce": {
-      "status": "unverified",
-      "summary": "EUDAMED 미등록 (2026-12-17 조회)",
-      "records": [],
-      "note": "제조사·유통사 표기를 인증서 확인의 근거로 사용하지 않았습니다. 인증 미보유를 뜻하지 않습니다.",
-      "registry_url": "https://ec.europa.eu/tools/eudamed/#/screen/search-device",
-      "search_term": "Medical Insight-LVO (Infarct)",
-      "eudamed": [],
-      "eudamed_note": "EUDAMED 기기(UDI) 등록 정보 기준. 인증서 번호는 EUDAMED 공개 데이터에 없어 인증기관 DB로 따로 확인합니다."
-     },
-     "fda": {
-      "status": "unverified",
-      "summary": "공식 FDA 등록 근거 미확보",
-      "records": [],
-      "note": "등록 근거 미확보는 FDA 미허가를 뜻하지 않습니다.",
-      "registry_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm",
-      "search_term": "Medical Insight-LVO (Infarct)"
-     }
-    },
-    "mfds_documents": {
-     "documents": [
-      {
-       "title": "성능·기능 및 특성",
-       "file": "mfds/456_24-61.pdf",
-       "pages": 1,
-       "result": "환자 단위 AUC 0.65 이상 · 민감도 60% 이상 · 특이도 60% 이상 · 슬라이스당 1초 이내",
-       "result_page": 1,
-       "note": "허가사항 중 공개된 성능 항목의 발췌본입니다.",
-       "source": "식약처 공개 허가사항"
-      }
-     ],
-     "checked_at": "2026-12-16",
-     "availability": "공개 원문 확보",
-     "notice": "제출자료 전체가 공개된 것은 아닙니다. 성능 허가 기준과 실제 임상시험 결과는 구분됩니다. 임상시험 성적서·시험검사 성적서·위험관리·소프트웨어 검증 보고서의 공개 원문은 확보되지 않았습니다."
-    }
-   },
-   "evidence": {
-    "papers": 1,
-    "hair_url": null,
-    "level": "B",
-    "headline": "단독 AUROC 0.814 (Sci Rep 2026) · AI 보조 시 정확도 +3.6%p (917례)",
-    "studies": [
-     {
-      "title": "Deep learning algorithm for automatic detection of acute ischemic stroke on noncontrast brain CT",
-      "venue": "Scientific Reports",
-      "year": 2026,
-      "design": "후향 · 다판독자 교차 판독 + 외부 검증",
-      "result": "단독 AUROC 0.814·민감도 75.8%·특이도 72.6%. AI 보조 시 정확도 72.0%→75.6%(+3.6%p), 비영상의학과 +5.4%p",
-      "url": "https://www.nature.com/articles/s41598-026-55530-9",
-      "plain": null,
-      "expert": "단독 성능이 높지 않아 진단보다 보조 용도로 봐야 합니다. 본문에서 제품 확인: Medical Insight+ Brain Infarct.",
-      "doi": "10.1038/s41598-026-55530-9",
-      "pmid": "42225843",
-      "biblio_checked": "2026-12-15",
-      "n": "판독자 시험 917례(판독자 9명), 외부 검증 1,400명",
-      "product_used": "Medical Insight+ Brain Infarct",
-      "material_type": "paper",
-      "design_type": "RET",
-      "knowledge_ids": {
-       "study_id": "study_737aef96250e453d",
-       "link_id": "study_link_e72be19243edb3b4",
-       "source_id": "src_26d47271514c2329"
-      }
-     }
-    ],
-    "notes": "식약처 사용목적은 비조영 뇌CT의 급성 뇌경색 의심 부위 검출입니다. 제품명에 LVO가 있으나 대혈관폐색 검출 근거는 확인되지 않았습니다.",
-    "version_note": "maiLink 연동 제품은 Medical Insight 계열. Hyper Insight(Triage, FDA K240353) 명의 자료는 다른 제품 자료일 수 있음",
-    "metrics": {
-     "other": "AI 보조 시 판독 정확도 +3.6%p (917례)",
-     "basis": "단독 성능, 외부 검증 1,400명 (Scientific Reports 2026)",
-     "url": "https://doi.org/10.1038/s41598-026-55530-9",
-     "auroc": 0.814,
-     "sens": 75.8,
-     "spec": 72.6
-    },
-    "highlights": [
-     {
-      "doi": "10.1038/s41598-026-55530-9",
-      "t": "비조영 CT에서 급성 뇌경색 판독 향상",
-      "r": [
-       [
-        "판독자 9명 정확도",
-        "72.0%",
-        "75.6%"
-       ],
-       [
-        "비영상의학과 의사",
-        "70.0%",
-        "75.4%"
-       ],
-       [
-        "5mL 이하 작은 뇌경색 민감도",
-        "53.9%",
-        "57.9%"
-       ]
-      ],
-      "m": "MRI를 바로 찍기 어려운 응급실에서 초기 뇌경색 의심 환자를 찾는 데 보조",
-      "l": "작은 병변은 AI를 써도 약 42%를 놓침. 대혈관폐색 검출 연구가 아님",
-      "src": "Scientific Reports 2026",
-      "title": "Deep learning algorithm for automatic detection of acute ischemic stroke on noncontrast brain CT"
-     }
-    ],
-    "clinical_documents": [],
-    "range_data": {
-     "records": [
-      {
-       "metric": "AUROC",
-       "values": [
-        0.814
-       ],
-       "source": "Scientific Reports 2026",
-       "url": "https://doi.org/10.1038/s41598-026-55530-9",
-       "target": "단독 성능, 외부 검증 1,400명",
-       "label": "AUROC",
-       "representative": true
-      },
-      {
-       "metric": "민감도",
-       "values": [
-        75.8
-       ],
-       "source": "Scientific Reports 2026",
-       "url": "https://doi.org/10.1038/s41598-026-55530-9",
-       "target": "단독 성능, 외부 검증 1,400명",
-       "label": "민감도",
-       "representative": true
-      },
-      {
-       "metric": "특이도",
-       "values": [
-        72.6
-       ],
-       "source": "Scientific Reports 2026",
-       "url": "https://doi.org/10.1038/s41598-026-55530-9",
-       "target": "단독 성능, 외부 검증 1,400명",
-       "label": "특이도",
-       "representative": true
-      }
-     ],
-     "note": "동일 출처는 지표별 1건으로 집계합니다. 확인된 대표값을 포함하며 신뢰구간·하위군·AI 보조 판독·별도 품목은 제외합니다. 이 범위는 메타분석이 아닙니다.",
-     "include_primary": true
-    },
-    "range_policy": "자료별 범위는 출처·평가 대상이 확인된 AI 단독 점추정치와 확인된 대표자료를 포함합니다. 동일 출처는 한 번만 집계하며 판독 보조·비교 제품·신뢰구간·하위군은 제외합니다."
-   },
-   "technical": {
-    "input_format": "DICOM 비조영 뇌 CT (식약처 제허 24-61호)",
-    "output": "뇌경색 의심 부위 히트맵, 슬라이스·환자 단위 경색 확률(0~100%, 50% 이상 '경색 의심' 표시), ASPECTS 점수, 경색 의심 슬라이스, 환자 단위 요약 리포트 (사용자 매뉴얼 Ver. 1.0.5)",
-    "output_format": "PACS 연계 'AI Result' 영상(원본 영상과 나란히 배치) · 환자 단위 결과 리포트 (사용자 매뉴얼 Ver. 1.0.5). PACS 종류·버전에 따라 화면 차이",
-    "processing_time": "슬라이스당 1초 이내",
-    "population": "급성 뇌경색 의심 환자",
-    "key_features": [
-     "비조영 뇌 CT에서 급성 뇌경색 의심 부위 분석",
-     "의심 영역과 확률을 시각화해 판독 지원",
-     "미세한 허혈성 변화의 추가 검토 지원"
-    ],
-    "integration": null,
-    "input_format_note": "비조영 뇌 CT",
-    "mfds_perf": {
-     "v": "환자 단위 AUC 0.65 이상 · 민감도 60% 이상 · 특이도 60% 이상 · 슬라이스당 1초 이내",
-     "src": "식약처 허가사항 '성능' (제허 24-61호)"
-    },
-    "algorithm": {
-     "v": "CNN 기반 (특징 추출 → 환자 단위 판별 → 슬라이스 위치 검출)",
-     "src": "식약처 허가사항 '작용원리' (제허 24-61호)"
-    },
-    "mfds_names": {
-     "품목명": "뇌 영상 검출·진단보조 소프트웨어",
-     "등급": "3",
-     "모델명": "SKH-BCI-001",
-     "제품명": "Medical Insight+ BI"
-    },
-    "perf_pdf": "mfds/456_24-61.pdf",
-    "training_src": [
-     {
-      "v": "비조영 뇌 CT 71,534장 · 1,972명 (급성 뇌경색 882 · 대조 1,090), 2개 기관, 2011~2017·2020~2021",
-      "src": "논문 (Sci Rep 2026)",
-      "url": "https://doi.org/10.1038/s41598-026-55530-9",
-      "yr": "2026",
-      "yb": "논문 게재 연도"
-     }
-    ],
-    "mailink_status": "연동 완료",
-    "training_n": "뇌 CT 71,534장 · 1,972명 (2개 기관)",
-    "training_data": "판독자 시험 917례와 외부 검증 1,400명은 학습 데이터와 별도",
-    "limits": {
-     "training": "두꺼운 절편 영상이 많아 얇은 절편에서 소형 병변 민감도가 낮음(논문 기재)",
-     "processing_time": "허가 기준값. 연구에서 PACS 결과 확인까지 평균 65.5초 추가 소요",
-     "mfds_perf": "허가를 위한 최소 기준이며 실제 성능값이 아님"
-    },
-    "training_asof": "2011~2017년 · 2020~2021년 수집",
-    "algorithm_easy": "뇌 CT에서 뇌경색의 특징을 찾아 환자에게 뇌경색이 의심되는지 먼저 판단하고, 이어서 몇 번째 단면에 있는지 찾습니다.",
-    "deployment": "On-premise 또는 Cloud 선택 (제조사 카탈로그)",
-    "training_yr": "2026",
-    "training_yb": "논문 게재 연도",
-    "training_note": "판독자 시험 917례와 외부 검증 1,400명은 학습 데이터와 별도",
-    "perf": {
-     "tiles": [
-      {
-       "k": "AUROC",
-       "v": "0.814",
-       "r": 1
-      },
-      {
-       "k": "민감도",
-       "v": "75.8%",
-       "r": 1
-      },
-      {
-       "k": "특이도",
-       "v": "72.6%",
-       "r": 1
-      }
-     ],
-     "refs": [
-      {
-       "t": "단독 성능, 외부 검증 1,400명",
-       "src": "Scientific Reports 2026",
-       "url": "https://doi.org/10.1038/s41598-026-55530-9"
-      }
-     ],
-     "more": [
-      {
-       "t": "AI 보조 판독 (917례, 판독자 9명): 정확도 72.0%→75.6% (+3.6%p)",
-       "src": "Scientific Reports 2026",
-       "url": "https://doi.org/10.1038/s41598-026-55530-9"
-      }
-     ]
-    },
-    "key_features_source": {
-     "url": "https://www.purple-ai.co/solutions/infarct",
-     "source": "제조사 공식 제품 안내",
-     "checked_at": "2026-12-16",
-     "note": "제조사 현행 HyperInsight 안내를 참고하되, 연동 Medical Insight와 공통으로 확인된 기능만 기재했습니다."
-    }
-   },
-   "market": {
-    "on_market_since": null
-   },
-   "sources": [],
-   "image": {
-    "file": "viewer/purpleai-infarct-heatmap.jpg",
-    "caption": "뇌경색 의심 부위 히트맵과 ASPECT 점수 (모델 v1.2.0)",
-    "source": "maiLink",
-    "captured_at": "2026-12-15",
-    "capture_type": "viewer",
-    "is_mock": false,
-    "gallery": [
-     {
-      "file": "viewer/purpleai-infarct-heatmap.jpg",
-      "caption": "뇌경색 의심 부위 히트맵과 ASPECT 점수 (모델 v1.2.0)",
-      "source": "maiLink",
-      "captured_at": "2026-12-15",
-      "capture_type": "viewer",
-      "is_mock": false
-     },
-     {
-      "file": "456-official-analysis.webp",
-      "caption": "뇌경색 병변 분석 예시 · 제조사 현행 Hyper Insight INFARCT 자료의 참고 화면 (maiLink 연동 버전과 동일 여부 미확인)",
-      "source": "퍼플에이아이 공식 카탈로그 · Hyper Insight INFARCT & ASPECTS, 6쪽",
-      "source_url": "https://www.purple-ai.co/brochure/ALL_SOLUTIONS.pdf#page=6",
-      "asset_url": "https://www.purple-ai.co/brochure/ALL_SOLUTIONS.pdf",
-      "captured_at": "2026-12-14"
-     },
-     {
-      "file": "456-official-cases.webp",
-      "caption": "소형·미세·후방순환 뇌경색 분석 사례 · 현행 Hyper Insight INFARCT 참고 자료 (연동 버전과 동일 여부 미확인)",
-      "source": "퍼플에이아이 공식 카탈로그 · Hyper Insight INFARCT & ASPECTS, 6쪽",
-      "source_url": "https://www.purple-ai.co/brochure/ALL_SOLUTIONS.pdf#page=6",
-      "asset_url": "https://www.purple-ai.co/brochure/ALL_SOLUTIONS.pdf",
-      "captured_at": "2026-12-14"
-     },
-     {
-      "file": "456-official-report.webp",
-      "caption": "뇌경색 분석 보고서 예시 · 제조사 현행 Hyper Insight INFARCT 자료의 참고 화면 (maiLink 연동 버전과 동일 여부 미확인)",
-      "source": "퍼플에이아이 공식 카탈로그 · Hyper Insight INFARCT & ASPECTS, 6쪽",
-      "source_url": "https://www.purple-ai.co/brochure/ALL_SOLUTIONS.pdf#page=6",
-      "asset_url": "https://www.purple-ai.co/brochure/ALL_SOLUTIONS.pdf",
-      "captured_at": "2026-12-14"
-     }
-    ]
-   },
-   "analysis_reports": {
-    "status": "captured",
-    "captured_at": "2026-12-16",
-    "reports": [
-     {
-      "title": "통합 뇌경색 분석 보고서",
-      "series": "8000-1",
-      "page_count": 2,
-      "is_mock": false,
-      "pdf": "reports/456-8000-1.pdf",
-      "pages": [
-       {
-        "file": "reports/456-ais-p1.jpg",
-        "caption": "Medical Insight-LVO (Infarct) · 통합 뇌경색 분석 보고서 · 1 / 2페이지",
-        "capture_type": "report_page",
-        "is_mock": false,
-        "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
-        "captured_at": "2026-12-16",
-        "page": 1,
-        "page_count": 2
-       },
-       {
-        "file": "reports/456-ais-p2.jpg",
-        "caption": "Medical Insight-LVO (Infarct) · 통합 뇌경색 분석 보고서 · 2 / 2페이지",
-        "capture_type": "report_page",
-        "is_mock": false,
-        "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
-        "captured_at": "2026-12-16",
-        "page": 2,
-        "page_count": 2
-       }
-      ]
-     },
-     {
-      "title": "제조사 뇌경색 분석 보고서",
-      "series": "1400-1",
-      "page_count": 1,
-      "is_mock": false,
-      "pdf": "reports/456-1400-1.pdf",
-      "pages": [
-       {
-        "file": "reports/456-ais-vendor-p1.jpg",
-        "caption": "Medical Insight-LVO (Infarct) · 제조사 뇌경색 분석 보고서 · 1 / 1페이지",
-        "capture_type": "report_page",
-        "is_mock": false,
-        "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
-        "captured_at": "2026-12-16",
-        "page": 1,
-        "page_count": 1
-       }
-      ]
-     }
-    ]
-   },
-   "verification_needed": [
-    "식약처 제출 임상시험 결과보고서 전체 원문·공개 요약: 확인 필요"
-   ],
-   "kt_reviewed_at": "2026-12-16",
-   "knowledge_ids": {
-    "product_id": "456",
-    "study_link_ids": [
-     "study_link_e72be19243edb3b4"
-    ],
-    "metric_ids": [
-     "metric_58cbcef8bb89f9ef",
-     "metric_01560b88e1f620b3",
-     "metric_103e126fdda7b454"
-    ],
-    "range_metric_ids": [
-     "metric_58cbcef8bb89f9ef",
-     "metric_01560b88e1f620b3",
-     "metric_103e126fdda7b454"
-    ],
-    "regulation_ids": [
-     "reg_231204804818722d"
-    ],
-    "source_ids": [
-     "src_06d6dbe7b8bcb2d3",
-     "src_26d47271514c2329",
-     "src_2902396984caec7a",
-     "src_64477023b6cd1f2b",
-     "src_6c6d24119c486f88",
-     "src_737aef96250e453d"
     ]
    }
   },
@@ -16228,316 +16233,9 @@
    }
   },
   {
-   "id": "536",
-   "product": "Pine-DXC",
-   "vendor": "신라시스템",
-   "category": "근골격",
-   "general": {
-    "input_data": "골 X-ray",
-    "body_part": "척추",
-    "disease": "척추측만증",
-    "task": "Cobb's angle 자동 계산, Risser grade 자동 측정",
-    "summary_line": "선 자세 척추 X-ray에서 척추측만 각도(Cobb's angle)와 골 성숙도(Risser grade)를 자동으로 잽니다."
-   },
-   "regulatory": {
-    "kr_status": "인증",
-    "mfds": "2등급 인증 제인 24-1177호 (2024-12-24), 기립 척추 X-ray Cobb각 분석",
-    "ce": "EUDAMED 미등록 (2026-12-17 조회)",
-    "fda": "공식 FDA 등록 근거 미확보",
-    "overseas": "인도네시아 등록 (2026-01 사내 인증 현황 기준)",
-    "intended_use": "정형외과영상분석 소프트웨어로 기립 척추 전후방 X-ray 이미지 내 Cobb’s angle을 분석하는 소프트웨어",
-    "intended_use_src": "식약처 의료기기 대장 (제인24-1177호, Pine-DXC)",
-    "mfds_lookup": [
-     {
-      "no": "제인 24-1177호",
-      "now": "D 제인 24-1177호",
-      "date": "2024-12-24",
-      "co": "(주)신라시스템",
-      "item": "정형외과 영상 분석소프트웨어",
-      "code": "E09010.02",
-      "grade": 2,
-      "model": "PDC-01",
-      "name": "Pine-DXC",
-      "ver": "V1.0.0",
-      "exp": "아니오",
-      "lrow": 372,
-      "lno": "D 제인 24-1177호"
-     }
-    ],
-    "hta": null,
-    "reimb": {
-     "type": "공개 자료 미확인",
-     "note": "한국보건의료연구원 신의료기술평가보고서·평가 유예 신의료기술 현황에서 이 제품을 찾지 못함 (2026-12-16 조회)"
-    },
-    "official_registry": {
-     "ce": {
-      "status": "unverified",
-      "summary": "EUDAMED 미등록 (2026-12-17 조회)",
-      "records": [],
-      "note": "제조사·유통사 표기를 인증서 확인의 근거로 사용하지 않았습니다. 인증 미보유를 뜻하지 않습니다.",
-      "registry_url": "https://ec.europa.eu/tools/eudamed/#/screen/search-device",
-      "search_term": "Pine-DXC",
-      "eudamed": [],
-      "eudamed_note": "EUDAMED 기기(UDI) 등록 정보 기준. 인증서 번호는 EUDAMED 공개 데이터에 없어 인증기관 DB로 따로 확인합니다."
-     },
-     "fda": {
-      "status": "unverified",
-      "summary": "공식 FDA 등록 근거 미확보",
-      "records": [],
-      "note": "등록 근거 미확보는 FDA 미허가를 뜻하지 않습니다.",
-      "registry_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm",
-      "search_term": "Pine-DXC"
-     }
-    },
-    "mfds_documents": {
-     "documents": [
-      {
-       "title": "성능·기능 및 특성",
-       "file": "mfds/536_24-1177.pdf",
-       "pages": 1,
-       "result": "전문의 대비 Cobb angle MAE 2.0도 이하 · RMSE 3.0도 이하",
-       "result_page": 1,
-       "note": "허가사항 중 공개된 성능 항목의 발췌본입니다.",
-       "source": "식약처 공개 허가사항"
-      }
-     ],
-     "checked_at": "2026-12-16",
-     "availability": "공개 원문 확보",
-     "notice": "제출자료 전체가 공개된 것은 아닙니다. 성능 허가 기준과 실제 임상시험 결과는 구분됩니다. 임상시험 성적서·시험검사 성적서·위험관리·소프트웨어 검증 보고서의 공개 원문은 확보되지 않았습니다."
-    }
-   },
-   "evidence": {
-    "papers": 0,
-    "hair_url": null,
-    "level": "D",
-    "headline": "공개 검증 논문 미확인 (조달청 혁신제품 지정)",
-    "studies": [
-     {
-      "title": "조달청 혁신제품 지정",
-      "venue": "보도",
-      "year": 2026,
-      "design": "해당 없음",
-      "result": "성능 수치 미공개",
-      "url": "https://kormedi.com/2904958/",
-      "vendor": true,
-      "plain": "조달청 혁신제품으로 지정됐다는 소식입니다.",
-      "expert": "임상 성능 근거는 아닙니다.",
-      "material_type": "manufacturer_or_press",
-      "design_type": "RET",
-      "knowledge_ids": {
-       "study_id": "study_443fd6b0b3b84357",
-       "link_id": "study_link_56c966a0218157dc",
-       "source_id": "src_0c65976a9d9e0b75"
-      }
-     }
-    ],
-    "metrics": {
-     "type": "reg"
-    },
-    "clinical_documents": [],
-    "range_data": {
-     "records": [],
-     "note": "동일 출처는 지표별 1건으로 집계합니다. 확인된 대표값을 포함하며 신뢰구간·하위군·AI 보조 판독·별도 품목은 제외합니다. 이 범위는 메타분석이 아닙니다.",
-     "include_primary": false
-    },
-    "range_policy": "자료별 범위는 출처·평가 대상이 확인된 AI 단독 점추정치와 확인된 대표자료를 포함합니다. 동일 출처는 한 번만 집계하며 판독 보조·비교 제품·신뢰구간·하위군은 제외합니다."
-   },
-   "technical": {
-    "input_format": "PNG, JPG, DICOM 기립 척추 전후방 X-ray (식약처 제인 24-1177호)",
-    "output": "Cobb's angle, Risser grade, 시각화 결과",
-    "output_format": null,
-    "processing_time": "≈ 1.1 sec",
-    "population": null,
-    "key_features": [
-     "척추 X-ray의 Cobb 각도 자동 측정",
-     "상부·중부·하부 척추 만곡을 한 번에 분석",
-     "측정선과 각도를 시각화해 척추측만 평가 지원"
-    ],
-    "integration": null,
-    "mfds_perf": {
-     "v": "전문의 대비 Cobb angle MAE 2.0도 이하 · RMSE 3.0도 이하",
-     "src": "식약처 허가사항 '성능' (제인 24-1177호)"
-    },
-    "algorithm": {
-     "v": "CNN 기반 척추뼈 검출 → Cobb angle 계산",
-     "src": "식약처 허가사항 '작용원리' (제인 24-1177호)"
-    },
-    "training_src": [
-     {
-      "v": "1개 기관 기립 척추 X-ray 약 500장",
-      "src": "식약처 허가사항 '성능' (제인 24-1177호)",
-      "yr": "2024",
-      "yb": "식약처 인증일 2024-12-24 기준"
-     }
-    ],
-    "mfds_names": {
-     "품목명": "정형외과 영상 분석소프트웨어",
-     "등급": "2",
-     "모델명": "PDC-01",
-     "제품명": "Pine-DXC"
-    },
-    "perf_pdf": "mfds/536_24-1177.pdf",
-    "mailink_status": "연동 완료",
-    "training_n": "기립 척추 X-ray 약 500장 (1개 기관)",
-    "limits": {
-     "training": "단일기관 소규모 자료",
-     "mfds_perf": "허가를 위한 최소 기준이며 실제 성능값이 아님",
-     "output": "식약처 사용목적에는 Cobb's angle 분석만 기재. Risser grade는 허가 범위 포함 여부 확인 필요"
-    },
-    "deployment": "On-premise (내부망 서버)",
-    "algorithm_easy": "척추 X-ray에서 척추뼈를 하나씩 찾은 뒤, 가장 많이 기운 뼈들 사이의 각도(Cobb angle)를 재서 척추가 휜 정도를 알려 줍니다.",
-    "training_yr": "2024",
-    "training_yb": "식약처 인증일 2024-12-24 기준",
-    "perf": {
-     "none": "공개된 성능 수치 미확인. 식약처 허가 성능 기준만 확인"
-    },
-    "key_features_source": {
-     "url": "https://www.sillasystem.com/pdf/Pine-DX_Catalog_2024.pdf",
-     "source": "제조사 공식 제품 안내",
-     "checked_at": "2026-12-16"
-    }
-   },
-   "market": {
-    "on_market_since": null
-   },
-   "sources": [
-    "https://linkonbiz.com/en/product/10441"
-   ],
-   "image": {
-    "file": "viewer/silla-pinedx-measurements.jpg",
-    "caption": "척추 만곡 각도 계측",
-    "source": "maiLink",
-    "captured_at": "2026-12-15",
-    "capture_type": "viewer",
-    "is_mock": false,
-    "gallery": [
-     {
-      "file": "viewer/silla-pinedx-measurements.jpg",
-      "caption": "척추 만곡 각도 계측",
-      "source": "maiLink",
-      "captured_at": "2026-12-15",
-      "capture_type": "viewer",
-      "is_mock": false
-     },
-     {
-      "file": "viewer/536-report.webp",
-      "caption": "척추측만 AI 리포트 · Cobb 각도와 만곡 방향",
-      "source": "maiLink",
-      "captured_at": "2026-12-15",
-      "capture_type": "report",
-      "is_mock": false
-     },
-     {
-      "file": "536-silla.webp",
-      "source": "신라시스템 · 제조사 전시 카탈로그",
-      "source_url": "https://pub-mediabox-storage.rxweb-prd.com/exhibitor/document/exh-db14b9a7-0ebf-499e-b6f6-a280ce473ecf/3c549994-4f0a-4297-98b1-2f76112ad82e.pdf",
-      "asset_url": "https://pub-mediabox-storage.rxweb-prd.com/exhibitor/document/exh-db14b9a7-0ebf-499e-b6f6-a280ce473ecf/3c549994-4f0a-4297-98b1-2f76112ad82e.pdf",
-      "caption": "Pine-DXC · 제조사 제품 화면 및 기능 소개",
-      "captured_at": "2026-12-14"
-     },
-     {
-      "file": "536-interface.webp",
-      "caption": "Pine-DXC · 제조사 카탈로그의 분석·추이 화면 구성 예시",
-      "source": "신라시스템 제조사 전시 카탈로그, 2쪽",
-      "source_url": "https://pub-mediabox-storage.rxweb-prd.com/exhibitor/document/exh-db14b9a7-0ebf-499e-b6f6-a280ce473ecf/3c549994-4f0a-4297-98b1-2f76112ad82e.pdf#page=2",
-      "asset_url": "https://pub-mediabox-storage.rxweb-prd.com/exhibitor/document/exh-db14b9a7-0ebf-499e-b6f6-a280ce473ecf/3c549994-4f0a-4297-98b1-2f76112ad82e.pdf#page=2",
-      "captured_at": "2026-12-14"
-     }
-    ]
-   },
-   "analysis_reports": {
-    "status": "captured",
-    "captured_at": "2026-12-16",
-    "reports": [
-     {
-      "title": "AI 분석 결과 보고서",
-      "series": "1001-1",
-      "page_count": 5,
-      "is_mock": false,
-      "pdf": "reports/536-1001-1.pdf",
-      "pages": [
-       {
-        "file": "reports/536-pinedx-p1.jpg",
-        "caption": "Pine-DXC · AI 분석 결과 보고서 · 1 / 5페이지",
-        "capture_type": "report_page",
-        "is_mock": false,
-        "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
-        "captured_at": "2026-12-16",
-        "page": 1,
-        "page_count": 5
-       },
-       {
-        "file": "reports/536-pinedx-p2.jpg",
-        "caption": "Pine-DXC · AI 분석 결과 보고서 · 2 / 5페이지",
-        "capture_type": "report_page",
-        "is_mock": false,
-        "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
-        "captured_at": "2026-12-16",
-        "page": 2,
-        "page_count": 5
-       },
-       {
-        "file": "reports/536-pinedx-p3.jpg",
-        "caption": "Pine-DXC · AI 분석 결과 보고서 · 3 / 5페이지",
-        "capture_type": "report_page",
-        "is_mock": false,
-        "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
-        "captured_at": "2026-12-16",
-        "page": 3,
-        "page_count": 5
-       },
-       {
-        "file": "reports/536-pinedx-p4.jpg",
-        "caption": "Pine-DXC · AI 분석 결과 보고서 · 4 / 5페이지",
-        "capture_type": "report_page",
-        "is_mock": false,
-        "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
-        "captured_at": "2026-12-16",
-        "page": 4,
-        "page_count": 5
-       },
-       {
-        "file": "reports/536-pinedx-p5.jpg",
-        "caption": "Pine-DXC · AI 분석 결과 보고서 · 5 / 5페이지",
-        "capture_type": "report_page",
-        "is_mock": false,
-        "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
-        "captured_at": "2026-12-16",
-        "page": 5,
-        "page_count": 5
-       }
-      ]
-     }
-    ]
-   },
-   "verification_needed": [
-    "자료별 범위: 해당 제품의 AI 단독 점추정치·평가 기준을 확인할 자료 추가 확인 필요",
-    "식약처 제출 임상시험 결과보고서 전체 원문·공개 요약: 확인 필요",
-    "출력 파일 형식: 확인 필요"
-   ],
-   "kt_reviewed_at": "2026-12-16",
-   "knowledge_ids": {
-    "product_id": "536",
-    "study_link_ids": [
-     "study_link_56c966a0218157dc"
-    ],
-    "metric_ids": [],
-    "range_metric_ids": [],
-    "regulation_ids": [
-     "reg_f5cad7d035b766fe"
-    ],
-    "source_ids": [
-     "src_06d6dbe7b8bcb2d3",
-     "src_0c65976a9d9e0b75",
-     "src_4faf24491c730e89",
-     "src_64477023b6cd1f2b",
-     "src_ba9ae404450221e8"
-    ]
-   }
-  },
-  {
    "id": "893",
-   "product": "The A DDH",
+   "product": "MaiT-View",
+   "aka": "The A DDH",
    "vendor": "엠에이아이티",
    "category": "근골격",
    "general": {
@@ -16947,6 +16645,314 @@
    }
   },
   {
+   "id": "536",
+   "product": "Pine-DXC",
+   "vendor": "신라시스템",
+   "category": "근골격",
+   "general": {
+    "input_data": "골 X-ray",
+    "body_part": "척추",
+    "disease": "척추측만증",
+    "task": "Cobb's angle 자동 계산, Risser grade 자동 측정",
+    "summary_line": "선 자세 척추 X-ray에서 척추측만 각도(Cobb's angle)와 골 성숙도(Risser grade)를 자동으로 잽니다."
+   },
+   "regulatory": {
+    "kr_status": "인증",
+    "mfds": "2등급 인증 제인 24-1177호 (2024-12-24), 기립 척추 X-ray Cobb각 분석",
+    "ce": "EUDAMED 미등록 (2026-12-17 조회)",
+    "fda": "공식 FDA 등록 근거 미확보",
+    "overseas": "인도네시아 등록 (2026-01 사내 인증 현황 기준)",
+    "intended_use": "정형외과영상분석 소프트웨어로 기립 척추 전후방 X-ray 이미지 내 Cobb’s angle을 분석하는 소프트웨어",
+    "intended_use_src": "식약처 의료기기 대장 (제인24-1177호, Pine-DXC)",
+    "mfds_lookup": [
+     {
+      "no": "제인 24-1177호",
+      "now": "D 제인 24-1177호",
+      "date": "2024-12-24",
+      "co": "(주)신라시스템",
+      "item": "정형외과 영상 분석소프트웨어",
+      "code": "E09010.02",
+      "grade": 2,
+      "model": "PDC-01",
+      "name": "Pine-DXC",
+      "ver": "V1.0.0",
+      "exp": "아니오",
+      "lrow": 372,
+      "lno": "D 제인 24-1177호"
+     }
+    ],
+    "hta": null,
+    "reimb": {
+     "type": "공개 자료 미확인",
+     "note": "한국보건의료연구원 신의료기술평가보고서·평가 유예 신의료기술 현황에서 이 제품을 찾지 못함 (2026-12-16 조회)"
+    },
+    "official_registry": {
+     "ce": {
+      "status": "unverified",
+      "summary": "EUDAMED 미등록 (2026-12-17 조회)",
+      "records": [],
+      "note": "제조사·유통사 표기를 인증서 확인의 근거로 사용하지 않았습니다. 인증 미보유를 뜻하지 않습니다.",
+      "registry_url": "https://ec.europa.eu/tools/eudamed/#/screen/search-device",
+      "search_term": "Pine-DXC",
+      "eudamed": [],
+      "eudamed_note": "EUDAMED 기기(UDI) 등록 정보 기준. 인증서 번호는 EUDAMED 공개 데이터에 없어 인증기관 DB로 따로 확인합니다."
+     },
+     "fda": {
+      "status": "unverified",
+      "summary": "공식 FDA 등록 근거 미확보",
+      "records": [],
+      "note": "등록 근거 미확보는 FDA 미허가를 뜻하지 않습니다.",
+      "registry_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm",
+      "search_term": "Pine-DXC"
+     }
+    },
+    "mfds_documents": {
+     "documents": [
+      {
+       "title": "성능·기능 및 특성",
+       "file": "mfds/536_24-1177.pdf",
+       "pages": 1,
+       "result": "전문의 대비 Cobb angle MAE 2.0도 이하 · RMSE 3.0도 이하",
+       "result_page": 1,
+       "note": "허가사항 중 공개된 성능 항목의 발췌본입니다.",
+       "source": "식약처 공개 허가사항"
+      }
+     ],
+     "checked_at": "2026-12-16",
+     "availability": "공개 원문 확보",
+     "notice": "제출자료 전체가 공개된 것은 아닙니다. 성능 허가 기준과 실제 임상시험 결과는 구분됩니다. 임상시험 성적서·시험검사 성적서·위험관리·소프트웨어 검증 보고서의 공개 원문은 확보되지 않았습니다."
+    }
+   },
+   "evidence": {
+    "papers": 0,
+    "hair_url": null,
+    "level": "D",
+    "headline": "공개 검증 논문 미확인 (조달청 혁신제품 지정)",
+    "studies": [
+     {
+      "title": "조달청 혁신제품 지정",
+      "venue": "보도",
+      "year": 2026,
+      "design": "해당 없음",
+      "result": "성능 수치 미공개",
+      "url": "https://kormedi.com/2904958/",
+      "vendor": true,
+      "plain": "조달청 혁신제품으로 지정됐다는 소식입니다.",
+      "expert": "임상 성능 근거는 아닙니다.",
+      "material_type": "manufacturer_or_press",
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_443fd6b0b3b84357",
+       "link_id": "study_link_56c966a0218157dc",
+       "source_id": "src_0c65976a9d9e0b75"
+      }
+     }
+    ],
+    "metrics": {
+     "type": "reg"
+    },
+    "clinical_documents": [],
+    "range_data": {
+     "records": [],
+     "note": "동일 출처는 지표별 1건으로 집계합니다. 확인된 대표값을 포함하며 신뢰구간·하위군·AI 보조 판독·별도 품목은 제외합니다. 이 범위는 메타분석이 아닙니다.",
+     "include_primary": false
+    },
+    "range_policy": "자료별 범위는 출처·평가 대상이 확인된 AI 단독 점추정치와 확인된 대표자료를 포함합니다. 동일 출처는 한 번만 집계하며 판독 보조·비교 제품·신뢰구간·하위군은 제외합니다."
+   },
+   "technical": {
+    "input_format": "PNG, JPG, DICOM 기립 척추 전후방 X-ray (식약처 제인 24-1177호)",
+    "output": "Cobb's angle, Risser grade, 시각화 결과",
+    "output_format": null,
+    "processing_time": "≈ 1.1 sec",
+    "population": null,
+    "key_features": [
+     "척추 X-ray의 Cobb 각도 자동 측정",
+     "상부·중부·하부 척추 만곡을 한 번에 분석",
+     "측정선과 각도를 시각화해 척추측만 평가 지원"
+    ],
+    "integration": null,
+    "mfds_perf": {
+     "v": "전문의 대비 Cobb angle MAE 2.0도 이하 · RMSE 3.0도 이하",
+     "src": "식약처 허가사항 '성능' (제인 24-1177호)"
+    },
+    "algorithm": {
+     "v": "CNN 기반 척추뼈 검출 → Cobb angle 계산",
+     "src": "식약처 허가사항 '작용원리' (제인 24-1177호)"
+    },
+    "training_src": [
+     {
+      "v": "1개 기관 기립 척추 X-ray 약 500장",
+      "src": "식약처 허가사항 '성능' (제인 24-1177호)",
+      "yr": "2024",
+      "yb": "식약처 인증일 2024-12-24 기준"
+     }
+    ],
+    "mfds_names": {
+     "품목명": "정형외과 영상 분석소프트웨어",
+     "등급": "2",
+     "모델명": "PDC-01",
+     "제품명": "Pine-DXC"
+    },
+    "perf_pdf": "mfds/536_24-1177.pdf",
+    "mailink_status": "연동 완료",
+    "training_n": "기립 척추 X-ray 약 500장 (1개 기관)",
+    "limits": {
+     "training": "단일기관 소규모 자료",
+     "mfds_perf": "허가를 위한 최소 기준이며 실제 성능값이 아님",
+     "output": "식약처 사용목적에는 Cobb's angle 분석만 기재. Risser grade는 허가 범위 포함 여부 확인 필요"
+    },
+    "deployment": "On-premise (내부망 서버)",
+    "algorithm_easy": "척추 X-ray에서 척추뼈를 하나씩 찾은 뒤, 가장 많이 기운 뼈들 사이의 각도(Cobb angle)를 재서 척추가 휜 정도를 알려 줍니다.",
+    "training_yr": "2024",
+    "training_yb": "식약처 인증일 2024-12-24 기준",
+    "perf": {
+     "none": "공개된 성능 수치 미확인. 식약처 허가 성능 기준만 확인"
+    },
+    "key_features_source": {
+     "url": "https://www.sillasystem.com/pdf/Pine-DX_Catalog_2024.pdf",
+     "source": "제조사 공식 제품 안내",
+     "checked_at": "2026-12-16"
+    }
+   },
+   "market": {
+    "on_market_since": null
+   },
+   "sources": [
+    "https://linkonbiz.com/en/product/10441"
+   ],
+   "image": {
+    "file": "viewer/silla-pinedx-measurements.jpg",
+    "caption": "척추 만곡 각도 계측",
+    "source": "maiLink",
+    "captured_at": "2026-12-15",
+    "capture_type": "viewer",
+    "is_mock": false,
+    "gallery": [
+     {
+      "file": "viewer/silla-pinedx-measurements.jpg",
+      "caption": "척추 만곡 각도 계측",
+      "source": "maiLink",
+      "captured_at": "2026-12-15",
+      "capture_type": "viewer",
+      "is_mock": false
+     },
+     {
+      "file": "viewer/536-report.webp",
+      "caption": "척추측만 AI 리포트 · Cobb 각도와 만곡 방향",
+      "source": "maiLink",
+      "captured_at": "2026-12-15",
+      "capture_type": "report",
+      "is_mock": false
+     },
+     {
+      "file": "536-silla.webp",
+      "source": "신라시스템 · 제조사 전시 카탈로그",
+      "source_url": "https://pub-mediabox-storage.rxweb-prd.com/exhibitor/document/exh-db14b9a7-0ebf-499e-b6f6-a280ce473ecf/3c549994-4f0a-4297-98b1-2f76112ad82e.pdf",
+      "asset_url": "https://pub-mediabox-storage.rxweb-prd.com/exhibitor/document/exh-db14b9a7-0ebf-499e-b6f6-a280ce473ecf/3c549994-4f0a-4297-98b1-2f76112ad82e.pdf",
+      "caption": "Pine-DXC · 제조사 제품 화면 및 기능 소개",
+      "captured_at": "2026-12-14"
+     },
+     {
+      "file": "536-interface.webp",
+      "caption": "Pine-DXC · 제조사 카탈로그의 분석·추이 화면 구성 예시",
+      "source": "신라시스템 제조사 전시 카탈로그, 2쪽",
+      "source_url": "https://pub-mediabox-storage.rxweb-prd.com/exhibitor/document/exh-db14b9a7-0ebf-499e-b6f6-a280ce473ecf/3c549994-4f0a-4297-98b1-2f76112ad82e.pdf#page=2",
+      "asset_url": "https://pub-mediabox-storage.rxweb-prd.com/exhibitor/document/exh-db14b9a7-0ebf-499e-b6f6-a280ce473ecf/3c549994-4f0a-4297-98b1-2f76112ad82e.pdf#page=2",
+      "captured_at": "2026-12-14"
+     }
+    ]
+   },
+   "analysis_reports": {
+    "status": "captured",
+    "captured_at": "2026-12-16",
+    "reports": [
+     {
+      "title": "AI 분석 결과 보고서",
+      "series": "1001-1",
+      "page_count": 5,
+      "is_mock": false,
+      "pdf": "reports/536-1001-1.pdf",
+      "pages": [
+       {
+        "file": "reports/536-pinedx-p1.jpg",
+        "caption": "Pine-DXC · AI 분석 결과 보고서 · 1 / 5페이지",
+        "capture_type": "report_page",
+        "is_mock": false,
+        "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+        "captured_at": "2026-12-16",
+        "page": 1,
+        "page_count": 5
+       },
+       {
+        "file": "reports/536-pinedx-p2.jpg",
+        "caption": "Pine-DXC · AI 분석 결과 보고서 · 2 / 5페이지",
+        "capture_type": "report_page",
+        "is_mock": false,
+        "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+        "captured_at": "2026-12-16",
+        "page": 2,
+        "page_count": 5
+       },
+       {
+        "file": "reports/536-pinedx-p3.jpg",
+        "caption": "Pine-DXC · AI 분석 결과 보고서 · 3 / 5페이지",
+        "capture_type": "report_page",
+        "is_mock": false,
+        "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+        "captured_at": "2026-12-16",
+        "page": 3,
+        "page_count": 5
+       },
+       {
+        "file": "reports/536-pinedx-p4.jpg",
+        "caption": "Pine-DXC · AI 분석 결과 보고서 · 4 / 5페이지",
+        "capture_type": "report_page",
+        "is_mock": false,
+        "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+        "captured_at": "2026-12-16",
+        "page": 4,
+        "page_count": 5
+       },
+       {
+        "file": "reports/536-pinedx-p5.jpg",
+        "caption": "Pine-DXC · AI 분석 결과 보고서 · 5 / 5페이지",
+        "capture_type": "report_page",
+        "is_mock": false,
+        "source": "maiLink 실제 표시 보고서 · 식별정보 비식별 처리",
+        "captured_at": "2026-12-16",
+        "page": 5,
+        "page_count": 5
+       }
+      ]
+     }
+    ]
+   },
+   "verification_needed": [
+    "자료별 범위: 해당 제품의 AI 단독 점추정치·평가 기준을 확인할 자료 추가 확인 필요",
+    "식약처 제출 임상시험 결과보고서 전체 원문·공개 요약: 확인 필요",
+    "출력 파일 형식: 확인 필요"
+   ],
+   "kt_reviewed_at": "2026-12-16",
+   "knowledge_ids": {
+    "product_id": "536",
+    "study_link_ids": [
+     "study_link_56c966a0218157dc"
+    ],
+    "metric_ids": [],
+    "range_metric_ids": [],
+    "regulation_ids": [
+     "reg_f5cad7d035b766fe"
+    ],
+    "source_ids": [
+     "src_06d6dbe7b8bcb2d3",
+     "src_0c65976a9d9e0b75",
+     "src_4faf24491c730e89",
+     "src_64477023b6cd1f2b",
+     "src_ba9ae404450221e8"
+    ]
+   }
+  },
+  {
    "id": "9003",
    "product": "The A F&A",
    "vendor": "엠에이아이티",
@@ -17210,7 +17216,8 @@
   },
   {
    "id": "9002",
-   "product": "The A TELE&EOS",
+   "product": "The A TELE & EOS",
+   "aka": "The A TELE&EOS",
    "vendor": "엠에이아이티",
    "category": "근골격",
    "general": {
