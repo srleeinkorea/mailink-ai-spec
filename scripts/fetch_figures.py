@@ -32,7 +32,7 @@ def get(url, binary=False):
 def text(el):
     return re.sub(r"\s+", " ", "".join(el.itertext())).strip() if el is not None else ""
 
-OK = {"cc by", "cc0", "cc-by", "cc by 4.0"}
+OK = {"cc by", "cc0", "cc-by", "cc by 4.0", "cc by-nc", "cc by-nc-nd"}
 P = json.loads((R / "products.json").read_text(encoding="utf-8"))["products"]
 dois = sorted({s["doi"].lower() for p in P for s in p["evidence"].get("studies") or [] if s.get("doi")})
 out, stat = {}, {"doi": len(dois), "pmc": 0, "ccby": 0, "figs": 0}
