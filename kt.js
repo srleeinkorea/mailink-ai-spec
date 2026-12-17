@@ -327,18 +327,24 @@ function ktSub(rows){const R=rows.filter(r=>has(r[1]));return R.length?`<dl clas
 const KT_MFDS_ITEMS=[['p','모양 및 구조 · 작용원리','모양및구조-작용원리'],['o','모양 및 구조 · 외형','모양및구조-외형'],['d','모양 및 구조 · 치수','모양및구조-치수(공개)'],['c','모양 및 구조 · 특성','모양및구조-특성(공개)'],['m','원재료','원재료(공개)'],['f','성능','성능'],['u','사용방법','사용방법'],['w','사용 시 주의사항','사용시주의사항'],['e','사용기한','사용기한'],['s','저장방법','저장방법']];
 function ktMfdsDocs(p){
  const d=p.regulatory.mfds_documents||{},docs=d.documents||[],M=(window.KT_MFDS||{})[p.id],base='https://emedi.mfds.go.kr';
- const here=c=>docs.find(x=>c==='p'?/작용원리/.test(x.title):c==='f'?/성능/.test(x.title):false);
+ const here0=c=>docs.find(x=>c==='p'?/작용원리/.test(x.title):c==='f'?/성능/.test(x.title):false);
  const view=(f,n)=>`${base}/frontend/common/pdfjs/web/viewer.html?file=/search/data/item/t/${f.join('/')}/${encodeURI(n)}`;
  const page=(no,k)=>`${base}/${k==='D'?'digitSearch':'search'}/data/MNU20237?itemNoFullname=${encodeURIComponent(no.replace(/^D /,'').replace(/\s/g,''))}`;
- const perf=docs.filter(x=>/성능/.test(x.title)).map(x=>`<p class="md-sum"><b>허가 성능 기준</b> ${esc(x.result)}</p>`).join('');
+ const perf=docs.filter(x=>/성능/.test(x.title)).map(x=>`<p class="md-sum"><b>허가 성능 기준</b>${x.part?` ${esc(x.part)} ·`:''} ${esc(x.result)}</p>`).join('');
  if(!M)return `<div class="mfds-document-list">${perf}<p class="ius">식약처에 공개된 항목별 문서를 확인하지 못했습니다.</p>${mfdsLink(p)}</div>`;
- const K=['D','L'].filter(k=>M[k]),head=k=>k==='D'?'현행 허가':M.D?'전환 전 허가':'허가';
- const cell=(k,c,n)=>{const f=M[k].f[c],x=k==='L'||!M.L?here(c):null;
-  const a=x?`<button type="button" class="pdfb" data-pdf="${esc(x.file)}" data-pdft="${esc(p.product)} · ${esc(x.title)}">바로 보기</button>`:'';
-  const L=(window.KT_MFDS_LOCAL||{})[`${p.id}_${k}_${c}`],t=KT_MFDS_ITEMS.find(z=>z[0]===c)[1];
-  const b=L?`<button type="button" class="pdfb" data-pdf="${esc(L)}" data-pdft="${esc(p.product)} · ${esc(M[k].no)} · ${esc(t)}">바로 보기</button>`:a;
-  return f||b?`<div class="regdocs">${b}${f&&!L?`<a class="pdfb" href="${esc(view(f,n))}" target="_blank" rel="noopener">식약처에서 보기 ↗</a>`:''}</div>`:'<span class="spec-none">공개 안 됨</span>'};
- return `<div class="mfds-document-list">${perf}<div class="md-wrap"><table class="md-tab"><thead><tr><th scope="col">공개 항목</th>${K.map(k=>`<th scope="col">${head(k)}<small><a href="${esc(page(M[k].no,k))}" target="_blank" rel="noopener">${esc(M[k].no)} ↗</a></small></th>`).join('')}</tr></thead><tbody>${KT_MFDS_ITEMS.filter(([c])=>K.some(k=>M[k].f[c])||here(c)).map(([c,t,n])=>`<tr><th scope="row">${t}</th>${K.map(k=>`<td>${cell(k,c,n)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>${mfdsLink(p)}<p class="ius">${M.note?esc(M.note)+'입니다. ':''}${M.D&&M.L?'작용원리·외형·성능 등은 디지털의료기기로 전환되기 전 허가번호로 공개되어 있습니다. ':''}식약처가 공개한 항목만 표시합니다. 문서는 식약처 의료기기안심책방 공개 원본을 그대로 보관한 것입니다(2026-12-17 저장). 임상시험·시험검사 성적서 원문은 공개되지 않습니다. 2026-12-17 조회</p></div>`;
+ // 한 제품이 여러 허가 품목으로 구성된 경우(예: Heuron PD = Heuron IPD + Heuron NM) 품목마다 표를 따로 그림
+ const tab=(G,key,here)=>{
+  const K=['D','L'].filter(k=>G[k]),head=k=>k==='D'?'현행 허가':G.D?'전환 전 허가':'허가';
+  const cell=(k,c,n)=>{const f=G[k].f[c],x=k==='L'||!G.L?here(c):null;
+   const a=x?`<button type="button" class="pdfb" data-pdf="${esc(x.file)}" data-pdft="${esc(p.product)} · ${esc(x.title)}">바로 보기</button>`:'';
+   const L=(window.KT_MFDS_LOCAL||{})[`${key}_${k}_${c}`],t=KT_MFDS_ITEMS.find(z=>z[0]===c)[1];
+   const b=L?`<button type="button" class="pdfb" data-pdf="${esc(L)}" data-pdft="${esc(G.label||p.product)} · ${esc(G[k].no)} · ${esc(t)}">바로 보기</button>`:a;
+   return f||b?`<div class="regdocs">${b}${f&&!L?`<a class="pdfb" href="${esc(view(f,n))}" target="_blank" rel="noopener">식약처에서 보기 ↗</a>`:''}</div>`:'<span class="spec-none">공개 안 됨</span>'};
+  const cap=M.parts?`<h4 class="md-part">${esc(G.label||'')}</h4>`:'';
+  return `${cap}<div class="md-wrap"><table class="md-tab"><thead><tr><th scope="col">공개 항목</th>${K.map(k=>`<th scope="col">${head(k)}<small><a href="${esc(page(G[k].no,k))}" target="_blank" rel="noopener">${esc(G[k].no)} ↗</a></small></th>`).join('')}</tr></thead><tbody>${KT_MFDS_ITEMS.filter(([c])=>K.some(k=>G[k].f[c])||here(c)).map(([c,t,n])=>`<tr><th scope="row">${t}</th>${K.map(k=>`<td>${cell(k,c,n)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`};
+ const tables=tab(M,p.id,here0)+(M.parts||[]).map(G=>tab(G,`${p.id}/${G.code}`,()=>null)).join('');
+ const parts=M.parts?`${esc(p.product)}의 허가 문서는 ${[M,...M.parts].map(G=>esc(G.label)).join(' · ')} 품목별로 따로 공개되어 있습니다. `:'';
+ return `<div class="mfds-document-list">${perf}${tables}${mfdsLink(p)}<p class="ius">${parts}${M.note?esc(M.note)+'입니다. ':''}${M.D&&M.L?'작용원리·외형·성능 등은 디지털의료기기로 전환되기 전 허가번호로 공개되어 있습니다. ':''}식약처가 공개한 항목만 표시합니다. 문서는 식약처 의료기기안심책방 공개 원본을 그대로 보관한 것입니다(2026-12-17 저장). 임상시험·시험검사 성적서 원문은 공개되지 않습니다. 2026-12-17 조회</p></div>`;
 }
 /* Web of Science 색인 배지. data/journal_wos.json(Clarivate Master Journal List 공개 검색) → journals.js wos */
 function ktWosOf(s){const v=String(s?.venue||'').replace(/\s+20\d\d$/,''),I=window.KT_JOURNALS?.items||{};return (I[v]||I[v==='PLoS ONE'?'PLOS ONE':'']||{}).wos||null;}

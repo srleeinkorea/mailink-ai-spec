@@ -158,6 +158,17 @@
     "result": "민감도 93% 이상 · 특이도 90% 이상",
     "result_page": 1,
     "note": "허가사항 중 공개된 성능 항목의 발췌본입니다.",
+    "source": "식약처 공개 허가사항",
+    "part": "Heuron IPD"
+   },
+   {
+    "title": "성능·기능 및 특성 (Heuron NM)",
+    "part": "Heuron NM",
+    "file": "mfds/docs/820NM_L_f.pdf",
+    "pages": 2,
+    "result": "뉴로멜라닌 영역 검출 DSC (Dice Similarity Coefficient, 분할 영역 일치도) 75% 이상",
+    "result_page": 1,
+    "note": "Heuron NM(제인 24-913) 공개 성능 문서 원본입니다.",
     "source": "식약처 공개 허가사항"
    }
   ],

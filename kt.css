@@ -190,3 +190,5 @@
 .vclaim .chip.off{background:#eaf1fa;color:#2f5f94}
 .rcd span small{display:block;font-size:11px;color:var(--fg3)}.rcd i{min-height:30px}.rcd s.rr{background:#c9a35b;opacity:.45;height:8px;margin-top:-4px;border-radius:4px}.rcd em{width:11px;height:11px;margin:-5.5px 0 0 -5.5px;border:1.5px solid var(--card)}.rcd em.rk{background:transparent;border:1.5px solid #a0782d;width:8px;height:8px;margin:-5.5px 0 0 -5.5px}.rch .rk{background:transparent;border:1.5px solid #a0782d}.rch .rv{background:var(--pri)}.rch .rx{background:#8b98a8}.rch .rr{background:#c9a35b;opacity:.45}
 .rv2o{margin:0 0 12px;padding:10px;border:1px solid var(--line);border-radius:8px;background:#000}.rv2o img{display:block;width:100%;max-width:560px;margin:0 auto}.rv2o figcaption{margin-top:8px;font-size:11.5px;line-height:1.45;color:#c7ced6}
+.md-part{margin:16px 0 6px;font-size:14px;font-weight:700}
+.md-part:first-child,.md-sum+.md-part{margin-top:4px}
