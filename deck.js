@@ -44,7 +44,7 @@ const KT_BRIEF = { '493i': ['brief/493-internal.html?v=20261217-visuals', 'Medic
       openBrief(...KT_BRIEF[key]);
       return;
     }
-    const query = new URLSearchParams({ product: id, ...(internal ? { view: 'internal' } : {}) });
+    const query = new URLSearchParams({ product: id, ...(internal ? { view: 'internal' } : {}), ...(id === '820' ? { v: '20261217-pd-template' } : {}) });
     const title = product.product + ' Evidence Brief' + (internal ? ' · 내부용' : '');
     openBrief('brief/product.html?' + query, title);
   });
