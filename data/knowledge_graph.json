@@ -780,10 +780,13 @@
    "name": "Heuron AD",
    "vendor": "휴런",
    "study_link_ids": [
-    "study_link_07ba000071d81466",
+    "study_link_83b484ae61e0c435",
+    "study_link_af70cfa0434d7c96",
     "study_link_29e04cb9208dfd78"
    ],
-   "metric_ids": [],
+   "metric_ids": [
+    "metric_fb2b5bc8e371e223"
+   ],
    "range_metric_ids": [],
    "regulation_ids": [
     "reg_190097d132b88a8e"
@@ -791,6 +794,7 @@
    "source_ids": [
     "src_00a9c17c90970339",
     "src_06d6dbe7b8bcb2d3",
+    "src_08d7cac9444c022c",
     "src_382e5b80dd267d1e",
     "src_64477023b6cd1f2b",
     "src_7f61ac94505fd531",
@@ -2926,9 +2930,18 @@
    "source_id": "src_a9f8546a8841e2f1",
    "material_type": "paper"
   },
-  "study_89eda7e1ccd48149": {
-   "id": "study_89eda7e1ccd48149",
-   "title": "퇴행성 뇌질환 정량분석 AI SCIE 논문 게재",
+  "study_08d7cac9444c022c": {
+   "id": "study_08d7cac9444c022c",
+   "title": "Comparison of Inter-Method Agreement and Reliability for Automatic Brain Volumetry Using Three Different Clinically Available Software Packages",
+   "year": 2024,
+   "venue": "Medicina (Kaunas)",
+   "doi": "10.3390/medicina60050727",
+   "source_id": "src_08d7cac9444c022c",
+   "material_type": "paper"
+  },
+  "study_b22437408cf1fdaa": {
+   "id": "study_b22437408cf1fdaa",
+   "title": "퇴행성 뇌질환 정량분석 AI SCIE 논문 게재 (보도: Heuron Brain PET 관련, Heuron AD 아님)",
    "year": 2023,
    "venue": "보도자료",
    "doi": null,
@@ -5673,11 +5686,23 @@
    "conflicts": null,
    "source_id": "src_a9f8546a8841e2f1"
   },
-  "study_link_07ba000071d81466": {
-   "id": "study_link_07ba000071d81466",
+  "study_link_83b484ae61e0c435": {
+   "id": "study_link_83b484ae61e0c435",
    "product_id": "936",
-   "study_id": "study_89eda7e1ccd48149",
-   "result": "세부 성능 수치 미확인",
+   "study_id": "study_08d7cac9444c022c",
+   "result": "Heuron AD·FreeSurfer·NeuroQuant 세 소프트웨어의 뇌 부피 측정 일치도: 양측 담창구를 제외한 대부분 영역에서 ICC 상당~거의 완전 일치(총 두개내 용적 ICC 0.93~0.97). 그러나 대부분 영역에서 평균값 차이가 유의했고 체계적 편향이 있어 소프트웨어끼리 수치를 그대로 바꿔 쓰기 어려움",
+   "sample": "78명 (정상 21 · 경도인지장애 24 · 알츠하이머 33), 3D T1 MRI",
+   "condition": "후향 · 단일기관 · 독립 연구진 (이해상충 없음 명시)",
+   "version": null,
+   "limitations": null,
+   "conflicts": null,
+   "source_id": "src_08d7cac9444c022c"
+  },
+  "study_link_af70cfa0434d7c96": {
+   "id": "study_link_af70cfa0434d7c96",
+   "product_id": "936",
+   "study_id": "study_b22437408cf1fdaa",
+   "result": "보도된 논문(Sci Rep 2023, PMOD와 Heuron 아밀로이드 정량 비교)은 PET 제품 연구로 Heuron AD 근거 아님",
    "sample": "대상 확인 필요",
    "condition": "미확인",
    "version": null,
@@ -7070,6 +7095,23 @@
    "status": "reported",
    "uncertainty": null,
    "source_locator": "https://doi.org/10.2196/77335"
+  },
+  "metric_fb2b5bc8e371e223": {
+   "id": "metric_fb2b5bc8e371e223",
+   "product_id": "936",
+   "name": "ICC (총 두개내 용적, 3개 SW 간)",
+   "value": null,
+   "reported_value": "0.93–0.97",
+   "unit": "as_reported",
+   "sample": "독립 비교 연구 78명 (정상·경도인지장애·알츠하이머), FreeSurfer·NeuroQuant와 부피 측정 일치도 비교. 담창구는 일치도 낮음",
+   "condition": "독립 비교 연구 78명 (정상·경도인지장애·알츠하이머), FreeSurfer·NeuroQuant와 부피 측정 일치도 비교. 담창구는 일치도 낮음",
+   "product_version": "연구 사용 버전 확인 필요",
+   "integrated_version": "연동 버전 확인 필요",
+   "source_id": "src_08d7cac9444c022c",
+   "primary": true,
+   "status": "reported",
+   "uncertainty": null,
+   "source_locator": "https://doi.org/10.3390/medicina60050727"
   },
   "metric_d24a10429dc287d9": {
    "id": "metric_d24a10429dc287d9",
@@ -10002,6 +10044,12 @@
    "id": "src_6f0bafbe651953fe",
    "url": "https://www.ixaimed.com/product",
    "label": "제조사 공식 제품 안내",
+   "availability": "linked"
+  },
+  "src_08d7cac9444c022c": {
+   "id": "src_08d7cac9444c022c",
+   "url": "https://doi.org/10.3390/medicina60050727",
+   "label": "Medicina (Kaunas)",
    "availability": "linked"
   },
   "src_382e5b80dd267d1e": {

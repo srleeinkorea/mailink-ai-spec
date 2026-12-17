@@ -220,7 +220,11 @@
     src: American Journal of Ophthalmology 2020
     url: https://doi.org/10.1016/j.ajo.2020.03.027
 '936':
-  none: 공개된 성능 수치 미확인. 식약처 허가 성능 기준만 확인
+  tiles:
+  - {k: 'ICC (총 두개내 용적, 3개 SW 간)', v: '0.93–0.97', r: 1}
+  refs:
+  - {t: '독립 비교 연구 78명 (정상·경도인지장애·알츠하이머), FreeSurfer·NeuroQuant와 부피 측정 일치도 비교. 담창구는 일치도 낮음', src: Medicina 2024, url: 'https://doi.org/10.3390/medicina60050727'}
+  note: 질환 판별 정확도(AUROC 등)를 보고한 Heuron AD 논문은 아직 확인되지 않음. 식약처 허가 성능 기준은 피질 두께 ICC 0.8 이상 · DSC 0.7 이상
 '820':
   tiles:
   - k: AUROC (우)

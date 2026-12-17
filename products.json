@@ -10811,7 +10811,7 @@
     "papers": 0,
     "hair_url": null,
     "level": "D",
-    "headline": "제조사 자료 기준 임상시험 AUC 0.91 (95% CI 하한 0.89) · 공개 논문·평가보고서 원문 미확인",
+    "headline": "12유도 심전도 기반 좌심실 수축기능 저하 위험 산출 · 검증 수치를 확인할 수 있는 공개 시험 원문 미확보",
     "studies": [
      {
       "title": "SmartECG-EF 식약처 허가",
@@ -11506,15 +11506,17 @@
     "summary_line": "뇌 MRI에서 뇌 영역별 부피와 피질 두께를 재서 대뇌피질 위축 정도를 수치로 보여 줍니다."
    },
    "regulatory": {
-    "kr_status": "확인 중",
-    "mfds": null,
+    "kr_status": "인증",
+    "mfds": "2등급 인증 제인 21-4995호 (2021-11-29, 뇌영상분석소프트웨어 · 제품명 Heuron AD · 모델 AD-ADC01)",
     "ce": "EUDAMED 미등록 (2026-12-17 조회) · Heuron은 IPD만 등록, AD 제품 등록 없음",
     "fda": "별도 품목: Veuron-Brain-pAb3 — K231642",
     "other": "대만 TFDA, 싱가포르 HSA 승인 (보도)",
     "fda_note": "FDA K231642(2023-10-13)도 같은 PET 제품이며 Heuron AD와 별개",
     "overseas": "대만 FDA 등록 · 싱가포르 HSA 등록 (제조사 홈페이지)",
-    "reg_note": "식약처 허가사항의 제품명 Heuron AD · 모델명 AD-ADC01 확인. 허가·인증 번호는 확인 필요. 제인 23-5191호(Veuron-Brain-pAb3, 모델 AD-AWC03)는 아밀로이드 PET 정량 소프트웨어로 별도 품목",
+    "reg_note": "식약처 의료기기안심책방에서 제인 21-4995호(분류번호 E06020.02, 품목상태 정상)의 제품명 Heuron AD · 모델명 AD-ADC01 확인 (2026-12-17). 디지털의료기기 D번호로는 아직 전환되지 않음. 제인 23-5191호(Veuron-Brain-pAb3, 모델 AD-AWC03)는 아밀로이드 PET 정량 소프트웨어로 별도 품목",
     "hta": null,
+    "intended_use": "뇌 MR 영상을 자동으로 분석하여 뇌 영역을 분할하고, 정량적인 정보를 제공하기 위함이다.",
+    "intended_use_src": "식약처 의료기기안심책방 품목 상세 (제인 21-4995호, 2026-12-17 조회)",
     "reimb": {
      "type": "공개 자료 미확인",
      "note": "한국보건의료연구원 신의료기술평가보고서·평가 유예 신의료기술 현황에서 이 제품을 찾지 못함 (2026-12-16 조회)"
@@ -11561,17 +11563,36 @@
     }
    },
    "evidence": {
-    "papers": 0,
+    "papers": 1,
     "hair_url": null,
-    "level": "D",
-    "headline": "Heuron AD(MRI) 자체 성능 논문 미확인 · 싱가포르 국립대병원 검증 연구 진행 중 (보도)",
+    "level": "B",
+    "headline": "독립 비교 연구(Medicina 2024, 78명): FreeSurfer·NeuroQuant와 대부분 뇌 영역 부피 일치도 높음(총 두개내 용적 ICC 0.93~0.97), 다만 소프트웨어 간 체계적 차이 있음",
     "studies": [
      {
-      "title": "퇴행성 뇌질환 정량분석 AI SCIE 논문 게재",
+      "title": "Comparison of Inter-Method Agreement and Reliability for Automatic Brain Volumetry Using Three Different Clinically Available Software Packages",
+      "venue": "Medicina (Kaunas)",
+      "year": 2024,
+      "doi": "10.3390/medicina60050727",
+      "pmid": "38792912",
+      "design": "후향 · 단일기관 · 독립 연구진 (이해상충 없음 명시)",
+      "n": "78명 (정상 21 · 경도인지장애 24 · 알츠하이머 33), 3D T1 MRI",
+      "result": "Heuron AD·FreeSurfer·NeuroQuant 세 소프트웨어의 뇌 부피 측정 일치도: 양측 담창구를 제외한 대부분 영역에서 ICC 상당~거의 완전 일치(총 두개내 용적 ICC 0.93~0.97). 그러나 대부분 영역에서 평균값 차이가 유의했고 체계적 편향이 있어 소프트웨어끼리 수치를 그대로 바꿔 쓰기 어려움",
+      "url": "https://doi.org/10.3390/medicina60050727",
+      "independent": true,
+      "material_type": "paper",
+      "design_type": "RET",
+      "knowledge_ids": {
+       "study_id": "study_08d7cac9444c022c",
+       "link_id": "study_link_83b484ae61e0c435",
+       "source_id": "src_08d7cac9444c022c"
+      }
+     },
+     {
+      "title": "퇴행성 뇌질환 정량분석 AI SCIE 논문 게재 (보도: Heuron Brain PET 관련, Heuron AD 아님)",
       "venue": "보도자료",
       "year": 2023,
       "design": "미확인",
-      "result": "세부 성능 수치 미확인",
+      "result": "보도된 논문(Sci Rep 2023, PMOD와 Heuron 아밀로이드 정량 비교)은 PET 제품 연구로 Heuron AD 근거 아님",
       "url": "https://www.asiae.co.kr/en/article/2023062809155074714",
       "vendor": true,
       "plain": "휴런의 뇌질환 정량분석 AI 논문 게재 보도자료입니다.",
@@ -11579,8 +11600,8 @@
       "material_type": "manufacturer_or_press",
       "design_type": "RET",
       "knowledge_ids": {
-       "study_id": "study_89eda7e1ccd48149",
-       "link_id": "study_link_07ba000071d81466",
+       "study_id": "study_b22437408cf1fdaa",
+       "link_id": "study_link_af70cfa0434d7c96",
        "source_id": "src_382e5b80dd267d1e"
       }
      },
@@ -11660,7 +11681,21 @@
     "training_yr": null,
     "training_yb": "허가·발행 연도 미확인",
     "perf": {
-     "none": "공개된 성능 수치 미확인. 식약처 허가 성능 기준만 확인"
+     "tiles": [
+      {
+       "k": "ICC (총 두개내 용적, 3개 SW 간)",
+       "v": "0.93–0.97",
+       "r": 1
+      }
+     ],
+     "refs": [
+      {
+       "t": "독립 비교 연구 78명 (정상·경도인지장애·알츠하이머), FreeSurfer·NeuroQuant와 부피 측정 일치도 비교. 담창구는 일치도 낮음",
+       "src": "Medicina 2024",
+       "url": "https://doi.org/10.3390/medicina60050727"
+      }
+     ],
+     "note": "질환 판별 정확도(AUROC 등)를 보고한 Heuron AD 논문은 아직 확인되지 않음. 식약처 허가 성능 기준은 피질 두께 ICC 0.8 이상 · DSC 0.7 이상"
     },
     "key_features_source": {
      "url": "https://iheuron.com/en/contents/neurodegenerative_ad",
@@ -11748,10 +11783,13 @@
    "knowledge_ids": {
     "product_id": "936",
     "study_link_ids": [
-     "study_link_07ba000071d81466",
+     "study_link_83b484ae61e0c435",
+     "study_link_af70cfa0434d7c96",
      "study_link_29e04cb9208dfd78"
     ],
-    "metric_ids": [],
+    "metric_ids": [
+     "metric_fb2b5bc8e371e223"
+    ],
     "range_metric_ids": [],
     "regulation_ids": [
      "reg_190097d132b88a8e"
@@ -11759,6 +11797,7 @@
     "source_ids": [
      "src_00a9c17c90970339",
      "src_06d6dbe7b8bcb2d3",
+     "src_08d7cac9444c022c",
      "src_382e5b80dd267d1e",
      "src_64477023b6cd1f2b",
      "src_7f61ac94505fd531",
@@ -15097,7 +15136,7 @@
     "papers": 2,
     "hair_url": null,
     "level": "C",
-    "headline": "국내 다기관 전향적 임상 평가를 수행한 것으로 보고되었으며, 평균 AUC 0.93, 민감도 89%, 특이도 87%의 성능 확인. AI가 분석 과정에서 주목한 영역을 시각적으로 표시하여 의료진의 판독 및 의사결정을 지원하는 시스템 구축 (AAAI 2026 REMEDIS 본문 Table 1 · 제조사 저자 연구, 논문에 제품명 미기재)",
+    "headline": "관련 연구 REMEDIS의 4개 질환 평균 AUC 0.93, 민감도 89%, 특이도 87% (AAAI 2026, 표 1) · 상용 닥터아이 X-EYE와 모델 동일성 미확인",
     "notes": "제조사 자료 확인 필요.",
     "studies": [
      {

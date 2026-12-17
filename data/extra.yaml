@@ -75,8 +75,8 @@
     input_format: 뇌 MRI (제조사 사이트, PET 언급 없음)
     output: 뇌 98개 영역 부피·위축도·피질 두께, 나이 대비 위축 분석 리포트
   evidence:
-    headline: Heuron AD(MRI) 자체 성능 논문 미확인 · 싱가포르 국립대병원 검증 연구 진행 중 (보도)
-    level: D
+    headline: "독립 비교 연구(Medicina 2024, 78명): FreeSurfer·NeuroQuant와 대부분 뇌 영역 부피 일치도 높음(총 두개내 용적 ICC 0.93~0.97), 다만 소프트웨어 간 체계적 차이 있음"
+    level: B
   regulatory:
     ce: CE (제조사 연혁)
     fda_note: FDA 510(k)는 Heuron Beta Amyloid(PET 제품)로, Heuron AD와 별개

@@ -77,10 +77,11 @@
     output: "뇌 98개 영역 부피·위축도 정량 리포트"
     key_features: ["뇌 98개 영역 자동 분할", "영역별 위축도 정량 분석"]
   evidence:
-    level: D
-    headline: "SCIE 논문 게재 보도, 싱가포르 국립대병원 검증 연구 진행 중"
+    level: B
+    headline: "독립 비교 연구(Medicina 2024, 78명): FreeSurfer·NeuroQuant와 대부분 뇌 영역 부피 일치도 높음, 다만 소프트웨어 간 체계적 차이 있음"
     studies:
-      - {title: "퇴행성 뇌질환 정량분석 AI SCIE 논문 게재", venue: 보도자료, year: 2023, design: 미확인, result: "세부 성능 수치 미확인", url: "https://www.asiae.co.kr/en/article/2023062809155074714", vendor: true}
+      - {title: "Comparison of Inter-Method Agreement and Reliability for Automatic Brain Volumetry Using Three Different Clinically Available Software Packages", venue: "Medicina (Kaunas)", year: 2024, doi: "10.3390/medicina60050727", pmid: "38792912", design: "후향 · 단일기관 · 독립 연구진 (이해상충 없음 명시)", n: "78명 (정상 21 · 경도인지장애 24 · 알츠하이머 33), 3D T1 MRI", result: "Heuron AD·FreeSurfer·NeuroQuant 세 소프트웨어의 뇌 부피 측정 일치도: 양측 담창구를 제외한 대부분 영역에서 ICC 상당~거의 완전 일치(총 두개내 용적 ICC 0.93~0.97). 그러나 대부분 영역에서 평균값 차이가 유의했고 체계적 편향이 있어 소프트웨어끼리 수치를 그대로 바꿔 쓰기 어려움", url: "https://doi.org/10.3390/medicina60050727", independent: true}
+      - {title: "퇴행성 뇌질환 정량분석 AI SCIE 논문 게재 (보도: Heuron Brain PET 관련, Heuron AD 아님)", venue: 보도자료, year: 2023, design: 미확인, result: "보도된 논문(Sci Rep 2023, PMOD와 Heuron 아밀로이드 정량 비교)은 PET 제품 연구로 Heuron AD 근거 아님", url: "https://www.asiae.co.kr/en/article/2023062809155074714", vendor: true}
       - {title: "싱가포르 국립대병원 공동연구 (정상·경도인지장애·알츠하이머 판별)", venue: 진행 중, year: null, design: 외부 검증 연구, result: 진행 중, url: "https://www.dailymedi.com/news/news_view.php?wr_id=911911", vendor: true}
 
 "493":
@@ -212,7 +213,7 @@
     key_features: ["심전도로 HFrEF 위험 선별", "위험 점수 0~100"]
   evidence:
     level: D
-    headline: "제조사 자료 기준 임상시험 AUC 0.91 (95% CI 하한 0.89) · 공개 논문·평가보고서 원문 미확인"
+    headline: "12유도 심전도 기반 좌심실 수축기능 저하 위험 산출 · 검증 수치를 확인할 수 있는 공개 시험 원문 미확보"
     studies:
       - {title: "SmartECG-EF 식약처 허가", venue: 보도, year: 2026, design: 허가 임상 (세부 미공개), result: "성능 수치 미공개", url: "https://www.medigatenews.com/news/1281593610", vendor: true}
 
