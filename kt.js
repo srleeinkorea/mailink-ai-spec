@@ -434,7 +434,7 @@ function ktPdReview(d,p,sec,dl,figs,s,b,f){
  const originalFigures=(labels)=>{
   const found=labels.map(label=>f?.figs?.find(g=>g.label===label)).filter(Boolean);
   if(!found.length)return '';
-  return `<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:12px;margin:12px 0 4px;align-items:start">${found.map(g=>`<figure style="margin:0;min-width:0;border:1px solid rgba(128,128,128,.22);border-radius:8px;overflow:hidden;padding:10px"><a href="${esc(g.img)}" target="_blank" rel="noopener"><img src="${esc(g.img)}" alt="${esc(g.label)}" loading="lazy" style="display:block;max-width:100%;width:100%;max-height:380px;object-fit:contain;background:white"></a><figcaption style="margin-top:8px;line-height:1.6;font-size:.93em"><b>${esc(g.label)}</b><p style="margin:4px 0">${esc(ktPdFigureNote(d,p,g.label))}</p></figcaption></figure>`).join('')}</div><p class="rvs" style="margin:5px 0 12px">원문 그림 · ${esc(String(f.license_xml||f.license||'라이선스 원문 확인').toUpperCase())} · <a href="${esc(f.url)}" target="_blank" rel="noopener">그림 출처 ↗</a></p>`;
+  return `<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:12px;margin:12px 0 4px;align-items:start">${found.map(g=>`<figure style="margin:0;min-width:0;border:1px solid rgba(128,128,128,.22);border-radius:8px;overflow:hidden;padding:10px"><button type="button" class="kt-fig-zoom" aria-label="그림 확대 보기" title="클릭하여 확대" style="display:block;width:100%;padding:0;border:0;background:transparent;cursor:zoom-in"><img src="${esc(g.img)}" alt="${esc(g.label)}" loading="lazy" style="display:block;max-width:100%;width:100%;max-height:380px;object-fit:contain;background:white"></button><figcaption style="margin-top:8px;line-height:1.6;font-size:.93em"><b>${esc(g.label)}</b><p style="margin:4px 0">${esc(ktPdFigureNote(d,p,g.label))}</p></figcaption></figure>`).join('')}</div><p class="rvs" style="margin:5px 0 12px">원문 그림 · ${esc(String(f.license_xml||f.license||'라이선스 원문 확인').toUpperCase())} · <a href="${esc(f.url)}" target="_blank" rel="noopener">그림 출처 ↗</a></p>`;
  };
  const isWallert=d==='10.1186/s41747-026-00832-w',isPark=d==='10.3348/kjr.2025.0208';
  const methodsFigures=isWallert?originalFigures(['Fig. 1','Fig. 2','Fig. 4']):isPark?originalFigures(['Fig. 1','Fig. 2','Fig. 3']):'';
@@ -453,7 +453,7 @@ function ktPdFigureNote(d,p,label){
  '10.1186/s41747-026-00832-w':{
  'Fig. 1':'환자 선별 및 각 판독자의 정답·오답·판단 불가 흐름. 정확도 계산에서 판단 불가를 제외하므로 전체 180명 기준 정답률과 구분해 해석해야 한다.',
  'Fig. 2':'A: 중뇌를 기준으로 SMWI 단면을 설정한다. B: 비퇴행성 환자는 나이그로좀-1 고신호가 보이고 DAT-SPECT도 정상이다. C: 파킨슨병 환자는 고신호가 소실되고 DAT-SPECT도 비정상이다. MRI는 도파민 신경세포를 직접 세는 검사가 아니다.',
- 'Fig. 3':'상단 정확도는 모든 판독자에서 상승했으나 R3·4만 유의했다. 중단 민감도는 R2·4에서 하락했다. 하단 특이도는 모두 상승했으며 R4의 47.6% → 90.0% 증가가 가장 크다. 정확도 향상의 주된 원인은 위양성 감소다.',
+ 'Fig. 3':'정확도: 모든 판독자에서 상승했으나 판독자 3·4만 통계적으로 유의하게 개선됐다. 민감도: 판독자 2·4에서 감소했다. 특이도: 모든 판독자에서 상승했으며 판독자 4의 개선 폭(47.6% → 90.0%)이 가장 컸다. 정확도 향상은 주로 위양성 감소에 기인했다.',
  'Fig. 4':'실제 판독지는 연속 SMWI 영상에서 정상~비정상 5단계와 영상 품질을 기록한다. 판단 불가가 존재하는 실제 영상 평가를 이해하는 데 도움이 된다.'},
  '10.3348/kjr.2025.0208':{
  'Fig. 1':'선별 과정: 파킨슨병 59명과 건강 대조군 80명을 비교했다. 실제 CUPS 감별 환자군과 다르므로 적용 범위를 구분한다.',
@@ -476,8 +476,8 @@ function ktRev(s,p,B,F){
  const lim=[h?.l,s.expert].filter(has);
  const cut=(L,n,w)=>L.length>n?L.slice(0,n).join(', ')+` 외 ${L.length-n}${w}`:L.join(', ');
  const pdFigList=String(p.id)==='820'&&['10.1186/s41747-026-00832-w','10.3348/kjr.2025.0208'].includes(d)?f?.figs?.filter(g=>g.label):f?.figs;
- const figs=pdFigList?.length?`<div class="rv2f">${pdFigList.map((g,i)=>`<figure${i>3?' hidden':''}><a href="${esc(g.img)}" target="_blank" rel="noopener"><img src="${esc(g.img)}" alt="${esc((g.label||'')+' '+(g.title||''))}" loading="lazy"></a><figcaption><b>${esc(g.label||'')}</b> ${ktPdFigureNote(d,p,g.label)?`<p style="margin:6px 0;line-height:1.55">${esc(ktPdFigureNote(d,p,g.label))}</p>`:esc(g.title||'')}${!ktPdFigureNote(d,p,g.label)&&g.caption&&g.caption!==g.title?`<small>${esc(g.caption)}</small>`:''}</figcaption></figure>`).join('')}</div>${pdFigList.length>4?`<button type="button" class="evx" onclick="this.previousElementSibling.querySelectorAll('figure[hidden]').forEach(x=>x.hidden=false);this.remove()">그림 ${pdFigList.length-4}개 더 보기</button>`:''}<p class="rvs">출처: ${esc(f.cite||'')} · ${esc(String(f.license_xml||f.license||'라이선스 원문 확인').toUpperCase())} · <a href="${esc(f.url)}" target="_blank" rel="noopener">${esc(f.source||'Europe PMC')} 원문 ↗</a> · 원문 그림을 변경 없이 표시</p>`
-  :(()=>{const k=d||('id8:'+(s.knowledge_ids?.study_id||'').slice(6,14)),X=F.redraw?.[p.id+'|'+k]||F.redraw?.[k];return X?.charts?.length?`${X.img?`<figure class="rv2o"><a href="${esc(X.img)}" target="_blank" rel="noopener"><img src="${esc(X.img)}" alt="${esc(X.img_alt||'')}" loading="lazy" onerror="this.closest('figure').remove()"></a><figcaption>${esc(X.img_cap||'')}</figcaption></figure>`:''}<div class="rv2c">${X.charts.map(chart=>renderEvidenceChart(chart,esc)).join('')}</div><p class="rvs">원문 그림 아님 · ${esc(({'초록':'논문 초록'})[X.src||'초록']||X.src)} 수치로 새로 그림${X.why?` · ${esc(X.why)}`:''}${(X.orig||u)?` · <a href="${esc(X.orig||(f?.pmcid?`https://europepmc.org/article/PMC/${f.pmcid}`:u))}" target="_blank" rel="noopener">${esc(X.orig_label||'원문 그림 보기')} ↗</a>`:''}</p>`:''})()||(u?`<p class="ius">원문 그림은 공개 라이선스 본문이 없어 원문에서 확인 · <a href="${esc(f?.pmcid?`https://europepmc.org/article/PMC/${f.pmcid}`:u)}" target="_blank" rel="noopener">원문 그림 보기 ↗</a></p>`:'');
+ const figs=pdFigList?.length?`<div class="rv2f">${pdFigList.map((g,i)=>`<figure${i>3?' hidden':''}><button type="button" class="kt-fig-zoom" aria-label="그림 확대 보기" title="클릭하여 확대" style="display:block;width:100%;padding:0;border:0;background:transparent;cursor:zoom-in"><img src="${esc(g.img)}" alt="${esc((g.label||'')+' '+(g.title||''))}" loading="lazy"></button><figcaption><b>${esc(g.label||'')}</b> ${ktPdFigureNote(d,p,g.label)?`<p style="margin:6px 0;line-height:1.55">${esc(ktPdFigureNote(d,p,g.label))}</p>`:esc(g.title||'')}${!ktPdFigureNote(d,p,g.label)&&g.caption&&g.caption!==g.title?`<small>${esc(g.caption)}</small>`:''}</figcaption></figure>`).join('')}</div>${pdFigList.length>4?`<button type="button" class="evx" onclick="this.previousElementSibling.querySelectorAll('figure[hidden]').forEach(x=>x.hidden=false);this.remove()">그림 ${pdFigList.length-4}개 더 보기</button>`:''}<p class="rvs">출처: ${esc(f.cite||'')} · ${esc(String(f.license_xml||f.license||'라이선스 원문 확인').toUpperCase())} · <a href="${esc(f.url)}" target="_blank" rel="noopener">${esc(f.source||'Europe PMC')} 원문 ↗</a> · 원문 그림을 변경 없이 표시</p>`
+  :(()=>{const k=d||('id8:'+(s.knowledge_ids?.study_id||'').slice(6,14)),X=F.redraw?.[p.id+'|'+k]||F.redraw?.[k];return X?.charts?.length?`${X.img?`<figure class="rv2o"><button type="button" class="kt-fig-zoom" aria-label="그림 확대 보기" title="클릭하여 확대" style="display:block;width:100%;padding:0;border:0;background:transparent;cursor:zoom-in"><img src="${esc(X.img)}" alt="${esc(X.img_alt||'')}" loading="lazy" onerror="this.closest('figure').remove()"></button><figcaption>${esc(X.img_cap||'')}</figcaption></figure>`:''}<div class="rv2c">${X.charts.map(chart=>renderEvidenceChart(chart,esc)).join('')}</div><p class="rvs">원문 그림 아님 · ${esc(({'초록':'논문 초록'})[X.src||'초록']||X.src)} 수치로 새로 그림${X.why?` · ${esc(X.why)}`:''}${(X.orig||u)?` · <a href="${esc(X.orig||(f?.pmcid?`https://europepmc.org/article/PMC/${f.pmcid}`:u))}" target="_blank" rel="noopener">${esc(X.orig_label||'원문 그림 보기')} ↗</a>`:''}</p>`:''})()||(u?`<p class="ius">원문 그림은 공개 라이선스 본문이 없어 원문에서 확인 · <a href="${esc(f?.pmcid?`https://europepmc.org/article/PMC/${f.pmcid}`:u)}" target="_blank" rel="noopener">원문 그림 보기 ↗</a></p>`:'');
  const featured=ktPdReview(d,p,sec,dl,figs,s,b,f); if(featured)return featured;
  const H=s.hta?`신의료기술평가보고서 ${esc(s.hta.no)} ${esc(s.hta.page)}쪽`:'';
  return `<p class="rv2m">${[[s.venue,s.year].filter(Boolean).join(' '),ktSourceLabel(s),ktDesign(s)].filter(Boolean).map(x=>ktText(x)).join(' · ')}${ktWos(s)}</p>
@@ -492,3 +492,44 @@ function ktRev(s,p,B,F){
  ${sec('서지 정보',dl([['학술지',esc([s.venue,b&&[b.vol&&`Vol. ${b.vol}`,b.iss&&`No. ${b.iss}`,b.pg&&`pp. ${b.pg}`].filter(Boolean).join(', ')].filter(has).join(' · '))],['게재일',esc(b?.date||s.year||'')],['저자',b?.au?.length?esc(cut(b.au,6,'명')):''],['소속',b?.inst?.length?esc(cut(b.inst,4,'곳')):''],['DOI',s.doi?`<a href="https://doi.org/${esc(s.doi)}" target="_blank" rel="noopener">${esc(s.doi)}</a>`:''],['PMID',(s.pmid||b?.pmid)?`<a href="https://pubmed.ncbi.nlm.nih.gov/${esc(s.pmid||b.pmid)}/" target="_blank" rel="noopener">${esc(s.pmid||b.pmid)}</a>`:''],['열람·라이선스',esc([b&&OAK[b.oa],(f?.license||b?.lic||'').toUpperCase()].filter(has).join(' · '))]]))}
  <p class="rvs">Key message·요약은 초록·공개 자료 기준 정리 (원문 전체 대조 전) · 서지: ${esc(B.source||'OpenAlex')}${F.asof?` · 그림: Europe PMC (${esc(F.asof)} 조회)`:''}</p>`;
 }
+
+/* Paper review figures: accessible in-page image viewer. No new tab or navigation. */
+document.addEventListener('click', event => {
+  const trigger = event.target.closest('#revM .kt-fig-zoom');
+  if (!trigger) return;
+  const thumb = trigger.querySelector('img');
+  if (!thumb) return;
+  event.preventDefault();
+  let dialog = document.getElementById('ktFigViewer');
+  if (!dialog) {
+    dialog = document.createElement('dialog');
+    dialog.id = 'ktFigViewer';
+    dialog.setAttribute('aria-label','논문 그림 확대');
+    dialog.style.cssText = 'box-sizing:border-box;width:min(94vw,1200px);height:min(92dvh,960px);max-width:94vw;max-height:92dvh;margin:auto;padding:0;border:1px solid #56616d;border-radius:12px;background:#141a21;color:#f5f6f6;overflow:hidden';
+    const style = document.createElement('style');
+    style.textContent = '#ktFigViewer::backdrop{background:rgba(0,0,0,.78)} #ktFigViewer[open]{display:flex;flex-direction:column} #ktFigViewer button:focus-visible{outline:2px solid #ffbd4a;outline-offset:2px}';
+    document.head.append(style);
+    dialog.innerHTML = '<div style="display:flex;align-items:center;gap:12px;padding:12px 16px;border-bottom:1px solid #56616d"><b data-fig-title style="flex:1;overflow-wrap:anywhere">논문 그림</b><button type="button" data-fig-scale style="padding:7px 12px">원본 크기</button><button type="button" data-fig-close aria-label="그림 확대 닫기" style="padding:7px 12px">닫기 ×</button></div><div data-fig-scroll style="flex:1;min-height:0;overflow:auto;display:flex;align-items:center;justify-content:center;background:#0c1015"><img data-fig-image alt="" style="display:block;max-width:100%;max-height:100%;object-fit:contain;background:white"></div><div data-fig-caption style="padding:10px 16px;max-height:22%;overflow:auto;font-size:14px;line-height:1.5"></div>';
+    document.body.append(dialog);
+    dialog.addEventListener('click', e => {
+      if(e.target===dialog || e.target.closest('[data-fig-close]')) dialog.close();
+      if(e.target.closest('[data-fig-scale]')) {
+        const image=dialog.querySelector('[data-fig-image]'), box=dialog.querySelector('[data-fig-scroll]'), b=dialog.querySelector('[data-fig-scale]');
+        const fit=b.textContent==='화면에 맞춤';
+        image.style.maxWidth=fit?'100%':'none'; image.style.maxHeight=fit?'100%':'none';
+        box.style.display=fit?'flex':'block'; b.textContent=fit?'원본 크기':'화면에 맞춤';
+        box.scrollTop=0;box.scrollLeft=0;
+      }
+    });
+  }
+  const caption = trigger.closest('figure')?.querySelector('figcaption');
+  const image = dialog.querySelector('[data-fig-image]'), box=dialog.querySelector('[data-fig-scroll]');
+  image.src=thumb.currentSrc||thumb.src;
+  image.alt=thumb.alt||'논문 그림';
+  image.style.maxWidth='100%';image.style.maxHeight='100%';box.style.display='flex';
+  dialog.querySelector('[data-fig-scale]').textContent='원본 크기';
+  dialog.querySelector('[data-fig-title]').textContent=caption?.querySelector('b')?.textContent||thumb.alt||'논문 그림';
+  dialog.querySelector('[data-fig-caption]').textContent=caption?.textContent?.trim()||'';
+  dialog.showModal();
+  dialog.addEventListener('close',()=>{image.removeAttribute('src');trigger.focus({preventScroll:true});},{once:true});
+});
