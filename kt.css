@@ -180,7 +180,9 @@
 .evk>div{padding:12px}
 .evk b{white-space:nowrap;font-size:clamp(17px,1.7vw,22px)}
 /* 제조사 기재 확인 표 */
-.vclaim td{vertical-align:top;font-size:13.5px;line-height:1.55}
+.vclaim table{min-width:0;table-layout:fixed}
+.vclaim td{vertical-align:top;font-size:13.5px;line-height:1.55;word-break:keep-all;overflow-wrap:anywhere}
+@media(max-width:720px){.vclaim table{min-width:640px}}
 .vclaim td .ius{margin-top:4px}
 .vclaim .chip{background:var(--sec);color:var(--fg2)}
 .vclaim .chip.diff{background:#fdecea;color:#a8321f}
