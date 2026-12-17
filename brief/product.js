@@ -86,21 +86,21 @@ function pdEvidenceSummary(){
   const s=ref('10.3174/ajnr.a8585','Suh 2025',3);
   const group=label=>`<tr class="es-group"><th colspan="5" scope="rowgroup">${label}</th></tr>`;
   const row=(ref,n,version,result,meaning)=>`<tr><td>${ref}</td><td>${n}</td><td class="es-version">${version}</td><td class="es-result">${result}</td><td>${meaning}</td></tr>`;
-  return `<header><p class="eyebrow">Evidence summary</p><h2>판독 보조 · AI 단독 성능 · 흑질 고신호 정량 근거</h2></header>
+  return `<header><p class="eyebrow">Evidence summary</p><h2>판독 보조 · AI 자동 분석 성능 · 흑질 고신호 정량 근거</h2></header>
     <p class="pd-summary-context">현행 Heuron PD = Heuron IPD(나이그로좀 분석) + Heuron NM(뉴로멜라닌 정량). 아래는 관련 IPD·NI 모듈 연구입니다.</p>
     <table class="grouped-summary"><colgroup><col style="width:12%"><col style="width:22%"><col style="width:20%"><col style="width:24%"><col style="width:22%"></colgroup>
     <thead><tr><th scope="col">문헌</th><th scope="col">대상</th><th scope="col">버전</th><th scope="col">결과</th><th scope="col">임상적 의미</th></tr></thead>
     <tbody>
     ${group('판독 보조 효과 (AI 없이 → AI 보조)')}
-    ${row(w,'불확실 파킨슨증 180명<br>판독자 4명','IPD v1.0.1.9<br>NI v1.0.0.18','정확도 <b>79.5% → 87.0%</b><br>특이도 71.3% → 86.8%','판독 정확도 개선(4명 중 2명 유의)')}
+    ${row(w,'원인 감별이 어려운 파킨슨증 180명<br>판독자 4명','IPD v1.0.1.9<br>NI v1.0.0.18','정확도 <b>79.5% → 87.0%</b><br>특이도 71.3% → 86.8%','판독 정확도 개선(4명 중 2명 유의)')}
     ${row(p,'파킨슨병 59명·정상 80명<br>판독자 4명','IPD v1.0.1.0','판독자 일치도 κ <b>0.73 → 0.87</b><br>특이도 3명 개선','정상 소견의 과판독 감소 및 일관성 향상')}
-    ${group('AI 단독 성능')}
-    ${row(w,'불확실 파킨슨증<br>178건 분석 성공','IPD v1.0.1.9','정확도 <b>86.0%</b><br>민감도 90.5% · 특이도 81.9%','퇴행성·비퇴행성 파킨슨증 구분 지원')}
-    ${row(s,'외부 검증 237명<br>파킨슨병 168·대조 69','IPD v1.0.1.10','좌·우 AUROC <b>0.967 / 0.976</b><br>환자 단위 민감도 97.0% · 특이도 95.7%','본태성 떨림·약물유발 파킨슨증 감별 근거')}
+    ${group('AI 자동 분석 성능')}
+    ${row(w,'원인 감별이 어려운 파킨슨증<br>178건 분석 성공','IPD v1.0.1.9','정확도 <b>86.0%</b><br>민감도 90.5% · 특이도 81.9%','퇴행성·비퇴행성 파킨슨증 구분 지원')}
+    ${row(s,'외부 검증 237명<br>파킨슨병 168·대조 69','IPD v1.0.1.10','좌·우 AUC <b>0.967 / 0.976</b><br>환자 SEN 97.0% · SPE 95.7%<br>H&Y 1–2.5: 97.8% / 93.6% / 0.957<br>H&Y 3–5: 97.9% / 80.0% / 0.889','본태성 떨림·약물유발 파킨슨증 감별 근거<br>H&Y 병기별 SEN / SPE / AUC (p=0.55, AUC 차이 비유의)')}
     ${group('흑질 고신호 부피 정량 (NI)')}
-    ${row(s,'동일 외부 검증 237명','NI v1.0.0.19','좌·우 AUROC <b>0.915 / 0.928</b>','고신호 부피 정량의 진단 정보 확인')}
+    ${row(s,'동일 외부 검증 237명','NI v1.0.0.19','좌·우 AUC <b>0.915 / 0.928</b><br>환자 SEN 96.4% · SPE 73.9%<br>H&Y 1–2.5: 1.98 ± 1.63 mm³<br>H&Y 3–5: 1.43 ± 1.19 mm³','병기 3–5에서 고신호 부피 감소 (p=0.008) · 신경세포 수 직접 측정 아님')}
     </tbody></table>
-    <footer>IPD·NI 연구 결과이며 현행 PD 통합 제품·NM 정량 성능을 직접 검증한 결과가 아닙니다. NI의 고신호 부피와 NM의 뉴로멜라닌은 별도 지표이며, 비전형 파킨슨증 감별 성능은 확인되지 않았습니다.</footer>`;
+    <footer>SEN=민감도 · SPE=특이도 · H&Y=Hoehn & Yahr 운동 병기. IPD·NI 연구 결과이며 현행 PD 통합 제품·NM 정량 성능을 직접 검증한 결과가 아닙니다. NI의 고신호 부피와 NM의 뉴로멜라닌은 별도 지표이며, 비전형 파킨슨증 감별 성능은 확인되지 않았습니다.</footer>`;
 }
 function pdHowItWorks(product, official){
   return {title:'How it works',style:'pd-how',body:`<header><p class="eyebrow">How it works</p><h2>뇌 MRI에서 나이그로좀과 뉴로멜라닌을 분석합니다</h2></header>
