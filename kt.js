@@ -151,12 +151,28 @@ const KT_PD_PURPOSE = '흑질은 중뇌에서 도파민을 만들어 운동을 �
 function ktPurposeLabel(p){
  return String(p.id)==='820' ? `사용목적 <button type="button" class="gl ez" style="background:transparent" aria-label="나이그로좀과 뉴로멜라닌의 분석 이유" data-tip-t="왜 이 두 가지를 분석할까?" data-tip="${esc(KT_PD_PURPOSE)}">?</button>` : '사용목적';
 }
+/* Heuron PD: explain the clinical purpose of each existing output, not new functionality. */
+const KT_PD_OUTPUT_TIPS = {
+ '나이그로좀 영역 시각화':'나이그로좀-1은 매우 작고 MRI에서 주변 조직과 구분하기 어려울 수 있습니다. 분석 영역을 영상에 표시하면 의료인이 AI가 어느 부위를 평가했는지 확인하고 좌우 소견과 원본 영상을 대조할 수 있습니다.\n근거: PMID 30363419, 40736409.',
+ '도파민 신경세포 변성 유무':'흑질의 도파민 신경세포 소실은 파킨슨병의 주요 병리 변화입니다. 나이그로좀 고신호의 감소·소실 같은 MRI 소견을 통해 신경퇴행성 파킨슨증 가능성을 판단하는 데 참고할 수 있습니다. MRI는 신경세포 자체를 직접 관찰하는 검사가 아니며, 이 결과는 변성 유무의 확정 판정이 아닙니다.\n근거: PMID 30363419.',
+ '흑질 고신호 정량':'나이그로좀-1에 해당하는 흑질의 고신호(DNH)는 신경퇴행성 파킨슨증에서 감소하거나 소실될 수 있습니다. 영상 신호의 특징을 수치화하면 단순 육안 판정 외에 좌우 차이와 이상 정도를 객관적으로 비교하는 데 도움이 됩니다. 수치가 신경세포 수나 질환 진행 정도를 직접 의미하지는 않습니다.\n근거: PMID 30363419, 37915245.'
+};
+function ktPdOutput(p){
+ const html=ktLines(p.technical.output);
+ if(String(p.id)!=='820')return html;
+ return html.replace(/나이그로좀 영역 시각화|도파민 신경세포 변성 유무|흑질 고신호 정량/g,m=>`<span class="gl" tabindex="0" data-tip-t="${esc(m)} · 왜 필요한가?" data-tip="${esc(KT_PD_OUTPUT_TIPS[m])}">${esc(m)}</span>`);
+}
+function ktOutputLabel(p){
+ if(String(p.id)!=='820')return '출력';
+ const tip='시각화는 분석 위치를 확인하고, 변성 관련 소견은 진단 판단을 돕고, 고신호 정량은 육안으로 구분하기 어려운 차이를 수치로 비교하기 위한 정보입니다. 각 출력 항목에 마우스를 올리면 자세한 이유를 볼 수 있습니다.';
+ return `출력 <button type="button" class="gl ez" style="background:transparent" aria-label="출력 항목의 임상적 활용 이유" data-tip-t="왜 이 결과를 제공할까?" data-tip="${esc(tip)}">?</button>`;
+}
 function ktSpec(p){
  const t=p.technical,r=p.regulatory,g=p.general,LM=t.limits||{};
  return kv([
  [ktPurposeLabel(p),ktGp(r.intended_use||g.task),1],['대상',ktSub([['질환',g.disease],['연령',t.age],['환자군',t.population]]),1,LM.population],
  ['입력',ktSub([['검사',g.input_data],['형식',t.input_format,1]]),1],['입력 항목',inItems(t.input_items),1],
- ['출력',ktLines(t.output),1,LM.output],['처리 시간',ktLines(t.processing_time),1,LM.processing_time],
+ [ktOutputLabel(p),ktPdOutput(p),1,LM.output],['처리 시간',ktLines(t.processing_time),1,LM.processing_time],
  ['알고리즘',algoV(p)||'확인 필요',1,LM.algorithm],['학습 데이터',ktTraining(p),1,LM.training],
  ['연동 사양',kv([['입력 형식',ktLines(t.input_format,1),1],['출력 형식',ktLines(t.output_format,1),1],['배포 방식',ktLines(t.deployment,1),1,LM.deployment],['연동 방식',ktLines(t.integration,1),1],['분석 시작 조건',ktLines(t.trigger,1),1,LM.trigger],['연동 버전',p.evidence.current_version||'확인 필요'],['버전 참고',p.evidence.version_note]]),1]
  ])+ (t.output_items?`<details class="kt-fold"><summary>출력 항목 상세</summary>${outItems(t.output_items)}</details>`:'');
