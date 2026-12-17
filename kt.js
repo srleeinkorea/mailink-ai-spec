@@ -156,6 +156,12 @@ function ktSpec(p){
  ['연동 사양',kv([['입력 형식',ktLines(t.input_format,1),1],['출력 형식',ktLines(t.output_format,1),1],['배포 방식',ktLines(t.deployment,1),1,LM.deployment],['연동 방식',ktLines(t.integration,1),1],['분석 시작 조건',ktLines(t.trigger,1),1,LM.trigger],['연동 버전',p.evidence.current_version||'확인 필요'],['버전 참고',p.evidence.version_note]]),1]
  ])+ (t.output_items?`<details class="kt-fold"><summary>출력 항목 상세</summary>${outItems(t.output_items)}</details>`:'');
 }
+/* 제조사 홈페이지 기재 사항 중 논문·허가 등 공개 자료로 확인되지 않았거나 다른 항목. 확인된 내용은 Spec·Evidence에 반영 */
+const KT_VC={'원문과 다름':'diff','공개 자료 미확인':'unv','추가 확인 필요':'unv','미공개':'unv','허가 사용목적 외':'off','별도 품목 자료':'oth'};
+function ktVendorClaims(p){
+ const v=p.vendor_claims,S=v?.sources||[];if(!v?.claims?.length)return '';
+ return `<p class="ius">제조사 홈페이지 기재 내용 중 논문·허가사항 등 공개 자료로 확인되지 않았거나 공개 자료와 다른 항목. 확인된 내용은 Spec·Evidence에 반영. 확인일 ${esc(v.checked_at||'확인 필요')} · ${S.map(s=>`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.label)} ↗</a>`).join(' · ')}</p><div class="tbl vclaim"><table><thead><tr><th style="width:30%">제조사 기재</th><th style="width:118px">확인 결과</th><th>공개 자료 확인 내용</th></tr></thead><tbody>${v.claims.map(c=>`<tr><td>${ktText(c.claim)}${S[c.page]?`<div class="ius">${esc(S[c.page].short||S[c.page].label)}</div>`:''}</td><td><span class="chip ${KT_VC[c.status]||''}">${esc(c.status)}</span></td><td>${ktText(c.basis)}</td></tr>`).join('')}</tbody></table></div>`;
+}
 function ktClinicalDocs(p){
  const D=p.evidence.clinical_documents||[];
  if(!D.length&&/비해당/.test(p.regulatory.kr_status||''))return '<p class="ius">의료기기 비해당 제품의 건강관리 관련 연구입니다. 의료기기 허가 임상자료와 구분됩니다.</p>';
@@ -244,7 +250,7 @@ function detail(p){
  CURP=p;const g=p.general,t=p.technical,e=p.evidence,l=lvOf(p),f=t.perf||{},tiles=f.tiles||[];
  const coreMetric=M(p).auroc_display?'AUROC '+M(p).auroc_display:tiles[0]?tiles[0].k+' '+tiles[0].v:'';
  const headline=l==='E'?`성능 근거 미확인 · 참고자료 ${ktOther(p).length}건`:(tiles.length?`${coreMetric} · ${(f.refs?.[0]?.t||'대상 확인 필요').split('(')[0]} · ${f.refs?.[0]?.src||'기준 확인 필요'}`:e.headline||'핵심 결과 확인 필요');
- const sections=[['tech','Spec',ktSpec(p)],['access','인증·급여',ktAccess(p)],['ev','Evidence',ktEvidence(p)],['src','출처',srcTable(srcList(p,e.studies||[]))+ktPending(p)]];
+ const sections=[['tech','Spec',ktSpec(p)],['access','인증·급여',ktAccess(p)],['ev','Evidence',ktEvidence(p)],...(p.vendor_claims?.claims?.length?[['vendor','제조사 기재 확인',ktVendorClaims(p)]]:[]),['src','출처',srcTable(srcList(p,e.studies||[]))+ktPending(p)]];
  app.innerHTML=`<div class="wrap kt-detail"><div class="crumb"><a href="#/">마이링크 연동 AI</a> / ${esc(p.product)}</div><section class="kt-intro" id="s-intro"><div class="dh"><div><span class="ius">${esc(p.category)}</span><h1>${esc(p.product)}</h1><div class="co">${vLink(p.vendor)}</div><p class="psl">${ktGp(g.summary_line||g.task||'제품 설명 확인 필요')}</p><dl class="psum"><dt>입력</dt><dd>${ktText(g.input_data||'확인 필요')}</dd><dt>출력</dt><dd>${ktText(t.output||'확인 필요')}</dd></dl></div><aside class="evbox compact-evidence">${ktAside(p)}<button type="button" class="dkb2" data-deck="${esc(p.id)}">Evidence Brief 보기</button><button type="button" class="dkb2 int" data-deck="${esc(p.id)}i">내부용 보기</button></aside></div>${productGallery(p)||'<p>제품 화면 확인 필요</p>'}</section>
  <nav class="tabs" id="tabs"><a href="#" data-jump="intro">제품 소개</a>${sections.map(([k,title])=>`<a href="#" data-jump="${k}">${title}</a>`).join('')}</nav>${sections.map(([k,title,html])=>`<section class="ds" id="s-${k}"><h2>${title}</h2>${html}</section>`).join('')}<p><a href="#/">← 목록으로</a></p></div>`;
  const ss=[...document.querySelectorAll('.kt-intro,.kt-detail>.ds,.kt-detail .ds')],links=[...document.querySelectorAll('#tabs a')];

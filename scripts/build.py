@@ -524,6 +524,13 @@ def main():
             if feature:
                 p.setdefault("technical", {})["key_features"] = feature["features"]
                 p["technical"]["key_features_source"] = {k:v for k,v in feature.items() if k != "features"}
+    # 제조사 홈페이지 기재 중 공개 자료 미확인·불일치 항목 (상세 화면 '제조사 기재 확인')
+    claims_path = ROOT / "data" / "vendor_claims.json"
+    if claims_path.exists():
+        claims_map = json.loads(claims_path.read_text(encoding="utf-8"))
+        for p in products:
+            if str(p["id"]) in claims_map:
+                p["vendor_claims"] = claims_map[str(p["id"])]
     # 출처별 임상문서, 지표 단위 및 자료 분류를 모든 기존 병합 이후 일관되게 적용한다.
     import kt_review
     kt_review.apply(products)

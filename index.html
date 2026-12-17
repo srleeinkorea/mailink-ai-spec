@@ -509,12 +509,12 @@ footer{background:var(--sec);border-top:1px solid var(--line)}
 </div></footer>
 <div class="cmpbar" id="cmpbar"><span id="cmpTxt" style="font-size:13px"></span><button class="btn sm" id="cmpClr">해제</button><button class="btn sm pri" id="cmpGo">비교하기</button></div>
 
-<link rel="stylesheet" href="kt.css?v=20261217-v22">
+<link rel="stylesheet" href="kt.css?v=20261217-vclaim">
 <link rel="stylesheet" href="deck.css?v=20261217-2">
 <script src="journals.js?v=20261217-wos"></script>
 <script src="paper_notes.js?v=20261217-3"></script>
 <script src="mfds_docs.js?v=20261217c"></script>
-<script src="kt.js?v=20261217-aside4"></script>
+<script src="kt.js?v=20261217-vclaim"></script>
 <script src="deck.js?v=20261217-ich-p4"></script>
 <script>
 const CATS=["흉부","유방","심혈관","신경","안과","근골격","영상 처리","검진 데이터"];
@@ -741,7 +741,7 @@ fetch(ED_FILE+"?v="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():[]).the
 let edK=0,edKT=0;addEventListener("keydown",e=>{const t=e.target;if(e.ctrlKey||e.metaKey||e.altKey||t.isContentEditable||t.closest("dialog")||/^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName))return;if(e.code!=="KeyE"){edK=0;return}const now=Date.now();edK=now-edKT<1500?edK+1:1;edKT=now;if(edK>=5){edK=0;e.preventDefault();setTimeout(edToggle,0)}});
 
 
-fetch("products.json?v=kt-20261217-ich5",{cache:"no-cache"}).then(r=>r.json()).then(d=>{P=d.products;route()}).catch(()=>{app.innerHTML='<div class="wrap"><p class="empty">데이터를 불러오지 못했습니다.</p></div>'});
+fetch("products.json?v=kt-20261217-vclaim",{cache:"no-cache"}).then(r=>r.json()).then(d=>{P=d.products;route()}).catch(()=>{app.innerHTML='<div class="wrap"><p class="empty">데이터를 불러오지 못했습니다.</p></div>'});
 addEventListener("hashchange",route);
 function route(){
   const m=location.hash.match(/^#\/p\/(.+)$/);
