@@ -28,7 +28,9 @@ function studyEntries(product) {
     ));
     const highlight = (product.evidence.highlights || []).find(item =>
       entry.doi && doiOf(item.doi) === doiOf(entry.doi));
-    const record = { ...study, ...entry };
+    const patches = (typeof BRIEF_VERIFIED !== 'undefined' && BRIEF_VERIFIED[product.id]?.entries) || {};
+    const patch = patches[doiOf(entry.doi)] || patches[entry.title] || patches[String(entry.page ?? '')] || patches[entry.study] || {};
+    const record = { ...study, ...entry, ...patch };
     record.kind ||= '동료심사 논문';
     record.url = entry.url || (record.doi ? 'https://doi.org/' + record.doi : study?.url);
     record.meaning ||= highlight?.m;
@@ -50,6 +52,31 @@ function productImage(product) {
     <figcaption>${image.is_mock ? '시연용 데이터 · ' : ''}${esc(image.caption)}${image.source ? ' · ' + esc(image.source) : ''}</figcaption></figure>`;
 }
 
+/* 논문 슬라이드 그림: 허락받은 원본(study.fig) → 공개 라이선스 원본(study.figLabel) → 공개 수치로 다시 그린 도표 */
+function paperFigure(product, study, registries) {
+  const [figures, redraws] = registries || [{}, {}];
+  if (study.fig?.img) {
+    const src = new URL('../' + study.fig.img, location.href).href;
+    return `<figure class="paper-figure"><a href="${esc(src)}" target="_blank" rel="noopener"><img src="${esc(src)}" alt="${esc(study.fig.alt || study.fig.caption || '')}" loading="lazy" onerror="this.closest('figure').remove()"></a>
+      <figcaption>${esc(study.fig.caption || '')}${study.fig.credit ? ' · ' + esc(study.fig.credit) : ''}</figcaption></figure>`;
+  }
+  const doi = String(study.doi || '').toLowerCase();
+  const key = doi || study.redrawKey;
+  if (!key) return '';
+  const work = figures[doi];
+  const license = String(work?.license_xml || work?.license || '').toLowerCase();
+  const pick = study.figLabel && /^(cc by(?: 4\.0)?|cc0)$/.test(license) &&
+    work?.figs?.find(item => item.label === study.figLabel && /^https:\/\//.test(item.img || ''));
+  if (pick) {
+    return `<figure class="paper-figure"><a href="${esc(pick.img)}" target="_blank" rel="noopener"><img src="${esc(pick.img)}" alt="${esc([pick.label, pick.title].filter(Boolean).join(' '))}" loading="lazy"></a>
+      <figcaption>${esc([pick.label, pick.title].filter(Boolean).join(' '))} · ${esc(license.toUpperCase())} · ${sourceLink(work.url || study.url, '논문 원문')}</figcaption></figure>`;
+  }
+  const drawing = redraws[product.id + '|' + key] || redraws[key];
+  if (!drawing?.charts?.length) return '';
+  return `<div class="paper-figure paper-chart">${drawing.charts.slice(0, 2).map(chart => renderEvidenceChart(chart, esc)).join('')}
+    <p>원문 그림 아님 · ${esc(drawing.src || '공개 논문')} 수치로 다시 그림 · ${sourceLink(study.url, '원문 그림 보기')}</p></div>`;
+}
+
 function buildSlides(product, studies, official, visuals) {
   const content = BRIEF_EVIDENCE[product.id] || {};
   const review = BRIEF_REVIEW[product.id];
@@ -64,7 +91,7 @@ function buildSlides(product, studies, official, visuals) {
   const heading = (label, title) => `<header><p class="eyebrow">${label}</p><h2>${esc(title)}</h2></header>`;
   const listed = (title, content) => ({ title, body: content, style: '' });
 
-  const clinical = CLINICAL_BRIEFS[product.id];
+  const clinical = CLINICAL_BRIEFS[product.id] && { ...CLINICAL_BRIEFS[product.id], ...((typeof BRIEF_VERIFIED !== 'undefined' && BRIEF_VERIFIED[product.id]?.clinical) || {}) };
   const title = clinical?.title || content.coverTitle;
   const tags = (clinical?.tags || content.coverTags)?.map(tag => `<li>${esc(tag)}</li>`).join('');
   const summaryTitle = clinical?.heading || content.summaryTitle;
@@ -96,9 +123,9 @@ function buildSlides(product, studies, official, visuals) {
   if (product.id === '493') slides.push(...ichFigureSlides(image, sourceLink));
   slides.splice(2, 0, ...briefVisualSlides(product, studies, visuals, esc, sourceLink));
 
-  studies.forEach((study, number) => slides.push({
+  studies.forEach((study, number) => { const figure = paperFigure(product, study, visuals); slides.push({
     title: study.doi && !study.kind.startsWith('배경') ? '논문 ' + (number + 1) : '자료 ' + (number + 1),
-    style: 'paper',
+    style: 'paper' + (figure ? ' has-figure' : ''),
     body: `<aside class="paper-rail"><p class="eyebrow">${esc(study.kind)}</p>
       ${study.metric ? `<strong class="paper-metric">${esc(study.metric)}</strong>` : ''}
       <p>${esc(study.label)}</p>
@@ -106,11 +133,13 @@ function buildSlides(product, studies, official, visuals) {
         <p>${esc(study.title)}</p>${source(study)}
         ${study.extra ? sourceLink(study.extra[1], study.extra[0]) : ''}</div></aside>
       <div class="paper-body"><h2>${esc(study.label || study.title)}</h2>
+        <div class="paper-cols"><div class="paper-text">
         <dl>${row('연구 설계', study.designLabel)}${row('평가 대상', study.n || '공개 규모 미확인')}${row('연구 모델', study.version)}</dl>
         <section><h3>주요 결과</h3><p>${esc(study.result)}</p></section>
-        ${study.meaning ? `<section><h3>임상적 의미</h3><p>${esc(study.meaning)}</p></section>` : ''}
-        <section class="limitations"><h3>한계 · 해석 시 고려</h3><p>${esc(study.limit)}</p></section></div>`
-  }));
+        ${study.meaning ? `<section class="meaning"><h3>임상적 의미</h3><p>${esc(study.meaning)}</p></section>` : ''}
+        <section class="limitations"><h3>한계 · 해석 시 고려</h3><p>${esc(study.limit)}</p></section>
+        ${internal && study.verifiedAt ? `<p class="verify-note${study.verified ? '' : ' warn'}">원문 대조 ${esc(study.verifiedAt)} · ${study.verified ? '수치·설계·제품명 확인' : '일부 미확인 — 제품 귀속·본문 수치를 원문에서 다시 확인 필요'}</p>` : ''}</div>${figure}</div></div>`
+  }); });
 
   for (const section of content.sections || []) {
     if (section.internal && !internal) continue;

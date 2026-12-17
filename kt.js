@@ -402,7 +402,7 @@ function resView(L){
  return `<div class="vertical-spec"><p class="ius spec-note">위양성률은 공개된 특이도로 계산한 값입니다(100 − 특이도). 제품마다 평가 대상과 기준이 달라 수치로 제품 간 우열을 비교할 수 없습니다.<br>평가: ○ 해당 · × 해당 없음 · – 미기재(연구 설계 문구와 제목 기준). 색인과 JIF는 저널 기준 정보이며 JIF·JCR Q는 논문 자체의 품질 점수가 아닙니다. JIF는 공개 출처와 기준 연도를 함께 표시합니다. JCR Q와 저자 역할은 논문별 근거가 확인된 경우에만 표시하고, 확인되지 않은 값은 미확인으로 남깁니다. 저널명에 마우스를 올리면 발행처, h-index, 전문가 등급(JUFO), MEDLINE 색인 여부가 나옵니다. 의의는 정리된 요약을 바탕으로 작성한 해석이며 저자의 결론과 다를 수 있습니다.</p><div class="spec-wrap"><table class="spec-table"><thead><tr>${[['제품','c-prod'],['논문명','p-ti'],['저널 · 색인 · JIF · JCR Q','p-jo'],['출판연도','p-yr'],['저자 역할','p-role'],['평가','p-ap'],['대상','p-n'],['주요 결과 · 의의','p-re'],['참고','p-li']].map(([t,c])=>`<th scope="col" class="${c}">${t}</th>`).join('')}</tr></thead>${L.map(ktSpecGroup).join('')}</table></div></div>`;
 }
 /* 논문 요약 모달 (index.html openRev에서 호출). 비어 있는 항목은 표시하지 않는다. */
-let KT_FIG=null;function ktFigs(){const j=u=>fetch(u).then(r=>r.ok?r.json():{works:{}}).catch(()=>({works:{}}));return KT_FIG||(KT_FIG=Promise.all([j('data/figures.json?v=20261217-nc'),j('data/figure_redraw.json?v=20261217-fig3b')]).then(([a,b])=>({...a,redraw:b.works||{},redraw_asof:b.asof})));}
+let KT_FIG=null;function ktFigs(){const j=u=>fetch(u).then(r=>r.ok?r.json():{works:{}}).catch(()=>({works:{}}));return KT_FIG||(KT_FIG=Promise.all([j('data/figures.json?v=20261217-nc'),j('data/figure_redraw.json?v=20261217-verify')]).then(([a,b])=>({...a,redraw:b.works||{},redraw_asof:b.asof})));}
 /* 원문 그림을 쓸 수 없는 논문: 논문 공개 수치로 새로 그린 도표 (data/figure_redraw.json) */
 function ktRev(s,p,B,F){
  const d=(s.doi||'').toLowerCase(),b=d&&B.works?B.works[d]:null,f=d&&F.works?F.works[d]:null;

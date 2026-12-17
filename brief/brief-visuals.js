@@ -32,10 +32,11 @@ function briefVisualSlides(product, studies, registries, esc, sourceLink) {
     const key = doi || 'id8:' + (study.knowledge_ids?.study_id || '').slice(6, 14);
     if (visuals.has(key)) continue;
     const work = figures[key];
-    const drawing = redraws[key];
+    const drawing = redraws[product.id + '|' + key] || redraws[key];
     const license = String(work?.license_xml || work?.license || '').toLowerCase();
     const reusable = /^(cc by(?: 4\.0)?|cc0)$/.test(license);
-    const figure = reusable && work?.figs?.find(item => item.img && /^https:\/\//.test(item.img));
+    const okImg = item => item.img && /^https:\/\//.test(item.img);
+    const figure = reusable && (study.figLabel && work?.figs?.find(item => item.label === study.figLabel && okImg(item)) || work?.figs?.find(okImg));
     const url = doi ? 'https://doi.org/' + doi : study.url;
     if (figure) {
       const title = [figure.label, figure.title].filter(Boolean).join(' ');
