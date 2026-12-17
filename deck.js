@@ -1,4 +1,4 @@
-const KT_BRIEF = { '493i': ['brief/493-internal.html?v=20261217-3', 'Medical Insight-ICH Evidence Brief 내부용'], 493: ['brief/493.html?v=20261217-3', 'Medical Insight-ICH Evidence Brief'], '508i': ['brief/508-internal.html?v=20261217-2', 'mai:BoneAge Evidence Brief 내부용'], 508: ['brief/508.html?v=20261217-2', 'mai:BoneAge Evidence Brief'], '768i': ['brief/768-internal.html?v=20261217-1', 'Lunit INSIGHT CXR Evidence Brief 내부용'], 768: ['brief/768.html?v=20261217-2', 'Lunit INSIGHT CXR Evidence Brief'] };
+const KT_BRIEF = { '493i': ['brief/493-internal.html?v=20261217-4', 'Medical Insight-ICH Evidence Brief 내부용'], 493: ['brief/493.html?v=20261217-4', 'Medical Insight-ICH Evidence Brief'], '508i': ['brief/508-internal.html?v=20261217-2', 'mai:BoneAge Evidence Brief 내부용'], 508: ['brief/508.html?v=20261217-2', 'mai:BoneAge Evidence Brief'], '768i': ['brief/768-internal.html?v=20261217-1', 'Lunit INSIGHT CXR Evidence Brief 내부용'], 768: ['brief/768.html?v=20261217-2', 'Lunit INSIGHT CXR Evidence Brief'] };
 
 (function () {
   function openBrief(src, title) {

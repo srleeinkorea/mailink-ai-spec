@@ -5933,7 +5933,7 @@
    "sample": "외부 검증 49,841명, 판독자 시험 296명(판독자 9명)",
    "condition": "후향 · 다판독자 교차 판독 연구 (판독자 9명)",
    "version": null,
-   "limitations": "환자를 무작위 배정한 임상시험이 아니라 판독 순서를 무작위화한 후향 판독 연구입니다. 영상의학과 신경전문의군의 향상은 유의하지 않았습니다.",
+   "limitations": "환자를 무작위 배정한 임상시험이 아니라 판독 순서를 무작위화한 후향 판독 연구입니다. 영상의학과 신경전문의군의 향상은 유의하지 않았습니다. 보충자료 기준 외부 검증 출혈 유형별 환자 단위 민감도는 지주막하 95.4%, 경막하 93.3%, 경막외 93.3%, 뇌실내 99.4%, 뇌실질내 97.7%입니다.",
    "conflicts": "연구비를 당시 제조사 SK㈜ C&C가 지원하고 알고리즘 개발 단계의 자료 수집·분석에 관여. 저자는 이해상충 없음으로 고지",
    "source_id": "src_3530c3d65f08080f"
   },
@@ -5969,7 +5969,7 @@
    "sample": "응급실 뇌 CT 436건 (뇌출혈 52)",
    "condition": "후향 · 단일기관 · 상용 뇌출혈 AI 4종 독립 비교 (HyperInsight-ICH v2.1.3, 모델 SKH-BCH-001)",
    "version": null,
-   "limitations": "JLK-ICH·HyperInsight-ICH·Heuron-ICH·AVIEW NeuroCAD를 신경영상 전문의 3인 합의 기준으로 비교한 연구자 주도 연구입니다(저자 이해상충 없음, 제조사는 데모 버전만 제공). 그림 4c의 AI 화면 모델명이 국내 허가 모델 SKH-BCH-001(v2.1.3)입니다. 특이도·정밀도·F1은 AVIEW NeuroCAD와 유의차가 없었고, 출혈 부피 일치도는 AVIEW NeuroCAD가 가장 좋았습니다. 4종 모두 놓친 사례는 소량 출혈이었습니다.",
+   "limitations": "JLK-ICH·HyperInsight-ICH·Heuron-ICH·AVIEW NeuroCAD를 신경영상 전문의 3인 합의 기준으로 비교한 연구자 주도 연구입니다(저자 이해상충 없음, 제조사는 데모 버전만 제공). 그림 4c의 AI 화면에 Version 2.1.3과 모델명 끝부분(H-BCH-001)이 보여 국내 허가 모델명 SKH-BCH-001과 맞습니다. 특이도·정밀도·F1은 AVIEW NeuroCAD와 유의차가 없었고, 출혈 부피 일치도는 AVIEW NeuroCAD가 가장 좋았습니다. 4종 모두 놓친 사례는 소량 출혈이었습니다.",
    "conflicts": null,
    "source_id": "src_ae07321f2de9402f"
   },
