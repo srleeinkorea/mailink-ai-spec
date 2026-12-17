@@ -44,12 +44,12 @@ function studyEntries(product) {
   });
 }
 
-function productImage(product) {
+function productImage(product, showCaption = true) {
   const image = product.image || {};
   if (!image.file) return '';
   const src = new URL('../img/' + image.file, location.href);
   return `<figure><img src="${esc(src.href)}" alt="${esc(product.product)} 제품 화면">
-    <figcaption>${image.is_mock ? '시연용 데이터 · ' : ''}${esc(image.caption)}${image.source ? ' · ' + esc(image.source) : ''}</figcaption></figure>`;
+    ${showCaption ? `<figcaption>${image.is_mock ? '시연용 데이터 · ' : ''}${esc(image.caption)}${image.source ? ' · ' + esc(image.source) : ''}</figcaption>` : ''}</figure>`;
 }
 
 /* 논문 슬라이드 그림: 허락받은 원본(study.fig) → 공개 라이선스 원본(study.figLabel) → 공개 수치로 다시 그린 도표 */
@@ -84,7 +84,7 @@ function buildSlides(product, studies, official, visuals) {
   const reg = product.regulatory;
   const tech = product.technical;
   const general = product.general;
-  const image = productImage(product);
+  const image = productImage(product, String(product.id) !== '820');
   const row = (heading, value) => value ? `<dt>${heading}</dt><dd>${esc(value)}</dd>` : '';
   const state = '대표 근거 자료 ' + studies.length + '건';
   const source = study => sourceLink(study.url, study.doi ? '논문 확인' : '자료 원문');
