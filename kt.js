@@ -4,7 +4,7 @@ function ktStatus(p,key){
  const r=p.regulatory;if(/비해당/.test(r.kr_status||''))return '의료기기 비해당';
  if(key==='MFDS')return (r.mfds_lookup?.length||/제[허인신]\s*\d/.test(r.mfds||''))?'보유':'미확인';
  const records=r.official_registry?.[key.toLowerCase()]?.records||[];
- if(key==='CE')return records.some(x=>x.product_match)?'보유':'미확인';
+ if(key==='CE'){const E=r.official_registry?.ce?.eudamed||[];if(E.some(x=>x.product_match&&x.status==='EU 시장 유통'))return '보유';if(E.some(x=>x.product_match))return 'EU 유통 중단';return records.some(x=>x.product_match)?'보유':'미확인';}
  if(records.some(x=>['same_name','version_specific','same_product'].includes(x.relation)))return '보유';
  return records.length?'별도 품목':'미확인';
 }

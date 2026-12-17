@@ -17,7 +17,7 @@
    "regulatory": {
     "kr_status": "허가",
     "mfds": "3등급 허가 제허 25-184호 (2025-03-25)",
-    "ce": "BSI 공식 DB: Coreline Soft Co., Ltd. · MDR 784228 · 제조사 인증서 확인",
+    "ce": "EUDAMED: MDR Class IIb · AVIEW · EU 시장 유통 / BSI Coreline Soft Co., Ltd. · MDR 784228 · 제조사 인증서 확인",
     "fda": "AVIEW LCS — K193220 · A View LCS — K201710 · AVIEW Lung Nodule CAD — K251203",
     "overseas": "베트남 250003713/PCBB-HN (2026-01 사내 인증 현황 기준) · 캐나다 Health Canada (Sectra Amplifier Marketplace 표기)",
     "intended_use": "흉부 CT 영상에서 폐결절의 악성 종양 여부를 표시하여 의사의 진단보조에 사용하는 소프트웨어",
@@ -77,8 +77,8 @@
     },
     "official_registry": {
      "ce": {
-      "status": "holder_certificate_verified",
-      "summary": "BSI 공식 DB: Coreline Soft Co., Ltd. · MDR 784228 · 제조사 인증서 확인",
+      "status": "eudamed_registered",
+      "summary": "EUDAMED: MDR Class IIb · AVIEW · EU 시장 유통 / BSI Coreline Soft Co., Ltd. · MDR 784228 · 제조사 인증서 확인",
       "records": [
        {
         "number": "MDR 784228",
@@ -94,12 +94,47 @@
         "document_url": "https://www.bsigroup.com/v1/V1CDCertificateDetailsPage/DownloadPDF/?certMaterialID=200784228&isProfile=False",
         "source": "BSI 공식 인증서 검증 DB 및 공개 Scope PDF",
         "checked_at": "2026-12-16",
-        "product_match": false
+        "product_match": true
        }
       ],
       "note": "제조사 명의 MDR 인증서가 확인되었습니다. 현재 연동 제품명·모델·버전의 인증 범위 포함 여부는 확정하지 않았습니다.",
       "registry_url": "https://ec.europa.eu/tools/eudamed/#/screen/search-device",
-      "search_term": "AVIEW LCS"
+      "search_term": "AVIEW LCS",
+      "eudamed": [
+       {
+        "manufacturer": "Coreline Soft Co., Ltd.",
+        "srn": "KR-MF-000011555",
+        "trade_name": "AVIEW",
+        "model": "",
+        "references": "CLS-USR-003(EU)",
+        "risk_class": "Class IIb",
+        "legislation": "MDR",
+        "status": "EU 시장 유통",
+        "basic_udi": "88000253A001B2",
+        "authorised_rep": "JaviTech e.K.",
+        "product_match": true,
+        "relation": "AVIEW 플랫폼으로 등록 (LCS 모듈 단독 등록 아님)",
+        "source": "EUDAMED UDI 공개 데이터 (EU SANTE Data Platform 공식 API, 2026-12-17 내려받음)",
+        "checked_at": "2026-12-17"
+       },
+       {
+        "manufacturer": "Coreline Soft Co., Ltd.",
+        "srn": "KR-MF-000011555",
+        "trade_name": "(제품명 미기재)",
+        "model": "",
+        "references": "CLS-2021-001",
+        "risk_class": "Class IIa",
+        "legislation": "MDD",
+        "status": "EU 시장 유통",
+        "basic_udi": "B-08800025300114",
+        "authorised_rep": "JaviTech e.K.",
+        "product_match": false,
+        "relation": "구 지침(MDD) 등록 기록",
+        "source": "EUDAMED UDI 공개 데이터 (EU SANTE Data Platform 공식 API, 2026-12-17 내려받음)",
+        "checked_at": "2026-12-17"
+       }
+      ],
+      "eudamed_note": "EUDAMED 기기(UDI) 등록 정보 기준. 인증서 번호는 EUDAMED 공개 데이터에 없어 인증기관 DB로 따로 확인합니다."
      },
      "fda": {
       "status": "records_verified",
@@ -900,7 +935,7 @@
    "regulatory": {
     "kr_status": "허가",
     "mfds": "2등급 허가 제허 20-896호 (2020-10-19, 제품명에 CXR v3.1.x와 CXR4 v4.0.x 포함) · 수출용 제허 20-24호 (2020-01-13, CXR EXT) · 수출용 2등급 인증 제인 22-4113호 (2022-02-16, CXR Triage)",
-    "ce": "BSI 공식 DB: Lunit Inc. · MDR 731765 · 제조사 인증서 확인",
+    "ce": "EUDAMED: MDR Class IIa · Lunit INSIGHT CXR · EU 시장 유통 / BSI Lunit Inc. · MDR 731765 · 제조사 인증서 확인",
     "fda": "별도 품목: Lunit INSIGHT CXR Triage — K211733",
     "overseas": "말레이시아 MDA GB6297324-171689 · 인도네시아 AKL 21501321150, AKL 21501025324 · 필리핀 CMDR-2024-03175 · 태국 KOR6401476, 66-2-2-2-0011761 · 베트남 240002644/PCBB-HCM, 260000704/PCBB-HCM · 싱가포르 등록",
     "intended_use": "흉부 단순촬영 (X-ray) 영상에서 이상부위를 검출하여 판독의의 진단결정을 보조하는데 사용하는 소프트웨어",
@@ -1020,8 +1055,8 @@
     },
     "official_registry": {
      "ce": {
-      "status": "holder_certificate_verified",
-      "summary": "BSI 공식 DB: Lunit Inc. · MDR 731765 · 제조사 인증서 확인",
+      "status": "eudamed_registered",
+      "summary": "EUDAMED: MDR Class IIa · Lunit INSIGHT CXR · EU 시장 유통 / BSI Lunit Inc. · MDR 731765 · 제조사 인증서 확인",
       "records": [
        {
         "number": "MDR 731765",
@@ -1037,12 +1072,31 @@
         "document_url": "https://www.bsigroup.com/v1/V1CDCertificateDetailsPage/DownloadPDF/?certMaterialID=200731765&isProfile=False",
         "source": "BSI 공식 인증서 검증 DB 및 공개 Scope PDF",
         "checked_at": "2026-12-16",
-        "product_match": false
+        "product_match": true
        }
       ],
       "note": "제조사 명의 MDR 인증서가 확인되었습니다. 현재 연동 제품명·모델·버전의 인증 범위 포함 여부는 확정하지 않았습니다.",
       "registry_url": "https://ec.europa.eu/tools/eudamed/#/screen/search-device",
-      "search_term": "Lunit INSIGHT CXR"
+      "search_term": "Lunit INSIGHT CXR",
+      "eudamed": [
+       {
+        "manufacturer": "Lunit Inc.",
+        "srn": "KR-MF-000005200",
+        "trade_name": "Lunit INSIGHT CXR",
+        "model": "",
+        "references": "113012 · 113212",
+        "risk_class": "Class IIa",
+        "legislation": "MDR",
+        "status": "EU 시장 유통",
+        "basic_udi": "88000760CXRXN",
+        "authorised_rep": "Obelis s.a.",
+        "product_match": true,
+        "relation": "같은 제품명",
+        "source": "EUDAMED UDI 공개 데이터 (EU SANTE Data Platform 공식 API, 2026-12-17 내려받음)",
+        "checked_at": "2026-12-17"
+       }
+      ],
+      "eudamed_note": "EUDAMED 기기(UDI) 등록 정보 기준. 인증서 번호는 EUDAMED 공개 데이터에 없어 인증기관 DB로 따로 확인합니다."
      },
      "fda": {
       "status": "records_verified",
@@ -4038,6 +4092,7 @@
      "src_cf2a4ba2d34a4b27",
      "src_d09e2fc954eac4b7",
      "src_d2d542fd68839205",
+     "src_d6e055f631041870",
      "src_d848bab90d7c7cf9",
      "src_d9c8ab7e31b9eee5",
      "src_dc97ac52aafb1124",
@@ -4075,7 +4130,7 @@
    "regulatory": {
     "kr_status": "허가",
     "mfds": "2등급 허가 제허 19-551호 (2019-08-20)",
-    "ce": "BSI 공식 DB: VUNO Inc. · MDR 799957 · 제조사 인증서 확인",
+    "ce": "EUDAMED: MDR Class IIa · 모델 VN-M-02 · EU 시장 유통 / BSI VUNO Inc. · MDR 799957 · 제조사 인증서 확인",
     "fda": "별도 품목: VUNO Med-Chest X-ray Triage / VUNO Med-CXR Link Triage — K241439",
     "overseas": "말레이시아 MDA GB6602422-84352 · 인도네시아 AKL 21501420248 · 태국 65-2-2-2-0008613, 68-2-2-2-0000153 · 베트남 250001857/PCBB-HCM, 250000458/PCBB-HN",
     "intended_use": "흉부 X-ray 영상에서 정상이 아닌 부위를 검출(윤곽선 및 색상 등으로 표시)하여 영상을 판독하는 의사의 진단 결정을 보조하기 위한 목적의 소프트웨어",
@@ -4161,8 +4216,8 @@
     },
     "official_registry": {
      "ce": {
-      "status": "holder_certificate_verified",
-      "summary": "BSI 공식 DB: VUNO Inc. · MDR 799957 · 제조사 인증서 확인",
+      "status": "eudamed_registered",
+      "summary": "EUDAMED: MDR Class IIa · 모델 VN-M-02 · EU 시장 유통 / BSI VUNO Inc. · MDR 799957 · 제조사 인증서 확인",
       "records": [
        {
         "number": "MDR 799957",
@@ -4178,12 +4233,31 @@
         "document_url": "https://www.bsigroup.com/v1/V1CDCertificateDetailsPage/DownloadPDF/?certMaterialID=200799957&isProfile=False",
         "source": "BSI 공식 인증서 검증 DB 및 공개 Scope PDF",
         "checked_at": "2026-12-16",
-        "product_match": false
+        "product_match": true
        }
       ],
       "note": "제조사 명의 MDR 인증서가 확인되었습니다. 현재 연동 제품명·모델·버전의 인증 범위 포함 여부는 확정하지 않았습니다.",
       "registry_url": "https://ec.europa.eu/tools/eudamed/#/screen/search-device",
-      "search_term": "VUNO Med-Chest X-ray"
+      "search_term": "VUNO Med-Chest X-ray",
+      "eudamed": [
+       {
+        "manufacturer": "VUNO Inc.",
+        "srn": "KR-MF-000022266",
+        "trade_name": "(제품명 미기재)",
+        "model": "VN-M-02",
+        "references": "VN-M-02",
+        "risk_class": "Class IIa",
+        "legislation": "MDR",
+        "status": "EU 시장 유통",
+        "basic_udi": "88000458VCXZ8",
+        "authorised_rep": "Obelis s.a.",
+        "product_match": true,
+        "relation": "식약처 허가 모델명 VN-M-02와 같은 모델",
+        "source": "EUDAMED UDI 공개 데이터 (EU SANTE Data Platform 공식 API, 2026-12-17 내려받음)",
+        "checked_at": "2026-12-17"
+       }
+      ],
+      "eudamed_note": "EUDAMED 기기(UDI) 등록 정보 기준. 인증서 번호는 EUDAMED 공개 데이터에 없어 인증기관 DB로 따로 확인합니다."
      },
      "fda": {
       "status": "records_verified",
@@ -5154,7 +5228,7 @@
    "regulatory": {
     "kr_status": "허가",
     "mfds": "3등급 (2024-07, 혁신의료기기 2022-12 지정) · 제허 24-470호",
-    "ce": "공식 인증서 근거 미확보",
+    "ce": "EUDAMED 미등록 (2026-12-17 조회)",
     "fda": "별도 품목: CadAI-B Dx — K260086",
     "overseas": "말레이시아 MDA 등록 · 인도네시아 AKL 21501620145 · 태국 · 베트남 등록 (2026-01 사내 인증 현황 기준)",
     "mfds_lookup": [
@@ -5240,11 +5314,13 @@
     "official_registry": {
      "ce": {
       "status": "unverified",
-      "summary": "공식 인증서 근거 미확보",
+      "summary": "EUDAMED 미등록 (2026-12-17 조회)",
       "records": [],
       "note": "제조사·유통사 표기를 인증서 확인의 근거로 사용하지 않았습니다. 인증 미보유를 뜻하지 않습니다.",
       "registry_url": "https://ec.europa.eu/tools/eudamed/#/screen/search-device",
-      "search_term": "CadAI-B"
+      "search_term": "CadAI-B",
+      "eudamed": [],
+      "eudamed_note": "EUDAMED 기기(UDI) 등록 정보 기준. 인증서 번호는 EUDAMED 공개 데이터에 없어 인증기관 DB로 따로 확인합니다."
      },
      "fda": {
       "status": "records_verified",
@@ -6143,7 +6219,7 @@
    "regulatory": {
     "kr_status": "허가",
     "mfds": "3등급 허가 제허 19-493호 (2019-07-29, 제품명에 Lunit INSIGHT DBT v1.1.2~v1.2.1 포함) · 수출용 제허 23-36호 (2023-01-17)",
-    "ce": "BSI 공식 DB: Lunit Inc. · MDR 731765 · 제조사 인증서 확인",
+    "ce": "EUDAMED: MDR Class IIa · Lunit INSIGHT DBT · EU 시장 유통 / BSI Lunit Inc. · MDR 731765 · 제조사 인증서 확인",
     "fda": "Lunit INSIGHT DBT — K231470 · Lunit INSIGHT DBT v1.1 — K242652 · Lunit INSIGHT DBT (V1.2) — K253796",
     "overseas": "태국 68-2-2-2-0002237 · 캐나다 Health Canada (Sectra Amplifier Marketplace 표기)",
     "intended_use": "유방단층촬영술(Tomosynthesis)에서 유방암 의심 부위를 검출하여 악성 병변으로 의심되는 위치를 표시하고 악성 병변의 존재 가능성을 Abnormality Score 값으로 나타내어 판독의(Interpreting Physician)의 진단을 보조하는 소프트웨어",
@@ -6190,8 +6266,8 @@
     },
     "official_registry": {
      "ce": {
-      "status": "holder_certificate_verified",
-      "summary": "BSI 공식 DB: Lunit Inc. · MDR 731765 · 제조사 인증서 확인",
+      "status": "eudamed_registered",
+      "summary": "EUDAMED: MDR Class IIa · Lunit INSIGHT DBT · EU 시장 유통 / BSI Lunit Inc. · MDR 731765 · 제조사 인증서 확인",
       "records": [
        {
         "number": "MDR 731765",
@@ -6207,12 +6283,31 @@
         "document_url": "https://www.bsigroup.com/v1/V1CDCertificateDetailsPage/DownloadPDF/?certMaterialID=200731765&isProfile=False",
         "source": "BSI 공식 인증서 검증 DB 및 공개 Scope PDF",
         "checked_at": "2026-12-16",
-        "product_match": false
+        "product_match": true
        }
       ],
       "note": "제조사 명의 MDR 인증서가 확인되었습니다. 현재 연동 제품명·모델·버전의 인증 범위 포함 여부는 확정하지 않았습니다.",
       "registry_url": "https://ec.europa.eu/tools/eudamed/#/screen/search-device",
-      "search_term": "Lunit INSIGHT DBT"
+      "search_term": "Lunit INSIGHT DBT",
+      "eudamed": [
+       {
+        "manufacturer": "Lunit Inc.",
+        "srn": "KR-MF-000005200",
+        "trade_name": "Lunit INSIGHT DBT",
+        "model": "",
+        "references": "126012",
+        "risk_class": "Class IIa",
+        "legislation": "MDR",
+        "status": "EU 시장 유통",
+        "basic_udi": "88000760MMGXH",
+        "authorised_rep": "Obelis s.a.",
+        "product_match": true,
+        "relation": "같은 제품명 (MMG와 같은 Basic UDI-DI)",
+        "source": "EUDAMED UDI 공개 데이터 (EU SANTE Data Platform 공식 API, 2026-12-17 내려받음)",
+        "checked_at": "2026-12-17"
+       }
+      ],
+      "eudamed_note": "EUDAMED 기기(UDI) 등록 정보 기준. 인증서 번호는 EUDAMED 공개 데이터에 없어 인증기관 DB로 따로 확인합니다."
      },
      "fda": {
       "status": "records_verified",
@@ -6912,7 +7007,7 @@
    "regulatory": {
     "kr_status": "허가",
     "mfds": "3등급 허가 제허 19-493호 (2019-07-29)",
-    "ce": "BSI 공식 DB: Lunit Inc. · MDR 731765 · 제조사 인증서 확인",
+    "ce": "EUDAMED: MDR Class IIa · Lunit INSIGHT MMG · EU 시장 유통 / BSI Lunit Inc. · MDR 731765 · 제조사 인증서 확인",
     "fda": "Lunit INSIGHT MMG — K211678 · Lunit INSIGHT MMG (v1.1.10) — K260320",
     "overseas": "말레이시아 MDA GB5333523-139459 · 인도네시아 AKL 21501321145, AKL 21501024997 · 필리핀 CMDR-2025-04660 · 태국 67-2-2-2-0007673 · 베트남 240002644/PCBB-HCM · 싱가포르 등록 · 캐나다 Health Canada (Sectra Amplifier Marketplace 표기)",
     "intended_use": "유방촬영술 영상(Mammography)에서 유방암 의심 부위를 검출하여 악성 병변으로 의심되는 위치를 표시하고 악성 병변의 존재 가능성을 값으로 나타내어 판독의(Interpreting Physician)의 진단을 보조하는 소프트웨어",
@@ -6966,8 +7061,8 @@
     },
     "official_registry": {
      "ce": {
-      "status": "holder_certificate_verified",
-      "summary": "BSI 공식 DB: Lunit Inc. · MDR 731765 · 제조사 인증서 확인",
+      "status": "eudamed_registered",
+      "summary": "EUDAMED: MDR Class IIa · Lunit INSIGHT MMG · EU 시장 유통 / BSI Lunit Inc. · MDR 731765 · 제조사 인증서 확인",
       "records": [
        {
         "number": "MDR 731765",
@@ -6983,12 +7078,31 @@
         "document_url": "https://www.bsigroup.com/v1/V1CDCertificateDetailsPage/DownloadPDF/?certMaterialID=200731765&isProfile=False",
         "source": "BSI 공식 인증서 검증 DB 및 공개 Scope PDF",
         "checked_at": "2026-12-16",
-        "product_match": false
+        "product_match": true
        }
       ],
       "note": "제조사 명의 MDR 인증서가 확인되었습니다. 현재 연동 제품명·모델·버전의 인증 범위 포함 여부는 확정하지 않았습니다.",
       "registry_url": "https://ec.europa.eu/tools/eudamed/#/screen/search-device",
-      "search_term": "Lunit INSIGHT MMG"
+      "search_term": "Lunit INSIGHT MMG",
+      "eudamed": [
+       {
+        "manufacturer": "Lunit Inc.",
+        "srn": "KR-MF-000005200",
+        "trade_name": "Lunit INSIGHT MMG",
+        "model": "",
+        "references": "124012",
+        "risk_class": "Class IIa",
+        "legislation": "MDR",
+        "status": "EU 시장 유통",
+        "basic_udi": "88000760MMGXH",
+        "authorised_rep": "Obelis s.a.",
+        "product_match": true,
+        "relation": "같은 제품명",
+        "source": "EUDAMED UDI 공개 데이터 (EU SANTE Data Platform 공식 API, 2026-12-17 내려받음)",
+        "checked_at": "2026-12-17"
+       }
+      ],
+      "eudamed_note": "EUDAMED 기기(UDI) 등록 정보 기준. 인증서 번호는 EUDAMED 공개 데이터에 없어 인증기관 DB로 따로 확인합니다."
      },
      "fda": {
       "status": "records_verified",
@@ -8829,7 +8943,7 @@
    "regulatory": {
     "kr_status": "허가",
     "mfds": "3등급 허가 제허 21-554호 (2021-07-02)",
-    "ce": "BSI 공식 DB: Coreline Soft Co., Ltd. · MDR 784228 · 제조사 인증서 확인",
+    "ce": "EUDAMED: MDR Class IIb · AVIEW · EU 시장 유통 / BSI Coreline Soft Co., Ltd. · MDR 784228 · 제조사 인증서 확인",
     "fda": "AVIEW CAC — K233211 · AVIEW CAC — K243696",
     "overseas": "베트남 250003713/PCBB-HN · 캐나다 Health Canada (Sectra Amplifier Marketplace 표기)",
     "intended_use": "인공지능 기술을 기반으로 CT영상으로부터 관상동맥석회화(calcified coronary lesion)를 동반한 관상동맥죽상경화증(coronary atherosclerosis)의 유무를 검출하여 의료인의 진단결정을 보조하는데 사용하는 소프트웨어",
@@ -8859,8 +8973,8 @@
     },
     "official_registry": {
      "ce": {
-      "status": "holder_certificate_verified",
-      "summary": "BSI 공식 DB: Coreline Soft Co., Ltd. · MDR 784228 · 제조사 인증서 확인",
+      "status": "eudamed_registered",
+      "summary": "EUDAMED: MDR Class IIb · AVIEW · EU 시장 유통 / BSI Coreline Soft Co., Ltd. · MDR 784228 · 제조사 인증서 확인",
       "records": [
        {
         "number": "MDR 784228",
@@ -8876,12 +8990,47 @@
         "document_url": "https://www.bsigroup.com/v1/V1CDCertificateDetailsPage/DownloadPDF/?certMaterialID=200784228&isProfile=False",
         "source": "BSI 공식 인증서 검증 DB 및 공개 Scope PDF",
         "checked_at": "2026-12-16",
-        "product_match": false
+        "product_match": true
        }
       ],
       "note": "제조사 명의 MDR 인증서가 확인되었습니다. 현재 연동 제품명·모델·버전의 인증 범위 포함 여부는 확정하지 않았습니다.",
       "registry_url": "https://ec.europa.eu/tools/eudamed/#/screen/search-device",
-      "search_term": "AVIEW CAC"
+      "search_term": "AVIEW CAC",
+      "eudamed": [
+       {
+        "manufacturer": "Coreline Soft Co., Ltd.",
+        "srn": "KR-MF-000011555",
+        "trade_name": "AVIEW",
+        "model": "",
+        "references": "CLS-USR-003(EU)",
+        "risk_class": "Class IIb",
+        "legislation": "MDR",
+        "status": "EU 시장 유통",
+        "basic_udi": "88000253A001B2",
+        "authorised_rep": "JaviTech e.K.",
+        "product_match": true,
+        "relation": "AVIEW 플랫폼으로 등록 (CAC 모듈 단독 등록 아님)",
+        "source": "EUDAMED UDI 공개 데이터 (EU SANTE Data Platform 공식 API, 2026-12-17 내려받음)",
+        "checked_at": "2026-12-17"
+       },
+       {
+        "manufacturer": "Coreline Soft Co., Ltd.",
+        "srn": "KR-MF-000011555",
+        "trade_name": "(제품명 미기재)",
+        "model": "",
+        "references": "CLS-2021-001",
+        "risk_class": "Class IIa",
+        "legislation": "MDD",
+        "status": "EU 시장 유통",
+        "basic_udi": "B-08800025300114",
+        "authorised_rep": "JaviTech e.K.",
+        "product_match": false,
+        "relation": "구 지침(MDD) 등록 기록",
+        "source": "EUDAMED UDI 공개 데이터 (EU SANTE Data Platform 공식 API, 2026-12-17 내려받음)",
+        "checked_at": "2026-12-17"
+       }
+      ],
+      "eudamed_note": "EUDAMED 기기(UDI) 등록 정보 기준. 인증서 번호는 EUDAMED 공개 데이터에 없어 인증기관 DB로 따로 확인합니다."
      },
      "fda": {
       "status": "records_verified",
@@ -9509,7 +9658,7 @@
    "regulatory": {
     "kr_status": "허가",
     "mfds": "2등급 허가 제허 24-22호 (2024-01-09), RNN 기반",
-    "ce": "공식 인증서 근거 미확보",
+    "ce": "EUDAMED 미등록 (2026-12-17 조회)",
     "fda": "공식 FDA 등록 근거 미확보",
     "intended_use": "정상동율동을 보이는 12-유도 심전도를 인공지능 알고리즘(RNN)으로 분석하고 발작성 심방세동(Paroxysmal Atrial Fibrillation, PAF)의 잠재 확률을 제시하여 의료인의 진단결정을 보조하는 소프트웨어",
     "intended_use_src": "식약처 의료기기 대장 (제허24-22호, SmartECG-AFrisk)",
@@ -9595,11 +9744,13 @@
     "official_registry": {
      "ce": {
       "status": "unverified",
-      "summary": "공식 인증서 근거 미확보",
+      "summary": "EUDAMED 미등록 (2026-12-17 조회)",
       "records": [],
       "note": "제조사·유통사 표기를 인증서 확인의 근거로 사용하지 않았습니다. 인증 미보유를 뜻하지 않습니다.",
       "registry_url": "https://ec.europa.eu/tools/eudamed/#/screen/search-device",
-      "search_term": "SmartECG-AFrisk"
+      "search_term": "SmartECG-AFrisk",
+      "eudamed": [],
+      "eudamed_note": "EUDAMED 기기(UDI) 등록 정보 기준. 인증서 번호는 EUDAMED 공개 데이터에 없어 인증기관 DB로 따로 확인합니다."
      },
      "fda": {
       "status": "unverified",
@@ -10277,7 +10428,7 @@
    "regulatory": {
     "kr_status": "의료기기 비해당",
     "mfds": null,
-    "ce": "공식 인증서 근거 미확보",
+    "ce": "EUDAMED 미등록 (2026-12-17 조회)",
     "fda": "공식 FDA 등록 근거 미확보",
     "reg_note": "의료기기 아님 (사내 인증 현황: 의료기기 X)",
     "hta": null,
@@ -10288,11 +10439,13 @@
     "official_registry": {
      "ce": {
       "status": "unverified",
-      "summary": "공식 인증서 근거 미확보",
+      "summary": "EUDAMED 미등록 (2026-12-17 조회)",
       "records": [],
       "note": "제조사·유통사 표기를 인증서 확인의 근거로 사용하지 않았습니다. 인증 미보유를 뜻하지 않습니다.",
       "registry_url": "https://ec.europa.eu/tools/eudamed/#/screen/search-device",
-      "search_term": "SmartECG-CV Risk"
+      "search_term": "SmartECG-CV Risk",
+      "eudamed": [],
+      "eudamed_note": "EUDAMED 기기(UDI) 등록 정보 기준. 인증서 번호는 EUDAMED 공개 데이터에 없어 인증기관 DB로 따로 확인합니다."
      },
      "fda": {
       "status": "unverified",
@@ -10590,7 +10743,7 @@
    "regulatory": {
     "kr_status": "허가",
     "mfds": "3등급 허가 D 제허 26-3000호 (2026-03-12, SmartECG-EF · 모델 SmartECG-EF)",
-    "ce": "공식 인증서 근거 미확보",
+    "ce": "EUDAMED 미등록 (2026-12-17 조회)",
     "fda": "공식 FDA 등록 근거 미확보",
     "intended_use": "좌심실 수축기능 저하 심부전이 의심되는 환자의 진단을 보조하기 위해 12유도 심전도 데이터에서 인공지능(Transformer 구조의 딥러닝 모델) 기반으로 좌심실 수축 기능 저하 심부전의 위험도 점수를 표시하여 진단을 보조하는 소프트웨어이다.",
     "intended_use_src": "식약처 의료기기안심책방 '디지털의료기기 제조품목허가(인증·신고) 대장' (2026-12-14 기준 엑셀, 2026-11-09 기준과 같음)",
@@ -10630,11 +10783,13 @@
     "official_registry": {
      "ce": {
       "status": "unverified",
-      "summary": "공식 인증서 근거 미확보",
+      "summary": "EUDAMED 미등록 (2026-12-17 조회)",
       "records": [],
       "note": "제조사·유통사 표기를 인증서 확인의 근거로 사용하지 않았습니다. 인증 미보유를 뜻하지 않습니다.",
       "registry_url": "https://ec.europa.eu/tools/eudamed/#/screen/search-device",
-      "search_term": "SmartECG-EF"
+      "search_term": "SmartECG-EF",
+      "eudamed": [],
+      "eudamed_note": "EUDAMED 기기(UDI) 등록 정보 기준. 인증서 번호는 EUDAMED 공개 데이터에 없어 인증기관 DB로 따로 확인합니다."
      },
      "fda": {
       "status": "unverified",
@@ -10930,7 +11085,7 @@
    "regulatory": {
     "kr_status": "허가",
     "mfds": "3등급 허가 제허 24-436호 (2024-07-01)",
-    "ce": "공식 인증서 근거 미확보",
+    "ce": "EUDAMED 미등록 (2026-12-17 조회)",
     "fda": "공식 FDA 등록 근거 미확보",
     "mfds_lookup": [
      {
@@ -10982,11 +11137,13 @@
     "official_registry": {
      "ce": {
       "status": "unverified",
-      "summary": "공식 인증서 근거 미확보",
+      "summary": "EUDAMED 미등록 (2026-12-17 조회)",
       "records": [],
       "note": "제조사·유통사 표기를 인증서 확인의 근거로 사용하지 않았습니다. 인증 미보유를 뜻하지 않습니다.",
       "registry_url": "https://ec.europa.eu/tools/eudamed/#/screen/search-device",
-      "search_term": "XAIMED Retina AI DL-FAS"
+      "search_term": "XAIMED Retina AI DL-FAS",
+      "eudamed": [],
+      "eudamed_note": "EUDAMED 기기(UDI) 등록 정보 기준. 인증서 번호는 EUDAMED 공개 데이터에 없어 인증기관 DB로 따로 확인합니다."
      },
      "fda": {
       "status": "unverified",
@@ -11351,7 +11508,7 @@
    "regulatory": {
     "kr_status": "확인 중",
     "mfds": null,
-    "ce": "공식 인증서 근거 미확보",
+    "ce": "EUDAMED 미등록 (2026-12-17 조회) · Heuron은 IPD만 등록, AD 제품 등록 없음",
     "fda": "별도 품목: Veuron-Brain-pAb3 — K231642",
     "other": "대만 TFDA, 싱가포르 HSA 승인 (보도)",
     "fda_note": "FDA K231642(2023-10-13)도 같은 PET 제품이며 Heuron AD와 별개",
@@ -11365,11 +11522,13 @@
     "official_registry": {
      "ce": {
       "status": "unverified",
-      "summary": "공식 인증서 근거 미확보",
+      "summary": "EUDAMED 미등록 (2026-12-17 조회) · Heuron은 IPD만 등록, AD 제품 등록 없음",
       "records": [],
       "note": "제조사·유통사 표기를 인증서 확인의 근거로 사용하지 않았습니다. 인증 미보유를 뜻하지 않습니다.",
       "registry_url": "https://ec.europa.eu/tools/eudamed/#/screen/search-device",
-      "search_term": "Heuron AD"
+      "search_term": "Heuron AD",
+      "eudamed": [],
+      "eudamed_note": "EUDAMED 기기(UDI) 등록 정보 기준. 인증서 번호는 EUDAMED 공개 데이터에 없어 인증기관 DB로 따로 확인합니다."
      },
      "fda": {
       "status": "records_verified",
@@ -11626,7 +11785,7 @@
    "regulatory": {
     "kr_status": "허가",
     "mfds": "3등급 허가 제허 21-257호 (2021-04-05, Heuron IPD) · 제허 25-368호 (2025-06-02, Heuron PD)",
-    "ce": "공식 인증서 근거 미확보",
+    "ce": "EUDAMED: MDR Class IIa · Heuron IPD · EU 시장 유통",
     "fda": "별도 품목: Veuron-Brain-mN1 — K203279",
     "overseas": null,
     "intended_use": "뇌 MR 영상에서 나이그로좀을 자동으로 분석하여 의료인의 신경퇴행성 파킨슨증 진단결정을 보조하는데 사용하고, 뉴로멜라닌 영역에 대한 정량적인 분석 정보를 제공하는 소프트웨어",
@@ -11675,12 +11834,47 @@
     },
     "official_registry": {
      "ce": {
-      "status": "unverified",
-      "summary": "공식 인증서 근거 미확보",
+      "status": "eudamed_registered",
+      "summary": "EUDAMED: MDR Class IIa · Heuron IPD · EU 시장 유통",
       "records": [],
       "note": "제조사·유통사 표기를 인증서 확인의 근거로 사용하지 않았습니다. 인증 미보유를 뜻하지 않습니다.",
       "registry_url": "https://ec.europa.eu/tools/eudamed/#/screen/search-device",
-      "search_term": "Heuron IPD"
+      "search_term": "Heuron IPD",
+      "eudamed": [
+       {
+        "manufacturer": "Heuron Co., Ltd.",
+        "srn": "KR-MF-000008614",
+        "trade_name": "Heuron IPD",
+        "model": "H-PD-D05",
+        "references": "H-PD-D05",
+        "risk_class": "Class IIa",
+        "legislation": "MDR",
+        "status": "EU 시장 유통",
+        "basic_udi": "88000862PD01LJ",
+        "authorised_rep": "KTR Europe GmbH",
+        "product_match": true,
+        "relation": "같은 제품명",
+        "source": "EUDAMED UDI 공개 데이터 (EU SANTE Data Platform 공식 API, 2026-12-17 내려받음)",
+        "checked_at": "2026-12-17"
+       },
+       {
+        "manufacturer": "Heuron Co., Ltd.",
+        "srn": "KR-MF-000008614",
+        "trade_name": "Heuron IPD",
+        "model": "H-PD-D05",
+        "references": "H-PD-D05",
+        "risk_class": "Class IIa",
+        "legislation": "MDD",
+        "status": "EU 시장 유통",
+        "basic_udi": "B-08800086200033",
+        "authorised_rep": "KTR Europe GmbH",
+        "product_match": false,
+        "relation": "구 지침(MDD) 등록 기록",
+        "source": "EUDAMED UDI 공개 데이터 (EU SANTE Data Platform 공식 API, 2026-12-17 내려받음)",
+        "checked_at": "2026-12-17"
+       }
+      ],
+      "eudamed_note": "EUDAMED 기기(UDI) 등록 정보 기준. 인증서 번호는 EUDAMED 공개 데이터에 없어 인증기관 DB로 따로 확인합니다."
      },
      "fda": {
       "status": "records_verified",
@@ -12491,7 +12685,7 @@
    "regulatory": {
     "kr_status": "허가",
     "mfds": "3등급 허가 D 제허 25-5호 (2025-07-29, Medical Insight + BA · 모델 SKH-BCA-001)",
-    "ce": "공식 인증서 근거 미확보",
+    "ce": "EUDAMED 미등록 (2026-12-17 조회)",
     "fda": "공식 FDA 등록 근거 미확보",
     "intended_use": "뇌동맥류가 의심되는 환자를 대상으로 뇌CTA 영상을 통해 뇌동맥류의 위치를 표시하고, 해당 부위가 뇌동맥류로 판정될 가능성을 확률 값으로 제시하여 의료인의 뇌동맥류 발생 여부 및 발생위치 진단보조를 위해 사용하는 소프트웨어",
     "intended_use_src": "식약처 의료기기안심책방 '디지털의료기기 제조품목허가(인증·신고) 대장' (2026-12-14 기준 엑셀, 2026-11-09 기준과 같음)",
@@ -12518,11 +12712,13 @@
     "official_registry": {
      "ce": {
       "status": "unverified",
-      "summary": "공식 인증서 근거 미확보",
+      "summary": "EUDAMED 미등록 (2026-12-17 조회)",
       "records": [],
       "note": "제조사·유통사 표기를 인증서 확인의 근거로 사용하지 않았습니다. 인증 미보유를 뜻하지 않습니다.",
       "registry_url": "https://ec.europa.eu/tools/eudamed/#/screen/search-device",
-      "search_term": "Medical Insight-CTA Aneurysm"
+      "search_term": "Medical Insight-CTA Aneurysm",
+      "eudamed": [],
+      "eudamed_note": "EUDAMED 기기(UDI) 등록 정보 기준. 인증서 번호는 EUDAMED 공개 데이터에 없어 인증기관 DB로 따로 확인합니다."
      },
      "fda": {
       "status": "unverified",
@@ -12751,7 +12947,7 @@
    "regulatory": {
     "kr_status": "허가",
     "mfds": "3등급 허가 제허 21-720호 (2021-08-26, Medical Insight+ Brain Hemorrhage)",
-    "ce": "공식 인증서 근거 미확보",
+    "ce": "EUDAMED 미등록 (2026-12-17 조회)",
     "fda": "별도 품목: Hyper Insight - ICH — K240353",
     "intended_use": "조영제를 사용하지 않은 뇌 CT 영상에서 뇌출혈로 의심되는 부위를 검출하여 위치를 표시하고, 해당 부위가 뇌출혈로 판정될 가능성을 확률 값으로 제시하여 의료진의 뇌출혈 발생 여부 및 발생위치 진단을 보조하는 소프트웨어",
     "intended_use_src": "식약처 의료기기 대장 (제허21-720호, Medical Insight+ Brain Hemorrhage)",
@@ -12838,11 +13034,13 @@
     "official_registry": {
      "ce": {
       "status": "unverified",
-      "summary": "공식 인증서 근거 미확보",
+      "summary": "EUDAMED 미등록 (2026-12-17 조회)",
       "records": [],
       "note": "제조사·유통사 표기를 인증서 확인의 근거로 사용하지 않았습니다. 인증 미보유를 뜻하지 않습니다.",
       "registry_url": "https://ec.europa.eu/tools/eudamed/#/screen/search-device",
-      "search_term": "Medical Insight-ICH"
+      "search_term": "Medical Insight-ICH",
+      "eudamed": [],
+      "eudamed_note": "EUDAMED 기기(UDI) 등록 정보 기준. 인증서 번호는 EUDAMED 공개 데이터에 없어 인증기관 DB로 따로 확인합니다."
      },
      "fda": {
       "status": "records_verified",
@@ -12993,6 +13191,7 @@
       "doi": "10.4274/dir.2025.253301",
       "pmid": "40622194",
       "url": "https://doi.org/10.4274/dir.2025.253301",
+      "product_used": "SKH-BCH-001 (논문 표기 HyperInsight-ICH v2.0.1)",
       "plain": "AI 도입 후 뇌출혈 환자의 CT를 더 먼저 읽게 됐습니다(중앙값 7.25번째→1.5번째). 판독 정확도는 변하지 않았습니다.",
       "expert": "논문은 제품명을 HyperInsight-ICH v2.0.1로 적었지만, 그림 4의 AI 화면에 표시된 모델명은 국내 허가 모델과 같은 SKH-BCH-001입니다. 단일기관의 도입 전후 비교이며 판독 정확도는 달라지지 않았습니다.",
       "biblio_checked": "2026-12-15",
@@ -13002,8 +13201,7 @@
        "study_id": "study_3fb54e3286a07b6e",
        "link_id": "study_link_4f1e2fa7094ba24b",
        "source_id": "src_3fb54e3286a07b6e"
-      },
-      "product_used": "SKH-BCH-001 (논문 표기 HyperInsight-ICH v2.0.1)"
+      }
      },
      {
       "title": "뇌 CT에서 뇌출혈 여부와 위치 진단을 보조하는 소프트웨어(SKH-BCH-001)의 유효성 평가 확증 임상시험",
@@ -13598,7 +13796,7 @@
    "regulatory": {
     "kr_status": "허가",
     "mfds": "3등급 허가 제허 24-61호 (2024-01-23, Medical Insight+ BI) — 허가 사용목적은 비조영 뇌CT",
-    "ce": "공식 인증서 근거 미확보",
+    "ce": "EUDAMED 미등록 (2026-12-17 조회)",
     "fda": "공식 FDA 등록 근거 미확보",
     "intended_use": "조영제를 사용하지 않은 뇌CT 영상에서 급성 뇌경색으로 의심되는 부위를 검출하여 위치를 표시하고, 해당 부위가 급성 뇌경색으로 판정될 가능성을 확률 값으로 제시하여 의사의 진단 결정을 보조하는 소프트웨어",
     "intended_use_src": "식약처 의료기기 대장 (제허24-61호, Medical Insight+ BI)",
@@ -13628,11 +13826,13 @@
     "official_registry": {
      "ce": {
       "status": "unverified",
-      "summary": "공식 인증서 근거 미확보",
+      "summary": "EUDAMED 미등록 (2026-12-17 조회)",
       "records": [],
       "note": "제조사·유통사 표기를 인증서 확인의 근거로 사용하지 않았습니다. 인증 미보유를 뜻하지 않습니다.",
       "registry_url": "https://ec.europa.eu/tools/eudamed/#/screen/search-device",
-      "search_term": "Medical Insight-LVO (Infarct)"
+      "search_term": "Medical Insight-LVO (Infarct)",
+      "eudamed": [],
+      "eudamed_note": "EUDAMED 기기(UDI) 등록 정보 기준. 인증서 번호는 EUDAMED 공개 데이터에 없어 인증기관 DB로 따로 확인합니다."
      },
      "fda": {
       "status": "unverified",
@@ -14006,7 +14206,7 @@
    "regulatory": {
     "kr_status": "허가",
     "mfds": "3등급 허가 제허 21-974호 (2021-12-02)",
-    "ce": "공식 인증서 근거 미확보",
+    "ce": "EUDAMED: MDD Class IIa · 모델 WISKY · EU 시장 유통 중단",
     "fda": "공식 FDA 등록 근거 미확보",
     "intended_use": "안저 카메라로 촬영한 환자의 안저영상을 바탕으로 병증(녹내장, 나이 관련 황반변성, 당뇨병성 망막병증) 유무를 분석하여 의료인의 진단 결정을 보조하는데 사용하는 소프트웨어",
     "intended_use_src": "식약처 의료기기 대장 (제허21-974호, (주)아크·Wisky)",
@@ -14083,12 +14283,31 @@
     },
     "official_registry": {
      "ce": {
-      "status": "unverified",
-      "summary": "공식 인증서 근거 미확보",
+      "status": "eudamed_registered",
+      "summary": "EUDAMED: MDD Class IIa · 모델 WISKY · EU 시장 유통 중단",
       "records": [],
       "note": "제조사·유통사 표기를 인증서 확인의 근거로 사용하지 않았습니다. 인증 미보유를 뜻하지 않습니다.",
       "registry_url": "https://ec.europa.eu/tools/eudamed/#/screen/search-device",
-      "search_term": "Wisky"
+      "search_term": "Wisky",
+      "eudamed": [
+       {
+        "manufacturer": "ARK INC.",
+        "srn": "KR-MF-000016123",
+        "trade_name": "(제품명 미기재)",
+        "model": "WISKY",
+        "references": "210330V100",
+        "risk_class": "Class IIa",
+        "legislation": "MDD",
+        "status": "EU 시장 유통 중단",
+        "basic_udi": "B-88001957000110",
+        "authorised_rep": "Meridius Medical Europe Limited",
+        "product_match": true,
+        "relation": "같은 모델명 · 구 지침(MDD) · 현재 EU 유통 중단으로 등록",
+        "source": "EUDAMED UDI 공개 데이터 (EU SANTE Data Platform 공식 API, 2026-12-17 내려받음)",
+        "checked_at": "2026-12-17"
+       }
+      ],
+      "eudamed_note": "EUDAMED 기기(UDI) 등록 정보 기준. 인증서 번호는 EUDAMED 공개 데이터에 없어 인증기관 DB로 따로 확인합니다."
      },
      "fda": {
       "status": "unverified",
@@ -14695,7 +14914,7 @@
    "regulatory": {
     "kr_status": "허가",
     "mfds": "3등급 허가 D 제허 26-1호 (2026-01-13, 닥터아이 X-EYE · 모델 DOCTOR EYE X-EYE)",
-    "ce": "공식 인증서 근거 미확보",
+    "ce": "EUDAMED 미등록 (2026-12-17 조회) · PIE Co., Ltd.(조명기기, 별도 회사)만 등록, 파이헬스케어 X-EYE 없음",
     "fda": "공식 FDA 등록 근거 미확보",
     "intended_use": "안저카메라 영상을 분석하여 안과 질환(당뇨망막병증, 황반변성, 녹내장, 망막앞막)의 유무를 표시하여 의료인의 진단보조를 위해 사용하는 소프트웨어",
     "intended_use_src": "식약처 의료기기안심책방 '디지털의료기기 제조품목허가(인증·신고) 대장' (2026-12-14 기준 엑셀, 2026-11-09 기준과 같음)",
@@ -14722,11 +14941,13 @@
     "official_registry": {
      "ce": {
       "status": "unverified",
-      "summary": "공식 인증서 근거 미확보",
+      "summary": "EUDAMED 미등록 (2026-12-17 조회) · PIE Co., Ltd.(조명기기, 별도 회사)만 등록, 파이헬스케어 X-EYE 없음",
       "records": [],
       "note": "제조사·유통사 표기를 인증서 확인의 근거로 사용하지 않았습니다. 인증 미보유를 뜻하지 않습니다.",
       "registry_url": "https://ec.europa.eu/tools/eudamed/#/screen/search-device",
-      "search_term": "닥터아이 X-EYE"
+      "search_term": "닥터아이 X-EYE",
+      "eudamed": [],
+      "eudamed_note": "EUDAMED 기기(UDI) 등록 정보 기준. 인증서 번호는 EUDAMED 공개 데이터에 없어 인증기관 DB로 따로 확인합니다."
      },
      "fda": {
       "status": "unverified",
@@ -15106,7 +15327,7 @@
    "regulatory": {
     "kr_status": "허가",
     "mfds": "2등급 허가 제허 18-360호 (2018-05-16), GP 방식",
-    "ce": "공식 인증서 근거 미확보",
+    "ce": "EUDAMED 미등록 (2026-12-17 조회) · VUNO의 VN-M-01(구 VUNO Med-BoneAge) 및 마이허브 명의 등록 없음",
     "fda": "공식 FDA 등록 근거 미확보",
     "intended_use": "Greulich-Pyle (GP) 방식의 골연령 모델을 기반으로 환자의 수골 X-ray 영상에 대한 골연령을 분석하여 의료인이 환자의 골연령을 판단하는 것을 지원하기 위한 목적의 소프트웨어",
     "intended_use_src": "식약처 의료기기 대장 (제허18-360호, 주식회사 마이허브(maihub Corp.)·mai:BoneAge)",
@@ -15136,11 +15357,13 @@
     "official_registry": {
      "ce": {
       "status": "unverified",
-      "summary": "공식 인증서 근거 미확보",
+      "summary": "EUDAMED 미등록 (2026-12-17 조회) · VUNO의 VN-M-01(구 VUNO Med-BoneAge) 및 마이허브 명의 등록 없음",
       "records": [],
       "note": "제조사·유통사 표기를 인증서 확인의 근거로 사용하지 않았습니다. 인증 미보유를 뜻하지 않습니다.",
       "registry_url": "https://ec.europa.eu/tools/eudamed/#/screen/search-device",
-      "search_term": "mai:BoneAge"
+      "search_term": "mai:BoneAge",
+      "eudamed": [],
+      "eudamed_note": "EUDAMED 기기(UDI) 등록 정보 기준. 인증서 번호는 EUDAMED 공개 데이터에 없어 인증기관 DB로 따로 확인합니다."
      },
      "fda": {
       "status": "unverified",
@@ -15518,7 +15741,6 @@
        "url": "https://doi.org/10.1038/s41598-022-05282-z"
       }
      ],
-     "note": "VUNO Med-BoneAge 명칭 시기 연구",
      "more": [
       {
        "t": "네덜란드 7개 병원 326명: 평균 차이(bias) 0.01년 · 상관계수 0.99",
@@ -15530,7 +15752,8 @@
        "src": "American Journal of Roentgenology 2017",
        "url": "https://doi.org/10.2214/AJR.17.18224"
       }
-     ]
+     ],
+     "note": "VUNO Med-BoneAge 명칭 시기 연구"
     },
     "key_features_source": {
      "url": "https://maihub.ai/ko/mailink",
@@ -15813,7 +16036,7 @@
     "metric_ids": [
      "metric_b27b67a74524c7cb",
      "metric_4d95360823e3c37f",
-     "metric_45a0f3931bb38b1a"
+     "metric_2ba9c807f36a4c16"
     ],
     "range_metric_ids": [],
     "regulation_ids": [
@@ -15823,6 +16046,7 @@
      "src_00771d5cafb344e4",
      "src_06d6dbe7b8bcb2d3",
      "src_2af12aa6162f89b3",
+     "src_43240c2e10aa2c24",
      "src_43e26ff52420fa5a",
      "src_64477023b6cd1f2b",
      "src_657eba6ec03c9265",
@@ -15850,7 +16074,7 @@
    "regulatory": {
     "kr_status": "인증",
     "mfds": "2등급 인증 제인 24-1177호 (2024-12-24), 기립 척추 X-ray Cobb각 분석",
-    "ce": "공식 인증서 근거 미확보",
+    "ce": "EUDAMED 미등록 (2026-12-17 조회)",
     "fda": "공식 FDA 등록 근거 미확보",
     "overseas": "인도네시아 등록 (2026-01 사내 인증 현황 기준)",
     "intended_use": "정형외과영상분석 소프트웨어로 기립 척추 전후방 X-ray 이미지 내 Cobb’s angle을 분석하는 소프트웨어",
@@ -15880,11 +16104,13 @@
     "official_registry": {
      "ce": {
       "status": "unverified",
-      "summary": "공식 인증서 근거 미확보",
+      "summary": "EUDAMED 미등록 (2026-12-17 조회)",
       "records": [],
       "note": "제조사·유통사 표기를 인증서 확인의 근거로 사용하지 않았습니다. 인증 미보유를 뜻하지 않습니다.",
       "registry_url": "https://ec.europa.eu/tools/eudamed/#/screen/search-device",
-      "search_term": "Pine-DXC"
+      "search_term": "Pine-DXC",
+      "eudamed": [],
+      "eudamed_note": "EUDAMED 기기(UDI) 등록 정보 기준. 인증서 번호는 EUDAMED 공개 데이터에 없어 인증기관 DB로 따로 확인합니다."
      },
      "fda": {
       "status": "unverified",
@@ -16156,7 +16382,7 @@
    "regulatory": {
     "kr_status": "신고",
     "mfds": "1등급 신고 D 제신 26-71호 (2026-07-02, MaiT-View · 모델 MaiT-View 1.0)",
-    "ce": "공식 인증서 근거 미확보",
+    "ce": "EUDAMED 미등록 (2026-12-17 조회)",
     "fda": "공식 FDA 등록 근거 미확보",
     "mfds_lookup": [
      {
@@ -16183,11 +16409,13 @@
     "official_registry": {
      "ce": {
       "status": "unverified",
-      "summary": "공식 인증서 근거 미확보",
+      "summary": "EUDAMED 미등록 (2026-12-17 조회)",
       "records": [],
       "note": "제조사·유통사 표기를 인증서 확인의 근거로 사용하지 않았습니다. 인증 미보유를 뜻하지 않습니다.",
       "registry_url": "https://ec.europa.eu/tools/eudamed/#/screen/search-device",
-      "search_term": "The A DDH"
+      "search_term": "The A DDH",
+      "eudamed": [],
+      "eudamed_note": "EUDAMED 기기(UDI) 등록 정보 기준. 인증서 번호는 EUDAMED 공개 데이터에 없어 인증기관 DB로 따로 확인합니다."
      },
      "fda": {
       "status": "unverified",
@@ -16565,7 +16793,7 @@
    "regulatory": {
     "kr_status": "신고",
     "mfds": "1등급 신고 D 제신 26-125호 (2026-11-10, The A F&A Measure · 모델 The A F&A Measure 1.0)",
-    "ce": "공식 인증서 근거 미확보",
+    "ce": "EUDAMED 미등록 (2026-12-17 조회)",
     "fda": "공식 FDA 등록 근거 미확보",
     "intended_use": "의사가 의료기관에서 발 및 발목 X-ray 영상을 촬영한 환자의 발 및 발목 뼈에 대한 정보제공 및 관리를 위해 사용하는 것으로, 범용 X-ray 영상(DCM, PNG, JPG, JPEG)을 통해 인공지능 알고리즘에 따라 발 및 발목 뼈의 시각화, 각도 정보를 제공하는 독립형 디지털의료기기 소프트웨어",
     "intended_use_src": "식약처 디지털의료기기 제조품목허가 대장 (D 제신 26-125호, The A F&A Measure)",
@@ -16592,11 +16820,13 @@
     "official_registry": {
      "ce": {
       "status": "unverified",
-      "summary": "공식 인증서 근거 미확보",
+      "summary": "EUDAMED 미등록 (2026-12-17 조회)",
       "records": [],
       "note": "제조사·유통사 표기를 인증서 확인의 근거로 사용하지 않았습니다. 인증 미보유를 뜻하지 않습니다.",
       "registry_url": "https://ec.europa.eu/tools/eudamed/#/screen/search-device",
-      "search_term": "The A F&A"
+      "search_term": "The A F&A",
+      "eudamed": [],
+      "eudamed_note": "EUDAMED 기기(UDI) 등록 정보 기준. 인증서 번호는 EUDAMED 공개 데이터에 없어 인증기관 DB로 따로 확인합니다."
      },
      "fda": {
       "status": "unverified",
@@ -16825,7 +17055,7 @@
    "regulatory": {
     "kr_status": "신고",
     "mfds": "1등급 신고 D 제신 26-46호 (2026-04-14, The A TELE & EOS · 모델 TELE-0001)",
-    "ce": "공식 인증서 근거 미확보",
+    "ce": "EUDAMED 미등록 (2026-12-17 조회)",
     "fda": "공식 FDA 등록 근거 미확보",
     "intended_use": "의사가 의료기관에서 하지 정렬 이상이 의심되는 환자의 데이터를 관리하기 위해 사용하는 것으로, 하지 전장(Full-length Lower Extremity) X-ray 영상(DICOM)을 통해 인공지능 알고리즘(Detectron2 기반 Mask R-CNN의 인스턴스 분할(Instance Segmentation)과 HRNet(High-Resolution Network) 기반의 키포인트 검출(Landmark Detection) 딥러닝 기술)을 활용함으로써, 하지 정렬 시각화, 각도 정보를 제공하는 독립형 디지털의료기기 소프트웨어이다.",
     "intended_use_src": "식약처 의료기기안심책방 '디지털의료기기 제조품목허가(인증·신고) 대장' (2026-12-14 기준 엑셀, 2026-11-09 기준과 같음)",
@@ -16852,11 +17082,13 @@
     "official_registry": {
      "ce": {
       "status": "unverified",
-      "summary": "공식 인증서 근거 미확보",
+      "summary": "EUDAMED 미등록 (2026-12-17 조회)",
       "records": [],
       "note": "제조사·유통사 표기를 인증서 확인의 근거로 사용하지 않았습니다. 인증 미보유를 뜻하지 않습니다.",
       "registry_url": "https://ec.europa.eu/tools/eudamed/#/screen/search-device",
-      "search_term": "The A TELE&EOS"
+      "search_term": "The A TELE&EOS",
+      "eudamed": [],
+      "eudamed_note": "EUDAMED 기기(UDI) 등록 정보 기준. 인증서 번호는 EUDAMED 공개 데이터에 없어 인증기관 DB로 따로 확인합니다."
      },
      "fda": {
       "status": "unverified",
@@ -17613,7 +17845,7 @@
    "regulatory": {
     "kr_status": "의료기기 비해당",
     "mfds": null,
-    "ce": "공식 인증서 근거 미확보",
+    "ce": "EUDAMED 미등록 (2026-12-17 조회)",
     "fda": "공식 FDA 등록 근거 미확보",
     "reg_note": "의료기기 아님 (사내 인증 현황: 의료기기 X)",
     "hta": null,
@@ -17624,11 +17856,13 @@
     "official_registry": {
      "ce": {
       "status": "unverified",
-      "summary": "공식 인증서 근거 미확보",
+      "summary": "EUDAMED 미등록 (2026-12-17 조회)",
       "records": [],
       "note": "제조사·유통사 표기를 인증서 확인의 근거로 사용하지 않았습니다. 인증 미보유를 뜻하지 않습니다.",
       "registry_url": "https://ec.europa.eu/tools/eudamed/#/screen/search-device",
-      "search_term": "ANRISK"
+      "search_term": "ANRISK",
+      "eudamed": [],
+      "eudamed_note": "EUDAMED 기기(UDI) 등록 정보 기준. 인증서 번호는 EUDAMED 공개 데이터에 없어 인증기관 DB로 따로 확인합니다."
      },
      "fda": {
       "status": "unverified",
@@ -18062,7 +18296,7 @@
    "regulatory": {
     "kr_status": "의료기기 비해당",
     "mfds": null,
-    "ce": "공식 인증서 근거 미확보",
+    "ce": "EUDAMED 미등록 (2026-12-17 조회) · SELVAS Healthcare(별도 회사)의 체성분·혈압계만 등록, Selvy Checkup 없음",
     "fda": "공식 FDA 등록 근거 미확보",
     "reg_note": "의료기기 아님 (사내 인증 현황: 의료기기 X)",
     "hta": null,
@@ -18073,11 +18307,13 @@
     "official_registry": {
      "ce": {
       "status": "unverified",
-      "summary": "공식 인증서 근거 미확보",
+      "summary": "EUDAMED 미등록 (2026-12-17 조회) · SELVAS Healthcare(별도 회사)의 체성분·혈압계만 등록, Selvy Checkup 없음",
       "records": [],
       "note": "제조사·유통사 표기를 인증서 확인의 근거로 사용하지 않았습니다. 인증 미보유를 뜻하지 않습니다.",
       "registry_url": "https://ec.europa.eu/tools/eudamed/#/screen/search-device",
-      "search_term": "Selvy Checkup"
+      "search_term": "Selvy Checkup",
+      "eudamed": [],
+      "eudamed_note": "EUDAMED 기기(UDI) 등록 정보 기준. 인증서 번호는 EUDAMED 공개 데이터에 없어 인증기관 DB로 따로 확인합니다."
      },
      "fda": {
       "status": "unverified",

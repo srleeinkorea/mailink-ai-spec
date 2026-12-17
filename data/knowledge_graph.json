@@ -242,6 +242,7 @@
     "src_cf2a4ba2d34a4b27",
     "src_d09e2fc954eac4b7",
     "src_d2d542fd68839205",
+    "src_d6e055f631041870",
     "src_d848bab90d7c7cf9",
     "src_d9c8ab7e31b9eee5",
     "src_dc97ac52aafb1124",
@@ -1044,7 +1045,7 @@
    "metric_ids": [
     "metric_b27b67a74524c7cb",
     "metric_4d95360823e3c37f",
-    "metric_45a0f3931bb38b1a"
+    "metric_2ba9c807f36a4c16"
    ],
    "range_metric_ids": [],
    "regulation_ids": [
@@ -1054,6 +1055,7 @@
     "src_00771d5cafb344e4",
     "src_06d6dbe7b8bcb2d3",
     "src_2af12aa6162f89b3",
+    "src_43240c2e10aa2c24",
     "src_43e26ff52420fa5a",
     "src_64477023b6cd1f2b",
     "src_657eba6ec03c9265",
@@ -7538,8 +7540,8 @@
    "uncertainty": null,
    "source_locator": "https://doi.org/10.4274/dir.2024.242790"
   },
-  "metric_45a0f3931bb38b1a": {
-   "id": "metric_45a0f3931bb38b1a",
+  "metric_2ba9c807f36a4c16": {
+   "id": "metric_2ba9c807f36a4c16",
    "product_id": "508",
    "name": "MAE",
    "value": null,
@@ -7808,7 +7810,7 @@
    "id": "reg_9b25002ed3d18bed",
    "authority": "CE",
    "number": "MDR 784228",
-   "product_match": false,
+   "product_match": true,
    "relation": null,
    "source_id": "src_212d168635e162bb",
    "status": "reported"
@@ -7871,7 +7873,7 @@
    "id": "reg_1f9514a9ec755fa6",
    "authority": "CE",
    "number": "MDR 731765",
-   "product_match": false,
+   "product_match": true,
    "relation": null,
    "source_id": "src_a56af5a8ffa467cb",
    "status": "reported"
@@ -7898,7 +7900,7 @@
    "id": "reg_91a2704783042259",
    "authority": "CE",
    "number": "MDR 799957",
-   "product_match": false,
+   "product_match": true,
    "relation": null,
    "source_id": "src_1b686197824068fc",
    "status": "reported"
@@ -8890,6 +8892,12 @@
    "id": "src_0c3f362e4f95cba3",
    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10138086/",
    "label": "Diagnostics 2023",
+   "availability": "linked"
+  },
+  "src_d6e055f631041870": {
+   "id": "src_d6e055f631041870",
+   "url": "https://doi.org/10.1016/S2589-7500(24)00118-3",
+   "label": "Lancet Digital Health 2024",
    "availability": "linked"
   },
   "src_a927c33f7b5a0411": {
@@ -10360,6 +10368,12 @@
    "id": "src_d99b1587fbe4db35",
    "url": "https://doi.org/10.1007/s10278-024-01323-3",
    "label": "Journal of Imaging Informatics in Medicine",
+   "availability": "linked"
+  },
+  "src_43240c2e10aa2c24": {
+   "id": "src_43240c2e10aa2c24",
+   "url": "https://doi.org/10.2214/AJR.17.18224",
+   "label": "American Journal of Roentgenology 2017",
    "availability": "linked"
   },
   "src_43e26ff52420fa5a": {
