@@ -84,6 +84,7 @@ GitHub Actions 검증 → GitHub Pages 배포
 | `reports/` | 제품별 AI 리포트 화면 PDF |
 | `catalog/` | 제조사 카탈로그 |
 | `img/` | 제품 이미지, `img/viewer/`는 maiLink 뷰어 캡처 |
+| `prompts/` | AI Agent 지시서·구성도 (6장) |
 | `hira-review/` | HIRA 디지털의료기술 심의 결과 단독 페이지 (사이트 메뉴에는 연결 안 됨, 주소로 직접 접근) |
 
 ### Evidence Brief (`brief/`)
@@ -116,6 +117,7 @@ GitHub Actions 검증 → GitHub Pages 배포
 ### 문서 (`docs/`)
 
 - `HANDOVER.md`: 이 문서
+- AI Agent 지시서는 `prompts/` (아래 6장)
 - `products/{ID}.md`: 제품별 상세 (자동 생성)
 - `KT_UPDATE_2026-12-16.md`, `DESIGN_VALIDATION_2026-12-17.md`: 검토 기록
 - `verification/`: 개별 항목 검증 기록
@@ -161,7 +163,7 @@ python -m http.server 8765
 
 ## 6. 이 사이트를 만드는 AI Agent 지시서
 
-이 저장소 밖, 같은 상위 폴더의 `prompts/`에 있음 (Git 저장소 아님).
+이 저장소의 `prompts/` 폴더에 있음. 공개 저장소라 사이트 주소로도 열림 (예: `/prompts/agent-architecture.html`).
 
 | 위치 | 내용 |
 |---|---|
@@ -179,4 +181,4 @@ python -m http.server 8765
 - 493 형식으로 아직 만들지 않은 제품 브리프 (현재 493·508·768·820만 전용 브리프)
 - 508·768 브리프를 공통 생성기(`build_brief.py`) 데이터로 옮길지 검토
 - Heuron PD 허가(제허 25-368)의 성능 문서 입수, 논문 버전과 허가 버전 대응 확인
-- Agent Kit을 저장소에 설치(`.claude/agents/`)하고 Git으로 관리
+- Agent Kit을 Claude Code에서 쓰도록 `.claude/agents/`에 설치

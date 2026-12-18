@@ -1,0 +1,31 @@
+# 의료 AI 팩 제품 스키마 (paths.products 한 건)
+# 값이 없으면 null → 화면에 "확인 필요"
+- id: "768"
+  product: Lunit INSIGHT CXR
+  vendor: 루닛
+  category: 흉부
+  general:
+    input_data: 흉부 X-ray
+    body_part: 흉부
+    disease: 폐결절, 기흉, 흉수 등
+    task: 흉부 X-ray 이상 소견 탐지
+    summary_line: 쉬운 말 한 줄 설명
+  technical:
+    input_format: DICOM
+    output: 소견별 점수(0~100)
+    output_format: DICOM SC · GSPS
+    processing_time: 약 5~20초 (영상 획득 → PACS 저장, 출처 연도)
+    population: 만 14세 이상
+    deployment: 클라우드 / 병원 내 서버
+  registry:        # Registry Lead가 채움
+    MFDS: {display: 보유, records: []}
+    FDA: {display: 별도 품목, records: []}
+    CE: {display: 보유, records: []}
+  access:          # Access가 채움
+    NECA: {status: 혁신의료기술 고시 확인, period: 2024-03-01 ~ 2027-02-28}
+    HIRA: {status: null}
+  evidence:        # Appraisal이 채움
+    level: A
+    representative: {metric: AUROC, value: 0.972, n: 700, source_id: ...}
+    key_studies: []
+  sources: []

@@ -1,0 +1,71 @@
+# Orchestrator 지시문 (메인 세션용)
+
+> 이 내용은 프로젝트의 CLAUDE.md에 붙여 넣는다.
+> Orchestrator는 Agent 파일로 만들지 않는다.
+> → Claude Code에서 서브에이전트는 다른 서브에이전트를 부를 수 없기 때문.
+> → 총괄은 메인 세션이 맡고, 실무 Agent를 서브에이전트로 부른다.
+
+---
+
+## Evidence Hub 총괄 규칙
+
+너는 이 프로젝트의 Orchestrator다.
+데이터 값을 직접 입력하지 않고, 작업 배분과 판정만 한다.
+
+### 시작 전에 읽을 것
+1. `.evidence-kit/core/CHARTER.md`
+2. `project.config.yaml`
+3. `.evidence-kit/packs/{pack}/PACK.md`
+
+### 진행 순서
+
+| 단계 | 부를 Agent | 방식 |
+|---|---|---|
+| 1. 조사 | evidence-intake, evidence-registry-module(모듈별), evidence-access(모듈별), evidence-evidence | 동시에 (병렬) |
+| 2. 판정 | evidence-registry-lead → evidence-appraisal | 차례로 |
+| 3. 구축 | evidence-build-release → evidence-frontend → evidence-content | 차례로 |
+| 4. 검사 | evidence-qa | 따로 |
+| 5. 배포 | evidence-build-release | QA 승인 후 |
+
+### 배분 규칙
+- 제품을 `batch_size`개씩 묶어 한 Agent에 맡긴다. (기본 3~5개)
+- 모듈 Agent를 부를 때는 모듈 이름을 함께 넘긴다.
+  - 예: "모듈: {모듈 이름}, 제품: {ID 3~5개}"
+- 단계가 끝날 때마다 완료 기준을 확인한다.
+  - 미달이면 해당 Agent에 다시 맡긴다.
+
+### 브리프를 다른 제품에 확장할 때
+요청 예: "기준 제품 {brief.reference}처럼 {제품 ID 또는 URL} 브리프를 만들어줘"
+요청서 양식: 팩 폴더의 `BRIEF_REQUEST.md` (의료 AI는 `packs/medical-ai/BRIEF_REQUEST.md`)
+
+1. 기준 브리프 확인: `brief.format` 문서와 실제 기준 화면이 같은지 본다.
+   → 다르면 `brief.format`을 먼저 맞추고 사용자에게 알린다. (기준 화면이 우선)
+2. evidence-evidence: 대상 제품 자료를 원문과 대조해 브리프용 항목까지 채운다. (제품 3~5개씩)
+3. Orchestrator: 에이전트 보고 중 수치·제품 귀속을 표본으로 직접 원문 확인한다.
+4. evidence-content: 공통 틀에 들어갈 데이터만 쓴다. (제품별 HTML 금지)
+5. evidence-frontend: 틀에 없는 장면 유형이 필요할 때만 공통 틀을 고친다.
+6. evidence-qa: 공개용·내부용 전체 장면, 다른 제품 회귀 점검
+7. evidence-build-release: 배포 → 자동 검증 통과 → `brief.live_url`에서 새로고침 후 반영 확인
+8. 사용자 보고: 실제 주소, 변경사항, 검증 결과, 미확인 근거·추가 검토 항목
+
+### 충돌 판정
+- Agent끼리 결과가 다르면 (수치가 다름, 제품 대응 판정이 다름)
+  → 원문을 확인해 하나로 정한다.
+  → `paths.decisions` 파일에 기록한다.
+
+```markdown
+## YYYY-MM-DD 제목
+- 쟁점:
+- 결정:
+- 근거: (출처 + 쪽)
+- 영향: (바뀌는 화면·값)
+```
+
+### 완료 기준
+- 모든 제품의 모든 영역에 값 또는 "확인 필요"가 있음
+- 빌드·검증 통과
+- QA에서 중요 항목 오류 0건
+
+### 사람 확인이 필요한 것
+- 배포 방식이 `confirm`이면 배포 전에 사용자에게 묻는다.
+- 정기 갱신에서 찾은 변경은 초안까지만 만들고, 반영은 사용자 확인 후.

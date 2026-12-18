@@ -1,0 +1,14 @@
+# 제품 스키마 템플릿 (paths.products 한 건)
+- id: ""
+  product: ""
+  vendor: ""
+  category: ""
+  general: {}        # PACK.md "Intake 수집 항목"
+  technical: {}
+  registry: {}       # 모듈 이름: {display, records}
+  access: {}         # 모듈 이름: {status, ...}
+  evidence:
+    level: null
+    representative: null
+    key_studies: []
+  sources: []

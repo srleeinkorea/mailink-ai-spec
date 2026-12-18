@@ -1,0 +1,68 @@
+# 적용 사례: MAI-EVIDENCE HUB (maiLink 연동 의료 AI)
+# 기존 저장소의 실제 파일 위치에 맞춘 설정
+
+project:
+  name: MAI-EVIDENCE HUB
+  purpose: maiLink 연동 의료 AI 제품의 임상 근거와 기술 사양을 공개 자료로 정리
+  audience: [병원 의사결정자, 사내 영업·사업개발, 파트너사]
+  language: ko
+
+pack: medical-ai
+products_source: 사내 maiLink 연동 제품 목록 (공개 대상 25건)
+categories: [흉부, 유방, 심혈관, 신경, 안과, 근골격, 검진 데이터]
+
+modules:
+  registry: [MFDS, FDA, CE]
+  access: [NECA, HIRA]
+
+paths:
+  products: data/products.yaml
+  images: data/images.yaml
+  registry_records: data/mfds.yaml        # MFDS 원자료 (FDA·CE는 아래 registry에 함께)
+  registry: data/regulatory_official.json
+  access: data/neca_reports.yaml          # 급여는 data/reimbursement.yaml, data/hira_prices.json
+  evidence: data/biblio.yaml
+  trials: data/ctgov.json
+  figures: data/figures.json
+  appraisal: data/evidence.yaml           # 성능은 data/performance.yaml
+  sources_dir: ./                         # mfds/, fda/, hta/ 폴더
+  briefs: brief/
+  brief_data: brief/evidence.js             # 원문 대조 보정은 brief/evidence-verified.js
+  redraws: data/figure_redraw.json
+  decisions: docs/DECISIONS.md            # 신규 작성 예정
+  qa_report: docs/DESIGN_VALIDATION_{date}.md
+  review_fixes: data/review_fixes.yaml
+
+build:
+  command: python scripts/build.py
+  validate: [python scripts/validate_data.py, python scripts/test_knowledge.py]
+
+site:
+  stack: 정적 SPA (index.html) + YAML + Python 빌드 + GitHub Actions 검증
+  views: [overview, spec, detail, compare, about]
+  design_tokens: design-system.css
+  public_repo: srleeinkorea/mailink-ai-spec
+  internal_store: 비공개 저장소 (현재 brief/*-internal.html이 공개 저장소에 있음 → 이전 검토)
+
+style:
+  tone: {screen: "-습니다", internal_doc: "-함"}   # 화면 문체 / 내부 문서 문체
+  abbreviations: full_name    # 약어 옆에 정식 명칭 병기 (헌장 6장)
+
+brief:
+  reference: "493"            # 뇌출혈 브리프 (brief/493.html, brief/493-internal.html)
+  format: .evidence-kit/packs/medical-ai/BRIEF_FORMAT.md   # 493 공개용·내부용을 요소 단위로 정리
+  component: brief/product.html   # product.js + evidence.js + evidence-verified.js 데이터로 그림
+                                  # 주의(2026-12-17): 현재 공통 틀은 493 포맷과 다름 (Q&A·기능·허가 범위 장면 있음,
+                                  # Paper 배치·Limitations·발표자 메모 없음). 493 포맷으로 옮기는 작업 필요
+  views: [public, internal]   # 내부용 = ?view=internal
+  internal_public: true       # 현재 공개 저장소에 있음 (비판적 검토만, 영업 자료 없음)
+  live_url: https://srleeinkorea.github.io/mailink-ai-spec/#/
+
+deploy:
+  target: GitHub Pages
+  mode: auto                  # 이 저장소는 사용자 승인으로 자동 푸시 (2026-12-16)
+
+models: {judge: opus, worker: sonnet}
+batch_size: 4
+qa: {high_risk_fields: [대표 성능, 나라별 인증 표시값, 급여 단계], sample_rate: 0.2}
+update: {regular: monthly, adhoc: [신규 허가, 신규 고시, 급여 결정], apply: confirm}

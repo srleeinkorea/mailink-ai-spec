@@ -1,0 +1,77 @@
+# Evidence Hub 프로젝트 설정 템플릿
+# 프로젝트 루트에 복사해서 채운다. 모든 Agent가 이 파일을 읽는다.
+
+project:
+  name: ""                    # 사이트 이름
+  purpose: ""                 # 한 줄 목적
+  audience: []                # 누가 보는지
+  language: ko
+
+pack: medical-ai              # packs/ 아래 폴더 이름
+
+products_source: ""           # 제품 목록 위치 (파일 경로 또는 설명)
+categories: []
+
+modules:
+  registry: [MFDS, FDA, CE]   # packs/{pack}/modules/registry/ 의 파일 이름
+  access: [NECA, HIRA]        # packs/{pack}/modules/access/ 의 파일 이름
+
+# Agent가 쓰는 파일 위치. Agent 지시문은 이 이름(paths.xxx)만 참조한다.
+paths:
+  products: data/products.yaml
+  images: data/images.yaml
+  registry_records: data/registry/          # 모듈별 원자료
+  registry: data/registry.json              # Lead 판정 결과
+  access: data/access.yaml
+  evidence: data/evidence.yaml
+  trials: data/trials.json
+  figures: data/figures.json
+  appraisal: data/appraisal.yaml
+  sources_dir: sources/                     # 원문 PDF
+  briefs: brief/
+  brief_data: ""                            # 브리프 내용 데이터 (원문 대조 결과 포함)
+  redraws: ""                               # 새로 그린 도표 데이터
+  decisions: docs/DECISIONS.md
+  qa_report: docs/qa/
+  review_fixes: data/review_fixes.yaml
+
+build:
+  command: python scripts/build.py
+  validate: [python scripts/validate_data.py]
+
+site:
+  stack: 정적 사이트 + YAML 원본 + Python 빌드
+  views: [overview, spec, detail, compare, about]
+  design_tokens: design-system.css
+  public_repo: ""
+  internal_store: ""          # 내부 자료 위치 (공개 저장소와 분리)
+
+style:
+  tone: {screen: "-습니다", internal_doc: "-함"}   # 화면 문체 / 내부 문서 문체
+  abbreviations: full_name    # 약어 옆에 정식 명칭 병기 (헌장 6장)
+
+brief:                        # 근거 브리프 (장면 구성은 PACK.md "브리프 장면")
+  reference: ""               # 기준 제품 ID 또는 브리프 경로. 다른 제품은 이 디자인·흐름을 따름
+  format: ""                  # 기준 브리프를 요소 단위로 정리한 문서 (예: packs/{pack}/BRIEF_FORMAT.md)
+  component: ""               # 모든 제품이 함께 쓰는 브리프 틀 (예: brief/product.html)
+  views: [public, internal]   # 같은 틀에서 보기만 바꿈
+  internal_public: false      # true = 내부용(비판적 검토)을 공개 사이트에 둠. 영업·가격 자료는 항상 불가
+  live_url: ""                # 배포 후 반영 확인할 공개 주소
+
+deploy:
+  target: GitHub Pages
+  mode: confirm               # confirm = 배포 전 사용자 확인 / auto = 바로 배포
+
+models:                       # Agent 파일의 model 값과 맞춤
+  judge: opus                 # registry-lead, appraisal, qa
+  worker: sonnet              # 나머지
+batch_size: 4                 # Agent 하나에 맡길 제품 수
+
+qa:
+  high_risk_fields: []        # 비우면 PACK.md "QA 중요 항목" 사용
+  sample_rate: 0.2
+
+update:
+  regular: monthly            # 정기 재검색
+  adhoc: [신규 허가, 신규 고시, 급여 결정]
+  apply: confirm              # 변경 초안까지 자동, 반영은 확인 후
