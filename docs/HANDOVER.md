@@ -168,6 +168,7 @@ python -m http.server 8765
 | 위치 | 내용 |
 |---|---|
 | `prompts/case-study.html` | **사례 소개**: 프로젝트를 처음 보는 사람에게 설명하는 한 페이지 (왜·무엇·구조·과정·원칙·Heuron PD 사례·배운 점) |
+| `prompts/kickoff-guide.html` | **발표용** 프로젝트 시작 가이드 (6단계 순서, 현재 위치) — ←/→ 키로 넘김 |
 | `prompts/architecture.html` | 시스템 아키텍처·데이터 흐름도 (한 화면) |
 | `prompts/agent-architecture.html` | Agent 구성도 (브라우저로 열기) |
 | `prompts/ARCHITECTURE_PROMPT.md` | 흐름도 생성 프롬프트 (입력 정보만 채워 재사용) |
