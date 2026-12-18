@@ -172,6 +172,11 @@ python -m http.server 8765
 | `prompts/evidence-hub-kit/packs/medical-ai/BRIEF_FORMAT.md` | 493 기준 브리프 형식 |
 | `prompts/evidence-hub-kit/packs/medical-ai/BRIEF_REQUEST.md` | 브리프 제작 요청서 양식 |
 | `prompts/archive/` | 지시서 초안 v0.1·v0.2 (기록용) |
+| `.claude/agents/` | **설치된 실무 Agent 10개** (Claude Code 서브에이전트). Kit 원본에서 경로만 바꾼 복사본 |
+| `CLAUDE.md` | Orchestrator 규칙 (메인 세션이 총괄). 이 저장소에서 Claude Code를 열면 자동 적용 |
+| `project.config.yaml` | Agent가 읽는 프로젝트 설정 (경로, 모듈, 브리프 기준) |
+
+사용 예: 이 저장소에서 Claude Code를 열고 "project.config.yaml 기준으로 {제품 ID} 1단계 조사 시작해줘" 또는 `BRIEF_REQUEST.md`에 제품명·URL을 채워 붙여 넣음.
 
 ---
 
@@ -181,4 +186,3 @@ python -m http.server 8765
 - 493 형식으로 아직 만들지 않은 제품 브리프 (현재 493·508·768·820만 전용 브리프)
 - 508·768 브리프를 공통 생성기(`build_brief.py`) 데이터로 옮길지 검토
 - Heuron PD 허가(제허 25-368)의 성능 문서 입수, 논문 버전과 허가 버전 대응 확인
-- Agent Kit을 Claude Code에서 쓰도록 `.claude/agents/`에 설치

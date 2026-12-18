@@ -27,10 +27,11 @@ paths:
   appraisal: data/evidence.yaml           # 성능은 data/performance.yaml
   sources_dir: ./                         # mfds/, fda/, hta/ 폴더
   briefs: brief/
-  brief_data: brief/evidence.js             # 원문 대조 보정은 brief/evidence-verified.js
+  brief_data: brief/data/{id}.json        # 493 형식 브리프 데이터 → python scripts/build_brief.py {id}
   redraws: data/figure_redraw.json
   decisions: docs/DECISIONS.md            # 신규 작성 예정
   qa_report: docs/DESIGN_VALIDATION_{date}.md
+  handover: docs/HANDOVER.md
   review_fixes: data/review_fixes.yaml
 
 build:
@@ -40,9 +41,10 @@ build:
 site:
   stack: 정적 SPA (index.html) + YAML + Python 빌드 + GitHub Actions 검증
   views: [overview, spec, detail, compare, about]
-  design_tokens: design-system.css
+  design_tokens: kt.css
   public_repo: srleeinkorea/mailink-ai-spec
   internal_store: 비공개 저장소 (현재 brief/*-internal.html이 공개 저장소에 있음 → 이전 검토)
+  kit: prompts/evidence-hub-kit         # Agent Kit 위치 (.evidence-kit 대신)
 
 style:
   tone: {screen: "-습니다", internal_doc: "-함"}   # 화면 문체 / 내부 문서 문체
@@ -50,10 +52,11 @@ style:
 
 brief:
   reference: "493"            # 뇌출혈 브리프 (brief/493.html, brief/493-internal.html)
-  format: .evidence-kit/packs/medical-ai/BRIEF_FORMAT.md   # 493 공개용·내부용을 요소 단위로 정리
-  component: brief/product.html   # product.js + evidence.js + evidence-verified.js 데이터로 그림
-                                  # 주의(2026-12-17): 현재 공통 틀은 493 포맷과 다름 (Q&A·기능·허가 범위 장면 있음,
-                                  # Paper 배치·Limitations·발표자 메모 없음). 493 포맷으로 옮기는 작업 필요
+  format: prompts/evidence-hub-kit/packs/medical-ai/BRIEF_FORMAT.md   # 493 공개용·내부용을 요소 단위로 정리
+  component: scripts/build_brief.py   # brief/evidence-brief.css·js 공통 틀 + brief/data/{id}.json → {id}.html·{id}-internal.html
+  component_legacy: brief/product.html # 전용 브리프가 없는 제품의 기본 브리프 (493 형식 아님)
+  done: ["493", "508", "768", "820"]   # 전용 브리프 보유 (820이 공통 생성기 첫 적용)
+  register: deck.js KT_BRIEF           # 새 브리프는 여기에 {id}, '{id}i' 추가
   views: [public, internal]   # 내부용 = ?view=internal
   internal_public: true       # 현재 공개 저장소에 있음 (비판적 검토만, 영업 자료 없음)
   live_url: https://srleeinkorea.github.io/mailink-ai-spec/#/
