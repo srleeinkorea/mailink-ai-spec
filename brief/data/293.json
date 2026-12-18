@@ -1,0 +1,1104 @@
+{
+ "product": "CadAI-B for Breast",
+ "vendor": "빔웍스",
+ "category": "유방",
+ "lead": "유방 초음파 검사 중 실시간으로 유방암 의심 부위를 표시하고 악성 확률, BI-RADS 범주, 병변 크기를 제공해 의사의 진단 결정을 보조합니다.",
+ "version": "20261218-293",
+ "brief": {
+  "headline": "유방 초음파에서 악성이 의심되는 병변을<br>실시간으로 표시합니다",
+  "tags": [
+   "유방 초음파",
+   "의심 부위 히트맵",
+   "악성 확률 · BI-RADS 범주",
+   "판독 보조"
+  ],
+  "tiles": [
+   {
+    "value": "95.0",
+    "unit": "%",
+    "metric": "Sensitivity · AI 보조 판독",
+    "note": "무보조 85.3%, 판독자 15명·영상 1,000장 [[1]]",
+    "note_internal": "무보조 85.3% · 특이도는 79.3→76.5%로 감소 · 빔웍스 공저 [[1]]"
+   },
+   {
+    "value": "0.939",
+    "unit": "",
+    "metric": "AUC · AI 단독",
+    "note": "확증 임상 1,000장, 경력 전문의 3명과 차이 없음 [[2]]",
+    "note_internal": "NECA 보고서에 실린 제출 자료 요약 · [[1]]과 같은 영상 [[2]]"
+   },
+   {
+    "value": "100",
+    "unit": "%",
+    "metric": "Sensitivity · 실시간 사용",
+    "note": "특이도 52.6% · 전향 33명, 전문가 5명 31.6% [[4]]"
+   },
+   {
+    "value": "43.5",
+    "unit": "%",
+    "metric": "생검 감소 추정 · BI-RADS 4A",
+    "note": "유방촬영 무소견일 때만 · AI 단독 보류 시 암 30.8~38.5% 놓침 [[5]]"
+   }
+  ],
+  "ft": "제허 24-470호 · CadAI-B for Breast (모델 CadAI-B, v2.2.1) · 혁신의료기술 (보건복지부 고시 제2025-156호, 2025.9.1~2028.8.31) · 논문 6편과 공개 보고서 1건 · 확인 기준일 2026-12-18",
+  "image": {
+   "src": "../img/293.webp",
+   "alt": "CadAI-B 제품 화면",
+   "cap": "CadAI-B for Breast 제품 화면 (제조사 자료)"
+  }
+ },
+ "summary": {
+  "title": "판독 보조 · AI 단독 성능 · 생검 결정 · 제한적 결과",
+  "title_internal": "민감도는 올랐지만 비전문 판독자의 특이도가 낮아졌고, 모든 논문에 제조사 측 저자가 참여했습니다",
+  "groups": [
+   {
+    "name": "판독 보조 — 판독자가 AI 결과를 함께 볼 때",
+    "cls": "ok",
+    "rows": [
+     {
+      "ref": 1,
+      "label": "Park 2026",
+      "target": "국내 3개 기관 · 1,000장 · 판독자 15명",
+      "version": "미기재",
+      "result": "영상 단위 Sens. <b>85.3→95.0%</b> · AULROC 0.864→0.910",
+      "meaning": "비전문 직군에서도 암 놓침이 줄었습니다."
+     },
+     {
+      "ref": 3,
+      "label": "Kim 2026",
+      "target": "1개 기관 · 영상 285장 · 판독자 5명",
+      "version": "미기재",
+      "result": "비숙련자 AUC <b>0.809→0.911</b> · 숙련자 0.936→0.938",
+      "meaning": "이득은 비숙련자에 집중됐습니다."
+     },
+     {
+      "ref": 6,
+      "label": "Lee 2025",
+      "target": "우즈베키스탄 · 의료인 42명",
+      "version": "미기재",
+      "result": "교육 전→후 Sens. <b>66.5→88.7%</b> · AUC 0.664→0.684",
+      "meaning": "교육 도구로 쓴 연구입니다."
+     }
+    ]
+   },
+   {
+    "name": "AI 단독 성능",
+    "cls": "tm",
+    "rows": [
+     {
+      "ref": 2,
+      "label": "확증 임상 2024",
+      "target": "국내 3개 기관 · 1,000장",
+      "version": "CadAI-B",
+      "result": "영상 단위 AUC <b>0.939</b> · Sens. 0.96 · Spec. 0.80",
+      "meaning": "경력 전문의 3명과 차이가 없었습니다."
+     },
+     {
+      "ref": 4,
+      "label": "Lee 2025",
+      "target": "대만 1개 병원 · 전향 33명",
+      "version": "v1.0.0",
+      "result": "환자 단위 Sens. <b>100%</b> · Spec. 52.6% · AUC 0.835",
+      "meaning": "실시간 사용 가능성을 확인했습니다."
+     }
+    ]
+   },
+   {
+    "name": "워크플로우 — 생검 결정",
+    "cls": "ok",
+    "rows": [
+     {
+      "ref": 5,
+      "label": "Lee 2026",
+      "target": "1개 기관 · BI-RADS 4A 641건",
+      "version": "미기재",
+      "result": "병변 단위 생검 <b>43.5% 감소</b> · Sens. 100% (추정)",
+      "meaning": "유방촬영 무소견일 때만 해당합니다."
+     }
+    ]
+   },
+   {
+    "name": "효과가 확인되지 않았거나 제한적인 결과",
+    "cls": "wn",
+    "rows": [
+     {
+      "ref": 7,
+      "label": "Lee 2026b",
+      "target": "1개 기관 · BI-RADS 4 병변 110건",
+      "version": "미기재",
+      "result": "병변 단위 Sens. 81.3% · Spec. <b>53.8%</b>",
+      "meaning": "생검 대상 병변에서 위양성이 많았습니다."
+     },
+     {
+      "ref": 1,
+      "label": "Park 2026 · 직군별",
+      "target": "타과 의사 3명 · 방사선사 3명",
+      "version": "미기재",
+      "result": "Spec. <b>82.3→75.7%</b> · 81.7→76.7%",
+      "meaning": "AI 보조 후 위양성이 늘었습니다.",
+      "internal": true
+     },
+     {
+      "ref": 8,
+      "label": "FDA K260086",
+      "target": "미국 Dx 버전 · 797건 · 판독자 16명",
+      "version": "CadAI-B Dx",
+      "result": "AULROC <b>0.766→0.873</b> · Spec. 36.1→55.3%",
+      "meaning": "별도 품목입니다. 국내 근거로 쓰지 않습니다.",
+      "internal": true
+     }
+    ]
+   }
+  ],
+  "footer": "Sens. (Sensitivity, 민감도) · Spec. (Specificity, 특이도) · AUC (Area Under the Curve, 곡선 아래 면적) · AULROC (Area Under the Localization ROC curve, 위치까지 맞힌 ROC 곡선 아래 면적) · BI-RADS (Breast Imaging Reporting and Data System, 유방영상 판독 체계). 버전은 논문 표기 그대로입니다."
+ },
+ "how": {
+  "title": "초음파 화면을 실시간으로 받아 의심 부위를 표시하고 악성 가능성을 범주로 알려 줍니다",
+  "steps": [
+   [
+    "입력",
+    "유방 초음파 화면",
+    "초음파 장비 화면을 HDMI 등으로 받아 프레임마다 분석합니다 (태블릿 PC 구동)"
+   ],
+   [
+    "AI 분석",
+    "검출 + 감별 동시 수행",
+    "관심 영역을 사람이 지정하지 않아도 의심 부위를 찾고 악성 가능성을 계산합니다"
+   ],
+   [
+    "출력",
+    "히트맵 · 점수 · BI-RADS · 크기",
+    "악성 확률(0~100), AI BI-RADS 범주, 병변 장·단축 길이를 표시합니다"
+   ],
+   [
+    "의료진 활용",
+    "판독·생검 판단 보조",
+    "판독자가 영상과 임상 정보를 함께 보고 최종 범주를 정합니다"
+   ]
+  ],
+  "image": {
+   "src": "../img/viewer/beamworks-cadai-b-heatmap.jpg",
+   "alt": "CadAI-B 결과 화면 — 히트맵, 병변 크기, BI-RADS 범주",
+   "cap": "maiLink 연동 화면 — 의심 부위 히트맵, 병변 장·단축, BI-RADS 범주와 점수 (maiLink 캡처)"
+  },
+  "h3": "AI 결과를 어떻게 활용하나요?",
+  "outputs": [
+   [
+    "표시",
+    "악성이 의심되는 영역을 색 히트맵으로 겹쳐 보여 줍니다. 초당 약 30프레임을 분석합니다 [[4]]"
+   ],
+   [
+    "점수",
+    "악성 확률(CadAI-Score 0~100)과 이를 BI-RADS 1/2·3·4A·4B·4C·5로 맞춘 AI BI-RADS를 제시합니다 [[1]]"
+   ],
+   [
+    "크기·용어",
+    "병변 장·단축 크기와 BI-RADS 용어 표준(Lexicon) 정보를 표시합니다 (허가 사용목적 기재 기능) [[2]]"
+   ]
+  ],
+  "why": "유방 초음파는 방사선 없이 치밀유방의 암을 찾을 수 있지만, 검사자 경험에 따라 병변 검출과 판정이 크게 달라집니다 [[1]]. 국내 검사는 영상의학과 외 의사와 방사선사도 수행합니다. 기존 AI는 사용자가 관심 영역을 직접 지정해야 했고, 이 제품은 검출과 감별을 함께 자동으로 합니다 [[1]].",
+  "impact": "검사 중 놓치기 쉬운 의심 병변을 실시간으로 다시 확인하는 데 씁니다. AI BI-RADS는 판독자가 범주를 정할 때 참고하는 정보이며 진단을 확정하지 않습니다.",
+  "footer": "제허 24-470호 (2024-07-10) · CadAI-B for Breast · 모델 CadAI-B v2.2.1 · 사용목적: 초음파 영상에서 실시간으로 유방암 의심 부위를 검출·표시하고 악성 확률, BI-RADS 범주, Lexicon, 병변 크기를 출력해 의사의 진단 결정을 보조. 혁신의료기술(비급여) 고시 제2025-156호."
+ },
+ "papers": [
+  {
+   "kind": "Paper",
+   "tag": "Reader with AI",
+   "num": "95.0",
+   "unit": "%",
+   "lab": "판독자 15명 평균 Sensitivity (AI 보조)<br>무보조 85.3% · P&lt;0.001",
+   "bib": {
+    "journal": "Ultrasonography · 2026;45(4):342-350",
+    "title": "Effect of an annotation-free artificial intelligence system for simultaneous detection and diagnosis on breast ultrasonography",
+    "lines": [
+     "Park H, …, Kim WH, Kim J, Yoon JH · 세브란스병원 외 2개 병원",
+     "여성 801명 · 영상 1,000장 (악성 500 · 양성 250 · 정상 250)",
+     "CadAI-B for Breast · 2주 휴약 · 2026-04-01 온라인 게재"
+    ]
+   },
+   "h2": "AI를 함께 보면 판독자 민감도가 85.3% → 95.0%로 올랐습니다 [[1]]",
+   "charts": [
+    {
+     "type": "forest",
+     "title": "직군별 Sensitivity (%, 95% CI)",
+     "axis": [
+      70,
+      100,
+      [
+       70,
+       80,
+       90,
+       100
+      ]
+     ],
+     "legend": [
+      [
+       "rd",
+       "무보조"
+      ],
+      [
+       "ai",
+       "AI 보조"
+      ]
+     ],
+     "rows": [
+      {
+       "label": "영상의학과 6명",
+       "cls": "rd",
+       "v": 91.6,
+       "lo": 90.0,
+       "hi": 93.1,
+       "text": "91.6"
+      },
+      {
+       "label": "",
+       "cls": "ai",
+       "v": 95.7,
+       "lo": 94.3,
+       "hi": 97.0,
+       "text": "95.7 *"
+      },
+      {
+       "label": "외과 3명",
+       "cls": "rd",
+       "v": 85.3,
+       "lo": 83.2,
+       "hi": 87.3,
+       "text": "85.3"
+      },
+      {
+       "label": "",
+       "cls": "ai",
+       "v": 94.5,
+       "lo": 92.9,
+       "hi": 96.1,
+       "text": "94.5 *"
+      },
+      {
+       "label": "타과 의사 3명",
+       "cls": "rd",
+       "v": 76.8,
+       "lo": 74.2,
+       "hi": 79.4,
+       "text": "76.8"
+      },
+      {
+       "label": "",
+       "cls": "ai",
+       "v": 94.5,
+       "lo": 92.8,
+       "hi": 96.3,
+       "text": "94.5 *"
+      },
+      {
+       "label": "방사선사 3명",
+       "cls": "rd",
+       "v": 81.3,
+       "lo": 79.0,
+       "hi": 83.7,
+       "text": "81.3"
+      },
+      {
+       "label": "",
+       "cls": "ai",
+       "v": 94.5,
+       "lo": 93.0,
+       "hi": 96.1,
+       "text": "94.5 *"
+      }
+     ],
+     "cap": "* P&lt;0.001. 가로축은 70부터 시작합니다. 타과 의사 = 산부인과 2명·가정의학과 1명. Table 4 수치로 다시 그렸습니다."
+    }
+   ],
+   "tables": [
+    {
+     "head": [
+      "15명 평균",
+      "AI 미사용",
+      "AI 보조",
+      "AI 단독"
+     ],
+     "rows": [
+      [
+       "AULROC",
+       "0.864",
+       "<b>0.910</b>",
+       "0.909"
+      ],
+      [
+       "Sensitivity",
+       "85.3%",
+       "<b>95.0%</b>",
+       "94.2%"
+      ],
+      [
+       "Specificity",
+       "79.3%",
+       "76.5%",
+       "76.4%"
+      ],
+      [
+       "Accuracy",
+       "82.3%",
+       "<b>85.7%</b>",
+       "85.3%"
+      ]
+     ],
+     "hi": 1
+    }
+   ],
+   "meaning": "AI가 의심 부위와 범주를 함께 보여 주면 직군과 관계없이 암 놓침이 줄었습니다. 방사선사는 AULROC도 0.868에서 0.922로 유의하게 올랐습니다.",
+   "limit": "병변당 대표 정지영상 1장이고 악성이 50%인 판독 실험입니다. 전체 특이도는 79.3%에서 76.5%로 낮아졌고, 비종괴성 병변은 제외됐습니다.",
+   "limit_internal": "타과 의사(82.3→75.7%)와 방사선사(81.7→76.7%)의 특이도가 떨어졌습니다. 보조 판독 곡선이 AI 단독과 거의 같아 저자도 자동화 편향 가능성을 언급했습니다. 빔웍스 대표·기술책임자가 공저자입니다.",
+   "footer": "출처: Table 3·4, Results [[1]]. 같은 영상으로 한 확증 임상 요약은 Report 1. 그래프는 표 수치로 다시 그렸습니다."
+  },
+  {
+   "kind": "Paper",
+   "tag": "Reader experience",
+   "num": "0.911",
+   "unit": "",
+   "lab": "비숙련 판독자 AUC (AI 보조)<br>무보조 0.809 · P&lt;0.001",
+   "bib": {
+    "journal": "J Korean Soc Radiol · 2026;87(2):314-327",
+    "title": "Feasibility of Using an AI System for Breast Ultrasonography Interpretation According to Clinical Expertise: Results of a Pilot Study",
+    "lines": [
+     "Kim J, Han K, Kim KW, Kim WH, Kim J, Yoon JH · 건양대병원 자료",
+     "여성 141명 · 병변·정상 영상 285장 · 단일 장비",
+     "판독자 5명 (숙련 3 · 비숙련 2) · 2주 휴약"
+    ]
+   },
+   "h2": "비숙련 판독자 AUC가 0.809 → 0.911로 올랐고, 숙련자는 변화가 없었습니다 [[3]]",
+   "charts": [
+    {
+     "type": "forest",
+     "title": "판독자별 AUC (95% CI)",
+     "axis": [
+      0.65,
+      1.0,
+      [
+       0.7,
+       0.8,
+       0.9,
+       1.0
+      ]
+     ],
+     "legend": [
+      [
+       "rd",
+       "무보조"
+      ],
+      [
+       "ai",
+       "AI 보조"
+      ]
+     ],
+     "rows": [
+      {
+       "label": "R1 숙련",
+       "cls": "rd",
+       "v": 0.927,
+       "lo": 0.895,
+       "hi": 0.959,
+       "text": "0.927"
+      },
+      {
+       "label": "",
+       "cls": "ai",
+       "v": 0.934,
+       "lo": 0.904,
+       "hi": 0.964,
+       "text": "0.934"
+      },
+      {
+       "label": "R2 숙련",
+       "cls": "rd",
+       "v": 0.944,
+       "lo": 0.917,
+       "hi": 0.971,
+       "text": "0.944"
+      },
+      {
+       "label": "",
+       "cls": "ai",
+       "v": 0.946,
+       "lo": 0.919,
+       "hi": 0.973,
+       "text": "0.946"
+      },
+      {
+       "label": "R3 숙련",
+       "cls": "rd",
+       "v": 0.937,
+       "lo": 0.91,
+       "hi": 0.963,
+       "text": "0.937"
+      },
+      {
+       "label": "",
+       "cls": "ai",
+       "v": 0.933,
+       "lo": 0.904,
+       "hi": 0.963,
+       "text": "0.933"
+      },
+      {
+       "label": "R4 비숙련",
+       "cls": "rd",
+       "v": 0.753,
+       "lo": 0.699,
+       "hi": 0.807,
+       "text": "0.753"
+      },
+      {
+       "label": "",
+       "cls": "ai",
+       "v": 0.9,
+       "lo": 0.862,
+       "hi": 0.938,
+       "text": "0.900 *"
+      },
+      {
+       "label": "R5 비숙련",
+       "cls": "rd",
+       "v": 0.865,
+       "lo": 0.823,
+       "hi": 0.908,
+       "text": "0.865"
+      },
+      {
+       "label": "",
+       "cls": "ai",
+       "v": 0.922,
+       "lo": 0.889,
+       "hi": 0.956,
+       "text": "0.922 *"
+      }
+     ],
+     "cap": "* P&lt;0.01. 가로축은 0.65부터 시작합니다. AI 단독 AUC 0.916. Table 2 수치로 다시 그렸습니다."
+    }
+   ],
+   "tables": [
+    {
+     "head": [
+      "비숙련 2명",
+      "AI 미사용",
+      "AI 보조"
+     ],
+     "rows": [
+      [
+       "Sensitivity",
+       "67.9%",
+       "<b>87.5%</b>"
+      ],
+      [
+       "Specificity",
+       "82.1%",
+       "82.1%"
+      ],
+      [
+       "NPV",
+       "77.9%",
+       "<b>90.1%</b>"
+      ],
+      [
+       "Accuracy",
+       "76.1%",
+       "<b>84.4%</b>"
+      ]
+     ]
+    }
+   ],
+   "meaning": "유방 초음파 경력 1년 미만 판독자(산부인과 의사, 영상의학과 전공의)가 AI를 함께 보면 숙련자 수준의 AUC에 가까워졌습니다. 특이도는 유지됐습니다.",
+   "limit": "판독자 5명, 단일 장비 정지영상의 소규모 예비 연구입니다. 숙련자 3명은 AI 보조 효과가 없었습니다.",
+   "limit_internal": "초록의 비숙련 민감도 56.9%는 Table 3(67.9%)·NECA 보고서와 다릅니다. 표 값을 썼습니다. 빔웍스 임원 2명이 공저자입니다.",
+   "footer": "출처: Table 2·3, Results [[3]]. NPV (Negative Predictive Value, 음성예측도)."
+  },
+  {
+   "kind": "Paper",
+   "tag": "Real-time use",
+   "num": "100",
+   "unit": "%",
+   "lab": "실시간 악성 검출 Sensitivity (14/14)<br>Specificity 52.6% · 전문가 5명 31.6%",
+   "bib": {
+    "journal": "J Breast Cancer · 2025;28(3):206-214",
+    "title": "Efficacy of a Real-Time Artificial Intelligence Ultrasound System With Computer-Aided Detection and Diagnosis for Breast Cancer: A Feasibility Study",
+    "lines": [
+     "Lee J, Kim WH, Kim J, …, Cheng FT · 대만 신광병원",
+     "전향 33명 (악성 14 · 양성 17 · 정상 2) · 2023.8~12",
+     "CadAI-B v1.0.0 · 태블릿 PC · 전문가 5명 비교"
+    ]
+   },
+   "h2": "실제 검사 중 실시간으로 악성 14건을 모두 찾았고, 양성은 전문가보다 낮은 범주로 분류했습니다 [[4]]",
+   "charts": [
+    {
+     "type": "bars",
+     "title": "환자 단위 성능 (%)",
+     "max": 100,
+     "legend": [
+      [
+       "ai",
+       "CadAI-B"
+      ],
+      [
+       "rd",
+       "전문가 5명 평균"
+      ]
+     ],
+     "rows": [
+      {
+       "label": "Sensitivity",
+       "cls": "ai",
+       "v": 100,
+       "text": "100"
+      },
+      {
+       "label": "",
+       "cls": "rd",
+       "v": 98.6,
+       "text": "98.6"
+      },
+      {
+       "label": "Specificity",
+       "cls": "ai",
+       "v": 52.6,
+       "text": "52.6"
+      },
+      {
+       "label": "",
+       "cls": "rd",
+       "v": 31.6,
+       "text": "31.6"
+      },
+      {
+       "label": "Accuracy",
+       "cls": "ai",
+       "v": 72.7,
+       "text": "72.7"
+      },
+      {
+       "label": "",
+       "cls": "rd",
+       "v": 60.0,
+       "text": "60.0"
+      }
+     ],
+     "cap": "BI-RADS 4A 이상을 양성으로 본 값. 신뢰구간 미보고. Results 수치로 다시 그렸습니다."
+    }
+   ],
+   "tables": [
+    {
+     "head": [
+      "양성 병변 범주",
+      "CadAI-B",
+      "전문가 5명"
+     ],
+     "rows": [
+      [
+       "BI-RADS 1~3",
+       "<b>47.1%</b> (8/17)",
+       "25.9% (18/70)"
+      ],
+      [
+       "BI-RADS 4A 이상",
+       "52.9% (9/17)",
+       "74.1% (52/70)"
+      ],
+      [
+       "AUC",
+       "0.835",
+       "0.795"
+      ]
+     ]
+    }
+   ],
+   "meaning": "초음파 장비 화면을 태블릿 PC로 받아 실시간으로 쓰는 방식이 실제 검사에서 작동했습니다. 양성 병변을 전문가보다 낮은 범주로 분류해 불필요한 생검을 줄일 가능성을 보였습니다.",
+   "limit": "33명의 예비 연구이고 악성 비율이 42%로 높습니다. 전문가는 저장된 대표 영상 1장만 보고 판정해 실시간 조건이 같지 않았습니다.",
+   "limit_internal": "생검 감소는 측정하지 않은 가능성입니다. 양성 수가 본문 17명, 초록 비율(9건 50.0%)과 맞지 않습니다. 빔웍스 소속 2명이 공저자입니다.",
+   "footer": "출처: Results, Table 2 [[4]]. 유방외과·영상 전문 의사 1명이 GE·Toshiba 장비로 검사."
+  },
+  {
+   "kind": "Paper",
+   "tag": "Biopsy decision",
+   "num": "43.5",
+   "unit": "%",
+   "lab": "생검 감소 추정 (279/641건)<br>유방촬영 무소견 + AI BI-RADS 3 이하",
+   "bib": {
+    "journal": "J Ultrasound Med · 2026 (온라인)",
+    "title": "Defining the Clinical Indication for Real-Time Artificial Intelligence-Assisted Ultrasound in Breast Lesions with Low Suspicion of Malignancy",
+    "lines": [
+     "Lee J, Yang B, Kim WH, Kim J, … · 경북대·차의과대",
+     "BI-RADS 4A 병변 641건 (악성 26건) · 진공보조생검 등록자료",
+     "CadAI-B · 생검 전 실시간 재평가 · 2026-10-18 게재"
+    ]
+   },
+   "h2": "AI만으로 생검을 미루면 암을 놓쳤고, 유방촬영 무소견일 때만 생검을 43.5% 줄일 수 있었습니다 [[5]]",
+   "charts": [
+    {
+     "type": "bars",
+     "title": "생검 보류 전략별 놓친 악성 비율 (%)",
+     "max": 50,
+     "rows": [
+      {
+       "label": "AI BI-RADS 2 이하 보류",
+       "cls": "rd",
+       "v": 30.8,
+       "text": "30.8"
+      },
+      {
+       "label": "AI BI-RADS 3 이하 보류",
+       "cls": "rd",
+       "v": 38.5,
+       "text": "38.5"
+      },
+      {
+       "label": "유방촬영 무소견 + AI 3 이하",
+       "cls": "ai",
+       "v": 0,
+       "text": "0"
+      }
+     ],
+     "cap": "악성 26건 기준. 놓친 암은 대부분 DCIS (Ductal Carcinoma In Situ, 관상피내암). 초록 수치로 다시 그렸습니다."
+    }
+   ],
+   "tables": [
+    {
+     "head": [
+      "순차 전략",
+      "결과 (95% CI)"
+     ],
+     "rows": [
+      [
+       "생검 감소",
+       "<b>43.5%</b> (279/641)"
+      ],
+      [
+       "Sensitivity",
+       "100% (87.1~100)"
+      ],
+      [
+       "Specificity",
+       "45.4% (41.4~49.4)"
+      ],
+      [
+       "AI 재분류",
+       "BI-RADS 1~3: 289건 (45.1%)"
+      ]
+     ]
+    }
+   ],
+   "meaning": "생검 권고를 받은 BI-RADS 4A 병변 중 유방촬영에 의심 소견이 없는 경우에 한해, AI 평가로 생검을 줄일 수 있는 하위군을 고를 수 있다는 가설입니다.",
+   "limit": "AI 결과만으로 생검을 생략하는 것은 안전하지 않았습니다. 악성 26건의 단일기관 후향 분석이고 전략은 같은 자료에서 비교했습니다.",
+   "limit_internal": "초록만 확인했습니다. 저자들도 임상 적용 전 전향 다기관 검증이 필요하다고 밝혔습니다. 김원화·김재일 공저(초록 소속은 경북대만 표기).",
+   "footer": "출처: Abstract [[5]]. 전문 미확인."
+  },
+  {
+   "kind": "Report",
+   "tag": "확증 임상 · NECA",
+   "num": "0.939",
+   "unit": "",
+   "lab": "AI 단독 AUC (95% CI 0.926~0.952)<br>경력 전문의 3명 0.935~0.951",
+   "bib": {
+    "journal": "신의료기술평가보고서 PV-2025-7 · 한국보건의료연구원",
+    "title": "유방 초음파영상을 활용한 인공지능기반 유방암 진단 보조 — 확증 임상시험 결과보고서(2024) 요약",
+    "lines": [
+     "영상 1,000장 · 판독자 15명 (Paper 1과 같은 자료)",
+     "신청자 제출 확증 임상시험 결과 요약",
+     "혁신의료기술 고시 제2025-156호"
+    ]
+   },
+   "h2": "확증 임상에서 AI 보조 판독 AUC가 0.891 → 0.937로 올랐고, AI 단독은 0.939였습니다 [[2]]",
+   "charts": [
+    {
+     "type": "forest",
+     "title": "AUC (ROC, 95% CI)",
+     "axis": [
+      0.85,
+      1.0,
+      [
+       0.85,
+       0.9,
+       0.95,
+       1.0
+      ]
+     ],
+     "legend": [
+      [
+       "rd",
+       "판독자"
+      ],
+      [
+       "ai",
+       "AI 보조·단독"
+      ]
+     ],
+     "rows": [
+      {
+       "label": "15명 무보조",
+       "cls": "rd",
+       "v": 0.891,
+       "lo": 0.868,
+       "hi": 0.913,
+       "text": "0.891"
+      },
+      {
+       "label": "15명 AI 보조",
+       "cls": "ai",
+       "v": 0.937,
+       "lo": 0.924,
+       "hi": 0.95,
+       "text": "0.937 *"
+      },
+      {
+       "label": "AI 단독",
+       "cls": "ai",
+       "v": 0.939,
+       "lo": 0.926,
+       "hi": 0.952,
+       "text": "0.939"
+      }
+     ],
+     "cap": "* p&lt;0.001 (무보조 대비). 보고서 수치로 다시 그렸습니다. 가로축은 0.85부터 시작합니다."
+    }
+   ],
+   "tables": [
+    {
+     "head": [
+      "항목",
+      "결과",
+      "성격"
+     ],
+     "rows": [
+      [
+       "AI 보조 AUC",
+       "0.891 → <b>0.937</b>",
+       "임상시험 결과"
+      ],
+      [
+       "LROC",
+       "0.880 → 0.911",
+       "임상시험 결과"
+      ],
+      [
+       "AI 단독 검출",
+       "Sens. 0.96 · Spec. 0.80",
+       "임상시험 결과"
+      ],
+      [
+       "처리 시간",
+       "장당 0.02초",
+       "임상시험 결과"
+      ]
+     ]
+    }
+   ],
+   "meaning": "AI 단독 AUC 0.939는 경력 전문의 3명(0.935~0.951)과 유의한 차이가 없었습니다. 판독자 간 BI-RADS 일치도(kappa)는 0.27에서 0.43으로 올랐다고 신청자가 보고했습니다.",
+   "limit": "제조사가 제출한 임상시험 결과의 공개 요약이며 결과보고서 원문은 공개되지 않았습니다. 악성 50% 정지영상 판독 실험입니다.",
+   "limit_internal": "Paper 1과 같은 1,000장·15명 자료입니다(분석 지표만 ROC/LROC로 다름). 독립 근거 2건으로 세지 않습니다. kappa와 외부 2,679건 AUC 89.9~97.2%는 신청자 의견란 수치입니다.",
+   "footer": "출처: 한국보건의료연구원 PV-2025-7, 본문 11~12쪽(PDF 16~17쪽), 결론 PDF 24쪽 [[2]]."
+  }
+ ],
+ "limitations": {
+  "title": "비전문 판독자는 AI 보조 후 위양성이 늘었고, AI만으로 생검을 미루면 암을 놓쳤습니다",
+  "cols": [
+   {
+    "chart": {
+     "type": "forest",
+     "title": "AI 보조 후 떨어진 Specificity (%)",
+     "axis": [
+      70,
+      90,
+      [
+       70,
+       75,
+       80,
+       85,
+       90
+      ]
+     ],
+     "legend": [
+      [
+       "rd",
+       "무보조"
+      ],
+      [
+       "ai",
+       "AI 보조"
+      ]
+     ],
+     "rows": [
+      {
+       "label": "15명 전체",
+       "cls": "rd",
+       "v": 79.3,
+       "text": "79.3"
+      },
+      {
+       "label": "",
+       "cls": "ai",
+       "v": 76.5,
+       "text": "76.5"
+      },
+      {
+       "label": "타과 의사",
+       "cls": "rd",
+       "v": 82.3,
+       "text": "82.3"
+      },
+      {
+       "label": "",
+       "cls": "ai",
+       "v": 75.7,
+       "text": "75.7"
+      },
+      {
+       "label": "방사선사",
+       "cls": "rd",
+       "v": 81.7,
+       "text": "81.7"
+      },
+      {
+       "label": "",
+       "cls": "ai",
+       "v": 76.7,
+       "text": "76.7"
+      },
+      {
+       "label": "펠로십 없는 영상의학과",
+       "cls": "rd",
+       "v": 78.8,
+       "text": "78.8"
+      },
+      {
+       "label": "",
+       "cls": "ai",
+       "v": 75.3,
+       "text": "75.3"
+      }
+     ]
+    },
+    "src": "출처: [[1]] Table 4 (모두 P&lt;0.001)",
+    "lk": [
+     "AI 범주를 따라 올리는 경향.",
+     "보조 판독 곡선이 AI 단독과 거의 같았습니다 [[1]]."
+    ]
+   },
+   {
+    "chart": {
+     "type": "bars",
+     "title": "BI-RADS 4A 생검 보류 시 놓친 악성 (%)",
+     "max": 50,
+     "rows": [
+      {
+       "label": "AI 2 이하 보류",
+       "cls": "rd",
+       "v": 30.8,
+       "text": "30.8"
+      },
+      {
+       "label": "AI 3 이하 보류",
+       "cls": "rd",
+       "v": 38.5,
+       "text": "38.5"
+      },
+      {
+       "label": "유방촬영 무소견 + AI",
+       "cls": "ai",
+       "v": 0,
+       "text": "0"
+      }
+     ]
+    },
+    "src": "출처: [[5]] Abstract. 악성 26건 기준.",
+    "lk": [
+     "AI 음성으로 생검을 생략하지 않습니다.",
+     "놓친 암은 대부분 DCIS였습니다 [[5]]."
+    ]
+   },
+   {
+    "gaps": [
+     "실시간 사용 시 판독 보조 효과 — 판독 연구는 모두 정지영상 [[1]] [[3]]",
+     "검진 인구에서 암 발견율·생검 감소 — 전향 연구 없음",
+     "제조사와 무관한 연구진의 검증 — 모든 논문에 빔웍스 측 저자",
+     "허가 버전(v2.2.1)과 논문 버전 대응 — v1.0.0 외 대부분 미기재",
+     "비종괴성 병변·DCIS 성능 — 판독 연구에서 제외 또는 소수 [[1]] [[5]]",
+     "대만 실시간 연구는 33명 — 신뢰구간 미보고 [[4]]",
+     "환자 예후 개선 — 측정한 연구 없음"
+    ]
+   }
+  ]
+ },
+ "review": {
+  "title": "이해상충·같은 자료·별도 품목을 구분한 뒤 인용해야 합니다",
+  "rows": [
+   [
+    "이해상충",
+    "모든 논문에 김원화·김재일 공저, 대부분 소속에 빔웍스 표기 [[1]] [[4]] [[6]] [[7]]",
+    "제조사와 무관한 연구가 없습니다. 대외 자료에 '독립 검증'으로 쓰지 않습니다."
+   ],
+   [
+    "같은 자료",
+    "확증 임상(NECA 요약)과 Park 2026은 영상 1,000장·판독자 15명이 같음 [[1]] [[2]]",
+    "한 연구의 두 분석으로 셉니다. ROC 0.937과 LROC 0.910을 서로 다른 근거로 나열하지 않습니다."
+   ],
+   [
+    "버전",
+    "허가 v2.2.1, 대만 연구 v1.0.0, 나머지 논문은 버전 미기재 [[4]]",
+    "제조사에 연구별 버전 대응표를 요청합니다."
+   ],
+   [
+    "설계 편향",
+    "판독 연구는 악성 42~50% 정지영상, 대표 영상 1장 [[1]] [[3]]",
+    "실제 유병률에서 양성예측도는 더 낮습니다."
+   ],
+   [
+    "원문 수치 불일치",
+    "Kim 2026 초록 비숙련 민감도 56.9% vs Table 3 67.9% [[3]] · Lee 2025 양성 17명 vs 초록 9건(50.0%) [[4]]",
+    "인용할 때는 표 값을 씁니다."
+   ],
+   [
+    "별도 품목",
+    "FDA K260086은 미국 CadAI-B Dx 정지영상 시험(797건, AULROC 0.766→0.873) [[8]]",
+    "국내 실시간 버전의 근거로 쓰지 않습니다. 원문 PDF는 직접 대조하지 못했습니다."
+   ],
+   [
+    "신청자 주장",
+    "동영상 연구 병변 단위 민감도 95.3%·증례당 위양성 1.13개, 외부 2,679장 AUC 89.9~97.2% — NECA 보고서 신청자 의견 [[2]]",
+    "원 자료가 공개되지 않아 대외 자료에 옮기지 않습니다."
+   ]
+  ],
+  "footer": "검토 의견은 내부 판단이며 논문 내용이 아닙니다."
+ },
+ "clinical": {
+  "title": "검사 중 의심 병변을 다시 확인하는 데 쓰고, 생검 생략 근거로 쓰지 않습니다",
+  "use": [
+   [
+    "비전문 검사자의 판독 보조",
+    "타과 의사·방사선사·비숙련 판독자의 민감도가 크게 올랐습니다 [[1]] [[3]]"
+   ],
+   [
+    "검사 중 실시간 확인",
+    "실제 검사에서 악성 14건을 모두 표시했습니다 [[4]]"
+   ],
+   [
+    "BI-RADS 4A 범주 재검토",
+    "유방촬영 무소견일 때 생검 대상을 고르는 참고 정보가 될 수 있습니다 (가설 단계) [[5]]"
+   ]
+  ],
+  "caution": [
+   [
+    "위양성 증가",
+    "비전문 판독자는 AI 보조 후 특이도가 낮아져 불필요한 생검이 늘 수 있습니다 [[1]]"
+   ],
+   [
+    "AI 음성",
+    "AI만으로 생검을 미루면 악성의 30.8~38.5%를 놓쳤습니다 [[5]]"
+   ],
+   [
+    "숙련 판독자",
+    "숙련자는 AI 보조 효과가 확인되지 않았습니다 [[3]]"
+   ]
+  ],
+  "check": [
+   [
+    "유방촬영·이전 영상",
+    "유방촬영 의심 소견이 있으면 AI 범주와 관계없이 평가합니다"
+   ],
+   [
+    "여러 단면 스캔",
+    "AI 표시는 화면 단위입니다. 병변 전체를 직접 확인합니다"
+   ],
+   [
+    "조직검사",
+    "최종 진단은 병리로 확인합니다"
+   ]
+  ],
+  "note": "AI 결과만으로 유방암을 진단하거나 배제하지 않습니다.",
+  "footer": "사용목적: 유방암 진단 결정 보조 (제허 24-470호). 혁신의료기술(비급여) 고시 제2025-156호 — 사용자 영상의학과·외과(유방) 전문의, 대상 19세 이상 [[2]]."
+ },
+ "refs": [
+  {
+   "text": "Park H, Han K, Kim HW, Kim WH, Kim J, Yoon JH. Effect of an annotation-free artificial intelligence system for simultaneous detection and diagnosis on breast ultrasonography: a multireader, multicase study across diverse healthcare professionals. <i>Ultrasonography</i>. 2026;45(4):342-350.",
+   "url": "https://doi.org/10.14366/usg.26033",
+   "link": "doi:10.14366/usg.26033"
+  },
+  {
+   "text": "한국보건의료연구원. 유방 초음파영상을 활용한 인공지능기반 유방암 진단 보조. 신의료기술평가보고서 PV-2025-7. 2025. 확증 임상 요약 PDF 16~17쪽(본문 11~12쪽), 결론 PDF 24쪽.",
+   "url": "../hta/NECA_PV-2025-7.pdf#page=16",
+   "link": "hta/NECA_PV-2025-7.pdf"
+  },
+  {
+   "text": "Kim J, Han K, Kim KW, Kim WH, Kim J, Yoon JH. Feasibility of using an AI system for breast ultrasonography interpretation according to clinical expertise: results of a pilot study. <i>J Korean Soc Radiol</i>. 2026;87(2):314-327.",
+   "url": "https://doi.org/10.3348/jksr.2024.0144",
+   "link": "doi:10.3348/jksr.2024.0144"
+  },
+  {
+   "text": "Lee J, Kim WH, Kim J, et al. Efficacy of a real-time artificial intelligence ultrasound system with computer-aided detection and diagnosis for breast cancer: a feasibility study. <i>J Breast Cancer</i>. 2025;28(3):206-214.",
+   "url": "https://doi.org/10.4048/jbc.2024.0303",
+   "link": "doi:10.4048/jbc.2024.0303"
+  },
+  {
+   "text": "Lee J, Yang B, Kim WH, et al. Defining the clinical indication for real-time artificial intelligence-assisted ultrasound in breast lesions with low suspicion of malignancy. <i>J Ultrasound Med</i>. 2026.",
+   "url": "https://doi.org/10.1002/jum.70439",
+   "link": "doi:10.1002/jum.70439"
+  },
+  {
+   "text": "Lee S, Lee HS, Lee E, Kim WH, Kim J, Yoon JH. Improving breast ultrasonography education: the impact of AI-based decision support on the performance of non-specialist medical professionals. <i>Ultrasonography</i>. 2025;44(2):124-133.",
+   "url": "https://doi.org/10.14366/usg.24171",
+   "link": "doi:10.14366/usg.24171"
+  },
+  {
+   "text": "Lee J, Kim WH, Kim J, et al. Effect of a real-time artificial intelligence-assisted ultrasound system on BI-RADS C4 breast lesions based on breast density. <i>Cancers</i>. 2026;18(3):536.",
+   "url": "https://doi.org/10.3390/cancers18030536",
+   "link": "doi:10.3390/cancers18030536"
+  },
+  {
+   "text": "U.S. FDA. 510(k) Summary K260086, CadAI-B Dx (BeamWorks). 원문 PDF 미대조. 자료 확인일 2026-12-17.",
+   "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf26/K260086.pdf",
+   "link": "accessdata.fda.gov K260086"
+  }
+ ],
+ "refs_note": "그래프는 모두 논문·보고서 수치로 새로 그렸습니다. 표지 화면은 제조사 자료, How it works 화면은 maiLink 캡처입니다. 확인 기준일 2026-12-18.",
+ "notes": {
+  "Brief": {
+   "public": "CadAI-B는 초음파 검사 중 의심 부위를 실시간으로 표시하고 악성 확률과 BI-RADS 범주를 보여 줍니다. 판독 보조, AI 단독, 실시간 사용, 생검 결정 근거를 하나씩 봅니다.",
+   "internal": "타일 1과 2는 같은 1,000장 자료입니다. 타일 4는 유방촬영 무소견 조건의 사후 추정이며, AI만으로 보류하면 암을 놓친다는 점을 같이 말합니다."
+  },
+  "Evidence Summary": {
+   "public": "판독 보조 3편, AI 단독 2건, 생검 결정 1편입니다. BI-RADS 4 병변 연구는 특이도가 낮았습니다.",
+   "internal": "FDA K260086은 미국 Dx 별도 품목입니다. 모든 논문에 빔웍스 측 저자가 있습니다."
+  },
+  "How it works": {
+   "public": "검사자가 관심 영역을 지정하지 않아도 AI가 의심 부위를 찾고 범주를 계산합니다. 크기·Lexicon은 허가 사용목적에 있는 기능입니다."
+  },
+  "Paper 1": {
+   "public": "직군과 관계없이 민감도가 올랐습니다. 대신 전체 특이도는 2.8%p 낮아졌습니다.",
+   "internal": "타과 의사·방사선사의 특이도 하락과 자동화 편향을 언급합니다."
+  },
+  "Paper 2": {
+   "public": "비숙련자에서 이득이 컸고 숙련자는 변화가 없었습니다. 특이도는 유지됐습니다.",
+   "internal": "초록 56.9%는 오기로 보이며 표 값 67.9%를 씁니다."
+  },
+  "Paper 3": {
+   "public": "실제 검사 중 실시간으로 쓴 유일한 논문입니다. 33명 예비 연구라 수치보다 실행 가능성에 의미가 있습니다."
+  },
+  "Paper 4": {
+   "public": "AI만으로 생검을 미루는 것은 안전하지 않았다는 점이 핵심입니다. 43.5%는 유방촬영 무소견 조건의 추정입니다."
+  },
+  "Report 1": {
+   "public": "신청자가 제출한 확증 임상 요약입니다. AI 단독 AUC는 경력 전문의와 차이가 없었습니다.",
+   "internal": "Paper 1과 같은 자료라 독립 근거로 세지 않습니다."
+  },
+  "Limitations": {
+   "internal": "비전문 판독자의 위양성 증가와 AI 음성에 따른 생검 보류 위험을 강조합니다."
+  },
+  "Limitations 2": {
+   "internal": "버전 대응표와 제조사 무관 검증 계획을 제조사에 확인합니다."
+  },
+  "Clinical use": {
+   "public": "실시간 확인과 비전문 검사자 보조로 쓰고, 생검 생략 근거로는 쓰지 않습니다."
+  },
+  "References": {
+   "public": "그래프는 모두 수치로 다시 그렸습니다."
+  }
+ }
+}

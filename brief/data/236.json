@@ -1,0 +1,995 @@
+{
+ "product": "AVIEW CAC",
+ "vendor": "코어라인소프트",
+ "category": "심혈관",
+ "lead": "흉부 CT에서 관상동맥 석회화를 자동으로 찾아 혈관별·전체 Agatston 점수를 계산하고 위험 범주를 제시합니다.",
+ "version": "20261218-236",
+ "brief": {
+  "headline": "흉부 CT에서 관상동맥 석회화를 찾아<br>점수로 계산합니다",
+  "tags": [
+   "흉부 CT (비심전도동기 포함)",
+   "혈관별 석회화 표시",
+   "Agatston 점수·위험 범주",
+   "심혈관 위험 확인 보조"
+  ],
+  "tiles": [
+   {
+    "value": "0.992",
+    "unit": "",
+    "metric": "ICC · 수동 계측 대비",
+    "note": "비심전도동기 흉부 CT, 암 환자 913명 [[1]]"
+   },
+   {
+    "value": "95.2",
+    "unit": "%",
+    "metric": "같은 위험 범주 비율",
+    "note": "κ 0.946 · 869/913명 [[1]]"
+   },
+   {
+    "value": "2.33",
+    "unit": "",
+    "metric": "MACE HR · 점수 400 초과",
+    "note": "0점 대비 (95% CI 1.24–4.39) · 3,153명 [[2]]",
+    "note_internal": "1~400점 구간은 유의하지 않음 · 후향 코호트 [[2]]"
+   },
+   {
+    "value": "0.986",
+    "unit": "",
+    "metric": "ICC · 해외 핵의학 CT",
+    "note": "재분류 3.6% · 스위스 112스캔 [[3]]"
+   }
+  ],
+  "ft": "D 제허 21-554 · 3등급 · AVIEW CAC v2.0 · ICC (Intraclass Correlation Coefficient, 급내상관계수) · MACE (Major Adverse Cardiovascular Events, 주요 심혈관 사건) · HR (Hazard Ratio, 위험비)",
+  "image": {
+   "src": "../img/236.webp",
+   "alt": "AVIEW CAC 관상동맥 석회화 분석 화면",
+   "cap": "AVIEW CAC 관상동맥 석회화 분석 화면 예시 (제조사 자료)"
+  }
+ },
+ "summary": {
+  "title": "정량 일치도 · 예후 연관성 · 제한적인 결과",
+  "title_internal": "측정 일치도는 높지만 예후 근거는 400 초과 구간에 한정되고, 저선량·혈관별 측정에 오차가 있습니다",
+  "groups": [
+   {
+    "name": "정량 분석 성능 — 수동 계측과의 일치도",
+    "cls": "ok",
+    "rows": [
+     {
+      "ref": 1,
+      "label": "Choi 2022",
+      "target": "단일기관 · 암 환자 913명",
+      "version": "미기재",
+      "result": "환자 단위 ICC <b>0.992</b> · 범주 κ 0.946",
+      "meaning": "암 추적 CT로 위험 범주를 얻을 수 있습니다."
+     },
+     {
+      "ref": 3,
+      "label": "Sartoretti 2023",
+      "target": "스위스 · 56명 112스캔",
+      "version": "미기재 (클라우드)",
+      "result": "스캔 단위 ICC <b>0.986</b> · 재분류 3.6%",
+      "meaning": "핵의학 감쇠보정 CT에서도 일치했습니다."
+     },
+     {
+      "ref": 4,
+      "label": "Ledda 2025",
+      "target": "이탈리아 검진 · 327명",
+      "version": "미기재",
+      "result": "저선량 vs 초저선량 범주 일치 <b>84%</b> · κw 0.86",
+      "meaning": "선량이 달라도 범주가 대체로 같았습니다."
+     }
+    ]
+   },
+   {
+    "name": "환자 임상 결과 — 심혈관 사건과의 연관",
+    "cls": "tm",
+    "rows": [
+     {
+      "ref": 2,
+      "label": "Kim 2025",
+      "target": "2개 병원 · 대장암·위암 3,153명",
+      "version": "미기재",
+      "result": "점수 &gt;400 MACE HR <b>2.33</b> (1.24–4.39)",
+      "meaning": "400 초과에서 심혈관 사건이 많았습니다."
+     }
+    ]
+   },
+   {
+    "name": "효과가 확인되지 않았거나 제한적인 결과",
+    "cls": "wn",
+    "rows": [
+     {
+      "ref": 2,
+      "label": "Kim 2025 · 400 이하",
+      "target": "1~100점 · 101~400점",
+      "version": "미기재",
+      "result": "HR <b>1.43</b> (0.41–5.01) · <b>0.99</b> (0.48–2.04)",
+      "meaning": "단계적 위험 구분은 확인되지 않았습니다."
+     },
+     {
+      "ref": 5,
+      "label": "Cho 2025",
+      "target": "PET 관류검사 289명",
+      "version": "v1.1.42.6",
+      "result": "다변량 분석에서 예후 <b>독립 연관 없음</b>",
+      "meaning": "관류 저하와는 연관됐습니다 (31% vs 7%)."
+     },
+     {
+      "ref": 6,
+      "label": "IJROBP 2026 (초록)",
+      "target": "폐암 방사선치료 275명",
+      "version": "미기재",
+      "result": "300점 이상 MACE HR <b>1.98</b> (p=0.073)",
+      "meaning": "학회 초록, 전체에서 유의하지 않았습니다.",
+      "internal": true
+     }
+    ]
+   }
+  ],
+  "footer": "Agatston 점수 위험 범주: 0 · 1~100 · 101~400 · 400 초과. κw (weighted kappa, 가중 카파). PET (Positron Emission Tomography, 양전자방출단층촬영). 버전은 논문 표기 그대로입니다."
+ },
+ "how": {
+  "title": "흉부 CT에서 관상동맥 석회화를 찾아 혈관별 점수와 위험 범주를 보여 줍니다",
+  "steps": [
+   [
+    "입력",
+    "흉부 CT",
+    "석회화 CT, 일반 흉부 CT, 검진 저선량 CT 등 비조영 CT"
+   ],
+   [
+    "AI 분석",
+    "관상동맥 석회화 분할",
+    "좌주간지·좌전하행지·좌회선지·우관상동맥별 석회화 검출"
+   ],
+   [
+    "출력",
+    "Agatston 점수와 위험 범주",
+    "혈관별·전체 점수, 부피·질량 점수, 연령별 백분위"
+   ],
+   [
+    "의료진 활용",
+    "심혈관 위험 확인",
+    "점수가 높은 환자를 위험 관리·협진 대상으로 검토합니다"
+   ]
+  ],
+  "image": {
+   "src": "../img/236-g2.webp",
+   "alt": "AVIEW CAC 혈관별 석회화 표시와 Agatston 점수 표",
+   "cap": "혈관별 석회화 색 표시, Agatston 616점, 연령 백분위 그래프 예시. 제조사 자료"
+  },
+  "h3": "AI 결과를 어떻게 활용하나요?",
+  "outputs": [
+   [
+    "혈관별 표시",
+    "LM·LAD·LCX·RCA 석회화를 색으로 구분해 표시합니다 [[1]]"
+   ],
+   [
+    "점수",
+    "전체·혈관별 Agatston 점수와 위험 범주를 자동 계산합니다 [[1]]"
+   ],
+   [
+    "부가 정보",
+    "부피·질량 점수, 연령별 백분위, 혈관 나이 (제조사 안내 기능)"
+   ]
+  ],
+  "why": "관상동맥 석회화 점수는 심혈관 사건을 예측하는 영상 지표입니다. 암 추적이나 폐 검사로 찍는 흉부 CT에도 석회화가 보이지만, 폐 소견에 집중하는 판독에서 놓치기 쉽고 수기 계측은 시간이 걸립니다 [[1]].",
+  "impact": "이미 찍은 흉부 CT에서 추가 촬영 없이 석회화 점수를 얻어 심혈관 고위험 환자를 찾는 데 참고할 수 있습니다 [[1]] [[2]]. 점수 확인 후 치료를 바꿔 결과가 좋아지는지는 확인되지 않았습니다.",
+  "footer": "D 제허 21-554 (2021-07-02) · 3등급 심혈관영상검출·진단보조소프트웨어 · AVIEW CAC v2.0 · 사용목적: CT 영상에서 관상동맥석회화를 동반한 관상동맥죽상경화증 유무를 검출해 의료인의 진단결정 보조. 허가 성능 문서 공개 원문 미확보. LM·LAD·LCX·RCA (좌주간지·좌전하행지·좌회선지·우관상동맥)."
+ },
+ "papers": [
+  {
+   "kind": "Paper",
+   "tag": "정량 일치도 · 암 환자 CT",
+   "num": "0.992",
+   "unit": "",
+   "lab": "총 Agatston 점수 ICC (수동 계측 대비)<br>95% CI 0.991–0.993",
+   "bib": {
+    "journal": "Front Oncol · 2022;12:989250 · SCIE · CC BY 4.0",
+    "title": "Validation of deep learning-based fully automated coronary artery calcium scoring using non-ECG-gated chest CT in patients with cancer",
+    "lines": [
+     "Choi JH, Cha MJ, …, Chang JS · 중앙대병원 · 연세대",
+     "대장암·위암 913명 · 비조영 비심전도동기 흉부 CT",
+     "AVIEW CAC (버전 미기재) · 이해상충 없음 고지"
+    ]
+   },
+   "h2": "암 추적 흉부 CT에서 자동 점수가 수동 계측과 ICC 0.992로 일치했습니다 [[1]]",
+   "charts": [
+    {
+     "type": "forest",
+     "title": "ICC (95% CI)",
+     "axis": [
+      0.8,
+      1.0,
+      [
+       0.8,
+       0.85,
+       0.9,
+       0.95,
+       1.0
+      ]
+     ],
+     "rows": [
+      {
+       "label": "전체",
+       "cls": "ai",
+       "v": 0.992,
+       "lo": 0.991,
+       "hi": 0.993,
+       "text": "0.992"
+      },
+      {
+       "label": "좌주간지",
+       "cls": "ai",
+       "v": 0.863,
+       "lo": 0.844,
+       "hi": 0.88,
+       "text": "0.863"
+      },
+      {
+       "label": "좌전하행지",
+       "cls": "ai",
+       "v": 0.964,
+       "lo": 0.959,
+       "hi": 0.968,
+       "text": "0.964"
+      },
+      {
+       "label": "좌회선지",
+       "cls": "ai",
+       "v": 0.962,
+       "lo": 0.956,
+       "hi": 0.966,
+       "text": "0.962"
+      },
+      {
+       "label": "우관상동맥",
+       "cls": "ai",
+       "v": 0.98,
+       "lo": 0.978,
+       "hi": 0.983,
+       "text": "0.980"
+      }
+     ],
+     "cap": "가로축은 0.80부터 시작합니다. Table 2 수치로 다시 그렸습니다."
+    }
+   ],
+   "tables": [
+    {
+     "head": [
+      "수동 범주",
+      "같은 범주",
+      "인접 범주"
+     ],
+     "rows": [
+      [
+       "0점 (73명)",
+       "62",
+       "11"
+      ],
+      [
+       "1~100 (403명)",
+       "395",
+       "8"
+      ],
+      [
+       "101~400 (274명)",
+       "260",
+       "14"
+      ],
+      [
+       "400 초과 (163명)",
+       "152",
+       "9 · 2칸 차이 2"
+      ],
+      {
+       "cells": [
+        "전체",
+        "<b>869 (95.2%)</b>",
+        "42 (4.6%)"
+       ],
+       "hi": true
+      }
+     ]
+    }
+   ],
+   "meaning": "전이 확인용으로 이미 찍는 비심전도동기 흉부 CT에서 수작업 없이 석회화 점수와 위험 범주를 얻었습니다. 95.2%가 수동 계측과 같은 범주였습니다.",
+   "limit": "단일기관 후향 연구이고 심전도동기 석회화 CT를 기준으로 하지 않았습니다. 총점 Bland-Altman 95% 일치 한계가 −133.6~157.7로 넓어 개별 점수 차이가 있을 수 있습니다.",
+   "limit_internal": "불일치 병변 90개 중 40개가 위음성, 36개가 혈관 이름 오표기, 14개가 대동맥·판막 석회화 등 위양성이었습니다. 3 mm 절편 수가 본문(514)과 표(545)에서 다릅니다.",
+   "footer": "출처: Table 2·3·4, Fig. 2 [[1]] · 연구비 보건복지부 암관리 R&amp;D · <a href=\"https://doi.org/10.3389/fonc.2022.989250\" target=\"_blank\" rel=\"noopener\">doi:10.3389/fonc.2022.989250</a>"
+  },
+  {
+   "kind": "Paper",
+   "tag": "예후 · 심혈관 사건",
+   "num": "2.33",
+   "unit": "",
+   "lab": "MACE 위험비 (점수 400 초과 vs 0점)<br>95% CI 1.24–4.39",
+   "bib": {
+    "journal": "Circ Cardiovasc Qual Outcomes · 2025;18(7):e011656 · SCIE",
+    "title": "Association Between Automated Coronary Artery Calcium From Routine Chest Computed Tomography Scans and Cardiovascular Risk in Patients With Colorectal or Gastric Cancer",
+    "lines": [
+     "Kim S, Kim S, Cha MJ, …, You SC · 연세대 · 중앙대병원",
+     "대장암·위암 3,153명 · 2011~2019 · 평균 추적 4.1년",
+     "자동 점수 소프트웨어 (버전 미기재)"
+    ]
+   },
+   "h2": "자동 점수 400 초과 환자는 0점보다 주요 심혈관 사건 위험이 2.33배였습니다 [[2]]",
+   "charts": [
+    {
+     "type": "bars",
+     "title": "MACE 발생률 (1,000인년당)",
+     "max": 30,
+     "rows": [
+      {
+       "label": "0점",
+       "cls": "rd",
+       "v": 5.28,
+       "text": "5.28"
+      },
+      {
+       "label": "1~100",
+       "cls": "rd",
+       "v": 8.03,
+       "text": "8.03"
+      },
+      {
+       "label": "101~400",
+       "cls": "rd",
+       "v": 9.99,
+       "text": "9.99"
+      },
+      {
+       "label": "400 초과",
+       "cls": "ai",
+       "v": 29.14,
+       "text": "29.14"
+      }
+     ],
+     "cap": "환자 비율은 오른쪽 표에 있습니다. 초록 수치로 새로 그렸습니다."
+    },
+    {
+     "type": "forest",
+     "title": "보정 위험비 (0점 대비, 95% CI)",
+     "second": true,
+     "axis": [
+      0,
+      5,
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5
+      ]
+     ],
+     "ref": 1,
+     "rows": [
+      {
+       "label": "1~100",
+       "cls": "rd",
+       "v": 1.43,
+       "lo": 0.41,
+       "hi": 5.0,
+       "text": "1.43",
+       "ci": "0.41–5.01"
+      },
+      {
+       "label": "101~400",
+       "cls": "rd",
+       "v": 0.99,
+       "lo": 0.48,
+       "hi": 2.04,
+       "text": "0.99",
+       "ci": "0.48–2.04"
+      },
+      {
+       "label": "400 초과",
+       "cls": "ai",
+       "v": 2.33,
+       "lo": 1.24,
+       "hi": 4.39,
+       "text": "2.33",
+       "ci": "1.24–4.39"
+      }
+     ],
+     "cap": "진한 세로선은 위험비 1입니다. 1~100점 상한 5.01은 축 끝에서 잘렸습니다."
+    }
+   ],
+   "tables": [
+    {
+     "head": [
+      "점수 범주",
+      "환자 비율",
+      "보정 HR"
+     ],
+     "rows": [
+      [
+       "0점",
+       "36.3%",
+       "기준"
+      ],
+      [
+       "1~100",
+       "38.1%",
+       "1.43 (ns)"
+      ],
+      [
+       "101~400",
+       "14.1%",
+       "0.99 (ns)"
+      ],
+      {
+       "cells": [
+        "400 초과",
+        "11.5%",
+        "<b>2.33</b>"
+       ],
+       "hi": true
+      }
+     ]
+    }
+   ],
+   "meaning": "정기 흉부 CT에서 자동으로 계산한 석회화 점수가 실제 심혈관 사건과 연관됐습니다. 특히 400 초과 환자를 심혈관 위험 관리 대상으로 먼저 검토하는 근거가 됩니다.",
+   "limit": "후향 관찰 연구로 인과관계나 점수 확인 후 치료 변화의 효과는 평가하지 않았습니다. 400 이하 구간은 0점과 위험 차이가 유의하지 않았습니다. 대장암·위암 환자에 한정됩니다.",
+   "limit_internal": "초록에 제품명이 없고 evidence-verified 기준 AVIEW CAC로 확인됐습니다(본문 미재확인). Choi 2022와 저자(Cha MJ, Cho I, You SC)·기관이 겹쳐 대상자 일부 중복 가능성이 있습니다. 저자 1명이 헬스케어 기업 대표로 이해상충을 신고했습니다.",
+   "footer": "출처: Abstract [[2]] · Fine-Gray 경쟁위험 모형, 2개 기관 메타분석 · <a href=\"https://doi.org/10.1161/CIRCOUTCOMES.124.011656\" target=\"_blank\" rel=\"noopener\">doi:10.1161/CIRCOUTCOMES.124.011656</a>"
+  },
+  {
+   "kind": "Paper",
+   "tag": "정량 일치도 · 해외 핵의학 CT",
+   "num": "0.986",
+   "unit": "",
+   "lab": "CAC 점수 ICC (수동 계측 대비)<br>위험 범주 κ 0.977 · 재분류 3.6%",
+   "bib": {
+    "journal": "J Nucl Cardiol · 2023;30(1):313-320 · SCIE · CC BY 4.0",
+    "title": "Fully automated deep learning powered calcium scoring in patients undergoing myocardial perfusion imaging",
+    "lines": [
+     "Sartoretti T, …, Messerli M · 취리히대병원",
+     "SPECT 관류검사 56명 · 감쇠보정 CT 112스캔",
+     "AVIEW CAC 클라우드 · 재학습 없이 적용"
+    ]
+   },
+   "h2": "핵의학 검사용 저선량 CT에서도 자동 점수가 수동 계측과 ICC 0.986으로 일치했습니다 [[3]]",
+   "charts": [
+    {
+     "type": "forest",
+     "title": "ICC (95% CI)",
+     "axis": [
+      0.5,
+      1.0,
+      [
+       0.5,
+       0.6,
+       0.7,
+       0.8,
+       0.9,
+       1.0
+      ]
+     ],
+     "rows": [
+      {
+       "label": "전체",
+       "cls": "ai",
+       "v": 0.986,
+       "lo": 0.979,
+       "hi": 0.99,
+       "text": "0.986"
+      },
+      {
+       "label": "좌주간지",
+       "cls": "ai",
+       "v": 0.635,
+       "lo": 0.511,
+       "hi": 0.734,
+       "text": "0.635"
+      },
+      {
+       "label": "좌전하행지",
+       "cls": "ai",
+       "v": 0.95,
+       "lo": 0.928,
+       "hi": 0.965,
+       "text": "0.950"
+      },
+      {
+       "label": "좌회선지",
+       "cls": "ai",
+       "v": 0.928,
+       "lo": 0.897,
+       "hi": 0.95,
+       "text": "0.928"
+      },
+      {
+       "label": "우관상동맥",
+       "cls": "ai",
+       "v": 0.991,
+       "lo": 0.988,
+       "hi": 0.994,
+       "text": "0.991"
+      }
+     ],
+     "cap": "가로축은 0.5부터 시작합니다. Results 수치로 다시 그렸습니다."
+    }
+   ],
+   "tables": [
+    {
+     "head": [
+      "항목",
+      "결과"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "위험 범주 재분류",
+        "<b>4/112 (3.6%)</b>, 모두 1칸"
+       ],
+       "hi": true
+      },
+      [
+       "과대 분류 원인",
+       "대동맥판 석회화 2 · 잡음 1"
+      ],
+      [
+       "과소 분류 원인",
+       "좌회선지 석회화 누락 1"
+      ],
+      [
+       "처리 시간",
+       "63 ± 48초"
+      ]
+     ]
+    }
+   ],
+   "meaning": "제조사와 무관한 해외 기관에서 재학습 없이 적용해도 전체 점수가 수동 계측과 잘 일치했습니다. 심박수·잡음·BMI는 오차에 영향을 주지 않았습니다.",
+   "limit": "56명 단일기관, 단일 장비 연구입니다. 좌주간지 ICC는 0.635로 낮았습니다. 거의 모든 환자에게 석회화가 있어 0점 환자 성능은 평가가 어렵습니다.",
+   "footer": "출처: Results, Table 2·3 [[3]] · <a href=\"https://doi.org/10.1007/s12350-022-02940-7\" target=\"_blank\" rel=\"noopener\">doi:10.1007/s12350-022-02940-7</a>"
+  },
+  {
+   "kind": "Paper",
+   "tag": "정량 재현성 · 선량별",
+   "num": "84",
+   "unit": "%",
+   "lab": "저선량 vs 초저선량 CT 범주 일치<br>κw 0.86 (0.82–0.90) · 275/327명",
+   "bib": {
+    "journal": "Eur Radiol · 2025;35(7):3781-3787 · SCIE · CC BY 4.0",
+    "title": "Coronary calcium score and emphysema extent on different CT radiation dose protocols in lung cancer screening",
+    "lines": [
+     "Ledda RE, …, Pastorino U · 밀라노 국립암연구소 · 파르마대",
+     "폐암검진 327명 · 같은 호흡 정지 중 두 선량 촬영",
+     "AVIEW (코어라인소프트) · 버전 미기재"
+    ]
+   },
+   "h2": "초저선량 CT에서도 석회화 범주가 84% 같았지만 점수는 낮게 나오는 경향이 있었습니다 [[4]]",
+   "charts": [
+    {
+     "type": "bars",
+     "title": "저선량 범주가 초저선량에서 유지된 비율 (%)",
+     "rows": [
+      {
+       "label": "0~99",
+       "cls": "ai",
+       "v": 99.5,
+       "text": "99.5"
+      },
+      {
+       "label": "100~399",
+       "cls": "rd",
+       "v": 56.8,
+       "text": "56.8"
+      },
+      {
+       "label": "400 이상",
+       "cls": "rd",
+       "v": 71.2,
+       "text": "71.2"
+      }
+     ],
+     "cap": "저선량 기준 0~99 187명, 100~399 74명, 400 이상 66명. Table 1 수치로 새로 그렸습니다."
+    }
+   ],
+   "tables": [
+    {
+     "head": [
+      "지표",
+      "결과"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "범주 일치",
+        "<b>84%</b> · κw 0.86"
+       ],
+       "hi": true
+      },
+      [
+       "ICC",
+       "0.86 (0.79–0.90)"
+      ],
+      [
+       "Pearson r",
+       "0.96"
+      ],
+      [
+       "중앙값 점수",
+       "53.8 → 27.3"
+      ]
+     ]
+    }
+   ],
+   "meaning": "선량을 크게 낮춘 검진 CT에서도 석회화 범주가 대체로 유지돼, 폐암검진 CT로 심혈관 위험을 함께 확인할 가능성을 보여 줍니다.",
+   "limit": "초저선량에서 100~399점의 43.2%, 400 이상의 27.3%가 한 단계 낮게 분류됐습니다. 단일기관·단일 장비이며 수동 계측이나 심전도동기 CT와 비교하지 않았습니다.",
+   "footer": "출처: Table 1, Results [[4]] · <a href=\"https://doi.org/10.1007/s00330-024-11254-w\" target=\"_blank\" rel=\"noopener\">doi:10.1007/s00330-024-11254-w</a>"
+  },
+  {
+   "kind": "Paper",
+   "tag": "예후 · PET 관류",
+   "num": "31",
+   "unit": "%",
+   "lab": "관상동맥 혈류 저하 (AI 점수 &gt;10)<br>점수 ≤10은 7% · p&lt;0.001",
+   "bib": {
+    "journal": "Eur J Nucl Med Mol Imaging · 2025;52(3):1050-1059 · SCIE",
+    "title": "Coronary artery calcium measurement on attenuation correction computed tomography using artificial intelligence: correlation with coronary flow capacity and prognosis",
+    "lines": [
+     "Cho SG, …, Song HC · 전남대병원 · 서울아산병원",
+     "암모니아 PET 관류검사 289명 · 감쇠보정 CT",
+     "AVIEW CAC v1.1.42.6 · 정정문 있음"
+    ]
+   },
+   "h2": "AI 점수는 혈류 저하와 연관됐지만 다변량 분석에서 예후와 독립적 연관은 없었습니다 [[5]]",
+   "charts": [
+    {
+     "type": "bars",
+     "title": "AI 점수별 유병률 (%)",
+     "max": 40,
+     "legend": [
+      [
+       "ai",
+       "점수 >10"
+      ],
+      [
+       "rd",
+       "점수 ≤10"
+      ]
+     ],
+     "rows": [
+      {
+       "label": "혈류 저하",
+       "cls": "ai",
+       "v": 31,
+       "text": "31"
+      },
+      {
+       "label": "",
+       "cls": "rd",
+       "v": 7,
+       "text": "7"
+      },
+      {
+       "label": "유의한 허혈",
+       "cls": "ai",
+       "v": 20,
+       "text": "20"
+      },
+      {
+       "label": "",
+       "cls": "rd",
+       "v": 7,
+       "text": "7"
+      }
+     ],
+     "cap": "초록 수치로 새로 그렸습니다."
+    }
+   ],
+   "tables": [
+    {
+     "head": [
+      "항목",
+      "결과"
+     ],
+     "rows": [
+      [
+       "부하 혈류와 상관",
+       "ρ −0.363 (p&lt;0.001)"
+      ],
+      [
+       "MACE 발생",
+       "49명 (17%), 중앙 추적 284일"
+      ],
+      [
+       "MACE군 점수",
+       "중앙값 166 vs 56 (p=0.039)"
+      ],
+      {
+       "cells": [
+        "다변량 예후",
+        "<b>독립 연관 없음</b>"
+       ],
+       "hi": true
+      }
+     ]
+    }
+   ],
+   "meaning": "핵의학 검사 CT에서 계산한 석회화 점수가 PET 혈류 저하와 연관돼, 추가 정보를 줄 수 있음을 보여 줍니다.",
+   "limit": "예후 독립 연관은 확인되지 않았고 추적 기간이 짧습니다(중앙 284일). MACE에 입원·재관류술이 포함돼 넓게 정의됐습니다.",
+   "footer": "출처: Abstract [[5]] · 버전 v1.1.42.6은 내부 자료 기준(원문 미재확인) · <a href=\"https://doi.org/10.1007/s00259-024-06948-8\" target=\"_blank\" rel=\"noopener\">doi:10.1007/s00259-024-06948-8</a>"
+  }
+ ],
+ "limitations": {
+  "title": "전체 점수는 잘 맞지만 혈관별·저선량에서 오차가 있고, 예후 근거는 400 초과에 한정됩니다",
+  "cols": [
+   {
+    "table": {
+     "head": [
+      "불일치 병변 (90개)",
+      "수",
+      "비율"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "위음성 (놓친 석회화)",
+        "40",
+        "<b>44.4%</b>"
+       ],
+       "hi": true
+      },
+      [
+       "혈관 이름 오표기",
+       "36",
+       "40.0%"
+      ],
+      [
+       "대동맥·판막 석회화 오인",
+       "11",
+       "12.2%"
+      ],
+      [
+       "움직임 인공물",
+       "3",
+       "3.3%"
+      ]
+     ]
+    },
+    "src": "출처: Choi 2022 Table 4 [[1]]. 위음성은 좌회선지 15, 우관상동맥 16.",
+    "lk": [
+     "점수 0이어도 석회화가 없다고 단정하지 않습니다.",
+     "대동맥판 석회화가 점수에 섞여 범주가 올라간 예가 있습니다 [[3]]."
+    ]
+   },
+   {
+    "chart": {
+     "type": "forest",
+     "title": "혈관별 ICC가 가장 낮은 좌주간지",
+     "axis": [
+      0.5,
+      1.0,
+      [
+       0.5,
+       0.75,
+       1.0
+      ]
+     ],
+     "legend": [
+      [
+       "ai",
+       "좌주간지"
+      ],
+      [
+       "rd",
+       "전체 점수"
+      ]
+     ],
+     "rows": [
+      {
+       "label": "Choi 2022",
+       "cls": "ai",
+       "v": 0.863,
+       "lo": 0.844,
+       "hi": 0.88,
+       "text": "0.863"
+      },
+      {
+       "label": "",
+       "cls": "rd",
+       "v": 0.992,
+       "text": "0.992"
+      },
+      {
+       "label": "Sartoretti 2023",
+       "cls": "ai",
+       "v": 0.635,
+       "lo": 0.511,
+       "hi": 0.734,
+       "text": "0.635"
+      },
+      {
+       "label": "",
+       "cls": "rd",
+       "v": 0.986,
+       "text": "0.986"
+      }
+     ]
+    },
+    "src": "출처: [[1]] Table 2 · [[3]] Results",
+    "lk": [
+     "혈관별 점수는 전체 점수보다 신뢰도가 낮습니다.",
+     "좌전하행지 석회화를 좌주간지로 표기한 예가 35건이었습니다 [[1]]."
+    ]
+   },
+   {
+    "gaps": [
+     "심전도동기 석회화 CT와의 직접 비교 — 비동기 CT 연구 없음",
+     "점수 확인 후 치료 변화·결과 개선 — 평가한 연구 없음",
+     "400 이하 구간의 예후 구분 — 유의하지 않음 [[2]]",
+     "암 환자 외 일반 성인 예후 — 국내 근거 없음",
+     "허가 버전 v2.0 연구 — 버전 기재 논문은 v1.1.42.6뿐 [[5]]",
+     "절편 두께(5 mm 등)별 성능 — 공개 논문 근거 부족",
+     "신의료기술평가·급여 — 확인되지 않음"
+    ]
+   }
+  ]
+ },
+ "review": {
+  "title": "코호트 중복·버전·예후 해석 범위를 확인한 뒤 인용해야 합니다",
+  "rows": [
+   [
+    "같은 연구 그룹",
+    "Choi 2022(중앙대 2013~2015, 913명)와 Kim 2025(2개 병원 2011~2019, 3,153명)의 저자·기관 겹침 [[1]] [[2]]",
+    "대상자 중복 여부를 확인하기 전 독립 근거 2편으로 세지 않습니다."
+   ],
+   [
+    "이해상충",
+    "Choi 2022 이해상충 없음 고지. Kim 2025 저자 1명 헬스케어 기업 대표. 제조사 공저 논문은 없음 [[1]] [[2]]",
+    "제조사 무관 연구가 대부분이라 독립성은 비교적 좋습니다."
+   ],
+   [
+    "버전",
+    "논문 대부분 버전 미기재, Cho 2025 v1.1.42.6, 허가 v2.0 [[5]]",
+    "제조사에 버전 대응표를 요청합니다."
+   ],
+   [
+    "예후 해석",
+    "Kim 2025 400 초과만 유의, Cho 2025 다변량에서 독립 연관 없음, IJROBP 2026 초록 전체 비유의 (HR 1.98, p=0.073) [[2]] [[5]] [[6]]",
+    "'점수가 높을수록 단계적으로 위험'이라고 쓰지 않습니다."
+   ],
+   [
+    "저선량 과소평가",
+    "초저선량에서 100~399점 43.2%, 400 이상 27.3%가 한 단계 낮게 분류 [[4]]",
+    "검진 저선량 CT 점수는 경계값 근처에서 조심해 해석합니다."
+   ],
+   [
+    "제품 귀속",
+    "Kim 2025 초록에 제품명 없음, Ledda 2025 본문에 'AVIEW' 모듈명 없이 기재 [[2]] [[4]]",
+    "본문에서 AVIEW CAC 표기를 재확인합니다."
+   ],
+   [
+    "학위논문",
+    "연세대 학위논문(844명, ICC 0.982/0.969) 원문 링크 404",
+    "원문 재확보 전 인용하지 않습니다."
+   ]
+  ],
+  "footer": "검토 의견은 내부 판단이며 논문 내용이 아닙니다."
+ },
+ "clinical": {
+  "title": "심혈관 위험 확인 참고 도구로 활용, 최종 판단은 의료진",
+  "use": [
+   [
+    "암 추적 흉부 CT",
+    "이미 찍은 CT에서 석회화 점수와 위험 범주를 얻을 수 있습니다 [[1]]"
+   ],
+   [
+    "고위험 환자 선별",
+    "점수 400 초과는 심혈관 사건 위험 증가와 연관됐습니다 [[2]]"
+   ],
+   [
+    "핵의학 검사 CT",
+    "감쇠보정 CT에서도 수동 계측과 일치했습니다 [[3]] [[5]]"
+   ]
+  ],
+  "caution": [
+   [
+    "점수 0이어도 배제 안 됨",
+    "놓친 석회화가 불일치 병변의 44%였습니다 [[1]]"
+   ],
+   [
+    "대동맥판 석회화",
+    "대동맥·판막 석회화가 점수에 섞일 수 있습니다 [[1]] [[3]]"
+   ],
+   [
+    "저선량 CT",
+    "초저선량에서는 점수가 낮게 나오는 경향이 있었습니다 [[4]]"
+   ]
+  ],
+  "check": [
+   [
+    "심혈관 위험 요인",
+    "혈압·지질·당뇨·흡연과 함께 판단합니다"
+   ],
+   [
+    "영상 확인",
+    "점수가 임상과 맞지 않으면 석회화 위치를 직접 확인합니다"
+   ],
+   [
+    "추가 검사",
+    "필요 시 심전도동기 석회화 CT나 순환기 협진을 고려합니다"
+   ]
+  ],
+  "note": "AI 결과만으로 관상동맥질환을 진단하지 않습니다.",
+  "footer": "제안의 근거: 논문이며 진료지침이 아닙니다. 사용목적: 관상동맥죽상경화증 유무 검출로 의료인의 진단결정 보조 (D 제허 21-554)."
+ },
+ "refs": [
+  {
+   "text": "Choi JH, Cha MJ, Cho I, et al. Validation of deep learning-based fully automated coronary artery calcium scoring using non-ECG-gated chest CT in patients with cancer. <i>Front Oncol</i>. 2022;12:989250.",
+   "url": "https://doi.org/10.3389/fonc.2022.989250",
+   "link": "doi:10.3389/fonc.2022.989250"
+  },
+  {
+   "text": "Kim S, Kim S, Cha MJ, et al. Association between automated coronary artery calcium from routine chest computed tomography scans and cardiovascular risk in patients with colorectal or gastric cancer. <i>Circ Cardiovasc Qual Outcomes</i>. 2025;18(7):e011656.",
+   "url": "https://doi.org/10.1161/CIRCOUTCOMES.124.011656",
+   "link": "doi:10.1161/CIRCOUTCOMES.124.011656"
+  },
+  {
+   "text": "Sartoretti T, Gennari AG, Sartoretti E, et al. Fully automated deep learning powered calcium scoring in patients undergoing myocardial perfusion imaging. <i>J Nucl Cardiol</i>. 2023;30(1):313-320.",
+   "url": "https://doi.org/10.1007/s12350-022-02940-7",
+   "link": "doi:10.1007/s12350-022-02940-7"
+  },
+  {
+   "text": "Ledda RE, Milanese G, Balbi M, et al. Coronary calcium score and emphysema extent on different CT radiation dose protocols in lung cancer screening. <i>Eur Radiol</i>. 2025;35(7):3781-3787.",
+   "url": "https://doi.org/10.1007/s00330-024-11254-w",
+   "link": "doi:10.1007/s00330-024-11254-w"
+  },
+  {
+   "text": "Cho SG, Lee JE, Cho KH, et al. Coronary artery calcium measurement on attenuation correction computed tomography using artificial intelligence: correlation with coronary flow capacity and prognosis. <i>Eur J Nucl Med Mol Imaging</i>. 2025;52(3):1050-1059.",
+   "url": "https://doi.org/10.1007/s00259-024-06948-8",
+   "link": "doi:10.1007/s00259-024-06948-8"
+  },
+  {
+   "text": "Coronary artery calcifications and major adverse cardiac events after radiation therapy for locally-advanced non-small cell lung cancer (ASTRO 2026 학회 초록). <i>Int J Radiat Oncol Biol Phys</i>. 2026.",
+   "url": "https://doi.org/10.1016/j.ijrobp.2026.06.469",
+   "link": "doi:10.1016/j.ijrobp.2026.06.469"
+  }
+ ],
+ "refs_note": "그림: 그래프는 모두 논문 수치로 새로 그렸습니다. 제품 화면은 제조사 자료입니다. 확인 기준일 2026-12-18.",
+ "notes": {
+  "Brief": {
+   "public": "AVIEW CAC는 흉부 CT에서 관상동맥 석회화 점수를 자동 계산합니다. 근거는 수동 계측과의 일치도 연구와 심혈관 사건 연관 연구입니다.",
+   "internal": "HR 2.33은 400 초과 구간만의 결과입니다. 400 이하 구간은 유의하지 않았습니다."
+  },
+  "Evidence Summary": {
+   "public": "정량 일치도 3편, 예후 연관 1편, 제한적인 결과 2건입니다.",
+   "internal": "Choi 2022와 Kim 2025는 같은 연구 그룹입니다. IJROBP 초록은 내부 참고용입니다."
+  },
+  "How it works": {
+   "public": "허가 사용목적은 관상동맥석회화 동반 죽상경화증 유무 검출 보조입니다. 혈관 나이와 연령 백분위는 제조사 안내 기능입니다."
+  },
+  "Paper 1": {
+   "public": "기준은 숙련 방사선사 2명의 수동 Agatston 계측입니다(판독자 간 ICC 0.999). 절편 두께는 2.5~5 mm였습니다.",
+   "internal": "불일치 병변 원인 분석을 Limitations에 옮겼습니다."
+  },
+  "Paper 2": {
+   "public": "경쟁위험 모형으로 보정했고 2개 기관 결과를 메타분석으로 합쳤습니다.",
+   "internal": "제품 귀속은 evidence-verified 값을 따랐습니다."
+  },
+  "Paper 3": {
+   "public": "제조사와 무관한 스위스 연구이며 같은 환자를 두 번 촬영해 재현성도 보았습니다."
+  },
+  "Paper 4": {
+   "public": "폐암검진 저선량·초저선량 CT를 같은 호흡 정지 중 촬영해 비교했습니다."
+  },
+  "Paper 5": {
+   "public": "혈류 저하와는 연관됐지만 예후 독립 인자는 아니었습니다."
+  },
+  "Limitations": {
+   "internal": "점수 0과 혈관별 점수 해석에 주의합니다."
+  },
+  "Limitations 2": {
+   "internal": "코호트 중복과 버전 대응표를 확인합니다."
+  },
+  "Clinical use": {
+   "public": "이미 찍은 CT로 심혈관 위험을 확인하는 참고 도구입니다."
+  },
+  "References": {
+   "public": "그래프는 모두 새로 그렸습니다."
+  }
+ }
+}

@@ -1,0 +1,1047 @@
+{
+ "product": "Lunit INSIGHT MMG",
+ "vendor": "루닛",
+ "category": "유방",
+ "lead": "2D 유방촬영에서 유방암이 의심되는 위치를 표시하고, 병변별 악성 가능성을 이상 점수(0~100)로 알려 판독의의 진단을 보조합니다.",
+ "version": "20261218-854",
+ "brief": {
+  "headline": "유방촬영에서 유방암이 의심되는 위치를<br>점수와 함께 표시합니다",
+  "tags": [
+   "2D 유방촬영 4방향",
+   "의심 부위 윤곽·히트맵",
+   "병변별 이상 점수",
+   "검진 판독 보조"
+  ],
+  "tiles": [
+   {
+    "value": "5.70",
+    "unit": "‰",
+    "metric": "암 발견율 · AI 보조",
+    "note": "AI 없이 5.01‰, 재소환율 차이 없음 · 국내 전향 24,543명 [[1]]"
+   },
+   {
+    "value": "1.04",
+    "unit": "",
+    "metric": "암 발견 상대비 · 판독의 1명+AI",
+    "note": "판독의 2명 대비 261 vs 250건 · 스웨덴 전향 55,581명 [[2]]",
+    "note_internal": "판독의 2명 대비 261 vs 250건 · 비열등 · Lunit 연구비 일부 지원 [[2]]"
+   },
+   {
+    "value": "53.9",
+    "unit": "%",
+    "metric": "특이도 · AI 보조",
+    "note": "AI 없이 41.9%, 민감도 차이 없음 · 재소환 793명 모의 판독 [[3]]"
+   },
+   {
+    "value": "0.903",
+    "unit": "",
+    "metric": "AUROC · AI 단독",
+    "note": "민감도 85.7% · 특이도 75.6% · 미국 2,412건 [[5]]",
+    "note_internal": "민감도 85.7% · 특이도 75.6% · 제조사 제출 FDA 510(k) 시험 [[5]]"
+   }
+  ],
+  "ft": "D 제허 19-493 (2019-07-29) · Lunit INSIGHT MMG (v1.1, v1.1.8.x~v1.1.10.x) · 평가유예 신의료기술 대상 · ‰ = 검진 1,000건당",
+  "image": {
+   "src": "../img/854.webp",
+   "alt": "Lunit INSIGHT MMG 유방촬영 분석 화면",
+   "cap": "Lunit INSIGHT MMG 분석 화면 예시 (제조사 자료)"
+  }
+ },
+ "summary": {
+  "title": "판독 보조 · 이중 판독 대체 · AI 단독 성능",
+  "title_internal": "국내외 전향 검진 근거가 있지만, 비전문 판독의는 재소환이 늘었고 AI가 놓친 암도 있었습니다",
+  "groups": [
+   {
+    "name": "판독 정확도 향상 — 판독의가 AI 결과를 함께 볼 때",
+    "cls": "ok",
+    "rows": [
+     {
+      "ref": 1,
+      "label": "Chang 2025",
+      "target": "국내 6개 병원 · 24,543명 (전향)",
+      "version": "v1.1.7.1",
+      "result": "암 발견율 <b>5.01→5.70‰</b> · 재소환율 4.48→4.53%",
+      "meaning": "재소환을 늘리지 않고 암을 더 찾았습니다."
+     },
+     {
+      "ref": 3,
+      "label": "Kim 2022",
+      "target": "검진센터 2곳 · 재소환 793명",
+      "version": "v1.1.4.1",
+      "result": "AUC <b>0.79→0.89</b> · 특이도 41.9→53.9%",
+      "meaning": "암이 아닌 재소환을 줄였습니다."
+     },
+     {
+      "ref": 4,
+      "label": "Lee 2022",
+      "target": "1개 병원 · 200명 · 판독의 10명",
+      "version": "미기재",
+      "result": "AUROC 전문의 <b>0.813→0.884</b> · 일반 0.684→0.833",
+      "meaning": "경험과 관계없이 정확도가 올랐습니다."
+     }
+    ]
+   },
+   {
+    "name": "AI 단독 성능",
+    "cls": "tm",
+    "rows": [
+     {
+      "ref": 5,
+      "label": "FDA K211678",
+      "target": "미국 검진 유방촬영 2,412건",
+      "version": "미기재",
+      "result": "AUROC <b>0.903</b> · 민감도 85.7% · 특이도 75.6%",
+      "meaning": "개발 자료와 독립된 허가 시험입니다."
+     },
+     {
+      "ref": 7,
+      "label": "Kwon 2024",
+      "target": "국내 1개 기관 · 89,855명",
+      "version": "미기재",
+      "result": "특이도 <b>93.0%</b> vs 판독의 77.6% · 민감도 67.1 vs 69.9%",
+      "meaning": "민감도는 판독의와 차이 없었습니다.",
+      "internal": true
+     }
+    ]
+   },
+   {
+    "name": "워크플로우 개선 — 이중 판독 대체",
+    "cls": "ok",
+    "rows": [
+     {
+      "ref": 2,
+      "label": "Dembrower 2023",
+      "target": "스웨덴 1개 병원 · 55,581명 (전향)",
+      "version": "미기재",
+      "result": "판독의 1명+AI 암 발견 상대비 <b>1.04</b> (1.00–1.09)",
+      "meaning": "두 번째 판독의를 AI로 바꿔도 비열등했습니다."
+     }
+    ]
+   },
+   {
+    "name": "효과가 확인되지 않았거나 제한적인 결과",
+    "cls": "wn",
+    "rows": [
+     {
+      "ref": 1,
+      "label": "Chang 2025 · 일반 영상의",
+      "target": "일반 영상의학과 5명 모의 판독",
+      "version": "v1.1.7.1",
+      "result": "재소환율 <b>6.31→6.89%</b> (p&lt;0.001)",
+      "meaning": "암 발견은 늘었지만 재소환도 늘었습니다."
+     },
+     {
+      "ref": 6,
+      "label": "Chang 2026",
+      "target": "AI-STREAM 암 148건",
+      "version": "v1.1.7.1",
+      "result": "판독의가 찾은 암 중 AI 놓침 <b>8.1%</b> (12/148)",
+      "meaning": "AI 음성이어도 암을 배제할 수 없습니다.",
+      "internal": true
+     }
+    ]
+   }
+  ],
+  "footer": "‰: 검진 1,000건당 · AUC/AUROC (Area Under the ROC Curve, 수신자 조작 특성 곡선 아래 면적) · 일반 영상의: 유방영상 비전문 영상의학과 의사. 버전은 논문 표기 그대로이며 Kim 2022 버전은 원문 대조 자료(evidence-verified) 기준입니다."
+ },
+ "how": {
+  "title": "4방향 유방촬영에서 의심 병변을 찾아 위치와 이상 점수를 표시합니다",
+  "steps": [
+   [
+    "입력",
+    "2D 유방촬영 4방향",
+    "좌·우 CC (Craniocaudal, 두미 방향)와 MLO (Mediolateral Oblique, 내외사위 방향) 영상"
+   ],
+   [
+    "AI 분석",
+    "유방암 의심 병변 검출",
+    "종괴·석회화·구조 왜곡 등 의심 부위를 찾고 병변마다 악성 가능성을 계산합니다"
+   ],
+   [
+    "출력",
+    "위치 + 이상 점수",
+    "윤곽선·히트맵과 병변별 이상 점수(0~100), 유방 밀도 등급"
+   ],
+   [
+    "의료진 활용",
+    "검진 판독 보조",
+    "판독의가 먼저 판독한 뒤 AI 표시를 확인해 재소환 여부를 정합니다"
+   ]
+  ],
+  "image": {
+   "src": "../img/viewer/lunit-mmg-combined.jpg",
+   "alt": "maiLink에 표시된 Lunit INSIGHT MMG 결과 화면",
+   "cap": "maiLink 연동 화면 — 유방암 의심 병변 위치와 점수 (2026-12-15 캡처, 현재 연동 버전 화면)"
+  },
+  "h3": "AI 결과를 어떻게 활용하나요?",
+  "outputs": [
+   [
+    "위치 표시",
+    "의심 병변을 윤곽선 또는 히트맵으로 표시합니다. 연구에서는 점수 10 이상을 양성으로 보았습니다 [[1]]"
+   ],
+   [
+    "이상 점수",
+    "악성 병변이 있을 가능성(0~100)입니다. 중증도나 병기를 뜻하지 않습니다 [[8]]"
+   ],
+   [
+    "부가 기능",
+    "유방 밀도 등급(A~D), 이전 검사 비교(CPC), 판독문 자동 생성 — 허가 성능 문서 기재 기능 [[8]]"
+   ]
+  ],
+  "why": "유방촬영은 겹친 유선 조직 때문에 작은 암이나 비대칭 소견을 놓치기 쉽고, 치밀유방에서는 더 어렵습니다. 유럽은 판독의 2명이 읽는 이중 판독이 표준이지만 국내 검진은 판독의 1명이 읽는 단일 판독이 주입니다 [[1]] [[2]].",
+  "impact": "판독의가 먼저 읽은 뒤 AI 표시로 놓친 부위를 다시 확인하는 두 번째 눈 역할입니다. 재소환·생검 여부는 판독의가 정합니다.",
+  "footer": "D 제허 19-493 (2019-07-29) · 3등급 유방암영상검출·진단보조소프트웨어 · 사용목적: 유방촬영술 영상에서 유방암 의심 부위를 검출해 위치를 표시하고 악성 병변 존재 가능성을 값으로 나타내어 판독의의 진단을 보조. 평가유예 신의료기술 (보건복지부 고시 제2024-166호, 일부개정 제2026-48호) [[9]]."
+ },
+ "papers": [
+  {
+   "kind": "Paper",
+   "tag": "판독 보조 · 국내 검진",
+   "num": "5.70",
+   "unit": "‰",
+   "lab": "유방 전문의 암 발견율 (AI 보조)<br>AI 없이 5.01‰ · p&lt;0.001",
+   "bib": {
+    "journal": "Nat Commun · 2025",
+    "title": "Artificial intelligence for breast cancer screening in mammography (AI-STREAM): preliminary analysis of a prospective multicenter cohort study",
+    "lines": [
+     "Chang YW, et al. · 국내 6개 대학병원",
+     "국가검진 24,543명 · 검진 발견암 140건 · 1년 추적",
+     "Lunit INSIGHT MMG v1.1.7.1 · NCT05024591 · CC BY 4.0"
+    ]
+   },
+   "h2": "국내 단일 판독 검진에서 AI를 함께 보면 암 발견율이 5.01‰ → 5.70‰로 올랐습니다 [[1]]",
+   "charts": [
+    {
+     "type": "forest",
+     "title": "암 발견율 (‰, 95% CI)",
+     "axis": [
+      3,
+      7,
+      [
+       3,
+       4,
+       5,
+       6,
+       7
+      ]
+     ],
+     "legend": [
+      [
+       "rd",
+       "AI 없이"
+      ],
+      [
+       "ai",
+       "AI 보조·AI 단독"
+      ]
+     ],
+     "rows": [
+      {
+       "label": "유방 전문의",
+       "cls": "rd",
+       "v": 5.01,
+       "lo": 4.13,
+       "hi": 5.89,
+       "text": "5.01"
+      },
+      {
+       "label": "",
+       "cls": "ai",
+       "v": 5.7,
+       "lo": 4.76,
+       "hi": 6.65,
+       "text": "5.70 *"
+      },
+      {
+       "label": "일반 영상의",
+       "cls": "rd",
+       "v": 3.87,
+       "lo": 3.09,
+       "hi": 4.65,
+       "text": "3.87"
+      },
+      {
+       "label": "",
+       "cls": "ai",
+       "v": 4.89,
+       "lo": 4.02,
+       "hi": 5.76,
+       "text": "4.89 *"
+      },
+      {
+       "label": "AI 단독",
+       "cls": "ai",
+       "v": 5.21,
+       "lo": 4.31,
+       "hi": 6.12,
+       "text": "5.21"
+      }
+     ],
+     "cap": "* AI 없이 대비 p&lt;0.001. 가로축은 3‰부터 시작. 일반 영상의는 같은 영상의 모의 판독(탐색 분석). Table 2 수치로 다시 그림."
+    }
+   ],
+   "tables": [
+    {
+     "head": [
+      "유방 전문의",
+      "AI 없이",
+      "AI 보조"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "암 발견 (건)",
+        "123",
+        "<b>140</b>"
+       ],
+       "hi": true
+      },
+      [
+       "재소환율",
+       "4.48%",
+       "4.53% (p=0.564)"
+      ],
+      [
+       "PPV1",
+       "11.2%",
+       "12.6%"
+      ],
+      [
+       "추가 발견",
+       "—",
+       "DCIS 6 · 침윤암 11"
+      ]
+     ]
+    }
+   ],
+   "meaning": "판독의 1명이 읽는 국내 국가검진에서 유방 전문의가 AI 결과를 확인하자 암 17건을 더 찾았고 재소환율은 그대로였습니다. 추가로 찾은 암은 20 mm 미만·림프절 음성이 많았습니다.",
+   "limit": "무작위 배정이 아닌 같은 판독의의 AI 전후 비교입니다. 1년 추적 예비 분석이라 간격암은 아직 평가하지 않았습니다.",
+   "limit_internal": "AI를 본 뒤 재소환이 결정돼 'AI 없이' 성능이 과소 추정될 수 있습니다. 일반 영상의는 재소환율도 6.31→6.89%로 늘었고, AI 단독 재소환율은 6.25%였습니다. 저자는 Lunit 지원에 사의를 표했습니다.",
+   "footer": "전향 다기관 코호트 · 24,543명 · v1.1.7.1 · Nat Commun 2025;16:2248 · 출처: Table 2·3 [[1]]. PPV1: 재소환 중 1년 내 암 진단 비율."
+  },
+  {
+   "kind": "Paper",
+   "tag": "이중 판독 대체 · 스웨덴",
+   "num": "1.04",
+   "unit": "",
+   "lab": "암 발견 상대비 (판독의 1명+AI)<br>판독의 2명 대비 · 95% CI 1.00–1.09",
+   "bib": {
+    "journal": "Lancet Digit Health · 2023",
+    "title": "Artificial intelligence for breast cancer detection in screening mammography in Sweden: a prospective, population-based, paired-reader, non-inferiority study",
+    "lines": [
+     "Dembrower K, et al. · Capio S:t Göran Hospital",
+     "인구기반 검진 55,581명 · 검진 발견암 269건",
+     "ScreenTrustCAD · NCT04778670 · 정정문 있음"
+    ]
+   },
+   "h2": "판독의 2명 중 1명을 AI로 바꿔도 암 발견이 줄지 않고 4% 많았습니다 [[2]]",
+   "charts": [
+    {
+     "type": "forest",
+     "title": "판독의 2명 대비 암 발견 상대비 (95% CI)",
+     "axis": [
+      0.85,
+      1.15,
+      [
+       0.85,
+       0.9,
+       0.95,
+       1.0,
+       1.05,
+       1.1,
+       1.15
+      ]
+     ],
+     "ref": 1.0,
+     "legend": [
+      [
+       "ai",
+       "AI 포함 판독"
+      ]
+     ],
+     "rows": [
+      {
+       "label": "판독의 1명+AI",
+       "cls": "ai",
+       "v": 1.04,
+       "lo": 1.0,
+       "hi": 1.09,
+       "text": "1.04"
+      },
+      {
+       "label": "AI 단독",
+       "cls": "ai",
+       "v": 0.98,
+       "lo": 0.93,
+       "hi": 1.04,
+       "text": "0.98"
+      },
+      {
+       "label": "판독의 2명+AI",
+       "cls": "ai",
+       "v": 1.08,
+       "lo": 1.04,
+       "hi": 1.11,
+       "text": "1.08"
+      }
+     ],
+     "cap": "진한 세로선은 1.0(판독의 2명과 같음). 비열등 한계는 0.85(상대 감소 15%)로 가로축 왼쪽 끝입니다. 초록 수치로 다시 그림."
+    }
+   ],
+   "tables": [
+    {
+     "head": [
+      "판독 방식",
+      "발견 암 (건)"
+     ],
+     "rows": [
+      [
+       "판독의 2명 (표준)",
+       "250"
+      ],
+      {
+       "cells": [
+        "판독의 1명+AI",
+        "<b>261</b>"
+       ],
+       "hi": true
+      },
+      [
+       "AI 단독",
+       "246"
+      ],
+      [
+       "판독의 2명+AI",
+       "269"
+      ]
+     ]
+    }
+   ],
+   "meaning": "이중 판독이 표준인 검진에서 두 번째 판독의를 AI로 바꿔도 암 발견이 비열등했고, AI를 세 번째 판독자로 더하면 8% 늘었습니다. 판독 인력이 부족할 때의 운영 근거입니다.",
+   "limit": "스웨덴 병원 1곳의 이중 판독·합의 회의 체계에서 얻은 결과로 단일 판독인 국내 검진에 그대로 옮기기 어렵습니다. 1차 결과는 3개월 내 검진 발견암이며 간격암은 평가하지 않았습니다.",
+   "limit_internal": "Lunit이 연구비 일부를 지원했습니다. 무작위 배정이 아닌 쌍판독 설계입니다. 시험 시작 버전 v1.6.1.1은 등록정보 기준이며 원문에서 확인하지 못했습니다.",
+   "footer": "전향 · 인구기반 · 쌍판독 비열등 시험 · 55,581명 · Lancet Digit Health 2023;5:e703–e711 · 정정문 10.1016/S2589-7500(23)00181-4 [[2]]."
+  },
+  {
+   "kind": "Paper",
+   "tag": "판독 보조 · 재소환 감소",
+   "num": "0.89",
+   "unit": "",
+   "lab": "판독의 3명 평균 AUC (AI 보조)<br>AI 없이 0.79 · p&lt;0.001",
+   "bib": {
+    "journal": "Korean J Radiol · 2022",
+    "title": "Use of Artificial Intelligence for Reducing Unnecessary Recalls at Screening Mammography: A Simulation Study",
+    "lines": [
+     "Kim YS, …, Chang JM · 서울대병원 외 검진센터 2곳",
+     "재소환 여성 793명 · 암 54건 · 유방 전문의 3명",
+     "Lunit INSIGHT MMG v1.1.4.1 · 같은 세션 순차 판독"
+    ]
+   },
+   "h2": "재소환된 여성에서 AI 보조로 암이 아닌 재소환이 60.4% → 49.5%로 줄었습니다 [[3]]",
+   "charts": [
+    {
+     "type": "forest",
+     "title": "판독의 평균 (%, 95% CI)",
+     "axis": [
+      30,
+      100,
+      [
+       30,
+       40,
+       50,
+       60,
+       70,
+       80,
+       90,
+       100
+      ]
+     ],
+     "legend": [
+      [
+       "rd",
+       "AI 없이"
+      ],
+      [
+       "ai",
+       "AI 보조"
+      ]
+     ],
+     "rows": [
+      {
+       "label": "민감도",
+       "cls": "rd",
+       "v": 89.5,
+       "lo": 83.1,
+       "hi": 95.9,
+       "text": "89.5"
+      },
+      {
+       "label": "",
+       "cls": "ai",
+       "v": 92.6,
+       "lo": 86.2,
+       "hi": 99.0,
+       "text": "92.6"
+      },
+      {
+       "label": "특이도",
+       "cls": "rd",
+       "v": 41.9,
+       "lo": 39.3,
+       "hi": 44.5,
+       "text": "41.9"
+      },
+      {
+       "label": "",
+       "cls": "ai",
+       "v": 53.9,
+       "lo": 50.9,
+       "hi": 56.9,
+       "text": "53.9 *"
+      },
+      {
+       "label": "재소환율",
+       "cls": "rd",
+       "v": 60.4,
+       "lo": 57.8,
+       "hi": 62.9,
+       "text": "60.4"
+      },
+      {
+       "label": "",
+       "cls": "ai",
+       "v": 49.5,
+       "lo": 46.5,
+       "hi": 52.4,
+       "text": "49.5 *"
+      }
+     ],
+     "cap": "* p&lt;0.001. 민감도 차이는 p=0.053. 가로축은 30부터 시작. 초록 수치로 다시 그림."
+    }
+   ],
+   "tables": [
+    {
+     "head": [
+      "지표",
+      "AI 없이",
+      "AI 보조"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "AUC",
+        "0.79",
+        "<b>0.89</b>"
+       ],
+       "hi": true
+      },
+      [
+       "특이도",
+       "41.9%",
+       "<b>53.9%</b>"
+      ],
+      [
+       "재소환율",
+       "60.4%",
+       "<b>49.5%</b>"
+      ],
+      [
+       "경험 최소 판독의 민감도",
+       "79.6%",
+       "90.7% (p=0.031)"
+      ]
+     ]
+    }
+   ],
+   "meaning": "추가 촬영을 위해 다시 부른 여성 중 암이 아닌 경우를 AI 보조로 더 많이 가려, 암 발견 능력을 유지하면서 재소환 대상을 약 5분의 1 줄였습니다.",
+   "limit": "이미 재소환된 793명만 모은 모의 판독이라 60.4%·49.5%를 일반 검진 인구의 재소환율로 해석할 수 없습니다. AI 없이와 AI 보조 판독을 같은 세션에서 연속 수행했습니다.",
+   "footer": "후향 모의 판독 연구 · 793명 · 판독의 3명 · Korean J Radiol 2022;23:1241–1250 · 출처: Abstract [[3]]. 버전은 원문 대조 자료(evidence-verified) 기준."
+  },
+  {
+   "kind": "Paper",
+   "tag": "판독 보조 · 경험별",
+   "num": "0.833",
+   "unit": "",
+   "lab": "일반 영상의 AUROC (AI 보조)<br>AI 없이 0.684 · p&lt;0.001",
+   "bib": {
+    "journal": "Korean J Radiol · 2022",
+    "title": "Improving the Performance of Radiologists Using Artificial Intelligence-Based Detection Support Software for Mammography: A Multi-Reader Study",
+    "lines": [
+     "Lee JH, …, Choi HY · 국내 다기관 판독의",
+     "환자 200명 (암 100) · 판독의 10명 · 2개월 휴약",
+     "버전 미기재 · Lunit 소속 저자 3명"
+    ]
+   },
+   "h2": "유방 전문의와 일반 영상의 모두 AI 보조로 AUROC가 올랐고, 일반 영상의의 폭이 컸습니다 [[4]]",
+   "charts": [
+    {
+     "type": "forest",
+     "title": "AUROC (95% CI)",
+     "axis": [
+      0.6,
+      1.0,
+      [
+       0.6,
+       0.7,
+       0.8,
+       0.9,
+       1.0
+      ]
+     ],
+     "legend": [
+      [
+       "rd",
+       "AI 없이"
+      ],
+      [
+       "ai",
+       "AI 보조·AI 단독"
+      ]
+     ],
+     "rows": [
+      {
+       "label": "유방 전문의 5명",
+       "cls": "rd",
+       "v": 0.813,
+       "lo": 0.756,
+       "hi": 0.87,
+       "text": "0.813"
+      },
+      {
+       "label": "",
+       "cls": "ai",
+       "v": 0.884,
+       "lo": 0.84,
+       "hi": 0.928,
+       "text": "0.884 *"
+      },
+      {
+       "label": "일반 영상의 5명",
+       "cls": "rd",
+       "v": 0.684,
+       "lo": 0.616,
+       "hi": 0.752,
+       "text": "0.684"
+      },
+      {
+       "label": "",
+       "cls": "ai",
+       "v": 0.833,
+       "lo": 0.779,
+       "hi": 0.887,
+       "text": "0.833 *"
+      },
+      {
+       "label": "AI 단독",
+       "cls": "ai",
+       "v": 0.915,
+       "lo": 0.876,
+       "hi": 0.954,
+       "text": "0.915"
+      }
+     ],
+     "cap": "* 전문의 p=0.007, 일반 영상의 p&lt;0.001. 가로축은 0.6부터 시작. 초록 수치로 다시 그림."
+    }
+   ],
+   "tables": [
+    {
+     "head": [
+      "",
+      "유방 전문의",
+      "일반 영상의"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "민감도",
+        "74.6→<b>88.6%</b>",
+        "52.1→<b>79.4%</b>"
+       ],
+       "hi": true
+      },
+      [
+       "특이도",
+       "66.6→66.4%",
+       "70.8→70.0%"
+      ],
+      [
+       "판독 시간",
+       "82.7→73.0초",
+       "35.4→42.5초"
+      ]
+     ]
+    }
+   ],
+   "meaning": "AI 보조로 두 군 모두 민감도가 올랐고 특이도는 그대로였습니다. 유방영상을 전공하지 않은 판독의에서 향상 폭이 더 컸습니다.",
+   "limit": "암 50%로 구성한 200명 판독 실험입니다. 일반 영상의는 AI 보조 시 판독 시간이 늘었습니다(35.4→42.5초).",
+   "limit_internal": "제1저자를 포함한 3명이 Lunit 소속입니다. 외부 자료 1개 병원이고 제품 버전이 초록에 없습니다.",
+   "footer": "후향 다판독자 연구 · 200명 · 판독의 10명 · Korean J Radiol 2022;23:505–516 · 출처: Abstract [[4]]."
+  },
+  {
+   "kind": "Report",
+   "tag": "미국 허가 · 단독·판독 시험",
+   "num": "0.903",
+   "unit": "",
+   "lab": "AI 단독 AUROC (95% CI 0.889–0.917)<br>민감도 85.7% · 특이도 75.6%",
+   "bib": {
+    "journal": "FDA 510(k) Summary · K211678",
+    "title": "Lunit INSIGHT MMG — Standalone Performance Testing · Clinical Testing (Reader Study)",
+    "lines": [
+     "결정일 2021-11-17 · Class II · 제조사 제출 자료",
+     "단독 2,412건 (Hologic·GE·Siemens) · 판독 240건",
+     "판독 연구 MQSA 판독의 12명"
+    ]
+   },
+   "h2": "미국 허가 시험에서 AI 단독 AUROC 0.903, 판독의 AUC는 0.754 → 0.805였습니다 [[5]]",
+   "charts": [
+    {
+     "type": "forest",
+     "title": "AI 단독 성능 (%, 95% CI)",
+     "axis": [
+      60,
+      100,
+      [
+       60,
+       70,
+       80,
+       90,
+       100
+      ]
+     ],
+     "rows": [
+      {
+       "label": "AUROC (×100)",
+       "cls": "ai",
+       "v": 90.3,
+       "lo": 88.9,
+       "hi": 91.7,
+       "text": "0.903"
+      },
+      {
+       "label": "민감도",
+       "cls": "ai",
+       "v": 85.74,
+       "lo": 82.95,
+       "hi": 88.53,
+       "text": "85.7"
+      },
+      {
+       "label": "특이도",
+       "cls": "ai",
+       "v": 75.62,
+       "lo": 73.64,
+       "hi": 77.6,
+       "text": "75.6"
+      }
+     ],
+     "cap": "가로축은 60부터 시작. 510(k) 요약 Standalone Analysis Results 수치로 다시 그림."
+    }
+   ],
+   "tables": [
+    {
+     "head": [
+      "판독 연구 (240건)",
+      "AI 없이",
+      "AI 보조"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "ROC AUC",
+        "0.754",
+        "<b>0.805</b>"
+       ],
+       "hi": true
+      },
+      [
+       "차이 (95% CI)",
+       "—",
+       "0.051 (0.027–0.075)"
+      ],
+      [
+       "p",
+       "—",
+       "0.0001"
+      ]
+     ]
+    }
+   ],
+   "meaning": "개발 자료와 독립된 미국 검진 유방촬영에서 AI 단독 AUROC 0.903이었고, 판독의 12명의 AUC는 AI 보조로 0.051 올랐습니다.",
+   "limit": "제조사가 제출한 허가 요약 자료이며 동료심사 논문이 아닙니다. 국내 허가(식약처) 성능 문서는 목표 기준(AUROC &gt; 0.9 등)만 공개돼 있습니다 [[8]].",
+   "limit_internal": "미국 장비 자료 중심이고 국내 연동 버전과 같은지 확인되지 않습니다. 판독 연구는 AI 없이 판독 후 같은 증례를 AI와 재판독한 순차 설계입니다.",
+   "footer": "출처: FDA 510(k) Summary K211678, Standalone Performance · Clinical Testing [[5]]. 수치 성격: 제조사 자체 허가 시험."
+  }
+ ],
+ "limitations": {
+  "title": "비전문 판독의는 재소환이 늘었고, AI가 놓친 암과 치밀유방 한계가 있습니다",
+  "cols": [
+   {
+    "chart": {
+     "type": "bars",
+     "title": "재소환율 (%) · AI-STREAM",
+     "max": 8,
+     "rows": [
+      {
+       "label": "유방 전문의 AI 없이",
+       "cls": "rd",
+       "v": 4.48,
+       "text": "4.48"
+      },
+      {
+       "label": "유방 전문의 AI 보조",
+       "cls": "ai",
+       "v": 4.53,
+       "text": "4.53"
+      },
+      {
+       "label": "일반 영상의 AI 없이",
+       "cls": "rd",
+       "v": 6.31,
+       "text": "6.31"
+      },
+      {
+       "label": "일반 영상의 AI 보조",
+       "cls": "ai",
+       "v": 6.89,
+       "text": "6.89 *"
+      },
+      {
+       "label": "AI 단독",
+       "cls": "ai",
+       "v": 6.25,
+       "text": "6.25"
+      }
+     ]
+    },
+    "src": "* p&lt;0.001. 출처: Table 2 [[1]]",
+    "lk": [
+     "비전문 판독의의 과의존.",
+     "일반 영상의는 암 발견과 함께 재소환도 늘었습니다. AI 단독은 전문의보다 재소환이 많았습니다 [[1]]."
+    ]
+   },
+   {
+    "chart": {
+     "type": "bars",
+     "title": "AI 놓침과 치밀유방 (%)",
+     "max": 100,
+     "rows": [
+      {
+       "label": "판독의가 찾은 암 중 AI 놓침",
+       "cls": "rd",
+       "v": 8.1,
+       "text": "8.1 (12/148)"
+      },
+      {
+       "label": "판독의가 놓친 암 중 AI 발견",
+       "cls": "ai",
+       "v": 3.4,
+       "text": "3.4 (5/148)"
+      },
+      {
+       "label": "AI 단독 민감도 (Kwon 2024)",
+       "cls": "ai",
+       "v": 67.1,
+       "text": "67.1"
+      },
+      {
+       "label": "판독의 민감도 (Kwon 2024)",
+       "cls": "rd",
+       "v": 69.9,
+       "text": "69.9"
+      }
+     ]
+    },
+    "src": "출처: [[6]] Abstract · [[7]] Abstract",
+    "lk": [
+     "AI 음성 ≠ 암 없음.",
+     "비대칭 소견과 luminal A 아형에서 이상 점수가 낮았고, 치밀유방에서 PPV1이 낮았습니다 [[6]]."
+    ]
+   },
+   {
+    "gaps": [
+     "간격암·장기 결과 — AI-STREAM 최종 분석(국가암등록 연계)은 2026년 이후 [[1]]",
+     "무작위 배정 시험 — 국내외 모두 전후·쌍판독 설계 [[1]] [[2]]",
+     "국내 단일 판독에서 AI를 단독 판독자로 쓰는 근거 — 없음",
+     "연동 버전(v1.1.8~v1.1.10)으로 수행한 논문 — 논문은 v1.1.4.1·v1.1.7.1",
+     "DBT·합성 2D 영상 적용 — 이 제품 근거 아님",
+     "생검 감소·비용 효과 — 측정한 연구 없음",
+     "평가유예 기간(2026-08-11) 이후 연장 여부 — 공개 자료 미확인 [[9]]"
+    ]
+   }
+  ]
+ },
+ "review": {
+  "title": "검진 체계·버전·이해상충을 구분한 뒤 인용해야 합니다",
+  "rows": [
+   [
+    "검진 체계 차이",
+    "Dembrower 2023은 스웨덴 이중 판독·합의 회의 체계, Chang 2025는 국내 단일 판독 [[2]] [[1]]",
+    "국내 도입 근거는 AI-STREAM을 우선 인용하고, 스웨덴 결과는 '이중 판독 대체' 맥락으로만 씁니다."
+   ],
+   [
+    "이해상충",
+    "Dembrower 2023: Lunit 연구비 일부. Lee 2022: Lunit 소속 저자 3명. Kwon 2024: Lunit 소속 저자 5명. Chang 2025: 이해상충 없음, Lunit 지원에 사의 [[2]] [[4]] [[7]] [[1]]",
+    "제조사와 무관한 독립 검증이 적습니다."
+   ],
+   [
+    "버전 불일치",
+    "논문 v1.1.4.1 [[3]] · v1.1.7.1 [[1]], 허가 제품명 v1.1·v1.1.8.x~v1.1.10.x, FDA 최신 K260320 (v1.1.10)",
+    "제조사에 버전별 성능 동등성 자료를 요청해야 합니다."
+   ],
+   [
+    "설계 편향",
+    "AI-STREAM은 AI 결과를 본 뒤 재소환 결정(전후 비교), Kim 2022는 재소환 표본 농축, Lee 2022는 암 50% [[1]] [[3]] [[4]]",
+    "실제 검진 성능은 표의 값보다 낮을 수 있습니다."
+   ],
+   [
+    "급여 상태",
+    "평가유예 신의료기술 고시 기간 2024-08-12~2026-08-11, 영상의학과 전문의 상주 기관에서 전문의 판독 시 사용 [[9]]",
+    "기간 경과 후 상태를 NECA·복지부 공지로 다시 확인합니다."
+   ],
+   [
+    "허가 범위",
+    "제허 19-493 사용목적은 유방촬영술(mammography) 영상 판독 보조 [[8]]",
+    "위험 예측·추가 MRI 대상 선정 등 다른 용도의 논문은 이 제품 근거로 쓰지 않습니다."
+   ]
+  ],
+  "footer": "검토 의견은 내부 판단이며 논문 내용이 아닙니다."
+ },
+ "clinical": {
+  "title": "검진 판독의 두 번째 눈으로 쓰고, 재소환·생검은 판독의가 정합니다",
+  "use": [
+   [
+    "국가검진 단일 판독",
+    "판독의가 먼저 읽은 뒤 AI 표시를 확인하면 재소환을 늘리지 않고 작은 조기암을 더 찾았습니다 [[1]]"
+   ],
+   [
+    "재소환 결정",
+    "애매한 소견에서 AI 점수를 참고하면 암이 아닌 재소환을 줄일 수 있습니다 [[3]]"
+   ],
+   [
+    "판독 인력 부족",
+    "이중 판독 체계에서 판독의 1명을 AI로 바꿔도 암 발견이 비열등했습니다 [[2]]"
+   ]
+  ],
+  "caution": [
+   [
+    "AI 음성 결과",
+    "판독의가 찾은 암의 8.1%를 AI가 놓쳤습니다. 비대칭·치밀유방에서 주의합니다 [[6]]"
+   ],
+   [
+    "비전문 판독",
+    "일반 영상의는 AI 보조 시 재소환율이 늘었습니다 [[1]]"
+   ],
+   [
+    "허가 범위 밖",
+    "유방 성형·수술 후 변화가 있는 영상은 연구에서 제외됐습니다 [[1]]"
+   ]
+  ],
+  "check": [
+   [
+    "이전 유방촬영",
+    "AI는 이전 영상과의 변화를 연구에서 반영하지 않았습니다. 판독의가 비교합니다 [[1]]"
+   ],
+   [
+    "초음파·추가 촬영",
+    "치밀유방이나 증상이 있으면 추가 영상검사를 고려합니다"
+   ],
+   [
+    "임상 정보",
+    "가족력·증상·이전 생검 이력과 함께 판단합니다"
+   ]
+  ],
+  "note": "AI 결과만으로 유방암을 확진하거나 배제하지 않습니다.",
+  "footer": "사용목적: 유방촬영술 영상 판독 보조 (D 제허 19-493). 위 내용은 논문·허가 자료 기반 참고사항이며 진료지침이 아닙니다."
+ },
+ "refs": [
+  {
+   "text": "Chang YW, An JK, Choi N, et al. Artificial intelligence for breast cancer screening in mammography (AI-STREAM): preliminary analysis of a prospective multicenter cohort study. <i>Nat Commun</i>. 2025;16:2248.",
+   "url": "https://doi.org/10.1038/s41467-025-57469-3",
+   "link": "doi:10.1038/s41467-025-57469-3"
+  },
+  {
+   "text": "Dembrower K, Crippa A, Colón E, Eklund M, Strand F; ScreenTrustCAD Trial Consortium. Artificial intelligence for breast cancer detection in screening mammography in Sweden: a prospective, population-based, paired-reader, non-inferiority study. <i>Lancet Digit Health</i>. 2023;5(10):e703–e711. 정정문 doi:10.1016/S2589-7500(23)00181-4.",
+   "url": "https://doi.org/10.1016/S2589-7500(23)00153-X",
+   "link": "doi:10.1016/S2589-7500(23)00153-X"
+  },
+  {
+   "text": "Kim YS, Jang MJ, Lee SH, et al. Use of artificial intelligence for reducing unnecessary recalls at screening mammography: a simulation study. <i>Korean J Radiol</i>. 2022;23(12):1241–1250.",
+   "url": "https://doi.org/10.3348/kjr.2022.0263",
+   "link": "doi:10.3348/kjr.2022.0263"
+  },
+  {
+   "text": "Lee JH, Kim KH, Lee EH, et al. Improving the performance of radiologists using artificial intelligence-based detection support software for mammography: a multi-reader study. <i>Korean J Radiol</i>. 2022;23(5):505–516.",
+   "url": "https://doi.org/10.3348/kjr.2021.0476",
+   "link": "doi:10.3348/kjr.2021.0476"
+  },
+  {
+   "text": "U.S. Food and Drug Administration. 510(k) Summary K211678, Lunit INSIGHT MMG (2021-11-17). 자료 확인일 2026-12-18.",
+   "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf21/K211678.pdf",
+   "link": "accessdata.fda.gov/cdrh_docs/pdf21/K211678.pdf"
+  },
+  {
+   "text": "Chang YW, Ryu JK, An JK, et al. Breast cancers detected and missed by AI-CAD: results from the AI-STREAM trial. <i>Radiol Artif Intell</i>. 2026;8(1):e250281.",
+   "url": "https://doi.org/10.1148/ryai.250281",
+   "link": "doi:10.1148/ryai.250281"
+  },
+  {
+   "text": "Kwon MR, Chang Y, Ham SY, et al. Screening mammography performance according to breast density: a comparison between radiologists versus standalone intelligence detection. <i>Breast Cancer Res</i>. 2024;26(1):68.",
+   "url": "https://doi.org/10.1186/s13058-024-01821-w",
+   "link": "doi:10.1186/s13058-024-01821-w"
+  },
+  {
+   "text": "식품의약품안전처. Lunit INSIGHT MMG 외 1건 (제허 19-493호) 성능(기능) 또는 특성. 공개 허가사항 발췌. 자료 확인일 2026-12-16.",
+   "url": "../mfds/854_19-493.pdf",
+   "link": "mfds/854_19-493.pdf"
+  },
+  {
+   "text": "한국보건의료연구원. 평가 유예 신의료기술 현황 — 유방촬영술 영상을 활용한 인공지능기반 유방암 의심 부위 검출 (보건복지부 고시 제2024-166호, 일부개정 제2026-48호). 자료 확인일 2026-12-16.",
+   "url": "https://hta.neca.re.kr/evlprstservice/common/nmdltchevlpstpPrstList.do?searchType=title&searchKeyword=%EC%9C%A0%EB%B0%A9%EC%B4%AC%EC%98%81%EC%88%A0",
+   "link": "hta.neca.re.kr"
+  }
+ ],
+ "refs_note": "그래프는 모두 논문·허가 자료의 공개 수치로 새로 그렸습니다(원본 그림 아님). 제품 화면은 제조사 자료와 maiLink 연동 화면 캡처입니다. 확인 기준일 2026-12-18.",
+ "notes": {
+  "Brief": {
+   "public": "Lunit INSIGHT MMG는 2D 유방촬영 4방향에서 유방암 의심 위치와 점수를 표시합니다. 국내 단일 판독 전향 연구와 스웨덴 이중 판독 전향 연구가 핵심 근거입니다.",
+   "internal": "타일 4의 0.903은 제조사 제출 FDA 자료입니다. 스웨덴 연구는 Lunit 연구비 일부 지원입니다."
+  },
+  "Evidence Summary": {
+   "public": "판독 보조 3편, AI 단독 1건(FDA), 이중 판독 대체 1편입니다. 일반 영상의는 재소환이 늘었습니다.",
+   "internal": "Kwon 2024는 Lunit 소속 저자 5명입니다. Chang 2026은 AI-STREAM 같은 코호트의 2차 분석이라 독립 근거로 세지 않습니다."
+  },
+  "How it works": {
+   "public": "판독의가 먼저 읽은 뒤 AI 표시를 확인하는 방식이 AI-STREAM의 사용 흐름입니다. 이상 점수는 악성 가능성이지 중증도가 아닙니다."
+  },
+  "Paper 1": {
+   "public": "국내 국가검진 실제 진료에서 나온 전향 근거입니다. 추가로 찾은 17건은 DCIS 6, 침윤암 11건이었습니다.",
+   "internal": "같은 판독의가 AI 전후로 판독해 무작위 비교가 아닙니다. 일반 영상의 결과는 모의 판독입니다."
+  },
+  "Paper 2": {
+   "public": "이중 판독 체계에서 판독의 1명을 AI로 바꾼 결과입니다. 국내 단일 판독과 운영 방식이 다릅니다.",
+   "internal": "Lunit 연구비 일부 지원. 정정문이 있습니다."
+  },
+  "Paper 3": {
+   "public": "이미 재소환된 여성만 대상이라 재소환율 수치를 일반 검진에 쓰지 않습니다."
+  },
+  "Paper 4": {
+   "public": "일반 영상의에서 민감도 향상 폭이 컸지만 판독 시간은 늘었습니다.",
+   "internal": "Lunit 소속 저자 연구입니다."
+  },
+  "Report 1": {
+   "public": "FDA 허가 요약의 단독·판독 시험입니다. 식약처 성능 문서는 목표 기준만 공개돼 있습니다.",
+   "internal": "제조사 제출 자료로, 대외 자료에서 독립 검증처럼 인용하지 않습니다."
+  },
+  "Limitations": {
+   "internal": "AI 음성 결과에 의존하지 않도록 AI 놓침 8.1%와 비전문 판독의 재소환 증가를 함께 말합니다."
+  },
+  "Limitations 2": {
+   "internal": "평가유예 기간 경과 후 상태와 버전 대응표를 확인합니다."
+  },
+  "Clinical use": {
+   "public": "검진 판독 보조로 쓰고 재소환·생검은 판독의가 정합니다."
+  },
+  "References": {
+   "public": "그래프는 모두 공개 수치로 새로 그렸습니다."
+  }
+ }
+}

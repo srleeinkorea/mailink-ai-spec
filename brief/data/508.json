@@ -1,0 +1,1032 @@
+{
+ "product": "mai:BoneAge",
+ "vendor": "마이허브 (maihub Corp.)",
+ "category": "근골격",
+ "lead": "손 X-ray로 골연령을 분석(GP 방식)하고, 추정 골연령과 참조 영상을 리포트로 보여 줍니다. 구 VUNO Med-BoneAge (제허 18-360호)를 마이허브가 승계했습니다.",
+ "version": "20261218-508",
+ "brief": {
+  "headline": "소아 손 X-ray에서 GP 방식 골연령을<br>추정하고 참조 영상을 제시합니다",
+  "tags": [
+   "소아 손·손목 X-ray",
+   "GP 골연령 후보·확률",
+   "참조 영상 비교",
+   "골연령 판독 보조"
+  ],
+  "tiles": [
+   {
+    "value": "72.5",
+    "unit": "%",
+    "metric": "기준 골연령 일치율 · AI 참고 판독",
+    "note": "GP 도감만 63.0% · 판독자 1, 200명 [[1]]",
+    "note_internal": "GP 도감만 63.0% · 초기 버전, VUNO 저자 참여 [[1]]"
+   },
+   {
+    "value": "0.01",
+    "unit": "년",
+    "metric": "Mean bias · 독립 다기관 검증",
+    "note": "판독의 14명 −0.11년 · 네덜란드 326명 [[2]]",
+    "note_internal": "v1.1 · 초록·공개 그림 설명 기준, 본문 미확인 [[2]]"
+   },
+   {
+    "value": "7.2–10.6",
+    "unit": "개월",
+    "metric": "MAE · AI vs 판독자 3명",
+    "note": "국내 실제 진료 474명 [[3]]"
+   },
+   {
+    "value": "17.2",
+    "unit": "초",
+    "metric": "평균 판독 시간 · AI 도입 후",
+    "note": "도입 전 22.3초 · 3,643건 [[5]]"
+   }
+  ],
+  "ft": "논문 8편 · 허가 성능 문서 1건 · 연구는 모두 이전 명칭 VUNO Med-BoneAge(v1.0–1.1) · D 제허 18-360호 (현 버전 1.3.X) · GP (Greulich–Pyle, 손 X-ray 골연령 도감 방식) · 작성 2026-12-18",
+  "image": {
+   "src": "../img/508.webp",
+   "alt": "mai:BoneAge 골연령 분석 화면",
+   "cap": "mai:BoneAge 골연령 분석 화면 예시 (마이허브)"
+  }
+ },
+ "summary": {
+  "title": "판독 보조 · 독립 다기관 검증 · 실제 진료 검증 · 판독 시간 연구가 보고됐습니다",
+  "title_internal": "GP 판독은 잘 재현하지만, 어린 한국 소아에서는 낮게 추정하고 현 허가 버전 연구는 없습니다",
+  "groups": [
+   {
+    "name": "판독 정확도 향상 — AI 참고 판독",
+    "cls": "ok",
+    "rows": [
+     {
+      "ref": 1,
+      "label": "Kim 2017",
+      "target": "국내 200명 · 판독자 2명",
+      "version": "초기 버전",
+      "result": "일치율 <b>63.0→72.5%</b> · 49.5→57.5%",
+      "meaning": "두 판독자 모두 일치율이 올랐습니다."
+     }
+    ]
+   },
+   {
+    "name": "AI 단독 성능",
+    "cls": "tm",
+    "rows": [
+     {
+      "ref": 2,
+      "label": "van Leeuwen 2024",
+      "target": "네덜란드 7개 병원 · 326명",
+      "version": "v1.1",
+      "result": "Bias <b>0.01년</b> · r=0.99",
+      "meaning": "제조사 무관 독립 비교입니다."
+     },
+     {
+      "ref": 3,
+      "label": "Lea 2022",
+      "target": "국내 1기관 · 474명",
+      "version": "v1.0.3",
+      "result": "판독자 대비 MAE <b>7.2–10.6개월</b>",
+      "meaning": "실제 진료 자료, 여아 92.6%입니다."
+     },
+     {
+      "ref": 4,
+      "label": "Özmen 2025",
+      "target": "튀르키예 1기관 · 292명",
+      "version": "v1.0.3",
+      "result": "수동 GP와 ICC <b>0.995</b> (남) · 0.994 (여)",
+      "meaning": "개발국 밖에서도 높게 일치했습니다."
+     }
+    ]
+   },
+   {
+    "name": "워크플로우 개선",
+    "cls": "ok",
+    "rows": [
+     {
+      "ref": 5,
+      "label": "Jeong 2025",
+      "target": "국내 1기관 · 3,643건",
+      "version": "v1.0.5",
+      "result": "판독 시간 <b>22.3→17.2초</b>",
+      "meaning": "전문의는 줄고 전공의는 늘었습니다."
+     }
+    ]
+   },
+   {
+    "name": "효과가 확인되지 않았거나 제한적인 결과",
+    "cls": "wn",
+    "rows": [
+     {
+      "ref": 7,
+      "label": "Nam 2024",
+      "target": "건강 소아 371명 · 553장",
+      "version": "v1.0.3",
+      "result": "실제 나이 12개월 이내 <b>58.8%</b> · RMSE 15.4개월",
+      "meaning": "8.3세 미만에서 낮게 추정했습니다."
+     },
+     {
+      "ref": 8,
+      "label": "Kim 2023",
+      "target": "국내 2기관 · 664명",
+      "version": "v1.1",
+      "result": "MAE <b>10.5 vs 8.2개월</b> (한국형 모델)",
+      "meaning": "한국 소아 기준 모델보다 오차가 컸습니다."
+     },
+     {
+      "ref": 6,
+      "label": "Hwang 2022",
+      "target": "건강 소아 485장",
+      "version": "v1.1.0",
+      "result": "실제 나이 대비 MAE <b>11.5</b> vs 의사 13.1개월",
+      "meaning": "GP 기준 자체의 한국 소아 차이입니다.",
+      "internal": true
+     },
+     {
+      "ref": 5,
+      "label": "Jeong 2025 · 전공의",
+      "target": "전공의 판독",
+      "version": "v1.0.5",
+      "result": "판독 시간 <b>33.6→38.3초</b> (p=0.013)",
+      "meaning": "AI 도입 후 오히려 늘었습니다.",
+      "internal": true
+     }
+    ]
+   }
+  ],
+  "footer": "Bias (평균 차이, 부호 포함) · MAE (Mean Absolute Error, 평균절대오차) · RMSE (Root Mean Square Error, 평균제곱근오차) · ICC (Intraclass Correlation Coefficient, 급내상관계수). 버전은 논문 표기 그대로이며 현 허가 버전은 1.3.X입니다."
+ },
+ "how": {
+  "title": "X-ray를 분석해 가장 유사한 GP 골연령 후보와 확률, 참조 영상을 제시합니다",
+  "steps": [
+   [
+    "입력",
+    "손·손목 X-ray",
+    "왼손 전후방 X-ray (DICOM) [[3]]"
+   ],
+   [
+    "AI 분석",
+    "뼈 모양·밀도 분석",
+    "골연령 추정에 참고한 부위를 주목 영역(attention map)으로 표시 [[3]]"
+   ],
+   [
+    "출력",
+    "골연령 후보 3개",
+    "확률이 높은 순서의 GP 골연령과 참조 영상 [[3]]"
+   ],
+   [
+    "의료진 활용",
+    "도감 대조·확정",
+    "환자 영상과 참조 영상을 비교해 골연령을 정합니다"
+   ]
+  ],
+  "image": {
+   "src": "../img/viewer/maihub-boneage-viewer.jpg",
+   "alt": "mai:BoneAge 골연령 분석 화면 — 유사 골연령 영상 비교",
+   "cap": "maiLink 표시 화면 — 유사 골연령 영상 비교와 예측키 (2026-12-15 캡처). 예측키는 허가 사용목적 밖 제조사 안내 기능"
+  },
+  "h3": "AI 결과를 어떻게 활용하나요?",
+  "outputs": [
+   [
+    "후보 골연령",
+    "확률 순 골연령 3개. 연구에서는 1순위 값을 AI 골연령으로 썼습니다 [[3]]"
+   ],
+   [
+    "참조 영상",
+    "GP 도감의 해당 골연령 영상과 뼈 윤곽을 함께 보여 줍니다 [[3]]"
+   ],
+   [
+    "주목 영역",
+    "AI가 참고한 부위를 표시하는 보조 정보이며 정답을 보증하지 않습니다 [[3]]"
+   ]
+  ],
+  "why": "골연령은 성장장애, 성조숙증, 성장호르몬 치료 추적에 씁니다. GP 방식은 손 X-ray를 성별·나이별 표준 영상과 비교하는데, 판독자마다 같은 영상을 1년 이상 다르게 읽을 수 있습니다 [[2]]. 도감은 1930~40년대 북미 아동 영상이 바탕이라 한국 소아와 차이가 있습니다 [[6]].",
+  "impact": "도감을 한 장씩 넘겨 비교하는 시간을 줄이고, 같은 영상에 늘 같은 값을 제시해 판독자 간 차이를 줄이는 참고 기준이 됩니다. 최종 골연령은 의료진이 정합니다.",
+  "footer": "D 제허 18-360호 (2018-05-16, 2등급, 의료영상 분석 소프트웨어) · 모델 VN-M-01, 1.3.X · 허가 성능: 의사 판독 골연령과의 평균 차이 95% 신뢰구간 ±0.661세 이내 [[9]] (허가 기준이며 실제 임상 성능값 아님)."
+ },
+ "papers": [
+  {
+   "kind": "Paper",
+   "tag": "Reader with AI",
+   "num": "+9.5",
+   "unit": "%p",
+   "lab": "판독자 1 기준 골연령 일치율 (63.0→72.5%)<br>판독자 2 +8.0%p (49.5→57.5%)",
+   "bib": {
+    "journal": "AJR Am J Roentgenol · 2017",
+    "title": "Computerized Bone Age Estimation Using Deep Learning Based Program: Evaluation of the Accuracy and Efficiency",
+    "lines": [
+     "Kim JR, et al. · 서울아산병원 · VUNO",
+     "국내 3–17세 200명 · 판독자 2명",
+     "209(6):1374–1380 · 초기 버전 · SCIE"
+    ]
+   },
+   "h2": "AI를 참고하자 두 판독자 모두 기준 골연령 일치율이 높아졌습니다 [[1]]",
+   "charts": [
+    {
+     "type": "bars",
+     "title": "Concordance with reference bone age (%)",
+     "max": 100,
+     "legend": [
+      [
+       "rd",
+       "GP 도감만"
+      ],
+      [
+       "ai",
+       "AI 참고"
+      ]
+     ],
+     "rows": [
+      {
+       "label": "판독자 1",
+       "cls": "rd",
+       "v": 63.0,
+       "text": "63.0%"
+      },
+      {
+       "label": "",
+       "cls": "ai",
+       "v": 72.5,
+       "text": "72.5%"
+      },
+      {
+       "label": "판독자 2",
+       "cls": "rd",
+       "v": 49.5,
+       "text": "49.5%"
+      },
+      {
+       "label": "",
+       "cls": "ai",
+       "v": 57.5,
+       "text": "57.5%"
+      },
+      {
+       "label": "AI 단독 1순위",
+       "cls": "ai",
+       "v": 69.5,
+       "text": "69.5%"
+      }
+     ],
+     "cap": "초록 수치로 새로 그림. 일치율 차이의 신뢰구간·유의성은 초록에 없습니다."
+    }
+   ],
+   "tables": [
+    {
+     "head": [
+      "지표",
+      "판독자 1",
+      "판독자 2"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "일치율 변화",
+        "<b>+9.5%p</b>",
+        "<b>+8.0%p</b>"
+       ],
+       "hi": true
+      },
+      [
+       "판독 시간 단축",
+       "−18.0%",
+       "−40.0%"
+      ],
+      [
+       "AI 단독 vs 기준",
+       "r = 0.992",
+       "(p&lt;0.001)"
+      ],
+      [
+       "신뢰구간",
+       null,
+       null
+      ]
+     ]
+    }
+   ],
+   "meaning": "의사가 AI 결과를 참고해 판독하자 기준 골연령과의 일치율이 오르고 판독 시간도 18~40% 줄었습니다. 같은 도감을 써도 두 판독자의 일치율이 63.0%와 49.5%로 달랐다는 점이 보조의 배경입니다.",
+   "limit": "판독자 2명, 단일기관 200명의 초기 연구입니다. 기준은 숙련 영상의학과 의사 2명의 합의이며 일치율 차이의 유의성은 초록에 없습니다.",
+   "limit_internal": "VUNO 연구소 저자가 참여했습니다. 초기 개발 버전으로 현 허가 버전(1.3.X)과 다릅니다. 초록만 확인했습니다.",
+   "footer": "후향 · 단일기관 · 출처: Abstract [[1]] (전문 미확인). doi:10.2214/AJR.17.18224"
+  },
+  {
+   "kind": "Paper",
+   "tag": "Independent validation",
+   "num": "0.01",
+   "unit": "년",
+   "lab": "기준 골연령과의 평균 차이 (bias)<br>판독의 14명 −0.11년",
+   "bib": {
+    "journal": "Radiology · 2024",
+    "title": "Comparison of Commercial AI Software Performance for Radiograph Lung Nodule Detection and Bone Age Prediction",
+    "lines": [
+     "van Leeuwen KG, et al. · Radboud UMC 외 (네덜란드)",
+     "7개 병원 326명 · 310(1):e230981 · v1.1"
+    ]
+   },
+   "h2": "제조사 무관 다기관 비교에서 기준과의 평균 차이는 0.01년이었습니다 [[2]]",
+   "charts": [
+    {
+     "type": "forest",
+     "title": "Mean bias, years (95% CI)",
+     "axis": [
+      -0.2,
+      0.2,
+      [
+       -0.2,
+       -0.1,
+       0,
+       0.1,
+       0.2
+      ]
+     ],
+     "ref": 0,
+     "rows": [
+      {
+       "label": "VUNO v1.1",
+       "cls": "ai",
+       "v": 0.01,
+       "text": "0.01",
+       "lo": -0.05,
+       "hi": 0.07
+      },
+      {
+       "label": "BoneXpert v3.1.4",
+       "cls": "ai",
+       "v": 0.07,
+       "text": "0.07",
+       "lo": 0.0,
+       "hi": 0.14
+      },
+      {
+       "label": "판독의 14명",
+       "cls": "rd",
+       "v": -0.11,
+       "text": "−0.11",
+       "lo": -0.19,
+       "hi": -0.04
+      }
+     ]
+    },
+    {
+     "type": "figure",
+     "src": "../img/papers/radiol.230981-fig3.jpg",
+     "alt": "원문 Figure 3. 공개 증례 4건의 왼손 X-ray와 AI·판독의·기준 골연령",
+     "cap": "원문 Figure 3 · Reprinted with permission from Radiology 2024;310(1):e230981. © RSNA. 공개 증례 4건, 성능 산출에 쓰지 않음 [[2]]"
+    }
+   ],
+   "tables": [
+    {
+     "head": [
+      "Fig. 3 증례",
+      "기준",
+      "VUNO",
+      "판독의"
+     ],
+     "rows": [
+      [
+       "A · 5세 여아",
+       "5.8",
+       "6.6",
+       "5.4–6.2"
+      ],
+      [
+       "B · 17세 남아",
+       "13.8",
+       "13.2",
+       "13.0–15.0"
+      ],
+      {
+       "cells": [
+        "C · 12세 남아",
+        "10.8",
+        "<b>10.8</b>",
+        "8.0–12.5"
+       ],
+       "hi": true
+      },
+      [
+       "D · 3세 여아",
+       "2.2",
+       "2.3",
+       "1.5–2.3"
+      ]
+     ]
+    }
+   ],
+   "meaning": "네덜란드 소아에서도 계통 오차 없이 기준을 재현했고(r=0.99), 판독의(−0.11년)보다 기준에 가까웠습니다. 판독의가 8.0~12.5세로 읽은 증례 C에서 AI는 기준과 같은 10.8세였습니다.",
+   "limit": "Bias는 평균이며 개인별 오차가 아닙니다. RMSE는 AI 2종 0.57·0.63년, 판독의 0.68년으로 차이가 없었습니다. 두 AI가 함께 벗어난 증례(A·B)도 있습니다.",
+   "limit_internal": "초록은 제품별 RMSE를 구분하지 않아 0.57·0.63년을 이 제품 값으로 쓰지 않습니다. 성별 경향: VUNO 남아 +0.16년, 여아 −0.13년(products.json 기록, 본문 미확인). 평가 버전 v1.1.",
+   "footer": "후향 · 다기관 · 출처: Abstract, 공개 그림 설명, Figure 3 [[2]] (bias 그래프는 새로 그림). 그림 Reprinted with permission from Radiology 2024;310(1):e230981. © RSNA. doi:10.1148/radiol.230981"
+  },
+  {
+   "kind": "Paper",
+   "tag": "Real-world validation",
+   "num": "7.2–10.6",
+   "unit": "개월",
+   "lab": "AI와 판독자 3명의 평균절대차 (MAE)<br>실제 나이 대비 MAE: AI 11.1 · 판독자 12.1–17.7",
+   "bib": {
+    "journal": "Sci Rep · 2022",
+    "title": "External validation of deep learning-based bone-age software: a preliminary study with real world data",
+    "lines": [
+     "Lea WW, et al. · 고려대 구로병원",
+     "소아내분비 외래 474명 (4–17세, 여아 439명)",
+     "12:1232 · BoneAge v1.0.3 · CC BY 4.0"
+    ]
+   },
+   "h2": "실제 성장 클리닉 영상에서 AI와 판독자 3명의 차이는 평균 7.2~10.6개월이었습니다 [[3]]",
+   "charts": [
+    {
+     "type": "bars",
+     "title": "MAE, months",
+     "max": 20,
+     "legend": [
+      [
+       "ai",
+       "AI vs 판독자"
+      ],
+      [
+       "rd",
+       "실제 나이 대비"
+      ]
+     ],
+     "rows": [
+      {
+       "label": "AI vs R1 (근골격 영상의학)",
+       "cls": "ai",
+       "v": 7.21,
+       "text": "7.21"
+      },
+      {
+       "label": "AI vs R2 (전공의)",
+       "cls": "ai",
+       "v": 7.88,
+       "text": "7.88"
+      },
+      {
+       "label": "AI vs R3 (소아내분비)",
+       "cls": "ai",
+       "v": 10.6,
+       "text": "10.60"
+      },
+      {
+       "label": "AI vs 실제 나이",
+       "cls": "rd",
+       "v": 11.06,
+       "text": "11.06"
+      },
+      {
+       "label": "R1 vs 실제 나이",
+       "cls": "rd",
+       "v": 12.11,
+       "text": "12.11"
+      },
+      {
+       "label": "R3 vs 실제 나이",
+       "cls": "rd",
+       "v": 17.71,
+       "text": "17.71"
+      }
+     ],
+     "cap": "Table 1 수치로 새로 그림. 모든 상관 p&lt;0.025."
+    }
+   ],
+   "tables": [
+    {
+     "head": [
+      "비교",
+      "MAE",
+      "RMSE",
+      "r"
+     ],
+     "rows": [
+      [
+       "AI vs R1",
+       "7.21",
+       "10.09",
+       "0.98"
+      ],
+      [
+       "AI vs R2",
+       "7.88",
+       "10.76",
+       "0.98"
+      ],
+      [
+       "AI vs R3",
+       "10.60",
+       "13.06",
+       "0.98"
+      ],
+      {
+       "cells": [
+        "AI vs 실제 나이",
+        "<b>11.06</b>",
+        "13.54",
+        "0.87"
+       ],
+       "hi": true
+      },
+      [
+       "판독자 간 ICC",
+       "0.93 (전체)",
+       "—",
+       "—"
+      ]
+     ]
+    }
+   ],
+   "meaning": "정상 키 범위 소아에서 실제 나이와의 차이는 AI(11.1개월)가 판독자 3명(12.1~17.7개월)보다 작았습니다. 판독자 간 ICC 0.93으로, 사람 사이에도 차이가 있음을 보여 줍니다.",
+   "limit": "단일기관이며 여아가 92.6%라 남아에 그대로 적용하기 어렵습니다. 실제 나이는 골연령의 정답이 아니며, AI와 판독자 모두 골연령을 높게 추정하는 경향이 있었습니다.",
+   "limit_internal": "R3 MAE가 초록 10.06개월, Table 1 10.60개월로 달라 표 값을 썼습니다. R3는 외래 실시간 판독이었습니다.",
+   "footer": "후향 · 단일기관 · 출처: Table 1, Results [[3]]. CC BY 4.0. doi:10.1038/s41598-022-05282-z"
+  },
+  {
+   "kind": "Paper",
+   "tag": "External agreement",
+   "num": "0.995",
+   "unit": "",
+   "lab": "ICC · 전문의 수동 GP 판독과의 일치도 (남아)<br>여아 0.994 · BoneXpert와 차이 없음",
+   "bib": {
+    "journal": "Diagn Interv Radiol · 2025",
+    "title": "A comparison of two artificial intelligence-based methods for assessing bone age in Turkish children: BoneXpert and VUNO Med-Bone Age",
+    "lines": [
+     "Özmen E, et al. · Koç University Hospital, 튀르키예",
+     "1–15세 292명 · 영상의학과 의사 2명 기준",
+     "31(6):630–635 · VUNO v1.0.3 · CC BY-NC 4.0"
+    ]
+   },
+   "h2": "튀르키예 소아에서 전문의 GP 판독과 ICC 0.995로 일치했습니다 [[4]]",
+   "charts": [
+    {
+     "type": "forest",
+     "title": "ICC vs manual GP",
+     "axis": [
+      0.97,
+      1.0,
+      [
+       0.97,
+       0.98,
+       0.99,
+       1.0
+      ]
+     ],
+     "legend": [
+      [
+       "ai",
+       "VUNO"
+      ],
+      [
+       "rd",
+       "BoneXpert"
+      ]
+     ],
+     "rows": [
+      {
+       "label": "남아",
+       "cls": "ai",
+       "v": 0.995,
+       "text": "0.995"
+      },
+      {
+       "label": "",
+       "cls": "rd",
+       "v": 0.994,
+       "text": "0.994"
+      },
+      {
+       "label": "여아",
+       "cls": "ai",
+       "v": 0.994,
+       "text": "0.994"
+      },
+      {
+       "label": "",
+       "cls": "rd",
+       "v": 0.995,
+       "text": "0.995"
+      }
+     ],
+     "cap": "가로축은 0.97부터 시작. 남아 p=0.110, 여아 p=0.193 (두 AI 비교). 초록 수치로 새로 그림."
+    }
+   ],
+   "tables": [
+    {
+     "head": [
+      "ICC",
+      "VUNO",
+      "BoneXpert"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "남아",
+        "<b>0.995</b>",
+        "0.994"
+       ],
+       "hi": true
+      },
+      [
+       "여아",
+       "0.994",
+       "0.995"
+      ],
+      [
+       "두 AI 차이 p",
+       "0.110 (남)",
+       "0.193 (여)"
+      ]
+     ]
+    }
+   ],
+   "meaning": "개발국이 아닌 소아에서도 전문의의 GP 판독과 거의 같은 값을 냈고, 유럽에서 널리 쓰이는 BoneXpert와 차이가 없었습니다.",
+   "limit": "실제 나이와 골연령이 비슷한 소아만 포함해 성장 이상 환자의 성능은 알 수 없습니다. ICC는 연령 폭이 넓으면 높게 나오기 쉽습니다.",
+   "limit_internal": "단일기관 후향 연구이며 이전 버전(v1.0.3)입니다. 연령군별 ICC(0.977~0.990)는 이전 브리프 기록값입니다.",
+   "footer": "후향 · 단일기관 · 출처: Abstract [[4]]. doi:10.4274/dir.2024.242790"
+  },
+  {
+   "kind": "Paper",
+   "tag": "Reading time",
+   "num": "−23",
+   "unit": "%",
+   "lab": "전체 평균 판독 시간 (22.3→17.2초)<br>전공의는 33.6→38.3초로 증가",
+   "bib": {
+    "journal": "J Imaging Inform Med · 2025",
+    "title": "The Impact of Artificial Intelligence on Radiologists' Reading Time in Bone Age Radiograph Assessment: A Preliminary Retrospective Observational Study",
+    "lines": [
+     "Jeong S, et al. · 용인세브란스병원 외",
+     "골연령 X-ray 3,643건 · 판독의 3명 · PACS 기록",
+     "38(4):1915–1923 · v1.0.5 (이전 브리프 기록)"
+    ]
+   },
+   "h2": "AI 도입 후 전문의의 판독 시간은 줄고, 전공의의 판독 시간은 늘었습니다 [[5]]",
+   "charts": [
+    {
+     "type": "bars",
+     "title": "Reading time, seconds per radiograph",
+     "max": 40,
+     "legend": [
+      [
+       "rd",
+       "도입 전"
+      ],
+      [
+       "ai",
+       "도입 후"
+      ]
+     ],
+     "rows": [
+      {
+       "label": "전체 (p&lt;0.001)",
+       "cls": "rd",
+       "v": 22.3,
+       "text": "22.3"
+      },
+      {
+       "label": "",
+       "cls": "ai",
+       "v": 17.2,
+       "text": "17.2"
+      },
+      {
+       "label": "전문의 (p&lt;0.001)",
+       "cls": "rd",
+       "v": 19.9,
+       "text": "19.9"
+      },
+      {
+       "label": "",
+       "cls": "ai",
+       "v": 15.9,
+       "text": "15.9"
+      },
+      {
+       "label": "전공의 (p=0.013)",
+       "cls": "rd",
+       "v": 33.6,
+       "text": "33.6"
+      },
+      {
+       "label": "",
+       "cls": "ai",
+       "v": 38.3,
+       "text": "38.3"
+      }
+     ],
+     "cap": "초록 수치로 새로 그림. 평균 ± SD는 표 참조."
+    }
+   ],
+   "tables": [
+    {
+     "head": [
+      "Mean ± SD (초)",
+      "도입 전",
+      "도입 후"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "전체",
+        "22.3 ± 14.7",
+        "<b>17.2 ± 12.9</b>"
+       ],
+       "hi": true
+      },
+      [
+       "전문의",
+       "19.9 ± 13.4",
+       "15.9 ± 11.4"
+      ],
+      [
+       "전공의",
+       "33.6 ± 15.3",
+       "38.3 ± 16.4"
+      ],
+      [
+       "정확도",
+       null,
+       null
+      ]
+     ]
+    }
+   ],
+   "meaning": "실제 진료 PACS 기록에서 AI 도입 후 판독 시간이 평균 23% 줄었습니다. 전문의는 AI 사용 기간이 길수록 한 달에 0.62초씩 더 줄었습니다.",
+   "limit": "단일기관 판독의 3명의 전후 비교이며 정확도는 평가하지 않았습니다. 전공의의 시간이 늘어난 원인은 알 수 없습니다.",
+   "limit_internal": "초록에 제품명이 없어 VUNO 제품(v1.0.5) 여부는 이전 브리프의 본문 확인 기록에 따릅니다(이번에 전문 미확인). 추출 5,989장 중 2,346장을 제외했습니다.",
+   "footer": "후향 · 단일기관 · 출처: Abstract [[5]]. doi:10.1007/s10278-024-01323-3"
+  }
+ ],
+ "limitations": {
+  "title": "어린 한국 소아에서는 낮게 추정했고, 한국 소아 기준 모델보다 오차가 컸습니다",
+  "cols": [
+   {
+    "chart": {
+     "type": "bars",
+     "title": "실제 나이 대비 MAE (개월)",
+     "max": 15,
+     "legend": [
+      [
+       "ai",
+       "AI"
+      ],
+      [
+       "rd",
+       "비교"
+      ]
+     ],
+     "rows": [
+      {
+       "label": "VUNO GP (기관 1)",
+       "cls": "ai",
+       "v": 10.5,
+       "text": "10.5"
+      },
+      {
+       "label": "한국형 모델",
+       "cls": "rd",
+       "v": 8.2,
+       "text": "8.2"
+      },
+      {
+       "label": "VUNO GP (기관 2)",
+       "cls": "ai",
+       "v": 11.0,
+       "text": "11.0"
+      },
+      {
+       "label": "한국형 모델",
+       "cls": "rd",
+       "v": 9.5,
+       "text": "9.5"
+      }
+     ]
+    },
+    "src": "출처: Kim 2023 Abstract [[8]]. p=0.002, 0.022. VUNO 저자 참여 연구.",
+    "lk": [
+     "GP 기준의 한계.",
+     "실제 나이로 학습한 한국형 모델이 GP 기반 모델보다 오차가 작았습니다."
+    ]
+   },
+   {
+    "table": {
+     "head": [
+      "건강 한국 소아",
+      "결과"
+     ],
+     "rows": [
+      [
+       "12개월 이내 일치",
+       "58.8%"
+      ],
+      [
+       "RMSE",
+       "15.4개월"
+      ],
+      [
+       "경향",
+       "8.3세 미만 낮게 추정"
+      ],
+      [
+       "Hwang 2022 MAE",
+       "AI 11.5 · 의사 13.1"
+      ]
+     ]
+    },
+    "src": "출처: Nam 2024 [[7]] (v1.0.3, 553장) · Hwang 2022 [[6]] (v1.1.0).",
+    "lk": [
+     "어린 소아 과소 추정.",
+     "성장 지연으로 오인하지 않도록 실제 나이·성장 속도와 함께 봅니다."
+    ]
+   },
+   {
+    "gaps": [
+     "현 허가 버전 1.3.X의 성능 — 발표 논문 없음",
+     "성장 이상 환자(성조숙증·저신장)에서의 정확도 — 대부분 건강 소아 연구",
+     "2세 미만 영아 — 근거 제한적",
+     "판독 보조 효과의 최신 버전 재현 — 2017년 판독자 2명 연구뿐 [[1]]",
+     "다른 골연령 AI와 결과 호환 — 프로그램 간 직접 비교 주의 [[10]]",
+     "치료 결정·환자 결과에 미치는 영향 — 연구 없음"
+    ]
+   }
+  ]
+ },
+ "review": {
+  "title": "버전·대상·기준 표준을 맞춰 읽어야 합니다",
+  "rows": [
+   [
+    "버전 불일치",
+    "논문 버전: 초기 [[1]] · v1.0.3 [[3]] [[4]] [[7]] · v1.0.5 [[5]] · v1.1 [[2]] [[8]] · 허가 1.3.X [[9]]",
+    "현 버전 성능은 근거 없음으로 표기하고 제조사에 버전 이력을 요청합니다."
+   ],
+   [
+    "이해상충",
+    "VUNO 소속 저자 참여: Kim 2017, Hwang 2022, Kim 2023 [[1]] [[6]] [[8]]. 제조사 무관: van Leeuwen 2024, Özmen 2025 [[2]] [[4]]",
+    "대외 자료는 독립 연구 결과를 먼저 씁니다."
+   ],
+   [
+    "기준 표준",
+    "전문가 GP 합의 [[1]] [[2]] vs 실제 나이 [[3]] [[6]] [[7]] [[8]]",
+    "실제 나이 대비 오차를 AI 오류율로 읽지 않습니다."
+   ],
+   [
+    "결과 상충",
+    "Lea·Hwang: AI가 의사보다 실제 나이에 가까움 [[3]] [[6]] · Nam: 일치율 58.8%, 어린 소아 과소 추정 [[7]]",
+    "버전·대상이 달라 한쪽만으로 결론 내리지 않습니다."
+   ],
+   [
+    "원문 수치",
+    "Lea 2022 R3 MAE 초록 10.06 vs 표 10.60개월 [[3]] · Radiology bias·성별 경향은 본문 미확인 [[2]]",
+    "표 값을 씁니다."
+   ],
+   [
+    "허가 성능",
+    "의사 판독과 평균 차이 95% CI ±0.661세 이내 [[9]]",
+    "허가 기준이며 관찰값이 아닙니다."
+   ],
+   [
+    "자료 작성자",
+    "허가권자(마이허브)의 제품을 다루는 자료",
+    "대외 배포 시 작성 주체를 밝힙니다."
+   ]
+  ],
+  "footer": "검토 의견은 내부 판단이며 논문 내용이 아닙니다."
+ },
+ "clinical": {
+  "title": "GP 판독을 돕는 참고 의견으로 쓰고, 최종 판단은 의료진이 합니다",
+  "use": [
+   [
+    "판독 보조",
+    "후보 골연령과 참조 영상을 환자 영상과 직접 비교합니다 [[1]]"
+   ],
+   [
+    "판독 일치",
+    "같은 영상에 같은 값을 내 판독자 간 차이를 줄이는 참고 기준이 됩니다 [[2]]"
+   ],
+   [
+    "업무 효율",
+    "전문의의 판독 시간이 줄었습니다 [[5]]"
+   ]
+  ],
+  "caution": [
+   [
+    "어린 한국 소아",
+    "약 8세 미만은 낮게 추정될 수 있습니다 [[6]] [[7]]"
+   ],
+   [
+    "프로그램 변경",
+    "다른 AI의 과거 결과와 직접 비교하지 않습니다 [[10]]"
+   ],
+   [
+    "근거가 제한적인 대상",
+    "2세 미만, 성장·골격 질환, 현 허가 버전 [[4]]"
+   ]
+  ],
+  "check": [
+   [
+    "성장 정보",
+    "실제 나이, 성별, 키, 성장 속도"
+   ],
+   [
+    "사춘기 단계",
+    "신체 진찰 소견"
+   ],
+   [
+    "추적 조건",
+    "이전 X-ray, 판독 방식, 프로그램 버전"
+   ]
+  ],
+  "note": "골연령만으로 성조숙증이나 성장장애를 진단하지 않습니다.",
+  "footer": "논문 결과에 근거한 제안이며 진료지침이 아닙니다. 사용목적: GP 방식 골연령 판단 지원 (D 제허 18-360호)."
+ },
+ "refs": [
+  {
+   "text": "Kim JR, Shim WH, Yoon HM, et al. Computerized bone age estimation using deep learning based program: evaluation of the accuracy and efficiency. <i>AJR Am J Roentgenol</i>. 2017;209(6):1374-1380.",
+   "url": "https://doi.org/10.2214/AJR.17.18224",
+   "link": "doi:10.2214/AJR.17.18224"
+  },
+  {
+   "text": "van Leeuwen KG, et al. Comparison of commercial AI software performance for radiograph lung nodule detection and bone age prediction. <i>Radiology</i>. 2024;310(1):e230981.",
+   "url": "https://doi.org/10.1148/radiol.230981",
+   "link": "doi:10.1148/radiol.230981"
+  },
+  {
+   "text": "Lea WW, et al. External validation of deep learning-based bone-age software: a preliminary study with real world data. <i>Sci Rep</i>. 2022;12:1232.",
+   "url": "https://doi.org/10.1038/s41598-022-05282-z",
+   "link": "doi:10.1038/s41598-022-05282-z"
+  },
+  {
+   "text": "Özmen E, Özen Atalay H, Uzer E, Veznikli M. A comparison of two artificial intelligence-based methods for assessing bone age in Turkish children: BoneXpert and VUNO Med-Bone Age. <i>Diagn Interv Radiol</i>. 2025;31(6):630-635.",
+   "url": "https://doi.org/10.4274/dir.2024.242790",
+   "link": "doi:10.4274/dir.2024.242790"
+  },
+  {
+   "text": "Jeong S, et al. The impact of artificial intelligence on radiologists' reading time in bone age radiograph assessment: a preliminary retrospective observational study. <i>J Imaging Inform Med</i>. 2025;38(4):1915-1923.",
+   "url": "https://doi.org/10.1007/s10278-024-01323-3",
+   "link": "doi:10.1007/s10278-024-01323-3"
+  },
+  {
+   "text": "Hwang J, Yoon HM, Hwang JY, et al. Re-assessment of applicability of Greulich and Pyle-based bone age to Korean children using manual and deep learning-based automated method. <i>Yonsei Med J</i>. 2022;63(7):683-691.",
+   "url": "https://doi.org/10.3349/ymj.2022.63.7.683",
+   "link": "doi:10.3349/ymj.2022.63.7.683"
+  },
+  {
+   "text": "Nam HK, Lea WW, Yang Z, et al. Clinical validation of a deep-learning-based bone age software in healthy Korean children. <i>Ann Pediatr Endocrinol Metab</i>. 2024;29(2):102-108.",
+   "url": "https://doi.org/10.6065/apem.2346050.025",
+   "link": "doi:10.6065/apem.2346050.025"
+  },
+  {
+   "text": "Kim PH, Yoon HM, Kim JR, et al. Bone age assessment using artificial intelligence in Korean pediatric population: a comparison of deep-learning models trained with healthy chronological and Greulich-Pyle ages as labels. <i>Korean J Radiol</i>. 2023;24(11):1151-1163.",
+   "url": "https://doi.org/10.3348/kjr.2023.0092",
+   "link": "doi:10.3348/kjr.2023.0092"
+  },
+  {
+   "text": "식품의약품안전처. mai:BoneAge (D 제허 18-360호) 허가사항 '성능' 발췌, 1쪽.",
+   "url": "../mfds/508_18-360.pdf",
+   "link": "mfds/508_18-360.pdf"
+  },
+  {
+   "text": "Park, et al. Comparison of two artificial intelligence programs for bone age assessment using hand-wrist radiographs in Korean children and adolescents undergoing orthodontic diagnosis. <i>Children</i>. 2026;13(9):1125.",
+   "url": "https://doi.org/10.3390/children13091125",
+   "link": "doi:10.3390/children13091125"
+  }
+ ],
+ "refs_note": "그림: Radiology Figure 3은 Reprinted with permission from Radiology 2024;310(1):e230981. © RSNA (출판사 허락). 그 밖의 그래프는 논문 수치로 새로 그렸습니다. 제품 화면은 maiLink 표시 화면과 마이허브 자료입니다. 확인 범위: 전문 3 · 초록 1, 2, 4, 5, 6, 7, 8 · 허가 문서 9 · 10은 이전 브리프 기록. 이해관계: 허가권자 주식회사 마이허브의 제품을 다룹니다. 확인 기준일 2026-12-18.",
+ "notes": {
+  "Brief": {
+   "public": "평가 제품은 모두 이전 명칭인 VUNO Med-BoneAge입니다. 네 수치는 서로 다른 연구의 결과이며 직접 비교할 수 없습니다.",
+   "internal": "허가권자가 작성한 자료라는 점을 먼저 밝힙니다. 현재 허가 버전 1.3.X의 발표 논문은 확인하지 못했습니다."
+  },
+  "Evidence Summary": {
+   "public": "AI는 GP 판독을 잘 재현하지만, GP 기준 자체가 한국 소아와 맞지 않는 부분까지 해결하지는 못합니다.",
+   "internal": "Lea·Hwang과 Nam의 결과가 서로 다릅니다. 버전, 대상, 판독자가 다르므로 한쪽만으로 결론 내리지 않습니다. Lea 2022 R3 MAE는 표 값 10.60개월을 썼습니다."
+  },
+  "How it works": {
+   "public": "주목 영역은 AI가 참고한 부위를 보여 주는 보조 정보이며 판단의 옳고 그름을 보증하지 않습니다. GP 방식은 손·손목 X-ray를 성별·나이별 표준 영상과 비교하는 방법으로, 1931~1942년 북미 백인 아동의 영상이 바탕입니다."
+  },
+  "Paper 1": {
+   "public": "같은 GP 도감을 써도 두 판독자의 일치율이 63.0%와 49.5%로 달랐다는 점이 AI 보조의 배경입니다. 기준은 숙련 영상의학과 의사 2명의 합의입니다. 상관계수 0.992는 p<0.001입니다."
+  },
+  "Paper 2": {
+   "public": "원문 Figure 3은 RSNA 허락을 받아 실었습니다 (Reprinted with permission from Radiology 2024;310(1):e230981. © RSNA). 12세 남아 증례에서 판독의 5명은 8.0, 10.0, 10.9, 11.3, 12.5세로 판독했고 VUNO는 기준과 같은 10.8세였습니다. 반대로 5세 여아와 17세 남아는 AI 2종이 같은 방향으로 벗어났습니다. 4건은 공개 세트로 성능 산출에 포함되지 않습니다.",
+   "internal": "AI와 판독자 사이 RMSE 차이는 없었습니다. 0.57년이나 0.63년을 이 제품의 값이라고 말하지 않습니다. 판독자는 326장 중 무작위 95장을 판독했습니다. 같은 영상에 같은 값을 낸다는 것은 알고리즘의 특성이며 반복 측정 재현성을 따로 시험하지는 않았습니다."
+  },
+  "Paper 3": {
+   "public": "정상 키 범위의 소아내분비 외래 환자입니다. 판독자는 근골격 영상의학과 전문의(20년), 영상의학과 2년차 전공의, 소아내분비 전문의(10년)입니다. 1순위 골연령을 AI 값으로 썼습니다."
+  },
+  "Paper 4": {
+   "public": "어린 연령군은 남아 9세 이하·여아 8세 이하입니다. ICC는 연령 폭이 넓을수록 높게 나오기 쉬워 연령군별 값도 함께 봅니다. 기준은 영상의학과 의사 2명 판독입니다."
+  },
+  "Paper 5": {
+   "public": "전문의는 한 달에 0.62초씩 더 줄었습니다. 전공의의 시간이 늘어난 원인은 이 연구로 알 수 없습니다.",
+   "internal": "추출 5,989장 중 시간 기록 오류와 이상치 2,346장은 제외했습니다(이전 브리프 기록)."
+  },
+  "Limitations": {
+   "internal": "먼저 공개하면 신뢰를 얻는 장입니다. Nam 2024는 v1.0.3, Kim 2023은 v1.1입니다. Kim 2023에는 VUNO 소속 저자가 참여했습니다."
+  },
+  "Limitations 2": {
+   "internal": "제조사(마이허브)에 1.3.X 버전 검증 자료와 버전 이력을 요청합니다."
+  },
+  "Clinical use": {
+   "public": "판독 일치와 업무 효율은 각각 소규모 연구에 근거합니다. 모든 의료기관에서 같은 효과가 난다고 말하지 않습니다."
+  },
+  "References": {
+   "public": "ICC는 일치도, MAE는 차이의 절댓값 평균, RMSE는 큰 오차에 가중치를 둔 평균 오차, Bias는 부호를 포함한 평균 차이입니다."
+  }
+ }
+}
