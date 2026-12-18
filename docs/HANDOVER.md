@@ -1,0 +1,182 @@
+# MAI-EVIDENCE HUB 인수인계 안내
+
+처음 보는 사람이 이 저장소를 이해하고 고칠 수 있도록 정리한 문서임. (2026-12-18 기준)
+
+---
+
+## 1. 이 프로젝트는 무엇인가
+
+- maiLink(마이허브 의료 AI 통합 플랫폼)에 연동된 **의료 AI 제품 25종**의 허가·임상 근거·기술 사양을 공개 자료로 모아 보여 주는 사이트임.
+- 사이트: https://srleeinkorea.github.io/mailink-ai-spec/
+- 저장소: https://github.com/srleeinkorea/mailink-ai-spec (브랜치 `main`, GitHub Pages로 자동 배포)
+- 서버·DB 없음. 정적 HTML/JS + YAML 데이터 + Python 빌드 스크립트로만 구성됨.
+
+### 사이트에서 볼 수 있는 것
+
+| 화면 | 주소 | 내용 |
+|---|---|---|
+| Overview | `#/` | 제품 목록, 분야·제조사·근거 수준 필터 |
+| 제품 상세 | `#/p/{제품ID}` (예: `#/p/820`) | 제품 소개 → Spec → 인증·급여 → 근거 → 출처 |
+| 비교 | `#/compare` | 제품끼리 항목 비교 |
+| 자료 소개 | `#/about` | 근거 수준 A~E, 지표 기준 설명 |
+| Evidence Brief | 제품 상세의 "Evidence Brief 보기 / 내부용 보기" 버튼 | 슬라이드형 근거 요약 (공개용·내부용) |
+
+---
+
+## 2. 데이터가 화면이 되는 흐름
+
+```
+data/*.yaml, data/*.json   ← 사람이(또는 Agent가) 고치는 원본. 값마다 출처 URL·확인일
+        │  python scripts/build.py
+        ▼
+products.json              ← 사이트가 읽는 생성 파일 (직접 고치지 않음)
+README.md 비교표 · docs/products/{ID}.md   ← 같이 자동 생성
+        │  git push (main)
+        ▼
+GitHub Actions 검증 → GitHub Pages 배포
+```
+
+- **원칙: 생성 파일(products.json, README 비교표, docs/products/*.md)은 직접 고치지 않음.** 원본 데이터를 고치고 빌드함.
+- 값을 모르면 비워 두거나 "확인 필요"로 둠. 추정값을 넣지 않음.
+
+---
+
+## 3. 폴더·파일 지도
+
+### 화면 (루트)
+
+| 파일 | 역할 |
+|---|---|
+| `index.html` | 사이트 본체 (화면 구조·라우팅) |
+| `kt.js`, `kt.css` | 제품 상세·인증·근거 화면 그리기 |
+| `deck.js`, `deck.css` | Evidence Brief 창 열기. `KT_BRIEF`에 제품별 브리프 파일 연결 |
+| `mfds_docs.js` | 식약처 공개 문서 목록 (생성 파일, `scripts/build_mfds_docs.py`) |
+| `paper_notes.js` | 논문별 의의 (생성 파일, `scripts/build_paper_notes.py`) |
+| `journals.js` | 학술지 지표·SCIE 색인 (생성 파일, `scripts/fetch_journals.py`) |
+| `evidence-charts.js` | 근거 차트 |
+| `products.json` | 전체 제품 데이터 (생성 파일) |
+
+- 파일을 고친 뒤에는 `index.html`의 `?v=날짜` 값을 바꿔야 브라우저 캐시가 갱신됨.
+
+### 원본 데이터 (`data/`) — 자주 고치는 것
+
+| 파일 | 내용 |
+|---|---|
+| `products.yaml` | 제품 기본 정보 (이름·제조사·입출력·처리 시간·출처) |
+| `evidence.yaml`, `studies_add.yaml` | 임상 연구 목록, 근거 수준 A~E |
+| `performance.yaml`, `metrics.yaml` | 대표 성능, 지표 |
+| `mfds.yaml`, `regulatory_official.json` | 식약처·FDA·CE 허가 정보와 판정 (보유 / 별도 품목 / 미확인) |
+| `mfds_doc_ids.txt` | 식약처 의료기기안심책방 공개 문서 ID. 한 제품이 여러 품목이면 `@820/NM=Heuron NM` 형식 |
+| `mfds_documents.json` | 허가 성능 기준(목표치) 요약 |
+| `neca_reports.yaml`, `reimbursement.yaml` | 신의료기술평가·급여 |
+| `images.yaml` | 제품 이미지와 출처 |
+| `review_fixes.yaml` | 원문 대조로 고친 값 (빌드 마지막에 적용) |
+
+그 밖의 파일은 대부분 수집 스크립트가 만든 중간 자료임 (`biblio_oa.json`, `ctgov.json`, `figures.json` 등).
+
+### 원문 자료 (출처 보관)
+
+| 폴더 | 내용 |
+|---|---|
+| `mfds/` | 식약처 허가 성능 문서, `mfds/docs/`는 의료기기안심책방 공개 원본 PDF (`{제품ID}_{D·L}_{항목}.pdf`, D=현행·L=전환 전 허가) |
+| `fda/` | FDA 510(k) Summary PDF |
+| `hta/` | 한국보건의료연구원 신의료기술평가보고서 (공공누리 4유형) |
+| `reports/` | 제품별 AI 리포트 화면 PDF |
+| `catalog/` | 제조사 카탈로그 |
+| `img/` | 제품 이미지, `img/viewer/`는 maiLink 뷰어 캡처 |
+| `hira-review/` | HIRA 디지털의료기술 심의 결과 단독 페이지 (사이트 메뉴에는 연결 안 됨, 주소로 직접 접근) |
+
+### Evidence Brief (`brief/`)
+
+| 파일 | 내용 |
+|---|---|
+| `493.html`, `493-internal.html` | **기준 브리프** (Medical Insight-ICH). 다른 제품도 이 형식을 따름 |
+| `508*.html`, `768*.html` | 493 형식 이전에 개별 제작한 브리프 (768은 `scripts/build_brief_768.py`로 생성) |
+| `820*.html` | 공통 생성기로 만든 첫 브리프 (Heuron PD) |
+| `data/{ID}.json` | 공통 생성기용 브리프 데이터 |
+| `evidence-brief.css`, `evidence-brief.js` | 493 형식 공통 디자인·넘기기 |
+| `product.html`, `product.js`, `product.css` | 전용 브리프가 없는 제품의 기본 브리프 |
+| `evidence.js`, `evidence-verified.js` | 기본 브리프용 근거 데이터 |
+
+- **새 제품 브리프 만들기:** `brief/data/{ID}.json` 작성 → `python scripts/build_brief.py {ID}` → `deck.js`의 `KT_BRIEF`에 `{ID}`와 `'{ID}i'`(내부용) 추가.
+- 브리프 HTML을 직접 고치면 다음 생성 때 덮어써짐. 고칠 내용은 `brief/data/{ID}.json`에 반영할 것.
+- 내부용 브리프(`*-internal.html`)도 현재 공개 주소에 올라가 있음. 비공개 저장소로 옮길지 검토 필요.
+
+### 스크립트 (`scripts/`)
+
+| 구분 | 파일 | 언제 |
+|---|---|---|
+| 빌드 (매번) | `build.py` | 원본 데이터를 고친 뒤 항상 |
+| 검증 (매번) | `validate_data.py`, `test_knowledge.py` | 푸시 전. CI도 같은 검사를 함 |
+| 화면용 변환 | `build_mfds_docs.py`, `build_paper_notes.py` | 해당 원본을 고쳤을 때 |
+| 브리프 | `build_brief.py` (공통), `build_brief_768.py` (768 전용) | 브리프를 만들 때 |
+| 수집 (가끔) | `fetch_ctgov.py`, `fetch_figures.py`, `fetch_journals.py`, `biblio_oa.py`, `figures_*.py`, `hta_studies.py`, `ledger.py` | 임상시험·그림·학술지·식약처 대장을 새로 받을 때 |
+| 내부 모듈 | `knowledge.py`, `kt_review.py`, `review_fixes.py`, `audit_kt.py` | `build.py`가 불러 씀 |
+
+### 문서 (`docs/`)
+
+- `HANDOVER.md`: 이 문서
+- `products/{ID}.md`: 제품별 상세 (자동 생성)
+- `KT_UPDATE_2026-12-16.md`, `DESIGN_VALIDATION_2026-12-17.md`: 검토 기록
+- `verification/`: 개별 항목 검증 기록
+
+---
+
+## 4. 자주 하는 작업
+
+### 값 하나 고치기
+```bash
+pip install pyyaml
+# data/ 아래 해당 YAML 수정 (출처 URL·확인일 함께)
+python scripts/build.py
+python scripts/validate_data.py
+python scripts/test_knowledge.py
+git add -A && git commit -m "..." && git push
+```
+- 푸시 후 GitHub Actions("Validate evidence data")와 Pages 배포가 끝나면 사이트를 새로고침해 반영을 확인함.
+
+### 로컬에서 보기
+```bash
+python -m http.server 8765
+# http://localhost:8765 접속
+```
+
+### 식약처 공개 문서 추가
+1. 의료기기안심책방(emedi.mfds.go.kr)에서 품목 조회 → 공개 문서 ID 확인
+2. `data/mfds_doc_ids.txt`에 추가, 원본 PDF는 `mfds/docs/`에 저장
+3. `python scripts/build_mfds_docs.py` → `index.html`의 `mfds_docs.js?v=` 갱신
+
+---
+
+## 5. 작성 규칙 (요약)
+
+- 모든 값에 출처와 확인일. 원문 쪽 번호까지 적을 수 있으면 적음.
+- "보고되지 않음"(원문에 없음)과 "확인 필요"(아직 못 찾음)를 구분함.
+- 같은 회사의 다른 품목 허가를 이 제품 허가로 올리지 않음 (보유 / 별도 품목 / 미확인으로 판정).
+- 그림은 CC BY·CC0만 원본 사용. NC·ND 그림은 논문 수치로 다시 그림.
+- 약어는 정식 명칭을 함께 적음. 예: CUPS (Clinically Uncertain Parkinsonian Syndromes, 임상적으로 불확실한 파킨슨증)
+- 좋은 결과와 유의차 없는·불리한 결과를 함께 적음.
+
+---
+
+## 6. 이 사이트를 만드는 AI Agent 지시서
+
+이 저장소 밖, 같은 상위 폴더의 `prompts/`에 있음 (Git 저장소 아님).
+
+| 위치 | 내용 |
+|---|---|
+| `prompts/agent-architecture.html` | Agent 구성도 (브라우저로 열기). 처음 보는 사람은 이것부터 |
+| `prompts/evidence-hub-kit/` | Agent Kit v0.4. Orchestrator + 실무 Agent 10개 지시서, 의료 AI 팩, 프로젝트 설정 |
+| `prompts/evidence-hub-kit/packs/medical-ai/BRIEF_FORMAT.md` | 493 기준 브리프 형식 |
+| `prompts/evidence-hub-kit/packs/medical-ai/BRIEF_REQUEST.md` | 브리프 제작 요청서 양식 |
+| `prompts/archive/` | 지시서 초안 v0.1·v0.2 (기록용) |
+
+---
+
+## 7. 남은 과제
+
+- 내부용 브리프를 공개 저장소에서 분리할지 결정
+- 493 형식으로 아직 만들지 않은 제품 브리프 (현재 493·508·768·820만 전용 브리프)
+- 508·768 브리프를 공통 생성기(`build_brief.py`) 데이터로 옮길지 검토
+- Heuron PD 허가(제허 25-368)의 성능 문서 입수, 논문 버전과 허가 버전 대응 확인
+- Agent Kit을 저장소에 설치(`.claude/agents/`)하고 Git으로 관리
