@@ -92,11 +92,10 @@ GitHub Actions 검증 → GitHub Pages 배포
 | 파일 | 내용 |
 |---|---|
 | `493.html`, `493-internal.html` | **기준 브리프** (Medical Insight-ICH). 다른 제품도 이 형식을 따름 |
-| `508*.html`, `768*.html` | 493 형식 이전에 개별 제작한 브리프 (768은 `scripts/build_brief_768.py`로 생성) |
-| `820*.html` | 공통 생성기로 만든 첫 브리프 (Heuron PD) |
+| `{ID}.html`, `{ID}-internal.html` | 나머지 24개 제품 브리프. 모두 공통 생성기로 생성 (2026-12-18, 768·508도 이전 완료) |
 | `data/{ID}.json` | 공통 생성기용 브리프 데이터 |
 | `evidence-brief.css`, `evidence-brief.js` | 493 형식 공통 디자인·넘기기 |
-| `product.html`, `product.js`, `product.css` | 전용 브리프가 없는 제품의 기본 브리프 |
+| `product.html`, `product.js`, `product.css` | 옛 기본 브리프 (현재 25개 모두 전용 브리프가 있어 쓰이지 않음) |
 | `evidence.js`, `evidence-verified.js` | 기본 브리프용 근거 데이터 |
 
 - **새 제품 브리프 만들기:** `brief/data/{ID}.json` 작성 → `python scripts/build_brief.py {ID}` → `deck.js`의 `KT_BRIEF`에 `{ID}`와 `'{ID}i'`(내부용) 추가.
@@ -110,7 +109,7 @@ GitHub Actions 검증 → GitHub Pages 배포
 | 빌드 (매번) | `build.py` | 원본 데이터를 고친 뒤 항상 |
 | 검증 (매번) | `validate_data.py`, `test_knowledge.py` | 푸시 전. CI도 같은 검사를 함 |
 | 화면용 변환 | `build_mfds_docs.py`, `build_paper_notes.py` | 해당 원본을 고쳤을 때 |
-| 브리프 | `build_brief.py` (공통), `build_brief_768.py` (768 전용) | 브리프를 만들 때 |
+| 브리프 | `build_brief.py` (공통) | 브리프를 만들 때 (`build_brief_768.py`는 옛 방식, 사용 안 함) |
 | 수집 (가끔) | `fetch_ctgov.py`, `fetch_figures.py`, `fetch_journals.py`, `biblio_oa.py`, `figures_*.py`, `hta_studies.py`, `ledger.py` | 임상시험·그림·학술지·식약처 대장을 새로 받을 때 |
 | 내부 모듈 | `knowledge.py`, `kt_review.py`, `review_fixes.py`, `audit_kt.py` | `build.py`가 불러 씀 |
 
