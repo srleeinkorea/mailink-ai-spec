@@ -169,6 +169,7 @@ python -m http.server 8765
 |---|---|
 | `prompts/case-study.html` | **사례 소개**: 프로젝트를 처음 보는 사람에게 설명하는 한 페이지 (왜·무엇·구조·과정·원칙·Heuron PD 사례·배운 점) |
 | `prompts/agent-architecture.html` | Agent 구성도 (브라우저로 열기) |
+| `prompts/DESIGN_GUIDE.md` | 소개 페이지·문서 공통 디자인 지침 (aitrics Dr.Answer 사이트 기준) |
 | `prompts/evidence-hub-kit/` | Agent Kit v0.4. Orchestrator + 실무 Agent 10개 지시서, 의료 AI 팩, 프로젝트 설정 |
 | `prompts/evidence-hub-kit/packs/medical-ai/BRIEF_FORMAT.md` | 493 기준 브리프 형식 |
 | `prompts/evidence-hub-kit/packs/medical-ai/BRIEF_REQUEST.md` | 브리프 제작 요청서 양식 |
