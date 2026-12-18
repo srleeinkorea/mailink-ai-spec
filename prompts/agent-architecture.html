@@ -15,11 +15,12 @@ body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.65 "Pretendard V
 .in{max-width:1240px;margin:0 auto}
 h1,h2{font-weight:800;line-height:1.3;margin:0 0 12px;letter-spacing:-.02em}
 h1{font-size:clamp(26px,3.6vw,32px)}
-h2{font-size:20px;padding-bottom:10px;border-bottom:1px solid var(--line)}
+h2{font-size:20px;padding-bottom:12px;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:10px}
+h2 .no{flex:none;width:26px;height:26px;border-radius:7px;background:var(--acc);color:#fff;font-size:13px;display:grid;place-items:center}
 p{max-width:70ch;margin:0 0 12px}
 .lead{font-size:18px}
 .meta{color:var(--mut);font-size:14px}
-.soft{background:var(--soft)}
+.soft{background:#f8fafc}
 figure{margin:24px 0 0}
 figcaption{color:var(--mut);font-size:14px;margin-top:10px;max-width:80ch}
 .scroll{overflow-x:auto}
@@ -29,44 +30,72 @@ svg{display:block;width:100%;height:auto;color:var(--ink);font-family:"Pretendar
 .bx{fill:var(--box);stroke:var(--line);stroke-width:1.2}
 .op{fill:var(--acct);stroke:var(--acc);stroke-width:1.6}
 .grp{fill:none;stroke:var(--line);stroke-dasharray:5 4}
+/* 단계 색 */
+:root{--cr:#0284c7;--tr:#f0f9ff;--br:#7dd3fc;--cj:#7c3aed;--tj:#f5f3ff;--bj:#c4b5fd;--cd:#d97706;--td:#fffbeb;--bdd:#fcd34d;--cb:#0d9488;--tb:#f0fdfa;--bb:#5eead4;--cq:#e11d48;--tq:#fff1f2;--bq:#fda4af;--cp:#059669;--tp:#ecfdf5;--bp:#6ee7b7}
+.zone{stroke:none}.zone.r{fill:var(--tr)}.zone.j{fill:var(--tj)}.zone.d{fill:var(--td)}.zone.b{fill:var(--tb)}.zone.q{fill:var(--tq)}.zone.p{fill:var(--tp)}
+.bx.r{stroke:var(--br);stroke-width:1.5}.bx.j,.op.j{fill:#fff;stroke:var(--cj);stroke-width:1.8}.bx.b{stroke:var(--bb);stroke-width:1.5}.op.q{fill:#fff;stroke:var(--cq);stroke-width:1.8}.bx.p{stroke:var(--bp);stroke-width:1.5}
+.st.d{fill:#fef3c7;stroke:var(--cd);stroke-width:1.4}.st.p{fill:var(--cp);stroke:none}
+.grp.r{stroke:var(--br)}
+.acc-r{fill:var(--cr)}.acc-j{fill:var(--cj)}.acc-b{fill:var(--cb)}.acc-q{fill:var(--cq)}.acc-p{fill:var(--cp)}.acc-d{fill:var(--cd)}
+.la.r{fill:var(--cr)}.la.j{fill:var(--cj)}.la.d{fill:var(--cd)}.la.b{fill:var(--cb)}.la.q{fill:var(--cq)}.la.p{fill:var(--cp)}
+.orc{fill:url(#gO)}.w{fill:#fff!important}.w2{fill:#c7d2fe!important}
+.opus{fill:#1e1b4b}.opt{font:700 9.5px ui-monospace,Consolas,monospace;fill:#fff;letter-spacing:.08em}
+.res-ok{fill:var(--cp);stroke:none}.res-sep{fill:var(--td);stroke:var(--cd);stroke-width:1.4}.res-un{fill:#f3f4f6;stroke:#9ca3af;stroke-width:1.2}.res-na{fill:#fff;stroke:#9ca3af;stroke-width:1.2;stroke-dasharray:4 3}
 .st{fill:var(--soft);stroke:var(--line)}
-.ln{stroke:currentColor;stroke-width:1.3;fill:none}
+.ln{stroke:#64748b;stroke-width:1.3;fill:none}
 .dash{stroke:var(--acc);stroke-width:1.4;fill:none;stroke-dasharray:6 4}
 .t{font-size:14px;font-weight:700;fill:currentColor}
-.s{font-size:12px;fill:var(--mut)}
-.l{font-size:11px;fill:var(--mut)}
-.la{font-size:12px;fill:var(--acc);font-weight:600}
-.ah{fill:currentColor}
+.s{font-size:12px;fill:#475569}
+.l{font-size:11px;fill:#64748b;paint-order:stroke;stroke:#fff;stroke-width:3px;stroke-linejoin:round}
+.la{font-size:12px;fill:var(--acc);font-weight:800;letter-spacing:.02em}
+.ah{fill:#64748b}
 .aa{fill:var(--acc)}
-a.n{cursor:pointer}a.n:hover rect,a.n:focus rect{stroke:var(--acc);stroke-width:2}
+a.n{cursor:pointer}a.n rect{transition:filter .15s}a.n:hover rect:not(.opus),a.n:focus rect:not(.opus){filter:drop-shadow(0 3px 6px rgb(15 23 42/.18))}
 a.n:focus{outline:none}
 .key{display:flex;flex-wrap:wrap;gap:8px 20px;font-size:14px;color:var(--mut);margin-top:12px}
 .key i{display:inline-block;width:14px;height:14px;border-radius:3px;vertical-align:-2px;margin-right:6px;border:1.4px solid var(--line);background:var(--box)}
 .key i.o{background:var(--acct);border-color:var(--acc)}
+.key i.r{background:var(--tr);border-color:var(--cr)}.key i.j{background:var(--tj);border-color:var(--cj)}.key i.d{background:#fef3c7;border-color:var(--cd)}.key i.b{background:var(--tb);border-color:var(--cb)}.key i.q{background:var(--tq);border-color:var(--cq)}.key i.p{background:var(--cp);border-color:var(--cp)}.key i.k{background:#1e1b4b;border-color:#1e1b4b}
+.key b.ob{font:700 10px ui-monospace,Consolas,monospace;background:#1e1b4b;color:#fff;border-radius:999px;padding:1px 7px;margin-right:6px;letter-spacing:.08em}
 table{width:100%;border-collapse:collapse;font-size:15px}
 th,td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line)}
 th{font-size:12.5px;color:#fff;background:#18181b;font-weight:600}
+.scroll:has(>table){border:1px solid var(--line);border-radius:12px;background:#fff}
 td:first-child{font-weight:700;white-space:nowrap}
 .fn{font:400 12px/1.4 ui-monospace,Consolas,monospace;color:var(--mut)}
 code{font:13px ui-monospace,Consolas,monospace;background:var(--soft);padding:1px 5px;border-radius:4px}
 tr:target{background:var(--acct)}
 tr:target td:first-child{color:var(--acc)}
 .tag{display:inline-block;font-size:13px;padding:1px 8px;border-radius:999px;border:1px solid var(--line);color:var(--mut);white-space:nowrap}
-.tag.o{border-color:var(--acc);color:var(--acc)}
+.tag.o{border-color:#1e1b4b;color:#fff;background:#1e1b4b}
 .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:20px}
-.step{border:1px solid var(--line);border-radius:6px;padding:14px 16px;background:var(--box)}
+.step{border:1px solid var(--line);border-top:3px solid var(--sc,var(--acc));border-radius:10px;padding:14px 16px;background:var(--box);box-shadow:0 1px 2px rgb(15 23 42/.04)}
+.steps .step:nth-child(1){--sc:var(--cd)}.steps .step:nth-child(2){--sc:var(--cj)}.steps .step:nth-child(3){--sc:var(--acc)}.steps .step:nth-child(4){--sc:var(--cb)}
 .step b{display:block;font-size:16px}
 .step span{color:var(--mut);font-size:14px}
 .grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px 32px;margin-top:20px}
+.grid2>div{border:1px solid var(--line);border-radius:12px;padding:16px 18px;background:#fff;border-left:4px solid var(--gc,var(--acc))}
+.grid2>div:nth-child(1){--gc:var(--cj)}.grid2>div:nth-child(2){--gc:var(--cr)}.grid2>div:nth-child(3){--gc:var(--cq)}.grid2>div:nth-child(4){--gc:#1e1b4b}.grid2>div:nth-child(5){--gc:var(--cp)}
 .grid2 div b{display:block;margin-bottom:4px}
 .grid2 div p{color:var(--mut);font-size:15px}
 .cyc{display:grid;gap:10px;margin-top:20px}
 .cyc div{display:grid;grid-template-columns:7em minmax(0,1fr);gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
-.cyc div b{color:var(--acc)}
-nav.scroll{display:flex;gap:18px;font-size:14px;padding-block:12px;border-bottom:1px solid var(--line);white-space:nowrap}
+.cyc div b{color:var(--acc);display:inline-flex;align-items:center;gap:6px}.cyc div b::before{content:"";width:8px;height:8px;border-radius:50%;background:currentColor;flex:none}
+nav.scroll{display:flex;gap:6px;font-size:13.5px;padding-block:14px;white-space:nowrap}
+nav.scroll a{border:1px solid var(--line);border-radius:999px;padding:4px 12px;background:#fff}nav.scroll a:hover{border-color:var(--acc);text-decoration:none}
+.hero{border-radius:18px;padding:28px 28px 24px;background:radial-gradient(120% 140% at 100% 0,#ede9fe 0,transparent 55%),radial-gradient(90% 120% at 0 100%,#e0f2fe 0,transparent 55%),#fff;border:1px solid var(--line)}
+.pill{display:inline-block;font:600 11.5px ui-monospace,Consolas,monospace;letter-spacing:.06em;color:var(--acc);background:#fff;border:1px solid var(--accl,#c7d2fe);border-radius:999px;padding:3px 12px;margin-bottom:12px}
+.stats{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 6px}
+.stats div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 16px;min-width:130px}
+.stats b{display:block;font-size:24px;line-height:1.15;color:var(--sc2,var(--acc))}.stats span{font-size:12.5px;color:var(--mut)}
+.flowchips{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:6px 0 2px;font-size:13px;font-weight:700}
+.flowchips span{border-radius:999px;padding:3px 12px;color:#fff}.flowchips i{color:#94a3b8;font-style:normal}
+.dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:7px;vertical-align:1px}
+.dot.r{background:var(--cr)}.dot.j{background:var(--cj)}.dot.b{background:var(--cb)}.dot.q{background:var(--cq)}.dot.k{background:#1e1b4b}
 nav a{color:var(--ink);text-decoration:none}nav a:hover{color:var(--acc)}
-a.n.on rect{stroke:var(--acc);stroke-width:2.6}
-.ex{margin-top:16px;border:1.5px solid var(--acc);border-radius:6px;background:var(--box);padding:18px 20px}
+a.n.on rect:not(.opus):not(.zone){stroke-width:2.8;filter:drop-shadow(0 4px 10px rgb(15 23 42/.2))}
+.ex{margin-top:16px;border:1px solid var(--line);border-top:4px solid var(--zc,var(--acc));border-radius:12px;background:linear-gradient(var(--zt,var(--acct)),#fff 90px);padding:18px 20px;box-shadow:0 4px 16px rgb(15 23 42/.06)}
+.ex h3{color:var(--zc,var(--ink))}
 .exh{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:baseline}
 .ex h3{font-size:20px;font-weight:800;margin:0}
 .exg{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin-top:14px}
@@ -104,6 +133,8 @@ html{scroll-padding-top:24px}
 
 <section class="band">
 <div class="in">
+<div class="hero">
+<span class="pill">— EVIDENCE HUB · AGENT ARCHITECTURE v0.4 —</span>
 <h1>Evidence Hub Agent 구성도</h1>
 <p class="lead">총괄 Agent(Orchestrator) 1개가 실무 Agent 10개(국가 모듈 포함)를 이끌고, 조사 → 판정 → 구축 → 검사 → 배포 순서로 진행.</p>
 <ul class="cl lead2">
@@ -112,7 +143,10 @@ html{scroll-padding-top:24px}
 <li><b>검사</b>는 만든 Agent와 분리된 별도 Agent가 (같은 실수를 반복하지 않게)</li>
 <li><b>Evidence Brief</b>는 기준 제품 493 형식 하나로 통일 (데이터만 쓰고 화면 틀은 공통)</li>
 </ul>
+<div class="flowchips"><span style="background:var(--cr)">1 조사</span><i>→</i><span style="background:var(--cj)">2 판정</span><i>→</i><span style="background:var(--cb)">3 구축</span><i>→</i><span style="background:var(--cq)">4 검사</span><i>→</i><span style="background:var(--cp)">5 배포</span></div>
+<div class="stats"><div><b>1 + 10</b><span>총괄 + 실무 Agent</span></div><div style="--sc2:var(--cr)"><b>4</b><span>병렬 조사 Agent</span></div><div style="--sc2:#1e1b4b"><b>4</b><span>상위 모델(Opus) 판단·검사</span></div><div style="--sc2:var(--cd)"><b>1곳</b><span>원본 데이터 (data/*.yaml)</span></div></div>
 <p class="meta">Agent Kit v0.4 기준 · 2026-12-18 · 도식의 상자에 마우스를 올리거나 누르면 바로 아래에 실제 데이터 예시 표시</p>
+</div>
 <nav class="scroll"><a href="#flow">전체 흐름</a><a href="#files">정의 파일</a><a href="#roles">Agent 역할</a><a href="#reg">규제 모듈</a><a href="#data">데이터 → 화면</a><a href="#brief">Brief 제작</a><a href="#rules">설계 원칙</a><a href="#ops">운영 주기</a><a href="architecture.html">아키텍처 →</a><a href="case-study.html">사례 소개 →</a></nav>
 
 <figure id="flow">
@@ -121,39 +155,46 @@ html{scroll-padding-top:24px}
 <defs>
 <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="ah" d="M0 0L10 5L0 10z"/></marker>
 <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="aa" d="M0 0L10 5L0 10z"/></marker>
+<linearGradient id="gO" x1="0" x2="1"><stop offset="0" stop-color="#1e1b4b"/><stop offset=".55" stop-color="#3730a3"/><stop offset="1" stop-color="#4f46e5"/></linearGradient>
 </defs>
+<rect class="zone r" x="8" y="98" width="326" height="420" rx="12"/>
+<rect class="zone j" x="366" y="98" width="228" height="420" rx="12"/>
+<rect class="zone d" x="612" y="98" width="66" height="420" rx="12"/>
+<rect class="zone b" x="688" y="98" width="224" height="420" rx="12"/>
+<rect class="zone q" x="928" y="98" width="134" height="420" rx="12"/>
+<rect class="zone p" x="1070" y="98" width="122" height="420" rx="12"/>
 
-<a class="n" href="#a-orch"><rect class="op" x="20" y="20" width="1160" height="50" rx="6"/>
-<text class="t" x="40" y="51">Orchestrator</text><text class="s" x="150" y="51">작업 배분 · 충돌 판정 · 결정 기록 · 완료 검사 — 데이터 값은 직접 입력하지 않음</text></a>
+<a class="n" href="#a-orch"><rect class="orc" x="20" y="20" width="1160" height="50" rx="10"/>
+<text class="t w" x="40" y="51">Orchestrator</text><text class="s w2" x="150" y="51">작업 배분 · 충돌 판정 · 결정 기록 · 완료 검사 — 데이터 값은 직접 입력하지 않음</text><rect x="1108" y="36" width="54" height="18" rx="9" fill="#fff" fill-opacity=".18"/><text class="opt" x="1135" y="49" text-anchor="middle">OPUS</text></a>
 <g class="dash"><line x1="170" y1="70" x2="170" y2="94" marker-end="url(#ab)"/><line x1="480" y1="70" x2="480" y2="94" marker-end="url(#ab)"/><line x1="800" y1="70" x2="800" y2="94" marker-end="url(#ab)"/><line x1="995" y1="70" x2="995" y2="94" marker-end="url(#ab)"/><line x1="1130" y1="70" x2="1130" y2="94" marker-end="url(#ab)"/></g>
 
-<text class="la" x="20" y="114">1 조사 · 병렬</text>
-<text class="la" x="380" y="114">2 판정</text>
-<text class="la" x="625" y="114">원본</text>
-<text class="la" x="700" y="114">3 구축 · 순차</text>
-<text class="la" x="940" y="114">4 검사</text>
-<text class="la" x="1080" y="114">5 배포</text>
+<text class="la r" x="20" y="114">1 조사 · 병렬</text>
+<text class="la j" x="380" y="114">2 판정</text>
+<text class="la d" x="625" y="114">원본</text>
+<text class="la b" x="700" y="114">3 구축 · 순차</text>
+<text class="la q" x="940" y="114">4 검사</text>
+<text class="la p" x="1080" y="114">5 배포</text>
 
-<a class="n" href="#a-intake"><rect class="bx" x="20" y="125" width="300" height="50" rx="6"/><text class="t" x="36" y="146">Intake</text><text class="s" x="36" y="164">제품 기본 정보 · 화면 이미지</text></a>
+<a class="n" href="#a-intake"><rect class="bx r" x="20" y="125" width="300" height="50" rx="8"/><text class="t" x="36" y="146">Intake</text><text class="s" x="36" y="164">제품 기본 정보 · 화면 이미지</text></a>
 
-<rect class="grp" x="20" y="190" width="300" height="130" rx="6"/>
+<rect class="grp r" x="20" y="190" width="300" height="130" rx="8"/>
 <text class="t" x="36" y="211">Registry 국가 모듈</text>
-<a class="n" href="#a-regm"><rect class="bx" x="36" y="223" width="84" height="44" rx="6"/><text class="t" x="78" y="250" text-anchor="middle">MFDS</text>
-<rect class="bx" x="128" y="223" width="84" height="44" rx="6"/><text class="t" x="170" y="250" text-anchor="middle">FDA</text>
-<rect class="bx" x="220" y="223" width="84" height="44" rx="6"/><text class="t" x="262" y="250" text-anchor="middle">CE</text>
-<rect class="grp" x="36" y="279" width="268" height="28" rx="6"/><text class="s" x="170" y="298" text-anchor="middle">+ PMDA · NMPA · TGA 확장 슬롯</text></a>
+<a class="n" href="#a-regm"><rect class="bx r" x="36" y="223" width="84" height="44" rx="8"/><text class="t" x="78" y="250" text-anchor="middle">MFDS</text>
+<rect class="bx r" x="128" y="223" width="84" height="44" rx="8"/><text class="t" x="170" y="250" text-anchor="middle">FDA</text>
+<rect class="bx r" x="220" y="223" width="84" height="44" rx="8"/><text class="t" x="262" y="250" text-anchor="middle">CE</text>
+<rect class="grp r" x="36" y="279" width="268" height="28" rx="8"/><text class="s" x="170" y="298" text-anchor="middle">+ PMDA · NMPA · TGA 확장 슬롯</text></a>
 
-<a class="n" href="#a-evid"><rect class="bx" x="20" y="335" width="300" height="80" rx="6"/><text class="t" x="36" y="362">Evidence</text><text class="s" x="36" y="384">논문 · 임상시험 등록 · 그림 라이선스</text></a>
+<a class="n" href="#a-evid"><rect class="bx r" x="20" y="335" width="300" height="80" rx="8"/><text class="t" x="36" y="362">Evidence</text><text class="s" x="36" y="384">논문 · 임상시험 등록 · 그림 라이선스</text></a>
 
-<rect class="grp" x="20" y="430" width="300" height="75" rx="6"/>
+<rect class="grp r" x="20" y="430" width="300" height="75" rx="8"/>
 <text class="t" x="36" y="451">Access</text><text class="s" x="96" y="451">신의료기술평가 · 급여</text>
-<a class="n" href="#a-access"><rect class="bx" x="36" y="462" width="128" height="34" rx="6"/><text class="t" x="100" y="484" text-anchor="middle">NECA</text>
-<rect class="bx" x="176" y="462" width="128" height="34" rx="6"/><text class="t" x="240" y="484" text-anchor="middle">HIRA</text></a>
+<a class="n" href="#a-access"><rect class="bx r" x="36" y="462" width="128" height="34" rx="8"/><text class="t" x="100" y="484" text-anchor="middle">NECA</text>
+<rect class="bx r" x="176" y="462" width="128" height="34" rx="8"/><text class="t" x="240" y="484" text-anchor="middle">HIRA</text></a>
 
-<a class="n" href="#a-lead"><rect class="op" x="380" y="215" width="200" height="70" rx="6"/><text class="t" x="396" y="243">Registry Lead</text><text class="s" x="396" y="264">보유 · 별도 품목 · 미확인 판정</text></a>
-<a class="n" href="#a-appr"><rect class="op" x="380" y="345" width="200" height="70" rx="6"/><text class="t" x="396" y="373">Appraisal</text><text class="s" x="396" y="394">근거 수준 A~E · 대표 성능</text></a>
+<a class="n" href="#a-lead"><rect class="op j" x="380" y="215" width="200" height="70" rx="8"/><rect class="opus" x="524" y="223" width="46" height="17" rx="8.5"/><text class="opt" x="547" y="235" text-anchor="middle">OPUS</text><text class="t" x="396" y="243">Registry Lead</text><text class="s" x="396" y="264">보유 · 별도 품목 · 미확인 판정</text></a>
+<a class="n" href="#a-appr"><rect class="op j" x="380" y="345" width="200" height="70" rx="8"/><rect class="opus" x="524" y="353" width="46" height="17" rx="8.5"/><text class="opt" x="547" y="365" text-anchor="middle">OPUS</text><text class="t" x="396" y="373">Appraisal</text><text class="s" x="396" y="394">근거 수준 A~E · 대표 성능</text></a>
 
-<rect class="st" x="625" y="125" width="40" height="380" rx="6"/>
+<rect class="st d" x="625" y="125" width="40" height="380" rx="8"/>
 <text class="s" transform="translate(650 315) rotate(-90)" text-anchor="middle">data/*.yaml 원본 데이터 (출처·확인일 포함)</text>
 
 <line class="ln" x1="320" y1="150" x2="621" y2="150" marker-end="url(#ar)"/><text class="l" x="480" y="143" text-anchor="middle">기본 정보</text>
@@ -166,23 +207,23 @@ html{scroll-padding-top:24px}
 <line class="ln" x1="320" y1="498" x2="621" y2="498" marker-end="url(#ar)"/><text class="l" x="480" y="492" text-anchor="middle">고시 · 급여 상태</text>
 
 <line class="ln" x1="665" y1="180" x2="696" y2="180" marker-end="url(#ar)"/><text class="l" x="680" y="172" text-anchor="middle">빌드</text>
-<a class="n" href="#a-build"><rect class="bx" x="700" y="150" width="200" height="60" rx="6"/><text class="t" x="716" y="176">Build &amp; Release</text><text class="s" x="716" y="196">빌드 · 검증 · CI</text></a>
-<a class="n" href="#a-front"><rect class="bx" x="700" y="260" width="200" height="60" rx="6"/><text class="t" x="716" y="286">Frontend/UX</text><text class="s" x="716" y="306">화면 · 디자인 · 접근성</text></a>
-<a class="n" href="#a-cont"><rect class="bx" x="700" y="370" width="200" height="60" rx="6"/><text class="t" x="716" y="396">Content</text><text class="s" x="716" y="416">Brief(493 형식) · 요약 · 도표</text></a>
+<a class="n" href="#a-build"><rect class="bx b" x="700" y="150" width="200" height="60" rx="8"/><text class="t" x="716" y="176">Build &amp; Release</text><text class="s" x="716" y="196">빌드 · 검증 · CI</text></a>
+<a class="n" href="#a-front"><rect class="bx b" x="700" y="260" width="200" height="60" rx="8"/><text class="t" x="716" y="286">Frontend/UX</text><text class="s" x="716" y="306">화면 · 디자인 · 접근성</text></a>
+<a class="n" href="#a-cont"><rect class="bx b" x="700" y="370" width="200" height="60" rx="8"/><text class="t" x="716" y="396">Content</text><text class="s" x="716" y="416">Brief(493 형식) · 요약 · 도표</text></a>
 <line class="ln" x1="800" y1="210" x2="800" y2="256" marker-end="url(#ar)"/><text class="l" x="808" y="238">products.json</text>
 <line class="ln" x1="800" y1="320" x2="800" y2="366" marker-end="url(#ar)"/><text class="l" x="808" y="348">화면 틀</text>
 
 <line class="ln" x1="900" y1="290" x2="936" y2="290" marker-end="url(#ar)"/><text class="l" x="918" y="282" text-anchor="middle">완성본</text>
-<a class="n" href="#a-qa"><rect class="op" x="940" y="260" width="110" height="60" rx="6"/><text class="t" x="956" y="286">QA</text><text class="s" x="956" y="306">원문 대조 · 회귀</text></a>
+<a class="n" href="#a-qa"><rect class="op q" x="940" y="260" width="110" height="60" rx="8"/><rect class="opus" x="998" y="239" width="46" height="17" rx="8.5"/><text class="opt" x="1021" y="251" text-anchor="middle">OPUS</text><text class="t" x="956" y="286">QA</text><text class="s" x="956" y="306">원문 대조 · 회귀</text></a>
 <line class="ln" x1="1050" y1="290" x2="1076" y2="290" marker-end="url(#ar)"/><text class="l" x="1063" y="282" text-anchor="middle">승인</text>
-<a class="n" href="#a-build"><rect class="bx" x="1080" y="260" width="100" height="60" rx="6"/><text class="t" x="1096" y="286">배포</text><text class="s" x="1096" y="306">푸시 · 주소 확인</text></a>
+<a class="n" href="#a-build"><rect class="bx p" x="1080" y="260" width="100" height="60" rx="8"/><text class="t" x="1096" y="286">배포</text><text class="s" x="1096" y="306">푸시 · 주소 확인</text></a>
 <line class="ln" x1="1130" y1="320" x2="1130" y2="366" marker-end="url(#ar)"/>
-<rect class="st" x="1080" y="370" width="100" height="60" rx="6"/><text class="t" x="1096" y="396">공개 사이트</text><text class="s" x="1096" y="416">GitHub Pages</text>
+<rect class="st p" x="1080" y="370" width="100" height="60" rx="8"/><text class="t w" x="1096" y="396">공개 사이트</text><text class="s w" x="1096" y="416">GitHub Pages</text>
 
-<path class="dash" d="M995 320V540H170V509" marker-end="url(#ab)"/><text class="la" x="580" y="533" text-anchor="middle">반려 → 해당 Agent 재작업</text>
+<path class="dash" style="stroke:var(--cq)" d="M995 320V540H170V509" marker-end="url(#ab)"/><text class="la q" x="580" y="533" text-anchor="middle">반려 → 해당 Agent 재작업</text>
 </svg>
 </div>
-<div class="key"><span><i class="o"></i>판정·검사 Agent (상위 모델)</span><span><i></i>수집·구현 Agent (중간 모델)</span><span>점선 테두리: 같은 Agent의 모듈 묶음</span></div>
+<div class="key"><span><i class="k"></i>총괄</span><span><i class="r"></i>조사 (병렬)</span><span><i class="j"></i>판정</span><span><i class="d"></i>원본 데이터</span><span><i class="b"></i>구축</span><span><i class="q"></i>검사</span><span><i class="p"></i>배포</span><span><b class="ob">OPUS</b>상위 모델 (나머지는 Sonnet)</span><span>점선 테두리: 같은 Agent의 모듈 묶음</span></div>
 <div id="ex" class="ex" aria-live="polite"></div>
 <figcaption><ul class="cl">
 <li>모든 조사·판정 결과는 원본 데이터(data/*.yaml) 한 곳에 모임</li>
@@ -196,7 +237,7 @@ html{scroll-padding-top:24px}
 
 <section class="band soft" id="files">
 <div class="in">
-<h2>Agent 정의는 3단 폴더에 나뉘어 있음</h2>
+<h2><span class="no">1</span>Agent 정의는 3단 폴더에 나뉘어 있음</h2>
 <ul class="cl">
 <li>위치: <code>mailink-ai-spec 저장소 prompts/evidence-hub-kit/</code></li>
 <li>Core는 거의 그대로 두고, 분야가 바뀌면 팩을, 프로젝트가 바뀌면 설정만 바꿈</li>
@@ -221,7 +262,7 @@ html{scroll-padding-top:24px}
 
 <section class="band" id="roles">
 <div class="in">
-<h2>Agent마다 받는 것과 넘기는 것이 정해져 있음</h2>
+<h2><span class="no">2</span>Agent마다 받는 것과 넘기는 것이 정해져 있음</h2>
 <ul class="cl">
 <li>각 Agent는 자기 담당 파일만 수정</li>
 <li>다른 Agent의 파일을 고쳐야 하면 직접 고치지 않고 Orchestrator에 요청</li>
@@ -230,17 +271,17 @@ html{scroll-padding-top:24px}
 <table class="stack">
 <thead><tr><th>Agent</th><th>하는 일</th><th>받는 것</th><th>넘기는 것</th><th>모델 · 실행</th></tr></thead>
 <tbody>
-<tr id="a-orch"><td>Orchestrator<br><small class="fn">core/ORCHESTRATOR.md</small></td><td>티켓 배분, 충돌 판정, 결정 기록(DECISIONS.md), 단계별 완료 검사, Agent 보고 수치를 표본으로 직접 원문 확인</td><td>제품 목록, 각 Agent 보고서</td><td>작업 지시, 재작업 지시</td><td><span class="tag o">Opus · 메인 세션</span></td></tr>
-<tr id="a-intake"><td>Intake<br><small class="fn">intake.md</small></td><td>제품명·제조사·입출력·처리 시간·대상 연령·결과 화면 수집</td><td>사내 연동 목록, 제조사 자료</td><td>products.yaml, images.yaml</td><td><span class="tag">Sonnet · 제품별 병렬</span></td></tr>
-<tr id="a-regm"><td>Registry 모듈<br><small class="fn">registry-module.md</small></td><td>MFDS·FDA·CE 공식 DB 조회, 허가증·Summary 원문 PDF 확보</td><td>제품명, 제조사</td><td>공통 형식 records</td><td><span class="tag">Sonnet · 국가별 병렬</span></td></tr>
-<tr id="a-lead"><td>Registry Lead<br><small class="fn">registry-lead.md</small></td><td>국가별 결과를 같은 규칙으로 판정, 화면 표시값 확정</td><td>모듈 records</td><td>regulatory_official.json, 허가 시험 수치</td><td><span class="tag o">Opus · 순차</span></td></tr>
-<tr id="a-access"><td>Access<br><small class="fn">access.md</small></td><td>NECA 고시·보고서(쪽 번호까지), HIRA 심의 결과·수가</td><td>제품명</td><td>고시·급여 상태, 확증 임상 요약</td><td><span class="tag">Sonnet · 제품별 병렬</span></td></tr>
-<tr id="a-evid"><td>Evidence<br><small class="fn">evidence.md</small></td><td>논문·임상시험 등록·그림 수집, 색인·이해관계·그림 단위 라이선스, 검증 성격(제조사 참여·독립), 제조사 수치 불일치 기록</td><td>제품명, 개발 코드</td><td>biblio, ctgov, figures</td><td><span class="tag">Sonnet · 제품별 병렬</span></td></tr>
-<tr id="a-appr"><td>Appraisal<br><small class="fn">appraisal.md</small></td><td>근거 수준 A~E, 핵심 논문 2~3건, 대표 성능·자료별 범위</td><td>Evidence·Lead·Access 결과</td><td>evidence.yaml, performance.yaml</td><td><span class="tag o">Opus · 순차</span></td></tr>
-<tr id="a-build"><td>Build &amp; Release<br><small class="fn">build-release.md</small></td><td>YAML → JSON 빌드, 지식 그래프, 검증, CI, 배포, 실제 주소에서 반영 확인</td><td>data/*.yaml</td><td>products.json, knowledge_graph.json, 배포</td><td><span class="tag">Sonnet · 순차</span></td></tr>
-<tr id="a-front"><td>Frontend/UX<br><small class="fn">frontend.md</small></td><td>Overview·Spec·상세·비교 화면, 다크 모드, 키보드 이동. 브리프는 틀에 없는 장면 유형이 필요할 때만 공통 틀 수정</td><td>생성 JSON</td><td>index.html, 브리프 공통 틀</td><td><span class="tag">Sonnet · 순차</span></td></tr>
-<tr id="a-cont"><td>Content<br><small class="fn">content.md</small></td><td>Evidence Brief(493 형식, 공개용·내부용), 한 줄 요약, 재사용 불가 그림의 새 도표. 제품별 HTML을 직접 만들지 않고 데이터만 씀</td><td>판정 결과, 공개 수치</td><td>brief/data/{id}.json → brief/{id}.html · {id}-internal.html</td><td><span class="tag">Sonnet · 병렬 가능</span></td></tr>
-<tr id="a-qa"><td>QA<br><small class="fn">qa.md</small></td><td>고위험 항목 전수 + 나머지 20% 원문 대조, 화면 점검. 브리프는 공개용·내부용 전체 장면, 넘침·인쇄·전체 화면, 다른 제품 회귀 점검</td><td>완성본</td><td>승인 또는 반려(수정 전·후·근거)</td><td><span class="tag o">Opus · 독립 문맥</span></td></tr>
+<tr id="a-orch"><td><i class="dot k"></i>Orchestrator<br><small class="fn">core/ORCHESTRATOR.md</small></td><td>티켓 배분, 충돌 판정, 결정 기록(DECISIONS.md), 단계별 완료 검사, Agent 보고 수치를 표본으로 직접 원문 확인</td><td>제품 목록, 각 Agent 보고서</td><td>작업 지시, 재작업 지시</td><td><span class="tag o">Opus · 메인 세션</span></td></tr>
+<tr id="a-intake"><td><i class="dot r"></i>Intake<br><small class="fn">intake.md</small></td><td>제품명·제조사·입출력·처리 시간·대상 연령·결과 화면 수집</td><td>사내 연동 목록, 제조사 자료</td><td>products.yaml, images.yaml</td><td><span class="tag">Sonnet · 제품별 병렬</span></td></tr>
+<tr id="a-regm"><td><i class="dot r"></i>Registry 모듈<br><small class="fn">registry-module.md</small></td><td>MFDS·FDA·CE 공식 DB 조회, 허가증·Summary 원문 PDF 확보</td><td>제품명, 제조사</td><td>공통 형식 records</td><td><span class="tag">Sonnet · 국가별 병렬</span></td></tr>
+<tr id="a-lead"><td><i class="dot j"></i>Registry Lead<br><small class="fn">registry-lead.md</small></td><td>국가별 결과를 같은 규칙으로 판정, 화면 표시값 확정</td><td>모듈 records</td><td>regulatory_official.json, 허가 시험 수치</td><td><span class="tag o">Opus · 순차</span></td></tr>
+<tr id="a-access"><td><i class="dot r"></i>Access<br><small class="fn">access.md</small></td><td>NECA 고시·보고서(쪽 번호까지), HIRA 심의 결과·수가</td><td>제품명</td><td>고시·급여 상태, 확증 임상 요약</td><td><span class="tag">Sonnet · 제품별 병렬</span></td></tr>
+<tr id="a-evid"><td><i class="dot r"></i>Evidence<br><small class="fn">evidence.md</small></td><td>논문·임상시험 등록·그림 수집, 색인·이해관계·그림 단위 라이선스, 검증 성격(제조사 참여·독립), 제조사 수치 불일치 기록</td><td>제품명, 개발 코드</td><td>biblio, ctgov, figures</td><td><span class="tag">Sonnet · 제품별 병렬</span></td></tr>
+<tr id="a-appr"><td><i class="dot j"></i>Appraisal<br><small class="fn">appraisal.md</small></td><td>근거 수준 A~E, 핵심 논문 2~3건, 대표 성능·자료별 범위</td><td>Evidence·Lead·Access 결과</td><td>evidence.yaml, performance.yaml</td><td><span class="tag o">Opus · 순차</span></td></tr>
+<tr id="a-build"><td><i class="dot b"></i>Build &amp; Release<br><small class="fn">build-release.md</small></td><td>YAML → JSON 빌드, 지식 그래프, 검증, CI, 배포, 실제 주소에서 반영 확인</td><td>data/*.yaml</td><td>products.json, knowledge_graph.json, 배포</td><td><span class="tag">Sonnet · 순차</span></td></tr>
+<tr id="a-front"><td><i class="dot b"></i>Frontend/UX<br><small class="fn">frontend.md</small></td><td>Overview·Spec·상세·비교 화면, 다크 모드, 키보드 이동. 브리프는 틀에 없는 장면 유형이 필요할 때만 공통 틀 수정</td><td>생성 JSON</td><td>index.html, 브리프 공통 틀</td><td><span class="tag">Sonnet · 순차</span></td></tr>
+<tr id="a-cont"><td><i class="dot b"></i>Content<br><small class="fn">content.md</small></td><td>Evidence Brief(493 형식, 공개용·내부용), 한 줄 요약, 재사용 불가 그림의 새 도표. 제품별 HTML을 직접 만들지 않고 데이터만 씀</td><td>판정 결과, 공개 수치</td><td>brief/data/{id}.json → brief/{id}.html · {id}-internal.html</td><td><span class="tag">Sonnet · 병렬 가능</span></td></tr>
+<tr id="a-qa"><td><i class="dot q"></i>QA<br><small class="fn">qa.md</small></td><td>고위험 항목 전수 + 나머지 20% 원문 대조, 화면 점검. 브리프는 공개용·내부용 전체 장면, 넘침·인쇄·전체 화면, 다른 제품 회귀 점검</td><td>완성본</td><td>승인 또는 반려(수정 전·후·근거)</td><td><span class="tag o">Opus · 독립 문맥</span></td></tr>
 </tbody>
 </table>
 </div>
@@ -249,7 +290,7 @@ html{scroll-padding-top:24px}
 
 <section class="band soft" id="reg">
 <div class="in">
-<h2>등록·허가는 조회만 국가별로 나누고 판정은 한 곳에서</h2>
+<h2><span class="no">3</span>등록·허가는 조회만 국가별로 나누고 판정은 한 곳에서</h2>
 <ul class="cl">
 <li>국가 모듈(MFDS·FDA·CE)은 각 나라 공식 DB에서 등록 정보를 찾아오기만 함</li>
 <li>찾아온 결과는 모두 같은 형식(records)으로 정리</li>
@@ -259,21 +300,21 @@ html{scroll-padding-top:24px}
 <div class="scroll">
 <svg class="mid" viewBox="0 0 900 270" role="img" aria-label="MFDS, FDA, CE 모듈이 같은 형식의 records를 만들고, Regulatory Lead가 relation 값으로 보유, 별도 품목, 미확인, 의료기기 비해당 중 하나를 판정한다">
 <defs><marker id="ar2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="ah" d="M0 0L10 5L0 10z"/></marker></defs>
-<rect class="bx" x="20" y="25" width="200" height="56" rx="6"/><text class="t" x="36" y="49">MFDS</text><text class="s" x="36" y="69">의료기기 대장 · 허가증</text>
-<rect class="bx" x="20" y="107" width="200" height="56" rx="6"/><text class="t" x="36" y="131">FDA</text><text class="s" x="36" y="151">510(k) · De Novo · Summary</text>
-<rect class="bx" x="20" y="189" width="200" height="56" rx="6"/><text class="t" x="36" y="213">CE</text><text class="s" x="36" y="233">Notified Body · EUDAMED</text>
-<rect class="st" x="290" y="75" width="220" height="120" rx="6"/><text class="t" x="306" y="100">공통 records</text>
+<rect class="bx r" x="20" y="25" width="200" height="56" rx="8"/><text class="t" x="36" y="49">MFDS</text><text class="s" x="36" y="69">의료기기 대장 · 허가증</text>
+<rect class="bx r" x="20" y="107" width="200" height="56" rx="8"/><text class="t" x="36" y="131">FDA</text><text class="s" x="36" y="151">510(k) · De Novo · Summary</text>
+<rect class="bx r" x="20" y="189" width="200" height="56" rx="8"/><text class="t" x="36" y="213">CE</text><text class="s" x="36" y="233">Notified Body · EUDAMED</text>
+<rect class="st d" x="290" y="75" width="220" height="120" rx="8"/><text class="t" x="306" y="100">공통 records</text>
 <text class="s" x="306" y="124">id · name · class · 결정일</text><text class="s" x="306" y="146">relation (제품 대응)</text><text class="s" x="306" y="168">source · checked</text>
 <polyline class="ln" points="220,53 255,53 255,120 286,120" marker-end="url(#ar2)"/>
 <line class="ln" x1="220" y1="135" x2="286" y2="135" marker-end="url(#ar2)"/>
 <polyline class="ln" points="220,217 255,217 255,150 286,150" marker-end="url(#ar2)"/>
 <text class="l" x="232" y="100">조회 결과</text>
-<rect class="op" x="570" y="105" width="120" height="60" rx="6"/><text class="t" x="586" y="131">Lead 판정</text><text class="s" x="586" y="151">relation 기준</text>
+<rect class="op j" x="570" y="105" width="120" height="60" rx="8"/><text class="t" x="586" y="131">Lead 판정</text><text class="s" x="586" y="151">relation 기준</text>
 <line class="ln" x1="510" y1="135" x2="566" y2="135" marker-end="url(#ar2)"/>
-<rect class="op" x="740" y="15" width="140" height="44" rx="22"/><text class="t" x="810" y="42" text-anchor="middle">보유</text>
-<rect class="bx" x="740" y="79" width="140" height="44" rx="22"/><text class="t" x="810" y="106" text-anchor="middle">별도 품목</text>
-<rect class="bx" x="740" y="143" width="140" height="44" rx="22"/><text class="t" x="810" y="170" text-anchor="middle">미확인</text>
-<rect class="bx" x="740" y="207" width="140" height="44" rx="22"/><text class="t" x="810" y="234" text-anchor="middle">의료기기 비해당</text>
+<rect class="res-ok" x="740" y="15" width="140" height="44" rx="22"/><text class="t w" x="810" y="42" text-anchor="middle">보유</text>
+<rect class="res-sep" x="740" y="79" width="140" height="44" rx="22"/><text class="t" x="810" y="106" text-anchor="middle">별도 품목</text>
+<rect class="res-un" x="740" y="143" width="140" height="44" rx="22"/><text class="t" x="810" y="170" text-anchor="middle">미확인</text>
+<rect class="res-na" x="740" y="207" width="140" height="44" rx="22"/><text class="t" x="810" y="234" text-anchor="middle">의료기기 비해당</text>
 <polyline class="ln" points="690,125 715,125 715,37 736,37" marker-end="url(#ar2)"/>
 <polyline class="ln" points="690,130 725,130 725,101 736,101" marker-end="url(#ar2)"/>
 <polyline class="ln" points="690,140 725,140 725,165 736,165" marker-end="url(#ar2)"/>
@@ -295,7 +336,7 @@ html{scroll-padding-top:24px}
 
 <section class="band" id="data">
 <div class="in">
-<h2>사람이 고치는 곳은 원본 데이터 한 곳뿐</h2>
+<h2><span class="no">4</span>사람이 고치는 곳은 원본 데이터 한 곳뿐</h2>
 <ul class="cl">
 <li>Agent는 원본 데이터(YAML 파일)에만 기록</li>
 <li>사이트 화면과 Brief는 빌드 프로그램이 자동으로 만듦</li>
@@ -312,7 +353,7 @@ html{scroll-padding-top:24px}
 
 <section class="band soft" id="brief">
 <div class="in">
-<h2>Evidence Brief는 493 형식 하나로 만듦 (v0.4)</h2>
+<h2><span class="no">5</span>Evidence Brief는 493 형식 하나로 만듦 (v0.4)</h2>
 <ul class="cl">
 <li>기준 제품: 493 Medical Insight-ICH 공개용·내부용 브리프 (설정 <code>brief.reference</code>)</li>
 <li>형식 문서: <code>packs/medical-ai/BRIEF_FORMAT.md</code> · 문서와 실제 화면이 다르면 실제 화면이 우선</li>
@@ -342,7 +383,7 @@ html{scroll-padding-top:24px}
 
 <section class="band" id="rules">
 <div class="in">
-<h2>다섯 가지 원칙으로 Agent를 나눔</h2>
+<h2><span class="no">6</span>다섯 가지 원칙으로 Agent를 나눔</h2>
 <div class="grid2">
 <div><b>판단 기준이 같은 일은 한 Agent에게</b><p>근거 수준·대표 성능 → Appraisal 하나가 담당<br>NECA·HIRA → Access 하나가 담당<br>→ 제품마다 기준이 달라지는 것을 막음</p></div>
 <div><b>반복되는 조회는 나눠서 동시에</b><p>나라별·제품별 조회는 서로 영향이 없음<br>→ 여러 Agent가 동시에 처리<br>→ Agent 하나에 제품 3~5개씩 배정</p></div>
@@ -355,7 +396,7 @@ html{scroll-padding-top:24px}
 
 <section class="band soft" id="ops">
 <div class="in">
-<h2>변경 감지는 자동, 반영은 사람 확인 후</h2>
+<h2><span class="no">7</span>변경 감지는 자동, 반영은 사람 확인 후</h2>
 <div class="cyc">
 <div><b>월 1회</b><span>규제 DB·논문·임상시험을 다시 검색<br>→ 바뀐 내용 보고서와 수정 초안은 자동 작성<br>→ 사람이 확인한 뒤 사이트에 반영</span></div>
 <div><b>수시</b><span>새 허가·고시·급여 결정이 나온 제품만<br>→ 조사부터 배포까지 다시 진행</span></div>
@@ -534,8 +575,10 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
 const box=document.getElementById('ex');
 const links=[...document.querySelectorAll('#flow a.n')];
 let pin='intake';
+const Z={orch:['#3730a3','#eef2ff'],intake:['#0284c7','#f0f9ff'],regm:['#0284c7','#f0f9ff'],access:['#0284c7','#f0f9ff'],evid:['#0284c7','#f0f9ff'],lead:['#7c3aed','#f5f3ff'],appr:['#7c3aed','#f5f3ff'],build:['#0d9488','#f0fdfa'],front:['#0d9488','#f0fdfa'],cont:['#0d9488','#f0fdfa'],qa:['#e11d48','#fff1f2']};
 function show(id){
  const e=E[id];if(!e)return;
+ box.style.setProperty('--zc',Z[id][0]);box.style.setProperty('--zt',Z[id][1]);
  box.innerHTML=`<div class="exh"><h3>${esc(e.name)}</h3><span class="tag${e.op?' o':''}">${esc(e.tag)}</span><span class="meta">${esc(e.role)}</span></div>
 <div class="exg"><div><h4>받는 것 · 찾는 곳</h4><ul>${e.in.map(x=>`<li>${esc(x)}</li>`).join('')}</ul><p class="exn">${esc(e.note).split('. ').join('<br>')}</p></div>
 <div><h4>산출 예시 · ${esc(e.file)}</h4><pre class="code">${esc(e.code)}</pre></div>
