@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>사례로 보는 MAI-EVIDENCE HUB</title>
+<meta name="claude:search" content="MAI-EVIDENCE HUB 프로젝트를 처음 보는 사람에게 설명하는 사례 페이지. 의료 AI 제품 25종의 허가·임상 근거를 공개 자료로 모은 사이트를 5일간 사람과 AI가 함께 만든 과정, 구조, 근거 원칙, Heuron PD 사례, 배운 점과 Agent 체계로의 일반화를 정리함.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+:root{color-scheme:light dark;--ink:light-dark(#1c2940,#e6eaf2);--mut:light-dark(#53627a,#a3adc2);--line:light-dark(#dfe5ef,#2c3550);--bg:light-dark(#f5f7fb,#0f1320);--card:light-dark(#fff,#171c2c);--acc:light-dark(#365ee8,#8aa2ff);--acct:light-dark(#eef2fe,#1c2544);--grn:light-dark(#047857,#5fd1a8);--amb:light-dark(#b45309,#f0b46a);--red:light-dark(#b91c1c,#f28b8b)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 "Pretendard Variable",Pretendard,system-ui,sans-serif;word-break:keep-all;overflow-wrap:break-word}
+.wrap{max-width:1040px;margin:0 auto;padding:40px 20px 80px}
+header{margin-bottom:28px}
+.eyebrow{color:var(--acc);font-weight:700;font-size:14px;letter-spacing:.02em}
+h1{font-size:clamp(28px,4.4vw,40px);line-height:1.25;margin:6px 0 12px;letter-spacing:-.02em}
+h2{font-size:22px;line-height:1.35;margin:0 0 14px;letter-spacing:-.01em;display:flex;gap:10px;align-items:baseline}
+h2 .no{color:var(--acc);font-size:15px;font-weight:800;flex:none}
+h3{font-size:17px;margin:20px 0 8px}
+p{margin:0 0 10px;max-width:72ch}
+.lead{font-size:18px;color:var(--ink)}
+.meta{color:var(--mut);font-size:14px}
+nav{display:flex;flex-wrap:wrap;gap:6px;margin-top:18px}
+nav a{font-size:14px;padding:4px 11px;border:1px solid var(--line);border-radius:999px;color:var(--mut);text-decoration:none;background:var(--card)}
+nav a:hover{color:var(--acc);border-color:var(--acc)}
+section.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:26px 28px;margin-top:18px}
+a{color:var(--acc)}
+ul{margin:6px 0 10px;padding-left:20px}li{margin:3px 0}
+.kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:18px 0 4px}
+.kpi div{background:var(--acct);border-radius:10px;padding:14px 16px}
+.kpi b{display:block;font-size:28px;line-height:1.2;color:var(--acc);letter-spacing:-.02em}
+.kpi span{font-size:14px;color:var(--mut)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin-top:12px}
+.box{border:1px solid var(--line);border-radius:10px;padding:14px 16px;background:var(--card)}
+.box b{display:block;margin-bottom:2px}
+.box span,.box p{color:var(--mut);font-size:14.5px}
+.box.ok{border-left:4px solid var(--grn)}.box.warn{border-left:4px solid var(--amb)}.box.bad{border-left:4px solid var(--red)}
+.flow{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin-top:14px;counter-reset:f}
+.flow div{position:relative;border:1px solid var(--line);border-radius:10px;padding:14px;background:var(--card)}
+.flow div::before{counter-increment:f;content:counter(f);position:absolute;top:-10px;left:12px;background:var(--acc);color:#fff;font-size:12px;font-weight:800;border-radius:999px;width:22px;height:22px;display:grid;place-items:center}
+.flow b{display:block;margin-top:4px}
+.flow span{color:var(--mut);font-size:14px}
+code{font:13px ui-monospace,Consolas,monospace;background:var(--acct);padding:1px 6px;border-radius:4px}
+table{width:100%;border-collapse:collapse;font-size:15px;margin-top:8px}
+th,td{text-align:left;vertical-align:top;padding:9px 10px;border-bottom:1px solid var(--line)}
+th{font-size:13px;color:var(--mut);font-weight:700}
+td:first-child{font-weight:700;white-space:nowrap}
+.scroll{overflow-x:auto}
+.tl{border-left:2px solid var(--line);margin:10px 0 0 8px;padding-left:20px}
+.tl div{position:relative;margin-bottom:16px}
+.tl div::before{content:"";position:absolute;left:-27px;top:7px;width:12px;height:12px;border-radius:50%;background:var(--card);border:3px solid var(--acc)}
+.tl b{display:block}
+.tl span{color:var(--mut);font-size:14.5px}
+.quote{border-left:4px solid var(--acc);background:var(--acct);border-radius:0 10px 10px 0;padding:12px 16px;margin:12px 0}
+.tag{display:inline-block;font-size:12.5px;font-weight:700;padding:1px 8px;border-radius:999px;background:var(--acct);color:var(--acc);margin-right:4px}
+.links a{display:block;padding:10px 0;border-bottom:1px solid var(--line);text-decoration:none}
+.links a span{color:var(--mut);font-size:14px;margin-left:6px}
+footer{margin-top:28px;color:var(--mut);font-size:13.5px}
+@media (max-width:600px){section.card{padding:20px 18px}td:first-child{white-space:normal}}
+@media print{body{background:#fff}section.card{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<div class="eyebrow">사례 소개 · 처음 보는 분용</div>
+<h1>사람과 AI가 5일 만에 만든<br>의료 AI 근거 허브</h1>
+<p class="lead">maiLink에 연동된 의료 AI 제품 25종의 허가·임상 근거·사양을 공개 자료로 모아 한 사이트에서 비교하게 만든 프로젝트임. 무엇을, 어떤 순서로, 어떤 원칙으로 만들었고 무엇을 배웠는지 정리함.</p>
+<p class="meta">MAI-EVIDENCE HUB · 2026-12-14 ~ 12-18 · 이 페이지 하나로 설명할 수 있도록 작성</p>
+<nav><a href="#why">왜</a><a href="#what">무엇</a><a href="#how">구조</a><a href="#path">진행 과정</a><a href="#rule">원칙</a><a href="#case">사례: Heuron PD</a><a href="#ai">AI 협업</a><a href="#learn">배운 점</a><a href="#reuse">다른 분야로</a><a href="#links">링크</a></nav>
+</header>
+
+<section class="card" id="why">
+<h2><span class="no">01</span>왜 만들었나</h2>
+<p>병원에서 의료 AI 도입을 검토할 때 묻는 질문은 늘 같음.</p>
+<div class="grid">
+<div class="box"><b>허가는 받았나?</b><span>식약처·FDA·CE 등록이 나라마다 다른 DB에 흩어져 있음. 같은 회사의 다른 제품 허가를 이 제품 허가로 오해하기 쉬움</span></div>
+<div class="box"><b>근거는 있나?</b><span>논문·임상시험 등록·평가 보고서가 제각각. 제조사 자료는 좋은 결과 위주</span></div>
+<div class="box"><b>보험이 되나?</b><span>신의료기술평가·혁신의료기술·급여 결정이 고시·보고서 PDF 안에 있음</span></div>
+</div>
+<p style="margin-top:14px">→ 이것을 <b>공개 원문 기준</b>으로, <b>모든 제품에 같은 잣대</b>로, <b>출처를 눌러 확인할 수 있게</b> 정리하는 것이 목표였음.</p>
+</section>
+
+<section class="card" id="what">
+<h2><span class="no">02</span>무엇이 만들어졌나</h2>
+<div class="kpi">
+<div><b>25</b><span>연동 제품</span></div>
+<div><b>243</b><span>연구 (논문·시험·보고서)</span></div>
+<div><b>392</b><span>출처 (원문 링크)</span></div>
+<div><b>200+</b><span>보관한 원문 PDF (식약처·FDA·평가보고서)</span></div>
+<div><b>308</b><span>커밋 (5일)</span></div>
+</div>
+<h3>화면 세 가지</h3>
+<div class="grid">
+<div class="box"><b>목록·비교</b><span>분야·제조사·근거 수준으로 거르고 제품끼리 비교</span><p><a href="https://srleeinkorea.github.io/mailink-ai-spec/#/">사이트 첫 화면 →</a></p></div>
+<div class="box"><b>제품 상세</b><span>제품 소개 → 사양 → 인증·급여 → 근거 → 출처. 허가 문서·논문 그림을 페이지 안에서 열람</span><p><a href="https://srleeinkorea.github.io/mailink-ai-spec/#/p/820">Heuron PD 상세 →</a></p></div>
+<div class="box"><b>Evidence Brief</b><span>발표용 슬라이드. 공개용과 내부용(불리한 결과·검토표 추가) 두 가지</span><p><a href="https://srleeinkorea.github.io/mailink-ai-spec/brief/493.html">기준 브리프 493 →</a></p></div>
+</div>
+</section>
+
+<section class="card" id="how">
+<h2><span class="no">03</span>어떤 구조인가</h2>
+<p>서버·DB 없이 <b>텍스트 데이터 파일 + 빌드 스크립트 + 정적 웹페이지</b>로만 만듦. 누구나 GitHub에서 고치고, 고친 기록이 모두 남음.</p>
+<div class="flow">
+<div><b>원본 데이터</b><span><code>data/*.yaml</code><br>값마다 출처 URL·확인일</span></div>
+<div><b>빌드</b><span><code>build.py</code>가 화면용 <code>products.json</code> 생성</span></div>
+<div><b>자동 검증</b><span>출처 누락·단위·범위·위험한 오류를 검사. 실패하면 배포 안 됨</span></div>
+<div><b>배포</b><span>GitHub에 올리면 GitHub Pages로 자동 공개</span></div>
+</div>
+<ul style="margin-top:14px">
+<li>화면 파일은 직접 고치지 않고 <b>원본 데이터만</b> 고침 → 화면과 근거가 어긋나지 않음</li>
+<li>원문 PDF(식약처·FDA·평가보고서)는 저장소에 보관 → 원문 사이트가 바뀌어도 확인 가능</li>
+<li>브리프도 같은 방식: 제품별 데이터 파일 1개 → 공통 생성기 → 공개용·내부용 동시 생성</li>
+</ul>
+</section>
+
+<section class="card" id="path">
+<h2><span class="no">04</span>5일간의 진행 과정</h2>
+<div class="tl">
+<div><b>12-14 · 뼈대 (커밋 88)</b><span>제품 비교표를 데이터 파일 → 자동 생성 구조로 만듦</span></div>
+<div><b>12-15 · 공식 자료 수집 (56)</b><span>maiLink 실제 화면 캡처 20개 제품, 신의료기술평가보고서 6건 확보·제품 대조</span></div>
+<div><b>12-16 · 내부 교육용으로 재구성 (46)</b><span>25개 제품을 사내 지식 전달(KT) 구조로 재편, 임상 근거 전수 감사, 제조사 최신 자료 반영</span></div>
+<div><b>12-17 · 근거 화면과 브리프 (113)</b><span>저널 지표·색인, EUDAMED(유럽 의료기기 DB) 대조, 식약처 원문 189건, 논문 그림 370여 개, 브리프 4종(493·508·768·820), 25개 제품 브리프 원문 대조</span></div>
+<div><b>12-18 · 정리와 체계화</b><span>불필요 파일 정리, 인수인계 문서, Agent 지시서 v0.4를 실제 Claude Code Agent 10개로 설치</span></div>
+</div>
+<p class="meta">12-17 하루에 커밋이 가장 많은 이유: 화면 기준과 브리프 형식을 이날 확정하면서 여러 번 고쳤기 때문 (→ 07 배운 점)</p>
+</section>
+
+<section class="card" id="rule">
+<h2><span class="no">05</span>근거를 다루는 원칙</h2>
+<p>이 프로젝트의 가치는 화면보다 <b>"믿을 수 있는가"</b>에 있음. 작업하며 쌓은 원칙을 모든 제품에 똑같이 적용함.</p>
+<div class="grid">
+<div class="box ok"><b>모든 값에 출처와 쪽 번호</b><span>숫자 옆의 번호를 누르면 원문으로 감</span></div>
+<div class="box ok"><b>"보고되지 않음" ≠ "확인 필요"</b><span>원문에 없는 것과 아직 못 찾은 것을 구분해 적음</span></div>
+<div class="box ok"><b>허가는 품목 단위로 판정</b><span>보유 / 별도 품목 / 미확인 / 의료기기 비해당. 같은 회사 다른 제품 허가를 옮겨 붙이지 않음</span></div>
+<div class="box warn"><b>불리한 결과도 함께</b><span>유의차 없음·성능 저하 하위군은 내부용 브리프에 반드시 기록</span></div>
+<div class="box warn"><b>그림은 라이선스대로</b><span>CC BY는 원본, 비상업·변경금지는 표기 후 열람만, 그 외는 공개 수치로 새로 그림</span></div>
+<div class="box warn"><b>추정 금지</b><span>유의성·버전 대응을 짐작하지 않음. 약어는 정식 명칭을 함께 적음</span></div>
+</div>
+</section>
+
+<section class="card" id="case">
+<h2><span class="no">06</span>사례 하나 따라가기: Heuron PD</h2>
+<p>파킨슨병 진단을 돕는 뇌 MRI 분석 AI. 이 제품 하나에서 프로젝트의 거의 모든 쟁점이 나왔음.</p>
+<div class="scroll"><table>
+<thead><tr><th>단계</th><th>발견한 것</th><th>처리</th></tr></thead>
+<tbody>
+<tr><td>허가 확인</td><td>사이트에는 "Heuron IPD"로 올라 있었는데, 2025-06 식약처 허가는 IPD와 NM 기능을 합친 <b>Heuron PD</b>(제허 25-368호)</td><td>제품명을 공식 명칭으로 바꾸고 이전 이름도 검색되게 함</td></tr>
+<tr><td>허가 문서</td><td>공개 문서가 IPD 품목만 연결돼 있고 NM 품목(제인 24-913호) 문서가 빠져 있음</td><td>NM 품목 원문 14건을 받아 품목별 표로 따로 표시</td></tr>
+<tr><td>논문 대조</td><td>논문 5편 중 일부는 제품명이 원문에 없고, 1편은 허가 범위 밖 환자군(수면행동장애)</td><td>제품 귀속 근거를 따로 적고, 허가 범위 밖 연구는 표시 후 공개 여부를 결정 과제로 남김</td></tr>
+<tr><td>성능 숫자</td><td>보정값과 원값, 판독자별 결과가 섞여 있음</td><td>원문 쪽 번호와 함께 구분해 적고, 판독자 간 차이는 내부용에 기록</td></tr>
+<tr><td>브리프</td><td>기준 형식(493)을 처음으로 다른 제품에 적용</td><td>데이터 파일 1개로 공개용 11장 · 내부용 14장 생성, 넘침 0건 확인 후 배포</td></tr>
+</tbody>
+</table></div>
+<div class="quote">한 제품을 끝까지 파고들면 규칙이 생기고, 그 규칙이 나머지 24개 제품의 기준이 됨.</div>
+</section>
+
+<section class="card" id="ai">
+<h2><span class="no">07</span>사람과 AI는 어떻게 나눠 일했나</h2>
+<div class="grid">
+<div class="box"><b>사람 (기획·판단)</b><span>무엇을 보여줄지, 기준 제품, 공개 범위, 문체·용어 규칙을 정하고 결과를 확인. 마음에 드는 화면(493 브리프)을 "기준"으로 지정</span></div>
+<div class="box"><b>AI (조사·구현·검증)</b><span>공식 DB 조회, 원문 PDF 확보, 논문 수치 대조, 데이터 작성, 화면 구현, 자동 검증, 배포와 실제 주소 확인</span></div>
+</div>
+<h3>그 경험을 Agent 팀으로 정리</h3>
+<p>한 대화에서 하던 일을 역할별 AI Agent로 나눠, 다음부터는 같은 품질로 반복할 수 있게 함.</p>
+<div class="flow">
+<div><b>조사 (동시에)</b><span>제품 정보 · 나라별 허가 DB · 급여·평가 · 논문</span></div>
+<div><b>판정 (차례로)</b><span>허가 표시값 판정 → 근거 수준·대표 성능 판정</span></div>
+<div><b>구축 (차례로)</b><span>데이터 빌드 → 화면 → 브리프·요약 문장</span></div>
+<div><b>검사 (분리)</b><span>만든 Agent와 다른 QA가 원문 대조, 틀리면 돌려보냄</span></div>
+<div><b>배포</b><span>자동 검증 통과 후 공개, 실제 주소에서 확인</span></div>
+</div>
+<p style="margin-top:12px">총괄 1 + 실무 Agent 10개. 판단·검사는 상위 모델, 수집·구현은 중간 모델. <a href="agent-architecture.html">Agent 구성도 자세히 보기 →</a></p>
+</section>
+
+<section class="card" id="learn">
+<h2><span class="no">08</span>배운 점</h2>
+<div class="grid">
+<div class="box bad"><b>기준을 늦게 정하면 다시 만든다</b><span>화면 디자인 개편 후 되돌림, 브리프 형식이 508 → 768 → 493으로 세 번 바뀜</span></div>
+<div class="box bad"><b>공개 범위는 처음에</b><span>내부용 브리프가 공개 주소에 올라감 → 아직 분리 과제로 남음</span></div>
+<div class="box bad"><b>데이터 파일이 늘어남</b><span>필요할 때마다 파일을 추가해 48개가 됨 → 영역별 5~6개로 묶는 게 좋음</span></div>
+<div class="box ok"><b>한 제품을 끝까지 먼저</b><span>493을 완성한 뒤에는 820 브리프가 데이터 파일 하나로 바로 나옴</span></div>
+<div class="box ok"><b>원칙을 문서로 남김</b><span>작업 중 생긴 규칙을 헌장·형식 문서에 즉시 반영해 다음 작업의 지시서가 됨</span></div>
+<div class="box ok"><b>검사는 따로</b><span>만든 쪽이 아닌 검사로 원문 대조할 때 수치·제품 귀속 오류가 잡힘</span></div>
+</div>
+<h3>다시 한다면 이 순서</h3>
+<div class="flow">
+<div><b>정하기</b><span>공개 범위, 기준 제품 1개, 원칙(헌장)</span></div>
+<div><b>데이터 틀</b><span>파일 5~6개, 출처·쪽·확인일 필수, 검증부터</span></div>
+<div><b>기준 제품 완주</b><span>조사부터 배포까지 1개를 끝까지</span></div>
+<div><b>Agent로 확장</b><span>3~5개씩 묶어 돌리고 묶음마다 확인</span></div>
+</div>
+</section>
+
+<section class="card" id="reuse">
+<h2><span class="no">09</span>다른 분야에도 쓸 수 있나</h2>
+<p>Agent 지시서를 3단으로 나눠 두었기 때문에 <b>분야 팩과 설정만 바꾸면</b> 됨.</p>
+<div class="scroll"><table>
+<thead><tr><th>층</th><th>내용</th><th>바꾸는 때</th></tr></thead>
+<tbody>
+<tr><td>공통 (Core)</td><td>공통 원칙, 총괄 규칙, Agent 10개</td><td>거의 안 바꿈</td></tr>
+<tr><td>분야 팩</td><td>수집 항목, 근거 수준, 지표, 나라·기관 모듈, 브리프 형식</td><td>의료 AI → 의약품 등 분야가 바뀔 때</td></tr>
+<tr><td>프로젝트 설정</td><td>제품 목록, 파일 위치, 공개 범위, 배포 방식</td><td>프로젝트마다</td></tr>
+</tbody>
+</table></div>
+<p style="margin-top:10px" class="meta">예: 일본 허가를 추가하려면 PMDA 모듈 카드 1개와 설정 한 줄을 추가함.</p>
+</section>
+
+<section class="card" id="links">
+<h2><span class="no">10</span>더 보기</h2>
+<div class="links">
+<a href="https://srleeinkorea.github.io/mailink-ai-spec/">MAI-EVIDENCE HUB 사이트<span>실제 결과물</span></a>
+<a href="agent-architecture.html">Agent 구성도<span>역할·흐름·Brief 제작 8단계</span></a>
+<a href="https://github.com/srleeinkorea/mailink-ai-spec/blob/main/docs/HANDOVER.md">인수인계 문서<span>폴더 구조, 자주 하는 작업</span></a>
+<a href="https://github.com/srleeinkorea/mailink-ai-spec/tree/main/prompts/evidence-hub-kit">Agent Kit v0.4<span>지시서 원본</span></a>
+</div>
+</section>
+
+<footer>2026-12-18 기준 · 수치는 저장소 자동 검증 결과(제품 25, 연구 243, 출처 392)와 커밋 기록 기준</footer>
+</div>
+</body>
+</html>
