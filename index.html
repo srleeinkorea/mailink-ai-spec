@@ -465,12 +465,12 @@ footer{background:var(--sec);border-top:1px solid var(--line)}
 .hcat button:hover{background:rgba(255,255,255,.16)}.hcat em{font-style:normal;color:#7fd6ce;margin-left:3px;font-weight:700}
 .hlv{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:18px 18px 14px;backdrop-filter:blur(6px)}
 .hlt{font-size:13px;font-weight:700;margin-bottom:10px}.hlt small{font-weight:400;color:#9fb0c4;margin-left:6px;font-size:11.5px}
-.hbar{display:flex;height:12px;border-radius:6px;overflow:hidden;gap:2px;margin-bottom:12px}
-.hbar i{cursor:pointer;transition:filter .15s}.hbar i:hover{filter:brightness(1.25)}
-.hbar .A{background:#3fbf7f}.hbar .B{background:#5b8def}.hbar .C{background:#e2b93b}.hbar .D{background:#e8894a}.hbar .E{background:#7d8594}
-.hleg{display:grid;grid-template-columns:1fr 1fr;gap:6px 14px;font-size:12px;color:#c3cfdd}
-.hleg span{display:flex;align-items:center;gap:7px;cursor:pointer}.hleg span:hover{color:#fff}.hleg em{font-style:normal;margin-left:auto;font-weight:700;color:#fff}
-.hleg .lv{width:18px;height:18px;font-size:11px}
+.hst{display:grid;gap:2px}.hst+.hlt{margin-top:16px;padding-top:14px;border-top:1px solid rgba(255,255,255,.12)}
+.hst button{all:unset;box-sizing:border-box;display:grid;grid-template-columns:150px minmax(0,1fr) 26px;align-items:center;gap:12px;padding:5px 6px;margin:0 -6px;border-radius:6px;font-size:13px;color:#c3cfdd;cursor:pointer}
+.hst button:hover{background:rgba(255,255,255,.08);color:#fff}.hst button:focus-visible{outline:2px solid #7fd6ce}
+.hst i{height:6px;border-radius:3px;background:rgba(255,255,255,.12);overflow:hidden}.hst u{display:block;height:100%;border-radius:3px;background:#4fc1b8}
+.hst em{font-style:normal;font-weight:700;color:#fff;text-align:right}
+@media (min-width:901px){.hb .kpis.hk{grid-template-columns:repeat(5,minmax(0,1fr))}}
 .hb .kpis.hk{margin:28px 0 0;border:1px solid rgba(255,255,255,.14);border-radius:12px;background:rgba(255,255,255,.04)}
 .hb .kpis.hk .kpi{background:transparent;border:0;border-right:1px solid rgba(255,255,255,.12);box-shadow:none;padding:16px 20px}
 .hb .kpis.hk .kpi:last-child{border-right:0}
@@ -754,27 +754,31 @@ function route(){
 
 /* ---------- list ---------- */
 function list(){
-  const cnt=l=>P.filter(p=>lvOf(p)===l).length;
   const mods=[...new Set(P.flatMap(p=>split(p.general.input_data)))].sort();
-  const withMetric=P.filter(p=>/AUC|민감도|ICC|HR|정확도|%p/.test(p.evidence.headline||"")).length;
-  const nS=P.reduce((a,p)=>a+(p.evidence.studies||[]).length,0),nB=P.reduce((a,p)=>a+(p.evidence.studies||[]).filter(s=>s.doi).length,0);
-  const nPdf=P.filter(p=>p.technical.perf_pdf).length,cats={};P.forEach(p=>{const c=p.category||"기타";cats[c]=(cats[c]||0)+1});
+  const papers=p=>(p.evidence.studies||[]).filter(s=>s.material_type==="paper"&&!s.bg).length;
+  const withPaper=P.filter(papers),nPaper=new Set(P.flatMap(p=>(p.evidence.studies||[]).filter(s=>s.material_type==="paper"&&!s.bg).map(s=>(s.doi||s.title).toLowerCase().trim()))).size;
+  const regN=k=>P.filter(p=>regs(p).includes(k)).length,krN=regN("MFDS"),htaP=P.filter(p=>htaOf(p).some(k=>k!==HTA[2]));
+  const hrow=([t,g,v,n])=>`<button data-hf="${g}" data-v="${esc(v)}"><span>${t}</span><i><u style="width:${n/P.length*100}%"></u></i><em>${n}</em></button>`;
+  const cats={};P.forEach(p=>{const c=p.category||"기타";cats[c]=(cats[c]||0)+1});
   app.innerHTML=`<section class="hb"><div class="wrap">
     <div class="hx"><div>
       <div class="eyebrow">maiLink Clinical Evidence Intelligence</div>
       <h1>마이링크 연동 의료 AI<br><span>Spec · 인허가 · 임상 근거</span></h1>
-      <p>마이링크에 연동된 의료 AI ${P.length}종의 허가 사양, 학습 데이터, 성능 지표와 임상 연구를 공개 자료로 정리했습니다. 일부 수치는 보도·제조사 발표이며 항목별로 표시했습니다. <a href="#/about">근거 수준·지표 기준 →</a></p>
+      <p>마이링크에 연동된 의료 AI ${P.length}종의 허가 사양, 학습 데이터, 성능 지표와 임상 연구를 공개 자료로 정리했습니다. 일부 수치는 보도·제조사 발표이며 항목별로 표시했습니다. <a href="#/about">지표 기준 →</a></p>
       <div class="hcat">${Object.entries(cats).sort((a,b)=>b[1]-a[1]).map(([c,n])=>`<button data-hcat="${esc(c)}">${esc(c)} <em>${n}</em></button>`).join("")}</div>
     </div>
-    <div class="hlv"><div class="hlt">근거 수준 분포 <small>사이트 자체 분류 · 클릭하면 묶어 보기</small></div>
-      <div class="hbar">${["A","B","C","D","E"].map(l=>cnt(l)?`<i class="${l}" style="flex:${cnt(l)}" data-hlv="${l}" title="${l} · ${esc(LV[l])}: ${cnt(l)}개"></i>`:"").join("")}</div>
-      <div class="hleg">${["A","B","C","D","E"].map(l=>`<span data-hlv="${l}"><b class="lv ${l}">${l}</b>${esc(LV[l])} <em>${cnt(l)}</em></span>`).join("")}</div>
+    <div class="hlv">
+      <div class="hlt">인허가 <small>제품 단위 · 클릭하면 해당 제품만 보기</small></div>
+      <div class="hst">${[["국내 허가·인증·신고","reg","MFDS",krN],["CE (유럽)","reg","CE",regN("CE")],["FDA (미국)","reg","FDA",regN("FDA")]].map(hrow).join("")}</div>
+      <div class="hlt">신의료기술 · 수가 <small>보건복지부 고시 · NECA 현황</small></div>
+      <div class="hst">${HTA.map(k=>[k,"hta",k,P.filter(p=>htaOf(p).includes(k)).length]).map(hrow).join("")}</div>
     </div></div>
     <div class="kpis hk">
       <div class="kpi"><b>${P.length}</b><span>연동 제품</span></div>
-      <div class="kpi"><b>${nS}</b><span>등록 연구·근거 자료 <small>DOI 확인 ${nB}편</small></span></div>
-      <div class="kpi"><b>${cnt("A")+cnt("B")}</b><span>근거 수준 A·B</span></div>
-      <div class="kpi"><b>${nPdf}</b><span>식약처 허가 성능 문서 열람</span></div>
+      <div class="kpi"><b>${new Set(P.map(p=>p.vendor)).size}</b><span>제조사</span></div>
+      <div class="kpi"><b>${Object.keys(cats).length}</b><span>임상 적용 분야</span></div>
+      <div class="kpi"><b>${withPaper.length}</b><span>임상 논문 확보 제품 <small>등록 논문 ${nPaper}편</small></span></div>
+      <div class="kpi"><b>${htaP.length}</b><span>혁신의료기술·평가유예 제품 <small>고시 기간 내 ${htaP.filter(htaLive).length}개</small></span></div>
     </div>
   </div></section><div class="wrap">
     <div class="lay">
@@ -805,8 +809,12 @@ function regulatoryHtml(r,key){
 }
 
 const regs=p=>['MFDS','CE','FDA'].filter(k=>ktStatus(p,k)==='보유');
-const FG=[["vendor","제조사",p=>[p.vendor]],["prod","제품명",p=>[p.product]],["lv","근거 수준",p=>[lvOf(p)]],["reg","허가",regs]];
-st.f={cat:[],mod:[],lv:[],dt:[],reg:[],vendor:[],prod:[]};
+/* 신의료기술·수가: 고시 구분과 비급여 가격 상한. 기간은 오늘 날짜로 판단 */
+const HTA=["혁신의료기술","평가유예 신의료기술","비급여 가격 상한 고시"];
+const htaOf=p=>{const r=p.regulatory.reimb||{};return[...(HTA.slice(0,2).includes(r.type)?[r.type]:[]),...(r.price?.ceiling_krw?[HTA[2]]:[])]};
+const htaLive=p=>{const m=/(\d{4}-\d\d-\d\d) ~ (\d{4}-\d\d-\d\d)/.exec(p.regulatory.reimb?.period||""),t=new Date().toLocaleDateString("sv-SE");return!!m&&m[1]<=t&&t<=m[2]};
+const FG=[["vendor","제조사",p=>[p.vendor]],["prod","제품명",p=>[p.product]],["lv","근거 수준",p=>[lvOf(p)]],["reg","허가",regs],["hta","신의료기술·수가",htaOf]];
+st.f={cat:[],mod:[],lv:[],dt:[],reg:[],hta:[],vendor:[],prod:[]};
 const passF=(p,skip)=>FG.every(([k,,fn])=>k===skip||!st.f[k].length||fn(p).some(v=>st.f[k].includes(v)));
 function filtered(){
   const q=st.q.trim().toLowerCase();
@@ -816,7 +824,7 @@ function side(){
   const q=st.q.trim().toLowerCase(),base=P.filter(p=>!q||[p.product,p.aka,p.vendor,p.general.disease,p.general.task,p.general.body_part,p.evidence.headline].join(" ").toLowerCase().includes(q));
   const any=FG.some(([k])=>st.f[k].length);
   document.getElementById("side").innerHTML=FG.map(([k,t,fn])=>{
-    const opts=k==="dt"?Object.values(DT).map(x=>x[1]):k==="cat"?CATS:k==="lv"?Object.keys(LV):k==="reg"?["MFDS","CE","FDA"]:[...new Set(P.flatMap(fn))].sort((a,b)=>String(a).localeCompare(String(b),"ko"));
+    const opts=k==="dt"?Object.values(DT).map(x=>x[1]):k==="cat"?CATS:k==="lv"?Object.keys(LV):k==="reg"?["MFDS","CE","FDA"]:k==="hta"?HTA:[...new Set(P.flatMap(fn))].sort((a,b)=>String(a).localeCompare(String(b),"ko"));
     const pool=base.filter(p=>passF(p,k));
     const nsel=st.f[k].length;
     return`<details class="fg" data-g="${k}"${st.open===k?" open":""}><summary class="${nsel?"on":""}">${t}${nsel?` <b>${nsel}</b>`:""} <i>▾</i></summary><div class="pop">${opts.map(o=>{const n=pool.filter(p=>fn(p).includes(o)).length,c=st.f[k].includes(o);
@@ -1199,7 +1207,7 @@ document.addEventListener("click",e=>{
   if(t.dataset.eg){EG=t.dataset.eg;const m=location.hash.match(/^#\/p\/(.+)$/);const p=m&&P.find(x=>x.id===decodeURIComponent(m[1]));if(p){document.getElementById("evList").innerHTML=evGroup(p.evidence.studies||[],p);document.querySelectorAll("[data-eg]").forEach(b=>b.classList.toggle("on",b.dataset.eg===EG))}return}
   if(t.closest&&t.closest("a.logo")){st.view="card";if(location.hash==="#/"||location.hash===""){rows();scrollTo(0,0)}}
   if(t.dataset.view){st.view=t.dataset.view;rows();return}
-  {const h=t.closest&&t.closest("[data-hlv],[data-hcat]");if(h){st.view="card";if(h.dataset.hlv){st.og="lv";st.ogv=[h.dataset.hlv+" · "+LV[h.dataset.hlv]]}else{st.og="part";st.ogv=[h.dataset.hcat]}rows();document.getElementById("rows").scrollIntoView({behavior:"smooth"});return}}
+  {const h=t.closest&&t.closest("[data-hf],[data-hcat]");if(h){st.view="card";for(const k in st.f)st.f[k]=[];if(h.dataset.hf){st.og="";st.ogv=[];st.f[h.dataset.hf]=[h.dataset.v]}else{st.og="part";st.ogv=[h.dataset.hcat]}rows();document.getElementById("rows").scrollIntoView({behavior:"smooth"});return}}
   {const b=t.closest&&t.closest("[data-og],[data-ogv]");if(b){if(b.dataset.og!==undefined){st.og=b.dataset.og;st.ogv=[]}else{const v=b.dataset.ogv,a=st.ogv||[];st.ogv=v===""?[]:a.includes(v)?a.filter(x=>x!==v):[...a,v]}rows();return}}
   const rsE=t.closest&&t.closest("[data-rs]");if(rsE){const k=rsE.dataset.rs;st.rs=st.rs.k===k?{k,d:-st.rs.d}:{k,d:1};rows();return}
   if(t.id==="rsgrp"){st.grp=t.checked;rows();return}
