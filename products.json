@@ -13910,7 +13910,7 @@
         "97.0%"
        ]
       ],
-      "m": "영상의학과가 아닌 의사에게서 향상 폭이 가장 커, 영상의학과 판독을 바로 받기 어려운 상황에서 유용할 가능성(한국보건의료연구원 평가 의견)",
+      "m": "향상 폭 최대 3.2%p(타과 의사 91.9→95.1%), 영상의학과 전문의 수준(AI 없이 94.6%)에 도달. 영상의학과 판독을 바로 받기 어려운 상황에서 유용할 가능성(한국보건의료연구원 평가 의견)",
       "l": "과거 영상 296명의 판독 실험. 신경영상 전문의의 향상은 유의하지 않음",
       "src": "npj Digital Medicine 2023",
       "title": "Deep learning based automatic detection algorithm for acute intracranial haemorrhage: a pivotal randomized clinical trial"
