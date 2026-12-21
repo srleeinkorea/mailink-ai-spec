@@ -310,6 +310,7 @@
     "src_1b686197824068fc",
     "src_2d0eea349a72fb27",
     "src_2d42d91f24d69b48",
+    "src_5044454361bb0387",
     "src_5620ae54ff87a435",
     "src_5cfd3ca04763dcac",
     "src_64477023b6cd1f2b",
@@ -654,7 +655,8 @@
    "metric_ids": [
     "metric_f95870d29ed7066a",
     "metric_9735c4f7a7fa23d7",
-    "metric_a3d224ee6f32d057"
+    "metric_a3d224ee6f32d057",
+    "metric_3f0c51737df4c48a"
    ],
    "range_metric_ids": [
     "metric_e4384be6faee7a80",
@@ -904,7 +906,8 @@
    "metric_ids": [
     "metric_58cbcef8bb89f9ef",
     "metric_01560b88e1f620b3",
-    "metric_103e126fdda7b454"
+    "metric_103e126fdda7b454",
+    "metric_d0ece08427cd2865"
    ],
    "range_metric_ids": [
     "metric_58cbcef8bb89f9ef",
@@ -940,7 +943,8 @@
    "metric_ids": [
     "metric_997c214a6bb2771e",
     "metric_7e7606e6139f72af",
-    "metric_cb95d712bf80746a"
+    "metric_cb95d712bf80746a",
+    "metric_44f0c2e6e6b90fb5"
    ],
    "range_metric_ids": [
     "metric_997c214a6bb2771e",
@@ -6892,6 +6896,23 @@
    "uncertainty": null,
    "source_locator": "hta/NECA_PV-2024-2.pdf#page=14"
   },
+  "metric_3f0c51737df4c48a": {
+   "id": "metric_3f0c51737df4c48a",
+   "product_id": "309",
+   "name": "F1-score",
+   "value": 0.753,
+   "reported_value": "0.753",
+   "unit": "as_reported",
+   "sample": "확증 임상시험, 심전도 964건 (발작성 심방세동 323 · 대조 641)",
+   "condition": "확증 임상시험, 심전도 964건 (발작성 심방세동 323 · 대조 641)",
+   "product_version": "연구 사용 버전 확인 필요",
+   "integrated_version": "연동 버전 확인 필요",
+   "source_id": "src_e8a8c73750090783",
+   "primary": true,
+   "status": "reported",
+   "uncertainty": null,
+   "source_locator": "hta/NECA_PV-2024-2.pdf#page=14"
+  },
   "metric_e4384be6faee7a80": {
    "id": "metric_e4384be6faee7a80",
    "product_id": "309",
@@ -7300,6 +7321,23 @@
    "uncertainty": null,
    "source_locator": "https://doi.org/10.1038/s41598-026-55530-9"
   },
+  "metric_d0ece08427cd2865": {
+   "id": "metric_d0ece08427cd2865",
+   "product_id": "456",
+   "name": "F1-score",
+   "value": 0.741,
+   "reported_value": "0.741",
+   "unit": "as_reported",
+   "sample": "단독 성능, 외부 검증 1,400명",
+   "condition": "단독 성능, 외부 검증 1,400명",
+   "product_version": "연구 사용 버전 확인 필요",
+   "integrated_version": "연동 버전 확인 필요",
+   "source_id": "src_737aef96250e453d",
+   "primary": true,
+   "status": "reported",
+   "uncertainty": null,
+   "source_locator": "https://doi.org/10.1038/s41598-026-55530-9"
+  },
   "metric_997c214a6bb2771e": {
    "id": "metric_997c214a6bb2771e",
    "product_id": "493",
@@ -7341,6 +7379,23 @@
    "value": 98.2,
    "reported_value": "98.2%",
    "unit": "percent",
+   "sample": "외부 검증 49,841명, 환자 단위 (Medical Insight+ Brain Hemorrhage)",
+   "condition": "외부 검증 49,841명, 환자 단위 (Medical Insight+ Brain Hemorrhage)",
+   "product_version": "연구 사용 버전 확인 필요",
+   "integrated_version": "연동 버전 확인 필요",
+   "source_id": "src_f43e7bc8be3fe1ed",
+   "primary": true,
+   "status": "reported",
+   "uncertainty": null,
+   "source_locator": "https://doi.org/10.1038/s41746-023-00798-8"
+  },
+  "metric_44f0c2e6e6b90fb5": {
+   "id": "metric_44f0c2e6e6b90fb5",
+   "product_id": "493",
+   "name": "F1-score",
+   "value": 0.913,
+   "reported_value": "0.913",
+   "unit": "as_reported",
    "sample": "외부 검증 49,841명, 환자 단위 (Medical Insight+ Brain Hemorrhage)",
    "condition": "외부 검증 49,841명, 환자 단위 (Medical Insight+ Brain Hemorrhage)",
    "product_version": "연구 사용 버전 확인 필요",
@@ -9138,6 +9193,12 @@
    "id": "src_b7d013dbc0803a76",
    "url": "https://clinicaltrials.gov/study/NCT07981246",
    "label": "AI Assistance for Detecting Chest X-ray Abnormalities in Emergency Department Patients",
+   "availability": "linked"
+  },
+  "src_5044454361bb0387": {
+   "id": "src_5044454361bb0387",
+   "url": "hta/NECA_PV-2025-1.pdf#page=21",
+   "label": "한국보건의료연구원 공개 평가보고서 · 제출 임상자료 요약",
    "availability": "linked"
   },
   "src_99d614a44b906721": {

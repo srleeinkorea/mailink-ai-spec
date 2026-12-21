@@ -447,12 +447,14 @@ def main():
         if ii.get(str(p["id"])):
             p["technical"]["input_items"] = ii[str(p["id"])]
     # 제품별 대표 성능 (data/performance.yaml → Spec 'Performance', 목록 카드·근거 상자 지표)
+    pdet = yaml.safe_load((ROOT / "data" / "performance_detail.yaml").read_text(encoding="utf-8")) or {}
     perf = yaml.safe_load((ROOT / "data" / "performance.yaml").read_text(encoding="utf-8")) or {}
     for p in products:
         x = perf.get(str(p["id"]))
         if not x:
             continue
         p["technical"]["perf"] = x
+        x.update(pdet.get(str(p["id"])) or {})
         T = {t["k"]: t for t in x.get("tiles") or []}
         main = [T[k] for k in ("AUROC", "민감도", "특이도") if k in T]
         if main and len({t["r"] for t in main}) == 1:

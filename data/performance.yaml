@@ -164,14 +164,14 @@
   - k: 특이도
     v: 88.1%
     r: 1
+  - k: F1-score
+    v: '0.753'
+    r: 1
   refs:
   - t: 확증 임상시험, 심전도 964건 (발작성 심방세동 323 · 대조 641)
     src: 제출 임상자료 공개 요약 · 신의료기술평가보고서 PV-2024-2 14쪽
     url: hta/NECA_PV-2024-2.pdf#page=14
   more:
-  - t: 같은 임상시험 F1 점수 0.753
-    src: 신의료기술평가보고서 PV-2024-2
-    url: hta/NECA_PV-2024-2.pdf#page=14
   - t: '초기 모델 외부 검증 1,291건: AUROC 0.75 · 민감도 77% · 특이도 72%'
     src: Scientific Reports 2021
     url: https://doi.org/10.1038/s41598-021-92172-5
@@ -271,6 +271,9 @@
   - k: 특이도
     v: 98.2%
     r: 1
+  - k: F1-score
+    v: '0.913'
+    r: 1
   refs:
   - t: 외부 검증 49,841명, 환자 단위 (Medical Insight+ Brain Hemorrhage)
     src: npj Digital Medicine 2023
@@ -292,6 +295,9 @@
     r: 1
   - k: 특이도
     v: 72.6%
+    r: 1
+  - k: F1-score
+    v: '0.741'
     r: 1
   refs:
   - t: 단독 성능, 외부 검증 1,400명

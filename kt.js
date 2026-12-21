@@ -47,6 +47,7 @@ function ktExplain(k,v){
  if(/특이도/.test(k))return `실제로 이상이 없는 경우를 AI가 정상으로 판정하는 비율입니다. 높을수록 불필요한 추가 검사가 적습니다.\n${v}: 정상 100건 중 ${x===100&&N.length<2?'':'약 '}${cnt()}건을 정상으로 판정합니다.`;
  if(/위양성률/.test(k))return `이상이 없는데 AI가 이상으로 표시하는 비율입니다(100 − 특이도). 낮을수록 좋습니다.\n${v}: 정상 100건 중 ${x===100&&N.length<2?'':'약 '}${cnt()}건을 이상으로 표시합니다.`;
  if(/정확도/.test(k))return `정상과 이상을 합쳐 맞게 판정한 비율입니다. 대상 중 환자 비율에 따라 달라집니다.\n${v}: 100건 중 ${x===100&&N.length<2?'':'약 '}${cnt()}건을 맞게 판정합니다.`;
+ if(/F1/.test(k))return `정밀도(양성 판정 중 실제 환자 비율)와 재현율(민감도)의 조화평균입니다. 1에 가까울수록 놓침과 잘못된 양성 판정이 모두 적습니다.\n계산식: 2 × (정밀도 × 재현율) ÷ (정밀도 + 재현율)`;
  if(/NPV/.test(k))return `AI가 음성으로 판정했을 때 실제로도 음성일 확률(음성예측도)입니다. 질환이 드문 집단에서는 높게 나옵니다.\n${v}: 음성 판정 1,000건 중 약 ${R(x*10)}건이 실제 음성입니다.`;
  if(/ICC/.test(k))return `AI와 사람의 측정값이 얼마나 일치하는지 나타냅니다. 1에 가까울수록 일치하며, 보통 0.9 이상이면 매우 높은 일치로 봅니다.`;
  if(/κ/.test(k))return `우연히 일치할 가능성을 뺀 분류 일치도입니다. 1은 완전 일치, 0은 우연 수준이며, 보통 0.8을 넘으면 매우 높은 일치로 봅니다.`;
@@ -102,6 +103,16 @@ function ktIntro(p){const H=(p.evidence.highlights||[]).map(h=>(h.doi||'').toLow
  const hi=s=>{const i=H.indexOf((s.doi||'').toLowerCase());return i<0?99:i},ind=s=>typeof indep==='function'&&indep(s)?0:1;
  return [...ktPapers(p)].sort((a,b)=>hi(a)-hi(b)||ind(a)-ind(b)||(rank[a.design_type]??4)-(rank[b.design_type]??4)||ktN(b)-ktN(a)||Number(b.year||0)-Number(a.year||0));}
 function ktMetricOf(s){const t=String(s.result||'');const m=t.match(/(AUROC|AUC|민감도|특이도|정확도|Sensitivity|Specificity|F1|NPV|PPV|ICC|MAE|오즈비|HR)[^0-9]{0,12}(\d+(\.\d+)?\s*%?)/i);return m?`${m[1].replace(/^AUC$/i,'AUROC')} ${m[2]}`:'';}
+/* AI 모델 성능 상세: 평가별 비교표 + 원문 표 (data/performance_detail.yaml). 원문에 보고된 값만 표시 */
+const KT_PM=[['auroc','AUROC'],['sens','민감도','Recall'],['spec','특이도'],['ppv','양성예측도','PPV·정밀도'],['npv','음성예측도','NPV'],['acc','정확도'],['f1','F1-score']];
+function ktModelPerf(p){
+ const f=p.technical.perf||{},E=f.evals||[],B=f.tables||[];if(!E.length&&!B.length)return '';
+ const C=KT_PM.filter(([k])=>E.some(e=>e.m[k])),ln=x=>x.url?`<a href="${esc(x.url)}" target="_blank" rel="noopener">${ktText(x.src)} ↗</a>`:ktText(x.src);
+ const cell=v=>{if(!v)return '<td class="pmx" title="값 없음 또는 미확인">—</td>';const m=String(v).match(/^(.*?) \((.+)\)$/);return `<td><b>${esc(m?m[1]:v)}</b>${m?`<small>${esc(m[2])}</small>`:''}</td>`};
+ return `<div class="kt-pm">${E.length?`<div class="pmw"><table class="pmt"><thead><tr><th>평가</th>${C.map(([,t,s])=>`<th>${t}${s?`<small>${s}</small>`:''}</th>`).join('')}<th class="pms">출처</th></tr></thead><tbody>${E.map(e=>`<tr><th scope="row">${ktText(e.t)}<small>${ktText(e.n)}</small></th>${C.map(([k])=>cell(e.m[k])).join('')}<td class="pms">${ln(e)}</td></tr>`).join('')}</tbody></table></div>`:''}
+ <p class="ius">작은 글씨는 95% 신뢰구간. —: 값 없음 또는 미확인. 평가마다 대상·기준이 달라 수치를 직접 비교하기 어려움.${E.some(e=>e.m.f1)?' F1-score: 정밀도와 재현율(민감도)의 조화평균, 2 × (정밀도 × 재현율) ÷ (정밀도 + 재현율), 1에 가까울수록 우수.':''}${E.some(e=>e.m.ppv)?' 양성예측도는 대상군의 유병률에 따라 크게 달라짐.':''}</p>
+ ${B.map((t,i)=>`<details class="kt-fold"${i?'':' open'}><summary>${ktText(t.t)}</summary><div class="pmw"><table class="pmt"><thead><tr>${t.head.map(x=>`<th>${ktText(x)}</th>`).join('')}</tr></thead><tbody>${t.rows.map(r=>`<tr>${r.map((x,j)=>j?`<td>${esc(x)}</td>`:`<th scope="row">${ktText(x)}</th>`).join('')}</tr>`).join('')}</tbody></table></div><p class="ius">출처: ${ln(t)}${t.note?` · ${ktText(t.note)}`:''}</p></details>`).join('')}</div>`;
+}
 function ktDash(p,perf){
  const S=ktPapers(p),O=ktOther(p),f=p.technical.perf||{},tiles=f.tiles||[],l=lvOf(p);
  const yrs=S.map(s=>parseInt(s.year)).filter(Boolean),ind=S.filter(s=>typeof indep==='function'&&indep(s)).length;
@@ -199,10 +210,11 @@ function ktAccess(p){
 /* 근거 섹션: 대표 논문 → 성능 지표 → 주제별 임상적 유용성 → 허가 임상자료 → 전체 논문 → 기타 자료. 세부 내용은 '요약 보기' 모달 한 곳에 모은다. */
 function ktEvidence(p){
  const f=p.technical.perf||{},refs=f.refs||[],e=p.evidence,S=ktPapers(p),O=ktOther(p),ct=e.ctgov||[],T=ktTop3(p);
- const perf=`${ktMetrics(p)}${refs.map((x,i)=>`<p class="ius"><b>${i+1}. 지표 기준</b> ${ktText(x.t)} · ${x.url?`<a href="${esc(x.url)}" target="_blank" rel="noopener">${ktText(x.src)} ↗</a>`:ktText(x.src)}</p>`).join('')}${f.table?`<details class="kt-fold"><summary>질환별·항목별 성능</summary><div class="tbl"><table><thead><tr>${f.table.head.map(x=>`<th>${ktText(x)}</th>`).join('')}</tr></thead><tbody>${f.table.rows.map(row=>`<tr>${row.map(x=>`<td>${ktText(x)}</td>`).join('')}</tr>`).join('')}</tbody></table></div></details>`:''}${f.none?`<p>${ktText(f.none)}</p>`:''}${f.note?`<p class="ius">${ktText(f.note)}</p>`:''}${f.more?.length?`<details class="kt-fold"><summary>추가 성능·연구별 결과</summary>${f.more.map(x=>`<p>${ktText(x.t)}<br><span class="ius">${x.url?`<a href="${esc(x.url)}" target="_blank" rel="noopener">${ktText(x.src)} ↗</a>`:ktText(x.src)}</span></p>`).join('')}</details>`:''}${ktRanges(p)}`;
+ const perf=`${ktMetrics(p)}${refs.map((x,i)=>`<p class="ius"><b>${i+1}. 지표 기준</b> ${ktText(x.t)} · ${x.url?`<a href="${esc(x.url)}" target="_blank" rel="noopener">${ktText(x.src)} ↗</a>`:ktText(x.src)}</p>`).join('')}${f.table&&!f.evals?`<details class="kt-fold"><summary>질환별·항목별 성능</summary><div class="tbl"><table><thead><tr>${f.table.head.map(x=>`<th>${ktText(x)}</th>`).join('')}</tr></thead><tbody>${f.table.rows.map(row=>`<tr>${row.map(x=>`<td>${ktText(x)}</td>`).join('')}</tr>`).join('')}</tbody></table></div></details>`:''}${f.none?`<p>${ktText(f.none)}</p>`:''}${f.note?`<p class="ius">${ktText(f.note)}</p>`:''}${f.more?.length?`<details class="kt-fold"><summary>추가 성능·연구별 결과</summary>${f.more.map(x=>`<p>${ktText(x.t)}<br><span class="ius">${x.url?`<a href="${esc(x.url)}" target="_blank" rel="noopener">${ktText(x.src)} ↗</a>`:ktText(x.src)}</span></p>`).join('')}</details>`:''}${ktRanges(p)}`;
  const etc=`${O.length?`<details class="kt-fold other-materials"><summary>학회 초록·허가 자료·제조사 자료·보도·간접 연구 · ${O.length}건</summary>${ktPaperList(p,true)}</details>`:''}${ct.length?`<details class="kt-fold"><summary>등록 임상시험 · ${ct.length}건</summary>${ctBlock(ct)}</details>`:''}${e.notes?`<p class="ius">${ktText(e.notes)}</p>`:''}`;
  const sec=[
   ['ev-dash','요약','근거 수준 · 성능 지표 · 논문 구성',ktDash(p,perf)],
+  ktModelPerf(p)?['ev-pm','AI 모델 성능','AI model performance · 평가별 지표',ktModelPerf(p)]:null,
   ['ev-top','대표 논문',T.length?`${T.length}편`:'',T.length?ktTop3Html(p,T):`<p class="ius">동료심사 논문 미확인${O.length?` · 아래 기타 자료 ${O.length}건 참고`:''}</p>`,`<button type="button" class="evx dkb" data-deck="${esc(p.id)}">Evidence Brief</button><button type="button" class="evx dkb" data-deck="${esc(p.id)}i">내부용</button>${T.length?`<button type="button" class="evx" data-copy3="${esc(p.id)}">요약 복사</button>`:''}`],
   e.benefit?['ev-ben','주제별 임상적 유용성','AI 사용 전후 비교',ktBenefit(e.benefit)]:null,
   ['ev-docs','허가 임상자료','',ktClinicalDocs(p).replace('<h4>임상시험 결과·제출 임상자료</h4>','')],
