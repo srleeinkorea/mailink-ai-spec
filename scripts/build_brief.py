@@ -168,14 +168,16 @@ class Brief:
         charts = ''.join(self.chart(c) for c in p.get('charts', []))
         tables = ''.join(self.table(tb) for tb in p.get('tables', []) if self.show(tb))
         limit = p['limit_internal'] if self.internal and p.get('limit_internal') else p['limit']
+        # 해석 시 유의점은 내부용에만. 공개용은 빼면 오해할 수 있는 한 줄(public_note)만 그래프 아래에 표시
+        caveat = f'<section class="l"><h4>해석 시 유의점</h4><p>{self.t(limit)}</p></section>' if self.internal else ''
+        pnote = f'<p class="cap">참고: {self.t(p["public_note"])}</p>' if p.get('public_note') and not self.internal else ''
         title = f'{kind} {n}' if kind == 'Paper' else f'Report {n}'
         key = str(n) if kind == 'Paper' else f'R{n}'
         return (title, key, 'sl paper',
                 f'<aside class="dk"><p class="k">{title}<span>{E(p["tag"])}</span></p><p class="num">{E(p["num"])}<small>{E(p.get("unit", ""))}</small></p>'
                 f'<p class="lab">{p["lab"]}</p><div class="pl">{left}</div></aside>'
-                f'<div class="bd"><h2>{self.t(p["h2"])}</h2><div class="pp"><div class="pm">{charts}</div>'
-                f'<div class="pr">{tables}<section class="m"><h4>임상적 의의</h4><p>{self.t(p["meaning"])}</p></section>'
-                f'<section class="l"><h4>해석 시 유의점</h4><p>{self.t(limit)}</p></section></div></div>'
+                f'<div class="bd"><h2>{self.t(p["h2"])}</h2><div class="pp"><div class="pm">{charts}{pnote}</div>'
+                f'<div class="pr">{tables}<section class="m"><h4>임상적 의의</h4><p>{self.t(p["meaning"])}</p></section>{caveat}</div></div>'
                 f'<footer>{self.t(p["footer"])}</footer></div>')
 
     def s_limits(self):
