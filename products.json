@@ -10033,7 +10033,7 @@
         "77%"
        ]
       ],
-      "m": "검사 당시 증상이 없는 발작성 심방세동 환자를 추가 검사로 연결해 뇌졸중 예방 기회를 넓힐 가능성",
+      "m": "검사 당시 정상 동율동인 발작성 심방세동 환자를 추가 검사로 연결해 뇌졸중 예방 기회를 넓힐 가능성",
       "l": "2021년 초기 모델. 실제 발견율이나 뇌졸중 감소는 미검증이며 무작위 시험 예정",
       "src": "Scientific Reports 2021",
       "title": "A new deep learning algorithm of 12-lead electrocardiogram for identifying atrial fibrillation during sinus rhythm"
