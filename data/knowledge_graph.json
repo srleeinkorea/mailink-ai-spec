@@ -5990,7 +5990,7 @@
    "id": "study_link_4f1e2fa7094ba24b",
    "product_id": "493",
    "study_id": "study_3fb54e3286a07b6e",
-   "result": "뇌출혈 판독 순서 중앙값 7.25→1.5번째로 단축(P<0.001). 정확도·민감도·특이도 차이 없음",
+   "result": "하루 CT 약 12건 중 뇌출혈 CT 판독 순번 중앙값 7.25→1.5번째(P<0.001). 정확도·민감도·특이도 차이 없음",
    "sample": "뇌 CT 956건",
    "condition": "후향 · 단일기관 도입 전후 비교 (HyperInsight-ICH v2.0.1, 모델 SKH-BCH-001)",
    "version": null,
