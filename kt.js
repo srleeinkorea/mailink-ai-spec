@@ -514,27 +514,23 @@ document.addEventListener('click', event => {
     dialog.setAttribute('aria-label','논문 그림 확대');
     dialog.style.cssText = 'box-sizing:border-box;width:min(94vw,1200px);height:min(92dvh,960px);max-width:94vw;max-height:92dvh;margin:auto;padding:0;border:1px solid #56616d;border-radius:12px;background:#141a21;color:#f5f6f6;overflow:hidden';
     const style = document.createElement('style');
-    style.textContent = '#ktFigViewer::backdrop{background:rgba(0,0,0,.78)} #ktFigViewer[open]{display:flex;flex-direction:column} #ktFigViewer button:focus-visible{outline:2px solid #ffbd4a;outline-offset:2px}';
+    style.textContent = '#ktFigViewer::backdrop{background:rgba(0,0,0,.78)} #ktFigViewer[open]{display:flex;flex-direction:column} #ktFigViewer button{flex:none;min-height:36px;padding:0 14px;border:1px solid #7b8794;border-radius:8px;background:#2a333e;color:#fff;font-size:14px;font-weight:600;cursor:pointer} #ktFigViewer button:hover{background:#3b4754} #ktFigViewer button:focus-visible{outline:2px solid #ffbd4a;outline-offset:2px}';
     document.head.append(style);
-    dialog.innerHTML = '<div style="display:flex;align-items:center;gap:12px;padding:12px 16px;border-bottom:1px solid #56616d"><b data-fig-title style="flex:1;overflow-wrap:anywhere">논문 그림</b><button type="button" data-fig-scale style="padding:7px 12px">원본 크기</button><button type="button" data-fig-close aria-label="그림 확대 닫기" style="padding:7px 12px">닫기 ×</button></div><div data-fig-scroll style="flex:1;min-height:0;overflow:auto;display:flex;align-items:center;justify-content:center;background:#0c1015"><img data-fig-image alt="" style="display:block;max-width:100%;max-height:100%;object-fit:contain;background:white"></div><div data-fig-caption style="padding:10px 16px;max-height:22%;overflow:auto;font-size:14px;line-height:1.5"></div>';
+    dialog.innerHTML = '<div style="display:flex;align-items:center;gap:12px;padding:12px 16px;border-bottom:1px solid #56616d"><b data-fig-title style="flex:1;overflow-wrap:anywhere">논문 그림</b><button type="button" data-fig-scale>원본 크기</button><button type="button" data-fig-close aria-label="그림 확대 닫기">닫기 ×</button></div><div data-fig-scroll style="flex:1;min-height:0;overflow:auto;display:flex;align-items:center;justify-content:center;background:#0c1015"><img data-fig-image alt="" style="display:block;max-width:100%;max-height:100%;object-fit:contain;background:white"></div><div data-fig-caption style="padding:10px 16px;max-height:22%;overflow:auto;font-size:14px;line-height:1.5"></div>';
     document.body.append(dialog);
+    const im=dialog.querySelector('[data-fig-image]'), sb=dialog.querySelector('[data-fig-scale]');
+    dialog.natural=()=>{const r=im.naturalWidth/(im.clientWidth||1);return r>1.05?r:2};
+    dialog.zoom=imgZoom(dialog.querySelector('[data-fig-scroll]'),im,{dbl:true,onchange:s=>{sb.textContent=s>1?'화면에 맞춤':im.naturalWidth&&dialog.natural()===2?'2배 확대':'원본 크기'}});
     dialog.addEventListener('click', e => {
       if(e.target===dialog || e.target.closest('[data-fig-close]')) dialog.close();
-      if(e.target.closest('[data-fig-scale]')) {
-        const image=dialog.querySelector('[data-fig-image]'), box=dialog.querySelector('[data-fig-scroll]'), b=dialog.querySelector('[data-fig-scale]');
-        const fit=b.textContent==='화면에 맞춤';
-        image.style.maxWidth=fit?'100%':'none'; image.style.maxHeight=fit?'100%':'none';
-        box.style.display=fit?'flex':'block'; b.textContent=fit?'원본 크기':'화면에 맞춤';
-        box.scrollTop=0;box.scrollLeft=0;
-      }
+      if(e.target.closest('[data-fig-scale]')) { const z=dialog.zoom; z.scale>1?z.reset():z.to(dialog.natural()); }
     });
   }
   const caption = trigger.closest('figure')?.querySelector('figcaption');
-  const image = dialog.querySelector('[data-fig-image]'), box=dialog.querySelector('[data-fig-scroll]');
+  const image = dialog.querySelector('[data-fig-image]');
   image.src=thumb.currentSrc||thumb.src;
   image.alt=thumb.alt||'논문 그림';
-  image.style.maxWidth='100%';image.style.maxHeight='100%';box.style.display='flex';
-  dialog.querySelector('[data-fig-scale]').textContent='원본 크기';
+  dialog.zoom.reset();
   dialog.querySelector('[data-fig-title]').textContent=caption?.querySelector('b')?.textContent||thumb.alt||'논문 그림';
   dialog.querySelector('[data-fig-caption]').textContent=caption?.textContent?.trim()||'';
   dialog.showModal();

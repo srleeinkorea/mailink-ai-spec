@@ -510,8 +510,9 @@ button.hn{all:unset;display:block;margin-top:8px;font-size:38px;line-height:1.1;
 <script src="paper_notes.js?v=20261217-verify"></script>
 <script src="mfds_docs.js?v=20261217-nm"></script>
 <script src="evidence-charts.js?v=3"></script>
-<script src="kt.js?v=20261221-links"></script>
-<script src="deck.js?v=20261221-paf"></script>
+<script src="zoom.js?v=20261221-zoom"></script>
+<script src="kt.js?v=20261221-zoom"></script>
+<script src="deck.js?v=20261221-zoom"></script>
 <script>
 const CATS=["흉부","유방","심혈관","신경","안과","근골격","영상 처리","검진 데이터"];
 const LV={A:"다기관·전향/독립 검증",B:"논문·외부 검증",C:"규제자료·소규모 연구",D:"회사 발표·보도 위주",E:"성능 근거 미확인"};
@@ -621,6 +622,7 @@ function getImageModal(){
   m=document.createElement('dialog');m.id='imageModal';m.setAttribute('aria-labelledby','imageModalTitle');
   m.innerHTML='<div class="im-head"><h2 class="im-title" id="imageModalTitle"></h2><span class="im-count" aria-live="polite" aria-atomic="true"></span><button type="button" class="im-close" aria-label="이미지 확대 닫기" title="닫기 (Esc)">×</button></div><div class="im-stage"><button type="button" class="im-arrow im-prev" aria-label="이전 이미지" title="이전 이미지 (←)">‹</button><div class="im-media"><img class="im-image" alt="" referrerpolicy="no-referrer" decoding="async"><div class="im-error" hidden>이미지를 불러오지 못했습니다. 아래 제조사 출처를 확인해 주세요.</div></div><button type="button" class="im-arrow im-next" aria-label="다음 이미지" title="다음 이미지 (→)">›</button></div><div class="im-foot"><p class="im-caption"></p><a class="im-source" target="_blank" rel="noopener noreferrer" hidden></a></div>';
   document.body.appendChild(m);
+  m.zoom=imgZoom(m.querySelector('.im-stage'),m.querySelector('.im-image'),{dbl:true});
   m.querySelector('.im-close').addEventListener('click',()=>m.close());
   m.querySelector('.im-prev').addEventListener('click',()=>stepImageModal(-1));
   m.querySelector('.im-next').addEventListener('click',()=>stepImageModal(1));
@@ -653,7 +655,7 @@ function renderImageModal(){
   const source=m.querySelector('.im-source');
   source.hidden=!(image.report_pdf||image.pdf||image.source_url);
   if(image.report_pdf){source.href=image.report_pdf;source.textContent='보고서 전체 PDF ↗'}else if(image.pdf){source.href=image.pdf;source.textContent='출처: '+(image.source||'제조사 자료')+' · 카탈로그 PDF ↗'}else if(image.source_url){source.href=image.source_url;source.textContent='출처: '+(image.source||'공식 페이지')+' ↗'}else{source.removeAttribute('href');source.textContent=''}
-  img.hidden=false;m.querySelector('.im-error').hidden=true;
+  m.zoom.reset();img.hidden=false;m.querySelector('.im-error').hidden=true;
   img.alt=p.product+' · '+caption;img.src=image.remote_url||('img/'+image.file);
 }
 function stepImageModal(step){
