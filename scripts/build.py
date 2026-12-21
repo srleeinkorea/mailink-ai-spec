@@ -151,6 +151,11 @@ def main():
         p.setdefault("technical", {}).setdefault("integration", None)
         if not p["technical"].get("integration"):
             p["technical"]["integration"] = "maiLink 연동"
+    lk = yaml.safe_load((ROOT / "data" / "links.yaml").read_text(encoding="utf-8")) or {}
+    for p in products:
+        g = p.setdefault("general", {})
+        g["company_url"] = (lk.get("company") or {}).get(p["vendor"])
+        g["product_url"] = (lk.get("product") or {}).get(p["id"])
     sa = yaml.safe_load((ROOT / "data" / "studies_add.yaml").read_text(encoding="utf-8")) or {}
     for p in products:
         add = sa.get(p["id"]) or {}

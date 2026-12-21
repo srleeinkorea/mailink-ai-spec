@@ -1,0 +1,44 @@
+# 상세 페이지 상단 "회사소개 / 제품소개" 링크 (공식 사이트, 2026-12-21 접속 확인)
+# 제품 전용 페이지가 없으면 그 제품이 소개된 공식 페이지로 연결함
+company:
+  코어라인소프트: https://corelinesoft.com/company/about-us/
+  루닛: https://www.lunit.io/ko/about/
+  뷰노: https://vuno.co/about
+  빔웍스: https://www.beamworks.co.kr/coretech   # 회사소개 페이지 없음 → 핵심 기술 소개
+  딥카디오: https://www.deepcardio.com/about/company
+  자이메드: https://www.ixaimed.com/about
+  휴런: https://iheuron.com/contents/heuron_about-us
+  퍼플에이아이: https://www.purple-ai.co/company/about
+  아크: https://aiark.io/brand
+  파이헬스케어: https://www.pie-healthcare.com/intro
+  마이허브 (maihub Corp.): https://maihub.ai/ko/about
+  엠에이아이티: https://maithealth.com/intro
+  신라시스템: https://www.sillasystem.com/company/ceo.php   # 2026-12-12 보안 인증서 만료 (접속 시 브라우저 경고)
+  탈로스: https://taloscorp.io/ko/about-us/
+  셀바스AI: https://www.selvasai.com/introduce
+product:
+  '256': https://corelinesoft.com/aview/thoracic/lcs/
+  '768': https://www.lunit.io/ko/ai-radiology-software/insight-cxr/
+  '9004': https://vuno.co/products/chest-xray
+  '293': https://www.beamworks.co.kr/   # /cadai-b 직접 접속은 404 → 제품이 소개된 첫 화면
+  '9001': https://www.lunit.io/ko/ai-radiology-software/insight-dbt/
+  '854': https://www.lunit.io/ko/ai-radiology-software/insight-mmg/
+  '236': https://corelinesoft.com/aview/cardiovascular/cac/
+  '309': https://www.deepcardio.com/product/smartecg-af
+  '653': https://www.deepcardio.com/product/smartecg-cv
+  '1': https://www.deepcardio.com/product/smartecg-ef
+  '686': https://www.ixaimed.com/productxaifg
+  '936': https://iheuron.com/contents/neurodegenerative_ad
+  '820': https://iheuron.com/contents/neurodegenerative_ipd
+  '137': https://www.purple-ai.co/solutions/cta-aneurysm
+  '456': https://www.purple-ai.co/solutions/infarct
+  '493': https://www.purple-ai.co/solutions/ich
+  '941': https://aiark.io/wisky
+  '531': https://www.pie-healthcare.com/eye
+  '508': https://maihub.ai/ko/mailink   # 전용 페이지 없음 → 골연령 솔루션이 실린 마이링크 페이지
+  '893': https://maithealth.com/solution
+  '9003': https://maithealth.com/solution
+  '9002': https://maithealth.com/solution
+  '536': https://www.sillasystem.com/business/medicalai.php   # Pine-DX 시리즈 소개
+  '656': https://taloscorp.io/#seeanrisk
+  '655': https://www.selvycheckup.com/
