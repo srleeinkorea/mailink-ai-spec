@@ -1,4 +1,4 @@
-/* 제품 추가 화면 (#/add, 수정은 #/add/{ID})
+/* 제품 추가 팝업 (숨은 단축키: A 키를 5번 연속 누름. 화면에 버튼이나 주소는 두지 않음)
    - 제품명·제조사만 필수로 입력받아 data/added_products.json에 저장. 저장 즉시 이 브라우저에, 1~2분 뒤 모든 방문자에게 반영
    - 저장에는 편집 모드와 같은 GitHub 토큰을 사용 (이 브라우저에만 보관)
    - 입력하지 않은 항목은 비워 두어 '확인 필요'로 표시. 추정값을 넣지 않음
@@ -60,23 +60,34 @@ function adInput(f,v,edit){
   :f.area?`<textarea ${a} rows="3">${esc(v||"")}</textarea>`
   :`<input ${a} type="${f.type||"text"}" value="${esc(v||"")}" autocomplete="off"${f.k==="id"?' inputmode="numeric" pattern="[1-9][0-9]{0,5}"'+(edit?" readonly":""):""}${f.list?` list="adl-${f.k}"`:""}>${f.list?`<datalist id="adl-${f.k}">${f.list().map(o=>`<option value="${esc(o)}">`).join("")}</datalist>`:""}`;
  return `<div class="ad-f"><label for="ad-${f.k}">${f.t}${f.req?' <em>필수</em>':""}</label>${c}${f.hint?`<small id="adh-${f.k}">${esc(f.hint)}</small>`:""}</div>`}
-function addPage(id){
+function adOpen(id){
+ let d=document.getElementById("adDlg");
+ if(!d){d=document.createElement("dialog");d.id="adDlg";d.setAttribute("aria-labelledby","adTitle");document.body.append(d)}
  const old=id?AD.list.find(e=>e.id===id):null;
- if(id&&!old){location.replace("#/add");return}
  const F=r=>AD_FIELDS.filter(f=>!!f.req===r).map(f=>adInput(f,old?.[f.k],!!old)).join("");
  const L=AD.list.filter(adValid);
- app.innerHTML=`<div class="wrap ad"><div class="crumb"><a href="#/">마이링크 연동 AI</a> / 제품 ${old?"수정":"추가"}</div>
- <div class="ph" style="padding-top:10px"><h1>제품 ${old?"수정":"추가"}</h1><p>제품명과 제조사만 입력하면 목록·상세·비교 화면이 만들어집니다. 입력하지 않은 항목은 '확인 필요'로 표시됩니다.</p></div>
+ d.innerHTML=`<div class="ad"><div class="ad-h"><h1 id="adTitle">제품 ${old?"수정":"추가"}</h1><button type="button" class="btn sm" data-ad-close>닫기</button></div>
+ <div><p>제품명과 제조사만 입력하면 목록·상세·비교 화면이 만들어집니다. 입력하지 않은 항목은 '확인 필요'로 표시됩니다.</p></div>
  <div class="note"><b>공개 사이트에 바로 올라갑니다.</b> 공개된 정보만 입력해 주세요. 환자 정보, 계약 가격, 미공개 연구 자료는 입력하지 마세요.</div>
  <form id="adForm">${F(true)}<div class="ad-led" id="adLed" aria-live="polite"></div><details class="kt-fold" id="adMore"${old?" open":""}><summary>선택 정보 (비워 두어도 됩니다)</summary>${F(false)}</details>
- <p class="ad-err" id="adErr" role="alert"></p><div class="ad-act"><button type="submit" class="btn pri">${old?"수정 내용 저장":"사이트에 추가"}</button>${old?'<a class="btn" href="#/add">취소</a>':""}</div>
+ <p class="ad-err" id="adErr" role="alert"></p><div class="ad-act"><button type="submit" class="btn pri">${old?"수정 내용 저장":"사이트에 추가"}</button>${old?'<button type="button" class="btn" data-ad-edit="">취소</button>':""}</div>
  <p class="ius">저장하려면 이 저장소의 Contents 쓰기 권한이 있는 GitHub 토큰이 필요합니다. 처음 한 번만 입력합니다. <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">토큰 만들기 ↗</a></p></form>
- ${!old&&L.length?`<section class="ds"><h2>추가한 제품</h2><div class="tbl"><table><thead><tr><th>제품</th><th>제조사</th><th>상태</th><th></th></tr></thead><tbody>${L.map(e=>`<tr><td><a href="#/p/${e.id}">${esc(e.product)}</a></td><td>${esc(e.vendor)}</td><td>${esc(e.status)}</td><td><a class="btn sm" href="#/add/${e.id}">수정</a>${e.status===AD_PENDING?` <button type="button" class="btn sm" data-ad-del="${e.id}">삭제</button>`:""}</td></tr>`).join("")}</tbody></table></div></section>`:""}</div>`;
+ ${!old&&L.length?`<section class="ds"><h2>추가한 제품</h2><div class="tbl"><table><thead><tr><th>제품</th><th>제조사</th><th>상태</th><th></th></tr></thead><tbody>${L.map(e=>`<tr><td><a href="#/p/${e.id}" data-ad-close>${esc(e.product)}</a></td><td>${esc(e.vendor)}</td><td>${esc(e.status)}</td><td><button type="button" class="btn sm" data-ad-edit="${e.id}">수정</button>${e.status===AD_PENDING?` <button type="button" class="btn sm" data-ad-del="${e.id}">삭제</button>`:""}</td></tr>`).join("")}</tbody></table></div></section>`:""}</div>`;
  const form=document.getElementById("adForm");
  for(const k of ["product","vendor"])form.elements[k].addEventListener("change",()=>{adUnpick(form);adSuggest(form)});
  form.elements.task.dataset.led=old?.ledger_no?old.task||"":"";adSuggest(form);
  form.addEventListener("submit",ev=>{ev.preventDefault();adSubmit(ev.target,old)});
- app.querySelectorAll("[data-ad-del]").forEach(b=>b.addEventListener("click",()=>adDelete(b.dataset.adDel)))}
+ d.querySelectorAll("[data-ad-del]").forEach(b=>b.addEventListener("click",()=>adDelete(b.dataset.adDel)));
+ d.querySelectorAll("[data-ad-edit]").forEach(b=>b.addEventListener("click",()=>adOpen(b.dataset.adEdit)));
+ d.querySelectorAll("[data-ad-close]").forEach(b=>b.addEventListener("click",()=>d.close()));
+ if(!d.open)d.showModal();d.scrollTop=0;form.elements.product.focus()}
+/* 한글 입력 상태(ㅁ)에서도 같은 자리의 키로 인식. 입력칸·편집 중인 글자·열린 팝업에서는 세지 않음 */
+let adK=0,adKT=0;
+addEventListener("keydown",e=>{
+ const t=e.target;if(e.repeat||e.ctrlKey||e.metaKey||e.altKey||t.isContentEditable||/^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName)||document.querySelector("dialog[open]"))return;
+ if(e.code!=="KeyA"){adK=0;return}
+ const now=Date.now();adK=now-adKT<1500?adK+1:1;adKT=now;
+ if(adK>=5){adK=0;e.preventDefault();if(AD.base.length)adOpen()}});
 
 /* 식약처 대장(저장소 보관본)에서 이름이 맞는 품목을 찾아 보여 줌. 자동으로 고르지 않고, 사용자가 고른 품목의 사용목적만 옮김 */
 const adNorm=s=>String(s||"").toLowerCase().replace(/주식회사|\(주\)|㈜|\(유\)|유한회사/g,"").replace(/[^0-9a-z가-힣]/g,"");
@@ -119,13 +130,14 @@ async function adSubmit(form,old){
    const cur=old&&list.find(e=>e.id===old.id);
    saved={...v,id:old?old.id:v.id||adNextId(list),status:cur?cur.status:AD_PENDING,at:new Date().toISOString()};
    return cur?list.map(e=>e.id===old.id?saved:e):[...list,saved]},`제품 ${old?"수정":"추가"}: ${v.product}`);
-  location.hash="#/p/"+saved.id;
+  document.getElementById("adDlg").close();
+  if(location.hash==="#/p/"+saved.id)route();else location.hash="#/p/"+saved.id;
   await edAsk("사이트에 저장했습니다.",{msg:"다른 방문자에게는 1~2분 뒤에 보입니다."})}
  catch(e){err.textContent=typeof e==="string"?e:"저장하지 못했습니다. 인터넷 연결을 확인해 주세요."}
  finally{btn.disabled=false}}
 async function adDelete(id){
  const e=AD.list.find(x=>x.id===id);if(!e||!await edAsk("이 제품을 사이트에서 삭제할까요?",{msg:`${e.product} · ${e.vendor}`,ok:"삭제"}))return;
- try{await adSave(list=>{if(list.find(x=>x.id===id)?.status===AD_DONE)throw "조사가 끝난 제품은 이 화면에서 삭제할 수 없습니다.";return list.filter(x=>x.id!==id)},`제품 삭제: ${e.product}`);st.pick=st.pick.filter(x=>x!==id);route()}
+ try{await adSave(list=>{if(list.find(x=>x.id===id)?.status===AD_DONE)throw "조사가 끝난 제품은 이 화면에서 삭제할 수 없습니다.";return list.filter(x=>x.id!==id)},`제품 삭제: ${e.product}`);st.pick=st.pick.filter(x=>x!==id);if(location.hash==="#/p/"+id)location.hash="#/";else route();adOpen()}
  catch(x){document.getElementById("adErr").textContent=typeof x==="string"?x:"삭제하지 못했습니다. 인터넷 연결을 확인해 주세요."}}
 /* 저장소의 최신 목록을 읽어 change를 적용한 뒤 저장. 그 사이 다른 저장이 있었으면 한 번 다시 시도 */
 async function adSave(change,message){

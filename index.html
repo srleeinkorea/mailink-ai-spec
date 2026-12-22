@@ -489,7 +489,7 @@ button.hn{all:unset;display:block;margin-top:8px;font-size:38px;line-height:1.1;
 .evdash .er{display:grid;grid-template-columns:80px 1fr 30px;align-items:center;gap:8px;margin:6px 0;font-size:13px}.evdash .eb{background:var(--sec);border-radius:6px;height:10px;overflow:hidden}.evdash .eb i{display:block;height:100%;background:var(--pri)}
 .dlink{all:unset;cursor:pointer;color:var(--pri-t);font-weight:600}.dlink:hover{text-decoration:underline}.evdash .etab td:first-child{white-space:nowrap}.etab td small{display:block;color:var(--fg3);font-size:12px}
 .pc.ktas{display:block;border:0;padding:0;margin:0;background:none;box-shadow:none}.pc.ktas .rt{grid-column:auto;border:0;padding:0;margin:0}.pc.ktas:hover{box-shadow:none;transform:none}
-.ad{max-width:860px}.ad form{margin:18px 0 28px}.ad-f{margin:0 0 16px}.ad-f label{display:block;font-size:14px;font-weight:600;margin-bottom:5px}.ad-f em{font-style:normal;font-size:12px;color:var(--pri-t);margin-left:4px}.ad-f input,.ad-f select,.ad-f textarea{display:block;box-sizing:border-box;width:100%;padding:9px 11px;border:1px solid var(--line2);border-radius:8px;background:var(--card);color:var(--fg);font:inherit;font-size:14px}.ad-f textarea{resize:vertical}.ad-f input[readonly]{background:var(--sec);color:var(--fg3)}.ad-f small{display:block;margin-top:4px;font-size:12px;color:var(--fg3)}.ad details .ad-f:first-of-type{margin-top:12px}.ad-err{color:#c0392b;font-size:14px;font-weight:600;margin:12px 0}.ad-err:empty{display:none}.ad-act{display:flex;gap:8px;margin:16px 0 8px}.ad-note{margin:12px 0}.ad-led{margin:0 0 16px}.ad-led ul{list-style:none;margin:8px 0 0;padding:0}.ad-led li{display:flex;gap:12px;align-items:flex-start;padding:10px 0;border-top:1px solid var(--line);font-size:13.5px}.ad-led li>div{flex:1;min-width:0}.ad-led li .btn{flex:none}
+#adDlg{width:min(860px,calc(100vw - 24px));max-height:calc(100dvh - 32px);box-sizing:border-box;overflow:auto;padding:22px 26px;border:1px solid var(--line2);border-radius:12px;background:var(--card);color:var(--fg)}#adDlg::backdrop{background:rgba(7,12,21,.6)}#adDlg h1{margin:0;font-size:22px}.ad-h{display:flex;justify-content:space-between;align-items:center;gap:12px}.ad form{margin:18px 0 28px}.ad-f{margin:0 0 16px}.ad-f label{display:block;font-size:14px;font-weight:600;margin-bottom:5px}.ad-f em{font-style:normal;font-size:12px;color:var(--pri-t);margin-left:4px}.ad-f input,.ad-f select,.ad-f textarea{display:block;box-sizing:border-box;width:100%;padding:9px 11px;border:1px solid var(--line2);border-radius:8px;background:var(--card);color:var(--fg);font:inherit;font-size:14px}.ad-f textarea{resize:vertical}.ad-f input[readonly]{background:var(--sec);color:var(--fg3)}.ad-f small{display:block;margin-top:4px;font-size:12px;color:var(--fg3)}.ad details .ad-f:first-of-type{margin-top:12px}.ad-err{color:#c0392b;font-size:14px;font-weight:600;margin:12px 0}.ad-err:empty{display:none}.ad-act{display:flex;gap:8px;margin:16px 0 8px}.ad-note{margin:12px 0}.ad-led{margin:0 0 16px}.ad-led ul{list-style:none;margin:8px 0 0;padding:0}.ad-led li{display:flex;gap:12px;align-items:flex-start;padding:10px 0;border-top:1px solid var(--line);font-size:13.5px}.ad-led li>div{flex:1;min-width:0}.ad-led li .btn{flex:none}
 </style>
 </head>
 <body>
@@ -501,7 +501,7 @@ button.hn{all:unset;display:block;margin-top:8px;font-size:38px;line-height:1.1;
 <main id="app"></main>
 <footer><div class="wrap">
   <span>내부 Knowledge Transfer 자료 · 2026-12-16 검토. 평가 대상·버전·자료 종류를 함께 확인하세요.</span>
-  <a href="#/add">제품 추가</a>
+  
 </div></footer>
 <div class="cmpbar" id="cmpbar"><span id="cmpTxt" style="font-size:13px"></span><button class="btn sm" id="cmpClr">해제</button><button class="btn sm pri" id="cmpGo">비교하기</button></div>
 
@@ -514,7 +514,7 @@ button.hn{all:unset;display:block;margin-top:8px;font-size:38px;line-height:1.1;
 <script src="zoom.js?v=20261221-zoom"></script>
 <script src="kt.js?v=20261222-add2"></script>
 <script src="deck.js?v=20261221-zoom"></script>
-<script src="add.js?v=20261222-add2"></script>
+<script src="add.js?v=20261222-add3"></script>
 <script>
 const CATS=["흉부","유방","심혈관","신경","안과","근골격","영상 처리","검진 데이터"];
 const LV={A:"다기관·전향/독립 검증",B:"논문·외부 검증",C:"규제자료·소규모 연구",D:"회사 발표·보도 위주",E:"성능 근거 미확인"};
@@ -746,7 +746,6 @@ addEventListener("hashchange",route);
 function route(){
   const m=location.hash.match(/^#\/p\/(.+)$/);
   if(m){const p=P.find(x=>x.id===decodeURIComponent(m[1]));if(p){detail(p);scrollTo(0,0);bar();return}}
-  {const a=location.hash.match(/^#\/add(?:\/(\d+))?$/);if(a){addPage(a[1]);scrollTo(0,0);bar();return}}
   if(location.hash.startsWith("#/about")){about();scrollTo(0,0);bar();return}
   if(location.hash.startsWith("#/compare")){compare();scrollTo(0,0);bar();return}
   list();bar();
