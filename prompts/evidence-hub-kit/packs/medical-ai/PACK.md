@@ -87,6 +87,28 @@
   - 판독 보조 성능 (의사가 AI를 참고했을 때)
   - 일부 집단(하위군) 결과
 
+### 분과별 확인 지표
+- 제품마다 자기 분과의 지표를 모두 찾아본다. 원문에 없으면 "미보고"로 적고 계산해 채우지 않는다.
+- 표에 없는 지표도 원문이 보고하면 함께 기록한다.
+- 연동 제품 25종 정리 자료(2026-12-22)에 나온 지표 기준. 분과의 모든 제품이 보고했다는 뜻은 아니다.
+
+| 분과 (제품 수) | 진단 성능 | 분과별 추가 지표 |
+|---|---|---|
+| 흉부 (3종) | AUROC, SEN, SPE, PPV, NPV, ACC, F1-score | 병변 단위 민감도 |
+| 유방 (3종) | AUROC, SEN, SPE, PPV, NPV, ACC | AULROC |
+| 심혈관 (5종) | AUROC, SEN, SPE, PPV, ACC, F1-score | ICC, κ, MAE, HR, OR |
+| 신경 (5종) | AUROC, SEN, SPE, PPV, NPV, ACC, F1-score | ICC, DSC |
+| 안과 (2종) | AUROC, SEN, SPE, PPV, NPV, ACC | - |
+| 근골격 (5종) | AUROC, SEN, SPE, PPV, NPV, ACC, F1-score | ICC, MAE, RMSE |
+| 검진 데이터 (2종) | AUROC, SEN, SPE, PPV | OR |
+
+- 95% CI(Confidence Interval, 신뢰구간)는 모든 분과에서 지표와 함께 적는다.
+- 추가 지표의 쓰임
+  - 병변 위치 검출: 병변 단위 민감도, AULROC(Area Under the Localization ROC Curve, 위치 확인 ROC 곡선 아래 면적)
+  - 측정 일치도·오차: ICC, κ(Kappa), MAE, RMSE, DSC(Dice Similarity Coefficient, 다이스 유사도 계수)
+  - 예후·위험도: HR(Hazard Ratio, 위험비), OR(Odds Ratio, 오즈비). 진단 정확도와 섞지 않는다.
+- 이 표의 SEN·SPE·ACC는 민감도·특이도·정확도의 줄임. 화면에는 위 "이름 통일"을 따른다.
+
 ## 범위 규칙 (제품 상세의 "자료별 범위"에만 적용)
 - 넣는 것: 출처·대상이 확인된 AI 단독 점추정치, 대표 자료
 - 빼는 것: 신뢰구간 끝값, 하위군, 판독 보조, 별도 품목 결과
