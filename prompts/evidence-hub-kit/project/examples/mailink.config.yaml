@@ -18,6 +18,7 @@ modules:
 paths:
   products: data/products.yaml
   products_added: data/added_products.json # 사이트 제품 추가 팝업(A 키 5번)에서 저장. 조사 절차는 docs/HANDOVER.md 4장
+  products_hidden: data/hidden_products.json # 사이트에서 내린 제품 ID. 조사 자료는 보존됨
   images: data/images.yaml
   registry_records: data/mfds.yaml        # MFDS 원자료 (FDA·CE는 아래 registry에 함께)
   registry: data/regulatory_official.json

@@ -136,6 +136,7 @@ def main():
     # 사이트 '제품 추가' 화면에서 저장한 제품. 이후 단계에서 ID로 조사 자료가 병합됨
     products += added_products.load([p["id"] for p in products], CATEGORY_ORDER)
     products.sort(key=sort_key)
+    hidden = added_products.hidden_ids(p["id"] for p in products)
     ev = yaml.safe_load((ROOT / "data" / "evidence.yaml").read_text(encoding="utf-8")) or {}
     for p in products:
         extra = ev.get(p["id"], {})
@@ -255,7 +256,7 @@ def main():
     text = README.read_text(encoding="utf-8")
     pre, rest = text.split(START, 1)
     _, post = rest.split(END, 1)
-    README.write_text(f"{pre}{START}\n{summary_table(products)}{END}{post}", encoding="utf-8")
+    README.write_text(f"{pre}{START}\n{summary_table([p for p in products if p["id"] not in hidden])}{END}{post}", encoding="utf-8")
 
     import re as _re
     for p in products:
@@ -554,7 +555,7 @@ def main():
     knowledge.build(products)
     for p in products:  # README·상세 문서를 최종 값으로 다시 생성
         (DETAIL_DIR / f"{p['id']}.md").write_text(detail_page(p), encoding="utf-8")
-    README.write_text(f"{pre}{START}\n{summary_table(products)}{END}{post}", encoding="utf-8")
+    README.write_text(f"{pre}{START}\n{summary_table([p for p in products if p["id"] not in hidden])}{END}{post}", encoding="utf-8")
     (ROOT / "products.json").write_text(
         json.dumps({"products": products}, ensure_ascii=False, indent=1), encoding="utf-8")
 
