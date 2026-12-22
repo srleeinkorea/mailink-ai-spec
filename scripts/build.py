@@ -10,6 +10,8 @@ from pathlib import Path
 
 import yaml
 
+import added_products
+
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data" / "products.yaml"
 README = ROOT / "README.md"
@@ -130,7 +132,10 @@ def detail_page(p):
 
 
 def main():
-    products = sorted(yaml.safe_load(DATA.read_text(encoding="utf-8"))["products"], key=sort_key)
+    products = yaml.safe_load(DATA.read_text(encoding="utf-8"))["products"]
+    # 사이트 '제품 추가' 화면에서 저장한 제품. 이후 단계에서 ID로 조사 자료가 병합됨
+    products += added_products.load([p["id"] for p in products], CATEGORY_ORDER)
+    products.sort(key=sort_key)
     ev = yaml.safe_load((ROOT / "data" / "evidence.yaml").read_text(encoding="utf-8")) or {}
     for p in products:
         extra = ev.get(p["id"], {})
@@ -353,6 +358,8 @@ def main():
             t["mailink_status"] = _re.sub(r"\s*\(유통계약 체결\)", "", v).replace("maiLink 연동", "연동 완료").replace("연동 완료 완료", "연동 완료").strip()
             t["integration"] = None
         t.setdefault("mailink_status", "연동 완료")
+        if (p.get("added") or {}).get("status") == added_products.PENDING:
+            t["mailink_status"] = NA
     import review_fixes
     review_fixes.apply(products)
     # 급여화 단계 (2026-12-16): 혁신의료기술·평가유예 신의료기술 고시와 평가결과 공표 원문
@@ -374,6 +381,8 @@ def main():
         elif not x:
             if r.get("kr_status") == "의료기기 비해당":
                 x = {"type": "해당 없음", "note": "의료기기에 해당하지 않는 제품이라 신의료기술평가·급여 대상이 아님"}
+            elif (p.get("added") or {}).get("status") == added_products.PENDING:
+                x = {"type": "공개 자료 미확인", "note": "조사 전"}
             else:
                 x = {"type": "공개 자료 미확인", "note": "한국보건의료연구원 신의료기술평가보고서·평가 유예 신의료기술 현황에서 이 제품을 찾지 못함 (2026-12-16 조회)"}
         r["reimb"] = x

@@ -1,6 +1,9 @@
 # MAI-EVIDENCE HUB
 
-maiLink 연동 의료 AI 제품의 임상 근거와 기술 사양을 공개 자료로 정리한 사이트입니다.
+이 사이트의 목적은 두 가지입니다.
+
+1. maiLink 연동 의료 AI 제품의 임상 근거와 기술 사양을 공개 자료로 정리합니다.
+2. 새 제품이 생기면 제품명과 제조사만 입력받아 사이트에 바로 제품 화면을 만듭니다. ([제품 추가](https://srleeinkorea.github.io/mailink-ai-spec/#/add))
 
 > 처음 보는 분은 [프로젝트 안내 페이지](https://srleeinkorea.github.io/mailink-ai-spec/prompts/overview.html)로 전체 그림을 보고, [인수인계 안내(docs/HANDOVER.md)](docs/HANDOVER.md)를 읽으세요. 폴더 구조, 데이터 흐름, 자주 하는 작업이 정리되어 있습니다.
 
@@ -8,7 +11,7 @@ maiLink 연동 의료 AI 제품의 임상 근거와 기술 사양을 공개 자�
 
 - 등록 제품: 25건 (2026-12-15 기준, 공개 대상 제품만 수록)
 - 항목 구조: General / Regulatory / Evidence / Technical / Market
-- 데이터 원본: [`data/products.yaml`](data/products.yaml) — 표와 상세 페이지는 이 파일에서 자동 생성
+- 데이터 원본: [`data/products.yaml`](data/products.yaml) + 사이트에서 추가한 제품 [`data/added_products.json`](data/added_products.json) — 표와 상세 페이지는 이 파일들에서 자동 생성
 - `확인 필요` = 아직 확인되지 않은 값
 
 ## 국내 허가 단계 구분

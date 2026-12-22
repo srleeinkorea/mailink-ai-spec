@@ -2,6 +2,8 @@
 from pathlib import Path
 import hashlib,json,re
 
+import yaml
+
 ROOT=Path(__file__).resolve().parent.parent
 
 def uid(kind,*parts):
@@ -104,8 +106,14 @@ def build(products):
     (ROOT/'data/knowledge_graph.json').write_text(json.dumps(G,ensure_ascii=False,indent=1),encoding='utf-8')
     return G
 
+def expected_ids():
+    base=yaml.safe_load((ROOT/'data/products.yaml').read_text(encoding='utf-8'))['products']
+    added=json.loads((ROOT/'data/added_products.json').read_text(encoding='utf-8'))
+    return {str(p['id']) for p in [*base,*added]}
+
 def validate(G):
-    assert len(G['products'])==25,'expected 25 products'
+    # 빌드 중 제품이 빠지거나 겹치지 않았는지 원본 목록과 대조한다 (products.yaml + 사이트에서 추가한 제품)
+    assert set(G['products'])==expected_ids(),'product list does not match source data'
     for kind in ['products','studies','study_links','metrics','regulations','sources']:
         for key,x in G[kind].items():assert key==x['id'],f'inconsistent {kind} ID'
     for p in G['products'].values():assert p.get('name') and p.get('vendor'),'missing product identity'
