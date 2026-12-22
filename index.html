@@ -489,6 +489,7 @@ button.hn{all:unset;display:block;margin-top:8px;font-size:38px;line-height:1.1;
 .evdash .er{display:grid;grid-template-columns:80px 1fr 30px;align-items:center;gap:8px;margin:6px 0;font-size:13px}.evdash .eb{background:var(--sec);border-radius:6px;height:10px;overflow:hidden}.evdash .eb i{display:block;height:100%;background:var(--pri)}
 .dlink{all:unset;cursor:pointer;color:var(--pri-t);font-weight:600}.dlink:hover{text-decoration:underline}.evdash .etab td:first-child{white-space:nowrap}.etab td small{display:block;color:var(--fg3);font-size:12px}
 .pc.ktas{display:block;border:0;padding:0;margin:0;background:none;box-shadow:none}.pc.ktas .rt{grid-column:auto;border:0;padding:0;margin:0}.pc.ktas:hover{box-shadow:none;transform:none}
+.ad{max-width:860px}.ad form{margin:18px 0 28px}.ad-f{margin:0 0 16px}.ad-f label{display:block;font-size:14px;font-weight:600;margin-bottom:5px}.ad-f em{font-style:normal;font-size:12px;color:var(--pri-t);margin-left:4px}.ad-f input,.ad-f select,.ad-f textarea{display:block;box-sizing:border-box;width:100%;padding:9px 11px;border:1px solid var(--line2);border-radius:8px;background:var(--card);color:var(--fg);font:inherit;font-size:14px}.ad-f textarea{resize:vertical}.ad-f input[readonly]{background:var(--sec);color:var(--fg3)}.ad-f small{display:block;margin-top:4px;font-size:12px;color:var(--fg3)}.ad details .ad-f:first-of-type{margin-top:12px}.ad-err{color:#c0392b;font-size:14px;font-weight:600;margin:12px 0}.ad-err:empty{display:none}.ad-act{display:flex;gap:8px;margin:16px 0 8px}.ad-note{margin:12px 0}
 </style>
 </head>
 <body>
@@ -500,7 +501,7 @@ button.hn{all:unset;display:block;margin-top:8px;font-size:38px;line-height:1.1;
 <main id="app"></main>
 <footer><div class="wrap">
   <span>내부 Knowledge Transfer 자료 · 2026-12-16 검토. 평가 대상·버전·자료 종류를 함께 확인하세요.</span>
-  
+  <a href="#/add">제품 추가</a>
 </div></footer>
 <div class="cmpbar" id="cmpbar"><span id="cmpTxt" style="font-size:13px"></span><button class="btn sm" id="cmpClr">해제</button><button class="btn sm pri" id="cmpGo">비교하기</button></div>
 
@@ -511,8 +512,9 @@ button.hn{all:unset;display:block;margin-top:8px;font-size:38px;line-height:1.1;
 <script src="mfds_docs.js?v=20261217-nm"></script>
 <script src="evidence-charts.js?v=3"></script>
 <script src="zoom.js?v=20261221-zoom"></script>
-<script src="kt.js?v=20261222-fix"></script>
+<script src="kt.js?v=20261222-add"></script>
 <script src="deck.js?v=20261221-zoom"></script>
+<script src="add.js?v=20261222-add"></script>
 <script>
 const CATS=["흉부","유방","심혈관","신경","안과","근골격","영상 처리","검진 데이터"];
 const LV={A:"다기관·전향/독립 검증",B:"논문·외부 검증",C:"규제자료·소규모 연구",D:"회사 발표·보도 위주",E:"성능 근거 미확인"};
@@ -585,7 +587,7 @@ const rngR=(p,k)=>{const [n,re0,ok]=RNG[k],A=[];(p.evidence.studies||[]).filter(
 const aucR=p=>rngR(p,0);
 const aucLine=p=>ktRangeBars(p);
 
-const cardRt=p=>`<div class="ev">${lvBadge(lvOf(p))} ${lvOf(p)==="E"?`성능 근거 미확인 · 참고자료 ${ktOther(p).length}건`:`근거 ${lvOf(p)} · 논문 ${ktPapers(p).length}건`}</div><div class="chips" style="margin:0">${dChip(best(p).d)}${fChip(best(p).f)}</div>
+const cardRt=p=>adPending(p)?adCard():`<div class="ev">${lvBadge(lvOf(p))} ${lvOf(p)==="E"?`성능 근거 미확인 · 참고자료 ${ktOther(p).length}건`:`근거 ${lvOf(p)} · 논문 ${ktPapers(p).length}건`}</div><div class="chips" style="margin:0">${dChip(best(p).d)}${fChip(best(p).f)}</div>
         ${mx(p)}${aucLine(p)||(has(M(p).other)?`<div class="mo">${esc(M(p).other)}${M(p).vendor?" (회사 발표)":""}</div>`:has(M(p).auroc)?"":`<div class="mo dash">성능 지표 ${NA}</div>`)}
         <div class="rb">${ktBadgesShort(p)}${has(p.technical.processing_time)?`<span title="처리 시간: ${esc(p.technical.processing_time)}">⏱ ${esc(ktShortTime(p.technical.processing_time))}</span>`:""}</div>`;
 const mx=p=>ktMetrics(p)+ktMetricBasis(p);
@@ -739,11 +741,12 @@ fetch(ED_FILE+"?v="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():[]).the
 let edK=0,edKT=0;addEventListener("keydown",e=>{const t=e.target;if(e.ctrlKey||e.metaKey||e.altKey||t.isContentEditable||t.closest("dialog")||/^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName))return;if(e.code!=="KeyE"){edK=0;return}const now=Date.now();edK=now-edKT<1500?edK+1:1;edKT=now;if(edK>=5){edK=0;e.preventDefault();setTimeout(edToggle,0)}});
 
 
-fetch("products.json?v=kt-20261217-verify",{cache:"no-cache"}).then(r=>r.json()).then(d=>{P=d.products;route()}).catch(()=>{app.innerHTML='<div class="wrap"><p class="empty">데이터를 불러오지 못했습니다.</p></div>'});
+fetch("products.json?v=kt-20261217-verify",{cache:"no-cache"}).then(r=>r.json()).then(d=>adLoad(d.products)).then(L=>{P=L;route()}).catch(()=>{app.innerHTML='<div class="wrap"><p class="empty">데이터를 불러오지 못했습니다.</p></div>'});
 addEventListener("hashchange",route);
 function route(){
   const m=location.hash.match(/^#\/p\/(.+)$/);
   if(m){const p=P.find(x=>x.id===decodeURIComponent(m[1]));if(p){detail(p);scrollTo(0,0);bar();return}}
+  {const a=location.hash.match(/^#\/add(?:\/(\d+))?$/);if(a){addPage(a[1]);scrollTo(0,0);bar();return}}
   if(location.hash.startsWith("#/about")){about();scrollTo(0,0);bar();return}
   if(location.hash.startsWith("#/compare")){compare();scrollTo(0,0);bar();return}
   list();bar();
@@ -1049,7 +1052,8 @@ function ctBlock(L){if(!L||!L.length)return"";
   <dt>기관</dt><dd>${t.sites?`${t.sites}곳 (${esc(t.countries.join(", "))})`:NA}</dd></dl></div>`}).join("")}</div>`}
 function srcList(p,S){const r=p.regulatory||{},g=p.general||{},e=p.evidence||{},m=e.metrics||{},L=[],seen=new Set();
   const add=(kind,label,url,used)=>{const kk=(label.match(/K\d{6}/)||[])[0];const k=kk||url||label;if(seen.has(k))return;seen.add(k);L.push({kind,label,url,used})};
-  add("사내 자료","마이허브 maiLink 연동 AI 관리 화면 · 연동 현황표 (2026-12-14)",null,"제품 목록, 연동 상태·버전");
+  if(p.added)(p.sources||[]).forEach(u=>add("등록 출처",u,u,adPending(p)?"제품 기본 정보 (등록 시 입력, 원문 대조 전)":"제품 기본 정보"));
+  else add("사내 자료","마이허브 maiLink 연동 AI 관리 화면 · 연동 현황표 (2026-12-14)",null,"제품 목록, 연동 상태·버전");
   if(r.hta_report)add("규제기관","한국보건의료연구원 신의료기술평가보고서 "+r.hta_report.no+" — "+r.hta_report.title,r.hta_report.url,"혁신의료기술 고시·사용기간·위원회 의견");
   if(has(r.mfds)||has(r.intended_use))add("규제기관","식약처 디지털의료기기 제품허가 대장 ('26.12.14 기준)"+(has(r.intended_use_src)?" — "+r.intended_use_src.replace(/^식약처 의료기기 대장 \(|\)$/g,""):""),"https://emedi.mfds.go.kr/brd/view/MNU30115?pageNum=1&ntceSn=3472","국내 허가·인증 번호, 사용목적");
   (r.official_registry?.ce?.records||[]).forEach(x=>add("인증기관 공식 DB",`BSI ${x.number} — ${x.holder}`,x.url,"MDR 인증서 번호·보유자·유효기간 (개별 연동 제품 범위는 별도 확인)"));
