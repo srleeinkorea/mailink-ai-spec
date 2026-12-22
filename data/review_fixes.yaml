@@ -955,10 +955,10 @@
       result: 경동맥 죽상경화 AUROC 0.700(95% CI 0.697~0.703). 점수 10% 증가당 관상동맥 석회화 OR 1.29
   set:
     evidence:
-      headline: 외부 5개 센터 108,982명 경동맥 죽상경화 AUROC 0.700 (JMIR Med Inform 2026)
+      headline: 외부 5개 센터 104,769건 경동맥 죽상경화 AUROC 0.700 (JMIR Med Inform 2026)
     metrics:
       auroc: 0.7
-      basis: JMIR Med Inform 2026, 외부 검증 108,982명
+      basis: JMIR Med Inform 2026, 외부 검증 104,769건
       url: https://doi.org/10.2196/77335
       other: 개발 논문 AUROC 0.713·민감도 89.1%·특이도 40.4% · 심혈관 사망 HR 8.33은 예후 지표
     technical:

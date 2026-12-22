@@ -4,8 +4,8 @@
 '309':
   evals:
   - {t: 확증 임상시험, n: '심전도 964건 (발작성 심방세동 323 · 대조 641)', m: {auroc: '0.907 (0.884–0.930)', sens: '74.6% (69.5–79.3)', spec: '88.1% (85.4–90.5)', f1: '0.753'}, src: 신의료기술평가보고서 PV-2024-2 14쪽, url: 'hta/NECA_PV-2024-2.pdf#page=14'}
-  - {t: 내부 검증 (2021 초기 모델), n: '환자 2,412명 자료', m: {auroc: '0.79 (0.78–0.80)', sens: '82% (80.3–83.6)', spec: '78% (76.1–79.8)', ppv: '69% (67–71)', acc: '72.8% (71.6–74.3)', f1: '0.75 (0.73–0.77)'}, src: Scientific Reports 2021, url: 'https://doi.org/10.1038/s41598-021-92172-5'}
-  - {t: 외부 검증 (2021 초기 모델), n: '환자 1,291명 자료', m: {auroc: '0.75 (0.74–0.76)', sens: '77% (75.1–80.2)', spec: '72% (69.8–73.8)', acc: '71.2% (69.8–73.5)', f1: '0.74 (0.71–0.76)'}, src: Scientific Reports 2021, url: 'https://doi.org/10.1038/s41598-021-92172-5'}
+  - {t: 내부 검증 (2021 초기 모델), n: '전체 심전도 2,412건 중 시험용 497건 (124명)', m: {auroc: '0.79 (0.78–0.80)', sens: '82% (80.3–83.6)', spec: '78% (76.1–79.8)', ppv: '69% (67–71)', acc: '72.8% (71.6–74.3)', f1: '0.75 (0.73–0.77)'}, src: Scientific Reports 2021, url: 'https://doi.org/10.1038/s41598-021-92172-5'}
+  - {t: 외부 검증 (2021 초기 모델), n: '심전도 1,291건', m: {auroc: '0.75 (0.74–0.76)', sens: '77% (75.1–80.2)', spec: '72% (69.8–73.8)', acc: '71.2% (69.8–73.5)', f1: '0.74 (0.71–0.76)'}, src: Scientific Reports 2021, url: 'https://doi.org/10.1038/s41598-021-92172-5'}
   tables:
   - t: 군별 성능 (2021 초기 모델, 내부 검증)
     head: [구분, 정밀도 (Precision), 재현율 (Recall·민감도), F1-score, 심전도 수 (Support)]
@@ -85,7 +85,7 @@
   evals:
   - {t: 확증 임상시험, n: '유방 초음파 1,000장', m: {auroc: '0.939 (0.926–0.952)', sens: 96%, spec: 80%}, src: 신의료기술평가보고서 PV-2025-7 17~18쪽, url: 'hta/NECA_PV-2025-7.pdf#page=17'}
   - {t: 탐색 임상시험, n: '유방 병변 285개', m: {auroc: '0.916 (0.881–0.951)', sens: '89.2% (83.6–94.7)', spec: '82.4% (76.6–88.2)', ppv: '78.7% (71.8–85.6)', npv: '91.3% (86.7–95.8)', acc: '85.3% (81.1–89.4)'}, src: 대한영상의학회지 (JKSR), url: 'https://doi.org/10.3348/jksr.2024.0144'}
-  - {t: FDA 단독 성능, n: '1,285건', m: {auroc: '0.907', sens: 88.1%, spec: 77.1%}, src: FDA 510(k) K260086, url: 'https://www.accessdata.fda.gov/cdrh_docs/pdf26/K260086.pdf#page=14'}
+  - {t: 'FDA 단독 성능 (별도 품목 CadAI-B Dx)', n: '1,285건 · AULROC 0.907 (0.890–0.924), 민감도·특이도도 병변 위치까지 맞은 경우만 인정', m: {sens: '88.1% (85.7–90.6)', spec: '77.1% (73.7–80.4)'}, src: FDA 510(k) K260086 PDF 20쪽, url: 'https://www.accessdata.fda.gov/cdrh_docs/pdf26/K260086.pdf#page=20'}
   tables:
   - t: 의사 판독 성능, AI 보조 전후 (유방 병변 285개, 판독자 5명)
     head: [지표, 전체 (AI 없이 → 보조), 비숙련 2명, 숙련 3명]
@@ -101,8 +101,8 @@
 '941':
   evals:
   - {t: 녹내장 (확증 임상시험), n: 594안, m: {sens: '93.9% (90.5–96.3)', spec: '98.7% (96.6–99.6)', ppv: '98.6% (96.4–99.6)', npv: '94.2% (91.0–96.5)', acc: '96.3% (94.4–97.6)'}, src: 신의료기술평가보고서 PV-2023-10 17쪽, url: 'hta/NECA_PV-2023-10.pdf#page=17'}
-  - {t: 나이관련 황반변성 (확증 임상시험), n: 500안, m: {sens: '95.2% (91.8–97.5)', spec: '99.6% (97.8–100)', ppv: '99.6% (97.7–100)', npv: '95.4% (92.1–97.6)', acc: '97.4% (95.6–98.6)'}, src: 신의료기술평가보고서 PV-2023-10 18쪽, url: 'hta/NECA_PV-2023-10.pdf#page=18'}
-  - {t: 당뇨망막병증 (확증 임상시험), n: 584안, m: {sens: '91.4% (87.6–94.3)', spec: '99.3% (97.5–99.9)', ppv: '99.3% (97.4–99.9)', npv: '91.5% (87.8–94.4)', acc: '95.2% (93.1–96.8)'}, src: 신의료기술평가보고서 PV-2023-10 19쪽, url: 'hta/NECA_PV-2023-10.pdf#page=19'}
+  - {t: '나이관련 황반변성, 의뢰 권장 등급 구분 (확증 임상시험)', n: 500안, m: {sens: '95.2% (91.8–97.5)', spec: '99.6% (97.8–100)', ppv: '99.6% (97.7–100)', npv: '95.4% (92.1–97.6)', acc: '97.4% (95.6–98.6)'}, src: 신의료기술평가보고서 PV-2023-10 18쪽, url: 'hta/NECA_PV-2023-10.pdf#page=18'}
+  - {t: '당뇨망막병증, 의뢰 권장 등급 구분 (확증 임상시험)', n: 584안, m: {sens: '91.4% (87.6–94.3)', spec: '99.3% (97.5–99.9)', ppv: '99.3% (97.4–99.9)', npv: '91.5% (87.8–94.4)', acc: '95.2% (93.1–96.8)'}, src: 신의료기술평가보고서 PV-2023-10 19쪽, url: 'hta/NECA_PV-2023-10.pdf#page=19'}
 '820':
   evals:
   - {t: 진단이 애매한 파킨슨증 (3T MRI), n: 176명, m: {sens: 92.7%, spec: 81.9%, acc: 86.9%}, src: Parkinsonism & Related Disorders 2026, url: 'https://doi.org/10.1016/j.parkreldis.2026.108198'}
@@ -111,7 +111,7 @@
   evals:
   - {t: FDA 단독 성능, n: '선별 유방촬영 2,412건', m: {auroc: '0.903', sens: 85.7%, spec: 75.6%}, src: FDA 510(k) K211678, url: 'https://www.accessdata.fda.gov/cdrh_docs/pdf21/K211678.pdf'}
   - {t: 검진 유방촬영 (기준값 10%), n: '89,855명 (유방암 143)', m: {auroc: '0.80 (0.76–0.84)', sens: '67.1% (58.8–74.8)', spec: '93.0% (92.9–93.2)', ppv: '1.5% (1.2–1.9)'}, src: 'Breast Cancer Research 2024, Table 2', url: 'https://doi.org/10.1186/s13058-024-01821-w'}
-  - {t: 진단 시점 유방촬영, n: 204명, m: {sens: 84.7%, spec: 91.5%, ppv: 97.1%, npv: 64.2%, acc: 86.3%}, src: 'Diagnostics 2022, Table 3', url: 'https://doi.org/10.3390/diagnostics12020387'}
+  - {t: 진단 시점 유방촬영, n: '204명 (전원 유방암 환자, 특이도는 촬영에서 보이지 않은 암 47명 기준)', m: {sens: 84.7%, spec: 91.5%, ppv: 97.1%, npv: 64.2%, acc: 86.3%}, src: 'Diagnostics 2022, Table 3', url: 'https://doi.org/10.3390/diagnostics12020387'}
   - {t: 미세석회화 병변, n: '435건 (악성 149)', m: {auroc: '0.745 (0.701–0.785)', sens: 69.1%, spec: 69.0%}, src: 'Diagnostics 2021, Table 2', url: 'https://doi.org/10.3390/diagnostics11081409'}
 '9001':
   evals:
@@ -119,13 +119,13 @@
   - {t: 미국 검진 실사용 자료, n: '167,755건 (유방암 1,368)', m: {auroc: '0.91 (0.90–0.92)', sens: '73% (71–76)', spec: '93% (93–93)', ppv: '8% (7–8)'}, src: 'Nature Communications 2026, Table 2', url: 'https://doi.org/10.1038/s41467-026-70637-3'}
 '686':
   evals:
-  - {t: '외부 검증, 경동맥 죽상경화 (기준값 0.368)', n: '108,982명', m: {auroc: '0.700', sens: 88.2%, spec: 36.4%, ppv: 56.1%}, src: JMIR Medical Informatics 2026, url: 'https://doi.org/10.2196/77335'}
-  - {t: '외부 검증, 특이도 약 80% 기준 (0.565)', n: '108,982명', m: {auroc: '0.700', sens: 43.5%, spec: 약 80%, ppv: 66.7%}, src: JMIR Medical Informatics 2026, url: 'https://doi.org/10.2196/77335'}
+  - {t: '외부 검증, 경동맥 죽상경화 (기준값 0.368)', n: '104,769건', m: {auroc: '0.700', sens: 88.2%, spec: 36.4%, ppv: 56.1%}, src: JMIR Medical Informatics 2026, url: 'https://doi.org/10.2196/77335'}
+  - {t: '외부 검증, 특이도 약 80% 기준 (0.565)', n: '104,769건', m: {auroc: '0.700', sens: 43.5%, spec: 약 80%, ppv: 66.7%}, src: JMIR Medical Informatics 2026, url: 'https://doi.org/10.2196/77335'}
   - {t: 개발 연구, n: 경동맥 죽상경화, m: {auroc: '0.713', sens: 89.1%, spec: 40.4%}, src: American Journal of Ophthalmology 2020, url: 'https://doi.org/10.1016/j.ajo.2020.03.027'}
 '893':
   evals:
   - {t: 고관절 이형성증 AI 단독 판정, n: '초음파 38장 (28명)', m: {sens: 92.9%, spec: 100%, acc: 97.4%}, src: Diagnostics 2026, url: 'https://doi.org/10.3390/diagnostics16193093'}
-  - {t: 표준 영상 분류, n: '1,891명 · 57,770장', m: {auroc: '0.89', acc: 85%}, src: PLOS ONE 2025, url: 'https://doi.org/10.1371/journal.pone.0317251'}
+  - {t: '표준 영상 분류 (논문에 제품명 없음, 제품 확인 필요)', n: '시험 대상 163명 (전체 1,891명 · 57,770장)', m: {auroc: '0.89', acc: 85%}, src: PLOS ONE 2025, url: 'https://doi.org/10.1371/journal.pone.0317251'}
   tables:
   - t: 영상 품질 평가 항목별 성능
     head: [평가 부위, 정확도, 민감도, 특이도, 양성예측도 (PPV), 음성예측도 (NPV), F1-score]
@@ -140,7 +140,8 @@
     note: 질환 진단이 아니라 촬영 영상 품질을 판정한 성능
 '656':
   evals:
-  - {t: 뇌동맥류 발생 예측 (내부 시험), n: '128,181명', m: {auroc: '0.765 (0.742–0.788)', sens: 80.5%, spec: 61.3%, ppv: 0.48%}, src: 'Scientific Reports 2020, Table 2', url: 'https://doi.org/10.1038/s41598-020-63906-8'}
+  - {t: 뇌동맥류 발생 예측 (내부 시험), n: '128,181명', m: {auroc: '0.765 (0.742–0.788)', sens: 80.5%, spec: 61.3%}, src: 'Scientific Reports 2020, Table 2', url: 'https://doi.org/10.1038/s41598-020-63906-8'}
+  - {t: '뇌동맥류 발생 예측 (내부 시험, 다른 기준값 0.00167)', n: '128,181명 중 양성 판정 46,869명', m: {ppv: 0.48%}, src: Scientific Reports 2020 본문, url: 'https://doi.org/10.1038/s41598-020-63906-8'}
   - {t: 뇌동맥류 유병 예측 (외부 검증), n: 화순전남대병원 검진자, m: {auroc: '0.70 (0.69–0.70)'}, src: Scientific Reports 2023, url: 'https://doi.org/10.1038/s41598-023-41986-6'}
 '9004':
   evals:

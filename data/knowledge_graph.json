@@ -758,10 +758,10 @@
     "study_link_de67ae6b5237c7e5"
    ],
    "metric_ids": [
-    "metric_3e883eb6e41e9a28"
+    "metric_3bbfad56f4af5162"
    ],
    "range_metric_ids": [
-    "metric_3e883eb6e41e9a28"
+    "metric_3bbfad56f4af5162"
    ],
    "regulation_ids": [
     "reg_92483398d925678e"
@@ -1091,7 +1091,7 @@
     "metric_89ac09dad95218fb",
     "metric_a52e8462057be8a1",
     "metric_49685971ded91a32",
-    "metric_9875cd51f4284342"
+    "metric_bab7f35aff2efaa3"
    ],
    "range_metric_ids": [
     "metric_a52e8462057be8a1",
@@ -7100,15 +7100,15 @@
    "uncertainty": "원문·제품 대응 확인 필요",
    "source_locator": null
   },
-  "metric_3e883eb6e41e9a28": {
-   "id": "metric_3e883eb6e41e9a28",
+  "metric_3bbfad56f4af5162": {
+   "id": "metric_3bbfad56f4af5162",
    "product_id": "686",
    "name": "AUROC",
    "value": 0.7,
    "reported_value": "0.700",
    "unit": "ratio",
-   "sample": "경동맥 죽상경화 판별, 5개 건강증진센터 108,982명 외부 검증",
-   "condition": "경동맥 죽상경화 판별, 5개 건강증진센터 108,982명 외부 검증",
+   "sample": "경동맥 죽상경화 판별, 5개 건강증진센터 외부 검증 104,769건 (전체 연구 대상 108,982명)",
+   "condition": "경동맥 죽상경화 판별, 5개 건강증진센터 외부 검증 104,769건 (전체 연구 대상 108,982명)",
    "product_version": "연구 사용 버전 확인 필요",
    "integrated_version": "연동 버전 확인 필요",
    "source_id": "src_35019cad1e14ce4d",
@@ -7729,15 +7729,15 @@
    "uncertainty": null,
    "source_locator": "https://doi.org/10.3390/diagnostics16193093"
   },
-  "metric_9875cd51f4284342": {
-   "id": "metric_9875cd51f4284342",
+  "metric_bab7f35aff2efaa3": {
+   "id": "metric_bab7f35aff2efaa3",
    "product_id": "893",
    "name": "표준 영상 분류 AUROC",
    "value": 0.89,
    "reported_value": "0.89",
    "unit": "ratio",
-   "sample": "1,891명 · 초음파 57,770장 (2개 병원), 표준 영상 분류",
-   "condition": "1,891명 · 초음파 57,770장 (2개 병원), 표준 영상 분류",
+   "sample": "표준 영상 분류, 시험 대상 163명 (전체 1,891명 · 초음파 57,770장, 2개 병원). 논문에 제품명이 없어 제품 확인 필요",
+   "condition": "표준 영상 분류, 시험 대상 163명 (전체 1,891명 · 초음파 57,770장, 2개 병원). 논문에 제품명이 없어 제품 확인 필요",
    "product_version": "연구 사용 버전 확인 필요",
    "integrated_version": "연동 버전 확인 필요",
    "source_id": "src_7f054b48a48bf182",
