@@ -9,8 +9,9 @@ from pathlib import Path
 from urllib.parse import urlsplit
 
 PATH = Path(__file__).resolve().parent.parent / "data" / "added_products.json"
-REQUIRED = {"product": 100, "vendor": 100, "category": 30, "input_data": 100, "task": 300, "source_url": 500}
-OPTIONAL = {"disease": 200}
+REQUIRED = {"product": 100, "vendor": 100}
+OPTIONAL = {"category": 30, "input_data": 100, "task": 1000, "source_url": 500, "disease": 200, "ledger_no": 40}
+UNKNOWN = "확인 필요"
 # 목록에서 뺀 제품의 조사 자료가 data/에 남아 있는 ID. 새 제품에 쓰면 남의 근거가 붙으므로 막는다 (add.js AD_RESERVED와 같게)
 RESERVED = re.compile(r"714|90\d\d")
 PENDING, DONE = "조사 전", "조사 완료"
@@ -31,9 +32,9 @@ def check(entry, categories):
             continue
         if not isinstance(value, str) or not value.strip() or len(value) > limit:
             raise ValueError(f"추가 제품 {pid}: {key} 값이 없거나 {limit}자를 넘음")
-    if entry["category"] not in categories:
+    if entry.get("category") and entry["category"] not in categories:
         raise ValueError(f"추가 제품 {pid}: 등록되지 않은 분야 {entry['category']}")
-    url = urlsplit(entry["source_url"])
+    url = urlsplit(entry.get("source_url") or "https://none.invalid")
     if url.scheme not in ("http", "https") or not url.hostname:
         raise ValueError(f"추가 제품 {pid}: 출처는 http(s) 주소여야 함")
     if entry.get("status") not in (PENDING, DONE):
@@ -44,14 +45,14 @@ def check(entry, categories):
 
 def to_product(entry):
     return {
-        "id": entry["id"], "product": entry["product"], "vendor": entry["vendor"], "category": entry["category"],
-        "general": {"input_data": entry["input_data"], "body_part": None, "disease": entry.get("disease"), "task": entry["task"]},
+        "id": entry["id"], "product": entry["product"], "vendor": entry["vendor"], "category": entry.get("category") or UNKNOWN,
+        "general": {"input_data": entry.get("input_data"), "body_part": None, "disease": entry.get("disease"), "task": entry.get("task")},
         "regulatory": {"kr_status": None, "mfds": None, "ce": None, "fda": None},
         "evidence": {"papers": None, "hair_url": None},
         "technical": {"input_format": None, "output": None, "output_format": None, "processing_time": None, "population": None},
         "market": {"on_market_since": None},
-        "sources": [entry["source_url"]],
-        "added": {"status": entry["status"], "at": entry["at"]},
+        "sources": [entry["source_url"]] if entry.get("source_url") else [],
+        "added": {"status": entry["status"], "at": entry["at"], "ledger_no": entry.get("ledger_no")},
     }
 
 

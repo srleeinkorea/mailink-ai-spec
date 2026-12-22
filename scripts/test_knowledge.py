@@ -25,9 +25,11 @@ print('PASS: unit conversion, bounds, ID/source integrity and inconsistent norma
 import added_products as ap
 CATS=['흉부','신경'];ok=dict(id='900001',product='시험 제품',vendor='시험 회사',category='흉부',input_data='흉부 CT',task='시험 기능',source_url='https://example.com/p',status=ap.PENDING,at='2026-12-22T00:00:00.000Z')
 ap.check(ok,CATS)
-for wrong in [dict(id='9x'),dict(id=900001),dict(id='9005'),dict(id='714'),dict(product=' '),dict(vendor=None),dict(category='없는 분야'),dict(source_url='javascript:alert(1)'),dict(task='가'*301),dict(status='완료'),dict(at=None)]:
+for wrong in [dict(id='9x'),dict(id=900001),dict(id='9005'),dict(id='714'),dict(product=' '),dict(vendor=None),dict(category='없는 분야'),dict(source_url='javascript:alert(1)'),dict(task='가'*1001),dict(ledger_no=1),dict(status='완료'),dict(at=None)]:
     rejects(lambda:ap.check({**ok,**wrong},CATS))
-made=ap.to_product(ok)
+least={k:ok[k] for k in ('id','product','vendor','status','at')};ap.check(least,CATS)  # 제품명·제조사만으로 추가 가능
+made=ap.to_product(least)
+assert made['category']==ap.UNKNOWN and made['sources']==[] and not any(made['general'].values())
 assert made['general']['disease'] is None and not any(made['regulatory'].values()) and not any(made['evidence'].values())
 import tempfile
 with tempfile.TemporaryDirectory() as d:

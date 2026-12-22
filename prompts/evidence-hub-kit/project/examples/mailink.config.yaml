@@ -3,7 +3,7 @@
 
 project:
   name: MAI-EVIDENCE HUB
-  purpose: maiLink 연동 의료 AI 제품의 임상 근거와 기술 사양을 공개 자료로 정리. 새 제품은 필수 정보만 입력받아 사이트에 바로 제품 화면을 만듦
+  purpose: maiLink 연동 의료 AI 제품의 임상 근거와 기술 사양을 공개 자료로 정리. 새 제품은 제품명·제조사만 입력받아 사이트에 바로 제품 화면을 만듦
   audience: [병원 의사결정자, 사내 영업·사업개발, 파트너사]
   language: ko
 
