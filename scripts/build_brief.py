@@ -252,13 +252,13 @@ class Brief:
             notes.append((nk.get('internal') if self.internal else None) or nk.get('public', '') if isinstance(nk, dict) else nk)
         title = f'{d["product"]} Evidence Brief' + (' · 내부용' if self.internal else '')
         int_mark = '<span class="int">내부용</span>' if self.internal else ''
-        notes_btn = '<button type="button" data-a="notes" aria-pressed="false">발표자 메모</button>'
+        notes_btn = '<button type="button" data-a="notes" aria-pressed="false">발표 스크립트</button>'
         return f'''<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{E(title)}</title><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable.min.css"><link rel="stylesheet" href="evidence-brief.css?v={d["version"]}"></head><body>
 <main class="page"><p class="crumb">마이링크 연동 AI / {E(d["product"])}</p><div class="hero"><div><span class="ct">{E(d["category"])}</span><h1>{E(d["product"])}</h1><p class="co">{E(d["vendor"])}</p><p class="lead">{E(d["lead"])}</p></div><img src="{E(d["brief"]["image"]["src"])}" alt="{E(d["brief"]["image"]["alt"])}"></div>
 <h2>Clinical Evidence</h2><section class="band"><div><h3>Evidence Brief</h3><p>핵심 논문의 성능지표와 임상적 의의</p></div><button type="button" id="open">브리핑 열기</button></section></main>
-<dialog id="dk" tabindex="-1" aria-label="{E(title)}"><div class="bar"><b>{E(d["product"])} Evidence Brief</b>{int_mark}<span class="sp"></span>{notes_btn}<button type="button" data-a="print">인쇄·PDF</button><button type="button" data-a="full">전체 화면</button><button type="button" data-a="close" aria-label="닫기">✕</button></div><div class="vp"><div class="stage">
+<dialog id="dk" tabindex="-1" aria-label="{E(title)}"><div class="bar"><b>{E(d["product"])} Evidence Brief</b>{int_mark}<span class="sp"></span>{notes_btn}<button type="button" data-a="print">인쇄·PDF</button><button type="button" data-a="close" aria-label="닫기">✕</button></div><div class="vp"><div class="stage">
 {chr(10).join(arts)}
-</div></div><aside class="nt" hidden><b>발표자 메모</b><p></p></aside><nav class="ctl"><button type="button" data-a="prev" aria-label="이전 장">←</button><div class="dots"></div><button type="button" data-a="next" aria-label="다음 장">→</button></nav><div class="zoom" hidden><img alt=""><p></p></div></dialog>
+</div></div><aside class="nt" hidden><b>발표 스크립트</b><p></p></aside><nav class="ctl"><button type="button" data-a="prev" aria-label="이전 장">←</button><div class="dots"></div><button type="button" data-a="next" aria-label="다음 장">→</button></nav><div class="zoom" hidden><img alt=""><p></p></div></dialog>
 <script>const NOTES={json.dumps(notes, ensure_ascii=False)};</script><script src="evidence-brief.js?v={d["version"]}"></script><script src="../zoom.js?v=20261221-zoom"></script></body></html>
 '''
 
