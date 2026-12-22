@@ -2,7 +2,7 @@
 
 maiLink 연동 의료 AI 제품의 임상 근거와 기술 사양을 공개 자료로 정리한 사이트입니다.
 
-> 처음 보는 분은 [사례 소개 페이지](https://srleeinkorea.github.io/mailink-ai-spec/prompts/case-study.html)로 전체 그림을 보고, [인수인계 안내(docs/HANDOVER.md)](docs/HANDOVER.md)를 읽으세요. 폴더 구조, 데이터 흐름, 자주 하는 작업이 정리되어 있습니다.
+> 처음 보는 분은 [프로젝트 안내 페이지](https://srleeinkorea.github.io/mailink-ai-spec/prompts/overview.html)로 전체 그림을 보고, [인수인계 안내(docs/HANDOVER.md)](docs/HANDOVER.md)를 읽으세요. 폴더 구조, 데이터 흐름, 자주 하는 작업이 정리되어 있습니다.
 
 마이허브(maihub) 의료 AI 통합 플랫폼 **maiLink** 연동 제품의 스펙 비교표입니다.
 

@@ -17,7 +17,7 @@
 | 자료 | 논문, 허가 임상자료, 평가보고서 |
 
 약어 예시 (헌장 6장 형식):
-- CUPS(Cumulative Unique Parkinson's Score)
+- CUPS(Clinically Uncertain Parkinsonian Syndromes, 임상적으로 불확실한 파킨슨증)
 - PPV(Positive Predictive Value, 양성예측도)
 - H&Y(Hoehn and Yahr, 파킨슨병 병기)
 - COI(Conflict of Interest, 이해상충)

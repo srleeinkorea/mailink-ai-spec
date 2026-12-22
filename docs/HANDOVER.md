@@ -1,6 +1,6 @@
 # MAI-EVIDENCE HUB 인수인계 안내
 
-처음 보는 사람이 이 저장소를 이해하고 고칠 수 있도록 정리한 문서임. (2026-12-18 기준)
+처음 보는 사람이 이 저장소를 이해하고 고칠 수 있도록 정리한 문서임. (2026-12-22 기준)
 
 ---
 
@@ -166,7 +166,8 @@ python -m http.server 8765
 
 | 위치 | 내용 |
 |---|---|
-| `prompts/case-study.html` | **사례 소개**: 프로젝트를 처음 보는 사람에게 설명하는 한 페이지 (왜·무엇·구조·과정·원칙·Heuron PD 사례·배운 점) |
+| `prompts/overview.html` | **프로젝트 안내**: 처음 보는 사람용 쉬운 설명 (왜·무엇·사용 예·제작 방법·현재 상태·용어) |
+| `prompts/case-study.html` | **구축 사례**: 추진 과정과 배운 점을 정리한 한 페이지 (왜·무엇·구조·과정·원칙·Heuron PD 사례·배운 점) |
 | `prompts/kickoff-guide.html` | 프로젝트 시작 가이드 (6단계 순서, 현재 위치) — 한 페이지 |
 | `prompts/architecture.html` | 시스템 아키텍처·데이터 흐름도 (한 화면) |
 | `prompts/agent-architecture.html` | Agent 구성도 (브라우저로 열기) |
@@ -184,7 +185,24 @@ python -m http.server 8765
 
 ---
 
-## 7. 남은 과제
+## 7. 저장소 주인이 바뀔 때
+
+이 저장소와 사이트는 개인 GitHub 계정 `srleeinkorea`에 있음. **계정을 삭제하면 저장소와 사이트가 함께 사라지므로, 삭제 전에 이전해야 함.**
+
+1. 저장소 이전: GitHub 저장소 Settings → Danger Zone → Transfer ownership. 받을 계정(회사 조직 계정 권장)을 입력하고, 받는 쪽에서 수락
+2. GitHub Pages 확인: 새 저장소의 Settings → Pages에서 `main` 브랜치, `/ (root)`로 설정
+3. 주소 교체: 사이트 주소가 `https://{새 계정}.github.io/mailink-ai-spec/`로 바뀜. 아래 파일의 `srleeinkorea`를 새 계정으로 변경
+   - `index.html` (`ED_REPO`: 화면 편집 저장 위치), `README.md`, `docs/HANDOVER.md`
+   - `project.config.yaml`, `prompts/evidence-hub-kit/project/examples/mailink.config.yaml`
+   - `prompts/`의 안내 페이지와 `packs/medical-ai/BRIEF_FORMAT.md`, `BRIEF_REQUEST.md`
+4. 확인: 빌드와 검증 실행 → 푸시 → 새 주소에서 제품 상세와 Evidence Brief가 열리는지 확인
+5. 이전 계정 정리: 화면 편집 기능에 쓴 GitHub 토큰이 있으면 폐기
+
+저장소 비밀값(Actions secrets)과 별도 도메인은 쓰지 않으므로 옮길 것이 없음.
+
+---
+
+## 8. 남은 과제
 
 - 내부용 브리프를 공개 저장소에서 분리할지 결정
 - 브리프 후속 확인: 본문에 제품명이 없는 논문의 귀속(9004·256·9001·768), 원문 미확인 수치(1·137·531·508)

@@ -55,7 +55,7 @@ brief:
   format: prompts/evidence-hub-kit/packs/medical-ai/BRIEF_FORMAT.md   # 493 공개용·내부용을 요소 단위로 정리
   component: scripts/build_brief.py   # brief/evidence-brief.css·js 공통 틀 + brief/data/{id}.json → {id}.html·{id}-internal.html
   component_legacy: brief/product.html # 전용 브리프가 없는 제품의 기본 브리프 (493 형식 아님)
-  done: ["493", "508", "768", "820"]   # 전용 브리프 보유 (820이 공통 생성기 첫 적용)
+  done: ["1", "137", "236", "256", "293", "309", "456", "493", "508", "531", "536", "653", "655", "656", "686", "768", "820", "854", "893", "936", "941", "9001", "9002", "9003", "9004"]   # 25종 전체 완료 (2026-12-18)
   register: deck.js KT_BRIEF           # 새 브리프는 여기에 {id}, '{id}i' 추가
   views: [public, internal]   # 내부용 = ?view=internal
   internal_public: true       # 현재 공개 저장소에 있음 (비판적 검토만, 영업 자료 없음)
