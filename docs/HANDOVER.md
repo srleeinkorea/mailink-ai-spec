@@ -55,7 +55,8 @@ GitHub Actions 검증 → GitHub Pages 배포
 | `mfds_docs.js` | 식약처 공개 문서 목록 (생성 파일, `scripts/build_mfds_docs.py`) |
 | `paper_notes.js` | 논문별 의의 (생성 파일, `scripts/build_paper_notes.py`) |
 | `journals.js` | 학술지 지표·SCIE 색인 (생성 파일, `scripts/fetch_journals.py`) |
-| `add.js` | 제품 추가·수정·삭제 팝업(숨김 기능)과 저장 |
+| `add.js` | 제품 추가·수정·삭제·복원 팝업(숨김 기능)과 저장 |
+| `auto.js` | 추가할 제품의 공개 DB 자동 조회와 "검증 전" 표시 |
 | `evidence-charts.js` | 근거 차트 |
 | `products.json` | 전체 제품 데이터 (생성 파일) |
 
@@ -66,7 +67,8 @@ GitHub Actions 검증 → GitHub Pages 배포
 | 파일 | 내용 |
 |---|---|
 | `products.yaml` | 제품 기본 정보 (이름·제조사·입출력·처리 시간·출처) |
-| `added_products.json` | 사이트 제품 추가 화면에서 저장한 제품 (입력 정보, 조사 상태) |
+| `added_products.json` | 사이트 제품 추가 화면에서 저장한 제품 (입력 정보, 자동 수집 자료, 조사 상태) |
+| `hidden_products.json` | 사이트에서 내린 제품 ID (자료는 보존) |
 | `evidence.yaml`, `studies_add.yaml` | 임상 연구 목록, 근거 수준 A~E |
 | `performance.yaml`, `metrics.yaml` | 대표 성능, 지표 |
 | `mfds.yaml`, `regulatory_official.json` | 식약처·FDA·CE 허가 정보와 판정 (보유 / 별도 품목 / 미확인) |
@@ -141,15 +143,23 @@ git add -A && git commit -m "..." && git push
 - 푸시 후 GitHub Actions("Validate evidence data")와 Pages 배포가 끝나면 사이트를 새로고침해 반영을 확인함.
 
 ### 제품 추가하기
-1. 사이트에서 A 키를 5번 연속 눌러(한글 입력 상태도 가능) 팝업을 열고 제품명·제조사를 입력하고 저장. 임상 분야·입력 검사·주요 기능·출처 주소·대상 질환은 선택이며, 비우면 "확인 필요"로 표시됨
-   - 식약처 대장(`mfds/ledger/`)에서 이름이 맞는 품목을 보여 줌. 고르면 사용목적과 허가번호(`ledger_no`)가 저장됨. 등록자가 고른 것이므로 제품 대응은 조사 단계에서 확인하고, 허가 "보유"로 표시하지 않음
+1. 사이트에서 A 키를 5번 연속 눌러(한글 입력 상태도 가능) 팝업을 열고 제품명·제조사를 입력한 뒤 "추가"를 누름
+   - 자동 조회(`auto.js`): 식약처 대장(`mfds/ledger/`), 미국 FDA 510(k)(openFDA), PubMed, ClinicalTrials.gov. 진행 상황이 화면에 표시됨
+   - 확인 화면: 제품명과 제조사가 원문에서 함께 확인된 자료만 미리 선택됨. 구분할 수 없는 자료는 선택하지 않은 채 이유와 함께 보여 줌. 영문 이름처럼 더 필요한 정보도 여기서 요청함
+   - "최종 업로드"를 눌러야 저장됨. 그 전에는 아무것도 저장되지 않음
    - 저장에는 이 저장소의 Contents 쓰기 권한이 있는 GitHub 토큰이 필요함 (편집 모드와 같은 토큰, 브라우저에만 보관)
    - `data/added_products.json`에 저장되고 1~2분 뒤 모든 방문자에게 보임. 공개 저장소이므로 공개된 정보만 입력
-2. 저장 직후 상태는 "조사 전"이며, 인증·급여·Evidence에는 "조사 전"만 표시됨
+2. 저장 직후 상태는 "조사 전"이며, 자동 수집 자료는 출처·조회일과 함께 "자동 수집 · 검증 전"으로 표시됨. 허가 "보유"나 근거 수준으로 표시하지 않음
+   - CE (Conformité Européenne, 유럽 적합성 인증)와 급여는 제품명으로 조회할 공개 DB가 없어 자동 수집하지 않음
 3. 조사: Claude Code에서 "추가된 제품 {ID} 1단계 조사 시작해줘". 결과는 기존 제품과 똑같이 `data/`의 각 파일에 같은 ID로 넣음
 4. 검사까지 끝나면 `added_products.json`에서 그 제품의 `status`를 `조사 완료`로 바꾸고 빌드·푸시. 이때부터 조사한 내용이 화면에 나옴
 - 임시 ID는 6자리(900000번대)로 자동 부여됨. `714`와 `9000~9099`는 목록에서 뺀 제품의 자료가 남아 있어 새 제품에 쓸 수 없음
-- 입력 항목을 바꿀 때는 `add.js`의 `AD_FIELDS`와 `scripts/added_products.py`를 함께 고침
+- 입력 항목을 바꿀 때는 `add.js`의 `AD_FIELDS`와 `scripts/added_products.py`를 함께 고침. 자동 수집 저장 형식은 `auto.js`의 `auPack`과 `check_auto`를 함께 고침
+
+### 제품 삭제·복원
+- 같은 팝업의 "수정·삭제·복원"에서 함
+- 추가한 "조사 전" 제품: `added_products.json`에서 자동 수집 자료까지 함께 지워짐 (화면에서 복원 불가)
+- 기존 제품과 "조사 완료" 제품: `data/hidden_products.json`에 ID만 올라가 사이트 화면과 README 비교표에서 빠짐. `data/` 조사 자료, `docs/products/`, `brief/` 페이지는 그대로 남으며 직접 주소로는 열림
 
 ### 로컬에서 보기
 ```bash

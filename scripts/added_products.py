@@ -10,11 +10,50 @@ from urllib.parse import urlsplit
 
 PATH = Path(__file__).resolve().parent.parent / "data" / "added_products.json"
 REQUIRED = {"product": 100, "vendor": 100}
-OPTIONAL = {"category": 30, "input_data": 100, "task": 1000, "source_url": 500, "disease": 200, "ledger_no": 40}
+OPTIONAL = {"category": 30, "input_data": 100, "task": 1000, "source_url": 500, "disease": 200, "ledger_no": 40,
+            "product_en": 100, "vendor_en": 100}
 UNKNOWN = "확인 필요"
 # 목록에서 뺀 제품의 조사 자료가 data/에 남아 있는 ID. 새 제품에 쓰면 남의 근거가 붙으므로 막는다 (add.js AD_RESERVED와 같게)
 RESERVED = re.compile(r"714|90\d\d")
 PENDING, DONE = "조사 전", "조사 완료"
+
+
+AUTO_ID = {"fda": r"(K|DEN|BK)\d{6}", "papers": r"\d{1,9}", "trials": r"NCT\d{8}"}
+HIDDEN = PATH.with_name("hidden_products.json")
+
+
+def check_auto(pid, auto):
+    """자동 수집 자료의 형식 검사 (저장 형식은 auto.js의 auPack)."""
+    def text(value, limit):
+        if value is not None and (not isinstance(value, str) or len(value) > limit):
+            raise ValueError(f"추가 제품 {pid}: 자동 수집 값의 형식이 잘못됨")
+    if not isinstance(auto, dict) or not re.fullmatch(r"\d{4}-\d\d-\d\d", str(auto.get("at") or "")):
+        raise ValueError(f"추가 제품 {pid}: 자동 수집일 확인 필요")
+    if set(auto) - {"at", "ledger", *AUTO_ID}:
+        raise ValueError(f"추가 제품 {pid}: 자동 수집에 알 수 없는 항목이 있음")
+    for kind, pattern in AUTO_ID.items():
+        part = auto.get(kind)
+        if not isinstance(part, dict) or part.get("state") not in ("ok", "failed", "skipped") or not isinstance(part.get("items"), list):
+            raise ValueError(f"추가 제품 {pid}: 자동 수집 {kind} 형식이 잘못됨")
+        for item in part["items"]:
+            if not isinstance(item, dict) or not re.fullmatch(pattern, str(item.get("id"))) or not item.get("title"):
+                raise ValueError(f"추가 제품 {pid}: 자동 수집 {kind} 식별번호 확인 필요")
+            text(item["title"], 500)
+            text(item.get("info"), 200)
+    ledger = auto.get("ledger")
+    if ledger is not None:
+        if not isinstance(ledger, dict) or not ledger.get("no"):
+            raise ValueError(f"추가 제품 {pid}: 식약처 대장 형식이 잘못됨")
+        for value in ledger.values():
+            text(value, 500)
+
+
+def hidden_ids(existing_ids, path=HIDDEN):
+    """사이트에서 내린 제품 ID. 자료는 지우지 않고 화면과 README 비교표에서만 뺀다."""
+    entries = json.loads(Path(path).read_text(encoding="utf-8"))
+    if not isinstance(entries, list) or any(not isinstance(x, dict) or x.get("id") not in set(existing_ids) for x in entries):
+        raise ValueError("hidden_products.json에 없는 제품 ID가 있음")
+    return {x["id"] for x in entries}
 
 
 def check(entry, categories):
@@ -41,6 +80,8 @@ def check(entry, categories):
         raise ValueError(f"추가 제품 {pid}: status는 '{PENDING}' 또는 '{DONE}'")
     if not re.match(r"\d{4}-\d\d-\d\dT", str(entry.get("at") or "")):
         raise ValueError(f"추가 제품 {pid}: 입력 시각(at) 확인 필요")
+    if entry.get("auto") is not None:
+        check_auto(pid, entry["auto"])
 
 
 def to_product(entry):
@@ -52,7 +93,7 @@ def to_product(entry):
         "technical": {"input_format": None, "output": None, "output_format": None, "processing_time": None, "population": None},
         "market": {"on_market_since": None},
         "sources": [entry["source_url"]] if entry.get("source_url") else [],
-        "added": {"status": entry["status"], "at": entry["at"], "ledger_no": entry.get("ledger_no")},
+        "added": {"status": entry["status"], "at": entry["at"], "ledger_no": entry.get("ledger_no"), "auto": entry.get("auto")},
     }
 
 

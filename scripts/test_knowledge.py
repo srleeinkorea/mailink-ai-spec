@@ -31,10 +31,15 @@ least={k:ok[k] for k in ('id','product','vendor','status','at')};ap.check(least,
 made=ap.to_product(least)
 assert made['category']==ap.UNKNOWN and made['sources']==[] and not any(made['general'].values())
 assert made['general']['disease'] is None and not any(made['regulatory'].values()) and not any(made['evidence'].values())
+part={'state':'ok','items':[]};auto={'at':'2026-12-22','fda':part,'papers':{'state':'ok','items':[{'id':'42279550','title':'t','info':'i'}]},'trials':part}
+ap.check({**ok,'auto':auto},CATS)
+for wrong in [{'at':'오늘'},{'papers':None},{'papers':{'state':'ok','items':[{'id':'x/../','title':'t'}]}},{'fda':{'state':'ok','items':[{'id':'K12','title':'t'}]}},{'ledger':{'no':1}},{'기타':1}]:
+    rejects(lambda:ap.check({**ok,'auto':{**auto,**wrong}},CATS))
 import tempfile
 with tempfile.TemporaryDirectory() as d:
     f=Path(d)/'a.json';f.write_text(json.dumps([ok]),encoding='utf-8')
     assert len(ap.load(['1'],CATS,f))==1
     rejects(lambda:ap.load(['900001'],CATS,f))
     f.write_text(json.dumps([ok,ok]),encoding='utf-8');rejects(lambda:ap.load([],CATS,f))
+    f.write_text('[{"id":"508","at":"2026-12-22"}]',encoding='utf-8');assert ap.hidden_ids(['508'],f)=={'508'};rejects(lambda:ap.hidden_ids(['1'],f))
 print('PASS: added product input checks')
