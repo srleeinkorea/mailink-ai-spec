@@ -1051,7 +1051,9 @@
     "study_link_3c1ba81cf69ed1f8",
     "study_link_1a759ad63306025b",
     "study_link_8317411bc9f0c85e",
-    "study_link_1db6f441d39bd859"
+    "study_link_1db6f441d39bd859",
+    "study_link_470a9cc83b789d82",
+    "study_link_b9a19dba4c4794c0"
    ],
    "metric_ids": [
     "metric_b27b67a74524c7cb",
@@ -1065,17 +1067,22 @@
    "source_ids": [
     "src_00771d5cafb344e4",
     "src_06d6dbe7b8bcb2d3",
+    "src_0c01ed7d27ba70ea",
     "src_2af12aa6162f89b3",
     "src_43240c2e10aa2c24",
     "src_43e26ff52420fa5a",
+    "src_442a91ea63e23bc1",
     "src_64477023b6cd1f2b",
     "src_657eba6ec03c9265",
     "src_71bd301445d49c40",
     "src_80e3fe379bf5b4c5",
+    "src_881629bc71e69b3a",
     "src_9529d90043b39939",
     "src_9aeac866632f8641",
+    "src_ba24e4d61b1862cc",
     "src_c66718394d0ba49f",
-    "src_d99b1587fbe4db35"
+    "src_d99b1587fbe4db35",
+    "src_f1ffc789cce54b69"
    ]
   },
   "893": {
@@ -3328,6 +3335,24 @@
    "venue": "Journal of Imaging Informatics in Medicine",
    "doi": "10.1007/s10278-024-01323-3",
    "source_id": "src_d99b1587fbe4db35",
+   "material_type": "paper"
+  },
+  "study_f1ffc789cce54b69": {
+   "id": "study_f1ffc789cce54b69",
+   "title": "Clinical validation of a deep-learning-based bone age software in healthy Korean children",
+   "year": 2024,
+   "venue": "Annals of Pediatric Endocrinology & Metabolism",
+   "doi": "10.6065/apem.2346050.025",
+   "source_id": "src_f1ffc789cce54b69",
+   "material_type": "paper"
+  },
+  "study_881629bc71e69b3a": {
+   "id": "study_881629bc71e69b3a",
+   "title": "Comparison of two artificial intelligence programs for bone age assessment using hand-wrist radiographs in Korean children and adolescents undergoing orthodontic diagnosis",
+   "year": 2026,
+   "venue": "Children",
+   "doi": "10.3390/children13091125",
+   "source_id": "src_881629bc71e69b3a",
    "material_type": "paper"
   },
   "study_1f23fc6dc68a9efb": {
@@ -6229,6 +6254,30 @@
    "limitations": "단일기관·판독의 3명의 후향 연구이며 무작위 시험이 아니고 정확도는 평가하지 않았습니다. 열람 가능 기간에 전문의가 판독한 비율이 더 높았습니다. 본문에서 VUNO Med-BoneAge v1.0.5임을 확인했습니다.",
    "conflicts": null,
    "source_id": "src_d99b1587fbe4db35"
+  },
+  "study_link_470a9cc83b789d82": {
+   "id": "study_link_470a9cc83b789d82",
+   "product_id": "508",
+   "study_id": "study_f1ffc789cce54b69",
+   "result": "실제 나이와 12개월 이내 일치율: AI 남 53.0%·여 67.4%, 소아내분비 의사 남 72.6%·여 91.0%. 소아내분비 의사 판독과 12개월 이내 일치율: 남 81.9%·여 75.6%",
+   "sample": "건강한 아동 371명, 553건 (4~17세, 남 332·여 221건)",
+   "condition": "후향 · 단일기관(고려대 구로병원) · 외부검증",
+   "version": "VUNO Med-BoneAge v1.0",
+   "limitations": "단일기관 후향 연구이며 같은 아동의 반복 영상이 포함됐습니다. 건강한 아이도 골연령과 실제 나이가 다를 수 있어, 실제 나이와의 차이는 AI의 오류율이 아닙니다.",
+   "conflicts": null,
+   "source_id": "src_f1ffc789cce54b69"
+  },
+  "study_link_b9a19dba4c4794c0": {
+   "id": "study_link_b9a19dba4c4794c0",
+   "product_id": "508",
+   "study_id": "study_881629bc71e69b3a",
+   "result": "실제 나이와의 표준화 차이(Cohen's d) 남 0.254·여 0.216. 13세 여아 14명에서는 AI 골연령이 평균 22.00개월 높음",
+   "sample": "교정 진단 아동 200명 (6~17세, 남녀 각 100명)",
+   "condition": "후향 · 단일 치과병원(원광대 대전치과병원)",
+   "version": "버전 미기재",
+   "limitations": "단일 치과병원의 교정 진단 표본이고 연령별 사례 수가 적습니다. 의사 판독과는 비교하지 않았습니다. 논문의 방법 절에는 분석에 쓴 버전 번호가 보고되지 않았습니다. 운영 버전은 해당 사이트에서 확인함.",
+   "conflicts": null,
+   "source_id": "src_881629bc71e69b3a"
   },
   "study_link_83cd64ac413dbe9f": {
    "id": "study_link_83cd64ac413dbe9f",
@@ -10513,6 +10562,36 @@
    "id": "src_d99b1587fbe4db35",
    "url": "https://doi.org/10.1007/s10278-024-01323-3",
    "label": "Journal of Imaging Informatics in Medicine",
+   "availability": "linked"
+  },
+  "src_f1ffc789cce54b69": {
+   "id": "src_f1ffc789cce54b69",
+   "url": "https://doi.org/10.6065/apem.2346050.025",
+   "label": "Annals of Pediatric Endocrinology & Metabolism",
+   "availability": "linked"
+  },
+  "src_881629bc71e69b3a": {
+   "id": "src_881629bc71e69b3a",
+   "url": "https://doi.org/10.3390/children13091125",
+   "label": "Children",
+   "availability": "linked"
+  },
+  "src_ba24e4d61b1862cc": {
+   "id": "src_ba24e4d61b1862cc",
+   "url": "mfds/508_18-360.pdf",
+   "label": "식약처 허가사항 공개본",
+   "availability": "linked"
+  },
+  "src_442a91ea63e23bc1": {
+   "id": "src_442a91ea63e23bc1",
+   "url": "mfds/docs/508_D_w.pdf",
+   "label": "식약처 허가사항 공개본",
+   "availability": "linked"
+  },
+  "src_0c01ed7d27ba70ea": {
+   "id": "src_0c01ed7d27ba70ea",
+   "url": "mfds/docs/508_D_u.pdf",
+   "label": "식약처 허가사항 공개본",
    "availability": "linked"
   },
   "src_43240c2e10aa2c24": {
