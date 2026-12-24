@@ -411,10 +411,10 @@
     src: Scientific Reports 2022
     url: https://doi.org/10.1038/s41598-022-05282-z
   more:
-  - t: '네덜란드 7개 병원 326명: 평균 차이(bias) 0.01년 · 상관계수 0.99'
+  - t: '네덜란드 7개 병원 326명: RMSE 0.57세 · 평균 차이 남아 +0.16세, 여아 -0.13세 (v1.1)'
     src: Radiology 2024
     url: https://doi.org/10.1148/radiol.230981
-  - t: 'AI 참고 판독 200명, 판독자 2명: 일치율 63.0→72.5% · 49.5→57.5%'
+  - t: 'AI 참고 판독 200명, 판독자 2명: 일치율 63.0→72.5% · 49.5→57.5%, 유의차 없음 (p=0.054, 0.109)'
     src: American Journal of Roentgenology 2017
     url: https://doi.org/10.2214/AJR.17.18224
   note: VUNO Med-BoneAge 명칭 시기 연구

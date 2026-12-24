@@ -262,7 +262,7 @@
   update:
     'Computerized Bone Age Estimation Using Deep Learning Based Program: Evaluation of the Accuracy and Efficiency':
       n: 200명(3~17세)
-      result: 기준 골연령과 일치율 69.5%, 상관 r=0.992. AI 보조 시 판독시간 18~40% 단축
+      result: 기준 골연령과 일치율 69.5%, 상관 r=0.992. AI 보조 시 일치율 차이는 유의하지 않음(p=0.054, 0.109), 총 판독시간은 18~40% 짧음
     'A comparison of two AI-based methods for assessing bone age in Turkish children: BoneXpert and VUNO Med-Bone Age':
       year: 2025
       result: '수동 GP 판독과 ICC: 남아 VUNO 0.995 vs BoneXpert 0.994, 여아 0.994 vs 0.995. 유의차 없음 (VUNO v1.0.3)'
