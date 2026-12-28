@@ -24,8 +24,8 @@
 "256":
   current: "AVIEW LCS"
   map:
-    - ["4-IN-THE-LUNG-RUN", "AVIEW LCS v1.1.42.92", "초록 기재"]
-    - ["초저선량 CT 폐암검진", "AVIEW LCS v1.0.34", "시제품, 초록 기재"]
+    - ["4-IN-THE-LUNG-RUN", "AVIEW LCS v1.1.42.92", "본문 기재"]
+    - ["초저선량 CT 폐암검진", "AVIEW LCS v1.0.34", "시제품, 본문 기재"]
     - ["HANSE", "Aview v2.5", "모듈 이름 미기재"]
     - ["slice thickness reduction", "AVIEW LCS 46.11", "본문 기재"]
     - ["Lung Cancer", "버전 미기재", ""]
