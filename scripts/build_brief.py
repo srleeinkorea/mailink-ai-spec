@@ -39,6 +39,7 @@ class Brief:
         """[[n]] → 참고문헌 링크. 나머지는 그대로(간단한 태그 허용)."""
         if s is None:
             return ''
+        s = re.sub(r'\bp ([=<>]|&lt;|&gt;) (?=\d)', 'p\u00a0\\1\u00a0', str(s))  # p값이 줄 사이에서 끊기지 않게 함
         return re.sub(r'\[\[(\d+)\]\]', lambda m: self.ref(m.group(1)), str(s))
 
     def itag(self, item):
@@ -261,7 +262,7 @@ class Brief:
 <dialog id="dk" tabindex="-1" aria-label="{E(title)}"><div class="bar"><b>{E(d["product"])}</b><span class="int">{self.name}</span><span class="sp"></span>{notes_btn}<button type="button" data-a="print">인쇄·PDF</button><button type="button" data-a="close" aria-label="닫기">✕</button></div><div class="vp"><div class="stage">
 {chr(10).join(arts)}
 </div></div><aside class="nt" hidden><b>발표 스크립트</b><p></p></aside><nav class="ctl"><button type="button" data-a="prev" aria-label="이전 장">←</button><div class="dots"></div><button type="button" data-a="next" aria-label="다음 장">→</button></nav><div class="zoom" hidden><img alt=""><p></p></div></dialog>
-<script>const NOTES={json.dumps(notes, ensure_ascii=False)};</script><script src="evidence-brief.js?v={d["version"]}"></script><script src="../zoom.js?v=20261221-zoom"></script></body></html>
+<script>const NOTES={json.dumps(notes, ensure_ascii=False)};</script><script src="evidence-brief.js?v={d["version"]}"></script><script src="fit.js?v=20261228"></script><script src="../zoom.js?v=20261221-zoom"></script></body></html>
 '''
 
 
