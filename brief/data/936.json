@@ -3,7 +3,7 @@
  "vendor": "휴런",
  "category": "신경",
  "lead": "뇌 MRI를 자동 분석해 뇌 영역을 분할하고 영역별 부피와 피질 두께 등 정량 정보 제공",
- "version": "20261228-tone",
+ "version": "20261228-noun",
  "brief": {
   "headline": "뇌 MRI 영역별 부피 자동 측정과<br>위축 정도 정량 제시",
   "tags": [

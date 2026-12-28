@@ -151,8 +151,9 @@ class Brief:
                 name, _, sub = g['name'].partition(' — ')
                 group = (f'<th scope="rowgroup" rowspan="{len(grs)}">{E(name)}{f"<small>{E(sub)}</small>" if sub else ""}</th>') if i == 0 else ''
                 cls = ' '.join(x for x in ('g' if i == 0 else '', g.get('cls', '')) if x)
+                meaning = r['meaning_internal'] if self.internal and r.get('meaning_internal') else r['meaning']
                 rows.append(f'<tr class="{cls}">{group}<td><a href="{E(url)}" target="_blank" rel="noopener">{E(r["label"])}</a>{self.ref(r["ref"])}{self.itag(r)}</td>'
-                            f'<td>{self.t(r["target"])}</td><td>{E(r["version"])}</td><td class="mx">{self.t(r["result"])}</td><td>{self.t(r["meaning"])}</td></tr>')
+                            f'<td>{self.t(r["target"])}</td><td>{E(r["version"])}</td><td class="mx">{self.t(r["result"])}</td><td>{self.t(meaning)}</td></tr>')
         title = s['title_internal'] if self.internal and s.get('title_internal') else s['title']
         xd = ' xd' if len(rows) > 8 else ''
         return ('Evidence Summary', LABEL['Evidence Summary'], 'sl',

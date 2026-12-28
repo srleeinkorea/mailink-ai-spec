@@ -3,7 +3,7 @@
  "vendor": "마이허브 (maihub Corp.)",
  "category": "근골격",
  "lead": "손 X선으로 골연령을 분석(GP 방식)하고, 추정 골연령과 참조 영상을 리포트로 제시. 구 VUNO Med-BoneAge (제허 18-360호)를 마이허브가 승계.",
- "version": "20261228-tone",
+ "version": "20261228-noun",
  "brief": {
   "headline": "소아 손 X선 기반 GP 방식<br>골연령 추정과 참조 영상 제시",
   "tags": [

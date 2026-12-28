@@ -3,7 +3,7 @@
  "vendor": "코어라인소프트",
  "category": "심혈관",
  "lead": "흉부 CT에서 관상동맥 석회화를 자동으로 검출해 혈관별·전체 Agatston 점수를 계산하고 위험 범주 제시",
- "version": "20261228-tone",
+ "version": "20261228-noun",
  "brief": {
   "headline": "흉부 CT 관상동맥 석회화<br>자동 검출 및 점수 산출",
   "tags": [

@@ -3,7 +3,7 @@
  "vendor": "엠에이아이티",
  "category": "근골격",
  "lead": "영아 고관절 초음파에서 Graf 계측 기준점을 검출해 α각·β각과 대퇴골두 포함률을 자동으로 계산해 제시",
- "version": "20261228-tone",
+ "version": "20261228-noun",
  "brief": {
   "headline": "영아 고관절 초음파의 Graf 각도<br>자동 측정",
   "tags": [

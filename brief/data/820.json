@@ -3,7 +3,7 @@
  "vendor": "휴런",
  "category": "신경",
  "lead": "뇌 MRI에서 나이그로좀을 자동으로 분석해 신경퇴행성 파킨슨증 진단을 보조하고, 뉴로멜라닌 영역 정량 정보 제공",
- "version": "20261228-tone",
+ "version": "20261228-noun",
  "brief": {
   "headline": "뇌 MRI 나이그로좀<br>자동 분석",
   "tags": [
@@ -98,7 +98,8 @@
       "target": "CUPS 176명 (중복 추정)",
       "version": "IPD 1.0.1.9",
       "result": "정확도 <b>86.9%</b> · 민감도 92.7% · 특이도 81.9%",
-      "meaning": "초록만 확인, 독립 근거로 집계하지 않음"
+      "meaning": "초록만 확인",
+      "meaning_internal": "초록만 확인, 독립 근거로 집계하지 않음"
      },
      {
       "ref": 9,

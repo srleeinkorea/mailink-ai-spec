@@ -3,7 +3,7 @@
  "vendor": "코어라인소프트",
  "category": "흉부",
  "lead": "흉부 CT에서 AVIEW LungCAD가 검출한 폐결절 정보를 받아 Lung-RADS 범주와 악성 의심 여부를 표시하며, 이전 검사와 결절 변화 비교",
- "version": "20261228-tone",
+ "version": "20261228-noun",
  "brief": {
   "headline": "흉부 CT 폐결절의<br>Lung-RADS 분류",
   "tags": [
