@@ -177,7 +177,7 @@ function pdReport(product) {
     '<dl class="evidence-facts"><dt>공개 자료</dt><dd>식약처 Heuron IPD (제허 21-257호) 성능·기능 및 특성 발췌본</dd><dt>허가 성능 기준</dt><dd><b>민감도 93% 이상 · 특이도 90% 이상</b> — 실제 임상시험 관찰값이 아님</dd><dt>현행 통합 제품</dt><dd>Heuron PD · PD-PNX01 · D 제허 25-368호 (2025-06-02), IPD와 NM 기능 통합</dd><dt>자료 범위</dt><dd>IPD의 공개 발췌본이며 PD 통합 모델 또는 NM의 임상 성능 시험성적서가 아님. 전체 임상자료 및 제품 일치 NECA 보고서는 확보되지 않음.</dd></dl><footer>'+sourceLink(doc.file+'#page='+(doc.result_page||1),'식약처 공개 허가사항 원문 [4]')+'</footer>'};
 }
 function pdLimitations(product) {
-  return {title:'Limitations',style:'pd-limitations',body:'<header><p class="eyebrow">Limitations · 사내용</p><h2>임상 적용 전 검토해야 할 근거의 한계</h2></header>'+evidenceTable(['검토 항목','논문에서 확인된 한계','내부 검토 및 확인 사항'],[
+  return {title:'Limitations',style:'pd-limitations',body:'<header><p class="eyebrow">Limitations · 내부</p><h2>임상 적용 전 검토해야 할 근거의 한계</h2></header>'+evidenceTable(['검토 항목','논문에서 확인된 한계','내부 검토 및 확인 사항'],[
     ['Wallert [1]','정확도 4명 중 2명만 유의. R2·R4 민감도 감소. 판단 불가 8.3% → 6.0%.','판단 불가·누락도 오답 처리 시 72.9% → 80.8% (표 3 자체 계산). AI 자동 분석 86.0%와 보조 87.0%는 산출 분모가 다름.'],
     ['Park [2]','숙련군 NRI 0.8% 비유의. B 특이도 96% → 95%. 영역 오분류 포함.','AI 결과를 무조건 신뢰하지 않도록 원본 영상 재확인. 실제 감별 환자군에서 검증 필요.'],
     ['Suh [3]','H&Y 3–5 특이도 80.0%, 병기별 AUC 차이 비유의(p=0.55).','병기별 표본 불균형·불확실성 고려. NI 정량 결과를 NM 또는 개인의 진행 추적 근거로 전용 불가.'],
@@ -207,7 +207,7 @@ function buildSlides(product, studies, official, visuals) {
   const summaryTitle = clinical?.heading || content.summaryTitle;
   const slides = [{
     title: 'Brief', style: isPD ? 'cover pd-cover' : 'cover', body: `<div class="cover-copy">
-      <p class="eyebrow">${internal ? '사내용' : '외부용'} BRIEF</p>
+      <p class="eyebrow">${internal ? '내부 발표용' : '외부 발표용'}</p>
       ${title ? `<p class="cover-product">${esc(product.product)}</p>` : ''}
       <h1>${esc(title || product.product)}</h1>
       ${clinical ? '' : `<p class="cover-lead">${esc(content.topline || review?.scope || general.summary_line || general.task)}</p>`}
@@ -302,13 +302,13 @@ function buildSlides(product, studies, official, visuals) {
 
 async function mount(product) {
   const studies = studyEntries(product);
-  const title = product.product + (internal ? ' 사내용 BRIEF' : ' 외부용 BRIEF');
+  const title = product.product + (internal ? ' 내부 발표용' : ' 외부 발표용');
   document.title = title;
   brief.setAttribute('aria-label', title);
   document.querySelector('#brief-title').textContent = title;
   page.innerHTML = `<p><a href="../#/p/${encodeURIComponent(product.id)}">마이링크 연동 AI ↗</a></p>
     <h1>${esc(product.product)}</h1><p>${esc(BRIEF_EVIDENCE[product.id]?.topline || BRIEF_REVIEW[product.id]?.scope || product.general.summary_line || product.general.task)}</p>
-    <button type="button" id="open-brief">브리핑 열기</button>`;
+    <button type="button" id="open-brief">발표 자료 열기</button>`;
   const official = sourceLink(product.technical.key_features_source?.url || product.general.vendor_url, '제조사 제품 자료');
   const detailedBrief = DETAILED_BRIEF[product.id];
   if (detailedBrief) {

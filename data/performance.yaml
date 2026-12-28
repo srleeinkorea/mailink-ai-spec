@@ -7,14 +7,14 @@
     v: 75%
     r: 2
   refs:
-  - t: 유럽 폐암 검진 기저 저선량 CT 3,678건, AI 단독, 전문가 패널 기준 (판독의 11.1%, 초록만 확인)
+  - t: 유럽 폐암 검진 기저 저선량 CT 3,678건, AI 단독, 전문가 패널 기준 (영상의학과 전문의 11.1%, 초록만 확인)
     src: European Journal of Cancer 2025
     url: https://doi.org/10.1016/j.ejca.2024.115214
   - t: 독일 폐암 검진(HANSE) 946명, Aview v2.5 (최종 판독에 Aview 결과가 쓰임)
     src: Scientific Reports 2024
     url: https://doi.org/10.1038/s41598-024-78568-z
   more:
-  - t: '국내 대장암 환자 96명, 5 mm 조영증강 CT: 얇은 CT에서 찾은 결절의 31.4%(33/105) 검출. 국내 허가에서 결절 검출은 AVIEW LungCAD가 맡으므로 AVIEW LCS 자체의 성능이 아닙니다'
+  - t: '국내 대장암 환자 96명, 5 mm 조영증강 CT: 얇은 CT에서 찾은 결절의 31.4%(33/105) 검출. 국내 허가에서 결절 검출은 AVIEW LungCAD가 맡으므로 AVIEW LCS 자체의 성능이 아님'
     src: Quantitative Imaging in Medicine and Surgery 2026
     url: https://doi.org/10.21037/qims-2026-0880
   note: '버전: 1은 AVIEW LCS v1.1.42.92, 2는 Aview v2.5, 절편 두께 연구는 AVIEW LCS 46.11'
@@ -30,7 +30,7 @@
     v: 88.2%
     r: 1
   refs:
-  - t: 확증 임상시험, 흉부 X-ray 700장, 주요 이상소견 기준 (보고서 표기 2023)
+  - t: 확증 임상시험, 흉부 X선 700장, 주요 이상소견 기준 (보고서 표기 2023)
     src: 제출 임상자료 공개 요약 · 신의료기술평가보고서 PV-2023-13 14쪽
     url: hta/NECA_PV-2023-13.pdf#page=14
   more:
@@ -40,10 +40,10 @@
   - t: 'CXR4 정상 소견 탐지 임상시험: 비정상 영상 민감도 99.7% · 정상 영상 특이도 42.0%'
     src: 식약처 사용 시 주의사항 (제허 20-896호) 3쪽
     url: mfds/docs/768_D_w.pdf#page=3
-  - t: '실사용 전향 평가 (모스크바 1차 판독 4,752건, CXR3 v3.1): AUROC 0.84 · 민감도 77% · 특이도 81%'
+  - t: '실사용 전향적 평가 (모스크바 1차 판독 4,752건, CXR3 v3.1): AUROC 0.84 · 민감도 77% · 특이도 81%'
     src: Diagnostics 2023
     url: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10138086/
-  - t: '건강검진 흉부 X-ray 10,285건의 폐암 검출: AUROC 0.99, 민감도 90% (폐암 10건 중 9건, 판독의는 6건)'
+  - t: '건강검진 흉부 X선 10,285건의 폐암 검출: AUROC 0.99, 민감도 90% (폐암 10건 중 9건, 영상의학과 전문의는 6건)'
     src: Radiology 2020
     url: https://doi.org/10.1148/radiol.2020201240
   - t: '남아공 결핵 유병률 조사 774명 (v4.9): AUROC 0.902, 비교한 12개 제품 중 가장 높음'
@@ -62,7 +62,7 @@
     v: 88.6%
     r: 1
   refs:
-  - t: 흉부 X-ray 시험 200장 (정상 100 · 이상 100), 판독자 대비 비교
+  - t: 흉부 X선 시험 200장 (정상 100 · 이상 100), 판독자 대비 비교
     src: European Radiology 2020
     url: https://doi.org/10.1007/s00330-019-06532-x
   more:
@@ -89,14 +89,13 @@
     src: 제출 임상자료 공개 요약 · NECA PV-2025-7 PDF 17~18쪽
     url: hta/NECA_PV-2025-7.pdf#page=17
   more:
-  - t: '같은 임상시험 AI 보조 판독 (판독자 15명): AUROC 0.891→0.937 (p<0.001)'
+  - t: '같은 임상시험 AI 보조 판독 (판독자 15명): AUROC 0.891→0.937 (p < 0.001)'
     src: 신의료기술평가보고서 PV-2025-7
     url: hta/NECA_PV-2025-7.pdf#page=17
   - t: '별도 미국 허가 품목 CadAI-B Dx의 단독 성능 (1,285건, 미국·한국·카자흐스탄): AULROC 0.907 · 민감도 88.1% · 특이도 77.1%'
     src: FDA 510(k) K260086
     url: https://www.accessdata.fda.gov/cdrh_docs/pdf26/K260086.pdf#page=20
-  - t: '별도 미국 허가 품목 CadAI-B Dx의 MRMC 판독자 시험, 797건(미국 420·한국 377)·판독자 16명: AULROC 0.766→0.873 (p<0.001). 국내 확증 임상 AUROC와 다른
-      지표·시험'
+  - t: '별도 미국 허가 품목 CadAI-B Dx의 MRMC 판독자 시험, 797건(미국 420·한국 377)·판독자 16명: AULROC 0.766→0.873 (p < 0.001). 국내 확증 임상 AUROC와 다른 지표·시험'
     src: FDA 510(k) K260086, PDF 17쪽
     url: https://www.accessdata.fda.gov/cdrh_docs/pdf26/K260086.pdf#page=17
   note: '대표값: 확증 임상 1,000장, AI 단독 성능. AUROC는 17쪽, 민감도·특이도는 18쪽. 제출보고서 전체 원문은 미확보.'
@@ -116,10 +115,10 @@
     src: FDA 510(k) K253796
     url: https://www.accessdata.fda.gov/cdrh_docs/pdf25/K253796.pdf
   more:
-  - t: '판독자 비교 258건: AI AUROC 0.943 vs 판독의 평균 0.898 (p=0.0083)'
+  - t: '판독자 비교 258건: AI AUROC 0.943 vs 영상의학과 전문의 평균 0.898 (p = 0.0083)'
     src: FDA 510(k) K253796
     url: https://www.accessdata.fda.gov/cdrh_docs/pdf25/K253796.pdf
-  - t: 'v1.0 AI 보조 판독 (판독의 15명, 258건): AUROC 0.897→0.915 (p=0.0498)'
+  - t: 'v1.0 AI 보조 판독 (영상의학과 전문의 15명, 258건): AUROC 0.897→0.915 (p = 0.0498)'
     src: FDA 510(k) K231470
     url: https://www.accessdata.fda.gov/cdrh_docs/pdf23/K231470.pdf
 '854':
@@ -435,7 +434,7 @@
   - t: '네덜란드 7개 병원 326명: RMSE 0.57세 · 평균 차이 남아 +0.16세, 여아 -0.13세 (v1.1)'
     src: Radiology 2024
     url: https://doi.org/10.1148/radiol.230981
-  - t: 'AI 참고 판독 200명, 판독자 2명: 일치율 63.0→72.5% · 49.5→57.5%, 유의차 없음 (p=0.054, 0.109)'
+  - t: 'AI 참고 판독 200명, 판독자 2명: 일치율 63.0→72.5% · 49.5→57.5%, 유의차 없음 (p = 0.054, 0.109)'
     src: American Journal of Roentgenology 2017
     url: https://doi.org/10.2214/AJR.17.18224
   note: VUNO Med-BoneAge 명칭 시기 연구

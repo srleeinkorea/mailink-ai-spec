@@ -115,3 +115,20 @@ ol.rf{margin:14px 0 0;padding-left:24px;font-size:15px;line-height:1.5}ol.rf li{
 .kpd .pr section p{font-size:14px;line-height:1.5}
 }
 @media(max-width:800px){.kp{grid-template-columns:1fr;gap:14px}}
+/* 근거 상세 표: 머리글(구분·출처·대상·설계·버전/근거·핵심 결과·해석 메모)과 구분 열 */
+@media(min-width:821px){
+.es>thead{display:table-header-group}
+.es>thead th{text-align:left;font-size:13px;font-weight:600;color:var(--ink3);padding:0 12px 6px 0;border-bottom:1.5px solid var(--ink);white-space:nowrap}
+.es tbody th,.es .g:first-child th,.es.dense .g th,.es.dense.xd .g th{width:148px;text-align:left;vertical-align:top;font-size:14px;line-height:1.35;font-weight:700;padding:8px 16px 8px 0;border-bottom:1.5px solid var(--ink3)}
+.es tbody th small{display:block;margin-top:2px;font-size:12px;font-weight:500;color:var(--ink3)}
+.es .wn th{color:var(--warn)}
+.es td{padding-right:14px}
+.es tr.g td:nth-child(3){color:inherit;font-size:inherit}
+.es td:first-of-type{white-space:nowrap;font-weight:600}
+.es tr:not(.g) td:nth-child(3),.es tr.g td:nth-of-type(3){color:var(--ink3);font-size:13px}
+.es tr:has(+.g) td,.es tr:last-child td{border-bottom:1.5px solid var(--ink3)}
+}
+.es .wn .mx b,.es .wn~tr .mx b{color:var(--warn)}
+@media(max-width:820px){.es .g th small{display:inline;margin-left:6px;font-weight:500}}
+/* 첫 장: 제품 화면 위 캡션이 화면 글자와 겹치지 않도록 바탕을 깔아 구분 */
+.oh figcaption{background:#0b0e12d9;padding:3px 9px;border-radius:3px}
