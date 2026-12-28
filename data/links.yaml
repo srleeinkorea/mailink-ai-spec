@@ -13,7 +13,7 @@ company:
   파이헬스케어: https://www.pie-healthcare.com/intro
   마이허브 (maihub Corp.): https://maihub.ai/ko/about
   엠에이아이티: https://maithealth.com/intro
-  신라시스템: https://www.sillasystem.com/company/ceo.php   # 2026-12-12 보안 인증서 만료 (접속 시 브라우저 경고)
+  신라시스템: https://linkonbiz.com/en/seller/4841   # 자사 사이트(www.sillasystem.com)는 2026-12-12 보안 인증서 만료로 브라우저가 접속을 막음 → 전시 플랫폼의 회사 페이지
   탈로스: https://taloscorp.io/ko/about-us/
   셀바스AI: https://www.selvasai.com/introduce
 product:
@@ -39,6 +39,6 @@ product:
   '893': https://maithealth.com/solution
   '9003': https://maithealth.com/solution
   '9002': https://maithealth.com/solution
-  '536': https://www.sillasystem.com/business/medicalai.php   # Pine-DX 시리즈 소개
+  '536': https://linkonbiz.com/en/product/10441   # 위와 같은 이유로 전시 플랫폼의 Pine-DXC 제품 페이지
   '656': https://taloscorp.io/#seeanrisk
   '655': https://www.selvycheckup.com/

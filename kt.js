@@ -338,13 +338,12 @@ function ktLines(v,terms){
  return li.length>1?`<ul class="ln">${li.map(x=>`<li>${x}</li>`).join('')}</ul>`:li[0];
 }
 function ktSub(rows){const R=rows.filter(r=>has(r[1]));return R.length?`<dl class="sub">${R.map(([l,v,t])=>`<div><dt>${l}</dt><dd>${ktLines(v,t)}</dd></div>`).join('')}</dl>`:'확인 필요'}
-/* 식약처 공개 문서를 항목별로 연다. 식약처가 외부 사이트 안에 띄우는 것을 막아 두어 새 창의 공식 뷰어로 연결한다. */
+/* 식약처 공개 문서를 항목별로 연다. 식약처가 외부 사이트 안에 띄우는 것을 막아 두어 사본이 없는 문서는 새 창의 공식 품목 검색 화면으로 연결한다. (문서 직접 주소는 열리지 않을 때가 있음) */
 const KT_MFDS_ITEMS=[['p','모양 및 구조 · 작용원리','모양및구조-작용원리'],['o','모양 및 구조 · 외형','모양및구조-외형'],['d','모양 및 구조 · 치수','모양및구조-치수(공개)'],['c','모양 및 구조 · 특성','모양및구조-특성(공개)'],['m','원재료','원재료(공개)'],['f','성능','성능'],['u','사용방법','사용방법'],['w','사용 시 주의사항','사용시주의사항'],['e','사용기한','사용기한'],['s','저장방법','저장방법']];
 function ktMfdsDocs(p){
  const d=p.regulatory.mfds_documents||{},docs=d.documents||[],M=(window.KT_MFDS||{})[p.id],base='https://emedi.mfds.go.kr';
  const here0=c=>docs.find(x=>c==='p'?/작용원리/.test(x.title):c==='f'?/성능/.test(x.title):false);
- const view=(f,n)=>`${base}/frontend/common/pdfjs/web/viewer.html?file=/search/data/item/t/${f.join('/')}/${encodeURI(n)}`;
- const page=(no,k)=>`${base}/${k==='D'?'digitSearch':'search'}/data/MNU20237?itemNoFullname=${encodeURIComponent(no.replace(/^D /,'').replace(/\s/g,''))}`;
+ const page=(no,k)=>`${base}/${k==='D'?'digitSearch':'search'}/data/MNU20237?itemNoFullname=${encodeURIComponent(no.replace(/^D /,'').replace(/\s/g,''))}&searchYn=true`;
  const perf=docs.filter(x=>/성능/.test(x.title)).map(x=>`<p class="md-sum"><b>허가 성능 기준</b>${x.part?` ${esc(x.part)} ·`:''} ${esc(x.result)}</p>`).join('');
  if(!M)return `<div class="mfds-document-list">${perf}<p class="ius">식약처에 공개된 항목별 문서를 확인하지 못했습니다.</p>${mfdsLink(p)}</div>`;
  // 한 제품이 여러 허가 품목으로 구성된 경우(예: Heuron PD = Heuron IPD + Heuron NM) 품목마다 표를 따로 그림
@@ -354,7 +353,7 @@ function ktMfdsDocs(p){
    const a=x?`<button type="button" class="pdfb" data-pdf="${esc(x.file)}" data-pdft="${esc(p.product)} · ${esc(x.title)}">바로 보기</button>`:'';
    const L=(window.KT_MFDS_LOCAL||{})[`${key}_${k}_${c}`],t=KT_MFDS_ITEMS.find(z=>z[0]===c)[1];
    const b=L?`<button type="button" class="pdfb" data-pdf="${esc(L)}" data-pdft="${esc(G.label||p.product)} · ${esc(G[k].no)} · ${esc(t)}">바로 보기</button>`:a;
-   return f||b?`<div class="regdocs">${b}${f&&!L?`<a class="pdfb" href="${esc(view(f,n))}" target="_blank" rel="noopener">식약처에서 보기 ↗</a>`:''}</div>`:'<span class="spec-none">공개 안 됨</span>'};
+   return f||b?`<div class="regdocs">${b}${f&&!L?`<a class="pdfb" href="${esc(page(G[k].no,k))}" target="_blank" rel="noopener">식약처에서 찾기 ↗</a>`:''}</div>`:'<span class="spec-none">공개 안 됨</span>'};
   const cap=M.parts?`<h4 class="md-part">${esc(G.label||'')}</h4>`:'';
   return `${cap}<div class="md-wrap"><table class="md-tab"><thead><tr><th scope="col">공개 항목</th>${K.map(k=>`<th scope="col">${head(k)}<small><a href="${esc(page(G[k].no,k))}" target="_blank" rel="noopener">${esc(G[k].no)} ↗</a></small></th>`).join('')}</tr></thead><tbody>${KT_MFDS_ITEMS.filter(([c])=>K.some(k=>G[k].f[c])||here(c)).map(([c,t,n])=>`<tr><th scope="row">${t}</th>${K.map(k=>`<td>${cell(k,c,n)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`};
  const tables=tab(M,p.id,here0)+(M.parts||[]).map(G=>tab(G,`${p.id}/${G.code}`,()=>null)).join('');

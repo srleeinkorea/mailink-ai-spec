@@ -512,10 +512,10 @@ button.hn{all:unset;display:block;margin-top:8px;font-size:38px;line-height:1.1;
 <script src="mfds_docs.js?v=20261217-nm"></script>
 <script src="evidence-charts.js?v=3"></script>
 <script src="zoom.js?v=20261221-zoom"></script>
-<script src="kt.js?v=20261228-key"></script>
+<script src="kt.js?v=20261228-link"></script>
 <script src="deck.js?v=20261228-key"></script>
 <script src="auto.js?v=20261222-auto"></script>
-<script src="add.js?v=20261222-auto"></script>
+<script src="add.js?v=20261228-link"></script>
 <script>
 const CATS=["흉부","유방","심혈관","신경","안과","근골격","영상 처리","검진 데이터"];
 const LV={A:"다기관·전향/독립 검증",B:"논문·외부 검증",C:"규제자료·소규모 연구",D:"회사 발표·보도 위주",E:"성능 근거 미확인"};
@@ -540,7 +540,7 @@ function ledTable(L,hl,ctx){const H=L.header,lo=ctx?Math.max(2,hl-ctx):2,hi=ctx?
   let b="";for(let n=lo;n<=hi;n++)b+=tr(n,L.rows[n-2],n===hl?"hl":"");
   return`<div class="ldw${ctx?" sm":""}"><table class="ldt"><thead><tr><th></th>${H.map((_,i)=>`<th>${colL(i)}</th>`).join("")}</tr>${tr(1,H,"hd")}</thead><tbody>${b}</tbody></table></div><p class="ius">식약처 '${esc(L.title)}' 엑셀 (${esc(L.asof)} 기준) · ${hl}행 강조${ctx?" · 앞뒤 행 함께 표시":""}</p>`}
 function openLedger(hl){let m=document.getElementById("ledM");if(!m){m=document.createElement("dialog");m.id="ledM";m.setAttribute("aria-labelledby","ledT");document.body.append(m);m.addEventListener("click",e=>{if(e.target===m||e.target.closest("[data-close]"))m.close()})}
-  m.innerHTML=`<div class="mh"><b id="ledT">식약처 디지털의료기기 제조품목허가(인증·신고) 대장 · '26.12.14 기준 · ${hl}행</b><span class="lda"><a href="mfds/ledger/manufacture_261214.xlsx" download>원본 엑셀 받기</a> · <a href="https://emedi.mfds.go.kr/brd/view/MNU30115?pageNum=1&ntceSn=3472" target="_blank" rel="noopener">식약처 게시판 ↗</a><button type="button" data-close aria-label="닫기">×</button></span></div><div class="mb"><p class="ius">불러오는 중…</p></div>`;
+  m.innerHTML=`<div class="mh"><b id="ledT">식약처 디지털의료기기 제조품목허가(인증·신고) 대장 · '26.12.14 기준 · ${hl}행</b><span class="lda"><a href="mfds/ledger/manufacture_261214.xlsx" download>원본 엑셀 받기</a> · <a href="${MFDS_REG}" target="_blank" rel="noopener">식약처 게시판 ↗</a><button type="button" data-close aria-label="닫기">×</button></span></div><div class="mb"><p class="ius">불러오는 중…</p></div>`;
   if(!m.open)m.showModal();
   ledger().then(L=>{m.querySelector(".mb").innerHTML=ledTable(L,hl,0);const r=m.querySelector("#ledHL");if(r)r.scrollIntoView({block:"center"})}).catch(()=>{m.querySelector(".mb").innerHTML='<p class="ius">대장 엑셀을 불러오지 못했습니다.</p>'})}
 const vLink=v=>VURL[v]?`<a href="${VURL[v]}" target="_blank" rel="noopener" class="vlk">${esc(v)} ↗</a>`:esc(v);
@@ -1058,7 +1058,7 @@ function srcList(p,S){const r=p.regulatory||{},g=p.general||{},e=p.evidence||{},
     (p.sources||[]).forEach(u=>add("등록 출처",u,u,adPending(p)?"제품 기본 정보 (등록 시 입력, 원문 대조 전)":"제품 기본 정보"))}
   else add("사내 자료","마이허브 maiLink 연동 AI 관리 화면 · 연동 현황표 (2026-12-14)",null,"제품 목록, 연동 상태·버전");
   if(r.hta_report)add("규제기관","한국보건의료연구원 신의료기술평가보고서 "+r.hta_report.no+" — "+r.hta_report.title,r.hta_report.url,"혁신의료기술 고시·사용기간·위원회 의견");
-  if(has(r.mfds)||has(r.intended_use))add("규제기관","식약처 디지털의료기기 제품허가 대장 ('26.12.14 기준)"+(has(r.intended_use_src)?" — "+r.intended_use_src.replace(/^식약처 의료기기 대장 \(|\)$/g,""):""),"https://emedi.mfds.go.kr/brd/view/MNU30115?pageNum=1&ntceSn=3472","국내 허가·인증 번호, 사용목적");
+  if(has(r.mfds)||has(r.intended_use))add("규제기관","식약처 디지털의료기기 제품허가 대장 ('26.12.14 기준, 원본 엑셀)"+(has(r.intended_use_src)?" — "+r.intended_use_src.replace(/^식약처 의료기기 대장 \(|\)$/g,""):""),"mfds/ledger/manufacture_261214.xlsx","국내 허가·인증 번호, 사용목적");
   (r.official_registry?.ce?.records||[]).forEach(x=>add("인증기관 공식 DB",`BSI ${x.number} — ${x.holder}`,x.url,"MDR 인증서 번호·보유자·유효기간 (개별 연동 제품 범위는 별도 확인)"));
   (r.official_registry?.fda?.records||[]).forEach(x=>add("규제기관",`FDA 510(k) ${x.number} — ${x.device}`,x.url,x.relation==='separate_product'?"별도 품목의 공식 등록 정보 (연동 제품 허가와 구분)":"공식 등록명·510(k) 번호·결정일"));
   const txt=[r.fda,r.ce,t0(p)].filter(Boolean).join(" ");
@@ -1167,7 +1167,7 @@ function about(){
       <dt><span class="dash">—</span></dt><dd>공개 자료에서 찾지 못한 값 (상세 페이지에서는 해당 항목을 숨김)</dd></dl>`)}
     ${ds("자료 출처와 기준일",`<dl class="kv">
       <dt>조사 기준일</dt><dd>2026-12-14</dd>
-      <dt>출처</dt><dd><a href="https://emedi.mfds.go.kr/brd/view/MNU30115?pageNum=1&ntceSn=3472" target="_blank" rel="noopener">식약처 디지털의료기기 제품허가 대장 ('26.12.14 기준) ↗</a>, PubMed/PMC 논문, FDA 510(k) 데이터베이스, 제조사 공식 자료, 국내 의료 전문지 보도</dd>
+      <dt>출처</dt><dd><a href="mfds/ledger/manufacture_261214.xlsx" download>식약처 디지털의료기기 제품허가 대장 ('26.12.14 기준) 원본 엑셀</a>, PubMed/PMC 논문, FDA 510(k) 데이터베이스, 제조사 공식 자료, 국내 의료 전문지 보도</dd>
       <dt>데이터 파일</dt><dd><code>data/products.yaml</code> 기본 정보 · <code>evidence.yaml</code> 연구 · <code>metrics.yaml</code> 대표 지표 · <code>extra.yaml</code> 허가·스펙 보강</dd>
       <dt>주의</dt><dd>웹 조사로 모은 값으로, 일부는 초록·보도만 확인했습니다. 대외 자료로 쓰기 전 원문 확인이 필요합니다.</dd></dl>`)}
     <p style="font-size:13px"><a href="#/">← 목록으로</a></p>
