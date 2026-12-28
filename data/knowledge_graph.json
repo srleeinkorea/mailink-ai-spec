@@ -19,14 +19,10 @@
     "study_link_da954f123b7907eb"
    ],
    "metric_ids": [
-    "metric_ed14ffc831a5751d",
-    "metric_1f0fdddf9e58058d",
-    "metric_46839b30810e1255"
+    "metric_a6961fb49d6f8823",
+    "metric_7cc6be06caf2606d"
    ],
-   "range_metric_ids": [
-    "metric_ed14ffc831a5751d",
-    "metric_1f0fdddf9e58058d"
-   ],
+   "range_metric_ids": [],
    "regulation_ids": [
     "reg_d78ef63ed61e64fc",
     "reg_9b25002ed3d18bed",
@@ -242,6 +238,7 @@
     "src_cf2a4ba2d34a4b27",
     "src_d09e2fc954eac4b7",
     "src_d2d542fd68839205",
+    "src_d6930994fc88c5ad",
     "src_d6e055f631041870",
     "src_d848bab90d7c7cf9",
     "src_d9c8ab7e31b9eee5",
@@ -659,12 +656,11 @@
     "metric_3f0c51737df4c48a"
    ],
    "range_metric_ids": [
-    "metric_e4384be6faee7a80",
-    "metric_71a20f8104ef4967",
-    "metric_2adde8304c2a027e",
-    "metric_bf6c0f1791543fb8",
-    "metric_08489190f7426585",
-    "metric_03c070a895ce37f0",
+    "metric_41413dd09428dd31",
+    "metric_a4d9d1c0b6c267d0",
+    "metric_93e0d9f33121f4c9",
+    "metric_2f4b1d161e8c9a98",
+    "metric_66acebe5053508d3",
     "metric_f95870d29ed7066a",
     "metric_9735c4f7a7fa23d7",
     "metric_a3d224ee6f32d057"
@@ -726,11 +722,12 @@
    "name": "SmartECG-EF",
    "vendor": "딥카디오",
    "study_link_ids": [
-    "study_link_de91310b0d49ade1"
+    "study_link_81a04df212b7f7f1"
    ],
    "metric_ids": [
-    "metric_50b58be5fb4075f8",
-    "metric_babdb108c8082176"
+    "metric_5847b60065d3ffe5",
+    "metric_e7e91db1b9406ed6",
+    "metric_aa4de17503627aa2"
    ],
    "range_metric_ids": [],
    "regulation_ids": [
@@ -742,11 +739,11 @@
     "src_31f1907a26fec760",
     "src_64477023b6cd1f2b",
     "src_80be3930a91201c1",
-    "src_901a37cf7d88219f",
     "src_a6e0bed809e59942",
+    "src_abbf2b54749430b3",
     "src_bab50bb7b38b4b44",
     "src_cac5f2a5f288481e",
-    "src_dc4e559ff0a85d5e"
+    "src_d477ee4cc8d8fdda"
    ]
   },
   "686": {
@@ -787,7 +784,7 @@
     "study_link_29e04cb9208dfd78"
    ],
    "metric_ids": [
-    "metric_fb2b5bc8e371e223"
+    "metric_e2672a5036bfc2d2"
    ],
    "range_metric_ids": [],
    "regulation_ids": [
@@ -829,13 +826,13 @@
     "study_link_10f001bc4c795d49"
    ],
    "metric_ids": [
-    "metric_d24a10429dc287d9",
-    "metric_6dc50df947d55e28"
+    "metric_4277e405f810b5a9",
+    "metric_02512da78e7b8ee9"
    ],
    "range_metric_ids": [
     "metric_22c9aeb89aa4e701",
-    "metric_30505335ebd6fcbc",
-    "metric_ef36a3c197f6727a"
+    "metric_a27071a9f83b66e6",
+    "metric_1a9bfe1bedbcde2e"
    ],
    "regulation_ids": [
     "reg_0f5b20de88a1125f",
@@ -880,9 +877,11 @@
     "study_link_4de619b204cf8d7e"
    ],
    "metric_ids": [
-    "metric_3ff21c2d216be3ea",
-    "metric_9b37cb5f3336fa47",
-    "metric_a5c0ccfec6b44c10"
+    "metric_2ddde98cd53b5bfa",
+    "metric_6837867a889b4d4d",
+    "metric_c820c4c9f69710d4",
+    "metric_2fbdd51551d8cfa8",
+    "metric_89f99041ac2bb729"
    ],
    "range_metric_ids": [],
    "regulation_ids": [
@@ -892,6 +891,7 @@
     "src_06d6dbe7b8bcb2d3",
     "src_64477023b6cd1f2b",
     "src_6c6d24119c486f88",
+    "src_b011d79704a82945",
     "src_d27563f414726343",
     "src_fff5f22db32bfea8"
    ]
@@ -904,15 +904,15 @@
     "study_link_e72be19243edb3b4"
    ],
    "metric_ids": [
-    "metric_58cbcef8bb89f9ef",
-    "metric_01560b88e1f620b3",
-    "metric_103e126fdda7b454",
-    "metric_d0ece08427cd2865"
+    "metric_62cd25e55bd3df40",
+    "metric_aaadcd9273ad1279",
+    "metric_76c8d21665f1cdde",
+    "metric_4a24145b6537b058"
    ],
    "range_metric_ids": [
-    "metric_58cbcef8bb89f9ef",
-    "metric_01560b88e1f620b3",
-    "metric_103e126fdda7b454"
+    "metric_62cd25e55bd3df40",
+    "metric_aaadcd9273ad1279",
+    "metric_76c8d21665f1cdde"
    ],
    "regulation_ids": [
     "reg_231204804818722d"
@@ -1020,10 +1020,9 @@
     "study_link_3c8309d99a073f76"
    ],
    "metric_ids": [
-    "metric_44b2723abc51f06a",
-    "metric_6e4b8cc8cf5bb8b7",
-    "metric_1f0754af6e46cf20",
-    "metric_bfec0e0c0380ecaf"
+    "metric_83e1504c0e3f0913",
+    "metric_98b2709ccc6717c6",
+    "metric_e6e473ce4157df0f"
    ],
    "range_metric_ids": [],
    "regulation_ids": [
@@ -1033,6 +1032,7 @@
     "src_06d6dbe7b8bcb2d3",
     "src_39b612097a7496dc",
     "src_64477023b6cd1f2b",
+    "src_7df91f11fe13e5f2",
     "src_a24277b10bafabcb",
     "src_d91ceeeee5e9acbc",
     "src_db5bf1e1690c0488"
@@ -1095,14 +1095,14 @@
     "study_link_fd079876b82d4275"
    ],
    "metric_ids": [
-    "metric_89ac09dad95218fb",
-    "metric_a52e8462057be8a1",
-    "metric_49685971ded91a32",
+    "metric_f0b2c9167250a49e",
+    "metric_56350c36e2f1d84e",
+    "metric_1e190e2cd8268ea4",
     "metric_bab7f35aff2efaa3"
    ],
    "range_metric_ids": [
-    "metric_a52e8462057be8a1",
-    "metric_49685971ded91a32"
+    "metric_56350c36e2f1d84e",
+    "metric_1e190e2cd8268ea4"
    ],
    "regulation_ids": [
     "reg_574356faa24ada06"
@@ -2914,14 +2914,14 @@
    "source_id": "src_6067b9bf31dc06a2",
    "material_type": "conference_abstract"
   },
-  "study_6c3589cce4a10332": {
-   "id": "study_6c3589cce4a10332",
+  "study_a4022d5763b17f53": {
+   "id": "study_a4022d5763b17f53",
    "title": "SmartECG-EF 식약처 허가",
    "year": 2026,
-   "venue": "보도",
+   "venue": "식약처 허가 문서 (사용 시 주의사항)",
    "doi": null,
-   "source_id": "src_901a37cf7d88219f",
-   "material_type": "manufacturer_or_press"
+   "source_id": "src_abbf2b54749430b3",
+   "material_type": "regulatory"
   },
   "study_31c0c04991da90e8": {
    "id": "study_31c0c04991da90e8",
@@ -3454,7 +3454,7 @@
    "result": "불일치율 AI 21.6% vs 판독의 9.9~17.7%. 음성 오분류는 AI 8건으로 판독의 5명 중 4명(11~35건)보다 적음. 판독 업무 최대 86.7% 감소 추정",
    "sample": "283명(고형 결절 878개)",
    "condition": "후향 · 판독의 5명 비교",
-   "version": null,
+   "version": "AVIEW LCS v1.0.34",
    "limitations": "후향·283명 소규모. 업무 감소율은 추정치입니다.",
    "conflicts": null,
    "source_id": "src_8c5a55b26b23402a"
@@ -3463,10 +3463,10 @@
    "id": "study_link_8ab0040ea6b91348",
    "product_id": "256",
    "study_id": "study_b2c024f4494383dd",
-   "result": "Lung-RADS 최종 판독 일치율 AVIEW 75% vs 비교 프로그램 55% (AVIEW가 초기 판독에 쓰여 편향 가능), 두 프로그램 간 κ 0.45",
+   "result": "Lung-RADS 최종 판독 일치율 Aview 75% (3 이상 60%) vs 비교 프로그램 55% (Aview가 초기 판독에 쓰여 편향 가능), 두 프로그램 간 κ 0.45. 34 mm³ 이상 결절 검출 민감도 88%, 3 cm 초과 종괴 5개 중 2개 놓침. 국내에서는 AVIEW LungCAD가 결절 검출을 맡도록 허가돼, 이 검출 수치는 AVIEW LCS 자체의 성능이 아닙니다",
    "sample": "946건",
-   "condition": "후향 · 독일 HANSE 폐암검진 · AVIEW v2.5 vs Siemens 프로토타입",
-   "version": null,
+   "condition": "후향 · 독일 HANSE 폐암검진 · Aview v2.5 vs Siemens 시제품 (Siemens 지원)",
+   "version": "Aview v2.5",
    "limitations": null,
    "conflicts": null,
    "source_id": "src_b2c024f4494383dd"
@@ -3502,7 +3502,7 @@
    "result": "음성 오분류 AI 31건(0.8%) vs 판독의 407건(11.1%), 놓친 의뢰 AI 2.9% vs 판독의 11.8% (AVIEW LCS v1.1.42.92). 정정문 있음(10.1016/j.ejca.2025.115294)",
    "sample": "기저 저선량 CT 3678건",
    "condition": "후향 · 유럽 다국가 4-IN-THE-LUNG-RUN 검진시험 · AI vs 영상의학과 전문의",
-   "version": "버전 미기재",
+   "version": "AVIEW LCS v1.1.42.92",
    "limitations": "기저 검사만 분석했고 전문가 패널 기준이라 실제 폐암 결과와의 비교는 아님. 결과적으로 음성 오분류만 평가해 위양성 부담은 별도 확인 필요.",
    "conflicts": null,
    "source_id": "src_a624667935a5aada"
@@ -3559,11 +3559,11 @@
    "id": "study_link_da954f123b7907eb",
    "product_id": "256",
    "study_id": "study_cb9d85361edc8604",
-   "result": "초해상도 변환 시 AI 민감도 31.4%→61.0%, PPV 42.9%→80.0%, 환자 단위 민감도 41.5%→67.1%",
+   "result": "5 mm CT를 얇게 변환하면 AI 민감도 31.4%→61.0%, PPV 42.9%→80.0%, 환자 단위 민감도 41.5%→67.1%",
    "sample": "대장암 환자 96명(결절 105개)",
    "condition": "후향 · 다기관 · 영상 재구성 효과 비교",
-   "version": null,
-   "limitations": "초록에 제품명이 없어 해당 제품 연구인지 원문 확인 필요(상용 AI-CAD로만 기재). 소규모이며 10mm 미만 결절만 분석.",
+   "version": "AVIEW LCS 46.11",
+   "limitations": "본문에 AVIEW LCS 46.11로 적혀 있습니다. 기준은 같은 AI가 얇은 CT에서 찾은 결절이며, 코어라인소프트가 연구비를 지원했습니다. 국내 허가에서 결절 검출은 AVIEW LungCAD가 맡으므로 AVIEW LCS 자체의 성능이 아닙니다. 조영증강 CT를 쓴 소규모 연구이며 10mm 미만 결절만 분석.",
    "conflicts": null,
    "source_id": "src_cb9d85361edc8604"
   },
@@ -3667,10 +3667,10 @@
    "id": "study_link_3770e0e77da591e7",
    "product_id": "768",
    "study_id": "study_ba56c22fe837208d",
-   "result": "결핵: Lunit INSIGHT CXR 민감도 90.0% · 특이도 63.0% (qXR 90/64, CAD4TB 91/60). 포함 연구의 Lunit 버전 v3.1.0, v4.9.0",
+   "result": "결핵: Lunit INSIGHT CXR 민감도 90.0% · 특이도 63.0% (qXR 90/64, CAD4TB 91/60). 포함 연구의 Lunit 버전 v3.1.0, v4.7.2, v4.9.0",
    "sample": "연구 21편",
    "condition": "체계적 문헌고찰·메타분석 (PRISMA-DTA, 21편, 5개 제품 비교) · 독립 연구",
-   "version": "CXR3·CXR4 혼재",
+   "version": "여러 버전 혼재 (v3.1.0, v4.7.2, v4.9.0)",
    "limitations": "포함 연구 간 대상·기준이 달라 이질성이 큽니다. 버전이 섞여 있어 특정 버전 성능으로 해석하기 어렵습니다.",
    "conflicts": null,
    "source_id": "src_ba56c22fe837208d"
@@ -3787,7 +3787,7 @@
    "id": "study_link_da430f10c3f409b8",
    "product_id": "768",
    "study_id": "study_12abb04ab8aa8a56",
-   "result": "임상의가 AI 결절을 언급하지 않은 경우 35%, 그중 10%가 추가검사 필요; 기록이 전혀 없던 43.5% 중 11.3% 추가검사 필요",
+   "result": "임상의가 AI 결절을 언급하지 않은 242명(35%) 중 68명, 기록이 없던 297명(43.5%) 중 77명이 추가 검사 필요(전체 683명의 10%, 11.3%)",
    "sample": "환자 683명",
    "condition": "후향 · 단일기관 추정 · 미판독 흉부 X선의 AI 결절에 대한 비영상의학과 의사 대응 평가",
    "version": null,
@@ -3931,7 +3931,7 @@
    "id": "study_link_30b8f2ce0cf2dc2a",
    "product_id": "768",
    "study_id": "study_95094830748dc30e",
-   "result": "Lunit INSIGHT CXR v2.0.2.0. 응급의 판독 민감도 67.2% vs 66.0% (P=0.917), 위양성률 19.3% vs 18.5% → AI 보조로 개선 없음. 저자 이해상충: 루닛 연구비·주식옵션",
+   "result": "Lunit INSIGHT CXR v2.0.2.0. 당직 영상의학과 전공의 판독 민감도 67.2% vs 66.0% (P=0.917), 위양성률 19.3% vs 18.5% → AI 보조로 개선 없음. 저자 이해상충: 루닛 연구비·주식옵션",
    "sample": "3,576명 (AI군 1,761 · 대조군 1,815)",
    "condition": "무작위 대조시험 (실용적·공개표지, 단일기관, 서울대병원 응급실)",
    "version": null,
@@ -4051,7 +4051,7 @@
    "id": "study_link_d32442a984bef743",
    "product_id": "768",
    "study_id": "study_cf2a4ba2d34a4b27",
-   "result": "AI 보조 시 모든 소견에서 민감도 향상(세부 수치는 초록에서 잘림)",
+   "result": "AI 보조 시 4개 소견 모두 민감도 향상, 판독 시간 10% 단축(40.8초→36.9초)",
    "sample": "흉부 X선 497건, 판독의 6명",
    "condition": "다기관 판독자 연구 · 무작위 교차 설계 · 미국 보스턴 2개 병원",
    "version": null,
@@ -4111,7 +4111,7 @@
    "id": "study_link_0d3e39524ebd652d",
    "product_id": "768",
    "study_id": "study_b447cd339b94ccb6",
-   "result": "AI 사용 시 판독 성능 AUROC 0.801 차이 보고(P<0.001), 판독자 일치도 κ 0.902.",
+   "result": "의사 7명 평균 AUROC 0.751→0.801, 민감도 62.0%→68.9% (모두 P<0.001). 경력 의사 3명의 AUROC 향상은 유의하지 않음(P=0.079)",
    "sample": "388건 (이상 259건)",
    "condition": "전향 중재 시뮬레이션 연구 (응급의 7명)",
    "version": null,
@@ -4723,7 +4723,7 @@
    "id": "study_link_82b8a2ee01eadc34",
    "product_id": "293",
    "study_id": "study_2024df17f69c22be",
-   "result": "AI 보조 시 AULROC 0.864→0.910, 민감도 85.3%→95.0%, 정확도 82.3%→85.7%. 내과계 의사·방사선사의 특이도는 감소",
+   "result": "AI 보조 시 AULROC 0.864→0.910, 민감도 85.3%→95.0%, 정확도 82.3%→85.7%. 전체 특이도는 79.3%→76.5%로 감소(영상의학과·외과가 아닌 의사와 방사선사에서 뚜렷)",
    "sample": "영상 1,000장, 판독자 15명",
    "condition": "후향 · 다판독자 연구 (2주 휴약)",
    "version": null,
@@ -4739,7 +4739,7 @@
    "sample": "BI-RADS C4 병변 110건",
    "condition": "후향 · 병리 기준 (CadAI-B v2.1.2)",
    "version": null,
-   "limitations": "후향 연구이며 구체 수치와 대상 수를 원문으로 확인해야 합니다.",
+   "limitations": "한 기관에서 조직검사를 받은 병변 110건만 본 소규모 후향 연구입니다. 치밀도 군 사이의 차이는 통계로 검정하지 않아 치밀유방에서 더 낫다고 단정하기 어렵습니다.",
    "conflicts": null,
    "source_id": "src_d53e025bf9e55abd"
   },
@@ -4784,11 +4784,11 @@
    "product_id": "293",
    "study_id": "study_f4da80442c611e9f",
    "result": "AI 보조 시 전체 AUROC 0.885→0.927. 비숙련자는 0.809→0.911, 숙련자는 변화 없음",
-   "sample": "여성 141명의 유방 병변 285개, 판독자 5명",
-   "condition": "후향 · 단일기관 · 다판독자 탐색 임상시험 (세브란스병원)",
+   "sample": "여성 141명의 유방 초음파 영상 285장(악성 119·양성 54·정상 112), 판독자 5명",
+   "condition": "후향 · 단일기관 · 다판독자 예비연구 (영상은 건양대병원, 세브란스병원·건양대병원 기관심의)",
    "version": null,
-   "limitations": "판독자 5명의 소규모 연구이며 숙련자에게는 효과가 없었습니다. 비숙련자의 단독 민감도가 보고서는 67.9%, 논문 초록은 56.9%로 달라 보고서 값을 적었습니다(전체 평균 79.5%와 맞는 값).",
-   "conflicts": "저자 중 김원화·김재일은 제조사 빔웍스 임원. 논문의 이해상충 고지문은 확인하지 못함",
+   "limitations": "판독자 5명의 소규모 연구이며 숙련자에게는 효과가 없었습니다. 비숙련자의 단독 민감도는 논문 초록에 56.9%로 적혀 있지만, 논문 본문의 표와 보고서가 모두 67.9%여서 이 값을 적었습니다.",
+   "conflicts": "저자 중 김원화·김재일은 제조사 빔웍스 대표이며, 빔웍스가 연구 장비를 제공함(논문 이해상충 고지)",
    "source_id": "src_f4da80442c611e9f"
   },
   "study_link_b20e2022eb13c98d": {
@@ -4797,10 +4797,10 @@
    "study_id": "study_049cf3a965115861",
    "result": "교육과 AI 보조 후 AUROC 0.664→0.746, 민감도 66.5%→90.8%, 특이도 66.4%→58.5%",
    "sample": "의료인 42명",
-   "condition": "후향 · 다기관 · 다판독자 연구 (우즈베키스탄)",
+   "condition": "후향 · 다기관 · 다판독자 연구 (우즈베키스탄, CadAI-B v1.0)",
    "version": null,
    "limitations": "민감도는 올랐지만 특이도는 교육 전보다 낮아져 불필요한 추가 검사가 늘 수 있습니다. 보고서에는 2024년 학회 초록으로 실렸습니다.",
-   "conflicts": "저자 중 김원화·김재일은 제조사 빔웍스 임원. 논문의 이해상충 고지문은 확인하지 못함",
+   "conflicts": "저자 중 김원화·김재일은 제조사 빔웍스 대표이며, 빔웍스가 연구 장비를 제공함(논문 이해상충 고지). 자료 관리는 나머지 저자가 맡음",
    "source_id": "src_049cf3a965115861"
   },
   "study_link_19b0959f117bb248": {
@@ -4823,7 +4823,7 @@
    "sample": "단독 3,277건 · 판독자 비교 258건",
    "condition": "단독 성능 + 판독의 평균 비교",
    "version": null,
-   "limitations": "AI 단독과 판독의 비교는 실제 사용 방식(AI 보조)과 다릅니다. 258건으로 규모가 작습니다.",
+   "limitations": "AI 단독과 판독의 비교는 실제 사용 방식(AI 보조)과 다릅니다. 판독의와 비교한 자료는 258건으로 작습니다.",
    "conflicts": null,
    "source_id": "src_35b4b2e3f852c208"
   },
@@ -4831,11 +4831,11 @@
    "id": "study_link_3e3b971966e9c346",
    "product_id": "9001",
    "study_id": "study_dea38511b0312d21",
-   "result": "전체 AUROC 0.91, 민감도 0.73; 상피내암 AUROC 0.85, 석회화 0.80, 치밀유방 0.88",
+   "result": "전체 AUROC 0.91, 민감도 0.73; 상피내암 AUROC 0.85, 석회화 0.80, 치밀유방(D) 0.88",
    "sample": "DBT 선별검사 167,860건 (암 1,368건)",
    "condition": "후향 · 코호트 · 하위군 분석",
    "version": null,
-   "limitations": "후향 연구이며 기관 수·국가와 AI 버전이 초록에 없습니다. 초록에 제품명이 없어 해당 제품 연구인지 원문 확인 필요.",
+   "limitations": "미국 에모리대 의료망(병원 4곳)의 후향 연구이며, 본문에서 Lunit INSIGHT DBT v1.1.2.0을 확인했습니다. 영상의 99.8%가 홀로직 장비이고, 루닛이 연구비를 지원했으며 소속 저자 3명이 참여했습니다.",
    "conflicts": null,
    "source_id": "src_dea38511b0312d21"
   },
@@ -4847,8 +4847,8 @@
    "sample": "간격암 224건 + 비교 검사 1,000건",
    "condition": "후향 · 단일 학술기관",
    "version": null,
-   "limitations": null,
-   "conflicts": null,
+   "limitations": "본문에서 제품 확인: Lunit INSIGHT DBT v1.1.0.0.",
+   "conflicts": "루닛이 알고리즘과 연구 인력 급여를 지원. 루닛 소속 저자는 없음",
    "source_id": "src_8ca2ab665e5bd1fe"
   },
   "study_link_634c6622516bb726": {
@@ -4871,7 +4871,7 @@
    "sample": "판독자 연구 여성 258명(암 65건)",
    "condition": "후향 · 미국·한국 14개 기관 개발·검증 + 다기관 판독자 연구(영상의 15명)",
    "version": null,
-   "limitations": "개발사 주도 개발·검증 연구로 후향 데이터 기반, 판독자 연구 규모가 작음. 초록에 제품명이 없어 해당 제품 연구인지 원문 확인 필요.",
+   "limitations": "개발사 루닛이 주도한 후향 연구이며 판독자 연구 규모가 작습니다. 본문에서 Lunit INSIGHT DBT를 확인했지만 버전은 적혀 있지 않습니다. 유방영상 전문의 7명은 민감도에 유의한 변화가 없었습니다.",
    "conflicts": null,
    "source_id": "src_83be2543a9bae137"
   },
@@ -4883,7 +4883,7 @@
    "sample": "DBT 검사 학습 5,174 · 검증 1,000 · 테스트 655건",
    "condition": "후향 · 모델 개발 · 미국 9개 기관 데이터",
    "version": null,
-   "limitations": "연구용 모델 개발 논문으로 상용 제품 성능을 직접 보여주지 않으며 테스트셋이 작습니다. 초록에 제품명이 없어 해당 제품 연구인지 원문 확인 필요.",
+   "limitations": "연구용 모델 개발 논문으로 상용 제품 성능을 직접 보여주지 않으며 테스트셋이 작습니다. 본문에도 제품명이 없습니다.",
    "conflicts": null,
    "source_id": "src_164969d8773984c6"
   },
@@ -4919,7 +4919,7 @@
    "sample": "선별 유방촬영 2,412건 + 판독 연구 240건",
    "condition": "단독 성능 + MRMC 판독 연구",
    "version": null,
-   "limitations": "제조사 제출 허가 자료입니다. 미국 장비(Hologic·GE) 자료 중심입니다.",
+   "limitations": "제조사 제출 허가 자료입니다. 시험 버전은 v1.1.6입니다. 단독 시험은 Hologic·GE·Siemens 장비, 판독 연구는 미국의 Hologic·GE 장비로 찍은 영상입니다.",
    "conflicts": null,
    "source_id": "src_ce7222a182188e9e"
   },
@@ -4927,7 +4927,7 @@
    "id": "study_link_030155b40f7033fc",
    "product_id": "854",
    "study_id": "study_53d5edaa21e5b768",
-   "result": "AI 검출률 83%; 매칭 후 무재발생존 HR 1.7(p=0.20), 전체생존 HR 4.1(p=0.21) 차이 없음",
+   "result": "AI 검출률 83%; 매칭 후 무재발생존 HR 1.7(p=0.20), 전체생존 HR 4.1(p=0.21), 유의한 차이 없음",
    "sample": "침윤성 유방암 여성 879명",
    "condition": "후향 · 단일 코호트(2013년 진단) · 성향점수 매칭",
    "version": null,
@@ -4951,7 +4951,7 @@
    "id": "study_link_b6cfcea50bbf5dfa",
    "product_id": "854",
    "study_id": "study_769d84b587d0eba0",
-   "result": "AI-CAD 민감도 89.9%, 특이도 94.3%, PPV1 8.7%; 판독의 놓친 암의 3.4% 추가 검출, 8.1% 누락",
+   "result": "AI-CAD 민감도 89.9%, 특이도 94.3%, PPV1 8.7%; 암 148건 중 5건(3.4%)은 AI만 발견, 12건(8.1%)은 AI가 놓치고 판독의가 발견",
    "sample": "여성 24,543명 (암 148건)",
    "condition": "전향 다기관 코호트(AI-STREAM, 한국)의 후향 2차 분석",
    "version": null,
@@ -5059,7 +5059,7 @@
    "id": "study_link_beea51d87efcae4e",
    "product_id": "854",
    "study_id": "study_1c94b99d54783393",
-   "result": "AI-CAD 사용 시 암 검출률 13.8% 증가 (5.70‰ vs 5.01‰, p<0.001), 재소환율 차이 없음",
+   "result": "AI-CAD 사용 시 암 검출률 13.8% 증가 (5.70‰ vs 5.01‰, p<0.001), 재소환율은 유의한 차이 없음",
    "sample": "여성 24,543명 (검진 발견 암 140건)",
    "condition": "전향 · 다기관 코호트 (한국 국가검진, AI-STREAM 예비분석)",
    "version": null,
@@ -5191,11 +5191,11 @@
    "id": "study_link_b658df01609cc219",
    "product_id": "854",
    "study_id": "study_165046cfaf331bf6",
-   "result": "민감도 AI 67.1% vs 판독의 69.9%(차이 없음); 특이도 93.0% vs 77.6%, AUROC 0.80 vs 0.74",
+   "result": "민감도 AI 67.1% vs 판독의 69.9%(유의한 차이 없음); 특이도 93.0% vs 77.6%, AUROC 0.80 vs 0.74",
    "sample": "여성 89,855명 (암 143건)",
    "condition": "후향 · 한국 검진 코호트 (2009~2020)",
    "version": null,
-   "limitations": "후향 연구이며 젊은 연령(평균 43.5세)의 단일 국가 집단이고 AI 버전이 초록에 없습니다.",
+   "limitations": "후향 연구이며 젊은 연령(평균 43.5세)의 단일 국가 집단입니다. 사용 버전은 v1.1.7.2이고, 판독의 양성에는 BI-RADS 3도 포함됐습니다. 루닛이 연구비를 지원했습니다.",
    "conflicts": null,
    "source_id": "src_165046cfaf331bf6"
   },
@@ -5263,7 +5263,7 @@
    "id": "study_link_a8f7200c1fdb2506",
    "product_id": "854",
    "study_id": "study_e31bb50bc0eb0b57",
-   "result": "초보 판독자 AUROC 0.86→0.90(AI-1, p=0.005)·0.91(AI-2); AI 종류 간 차이 없음",
+   "result": "초보 판독자 AUROC 0.86→0.90(AI-1, p=0.005)·0.91(AI-2); AI 종류 간 유의한 차이 없음",
    "sample": "유방촬영 200건(암 80건)",
    "condition": "후향 · 판독자 연구(숙련 2명·초보 2명, 상용 AI 2종 비교)",
    "version": null,
@@ -5335,7 +5335,7 @@
    "id": "study_link_faf299bfe3e495e0",
    "product_id": "854",
    "study_id": "study_17ed3899e5824b5e",
-   "result": "AI 점수 악성 91.97·87.13 vs 양성/정상 0.48·0.62(P<0.0001); 연속 촬영 간 점수 차이 없음",
+   "result": "AI 점수 악성 91.97·87.13 vs 양성/정상 0.48·0.62(P<0.0001); 연속 촬영 간 점수 유의한 차이 없음",
    "sample": "여성 276명, 유방 550건",
    "condition": "후향 · 단일기관 추정 · 생검 전후 연속 촬영 일관성 평가",
    "version": null,
@@ -5347,7 +5347,7 @@
    "id": "study_link_a93b2cc3bd6b8715",
    "product_id": "854",
    "study_id": "study_2616239eacc1c0c8",
-   "result": "AI 보조 시 특이도 96% vs 91.6% 향상, 암 발견율·민감도는 차이 없음",
+   "result": "AI 보조 시 특이도 96% vs 91.6% 향상, 암 발견율·민감도는 유의한 차이 없음",
    "sample": "여성 3,158명(AI 사용 1,579 vs 미사용 1,579)",
    "condition": "후향 · 단일 3차 기관 · 성향점수 매칭 코호트(한국)",
    "version": null,
@@ -5371,7 +5371,7 @@
    "id": "study_link_66ca92829428488e",
    "product_id": "854",
    "study_id": "study_ab08949d11de0df5",
-   "result": "AI 보조 시 AUROC 0.79→0.89, 특이도 41.9%→53.9%, 재소환율 60.4%→49.5%(p<0.001), 민감도 차이 없음",
+   "result": "AI 보조 시 AUROC 0.79→0.89, 특이도 41.9%→53.9%, 재소환율 60.4%→49.5%(p<0.001), 민감도 유의한 차이 없음(p=0.053)",
    "sample": "유방촬영 793건(암 54건)",
    "condition": "후향 시뮬레이션 · 판독자 연구 (INSIGHT MMG v1.1.4.1)",
    "version": null,
@@ -5411,7 +5411,7 @@
    "sample": "환자 200명 (암 100명)",
    "condition": "후향 · 다판독자 연구 (판독의 10명, 단일기관 외부 데이터)",
    "version": null,
-   "limitations": "단일기관 200명 농축 데이터셋 실험입니다. 초록에 제품명이 없어 해당 제품 연구인지 원문 확인 필요.",
+   "limitations": "단일기관 200명 농축 데이터셋 실험입니다. 본문에서 제품 확인: Lunit INSIGHT MMG v1.1.1.0.",
    "conflicts": null,
    "source_id": "src_0e8a109a25bd1466"
   },
@@ -5541,9 +5541,9 @@
    "study_id": "study_17a1ee7849073793",
    "result": "점수 일치도 0.986, 위험 범주 일치도 0.977, 재분류 3.6%",
    "sample": "112스캔(56명)",
-   "condition": "외부(유럽) 후향",
+   "condition": "전향 등록 · 스위스 단일기관 · 심전도 유발 CT",
    "version": null,
-   "limitations": "56명으로 규모가 작은 후향 연구입니다. 본문에서 제품 확인: AVIEW CAC.",
+   "limitations": "56명을 전향 등록한 소규모 단일기관 연구입니다. 제조사 유럽 지사의 기술 지원을 받았습니다. 본문에서 제품 확인: AVIEW CAC.",
    "conflicts": null,
    "source_id": "src_80e422c3928601b8"
   },
@@ -5564,10 +5564,10 @@
    "product_id": "236",
    "study_id": "study_61084671bca205c6",
    "result": "CAC 범주 일치 84% (Kw 0.86), 폐기종 범주 일치 57% (Kw 0.57)",
-   "sample": "검진자 361명",
+   "sample": "검진자 361명 (석회화 분석 327명)",
    "condition": "후향 분석 · 폐암 검진 코호트 · 저선량 vs 초저선량 CT 비교",
    "version": null,
-   "limitations": "소프트웨어 이름과 버전이 초록에 없고 검진 코호트 한정입니다. 본문에서 제품 확인: AVIEW (Coreline Soft).",
+   "limitations": "소프트웨어 이름과 버전이 초록에 없고 검진 코호트 한정입니다. 논문에는 제품명이 AVIEW로만 적혀 있어 AVIEW CAC와 같은 제품인지 확인되지 않았습니다. 본문에서 제품 확인: AVIEW (Coreline Soft).",
    "conflicts": null,
    "source_id": "src_61084671bca205c6"
   },
@@ -5615,7 +5615,7 @@
    "sample": "대상 확인 필요",
    "condition": "주제범위 문헌고찰 (scoping review)",
    "version": null,
-   "limitations": "리뷰라 1차 근거가 아니며 단일 검토자가 선별했습니다. 초록에 제품명이 없어 해당 제품 연구인지 원문 확인 필요.",
+   "limitations": "리뷰라 1차 근거가 아니며 단일 검토자가 선별했습니다. 포함된 38편 중 8편이 AVIEW-CAC를 썼습니다.",
    "conflicts": null,
    "source_id": "src_6bd29d321f097bb1"
   },
@@ -5635,9 +5635,9 @@
    "id": "study_link_09c1391ea5ede6f1",
    "product_id": "309",
    "study_id": "study_88d1f15c1cff4dfc",
-   "result": "AUROC 내부 0.79 / 외부 0.75. 외부 검증 민감도 77%·특이도 72%·정확도 71.2%",
+   "result": "AUROC 내부 0.79 / 같은 병원 이후 기간 0.75. 이후 기간 자료 민감도 77%·특이도 72%·정확도 71.2%(본문 값. 민감도·특이도로 계산하면 약 74%로 서로 맞지 않음)",
    "sample": "심전도 2,412건",
-   "condition": "후향 · 개발·내부·외부 검증 (인하대·딥카디오)",
+   "condition": "후향 · 개발·내부 검증·같은 병원 이후 기간 검증 (인하대·딥카디오)",
    "version": null,
    "limitations": "허가 임상(AUC 0.907)보다 낮습니다. 개발 초기 모델이라 현재 제품 성능과 다를 수 있습니다.",
    "conflicts": "저자 4명 모두 딥카디오 소속을 겸함",
@@ -5651,7 +5651,7 @@
    "sample": "심전도 964건 (발작성 심방세동 323, 대조 641)",
    "condition": "후향 · 단일기관 확증 임상시험 (인하대병원)",
    "version": null,
-   "limitations": "개발에 참여한 병원 한 곳의 자료입니다. 환자 4명 중 1명은 놓칩니다. 건강한 대조군과 비교해 실제 환자군보다 구분이 쉬웠을 수 있습니다.",
+   "limitations": "개발에 참여한 병원 한 곳의 자료입니다. 시험에서는 환자 4명 중 1명을 놓쳤습니다. 건강한 대조군과 비교해 실제 환자군보다 구분이 쉬웠을 수 있습니다.",
    "conflicts": "보고서에 이해관계 기재 없음. 제조사가 평가 신청 때 제출한 자료",
    "source_id": "src_e8a8c73750090783"
   },
@@ -5659,7 +5659,7 @@
    "id": "study_link_b26734c087f81c01",
    "product_id": "653",
    "study_id": "study_19cd988666ee8a8d",
-   "result": "심장나이 MAE 5.8년. 실제 나이보다 6세 이상 많으면 전체 사망 HR 1.60, MACE HR 1.91",
+   "result": "심장나이 MAE 5.8년. 실제 나이보다 6세 이상 많은 군은 차이가 6세 미만인 군에 견줘 전체 사망 HR 1.60, MACE HR 1.91",
    "sample": "개발 425,051건, 시험 97,058건",
    "condition": "후향 코호트",
    "version": null,
@@ -5679,23 +5679,23 @@
    "conflicts": null,
    "source_id": "src_6067b9bf31dc06a2"
   },
-  "study_link_de91310b0d49ade1": {
-   "id": "study_link_de91310b0d49ade1",
+  "study_link_81a04df212b7f7f1": {
+   "id": "study_link_81a04df212b7f7f1",
    "product_id": "1",
-   "study_id": "study_6c3589cce4a10332",
-   "result": "성능 수치 미공개",
+   "study_id": "study_a4022d5763b17f53",
+   "result": "AUROC 0.85 이상, 민감도 74%, 특이도 89%",
    "sample": "대상 확인 필요",
    "condition": "허가 임상 (세부 미공개)",
    "version": null,
-   "limitations": "성능 수치가 공개되지 않았습니다.",
+   "limitations": "대상자 수, 시험 설계, 비교 기준, 신뢰구간은 공개되지 않았습니다. 시험에서는 환자 4명 중 1명을 놓친 셈입니다.",
    "conflicts": null,
-   "source_id": "src_901a37cf7d88219f"
+   "source_id": "src_abbf2b54749430b3"
   },
   "study_link_628f2d15532d019a": {
    "id": "study_link_628f2d15532d019a",
    "product_id": "686",
    "study_id": "study_31c0c04991da90e8",
-   "result": "경동맥 죽상경화 AUROC 0.713·민감도 89.1%·특이도 40.4%. DL-FAS>0.66은 <0.33 대비 심혈관 사망 HR 8.33(3.16~24.7), 사망 78건 기준",
+   "result": "경동맥 죽상경화 AUROC 0.713·민감도 89.1%·특이도 40.4%. DL-FAS>0.66은 <0.33 대비 심혈관 사망 HR 8.33(3.16~24.7), 사망 78건 기준 (초록만 확인)",
    "sample": "학습 15,408장, 추적 코호트 32,227명",
    "condition": "서울대병원 건강검진 코호트",
    "version": null,
@@ -5710,9 +5710,9 @@
    "result": "경동맥 죽상경화 AUROC 0.700(95% CI 0.697~0.703). 점수 10% 증가당 관상동맥 석회화 OR 1.29",
    "sample": "108,982명(5개 건강증진센터)",
    "condition": "다기관 건강검진 외부 검증",
-   "version": null,
+   "version": "XAIFN2211 (제허 24-436호). 소프트웨어 버전 미기재",
    "limitations": "AUROC 0.70은 단독 진단보다는 위험 선별 보조 수준입니다.",
-   "conflicts": null,
+   "conflicts": "자이메드가 의뢰한 연구비와 정부 연구비로 수행. 자이메드 대표와 기술책임자가 저자. 제조사는 데이터 구축과 예비 분석에 참여했고 기술책임자가 통계 분석에 기여. 게재된 분석은 회사와 무관한 서울대 소속 연구자가 수행했다고 적었으나, 저자도 독립성이 완전히 보장되지는 않았다고 밝힘",
    "source_id": "src_a9f8546a8841e2f1"
   },
   "study_link_83b484ae61e0c435": {
@@ -5721,7 +5721,7 @@
    "study_id": "study_08d7cac9444c022c",
    "result": "Heuron AD·FreeSurfer·NeuroQuant 세 소프트웨어의 뇌 부피 측정 일치도: 양측 담창구를 제외한 대부분 영역에서 ICC 상당~거의 완전 일치(총 두개내 용적 ICC 0.93~0.97). 그러나 대부분 영역에서 평균값 차이가 유의했고 체계적 편향이 있어 소프트웨어끼리 수치를 그대로 바꿔 쓰기 어려움",
    "sample": "78명 (정상 21 · 경도인지장애 24 · 알츠하이머 33), 3D T1 MRI",
-   "condition": "후향 · 단일기관 · 독립 연구진 (이해상충 없음 명시)",
+   "condition": "후향 · 단일기관 · 독립 연구진 (이해상충 없음 명시, 데모 제공·휴런 직원 기술 자문)",
    "version": null,
    "limitations": null,
    "conflicts": null,
@@ -5759,7 +5759,7 @@
    "sample": "학습 450명, 검증 237명(파킨슨병 168)",
    "condition": "후향",
    "version": null,
-   "limitations": "후향 연구입니다. 대상군 구성과 초기 환자 성능은 원문 확인이 필요합니다.",
+   "limitations": "후향 연구이며 검증 병원은 1곳입니다. 다계통위축증·진행성핵상마비·정상압수두증 환자 68명은 제외했습니다.",
    "conflicts": null,
    "source_id": "src_57aff0cf12c5cf6b"
   },
@@ -5769,7 +5769,7 @@
    "study_id": "study_e571ff67e6ae53f9",
    "result": "정확도 육안 80% → AI 보조 87%, 판독자 일치도 κ 0.65→0.86",
    "sample": "180명 (퇴행성 84 · 비퇴행성 96), 영상의 4명",
-   "condition": "후향 · 판독자 연구(영상의 4명) · DAT SPECT 시행 환자 (Heuron IPD v1.0.1.9)",
+   "condition": "후향 · 판독자 연구(영상의 4명) · DAT SPECT 시행 환자 (Heuron IPD v1.0.1.9, NI v1.0.0.18)",
    "version": null,
    "limitations": null,
    "conflicts": null,
@@ -5783,7 +5783,7 @@
    "sample": "iRBD 환자 74명",
    "condition": "후향 · 진단 정확도 연구 (DAT PET 기준)",
    "version": null,
-   "limitations": "소규모(74명) 후향 연구이며 특정 질환군에 한정됩니다. 본문에서 제품 확인: Heuron IPD.",
+   "limitations": "소규모(74명) 후향 연구이며 특정 질환군에 한정됩니다. 본문에서 Heuron IPD 사용을 확인했습니다. 버전은 적혀 있지 않습니다. 본문에서 제품 확인: Heuron IPD.",
    "conflicts": null,
    "source_id": "src_57be62de6297e55d"
   },
@@ -5843,7 +5843,7 @@
    "sample": "SMwI 139건(파킨슨병 59명, 건강인 80명)",
    "condition": "후향 · 진단 사례-대조 · 판독자 교차 연구(영상의 4명)",
    "version": null,
-   "limitations": "후향·소규모(139건, 판독자 4명) 사례-대조 연구로 실제 임상 유병률을 반영하지 못함. 초록에 제품명 IPD는 명시되지 않아 해당 제품 연구인지 원문 확인 필요.",
+   "limitations": "후향·소규모(139건, 판독자 4명) 사례-대조 연구로 실제 임상 유병률을 반영하지 못함. 본문에서 Heuron IPD v1.0.1.0 사용을 확인했습니다.",
    "conflicts": null,
    "source_id": "src_f53ef4f3d863a134"
   },
@@ -5963,7 +5963,7 @@
    "sample": "872건",
    "condition": "다기관(2개 병원) · 무작위 교차 판독 연구",
    "version": null,
-   "limitations": "제조사 홈페이지 공개 수치이며 동료심사 논문은 확인되지 않았습니다.",
+   "limitations": "제조사 홈페이지 공개 수치이며 동료심사 논문은 확인되지 않았습니다. 홈페이지에는 시험한 제품의 이름이 없고, 병원명은 언론 보도에서 온 것입니다.",
    "conflicts": null,
    "source_id": "src_d27563f414726343"
   },
@@ -5971,12 +5971,12 @@
    "id": "study_link_e72be19243edb3b4",
    "product_id": "456",
    "study_id": "study_737aef96250e453d",
-   "result": "단독 AUROC 0.814·민감도 75.8%·특이도 72.6%. AI 보조 시 정확도 72.0%→75.6%(+3.6%p), 비영상의학과 +5.4%p",
+   "result": "판독자 시험 917례에서 AI 단독 AUROC 0.814·민감도 75.8%·특이도 72.6%. AI 보조 시 정확도 72.0%→75.6%(+3.6%p), 비영상의학과 +5.4%p. 신경영상 전문의의 민감도 차이는 유의하지 않음(p=0.161)",
    "sample": "판독자 시험 917례(판독자 9명), 외부 검증 1,400명",
    "condition": "후향 · 다판독자 교차 판독 + 외부 검증",
    "version": null,
    "limitations": "단독 성능이 높지 않아 진단보다 보조 용도로 봐야 합니다. 본문에서 제품 확인: Medical Insight+ Brain Infarct.",
-   "conflicts": null,
+   "conflicts": "SK Inc. C&C와 공공 과제의 연구비를 받음. 저자 1명은 SK Inc. C&C와 허가권자 퍼플에이아이에 함께 소속돼 있으며, 논문의 이해관계 항목에는 SK Inc. C&C만 적혀 있음",
    "source_id": "src_26d47271514c2329"
   },
   "study_link_c2c8d8ab5f2c5254": {
@@ -6007,7 +6007,7 @@
    "id": "study_link_dfda4e40b10f9368",
    "product_id": "493",
    "study_id": "study_6326c742c70663f4",
-   "result": "AI 보조 시 정확도 79.9%→86.9%, 민감도 71.4%→81.2%, 특이도 92.6%→95.5%",
+   "result": "AI 보조 시 감별 정확도 79.9%→86.9%. 혈관기형을 맞힌 비율 71.4%→81.2%, 뇌내출혈을 맞힌 비율 92.6%→95.5% (논문의 민감도·특이도)",
    "sample": "288명(해면상혈관종 173, 뇌내출혈 115), 판독자 6명",
    "condition": "후향 다판독자 연구",
    "version": null,
@@ -6031,7 +6031,7 @@
    "id": "study_link_30485273533ad762",
    "product_id": "493",
    "study_id": "study_ae07321f2de9402f",
-   "result": "AUROC 0.99·AUPRC 0.97·민감도 0.90·특이도 1.00·정밀도 0.98. AUROC·민감도는 4종 간 유의차 없음, AUPRC·Brier 점수는 4종 중 유의하게 우수",
+   "result": "AUROC 0.99·AUPRC 0.97·민감도 0.90·특이도 1.00·정밀도 0.98. 민감도는 4종 간, AUROC는 확률 점수를 낸 3종 간 유의차 없음. AUPRC·Brier 점수는 3종 중 유의하게 우수",
    "sample": "응급실 뇌 CT 436건 (뇌출혈 52)",
    "condition": "후향 · 단일기관 · 상용 뇌출혈 AI 4종 독립 비교 (HyperInsight-ICH v2.1.3, 모델 SKH-BCH-001)",
    "version": null,
@@ -6045,7 +6045,7 @@
    "study_id": "study_fe2c00e2ae6ebba4",
    "result": "AI 보조 시 민감도 94.36%→97.18%, 특이도 95.04%→96.88%",
    "sample": "뇌 CT 296명 (12,663장), 판독자 9명",
-   "condition": "후향 · 다기관 · 무작위 교차 판독 · 우월성 확증 임상시험 (아주대병원·서울대병원)",
+   "condition": "후향 · 다기관 · 우월성 확증 임상시험 · 판독 순서를 무작위로 정한 교차 판독 (아주대병원·서울대병원)",
    "version": null,
    "limitations": "이미 모아 둔 영상을 나눠 읽은 판독 실험입니다. CT 한 장 단위 민감도는 보조 여부에 따른 차이가 없었습니다(p=0.3273). 2023년 npj Digital Medicine 논문의 판독 시험과 같은 자료입니다.",
    "conflicts": "보고서에 이해관계 기재 없음. 제조사가 평가 신청 때 제출한 자료",
@@ -6059,7 +6059,7 @@
    "sample": "응급실 환자 6,057명",
    "condition": "후향 · 단일기관 실사용 자료 분석 (서울대병원)",
    "version": null,
-   "limitations": "단일기관 자료입니다. 보고서 안에서 뇌출혈 환자 수가 494명과 474명, 놓친 사례가 45건과 25건으로 서로 다르게 적혀 있습니다.",
+   "limitations": "단일기관 자료입니다. 보고서 안에서 뇌출혈 환자 수가 494명과 474명, 놓친 사례가 45건과 25건으로 서로 다르게 적혀 있습니다. 전체 6,057명에 맞는 494명으로 계산하면 민감도는 90.9%(449/494)이지만, 실제 값은 원 시험보고서로 확인해야 합니다. 서울대병원은 AI 개발 자료를 제공한 병원이기도 합니다.",
    "conflicts": "보고서에 이해관계 기재 없음. 제조사가 평가 신청 때 제출한 자료",
    "source_id": "src_6746b1ba73c5294b"
   },
@@ -6071,7 +6071,7 @@
    "sample": "정확도 397명, 시간 분석 242명",
    "condition": "후향 · 단일기관 도입 전후 비교 (아주대병원)",
    "version": null,
-   "limitations": "시기가 다른 환자를 비교해 AI 외의 변화가 섞였을 수 있습니다. 뇌출혈 환자가 26명으로 적습니다. 보고서의 도입 전후 인원(105명·137명)이 표마다 반대로 적혀 있습니다.",
+   "limitations": "시기가 다른 환자를 비교해 AI 외의 변화가 섞였을 수 있습니다. 뇌출혈 환자가 26명으로 적습니다. 보고서의 도입 전후 인원(105명·137명)이 연구대상 칸과 결과표에 서로 반대로 적혀 있습니다.",
    "conflicts": "보고서에 이해관계 기재 없음. 제조사가 평가 신청 때 제출한 자료",
    "source_id": "src_6746b1ba73c5294b"
   },
@@ -6283,7 +6283,7 @@
    "id": "study_link_83cd64ac413dbe9f",
    "product_id": "893",
    "study_id": "study_1f23fc6dc68a9efb",
-   "result": "전문의와의 일치도(ICC): α각 0.593→0.855, β각 0.760→0.892, 골두 피복률 0.722→0.882 (모두 p<0.001). AI 단독 정확도 97.4%·민감도 92.9%·특이도 100% (화질 7점 이상)",
+   "result": "전문의와의 일치도(ICC): α각 0.593→0.855, β각 0.760→0.892, 골두 피복률 0.722→0.882 (모두 p<0.001). α각 판정 정확도는 60° 기준 0.785→0.921(p<0.001), 55° 기준 0.760→0.748(p=0.087, 유의한 차이 없음). AI 단독 정확도 97.4%·민감도 92.9%·특이도 100% (화질 7점 이상)",
    "sample": "의대생 53명, 초음파 38장(환자 28명, 이형성증 14 · 정상 24)",
    "condition": "판독자 연구 · AI 보조 전후 비교 (전문의 측정 기준)",
    "version": null,
@@ -6331,7 +6331,7 @@
    "id": "study_link_bbef555faf2bc79d",
    "product_id": "9003",
    "study_id": "study_e043ab5a05af3d7d",
-   "result": "무지외반증이 심할수록 평발도 심해지는 유의한 상관 확인",
+   "result": "무지외반증이 심할수록 평발도 심해지는 유의한 상관 확인 (초록만 확인, 상관계수는 초록에 없음)",
    "sample": "발 212개",
    "condition": "후향 · 딥러닝으로 각도를 측정한 상관 분석",
    "version": null,
@@ -6343,9 +6343,9 @@
    "id": "study_link_972d62af5e4f839b",
    "product_id": "9002",
    "study_id": "study_ad9bd5f3163fdec1",
-   "result": "하지 전장 X-ray의 다리 길이가 EOS보다 평균 약 6.8% 크게 측정됨. HKA 각도는 차이 없음",
+   "result": "하지 전장 X-ray의 다리 길이가 EOS보다 평균 약 6.8% 크게 측정됨. HKA 각도는 유의한 차이 없음",
    "sample": "101명",
-   "condition": "후향 · 하지 전장 X-ray와 EOS 비교",
+   "condition": "전향·후향 혼합 · 하지 전장 X-ray와 EOS 비교",
    "version": null,
    "limitations": "AI 성능 연구가 아닌 촬영 장비 비교. 제조사 관계자가 저자로 참여",
    "conflicts": null,
@@ -6367,7 +6367,7 @@
    "id": "study_link_56c20a92dac88cec",
    "product_id": "656",
    "study_id": "study_7681d03cc80d37f3",
-   "result": "위험군별 유병률 0.18%(최저)~6.44%(최고), 최저 대비 최고 위험군 오즈비 38.5",
+   "result": "연령·성별 표준화 유병률 0.18%(최저)~6.44%(최고), 오즈비 38.5. 보정 전 오즈비는 5.11로 유의하지 않음",
    "sample": "검진 5,942건",
    "condition": "화순전남대 검진자 외부 검증",
    "version": null,
@@ -6401,56 +6401,39 @@
   }
  },
  "metrics": {
-  "metric_ed14ffc831a5751d": {
-   "id": "metric_ed14ffc831a5751d",
+  "metric_a6961fb49d6f8823": {
+   "id": "metric_a6961fb49d6f8823",
    "product_id": "256",
-   "name": "민감도",
-   "value": 91.2,
-   "reported_value": "91.2%",
+   "name": "음성 오분류율",
+   "value": 0.8,
+   "reported_value": "0.8%",
    "unit": "percent",
-   "sample": "폐암 검진 저선량 CT 4,104건, Lung-RADS 분류를 2년 내 폐암 진단(68명)과 비교",
-   "condition": "폐암 검진 저선량 CT 4,104건, Lung-RADS 분류를 2년 내 폐암 진단(68명)과 비교",
-   "product_version": "버전 미기재",
+   "sample": "유럽 폐암 검진 기저 저선량 CT 3,678건, AI 단독, 전문가 패널 기준 (판독의 11.1%, 초록만 확인)",
+   "condition": "유럽 폐암 검진 기저 저선량 CT 3,678건, AI 단독, 전문가 패널 기준 (판독의 11.1%, 초록만 확인)",
+   "product_version": "초록 기재",
    "integrated_version": "AVIEW LCS",
-   "source_id": "src_2c44c0cf36004a6a",
+   "source_id": "src_a624667935a5aada",
    "primary": true,
    "status": "reported",
    "uncertainty": null,
-   "source_locator": "https://doi.org/10.1016/j.ejrad.2025.112561"
+   "source_locator": "https://doi.org/10.1016/j.ejca.2024.115214"
   },
-  "metric_1f0fdddf9e58058d": {
-   "id": "metric_1f0fdddf9e58058d",
+  "metric_7cc6be06caf2606d": {
+   "id": "metric_7cc6be06caf2606d",
    "product_id": "256",
-   "name": "특이도",
-   "value": 75.7,
-   "reported_value": "75.7%",
+   "name": "Lung-RADS 최종 판독 일치율",
+   "value": 75.0,
+   "reported_value": "75%",
    "unit": "percent",
-   "sample": "폐암 검진 저선량 CT 4,104건, Lung-RADS 분류를 2년 내 폐암 진단(68명)과 비교",
-   "condition": "폐암 검진 저선량 CT 4,104건, Lung-RADS 분류를 2년 내 폐암 진단(68명)과 비교",
-   "product_version": "버전 미기재",
+   "sample": "독일 폐암 검진(HANSE) 946명, Aview v2.5 (최종 판독에 Aview 결과가 쓰임)",
+   "condition": "독일 폐암 검진(HANSE) 946명, Aview v2.5 (최종 판독에 Aview 결과가 쓰임)",
+   "product_version": "모듈 이름 미기재",
    "integrated_version": "AVIEW LCS",
-   "source_id": "src_2c44c0cf36004a6a",
+   "source_id": "src_b2c024f4494383dd",
    "primary": true,
    "status": "reported",
    "uncertainty": null,
-   "source_locator": "https://doi.org/10.1016/j.ejrad.2025.112561"
-  },
-  "metric_46839b30810e1255": {
-   "id": "metric_46839b30810e1255",
-   "product_id": "256",
-   "name": "NPV",
-   "value": 99.8,
-   "reported_value": "99.8%",
-   "unit": "percent",
-   "sample": "영국 폐암 검진(UKLS) 기저 CT 1,252건, 조직학적 확진 기준 (확진 폐암 31건 모두 AI 양성 분류)",
-   "condition": "영국 폐암 검진(UKLS) 기저 CT 1,252건, 조직학적 확진 기준 (확진 폐암 31건 모두 AI 양성 분류)",
-   "product_version": "버전 미기재",
-   "integrated_version": "AVIEW LCS",
-   "source_id": "src_821009f6818aeb91",
-   "primary": true,
-   "status": "reported",
-   "uncertainty": null,
-   "source_locator": "https://doi.org/10.1016/j.ejca.2025.115324"
+   "source_locator": "https://doi.org/10.1038/s41598-024-78568-z"
   },
   "metric_1bc246853e3bf8b7": {
    "id": "metric_1bc246853e3bf8b7",
@@ -6962,15 +6945,15 @@
    "uncertainty": null,
    "source_locator": "hta/NECA_PV-2024-2.pdf#page=14"
   },
-  "metric_e4384be6faee7a80": {
-   "id": "metric_e4384be6faee7a80",
+  "metric_41413dd09428dd31": {
+   "id": "metric_41413dd09428dd31",
    "product_id": "309",
    "name": "AUROC",
    "value": 0.79,
    "reported_value": "0.79",
    "unit": "ratio",
-   "sample": "내부 2,412건·외부 1,291건, 초기 모델",
-   "condition": "내부 2,412건·외부 1,291건, 초기 모델",
+   "sample": "내부 2,412건·같은 병원 이후 기간 1,291건, 초기 모델",
+   "condition": "내부 2,412건·같은 병원 이후 기간 1,291건, 초기 모델",
    "product_version": "연구 사용 버전 확인 필요",
    "integrated_version": "연동 버전 확인 필요",
    "source_id": "src_88d1f15c1cff4dfc",
@@ -6979,15 +6962,15 @@
    "uncertainty": null,
    "source_locator": "https://doi.org/10.1038/s41598-021-92172-5"
   },
-  "metric_71a20f8104ef4967": {
-   "id": "metric_71a20f8104ef4967",
+  "metric_a4d9d1c0b6c267d0": {
+   "id": "metric_a4d9d1c0b6c267d0",
    "product_id": "309",
    "name": "AUROC",
    "value": 0.75,
    "reported_value": "0.75",
    "unit": "ratio",
-   "sample": "내부 2,412건·외부 1,291건, 초기 모델",
-   "condition": "내부 2,412건·외부 1,291건, 초기 모델",
+   "sample": "내부 2,412건·같은 병원 이후 기간 1,291건, 초기 모델",
+   "condition": "내부 2,412건·같은 병원 이후 기간 1,291건, 초기 모델",
    "product_version": "연구 사용 버전 확인 필요",
    "integrated_version": "연동 버전 확인 필요",
    "source_id": "src_88d1f15c1cff4dfc",
@@ -6996,15 +6979,15 @@
    "uncertainty": null,
    "source_locator": "https://doi.org/10.1038/s41598-021-92172-5"
   },
-  "metric_2adde8304c2a027e": {
-   "id": "metric_2adde8304c2a027e",
+  "metric_93e0d9f33121f4c9": {
+   "id": "metric_93e0d9f33121f4c9",
    "product_id": "309",
    "name": "민감도",
    "value": 82.0,
    "reported_value": "82%",
    "unit": "percent",
-   "sample": "내부 2,412건·외부 1,291건, 초기 모델",
-   "condition": "내부 2,412건·외부 1,291건, 초기 모델",
+   "sample": "내부 2,412건·같은 병원 이후 기간 1,291건, 초기 모델",
+   "condition": "내부 2,412건·같은 병원 이후 기간 1,291건, 초기 모델",
    "product_version": "연구 사용 버전 확인 필요",
    "integrated_version": "연동 버전 확인 필요",
    "source_id": "src_88d1f15c1cff4dfc",
@@ -7013,15 +6996,15 @@
    "uncertainty": null,
    "source_locator": "https://doi.org/10.1038/s41598-021-92172-5"
   },
-  "metric_bf6c0f1791543fb8": {
-   "id": "metric_bf6c0f1791543fb8",
+  "metric_2f4b1d161e8c9a98": {
+   "id": "metric_2f4b1d161e8c9a98",
    "product_id": "309",
    "name": "민감도",
    "value": 77.0,
    "reported_value": "77%",
    "unit": "percent",
-   "sample": "내부 2,412건·외부 1,291건, 초기 모델",
-   "condition": "내부 2,412건·외부 1,291건, 초기 모델",
+   "sample": "내부 2,412건·같은 병원 이후 기간 1,291건, 초기 모델",
+   "condition": "내부 2,412건·같은 병원 이후 기간 1,291건, 초기 모델",
    "product_version": "연구 사용 버전 확인 필요",
    "integrated_version": "연동 버전 확인 필요",
    "source_id": "src_88d1f15c1cff4dfc",
@@ -7030,32 +7013,15 @@
    "uncertainty": null,
    "source_locator": "https://doi.org/10.1038/s41598-021-92172-5"
   },
-  "metric_08489190f7426585": {
-   "id": "metric_08489190f7426585",
-   "product_id": "309",
-   "name": "특이도",
-   "value": 78.0,
-   "reported_value": "78%",
-   "unit": "percent",
-   "sample": "내부 2,412건·외부 1,291건, 초기 모델",
-   "condition": "내부 2,412건·외부 1,291건, 초기 모델",
-   "product_version": "연구 사용 버전 확인 필요",
-   "integrated_version": "연동 버전 확인 필요",
-   "source_id": "src_88d1f15c1cff4dfc",
-   "primary": false,
-   "status": "reported",
-   "uncertainty": null,
-   "source_locator": "https://doi.org/10.1038/s41598-021-92172-5"
-  },
-  "metric_03c070a895ce37f0": {
-   "id": "metric_03c070a895ce37f0",
+  "metric_66acebe5053508d3": {
+   "id": "metric_66acebe5053508d3",
    "product_id": "309",
    "name": "특이도",
    "value": 72.0,
    "reported_value": "72%",
    "unit": "percent",
-   "sample": "내부 2,412건·외부 1,291건, 초기 모델",
-   "condition": "내부 2,412건·외부 1,291건, 초기 모델",
+   "sample": "같은 병원 이후 기간 1,291건, 초기 모델 (내부 검증 특이도는 본문 78%와 표 2의 64%가 달라 제외)",
+   "condition": "같은 병원 이후 기간 1,291건, 초기 모델 (내부 검증 특이도는 본문 78%와 표 2의 64%가 달라 제외)",
    "product_version": "연구 사용 버전 확인 필요",
    "integrated_version": "연동 버전 확인 필요",
    "source_id": "src_88d1f15c1cff4dfc",
@@ -7115,39 +7081,56 @@
    "uncertainty": null,
    "source_locator": "https://doi.org/10.3389/fcvm.2023.1137892"
   },
-  "metric_50b58be5fb4075f8": {
-   "id": "metric_50b58be5fb4075f8",
+  "metric_5847b60065d3ffe5": {
+   "id": "metric_5847b60065d3ffe5",
    "product_id": "1",
    "name": "AUROC",
-   "value": 0.91,
-   "reported_value": "0.91",
+   "value": null,
+   "reported_value": "0.85 이상",
    "unit": "ratio",
-   "sample": "임상시험 결과 (사전 기준 AUC 0.84 이상 충족), 대상자 수·설계 미기재",
-   "condition": "임상시험 결과 (사전 기준 AUC 0.84 이상 충족), 대상자 수·설계 미기재",
+   "sample": "허가 임상시험, 만 19세 이상 데이터셋 (대상자 수·설계·신뢰구간 미기재)",
+   "condition": "허가 임상시험, 만 19세 이상 데이터셋 (대상자 수·설계·신뢰구간 미기재)",
    "product_version": "연구 사용 버전 확인 필요",
    "integrated_version": "연동 버전 확인 필요",
-   "source_id": "src_dc4e559ff0a85d5e",
+   "source_id": "src_abbf2b54749430b3",
    "primary": true,
-   "status": "needs_review",
-   "uncertainty": "원문·제품 대응 확인 필요",
-   "source_locator": null
+   "status": "reported",
+   "uncertainty": null,
+   "source_locator": "mfds/docs/1_D_w.pdf"
   },
-  "metric_babdb108c8082176": {
-   "id": "metric_babdb108c8082176",
+  "metric_e7e91db1b9406ed6": {
+   "id": "metric_e7e91db1b9406ed6",
    "product_id": "1",
-   "name": "95% CI 하한",
-   "value": 0.89,
-   "reported_value": "0.89",
-   "unit": "as_reported",
-   "sample": "임상시험 결과 (사전 기준 AUC 0.84 이상 충족), 대상자 수·설계 미기재",
-   "condition": "임상시험 결과 (사전 기준 AUC 0.84 이상 충족), 대상자 수·설계 미기재",
+   "name": "민감도",
+   "value": 74.0,
+   "reported_value": "74%",
+   "unit": "percent",
+   "sample": "허가 임상시험, 만 19세 이상 데이터셋 (대상자 수·설계·신뢰구간 미기재)",
+   "condition": "허가 임상시험, 만 19세 이상 데이터셋 (대상자 수·설계·신뢰구간 미기재)",
    "product_version": "연구 사용 버전 확인 필요",
    "integrated_version": "연동 버전 확인 필요",
-   "source_id": "src_dc4e559ff0a85d5e",
+   "source_id": "src_abbf2b54749430b3",
    "primary": true,
-   "status": "needs_review",
-   "uncertainty": "원문·제품 대응 확인 필요",
-   "source_locator": null
+   "status": "reported",
+   "uncertainty": null,
+   "source_locator": "mfds/docs/1_D_w.pdf"
+  },
+  "metric_aa4de17503627aa2": {
+   "id": "metric_aa4de17503627aa2",
+   "product_id": "1",
+   "name": "특이도",
+   "value": 89.0,
+   "reported_value": "89%",
+   "unit": "percent",
+   "sample": "허가 임상시험, 만 19세 이상 데이터셋 (대상자 수·설계·신뢰구간 미기재)",
+   "condition": "허가 임상시험, 만 19세 이상 데이터셋 (대상자 수·설계·신뢰구간 미기재)",
+   "product_version": "연구 사용 버전 확인 필요",
+   "integrated_version": "연동 버전 확인 필요",
+   "source_id": "src_abbf2b54749430b3",
+   "primary": true,
+   "status": "reported",
+   "uncertainty": null,
+   "source_locator": "mfds/docs/1_D_w.pdf"
   },
   "metric_3bbfad56f4af5162": {
    "id": "metric_3bbfad56f4af5162",
@@ -7158,7 +7141,7 @@
    "unit": "ratio",
    "sample": "경동맥 죽상경화 판별, 5개 건강증진센터 외부 검증 104,769건 (전체 연구 대상 108,982명)",
    "condition": "경동맥 죽상경화 판별, 5개 건강증진센터 외부 검증 104,769건 (전체 연구 대상 108,982명)",
-   "product_version": "연구 사용 버전 확인 필요",
+   "product_version": "XAIFN2211 (제허 24-436호). 소프트웨어 버전 미기재",
    "integrated_version": "연동 버전 확인 필요",
    "source_id": "src_35019cad1e14ce4d",
    "primary": true,
@@ -7166,15 +7149,15 @@
    "uncertainty": null,
    "source_locator": "https://doi.org/10.2196/77335"
   },
-  "metric_fb2b5bc8e371e223": {
-   "id": "metric_fb2b5bc8e371e223",
+  "metric_e2672a5036bfc2d2": {
+   "id": "metric_e2672a5036bfc2d2",
    "product_id": "936",
-   "name": "ICC (총 두개내 용적, 3개 SW 간)",
+   "name": "ICC (총 두개내 용적, NeuroQuant·FreeSurfer 대비)",
    "value": null,
-   "reported_value": "0.93–0.97",
+   "reported_value": "0.93–0.96",
    "unit": "as_reported",
-   "sample": "독립 비교 연구 78명 (정상·경도인지장애·알츠하이머), FreeSurfer·NeuroQuant와 부피 측정 일치도 비교. 담창구는 일치도 낮음",
-   "condition": "독립 비교 연구 78명 (정상·경도인지장애·알츠하이머), FreeSurfer·NeuroQuant와 부피 측정 일치도 비교. 담창구는 일치도 낮음",
+   "sample": "독립 비교 연구 78명 (정상·경도인지장애·알츠하이머), FreeSurfer·NeuroQuant와 부피 측정 일치도 비교. 담창구와 해마는 NeuroQuant와의 일치도가 낮음",
+   "condition": "독립 비교 연구 78명 (정상·경도인지장애·알츠하이머), FreeSurfer·NeuroQuant와 부피 측정 일치도 비교. 담창구와 해마는 NeuroQuant와의 일치도가 낮음",
    "product_version": "연구 사용 버전 확인 필요",
    "integrated_version": "연동 버전 확인 필요",
    "source_id": "src_08d7cac9444c022c",
@@ -7183,15 +7166,15 @@
    "uncertainty": null,
    "source_locator": "https://doi.org/10.3390/medicina60050727"
   },
-  "metric_d24a10429dc287d9": {
-   "id": "metric_d24a10429dc287d9",
+  "metric_4277e405f810b5a9": {
+   "id": "metric_4277e405f810b5a9",
    "product_id": "820",
    "name": "AUROC (우)",
    "value": 0.976,
    "reported_value": "0.976",
    "unit": "ratio",
-   "sample": "나이그로좀 과신호 평가, 검증 237명 (파킨슨병 168명)",
-   "condition": "나이그로좀 과신호 평가, 검증 237명 (파킨슨병 168명)",
+   "sample": "Heuron IPD, 나이그로좀 과신호 평가, 검증 237명 (파킨슨병 168명)",
+   "condition": "Heuron IPD, 나이그로좀 과신호 평가, 검증 237명 (파킨슨병 168명)",
    "product_version": "연구 사용 버전 확인 필요",
    "integrated_version": "연동 버전 확인 필요",
    "source_id": "src_eff9274e5b43bf93",
@@ -7200,15 +7183,15 @@
    "uncertainty": null,
    "source_locator": "https://doi.org/10.3174/ajnr.a8585"
   },
-  "metric_6dc50df947d55e28": {
-   "id": "metric_6dc50df947d55e28",
+  "metric_02512da78e7b8ee9": {
+   "id": "metric_02512da78e7b8ee9",
    "product_id": "820",
    "name": "AUROC (좌)",
    "value": 0.967,
    "reported_value": "0.967",
    "unit": "ratio",
-   "sample": "나이그로좀 과신호 평가, 검증 237명 (파킨슨병 168명)",
-   "condition": "나이그로좀 과신호 평가, 검증 237명 (파킨슨병 168명)",
+   "sample": "Heuron IPD, 나이그로좀 과신호 평가, 검증 237명 (파킨슨병 168명)",
+   "condition": "Heuron IPD, 나이그로좀 과신호 평가, 검증 237명 (파킨슨병 168명)",
    "product_version": "연구 사용 버전 확인 필요",
    "integrated_version": "연동 버전 확인 필요",
    "source_id": "src_eff9274e5b43bf93",
@@ -7234,15 +7217,15 @@
    "uncertainty": null,
    "source_locator": "https://doi.org/10.3389/fnagi.2024.1425095"
   },
-  "metric_30505335ebd6fcbc": {
-   "id": "metric_30505335ebd6fcbc",
+  "metric_a27071a9f83b66e6": {
+   "id": "metric_a27071a9f83b66e6",
    "product_id": "820",
    "name": "AUROC",
    "value": 0.976,
    "reported_value": "0.976",
    "unit": "ratio",
-   "sample": "나이그로좀 과신호 평가, 검증 237명 (파킨슨병 168명)",
-   "condition": "나이그로좀 과신호 평가, 검증 237명 (파킨슨병 168명)",
+   "sample": "Heuron IPD, 나이그로좀 과신호 평가, 검증 237명 (파킨슨병 168명)",
+   "condition": "Heuron IPD, 나이그로좀 과신호 평가, 검증 237명 (파킨슨병 168명)",
    "product_version": "연구 사용 버전 확인 필요",
    "integrated_version": "연동 버전 확인 필요",
    "source_id": "src_eff9274e5b43bf93",
@@ -7251,15 +7234,15 @@
    "uncertainty": null,
    "source_locator": "https://doi.org/10.3174/ajnr.a8585"
   },
-  "metric_ef36a3c197f6727a": {
-   "id": "metric_ef36a3c197f6727a",
+  "metric_1a9bfe1bedbcde2e": {
+   "id": "metric_1a9bfe1bedbcde2e",
    "product_id": "820",
    "name": "AUROC",
    "value": 0.967,
    "reported_value": "0.967",
    "unit": "ratio",
-   "sample": "나이그로좀 과신호 평가, 검증 237명 (파킨슨병 168명)",
-   "condition": "나이그로좀 과신호 평가, 검증 237명 (파킨슨병 168명)",
+   "sample": "Heuron IPD, 나이그로좀 과신호 평가, 검증 237명 (파킨슨병 168명)",
+   "condition": "Heuron IPD, 나이그로좀 과신호 평가, 검증 237명 (파킨슨병 168명)",
    "product_version": "연구 사용 버전 확인 필요",
    "integrated_version": "연동 버전 확인 필요",
    "source_id": "src_eff9274e5b43bf93",
@@ -7268,15 +7251,15 @@
    "uncertainty": null,
    "source_locator": "https://doi.org/10.3174/ajnr.a8585"
   },
-  "metric_3ff21c2d216be3ea": {
-   "id": "metric_3ff21c2d216be3ea",
+  "metric_2ddde98cd53b5bfa": {
+   "id": "metric_2ddde98cd53b5bfa",
    "product_id": "137",
    "name": "AUROC",
    "value": 0.858,
    "reported_value": "0.858",
    "unit": "ratio",
-   "sample": "식약처 허가 임상 872건 (제조사 공개 자료)",
-   "condition": "식약처 허가 임상 872건 (제조사 공개 자료)",
+   "sample": "뇌동맥류 허가용 시험 872건 (제조사 공개, 시험 제품명 미표기)",
+   "condition": "뇌동맥류 허가용 시험 872건 (제조사 공개, 시험 제품명 미표기)",
    "product_version": "연구 사용 버전 확인 필요",
    "integrated_version": "연동 버전 확인 필요",
    "source_id": "src_d27563f414726343",
@@ -7285,15 +7268,15 @@
    "uncertainty": "원문·제품 대응 확인 필요",
    "source_locator": "https://www.purple-ai.co"
   },
-  "metric_9b37cb5f3336fa47": {
-   "id": "metric_9b37cb5f3336fa47",
+  "metric_6837867a889b4d4d": {
+   "id": "metric_6837867a889b4d4d",
    "product_id": "137",
    "name": "민감도 (10mm 이상)",
    "value": 100.0,
    "reported_value": "100%",
    "unit": "percent",
-   "sample": "식약처 허가 임상 872건 (제조사 공개 자료)",
-   "condition": "식약처 허가 임상 872건 (제조사 공개 자료)",
+   "sample": "뇌동맥류 허가용 시험 872건 (제조사 공개, 시험 제품명 미표기)",
+   "condition": "뇌동맥류 허가용 시험 872건 (제조사 공개, 시험 제품명 미표기)",
    "product_version": "연구 사용 버전 확인 필요",
    "integrated_version": "연동 버전 확인 필요",
    "source_id": "src_d27563f414726343",
@@ -7302,15 +7285,15 @@
    "uncertainty": "원문·제품 대응 확인 필요",
    "source_locator": "https://www.purple-ai.co"
   },
-  "metric_a5c0ccfec6b44c10": {
-   "id": "metric_a5c0ccfec6b44c10",
+  "metric_c820c4c9f69710d4": {
+   "id": "metric_c820c4c9f69710d4",
    "product_id": "137",
    "name": "민감도 (3mm 미만)",
    "value": 74.6,
    "reported_value": "74.6%",
    "unit": "percent",
-   "sample": "식약처 허가 임상 872건 (제조사 공개 자료)",
-   "condition": "식약처 허가 임상 872건 (제조사 공개 자료)",
+   "sample": "뇌동맥류 허가용 시험 872건 (제조사 공개, 시험 제품명 미표기)",
+   "condition": "뇌동맥류 허가용 시험 872건 (제조사 공개, 시험 제품명 미표기)",
    "product_version": "연구 사용 버전 확인 필요",
    "integrated_version": "연동 버전 확인 필요",
    "source_id": "src_d27563f414726343",
@@ -7319,15 +7302,49 @@
    "uncertainty": "원문·제품 대응 확인 필요",
    "source_locator": "https://www.purple-ai.co"
   },
-  "metric_58cbcef8bb89f9ef": {
-   "id": "metric_58cbcef8bb89f9ef",
+  "metric_2fbdd51551d8cfa8": {
+   "id": "metric_2fbdd51551d8cfa8",
+   "product_id": "137",
+   "name": "민감도 (허가 문서)",
+   "value": null,
+   "reported_value": "80.61% 이상",
+   "unit": "percent",
+   "sample": "임상적 성능시험 결과 (표본수·판정 단위·AI 단독 여부 미기재)",
+   "condition": "임상적 성능시험 결과 (표본수·판정 단위·AI 단독 여부 미기재)",
+   "product_version": "연구 사용 버전 확인 필요",
+   "integrated_version": "연동 버전 확인 필요",
+   "source_id": "src_b011d79704a82945",
+   "primary": true,
+   "status": "reported",
+   "uncertainty": null,
+   "source_locator": "mfds/docs/137_D_w.pdf"
+  },
+  "metric_89f99041ac2bb729": {
+   "id": "metric_89f99041ac2bb729",
+   "product_id": "137",
+   "name": "특이도 (허가 문서)",
+   "value": 81.67,
+   "reported_value": "81.67%",
+   "unit": "percent",
+   "sample": "임상적 성능시험 결과 (표본수·판정 단위·AI 단독 여부 미기재)",
+   "condition": "임상적 성능시험 결과 (표본수·판정 단위·AI 단독 여부 미기재)",
+   "product_version": "연구 사용 버전 확인 필요",
+   "integrated_version": "연동 버전 확인 필요",
+   "source_id": "src_b011d79704a82945",
+   "primary": true,
+   "status": "reported",
+   "uncertainty": null,
+   "source_locator": "mfds/docs/137_D_w.pdf"
+  },
+  "metric_62cd25e55bd3df40": {
+   "id": "metric_62cd25e55bd3df40",
    "product_id": "456",
    "name": "AUROC",
    "value": 0.814,
    "reported_value": "0.814",
    "unit": "ratio",
-   "sample": "단독 성능, 외부 검증 1,400명",
-   "condition": "단독 성능, 외부 검증 1,400명",
+   "sample": "AI 단독, 판독자 시험 917명 (개발 참여 병원 2곳의 다른 시기 자료)",
+   "condition": "AI 단독, 판독자 시험 917명 (개발 참여 병원 2곳의 다른 시기 자료)",
    "product_version": "연구 사용 버전 확인 필요",
    "integrated_version": "연동 버전 확인 필요",
    "source_id": "src_737aef96250e453d",
@@ -7336,15 +7353,15 @@
    "uncertainty": null,
    "source_locator": "https://doi.org/10.1038/s41598-026-55530-9"
   },
-  "metric_01560b88e1f620b3": {
-   "id": "metric_01560b88e1f620b3",
+  "metric_aaadcd9273ad1279": {
+   "id": "metric_aaadcd9273ad1279",
    "product_id": "456",
    "name": "민감도",
    "value": 75.8,
    "reported_value": "75.8%",
    "unit": "percent",
-   "sample": "단독 성능, 외부 검증 1,400명",
-   "condition": "단독 성능, 외부 검증 1,400명",
+   "sample": "AI 단독, 판독자 시험 917명 (개발 참여 병원 2곳의 다른 시기 자료)",
+   "condition": "AI 단독, 판독자 시험 917명 (개발 참여 병원 2곳의 다른 시기 자료)",
    "product_version": "연구 사용 버전 확인 필요",
    "integrated_version": "연동 버전 확인 필요",
    "source_id": "src_737aef96250e453d",
@@ -7353,15 +7370,15 @@
    "uncertainty": null,
    "source_locator": "https://doi.org/10.1038/s41598-026-55530-9"
   },
-  "metric_103e126fdda7b454": {
-   "id": "metric_103e126fdda7b454",
+  "metric_76c8d21665f1cdde": {
+   "id": "metric_76c8d21665f1cdde",
    "product_id": "456",
    "name": "특이도",
    "value": 72.6,
    "reported_value": "72.6%",
    "unit": "percent",
-   "sample": "단독 성능, 외부 검증 1,400명",
-   "condition": "단독 성능, 외부 검증 1,400명",
+   "sample": "AI 단독, 판독자 시험 917명 (개발 참여 병원 2곳의 다른 시기 자료)",
+   "condition": "AI 단독, 판독자 시험 917명 (개발 참여 병원 2곳의 다른 시기 자료)",
    "product_version": "연구 사용 버전 확인 필요",
    "integrated_version": "연동 버전 확인 필요",
    "source_id": "src_737aef96250e453d",
@@ -7370,15 +7387,15 @@
    "uncertainty": null,
    "source_locator": "https://doi.org/10.1038/s41598-026-55530-9"
   },
-  "metric_d0ece08427cd2865": {
-   "id": "metric_d0ece08427cd2865",
+  "metric_4a24145b6537b058": {
+   "id": "metric_4a24145b6537b058",
    "product_id": "456",
    "name": "F1-score",
    "value": 0.741,
    "reported_value": "0.741",
    "unit": "as_reported",
-   "sample": "단독 성능, 외부 검증 1,400명",
-   "condition": "단독 성능, 외부 검증 1,400명",
+   "sample": "AI 단독, 외부 검증 1,400명 (4개 기관)",
+   "condition": "AI 단독, 외부 검증 1,400명 (4개 기관)",
    "product_version": "연구 사용 버전 확인 필요",
    "integrated_version": "연동 버전 확인 필요",
    "source_id": "src_737aef96250e453d",
@@ -7608,73 +7625,56 @@
    "uncertainty": null,
    "source_locator": "hta/NECA_PV-2023-10.pdf#page=19"
   },
-  "metric_44b2723abc51f06a": {
-   "id": "metric_44b2723abc51f06a",
+  "metric_83e1504c0e3f0913": {
+   "id": "metric_83e1504c0e3f0913",
    "product_id": "531",
    "name": "AUROC",
-   "value": 0.93,
-   "reported_value": "0.93",
+   "value": null,
+   "reported_value": "0.948~0.986",
    "unit": "ratio",
-   "sample": "다기관 전향 임상 평가, 4개 질환 평균 (원문 Table 1)",
-   "condition": "다기관 전향 임상 평가, 4개 질환 평균 (원문 Table 1)",
+   "sample": "허가 문서에 적힌 임상시험의 질환별 성능 (4개 질환)",
+   "condition": "허가 문서에 적힌 임상시험의 질환별 성능 (4개 질환)",
    "product_version": "연구 사용 버전 확인 필요",
    "integrated_version": "연동 버전 확인 필요",
-   "source_id": "src_d91ceeeee5e9acbc",
+   "source_id": "src_7df91f11fe13e5f2",
    "primary": true,
    "status": "reported",
    "uncertainty": null,
-   "source_locator": "https://doi.org/10.1609/aaai.v40i47.41470"
+   "source_locator": "mfds/docs/531_D_w.pdf"
   },
-  "metric_6e4b8cc8cf5bb8b7": {
-   "id": "metric_6e4b8cc8cf5bb8b7",
+  "metric_98b2709ccc6717c6": {
+   "id": "metric_98b2709ccc6717c6",
    "product_id": "531",
    "name": "민감도",
-   "value": 89.0,
-   "reported_value": "89%",
+   "value": null,
+   "reported_value": "86.2~95.2%",
    "unit": "percent",
-   "sample": "다기관 전향 임상 평가, 4개 질환 평균 (원문 Table 1)",
-   "condition": "다기관 전향 임상 평가, 4개 질환 평균 (원문 Table 1)",
+   "sample": "허가 문서에 적힌 임상시험의 질환별 성능 (4개 질환)",
+   "condition": "허가 문서에 적힌 임상시험의 질환별 성능 (4개 질환)",
    "product_version": "연구 사용 버전 확인 필요",
    "integrated_version": "연동 버전 확인 필요",
-   "source_id": "src_d91ceeeee5e9acbc",
+   "source_id": "src_7df91f11fe13e5f2",
    "primary": true,
    "status": "reported",
    "uncertainty": null,
-   "source_locator": "https://doi.org/10.1609/aaai.v40i47.41470"
+   "source_locator": "mfds/docs/531_D_w.pdf"
   },
-  "metric_1f0754af6e46cf20": {
-   "id": "metric_1f0754af6e46cf20",
+  "metric_e6e473ce4157df0f": {
+   "id": "metric_e6e473ce4157df0f",
    "product_id": "531",
-   "name": "특이도",
-   "value": 87.0,
-   "reported_value": "87%",
+   "name": "특이도 (정상)",
+   "value": 90.9,
+   "reported_value": "90.9%",
    "unit": "percent",
-   "sample": "다기관 전향 임상 평가, 4개 질환 평균 (원문 Table 1)",
-   "condition": "다기관 전향 임상 평가, 4개 질환 평균 (원문 Table 1)",
+   "sample": "허가 문서에 적힌 임상시험의 질환별 성능 (4개 질환)",
+   "condition": "허가 문서에 적힌 임상시험의 질환별 성능 (4개 질환)",
    "product_version": "연구 사용 버전 확인 필요",
    "integrated_version": "연동 버전 확인 필요",
-   "source_id": "src_d91ceeeee5e9acbc",
+   "source_id": "src_7df91f11fe13e5f2",
    "primary": true,
    "status": "reported",
    "uncertainty": null,
-   "source_locator": "https://doi.org/10.1609/aaai.v40i47.41470"
-  },
-  "metric_bfec0e0c0380ecaf": {
-   "id": "metric_bfec0e0c0380ecaf",
-   "product_id": "531",
-   "name": "정확도",
-   "value": 88.0,
-   "reported_value": "88%",
-   "unit": "percent",
-   "sample": "다기관 전향 임상 평가, 4개 질환 평균 (원문 Table 1)",
-   "condition": "다기관 전향 임상 평가, 4개 질환 평균 (원문 Table 1)",
-   "product_version": "연구 사용 버전 확인 필요",
-   "integrated_version": "연동 버전 확인 필요",
-   "source_id": "src_d91ceeeee5e9acbc",
-   "primary": true,
-   "status": "reported",
-   "uncertainty": null,
-   "source_locator": "https://doi.org/10.1609/aaai.v40i47.41470"
+   "source_locator": "mfds/docs/531_D_w.pdf"
   },
   "metric_b27b67a74524c7cb": {
    "id": "metric_b27b67a74524c7cb",
@@ -7727,15 +7727,15 @@
    "uncertainty": null,
    "source_locator": "https://doi.org/10.1038/s41598-022-05282-z"
   },
-  "metric_89ac09dad95218fb": {
-   "id": "metric_89ac09dad95218fb",
+  "metric_f0b2c9167250a49e": {
+   "id": "metric_f0b2c9167250a49e",
    "product_id": "893",
    "name": "정확도",
    "value": 97.4,
    "reported_value": "97.4%",
    "unit": "percent",
-   "sample": "AI 단독 판정, 고관절 초음파 38장 (환자 28명, 화질 7점 이상)",
-   "condition": "AI 단독 판정, 고관절 초음파 38장 (환자 28명, 화질 7점 이상)",
+   "sample": "AI 단독 판정, 화질 7점 이상 고관절 초음파 (영상 수는 원문에 없음). 연구에 쓰인 소프트웨어의 버전 미기재",
+   "condition": "AI 단독 판정, 화질 7점 이상 고관절 초음파 (영상 수는 원문에 없음). 연구에 쓰인 소프트웨어의 버전 미기재",
    "product_version": "연구 사용 버전 확인 필요",
    "integrated_version": "연동 버전 확인 필요",
    "source_id": "src_1f23fc6dc68a9efb",
@@ -7744,15 +7744,15 @@
    "uncertainty": null,
    "source_locator": "https://doi.org/10.3390/diagnostics16193093"
   },
-  "metric_a52e8462057be8a1": {
-   "id": "metric_a52e8462057be8a1",
+  "metric_56350c36e2f1d84e": {
+   "id": "metric_56350c36e2f1d84e",
    "product_id": "893",
    "name": "민감도",
    "value": 92.9,
    "reported_value": "92.9%",
    "unit": "percent",
-   "sample": "AI 단독 판정, 고관절 초음파 38장 (환자 28명, 화질 7점 이상)",
-   "condition": "AI 단독 판정, 고관절 초음파 38장 (환자 28명, 화질 7점 이상)",
+   "sample": "AI 단독 판정, 화질 7점 이상 고관절 초음파 (영상 수는 원문에 없음). 연구에 쓰인 소프트웨어의 버전 미기재",
+   "condition": "AI 단독 판정, 화질 7점 이상 고관절 초음파 (영상 수는 원문에 없음). 연구에 쓰인 소프트웨어의 버전 미기재",
    "product_version": "연구 사용 버전 확인 필요",
    "integrated_version": "연동 버전 확인 필요",
    "source_id": "src_1f23fc6dc68a9efb",
@@ -7761,15 +7761,15 @@
    "uncertainty": null,
    "source_locator": "https://doi.org/10.3390/diagnostics16193093"
   },
-  "metric_49685971ded91a32": {
-   "id": "metric_49685971ded91a32",
+  "metric_1e190e2cd8268ea4": {
+   "id": "metric_1e190e2cd8268ea4",
    "product_id": "893",
    "name": "특이도",
    "value": 100.0,
    "reported_value": "100%",
    "unit": "percent",
-   "sample": "AI 단독 판정, 고관절 초음파 38장 (환자 28명, 화질 7점 이상)",
-   "condition": "AI 단독 판정, 고관절 초음파 38장 (환자 28명, 화질 7점 이상)",
+   "sample": "AI 단독 판정, 화질 7점 이상 고관절 초음파 (영상 수는 원문에 없음). 연구에 쓰인 소프트웨어의 버전 미기재",
+   "condition": "AI 단독 판정, 화질 7점 이상 고관절 초음파 (영상 수는 원문에 없음). 연구에 쓰인 소프트웨어의 버전 미기재",
    "product_version": "연구 사용 버전 확인 필요",
    "integrated_version": "연동 버전 확인 필요",
    "source_id": "src_1f23fc6dc68a9efb",
@@ -9058,6 +9058,12 @@
    "label": "AI in the Identification of Lung Contusions Through Chest Radiological Examination in Blunt Thoracic Trauma",
    "availability": "linked"
   },
+  "src_d6930994fc88c5ad": {
+   "id": "src_d6930994fc88c5ad",
+   "url": "mfds/docs/768_D_w.pdf#page=3",
+   "label": "식약처 허가사항 공개본",
+   "availability": "linked"
+  },
   "src_0c3f362e4f95cba3": {
    "id": "src_0c3f362e4f95cba3",
    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10138086/",
@@ -10072,22 +10078,22 @@
    "label": "딥카디오 공식 보도자료 (원출처: 메디게이트뉴스)",
    "availability": "linked"
   },
-  "src_901a37cf7d88219f": {
-   "id": "src_901a37cf7d88219f",
-   "url": "https://www.medigatenews.com/news/1281593610",
-   "label": "보도",
+  "src_abbf2b54749430b3": {
+   "id": "src_abbf2b54749430b3",
+   "url": "mfds/docs/1_D_w.pdf",
+   "label": "식약처 허가사항 공개본",
    "availability": "linked"
-  },
-  "src_dc4e559ff0a85d5e": {
-   "id": "src_dc4e559ff0a85d5e",
-   "url": null,
-   "label": "제조사 제품 특장점 자료",
-   "availability": "needs_review"
   },
   "src_bab50bb7b38b4b44": {
    "id": "src_bab50bb7b38b4b44",
    "url": "https://hta.neca.re.kr/evlprstservice/common/nmdltchevlpstpPrstList.do?searchType=title&searchKeyword=%EC%A2%8C%EC%8B%AC%EC%8B%A4%EC%88%98%EC%B6%95%EA%B8%B0%EB%8A%A5%EB%B6%80%EC%A0%84",
    "label": "한국보건의료연구원 '평가 유예 신의료기술 현황' 상세 (2026-12-16 조회)",
+   "availability": "linked"
+  },
+  "src_d477ee4cc8d8fdda": {
+   "id": "src_d477ee4cc8d8fdda",
+   "url": "mfds/docs/1_D_u.pdf",
+   "label": "식약처 허가사항 공개본",
    "availability": "linked"
   },
   "src_a6e0bed809e59942": {
@@ -10354,6 +10360,12 @@
    "label": "식약처 허가 임상",
    "availability": "linked"
   },
+  "src_b011d79704a82945": {
+   "id": "src_b011d79704a82945",
+   "url": "mfds/docs/137_D_w.pdf",
+   "label": "식약처 허가사항 공개본",
+   "availability": "linked"
+  },
   "src_fff5f22db32bfea8": {
    "id": "src_fff5f22db32bfea8",
    "url": "https://www.purple-ai.co/solutions/cta-aneurysm",
@@ -10502,6 +10514,12 @@
    "id": "src_39b612097a7496dc",
    "url": "https://doi.org/10.1109/mlsp68619.2026.11772568",
    "label": "IEEE International Workshop on Machine Learning for Signal Processing (MLSP 2026)",
+   "availability": "linked"
+  },
+  "src_7df91f11fe13e5f2": {
+   "id": "src_7df91f11fe13e5f2",
+   "url": "mfds/docs/531_D_w.pdf",
+   "label": "식약처 허가사항 공개본",
    "availability": "linked"
   },
   "src_db5bf1e1690c0488": {
@@ -10752,29 +10770,19 @@
    "study_id": "study_5b90803afc189e44"
   },
   {
-   "product_id": "1",
+   "product_id": "137",
    "issue": "metric source/product linkage requires review",
-   "metric_id": "metric_50b58be5fb4075f8"
-  },
-  {
-   "product_id": "1",
-   "issue": "metric source/product linkage requires review",
-   "metric_id": "metric_babdb108c8082176"
+   "metric_id": "metric_2ddde98cd53b5bfa"
   },
   {
    "product_id": "137",
    "issue": "metric source/product linkage requires review",
-   "metric_id": "metric_3ff21c2d216be3ea"
+   "metric_id": "metric_6837867a889b4d4d"
   },
   {
    "product_id": "137",
    "issue": "metric source/product linkage requires review",
-   "metric_id": "metric_9b37cb5f3336fa47"
-  },
-  {
-   "product_id": "137",
-   "issue": "metric source/product linkage requires review",
-   "metric_id": "metric_a5c0ccfec6b44c10"
+   "metric_id": "metric_c820c4c9f69710d4"
   }
  ]
 }

@@ -43,7 +43,7 @@ products:
     product: AVIEW LCS
     vendor: 코어라인소프트
     category: 흉부
-    general: {input_data: 흉부 CT, body_part: 폐, disease: "폐결절, 폐암", task: "결절 검출, 크기·상태 측정, Lung-RADS 분류"}
+    general: {input_data: 흉부 CT, body_part: 폐, disease: "폐결절, 폐암", task: "Lung-RADS 분류, 악성 의심 표시 (결절 검출은 AVIEW LungCAD 연동)"}
     regulatory: {kr_status: 평가유예 신의료기술 고시 확인, mfds: null, ce: null, fda: null}
     evidence: {papers: null, hair_url: null}
     technical: {input_format: null, output: "결절 수·크기·상태, Lung-RADS", output_format: null, processing_time: null, population: null}
@@ -101,7 +101,7 @@ products:
     aka: "Medical Insight-CTA Aneurysm"
     vendor: 퍼플에이아이
     category: 신경
-    general: {input_data: "뇌 CT, CTA, 뇌CTA 영상", body_part: null, disease: 뇌동맥류, task: 비파열 뇌동맥류 검출·위치 표시}
+    general: {input_data: "뇌 CTA 영상", body_part: null, disease: 뇌동맥류, task: 뇌동맥류 검출·위치 표시}
     regulatory: {kr_status: 인허가, mfds: null, ce: null, fda: null}
     evidence: {papers: null, hair_url: null}
     technical: {input_format: null, output: null, output_format: null, processing_time: null, population: null}
@@ -158,7 +158,7 @@ products:
     product: Pine-DXC
     vendor: 신라시스템
     category: 근골격
-    general: {input_data: 골 X-ray, body_part: 척추, disease: 척추측만증, task: "Cobb's angle 자동 계산, Risser grade 자동 측정"}
+    general: {input_data: 골 X-ray, body_part: 척추, disease: 척추측만증, task: "Cobb's angle 자동 분석"}
     regulatory: {kr_status: 인허가, mfds: 2등급, ce: null, fda: null}
     evidence: {papers: null, hair_url: null}
     technical: {input_format: null, output: "Cobb's angle, Risser grade, 시각화 결과", output_format: null, processing_time: 평균 1.09초, population: null}
@@ -214,7 +214,7 @@ products:
     aka: "The A DDH"
     vendor: 엠에이아이티
     category: 근골격
-    general: {input_data: 근골격계 초음파, body_part: 고관절, disease: 발달성 고관절 이형성증(DDH), task: 영아 고관절 초음파 선별 분석}
+    general: {input_data: 근골격계 초음파, body_part: 고관절, disease: 발달성 고관절 이형성증(DDH), task: 영아 고관절 초음파 각도 측정}
     regulatory: {kr_status: 인허가, mfds: null, ce: null, fda: null}
     evidence: {papers: null, hair_url: null}
     technical: {input_format: null, output: null, output_format: null, processing_time: null, population: 영아}

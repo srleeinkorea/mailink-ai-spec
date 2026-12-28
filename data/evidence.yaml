@@ -11,7 +11,7 @@
 
 "768":
   technical:
-    output: "흉부 주요 이상 소견 11종 + 결핵 위치 표시, 소견별 abnormality score(0~100)"
+    output: "흉부 주요 이상 소견 10종의 위치 표시, 소견별 이상 점수(0~100). 결핵 점수는 선택 기능"
     population: 4세 이상
     key_features: ["이상 소견 위치 표시(히트맵·윤곽)", "소견별 확률 점수", "정상 판별(normal flagging) 엔진"]
   evidence:
@@ -54,10 +54,10 @@
     key_features: ["비조영 CT 관상동맥 석회 자동 분할", "칼슘 점수·위험 범주 산출"]
   evidence:
     level: B
-    headline: "기준 판독 대비 ICC 0.982 (1.5mm) / 0.969 (3mm), 844명"
+    headline: "수동 계측 대비 ICC 0.992 (95% CI 0.991~0.993), 암 환자 913명의 흉부 CT"
     studies:
       - {title: "슬라이스 두께별 자동 CAC 점수 일치도", venue: 연세대 학위논문, year: 2023, n: "844명", design: 단일기관 후향, result: "ICC 0.982 (1.5mm), 0.969 (3mm). 1.5mm에서 범주 일치도는 낮음", url: "https://ir.ymlib.yonsei.ac.kr/bitstream/22282913/196026/1/T202304384.pdf"}
-      - {title: "SPECT-MPI 감쇠보정 CT에서 딥러닝 CAC 점수", venue: Journal of Nuclear Cardiology, year: 2022, n: "112스캔(56명)", design: "외부(유럽) 후향", result: "점수 일치도 0.986, 위험 범주 일치도 0.977, 재분류 3.6%", url: "https://link.springer.com/article/10.1007/s12350-022-02940-7"}
+      - {title: "SPECT-MPI 감쇠보정 CT에서 딥러닝 CAC 점수", venue: Journal of Nuclear Cardiology, year: 2022, n: "112스캔(56명)", design: "전향 등록 · 스위스 단일기관 · 심전도 유발 CT", result: "점수 일치도 0.986, 위험 범주 일치도 0.977, 재분류 3.6%", url: "https://link.springer.com/article/10.1007/s12350-022-02940-7"}
 
 "820":
   technical:
@@ -80,7 +80,7 @@
     level: B
     headline: "독립 비교 연구(Medicina 2024, 78명): FreeSurfer·NeuroQuant와 대부분 뇌 영역 부피 일치도 높음, 다만 소프트웨어 간 체계적 차이 있음"
     studies:
-      - {title: "Comparison of Inter-Method Agreement and Reliability for Automatic Brain Volumetry Using Three Different Clinically Available Software Packages", venue: "Medicina (Kaunas)", year: 2024, doi: "10.3390/medicina60050727", pmid: "38792912", design: "후향 · 단일기관 · 독립 연구진 (이해상충 없음 명시)", n: "78명 (정상 21 · 경도인지장애 24 · 알츠하이머 33), 3D T1 MRI", result: "Heuron AD·FreeSurfer·NeuroQuant 세 소프트웨어의 뇌 부피 측정 일치도: 양측 담창구를 제외한 대부분 영역에서 ICC 상당~거의 완전 일치(총 두개내 용적 ICC 0.93~0.97). 그러나 대부분 영역에서 평균값 차이가 유의했고 체계적 편향이 있어 소프트웨어끼리 수치를 그대로 바꿔 쓰기 어려움", url: "https://doi.org/10.3390/medicina60050727", independent: true}
+      - {title: "Comparison of Inter-Method Agreement and Reliability for Automatic Brain Volumetry Using Three Different Clinically Available Software Packages", venue: "Medicina (Kaunas)", year: 2024, doi: "10.3390/medicina60050727", pmid: "38792912", design: "후향 · 단일기관 · 독립 연구진 (이해상충 없음 명시, 데모 제공·휴런 직원 기술 자문)", n: "78명 (정상 21 · 경도인지장애 24 · 알츠하이머 33), 3D T1 MRI", result: "Heuron AD·FreeSurfer·NeuroQuant 세 소프트웨어의 뇌 부피 측정 일치도: 양측 담창구를 제외한 대부분 영역에서 ICC 상당~거의 완전 일치(총 두개내 용적 ICC 0.93~0.97). 그러나 대부분 영역에서 평균값 차이가 유의했고 체계적 편향이 있어 소프트웨어끼리 수치를 그대로 바꿔 쓰기 어려움", url: "https://doi.org/10.3390/medicina60050727", independent: true}
       - {title: "퇴행성 뇌질환 정량분석 AI SCIE 논문 게재 (보도: Heuron Brain PET 관련, Heuron AD 아님)", venue: 보도자료, year: 2023, design: 미확인, result: "보도된 논문(Sci Rep 2023, PMOD와 Heuron 아밀로이드 정량 비교)은 PET 제품 연구로 Heuron AD 근거 아님", url: "https://www.asiae.co.kr/en/article/2023062809155074714", vendor: true}
       - {title: "싱가포르 국립대병원 공동연구 (정상·경도인지장애·알츠하이머 판별)", venue: 진행 중, year: null, design: 외부 검증 연구, result: 진행 중, url: "https://www.dailymedi.com/news/news_view.php?wr_id=911911", vendor: true}
 
@@ -97,16 +97,16 @@
       - {title: "FDA 510(k) 성능 시험 (K240353)", venue: FDA 510(k) Summary, year: 2024, n: "394건 (양성 198, 음성 196), 미국 13개 기관", design: 후향 · 신경영상의학 전문의 기준, result: "민감도 95.45%, 특이도 98.47%, AUC 0.9864", url: "https://www.accessdata.fda.gov/cdrh_docs/pdf24/K240353.pdf"}
 
 "137":
-  regulatory: {mfds: "3등급 (2025-08 허가)"}
+  regulatory: {mfds: "3등급 (2025-07-29 허가)"}
   technical:
     input_format: 뇌 CT 혈관조영(CTA)
     output: 뇌동맥류 의심 부위 위치 표시
     key_features: ["CTA 뇌동맥류 자동 검출", "3mm 미만 소형 동맥류 검출"]
   evidence:
     level: B
-    headline: "의료진 민감도 10%p 이상 향상, 3mm 미만 동맥류 +18%p"
+    headline: "AI 보조 시 의료진 민감도 10%p 이상 개선 가능, 3mm 미만에서 AI가 의료진보다 약 18%p 높음 (언론 보도)"
     studies:
-      - {title: "뇌동맥류 AI 확증 임상시험 (서울대병원·아주대병원)", venue: 식약처 허가 임상, year: 2025, design: "다기관 · AI 보조 판독 비교", result: "의료진 민감도 10%p 이상 향상, 3mm 미만 소형 동맥류 약 18%p 향상", url: "https://www.asiae.co.kr/en/article/2025081908084828169", vendor: true}
+      - {title: "뇌동맥류 AI 확증 임상시험 (서울대병원·아주대병원)", venue: 식약처 허가 임상, year: 2025, design: "다기관 · AI 보조 판독 비교", result: "AI 보조 시 의료진 민감도 10%p 이상 개선 가능, 3mm 미만에서 AI 민감도가 의료진보다 약 18%p 높음 (언론 보도)", url: "https://www.asiae.co.kr/en/article/2025081908084828169", vendor: true}
 
 "456":
   technical:
@@ -126,7 +126,7 @@
     key_features: ["유방 초음파 실시간 병변 분석", "악성 가능성 점수", "BI-RADS 제시"]
   evidence:
     level: B
-    headline: "판독의 15명·1,000영상 연구: 비전문 판독의 민감도·정확도 향상"
+    headline: "판독자 15명·영상 1,000장 연구: 평균 민감도·정확도는 향상, 특이도는 감소"
     studies:
       - {title: "유방 초음파 AI 보조 판독 연구", venue: Ultrasonography, year: null, n: "1,000영상, 판독의 15명", design: 판독자 연구, result: "비전임 영상의학과 의사 민감도·정확도 유의 향상, 특이도는 감소", url: "https://synapse.koreamed.org/articles/1516096725"}
       - {title: "유방 초음파 AI 파일럿 연구 (연세대)", venue: 연세대 기관저장소, year: null, n: "285영상, 판독의 5명", design: 단일기관 파일럿, result: "세부 수치 미확인", url: "https://ir.ymlib.yonsei.ac.kr/bitstream/22282913/212026/1/92542.pdf"}
@@ -213,9 +213,9 @@
     key_features: ["심전도로 HFrEF 위험 선별", "위험 점수 0~100"]
   evidence:
     level: D
-    headline: "12유도 심전도 기반 좌심실 수축기능 저하 위험 산출 · 검증 수치를 확인할 수 있는 공개 시험 원문 미확보"
+    headline: "허가 문서 기재 성능 AUC 0.85 이상 · 민감도 74% · 특이도 89% (대상자 수·시험 설계 미공개)"
     studies:
-      - {title: "SmartECG-EF 식약처 허가", venue: 보도, year: 2026, design: 허가 임상 (세부 미공개), result: "성능 수치 미공개", url: "https://www.medigatenews.com/news/1281593610", vendor: true}
+      - {title: "SmartECG-EF 식약처 허가", venue: "식약처 허가 문서 (사용 시 주의사항)", year: 2026, design: 허가 임상 (세부 미공개), result: "AUC 0.85 이상, 민감도 74%, 특이도 89%", url: "mfds/docs/1_D_w.pdf"}
 
 "893":
   technical:

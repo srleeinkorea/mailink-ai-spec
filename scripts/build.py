@@ -243,7 +243,7 @@ def main():
              "basis": m.get("basis"), "findings": "10개 소견 (Clinical Radiology 2022, v3.1.2.0 기준 · 제조사 확인 필요)",
              "note": "공개 임상 근거 대부분이 이 버전(또는 그 이전) 기준"},
             {"name": "Lunit INSIGHT CXR4", "version": "v4.0.1", "level": "C", "studies": 0,
-             "metrics": None, "basis": None, "findings": "11개 소견 (제조사 자료 기준)",
+             "metrics": None, "basis": None, "findings": "10개 소견 (식약처 허가 문서 기준)",
              "note": "CXR4 자체의 공개 검증 연구 미확인 → CXR3 근거를 그대로 적용할 수 없음"},
         ]
         p["technical"]["integration"] = "maiLink 연동 완료 (CXR3 v3.1.8 · CXR4 v4.0.1)"

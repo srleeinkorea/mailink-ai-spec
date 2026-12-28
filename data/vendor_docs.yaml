@@ -5,7 +5,7 @@
   set:
     technical:
       processing_time: 약 5~20초 (영상 획득 → 결과 PACS 저장, 제조사 CXR3 요약본 2026-07)
-      population: CXR4 만 4세 이상 (제조사 기준) · CXR3 만 14세 이상 영상으로 임상시험 수행 (사용자 매뉴얼 Rev.2, 2024-06)
+      population: 흉부 질환이 의심되는 만 4세 이상 (식약처 현행 주의사항, CXR3·CXR4 공통) · 혁신의료기술 대상은 만 14세 이상 (보건복지부 고시 제2023-216호)
       output_format: DICOM Secondary Capture · GSPS (PACS 전송). CXR4 정상 판별(Normal Flagging) 결과는 SC 'N' 표시, 정상 판독문은 Basic Text SR·Private tag·HL7 (제조사 CXR4 교육자료 2025-05)
   training_src_add:
   - v: 'CXR3 v3.1.5.0: 공식 학습 데이터 25.4만 장 (관리 데이터 350만 장)'
@@ -40,13 +40,13 @@
 '137':
   set:
     technical:
-      input_format: 뇌 CT 혈관조영(CTA) 영상 (제조사 카탈로그)
+      input_format: 슬라이스 두께 1 mm인 뇌 CTA 원본 영상 (식약처 허가사항)
       deployment: On-premise 또는 Cloud 선택 (제조사 카탈로그)
 '686':
   set:
     technical:
-      input_format: 표준 45° 컬러 안저사진 (양안). 광각·초광각 영상, 화면 캡처본, 초점·노출 불량 영상은 재촬영 권장 (제조사 의료진 설명자료) · DICOM 규약 전송 (ARK BRIDGE 신고 D 제신 26-14호에 상호운용기기로 명시)
-      output: DL-FAS 동맥경화 점수(0~100) · 위험 단계 낮음(40점 이하)/중간(40~70점)/높음(70점 이상) · 경동맥 죽상경화·관상동맥 석회화(CACS 100 이상) 예측 확률 (제조사 의료진 설명자료)
+      input_format: 황반과 시신경유두가 모두 보이는 45° 안저사진, 512×512 픽셀 이상, DICOM·JPEG·PNG (허가 문서). 광각·초광각 영상, 화면 캡처본, 초점·노출 불량 영상은 재촬영 권장 (제조사 의료진 설명자료) · DICOM 규약 전송 (ARK BRIDGE 신고 D 제신 26-14호에 상호운용기기로 명시)
+      output: DL-FAS 점수(0~100) · 경동맥 죽상경화증 위험 높음(50점 이상)/낮음 · 관상동맥 석회화증 위험 높음(60점 이상)/낮음 (허가 문서) · 제조사 의료진 설명자료에는 낮음(40점 이하)/중간(40~70점)/높음(70점 이상) 단계도 있음
       deployment: Web 기반, 안저 영상 DICOM 업로드, PACS 연동 저장 (제조사 카탈로그)
 '293':
   set:
