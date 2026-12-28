@@ -100,3 +100,18 @@ ol.rf{margin:14px 0 0;padding-left:24px;font-size:15px;line-height:1.5}ol.rf li{
 .es.dense.xd .g th{padding-top:8px;font-size:16px}
 .es.xd .mx{font-size:13.5px}
 .es.xd .mx b{font-size:17px}
+/* 논문의 핵심 (Paper 장면, data의 key) */
+.kp{list-style:none;counter-reset:kp;margin:14px 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:0 28px}
+.kp li{counter-increment:kp;position:relative;padding:10px 0 0 34px;border-top:2px solid var(--ai)}
+.kp li::before{content:counter(kp);position:absolute;left:0;top:6px;font-size:26px;font-weight:700;line-height:1.2;color:var(--ait)}
+.kp b{display:block;font-size:17px;line-height:1.35}
+.kp span{display:block;margin-top:3px;font-size:13.5px;line-height:1.45;color:var(--ink2)}
+@media(min-width:801px){
+.bd:has(.kp) h2{font-size:24px;letter-spacing:-.035em;text-wrap:wrap}
+.bd .kpd{margin-top:16px}
+.kpd .fw,.kpd .fw:nth-child(n){height:27px}
+.kpd .mt td{padding:4px 6px 4px 0;font-size:14px}
+.kpd .pr section{margin-top:12px}
+.kpd .pr section p{font-size:14px;line-height:1.5}
+}
+@media(max-width:800px){.kp{grid-template-columns:1fr;gap:14px}}
