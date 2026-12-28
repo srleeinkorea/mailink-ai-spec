@@ -448,6 +448,13 @@ function ktOrigLinks(f,u,label='원문'){
  const a=(h,t)=>`<a href="${esc(h)}" target="_blank" rel="noopener">${t} ↗</a>`;
  return f?.pmcid?a(`https://europepmc.org/article/PMC/${f.pmcid}`,label)+(u?' · '+a(u,'출판사 페이지'):''):u?a(u,label):'';
 }
+/* 주요 결과 표: highlights의 tables. 셀 [AI 없이, AI 보조, 차이, 95% CI 하한, 상한, p] 또는 단일 값 */
+function ktResTable(t){
+ const cell=c=>{if(!Array.isArray(c))return `<b>${esc(c)}</b>`;
+  const [a,b,d,lo,hi,p]=c,sig=/^</.test(p)||+p<.05,zero=+lo<=0&&+hi>=0,n=v=>String(v).replace('-','−');
+  return `<span class="rt-v">${esc(a)} → <b>${esc(b)}%</b></span><span class="rt-d${sig?'':' ns'}">${+d>0?'+':''}${esc(n(d))}%p${sig?'':' · 유의한 차이 없음'}</span><small>95% CI ${esc(n(lo))}~${esc(n(hi))} · p${/^</.test(p)?'':'='}${esc(p)}${sig&&zero?'<br>신뢰구간에 0이 포함되어 해석에 주의':''}</small>`};
+ return `<h5 class="rt-t">${esc(t.t)}</h5><div class="rt-w" tabindex="0" role="region" aria-label="${esc(t.t)}"><table class="rt"><thead><tr>${t.head.map(h=>`<th scope="col">${esc(h)}</th>`).join('')}</tr></thead><tbody>${t.rows.map(([l,s,...C])=>`<tr><th scope="row">${esc(l)}${s?`<small>${esc(s)}</small>`:''}</th>${C.map((c,i)=>`<td data-l="${esc(t.head[i+1])}">${cell(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div><p class="rvs">출처: ${esc(t.src)} · 소수점 첫째 자리로 반올림해 표시 값의 차이와 0.1%p 다를 수 있음 · CI (Confidence Interval, 신뢰구간)</p>`;
+}
 /* 논문 요약 모달 (index.html openRev에서 호출). 비어 있는 항목은 표시하지 않는다. */
 let KT_FIG=null;function ktFigs(){const j=u=>fetch(u).then(r=>r.ok?r.json():{works:{}}).catch(()=>({works:{}}));return KT_FIG||(KT_FIG=Promise.all([j('data/figures.json?v=20261228-s3'),j('data/figure_redraw.json?v=20261217-verify')]).then(([a,b])=>({...a,redraw:b.works||{},redraw_asof:b.asof})));}
 /* 원문 그림을 쓸 수 없는 논문: 논문 공개 수치로 새로 그린 도표 (data/figure_redraw.json) */
@@ -498,7 +505,7 @@ function ktRev(s,p,B,F){
  const sec=(t,html)=>html?`<section class="rv2s"><h4>${t}</h4>${html}</section>`:'';
  const dl=L=>{L=L.filter(([,v])=>has(v));return L.length?`<dl class="rv2d">${L.map(([k,v])=>`<dt>${k}</dt><dd>${v}</dd>`).join('')}</dl>`:''};
  const D=(s.detail||[]).filter(has);
- const res=(h?.r?.length?`<dl class="t3r rv2r">${h.r.map(([k,a,v])=>`<dt>${esc(k)}</dt><dd>${has(a)?`${esc(a)} → `:''}<b>${esc(v)}</b></dd>`).join('')}</dl>`:'')+(D.length?`<ul>${D.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:(!noAbs&&has(s.result)?`<p>${ktText(s.result)}</p>`:''));
+ const res=h?.tables?.length?`${h.lead?`<p>${esc(h.lead)}</p>`:''}${h.tables.map(ktResTable).join('')}${h.extra?`<p>${esc(h.extra)}</p>`:''}`:(h?.r?.length?`<dl class="t3r rv2r">${h.r.map(([k,a,v])=>`<dt>${esc(k)}</dt><dd>${has(a)?`${esc(a)} → `:''}<b>${esc(v)}</b></dd>`).join('')}</dl>`:'')+(D.length?`<ul>${D.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:(!noAbs&&has(s.result)?`<p>${ktText(s.result)}</p>`:''));
  const lim=[h?.l,s.expert].filter(has);
  const cut=(L,n,w)=>L.length>n?L.slice(0,n).join(', ')+` 외 ${L.length-n}${w}`:L.join(', ');
  const pdFigList=String(p.id)==='820'&&['10.1186/s41747-026-00832-w','10.3348/kjr.2025.0208'].includes(d)?f?.figs?.filter(g=>g.label):f?.figs;
