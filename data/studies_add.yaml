@@ -51,11 +51,11 @@
     venue: Journal of Thoracic Disease
     year: 2025
     design: 체계적 문헌고찰·메타분석 (PRISMA-DTA, 21편, 5개 제품 비교) · 독립 연구
-    result: '결핵: Lunit INSIGHT CXR 민감도 90.0% · 특이도 63.0% (qXR 90/64, CAD4TB 91/60). 포함 연구의 Lunit 버전 v3.1.0, v4.9.0'
+    result: '결핵: Lunit INSIGHT CXR 민감도 90.0% · 특이도 63.0% (qXR 90/64, CAD4TB 91/60). 포함 연구의 Lunit 버전 v3.1.0, v4.7.2, v4.9.0'
     url: https://doi.org/10.21037/jtd-2025-604
     lunit_list: 초록 확인
     n: 연구 21편
-    version: CXR3·CXR4 혼재
+    version: 여러 버전 혼재 (v3.1.0, v4.7.2, v4.9.0)
   - title: The use of artificial intelligence to aid the diagnosis of lung cancer - A retrospective-cohort study
     venue: Radiography
     year: 2025
@@ -208,7 +208,7 @@
     venue: Korean Journal of Radiology
     year: 2023
     design: 무작위 대조시험 (실용적·공개표지, 단일기관, 서울대병원 응급실)
-    result: 'Lunit INSIGHT CXR v2.0.2.0. 응급의 판독 민감도 67.2% vs 66.0% (P=0.917), 위양성률 19.3% vs 18.5% → AI 보조로 개선 없음. 저자 이해상충: 루닛 연구비·주식옵션'
+    result: 'Lunit INSIGHT CXR v2.0.2.0. 당직 영상의학과 전공의 판독 민감도 67.2% vs 66.0% (P=0.917), 위양성률 19.3% vs 18.5% → AI 보조로 개선 없음. 저자 이해상충: 루닛 연구비·주식옵션'
     url: https://doi.org/10.3348/kjr.2022.0651
     lunit_list: 초록 확인
     n: 3,576명 (AI군 1,761 · 대조군 1,815)
@@ -315,7 +315,7 @@
     venue: BMC Medical Informatics and Decision Making
     year: 2022
     design: 전향 중재 시뮬레이션 연구 (응급의 7명)
-    result: AI 사용 시 판독 성능 AUROC 0.801 차이 보고(P<0.001), 판독자 일치도 κ 0.902. 초록에 제품명 없음
+    result: 의사 7명 평균 AUROC 0.751→0.801, 민감도 62.0%→68.9% (모두 P<0.001). 경력 의사 3명의 AUROC 향상은 유의하지 않음(P=0.079)
     url: https://doi.org/10.1186/s12911-021-01679-4
     lunit_list: 초록 확인
     n: 388건 (이상 259건)
@@ -876,8 +876,8 @@
     venue: Scientific Reports
     year: 2024
     n: 946건
-    design: 후향 · 독일 HANSE 폐암검진 · AVIEW v2.5 vs Siemens 프로토타입
-    result: 'Lung-RADS 최종 판독 일치율 AVIEW 75% vs 비교 프로그램 55% (AVIEW가 초기 판독에 쓰여 편향 가능), 두 프로그램 간 κ 0.45'
+    design: 후향 · 독일 HANSE 폐암검진 · Aview v2.5 vs Siemens 시제품 (Siemens 지원)
+    result: 'Lung-RADS 최종 판독 일치율 Aview 75% (3 이상 60%) vs 비교 프로그램 55% (Aview가 초기 판독에 쓰여 편향 가능), 두 프로그램 간 κ 0.45. 34 mm³ 이상 결절 검출 민감도 88%, 3 cm 초과 종괴 5개 중 2개 놓침. 국내에서는 AVIEW LungCAD가 결절 검출을 맡도록 허가돼, 이 검출 수치는 AVIEW LCS 자체의 성능이 아닙니다'
     url: https://doi.org/10.1038/s41598-024-78568-z
   - title: 'Software with AI-derived algorithms for detecting and analysing lung nodules in CT scans: systematic review and economic evaluation'
     venue: NIHR Health Technology Assessment
@@ -1140,7 +1140,7 @@
     venue: PLOS ONE
     year: 2019
     design: 건강검진 코호트 개발·검증
-    result: 2년 심혈관질환 예측 AUC 남 0.96 / 여 0.90, 3~5년 약 0.8
+    result: 2년 심혈관질환 예측 AUC 내부 검증 남 0.96·여 0.94, 외부 검증 여 0.90. 3~5년 내부 검증 약 0.8
     url: https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0222809
 '656':
   studies:
@@ -1154,7 +1154,7 @@
     venue: Scientific Reports
     year: 2023
     design: 화순전남대 검진자 외부 검증
-    result: 발생 위험 모델이 유병 위험 예측에도 유효
+    result: 유병 예측 AUC 0.70
     url: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10480195/
 '137':
   level: C

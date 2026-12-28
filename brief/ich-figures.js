@@ -44,7 +44,7 @@ function ichFigureSlides(image, sourceLink, product, official) {
         <div class="flow-impact"><b>임상적 활용</b> · 의심 소견을 빠르게 재검토하고, 원본 CT 및 환자 상태와 함께 종합 판단합니다.</div>
       </div>
     </div>
-    <footer>${detailed ? '허가 제허 21-720호 · SKH-BCH-001 · 혁신의료기술 고시 제2024-203호 (응급실 만 19세 이상 뇌출혈 의심 환자) · 비급여 상한 18,100원 · 2026-12-16 확인<br>' : ''}${journal} · ${manufacturer}${official ? ' · '+official : ''}</footer>`;
+    <footer>${detailed ? '허가 제허 21-720호 · SKH-BCH-001 · 혁신의료기술 고시 제2024-203호 (응급실 만 19세 이상 뇌출혈 의심 환자) · 19세 미만은 검출 성능 미확인(허가 주의사항) · 비급여 상한 18,100원 · 2026-12-16 확인<br>' : ''}${journal} · ${manufacturer}${official ? ' · '+official : ''}</footer>`;
   if (detailed) {
     // Replace the existing workflow slide in place: the deck renumbers the rest.
     const slide = document.querySelector('#dk .stage .sl[data-t="작동 방식"]');

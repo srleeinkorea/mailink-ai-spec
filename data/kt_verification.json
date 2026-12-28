@@ -2,19 +2,18 @@
  "products": 25,
  "unit_errors": [],
  "missing_local_assets": [],
- "local_assets": 148,
+ "local_assets": 158,
  "product_checks": [
   {
    "id": "256",
    "product": "AVIEW LCS",
    "metrics": {
-    "other": "UKLS(EJC 2025): 조직학적 기준 NPV 99.8% (민감도 아님) · 조직 확진 폐암 31건 모두 AI 양성 분류 · 판독 업무 최대 79% 감소는 연구 기반 추정치 / HANSE(Sci Rep 2024, AVIEW v2.5, 946건): Lung-RADS 최종 판독 일치율 75%",
-    "basis": "폐암 검진 저선량 CT 4,104건, Lung-RADS 분류를 2년 내 폐암 진단(68명)과 비교 (European Journal of Radiology 2026) · 두 연구 모두 사용 버전 미기재",
-    "url": "https://doi.org/10.1016/j.ejrad.2025.112561",
-    "sens": 91.2,
-    "spec": 75.7
+    "other": "음성 오분류율 AI 0.8%, 판독의 11.1% (EJC 2025, AVIEW LCS v1.1.42.92, 초록만 확인) / HANSE(Sci Rep 2024, Aview v2.5, 946건): Lung-RADS 최종 판독 일치율 75%",
+    "basis": "유럽 폐암 검진 기저 저선량 CT 3,678건, AI 단독, 전문가 패널 기준",
+    "url": "https://doi.org/10.1016/j.ejca.2024.115214"
    },
    "pending": [
+    "자료별 범위: 해당 제품의 AI 단독 점추정치·평가 기준을 확인할 자료 추가 확인 필요",
     "식약처 제출 임상시험 결과보고서 전체 원문·공개 요약: 확인 필요"
    ]
   },
@@ -23,7 +22,7 @@
    "product": "Lunit INSIGHT CXR",
    "metrics": {
     "basis": "확증 임상시험, 흉부 X-ray 700장, 주요 이상소견 기준 (보고서 표기 2023) (제출 임상자료 공개 요약 · 신의료기술평가보고서 PV-2023-13 14쪽) · 임상시험 결과보고서에 사용 버전 미기재",
-    "other": "같은 연구 후향 판독 비교 AUC 0.94 · 폐결절 제품 비교(Radiology 2024, PMID 38193833) AUC 0.93은 제조사 보도 수치",
+    "other": "모스크바 연구(Diagnostics 2023)의 후향 판독 비교 AUC 0.94 · 폐결절 제품 비교(Radiology 2024, PMID 38193833) AUC 0.93은 제조사 보도 수치",
     "outcome": "결핵 IPD 메타분석: 민감도 90% 시 특이도 54.1% (v3.1.0.0)",
     "reader": "응급실 RCT 3,576명: 민감도 AI군 67.2% vs 대조군 66.0% (유의차 없음, v2.0.2.0)",
     "url": "hta/NECA_PV-2023-13.pdf#page=14",
@@ -37,7 +36,7 @@
   },
   {
    "id": "9004",
-   "product": "VUNO Med-Chest X-ray",
+   "product": "VUNO Med - Chest X-ray",
    "metrics": {
     "time": "의료진 판독 시간 18.85초→9.44초 (제조사 사이트, 원본 연구 미확인 · AI 처리시간 아님)",
     "reader": "AUC 0.93→0.98, 민감도 80%→89%, 특이도 89.3%→96.6% (판독자 6명)",
@@ -53,7 +52,7 @@
   },
   {
    "id": "293",
-   "product": "CadAI-B",
+   "product": "CadAI-B for Breast",
    "metrics": {
     "basis": "확증 임상시험, 유방 초음파 1,000장, AI 단독 검출 성능 (경력 전문의 3명 AUROC 0.935~0.951과 유의한 차이 없음) (제출 임상자료 공개 요약 · NECA PV-2025-7 PDF 17~18쪽) · 대표값: 확증 임상 1,000장, AI 단독 성능. AUROC는 17쪽, 민감도·특이도는 18쪽. 제출보고서 전체 원문은 미확보.",
     "other": "대표값은 국내 확증 임상 1,000장의 AI 단독 성능입니다. FDA CadAI-B Dx와 국내 판독 보조 결과는 시험·지표가 다릅니다.",
@@ -92,9 +91,9 @@
    "product": "Lunit INSIGHT MMG",
    "metrics": {
     "basis": "FDA 단독 성능, 선별 유방촬영 2,412건 (FDA 510(k) K211678)",
-    "other": "AI+판독의 1명 암 검출 4.7/1,000 · PERFORMS 비교 AI AUC 0.93",
-    "outcome": "암 검출 AI+판독의 1명 4.7/1,000 vs 판독의 2명 4.5/1,000 (비열등)",
-    "reader": "PERFORMS 비교: AI AUC 0.93 vs 판독자 0.88 (P=.15, 유의차 없음)",
+    "other": "유방 전문의 암 발견 5.01→5.70/1,000 (AI 보조) · PERFORMS 비교 AI AUC 0.93 (초록에 제품명 없음)",
+    "outcome": "유방 전문의 암 발견 AI 없이 5.01/1,000 → AI 보조 5.70/1,000 (AI-STREAM, v1.1.7.1)",
+    "reader": "PERFORMS 비교: AI AUC 0.93 vs 판독자 0.88 (P=.15, 유의차 없음, 초록에 제품명 없음)",
     "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf21/K211678.pdf",
     "auroc": 0.903,
     "sens": 85.7,
@@ -110,9 +109,9 @@
    "product": "AVIEW CAC",
    "metrics": {
     "type": "reg",
-    "agree": "ICC 0.982",
+    "agree": "ICC 0.992",
     "other": "위험 범주 kappa 0.946 (Frontiers 2022, 913명)",
-    "basis": "기준 판독 대비 844명 (1.5mm)"
+    "basis": "수동 계측 대비 암 환자 913명 (Frontiers in Oncology 2022)"
    },
    "pending": [
     "자료별 범위: 해당 제품의 AI 단독 점추정치·평가 기준을 확인할 자료 추가 확인 필요",
@@ -153,7 +152,10 @@
    "id": "1",
    "product": "SmartECG-EF",
    "metrics": {
-    "auroc": 0.91
+    "basis": "허가 임상시험, 만 19세 이상 데이터셋 (대상자 수·설계·신뢰구간 미기재) (식약처 허가 문서 사용 시 주의사항 1쪽) · AUC는 허가 문서에 '0.85 이상'으로만 적혀 있음. 공개 논문은 확인되지 않음",
+    "url": "mfds/docs/1_D_w.pdf",
+    "sens": 74.0,
+    "spec": 89.0
    },
    "pending": [
     "자료별 범위: 해당 제품의 AI 단독 점추정치·평가 기준을 확인할 자료 추가 확인 필요",
@@ -165,8 +167,8 @@
    "id": "686",
    "product": "XAIMED Retina AI DL-FAS",
    "metrics": {
-    "other": "개발 논문 AUROC 0.713·민감도 89.1%·특이도 40.4% · 심혈관 사망 HR 8.33은 예후 지표",
-    "basis": "경동맥 죽상경화 판별, 5개 건강증진센터 108,982명 외부 검증 (JMIR Medical Informatics 2026)",
+    "other": "개발 논문 AUROC 0.713·민감도 89.1%·특이도 40.4% · 심혈관 사망 HR 8.33은 예후 지표이며 허가된 사용목적 아님 (초록만 확인)",
+    "basis": "경동맥 죽상경화 판별, 5개 건강증진센터 외부 검증 104,769건 (전체 연구 대상 108,982명) (JMIR Medical Informatics 2026) · 자이메드 의뢰 연구비와 정부 연구비로 수행 · 자이메드 대표·기술책임자가 저자",
     "url": "https://doi.org/10.2196/77335",
     "auroc": 0.7
    },
@@ -192,7 +194,7 @@
   },
   {
    "id": "820",
-   "product": "Heuron IPD",
+   "product": "Heuron PD",
    "metrics": {
     "basis": "AJNR 2025, 검증 237명(파킨슨병 168명), Heuron IPD 분류 성능. 좌우 흑질 단위 결과이며 Heuron NI 정량 결과와 구분.",
     "other": "제조사 내부 평가: 민감도 ≥93.3% / 특이도 ≥95% (별도 자료)",
@@ -208,10 +210,10 @@
   },
   {
    "id": "137",
-   "product": "Medical Insight-CTA Aneurysm",
+   "product": "Medical Insight + BA",
    "metrics": {
     "other": "3mm 미만 민감도 74.57% · 10mm 이상 100%",
-    "basis": "식약처 허가 임상 872건 (제조사 공개 자료) (제조사 홈페이지)",
+    "basis": "뇌동맥류 허가용 시험 872건 (제조사 공개, 시험 제품명 미표기) (제조사 홈페이지)",
     "reader": "비영상의학과 의사 민감도 +22.28%p",
     "url": "https://www.purple-ai.co",
     "vendor": true,
@@ -226,8 +228,23 @@
    ]
   },
   {
+   "id": "456",
+   "product": "Medical Insight+ BI",
+   "metrics": {
+    "other": "AI 보조 시 판독 정확도 +3.6%p (917례)",
+    "basis": "AI 단독, 판독자 시험 917명 (개발 참여 병원 2곳의 다른 시기 자료) (Scientific Reports 2026)",
+    "url": "https://doi.org/10.1038/s41598-026-55530-9",
+    "auroc": 0.814,
+    "sens": 75.8,
+    "spec": 72.6
+   },
+   "pending": [
+    "식약처 제출 임상시험 결과보고서 전체 원문·공개 요약: 확인 필요"
+   ]
+  },
+  {
    "id": "493",
-   "product": "Medical Insight-ICH",
+   "product": "Medical Insight+ Brain Hemorrhage",
    "metrics": {
     "other": "참고: Hyper Insight-ICH(FDA K240353)는 다른 품목이라 제외",
     "basis": "외부 검증 49,841명, 환자 단위 (Medical Insight+ Brain Hemorrhage) (npj Digital Medicine 2023)",
@@ -242,26 +259,11 @@
    ]
   },
   {
-   "id": "456",
-   "product": "Medical Insight-LVO (Infarct)",
-   "metrics": {
-    "other": "AI 보조 시 판독 정확도 +3.6%p (917례)",
-    "basis": "단독 성능, 외부 검증 1,400명 (Scientific Reports 2026)",
-    "url": "https://doi.org/10.1038/s41598-026-55530-9",
-    "auroc": 0.814,
-    "sens": 75.8,
-    "spec": 72.6
-   },
-   "pending": [
-    "식약처 제출 임상시험 결과보고서 전체 원문·공개 요약: 확인 필요"
-   ]
-  },
-  {
    "id": "941",
    "product": "Wisky",
    "metrics": {
     "other": "녹내장 민감도 93.9%·특이도 98.7% / 황반변성 95.2%·99.6% / 당뇨망막병증 91.4%·99.3%",
-    "basis": "질환별 확증 임상시험 3건 (2020) (제출 임상자료 공개 요약 · 신의료기술평가보고서 PV-2023-10 17~19쪽)",
+    "basis": "질환별 확증 임상시험 3건 (2020) (제출 임상자료 공개 요약 · 신의료기술평가보고서 PV-2023-10 17~19쪽) · AI 단독 성능 · 통합 전 제품(Wisky-GLC·AMD·DR)의 결과 · 학습 자료를 모은 병원에서 한 시험이라 외부 검증이 아님",
     "url": "hta/NECA_PV-2023-10.pdf#page=17"
    },
    "pending": [
@@ -273,11 +275,9 @@
    "id": "531",
    "product": "닥터아이 X-EYE",
    "metrics": {
-    "basis": "다기관 전향 임상 평가, 4개 질환 평균 (원문 Table 1) (AAAI 2026 (REMEDIS)) · 저자 전원 제조사 소속 · 대상자 수 미기재 · 논문에 제품명 미기재",
-    "url": "https://doi.org/10.1609/aaai.v40i47.41470",
-    "auroc": 0.93,
-    "sens": 89.0,
-    "spec": 87.0
+    "other": "질환별 민감도 당뇨망막병증 95.2% · 망막앞막 91.3% · 녹내장 87.2% · 나이관련 황반변성 86.2% / 특이도(정상) 90.9%",
+    "basis": "허가 문서에 적힌 임상시험의 질환별 성능 (4개 질환) (식약처 허가사항 '사용 시 주의사항' (D 제허 26-1호)) · 표본 수·기관·기준 판독 미기재 · '95% 신뢰구간 기준'으로만 적혀 있어 점추정치인지 하한인지 불분명",
+    "url": "mfds/docs/531_D_w.pdf"
    },
    "pending": [
     "자료별 범위: 해당 제품의 AI 단독 점추정치·평가 기준을 확인할 자료 추가 확인 필요",
@@ -305,6 +305,23 @@
    ]
   },
   {
+   "id": "893",
+   "product": "MaiT-View",
+   "metrics": {
+    "reader": "의대생의 전문의 일치도(ICC): α각 0.593→0.855, β각 0.760→0.892, 피복률 0.722→0.882",
+    "other": "AI 단독 정확도 97.4% · 민감도 92.9% · 특이도 100% (화질 7점 이상 영상, 영상 수 미기재)",
+    "basis": "AI 단독 판정, 화질 7점 이상 고관절 초음파 (영상 수는 원문에 없음). 연구에 쓰인 소프트웨어의 버전 미기재 (Diagnostics 2026)",
+    "url": "https://doi.org/10.3390/diagnostics16193093",
+    "sens": 92.9,
+    "spec": 100.0
+   },
+   "pending": [
+    "식약처 제출 임상시험 결과보고서 전체 원문·공개 요약: 확인 필요",
+    "출력 파일 형식: 확인 필요",
+    "처리 시간: 확인 필요"
+   ]
+  },
+  {
    "id": "536",
    "product": "Pine-DXC",
    "metrics": {
@@ -314,23 +331,6 @@
     "자료별 범위: 해당 제품의 AI 단독 점추정치·평가 기준을 확인할 자료 추가 확인 필요",
     "식약처 제출 임상시험 결과보고서 전체 원문·공개 요약: 확인 필요",
     "출력 파일 형식: 확인 필요"
-   ]
-  },
-  {
-   "id": "893",
-   "product": "The A DDH",
-   "metrics": {
-    "reader": "의대생의 전문의 일치도(ICC): α각 0.593→0.855, β각 0.760→0.892, 피복률 0.722→0.882",
-    "other": "AI 단독 정확도 97.4% · 민감도 92.9% · 특이도 100% (38장)",
-    "basis": "AI 단독 판정, 고관절 초음파 38장 (환자 28명, 화질 7점 이상) (Diagnostics 2026)",
-    "url": "https://doi.org/10.3390/diagnostics16193093",
-    "sens": 92.9,
-    "spec": 100.0
-   },
-   "pending": [
-    "식약처 제출 임상시험 결과보고서 전체 원문·공개 요약: 확인 필요",
-    "출력 파일 형식: 확인 필요",
-    "처리 시간: 확인 필요"
    ]
   },
   {
@@ -347,7 +347,7 @@
   },
   {
    "id": "9002",
-   "product": "The A TELE&EOS",
+   "product": "The A TELE & EOS",
    "metrics": {},
    "pending": [
     "자료별 범위: 해당 제품의 AI 단독 점추정치·평가 기준을 확인할 자료 추가 확인 필요",
@@ -377,7 +377,7 @@
    "id": "655",
    "product": "Selvy Checkup",
    "metrics": {
-    "other": "심혈관질환 2년 예측 AUROC 남 0.96 / 여 0.94 (초록, 본문은 여 0.90) — 10개 질환 대표 성능 아님 · 제조사 정확도 93%는 정의·근거 미확인",
+    "other": "심혈관질환 2년 예측 AUROC 내부 검증 남 0.96·여 0.94 / 외부 검증 여 0.90 — 10개 질환 대표 성능 아님 · 제조사 정확도 93%는 정의·근거 미확인",
     "basis": "질환별 성능 확인 필요",
     "url": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0222809"
    },
@@ -2642,54 +2642,5 @@
    "final_url": "https://zdnet.co.kr/view/?no=20170109093901",
    "result": "ok"
   }
- ],
- "screen_checks": {
-  "pc": {
-   "width": 1366,
-   "height": 900,
-   "products": 25,
-   "horizontal_overflow": 0,
-   "section_order_failures": 0
-  },
-  "mobile": {
-   "width": 390,
-   "height": 844,
-   "products": 25,
-   "horizontal_overflow": 0
-  },
-  "spec_list": {
-   "products": 25,
-   "wide_comparison_tables": 0
-  },
-  "source_pdf_sample": "CadAI-B 공개 평가보고서 PDF 17쪽 모달 열람",
-  "paper_details": "전체 보기 및 한계점 표시 확인"
- },
- "checked_at": "2026-12-16",
- "range_policy": "출처·대상이 확인된 AI 단독 점추정치만 집계. 확인된 대표자료 포함. 동일 출처 중복 제거. 신뢰구간·하위군·AI 보조·별도 품목 제외.",
- "mfds_attachment_search": {
-  "source": "https://emedi.mfds.go.kr/atfileSrch/MNU20238",
-  "permit_queries": [
-   "24-470",
-   "25-184",
-   "21-554",
-   "20-896",
-   "19-493",
-   "19-551",
-   "24-22",
-   "26-3000",
-   "24-436",
-   "21-257",
-   "25-5",
-   "21-720",
-   "24-61",
-   "21-974",
-   "26-1",
-   "18-360",
-   "24-1177",
-   "26-71",
-   "26-125",
-   "26-46"
-  ],
-  "result": "추가 제출 임상시험 결과보고서 전체 원문 미확보. 미공개 여부 자체를 확정한 것은 아님."
- }
+ ]
 }

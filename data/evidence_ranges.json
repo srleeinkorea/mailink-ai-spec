@@ -127,7 +127,7 @@
     ],
     "source": "Scientific Reports 2021",
     "url": "https://doi.org/10.1038/s41598-021-92172-5",
-    "target": "내부 2,412건·외부 1,291건, 초기 모델",
+    "target": "내부 2,412건·같은 병원 이후 기간 1,291건, 초기 모델",
     "representative": false
    },
    {
@@ -138,18 +138,17 @@
     ],
     "source": "Scientific Reports 2021",
     "url": "https://doi.org/10.1038/s41598-021-92172-5",
-    "target": "내부 2,412건·외부 1,291건, 초기 모델",
+    "target": "내부 2,412건·같은 병원 이후 기간 1,291건, 초기 모델",
     "representative": false
    },
    {
     "metric": "특이도",
     "values": [
-     78,
      72
     ],
     "source": "Scientific Reports 2021",
     "url": "https://doi.org/10.1038/s41598-021-92172-5",
-    "target": "내부 2,412건·외부 1,291건, 초기 모델",
+    "target": "같은 병원 이후 기간 1,291건, 초기 모델 (내부 검증 특이도는 본문 78%와 표 2의 64%가 달라 제외)",
     "representative": false
    }
   ],
@@ -275,7 +274,7 @@
  },
  "531": {
   "records": [],
-  "note": "확인된 AI 단독 점추정치가 없습니다. 확인 필요",
+  "note": "허가 문서의 임상시험 수치는 점추정치인지 신뢰구간 하한인지 불분명해 범위 집계에 넣지 않았습니다.",
   "include_primary": false
  },
  "508": {

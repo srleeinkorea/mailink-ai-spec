@@ -30,6 +30,8 @@ def design_type(s):
     text = ' '.join(str(s.get(k) or '') for k in ('title', 'design'))
     if re.search(r'meta.analysis|systematic review|메타|체계적.*고찰', text, re.I):
         return 'META'
+    if re.search(r'sample size for a randomi[sz]ed', text, re.I):
+        return 'RET'
     if re.search(r'RCT|randomi[sz]ed controlled|무작위.*(대조|시험)', text, re.I) and not re.search(r'비무작위|non.random', text, re.I):
         return 'RCT'
     if re.search(r'prospective|전향', text, re.I):
