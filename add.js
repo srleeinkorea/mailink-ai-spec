@@ -6,7 +6,7 @@
    - 삭제: 추가한 조사 전 제품은 항목째 지움. 나머지는 data/hidden_products.json에 올려 사이트에서만 내리고 자료는 보존
    - 필드와 검사 기준은 scripts/added_products.py와 같게 유지 */
 const AD_FILE="data/added_products.json",AD_HIDE="data/hidden_products.json",AD_CACHE="mlAdded.v2:",AD_TTL=10*60*1000,AD_PENDING="조사 전",AD_DONE="조사 완료",AD_UNKNOWN="확인 필요";
-const AD_LEDGER_URL="https://emedi.mfds.go.kr/brd/view/MNU30115?pageNum=1&ntceSn=3472";
+const AD_LEDGER_URL="mfds/ledger/manufacture_261214.xlsx";
 const AD_FIELDS=[
  {k:"product",t:"제품명",max:100,req:1,ph:"예: 제조사가 공개한 정식 제품명"},
  {k:"vendor",t:"제조사",max:100,req:1,list:()=>[...new Set(P.map(p=>p.vendor))].sort()},
