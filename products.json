@@ -495,12 +495,12 @@
       "t": "폐암 검진 CT에서 음성으로 잘못 분류하는 사례 감소",
       "r": [
        [
-        "음성 오분류 (의사 vs AI, 3,678건)",
+        "음성 오분류율 (전문의 vs AI, 3,678건)",
         "11.1%",
         "0.8%"
        ],
        [
-        "놓친 진료 의뢰 (의사 vs AI, 102건 중)",
+        "진료의뢰 누락률 (추정, 전문의 vs AI, 102건 중)",
         "11.8%",
         "2.9%"
        ]
@@ -1397,7 +1397,7 @@
       "url": "https://doi.org/10.1038/s41598-024-82775-z",
       "lunit_list": "초록 확인",
       "n": "19세 미만 흉부 X선 7357건(시험 4727, 탐색 2630)",
-      "plain": "성인용 흉부 X선 AI를 소아 사진에 쓸 때 판정 기준값을 어떻게 조정해야 하는지 연구. 기본값 15% 대신 기흉 11%, 경화 14%, 결절 15%, 흉수 6%가 최적. 2세 미만, 이동식 촬영, 전후방 촬영에서는 기흉 기준을 3%로 낮추면 민감도가 향상.",
+      "plain": "성인용 흉부 X선 AI를 소아 사진에 쓸 때 판정 기준값을 어떻게 조정해야 하는지 연구. 기본값 15% 대신 기흉 11%, 경화 14%, 결절 15%, 흉수 6%가 최적. 2세 미만, 이동식 촬영, 전후방 촬영에서는 기흉 기준을 3%로 낮추면 민감도 향상.",
       "expert": "소아 영상의학과 전문의 1인 판독이 기준이며 구체적 성능 수치가 초록에 없음. 본문에서 제품 확인: Lunit INSIGHT CXR v3.1.2.",
       "doi": "10.1038/s41598-024-82775-z",
       "biblio_checked": "2026-12-15",
@@ -4305,7 +4305,7 @@
     "vendor_note": "선택 기능: 심흉곽비(CTR). CE-MDR, 혁신의료기기 지정 표기",
     "company_url": "https://vuno.co/about",
     "product_url": "https://vuno.co/products/chest-xray",
-    "summary_line": "흉부 X선에서 정상이 아닌 부위를 찾아 윤곽선·색으로 표시하고, 소견별 존재 확률을 제시"
+    "summary_line": "흉부 X선에서 정상이 아닌 부위를 찾아 윤곽선·색으로 표시하고, 소견별 존재 확률 제시"
    },
    "regulatory": {
     "kr_status": "허가",
@@ -5441,7 +5441,7 @@
     "task": "유방암 의심 병변 검출",
     "company_url": "https://www.beamworks.co.kr/coretech",
     "product_url": "https://www.beamworks.co.kr/",
-    "summary_line": "유방 초음파 검사 중 실시간으로 유방암 의심 부위를 찾아 악성 확률, BI-RADS 범주, 병변 크기를 제시"
+    "summary_line": "유방 초음파 검사 중 실시간으로 유방암 의심 부위를 찾아 악성 확률, BI-RADS 범주, 병변 크기 제시"
    },
    "regulatory": {
     "kr_status": "허가",
@@ -7340,7 +7340,7 @@
     "vendor_note": "국내 허가 문서에는 유방 밀도 등급(A~D)과 1~10점 표시 기능이 있음. 점수는 중증도가 아닌 악성 가능성",
     "company_url": "https://www.lunit.io/ko/about/",
     "product_url": "https://www.lunit.io/ko/ai-radiology-software/insight-mmg/",
-    "summary_line": "유방촬영(맘모그램)에서 유방암 의심 위치를 표시하고, 병변별 악성 가능성 점수를 제시"
+    "summary_line": "유방촬영(맘모그램)에서 유방암 의심 위치를 표시하고, 병변별 악성 가능성 점수 제시"
    },
    "regulatory": {
     "kr_status": "허가",
@@ -9635,7 +9635,7 @@
       "result": "AI-CAC는 전체·심혈관 사망, 주요 심혈관사건과 일관되게 연관되나 근거 대부분 후향적",
       "url": "https://doi.org/10.1136/bmjdh-2026-000053",
       "vendor_list": "코어라인소프트",
-      "plain": "흉부 CT에서 AI로 관상동맥 석회화를 자동 평가하는 도구의 예후 예측과 임상 활용 연구를 정리. 다양한 환자군에서 AI-CAC는 사망·심혈관사건·관상동맥질환과 일관되게 연관되었고, 임상 흐름에 넣으면 예방 진료 참여가 증가. 다만 대부분 후향적 연구이며 비용효과성·형평성 평가는 부족.",
+      "plain": "흉부 CT에서 AI로 관상동맥 석회화를 자동 평가하는 도구의 예후 예측과 임상 활용 연구를 정리. 다양한 환자군에서 AI-CAC는 사망·심혈관사건·관상동맥질환과 일관되게 연관되었고, 임상 흐름에 넣으면 예방 진료 참여 증가. 다만 대부분 후향적 연구이며 비용효과성·형평성 평가는 부족.",
       "expert": "리뷰라 1차 근거가 아니며 단일 검토자 선별. 포함된 38편 중 8편이 AVIEW-CAC를 썼음.",
       "lunit_list": "초록 확인",
       "doi": "10.1136/bmjdh-2026-000053",
@@ -10929,7 +10929,7 @@
     "task": "심혈관질환 위험 예측",
     "company_url": "https://www.deepcardio.com/about/company",
     "product_url": "https://www.deepcardio.com/product/smartecg-cv",
-    "summary_line": "심전도를 분석해 심장 나이와 심혈관질환 위험도를 제시"
+    "summary_line": "심전도를 분석해 심장 나이와 심혈관질환 위험도 제시"
    },
    "regulatory": {
     "kr_status": "의료기기 비해당",
@@ -12400,7 +12400,7 @@
     "vendor_url": "https://iheuron.com/en/contents/neurodegenerative_ipd",
     "company_url": "https://iheuron.com/contents/heuron_about-us",
     "product_url": "https://iheuron.com/contents/neurodegenerative_ipd",
-    "summary_line": "뇌 MRI에서 나이그로좀(흑질 부위)을 자동 분석해, 파킨슨증 진단에 참고할 도파민 신경세포 변성 여부를 제시"
+    "summary_line": "뇌 MRI에서 나이그로좀(흑질 부위)을 자동 분석해, 파킨슨증 진단에 참고할 도파민 신경세포 변성 여부 제시"
    },
    "regulatory": {
     "kr_status": "허가",
@@ -16195,7 +16195,7 @@
     "task": "안저 영상 기반 4개 안질환 유무 판별",
     "company_url": "https://www.pie-healthcare.com/intro",
     "product_url": "https://www.pie-healthcare.com/eye",
-    "summary_line": "안저 사진을 분석해 당뇨망막병증, 황반변성, 녹내장, 망막앞막 4개 안질환의 유무를 제시"
+    "summary_line": "안저 사진을 분석해 당뇨망막병증, 황반변성, 녹내장, 망막앞막 4개 안질환의 유무 제시"
    },
    "regulatory": {
     "kr_status": "허가",
@@ -19843,7 +19843,7 @@
     "vendor_note": "제조사 표기 예측 정확도 93% (자체 평가). API·구축·임대 형태로 제공",
     "company_url": "https://www.selvasai.com/introduce",
     "product_url": "https://www.selvycheckup.com/",
-    "summary_line": "건강검진 자료를 바탕으로 주요 질환 10종의 향후 4년 발병 위험도를 제시"
+    "summary_line": "건강검진 자료를 바탕으로 주요 질환 10종의 향후 4년 발병 위험도 제시"
    },
    "regulatory": {
     "kr_status": "의료기기 비해당",
