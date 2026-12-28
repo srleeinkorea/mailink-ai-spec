@@ -157,12 +157,12 @@
   총괄: Orchestrator(메인 세션, hero), 공통 헌장 CHARTER
   판정: Registry Lead, Appraisal — Opus
   원본 데이터: data/*.yaml, 원문 보관(mfds·fda·hta PDF 226건), 브리프 데이터 brief/data/{id}.json
-  빌드·구축: build.py → products.json, build_brief.py → 공개용·내부용, Frontend·Content Agent
+  빌드·구축: build.py → products.json, build_brief.py → 외부용·사내용, Frontend·Content Agent
 존4 ✅ 검증·승인 (red): QA Agent(Opus, 독립 문맥), 자동 검증 CI(validate_data·test_knowledge), 사용자 확인(기준·공개 범위·결정)
-존5 🖥️ 사용자 접점 (green): 목록·비교, 제품 상세, Evidence Brief 공개용, 내부용 브리프, 인수인계·사례 문서
+존5 🖥️ 사용자 접점 (green): 목록·비교, 제품 상세, Evidence Brief 외부용, 사내용 브리프, 인수인계·사례 문서
 화살표: 1→2 조회 / 2→3 근거 전달·원문 보관 / 3→4 검수 요청, 4→3 반려(역) / 4→5 배포, 5→4 수정 요청(역)
 hero-card: Orchestrator
-강조: 내부용 브리프가 공개 주소에 게시 중 (분리 검토)
+강조: 사내용 브리프가 공개 주소에 게시 중 (분리 검토)
 타임라인: 12-14 기반 구축(88) · 12-15 공식 자료(56) · 12-16 KT 재구성(46) · 12-17 근거·브리프(113) · 12-18 체계화 · 현재 지표
 디바이스 행: 외부 공개 사이트 / Claude Code 서브에이전트(.claude/agents) / GitHub 저장소 main + Claude Code 메인 세션(CLAUDE.md) / GitHub Actions / GitHub Pages
 푸터: © MAI-EVIDENCE HUB · 시스템 아키텍처 · 모든 값은 원문 출처·쪽·확인일과 함께
