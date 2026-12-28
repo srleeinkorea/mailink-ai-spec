@@ -505,7 +505,7 @@ function ktRev(s,p,B,F){
  const sec=(t,html)=>html?`<section class="rv2s"><h4>${t}</h4>${html}</section>`:'';
  const dl=L=>{L=L.filter(([,v])=>has(v));return L.length?`<dl class="rv2d">${L.map(([k,v])=>`<dt>${k}</dt><dd>${v}</dd>`).join('')}</dl>`:''};
  const D=(s.detail||[]).filter(has);
- const res=h?.tables?.length?`${h.lead?`<p>${esc(h.lead)}</p>`:''}${h.tables.map(ktResTable).join('')}${h.extra?`<p>${esc(h.extra)}</p>`:''}`:(h?.r?.length?`<dl class="t3r rv2r">${h.r.map(([k,a,v])=>`<dt>${esc(k)}</dt><dd>${has(a)?`${esc(a)} → `:''}<b>${esc(v)}</b></dd>`).join('')}</dl>`:'')+(D.length?`<ul>${D.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:(!noAbs&&has(s.result)?`<p>${ktText(s.result)}</p>`:''));
+ const res=h?.tables?.length?`${h.lead?`<p class="rt-lead">${esc(h.lead)}</p>`:''}${h.points?.length?`<ol class="rt-k">${h.points.map(([a,b])=>`<li><b>${esc(a)}</b>${esc(b)}</li>`).join('')}</ol>`:''}${h.rest?`<p>${esc(h.rest)}</p>`:''}${h.tables.map(ktResTable).join('')}${h.extra?`<p>${esc(h.extra)}</p>`:''}`:(h?.r?.length?`<dl class="t3r rv2r">${h.r.map(([k,a,v])=>`<dt>${esc(k)}</dt><dd>${has(a)?`${esc(a)} → `:''}<b>${esc(v)}</b></dd>`).join('')}</dl>`:'')+(D.length?`<ul>${D.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:(!noAbs&&has(s.result)?`<p>${ktText(s.result)}</p>`:''));
  const lim=[h?.l,s.expert].filter(has);
  const cut=(L,n,w)=>L.length>n?L.slice(0,n).join(', ')+` 외 ${L.length-n}${w}`:L.join(', ');
  const pdFigList=String(p.id)==='820'&&['10.1186/s41747-026-00832-w','10.3348/kjr.2025.0208'].includes(d)?f?.figs?.filter(g=>g.label):f?.figs;

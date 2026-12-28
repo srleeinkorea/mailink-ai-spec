@@ -130,6 +130,11 @@
 .rv2d{display:grid;grid-template-columns:90px minmax(0,1fr);gap:4px 12px;margin:0;font-size:13px}
 .rv2d dt{color:var(--fg3)}.rv2d dd{margin:0;overflow-wrap:anywhere}
 .rv2r{max-width:520px;margin-bottom:8px!important}
+.rt-lead{font-size:16px;font-weight:700}
+.rt-k{list-style:none;counter-reset:k;margin:10px 0 12px;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:12px 24px}
+.rt-k li{counter-increment:k;position:relative;margin:0;padding:10px 0 0 30px;border-top:2px solid var(--acc);font-size:13px;line-height:1.55;color:var(--fg2)}
+.rt-k li::before{content:counter(k);position:absolute;left:0;top:7px;font-size:22px;font-weight:700;line-height:1.2;color:var(--acc)}
+.rt-k b{display:block;margin-bottom:2px;font-size:14.5px;color:var(--fg)}
 .rt-t{margin:16px 0 6px;font-size:13px}
 .rt-w{overflow-x:auto}
 .rt{width:100%;min-width:0;border-collapse:collapse;font-size:13px;font-variant-numeric:tabular-nums}
