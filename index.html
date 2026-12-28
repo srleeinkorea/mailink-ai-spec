@@ -508,12 +508,12 @@ button.hn{all:unset;display:block;margin-top:8px;font-size:38px;line-height:1.1;
 <link rel="stylesheet" href="kt.css?v=20261228-key">
 <link rel="stylesheet" href="deck.css?v=20261217-2">
 <script src="journals.js?v=20261217-wos"></script>
-<script src="paper_notes.js?v=20261228-title"></script>
+<script src="paper_notes.js?v=20261228-noun"></script>
 <script src="mfds_docs.js?v=20261217-nm"></script>
 <script src="evidence-charts.js?v=3"></script>
 <script src="zoom.js?v=20261221-zoom"></script>
-<script src="kt.js?v=20261228-name"></script>
-<script src="deck.js?v=20261228-tone"></script>
+<script src="kt.js?v=20261228-noun"></script>
+<script src="deck.js?v=20261228-noun"></script>
 <script src="auto.js?v=20261222-auto"></script>
 <script src="add.js?v=20261228-link"></script>
 <script>
@@ -1135,7 +1135,7 @@ function study(s){
   const ver=s.version?esc(s.version)+(s.version_detail&&s.version_detail!==s.version?` (${esc(s.version_detail)})`:""):null;
   const row=(k,v)=>v==null||v===""?"":`<dt>${k}</dt><dd>${v}</dd>`;
   return`<div class="st ctc"><div class="top"><h3>${s.url?`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)} ↗</a>`:esc(s.title)}</h3></div>
-  <dl class="ctd">${row("학술지·출처",[s.venue,s.year].filter(has).map(esc).join(" · "))+(s.doi||s.pmid?row("식별자",[s.doi?`<a href="https://doi.org/${esc(s.doi)}" target="_blank" rel="noopener">DOI ${esc(s.doi)} ↗</a>`:"",s.pmid?`<a href="https://pubmed.ncbi.nlm.nih.gov/${esc(s.pmid)}/" target="_blank" rel="noopener">PMID ${esc(s.pmid)} ↗</a>`:""].filter(Boolean).join(" · ")+(s.biblio_checked?` <span class="ius" style="display:inline">· 서지 확인 ${esc(s.biblio_checked)}</span>`:"")):"")}${row("연구 설계",`${rChip(s)}${has(s.design)?` <span class="ius" style="display:inline">${esc(s.design)}</span>`:""}${dFlags(s)}`)}${row("대상자 수",has(s.n)?esc(s.n):null)}${row("연구 대상",has(s.subj)?esc(s.subj):null)}${row("연구 방법",has(s.method)?esc(s.method):null)}${row("제품 버전",ver)}${s.detail?row("연구 결과",`<ul class="rdl">${s.detail.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`):has(s.plain)?"":row("주요 결과",has(s.result)?esc(s.result):null)}${row("논문 요약",has(s.plain)?esc(s.plain):null)}${row("상세 보기",`<button type="button" class="pdfb" data-rev="${esc(rk)}">📑 논문 요약 보기</button>${s.review?` <span class="ius" style="display:inline">원문 대조 리뷰</span>`:""}`)}${row("한계",has(s.expert)?`<span class="exn">${esc(s.expert)}</span>`:null)}${row("이해관계",has(s.coi)?esc(s.coi):null)}${s.hta?row("수록 보고서",`<button class="pdfb" data-pdf="${esc(s.hta.pdf)}#page=${s.hta.page}" data-pdfs="한국보건의료연구원" data-pdft="신의료기술평가보고서 ${esc(s.hta.no)} · ${s.hta.page}쪽">📄 신의료기술평가보고서 ${esc(s.hta.no)} ${s.hta.page}쪽${s.hta.cite?` (별첨 문헌 ${s.hta.cite}번)`:""}</button>`):""}${row("자료 구분",esc(s.bg?"참고 자료 · "+s.bg:src))}${row("원문",s.url&&!s.csr?`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.url.replace(/^https?:\/\//,"").slice(0,70))} ↗</a>`:null)}</dl></div>`;
+  <dl class="ctd">${row("학술지·출처",[s.venue,s.year].filter(has).map(esc).join(" · "))+(s.doi||s.pmid?row("식별자",[s.doi?`<a href="https://doi.org/${esc(s.doi)}" target="_blank" rel="noopener">DOI ${esc(s.doi)} ↗</a>`:"",s.pmid?`<a href="https://pubmed.ncbi.nlm.nih.gov/${esc(s.pmid)}/" target="_blank" rel="noopener">PMID ${esc(s.pmid)} ↗</a>`:""].filter(Boolean).join(" · ")+(s.biblio_checked?` <span class="ius" style="display:inline">· 서지 확인 ${esc(s.biblio_checked)}</span>`:"")):"")}${row("연구 설계",`${rChip(s)}${has(s.design)?` <span class="ius" style="display:inline">${esc(s.design)}</span>`:""}${dFlags(s)}`)}${row("대상자 수",has(s.n)?esc(s.n):null)}${row("연구 대상",has(s.subj)?esc(s.subj):null)}${row("연구 방법",has(s.method)?esc(s.method):null)}${row("제품 버전",ver)}${s.detail?row("연구 결과",`<ul class="rdl">${s.detail.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`):has(s.plain)?"":row("주요 결과",has(s.result)?esc(s.result):null)}${row("논문 요약",has(s.plain)?esc(s.plain):null)}${row("상세 보기",`<button type="button" class="pdfb" data-rev="${esc(rk)}">📑 논문 요약</button>${s.review?` <span class="ius" style="display:inline">원문 대조 리뷰</span>`:""}`)}${row("한계",has(s.expert)?`<span class="exn">${esc(s.expert)}</span>`:null)}${row("이해관계",has(s.coi)?esc(s.coi):null)}${s.hta?row("수록 보고서",`<button class="pdfb" data-pdf="${esc(s.hta.pdf)}#page=${s.hta.page}" data-pdfs="한국보건의료연구원" data-pdft="신의료기술평가보고서 ${esc(s.hta.no)} · ${s.hta.page}쪽">📄 신의료기술평가보고서 ${esc(s.hta.no)} ${s.hta.page}쪽${s.hta.cite?` (별첨 문헌 ${s.hta.cite}번)`:""}</button>`):""}${row("자료 구분",esc(s.bg?"참고 자료 · "+s.bg:src))}${row("원문",s.url&&!s.csr?`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.url.replace(/^https?:\/\//,"").slice(0,70))} ↗</a>`:null)}</dl></div>`;
 }
 /* ---------- about ---------- */
 function about(){

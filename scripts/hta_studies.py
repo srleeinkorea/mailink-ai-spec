@@ -57,7 +57,7 @@ def merge(pid, ev, studies):
             continue
         s.setdefault("hta", {"no": no, "pdf": f"hta/NECA_{no}.pdf", "page": c["page"]})["cite"] = c["ref"]
         if s.get("expert") and NO_NAME.search(s["expert"]):
-            s["expert"] = (NO_NAME.sub("", s["expert"]).strip() + " 초록에는 제품명이 없으나, 제조사가 이 제품의 근거로 신의료기술평가에 제출한 논문입니다.").strip()
+            s["expert"] = (NO_NAME.sub("", s["expert"]).strip() + " 초록에는 제품명이 없으나, 제조사가 이 제품의 근거로 신의료기술평가에 제출한 논문.").strip()
     if cited:
         raise SystemExit(f"[hta_studies] {pid} 인용 문헌 불일치: {list(cited)}")
     if str(pid) in BENEFIT:
