@@ -21,7 +21,7 @@
 | 비교 | `#/compare` | 제품끼리 항목 비교 |
 | 제품 추가 | 숨김 기능. 입력칸 밖에서 A 키를 5번 연속 누르면 팝업이 열림 | 제품명·제조사 입력 → 제품 화면 생성. 추가한 제품 수정·삭제 |
 | 자료 소개 | `#/about` | 근거 수준 A~E, 지표 기준 설명 |
-| Evidence Brief | 제품 상세의 "Evidence Brief 보기 / 내부용 보기" 버튼 | 슬라이드형 근거 요약 (공개용·내부용) |
+| Evidence Brief | 제품 상세의 "외부용 BRIEF / 사내용 BRIEF" 버튼 | 슬라이드형 근거 요약 (외부용·사내용) |
 
 ---
 
@@ -104,9 +104,9 @@ GitHub Actions 검증 → GitHub Pages 배포
 | `product.html`, `product.js`, `product.css` | 옛 기본 브리프 (현재 25개 모두 전용 브리프가 있어 쓰이지 않음) |
 | `evidence.js`, `evidence-verified.js` | 기본 브리프용 근거 데이터 |
 
-- **새 제품 브리프 만들기:** `brief/data/{ID}.json` 작성 → `python scripts/build_brief.py {ID}` → `deck.js`의 `KT_BRIEF`에 `{ID}`와 `'{ID}i'`(내부용) 추가.
+- **새 제품 브리프 만들기:** `brief/data/{ID}.json` 작성 → `python scripts/build_brief.py {ID}` → `deck.js`의 `KT_BRIEF`에 `{ID}`와 `'{ID}i'`(사내용) 추가.
 - 브리프 HTML을 직접 고치면 다음 생성 때 덮어써짐. 고칠 내용은 `brief/data/{ID}.json`에 반영할 것.
-- 내부용 브리프(`*-internal.html`)도 현재 공개 주소에 올라가 있음. 비공개 저장소로 옮길지 검토 필요.
+- 사내용 브리프(`*-internal.html`)도 현재 공개 주소에 올라가 있음. 비공개 저장소로 옮길지 검토 필요.
 
 ### 스크립트 (`scripts/`)
 
@@ -229,7 +229,7 @@ python -m http.server 8765
 
 ## 8. 남은 과제
 
-- 내부용 브리프를 공개 저장소에서 분리할지 결정
+- 사내용 브리프를 공개 저장소에서 분리할지 결정
 - 브리프 후속 확인: 본문에 제품명이 없는 논문의 귀속(9004·256·9001·768), 원문 미확인 수치(1·137·531·508)
 - 설치한 Agent 10개의 인식·시험 운전
 - Heuron PD 허가(제허 25-368)의 성능 문서 입수, 논문 버전과 허가 버전 대응 확인

@@ -97,13 +97,13 @@ footer{color:var(--mut);font-size:12.5px;margin-top:18px;text-align:right}
 <tbody>
 <tr><td>허가 확인</td><td>국가별 DB 개별 조회</td><td>품목 단위 판정(보유 · 별도 품목 · 미확인) + 원문 PDF 열람</td></tr>
 <tr><td>근거 비교</td><td>제조사 자료 · 개별 논문</td><td>25개 제품 동일 기준 근거 수준 · 대표 성능 · 출처 번호</td></tr>
-<tr><td>설명 자료</td><td>제품별 수작업 발표 자료</td><td>데이터 파일 1개 → 공개용 · 내부용 Evidence Brief 자동 생성</td></tr>
+<tr><td>설명 자료</td><td>제품별 수작업 발표 자료</td><td>데이터 파일 1개 → 외부용 · 사내용 Evidence Brief 자동 생성</td></tr>
 </tbody></table></div>
 <div class="glance"><div class="t mono">AT A GLANCE</div><div>
 연동 제품: <b>25종</b> · 연구: <b>243건</b> · 출처: <b>392건</b><br>
 보관 원문: <b>식약처 공개 문서 200여 건 · FDA 510(k) 16건 · 신의료기술평가보고서 6건</b><br>
 기간·규모: <b>2026-12-14 ~ 12-18 (5일) · 커밋 315건</b><br>
-핵심 차별화: <b>모든 수치에 원문 출처, 불리한 결과까지 기록하는 내부용 브리프</b></div></div>
+핵심 차별화: <b>모든 수치에 원문 출처, 불리한 결과까지 기록하는 사내용 브리프</b></div></div>
 <div class="key">핵심: 의료 AI 도입 검토에 필요한 근거를 한곳에서 확인</div>
 </section>
 
@@ -112,7 +112,7 @@ footer{color:var(--mut);font-size:12.5px;margin-top:18px;text-align:right}
 <div class="g3">
 <div class="c feat"><span class="chip mono">FEATURE-01</span><b>제품 목록 · 비교</b><ul><li>분야 · 제조사 · 근거 수준 필터</li><li>제품 간 항목 비교</li><li><a href="https://srleeinkorea.github.io/mailink-ai-spec/#/">사이트 첫 화면</a></li></ul></div>
 <div class="c feat"><span class="chip mono">FEATURE-02</span><b>제품 상세</b><ul><li>소개 → 사양 → 인증·급여 → 근거 → 출처</li><li>허가 문서 · 논문 그림 페이지 내 열람</li><li><a href="https://srleeinkorea.github.io/mailink-ai-spec/#/p/820">예시: Heuron PD</a></li></ul></div>
-<div class="c feat"><span class="chip mono">FEATURE-03</span><b>Evidence Brief</b><ul><li>발표용 슬라이드 (공개용 · 내부용)</li><li>내부용: 불리한 결과 · 검토표 추가</li><li><a href="https://srleeinkorea.github.io/mailink-ai-spec/brief/493.html">기준 브리프 493</a></li></ul></div>
+<div class="c feat"><span class="chip mono">FEATURE-03</span><b>Evidence Brief</b><ul><li>발표용 슬라이드 (외부용 · 사내용)</li><li>사내용: 불리한 결과 · 검토표 추가</li><li><a href="https://srleeinkorea.github.io/mailink-ai-spec/brief/493.html">기준 브리프 493</a></li></ul></div>
 </div>
 </section>
 
@@ -128,7 +128,7 @@ footer{color:var(--mut);font-size:12.5px;margin-top:18px;text-align:right}
 <div class="glance"><div class="t mono">운영 원칙</div><div>
 화면 파일은 직접 수정하지 않고 <b>원본 데이터만 수정</b><br>
 원문 PDF는 <b>저장소에 보관</b> (원문 사이트 변경 대비)<br>
-브리프도 동일 구조: <b>제품별 데이터 파일 1개 → 공통 생성기 → 공개용 · 내부용</b><br>
+브리프도 동일 구조: <b>제품별 데이터 파일 1개 → 공통 생성기 → 외부용 · 사내용</b><br>
 모든 변경은 <b>커밋 기록으로 추적 · 복구</b></div></div>
 </section>
 
@@ -140,7 +140,7 @@ footer{color:var(--mut);font-size:12.5px;margin-top:18px;text-align:right}
 <tr><td>출처 표기</td><td>모든 값에 출처 · 원문 쪽 번호 · 확인일</td><td>수치 옆 번호 → 원문 연결</td></tr>
 <tr><td>미보고 구분</td><td>"보고되지 않음"과 "확인 필요" 분리</td><td>원문에 없는 값과 미조사 값을 다르게 표시</td></tr>
 <tr><td>허가 판정</td><td>품목 단위: 보유 · 별도 품목 · 미확인 · 의료기기 비해당</td><td>같은 회사 다른 제품의 FDA 허가는 "별도 품목"</td></tr>
-<tr><td>불리한 결과</td><td>유의차 없음 · 성능 저하 하위군 기록</td><td>내부용 브리프 Limitations 장면</td></tr>
+<tr><td>불리한 결과</td><td>유의차 없음 · 성능 저하 하위군 기록</td><td>사내용 브리프 Limitations 장면</td></tr>
 <tr><td>그림 라이선스</td><td>CC BY 원본 · 비상업/변경금지 표기 후 열람 · 그 외 재작성</td><td>원문 그림 370여 개, 재작성 도표 77편</td></tr>
 <tr><td>추정 금지</td><td>유의성 · 버전 대응 추정 금지, 약어 정식 명칭 병기</td><td>CUPS (Clinically Uncertain Parkinsonian Syndromes, 임상적으로 불확실한 파킨슨증)</td></tr>
 </tbody></table></div>
@@ -155,7 +155,7 @@ footer{color:var(--mut);font-size:12.5px;margin-top:18px;text-align:right}
 <tr><td>12-15</td><td>공식 자료 수집</td><td>maiLink 화면 캡처 20개 제품, 신의료기술평가보고서 6건 대조</td><td>56</td></tr>
 <tr><td>12-16</td><td>내부 교육용 재구성</td><td>25개 제품 지식 전달 구조 재편, 임상 근거 전수 감사, 제조사 최신 자료</td><td>46</td></tr>
 <tr><td>12-17</td><td>근거 화면 · 브리프</td><td>저널 지표, EUDAMED(유럽 의료기기 DB) 대조, 식약처 원문 189건, 논문 그림, 브리프 4종</td><td class="hl">113</td></tr>
-<tr><td>12-18</td><td>정리 · 체계화</td><td>파일 정리, 인수인계 문서, AI Agent 10개 설치, <b>25개 전 제품 공개용 · 내부용 브리프 완성</b></td><td>12</td></tr>
+<tr><td>12-18</td><td>정리 · 체계화</td><td>파일 정리, 인수인계 문서, AI Agent 10개 설치, <b>25개 전 제품 외부용 · 사내용 브리프 완성</b></td><td>12</td></tr>
 </tbody></table></div>
 </section>
 
@@ -168,8 +168,8 @@ footer{color:var(--mut);font-size:12.5px;margin-top:18px;text-align:right}
 <tr><td>허가 확인</td><td>"Heuron IPD"로 등록 → 2025-06 허가 명칭은 IPD · NM 통합 <b>Heuron PD</b> (제허 25-368호)</td><td>공식 명칭 변경, 이전 이름 검색 유지</td></tr>
 <tr><td>허가 문서</td><td>IPD 품목 문서만 연결, NM 품목(제인 24-913호) 누락</td><td>NM 원문 14건 확보, 품목별 표 분리</td></tr>
 <tr><td>논문 귀속</td><td>논문 5편 중 제품명 미기재 논문, 허가 범위 밖 환자군 1편</td><td>귀속 근거 별도 기록, 공개 여부는 결정 과제로 관리</td></tr>
-<tr><td>성능 수치</td><td>보정값 · 원값 · 판독자별 결과 혼재</td><td>원문 쪽 번호와 함께 구분, 판독자 차이는 내부용 기록</td></tr>
-<tr><td>브리프</td><td>기준 형식(493) 첫 확장 적용</td><td class="hl">공개용 11장 · 내부용 14장, 넘침 0건</td></tr>
+<tr><td>성능 수치</td><td>보정값 · 원값 · 판독자별 결과 혼재</td><td>원문 쪽 번호와 함께 구분, 판독자 차이는 사내용 기록</td></tr>
+<tr><td>브리프</td><td>기준 형식(493) 첫 확장 적용</td><td class="hl">외부용 11장 · 사내용 14장, 넘침 0건</td></tr>
 </tbody></table></div>
 <div class="key">핵심: 기준 제품에서 만든 규칙을 25개 전 제품에 적용</div>
 </section>
@@ -204,7 +204,7 @@ footer{color:var(--mut);font-size:12.5px;margin-top:18px;text-align:right}
 <h2><span class="no">7</span>시사점</h2>
 <div class="g3">
 <div class="c no"><b>기준 확정 지연 → 재작업</b><span>화면 개편 후 복원, 브리프 형식 3회 변경 (508 → 768 → 493)</span></div>
-<div class="c no"><b>공개 범위 미확정</b><span>내부용 브리프 공개 주소 게시 → 분리 과제</span></div>
+<div class="c no"><b>공개 범위 미확정</b><span>사내용 브리프 공개 주소 게시 → 분리 과제</span></div>
 <div class="c no"><b>데이터 파일 증가</b><span>필요 시마다 추가해 48개 → 영역별 5~6개 통합 필요</span></div>
 <div class="c ok"><b>기준 제품 완주 효과</b><span>493 형식을 공통 틀로 고정 → 25개 전 제품으로 확장</span></div>
 <div class="c ok"><b>원칙의 문서화</b><span>작업 중 규칙을 즉시 지시서에 반영 → 다음 작업 기준</span></div>

@@ -228,7 +228,7 @@ html{scroll-padding-top:24px}
 <figcaption><ul class="cl">
 <li>조사 · 판정 결과는 원본 데이터(data/*.yaml) 한 곳에 저장</li>
 <li>사이트 화면은 원본 데이터로 자동 생성</li>
-<li>Evidence Brief 공개용 · 내부용 전체 장면 QA 검사</li>
+<li>Evidence Brief 외부용 · 사내용 전체 장면 QA 검사</li>
 <li>배포 완료 기준: 실제 주소 반영 확인</li>
 </ul></figcaption>
 </figure>
@@ -280,8 +280,8 @@ html{scroll-padding-top:24px}
 <tr id="a-appr"><td><i class="dot j"></i>Appraisal<br><small class="fn">appraisal.md</small></td><td>근거 수준 A~E, 핵심 논문 2~3건, 대표 성능·자료별 범위</td><td>Evidence·Lead·Access 결과</td><td>evidence.yaml, performance.yaml</td><td><span class="tag o">Opus · 순차</span></td></tr>
 <tr id="a-build"><td><i class="dot b"></i>Build &amp; Release<br><small class="fn">build-release.md</small></td><td>YAML → JSON 빌드, 지식 그래프, 검증, CI, 배포, 실제 주소에서 반영 확인</td><td>data/*.yaml</td><td>products.json, knowledge_graph.json, 배포</td><td><span class="tag">Sonnet · 순차</span></td></tr>
 <tr id="a-front"><td><i class="dot b"></i>Frontend/UX<br><small class="fn">frontend.md</small></td><td>Overview·Spec·상세·비교 화면, 다크 모드, 키보드 이동. 브리프는 틀에 없는 장면 유형이 필요할 때만 공통 틀 수정</td><td>생성 JSON</td><td>index.html, 브리프 공통 틀</td><td><span class="tag">Sonnet · 순차</span></td></tr>
-<tr id="a-cont"><td><i class="dot b"></i>Content<br><small class="fn">content.md</small></td><td>Evidence Brief(493 형식, 공개용·내부용), 한 줄 요약, 재사용 불가 그림의 새 도표. 제품별 HTML을 직접 만들지 않고 데이터만 씀</td><td>판정 결과, 공개 수치</td><td>brief/data/{id}.json → brief/{id}.html · {id}-internal.html</td><td><span class="tag">Sonnet · 병렬 가능</span></td></tr>
-<tr id="a-qa"><td><i class="dot q"></i>QA<br><small class="fn">qa.md</small></td><td>고위험 항목 전수 + 나머지 20% 원문 대조, 화면 점검. 브리프는 공개용·내부용 전체 장면, 넘침·인쇄·전체 화면, 다른 제품 회귀 점검</td><td>완성본</td><td>승인 또는 반려(수정 전·후·근거)</td><td><span class="tag o">Opus · 독립 문맥</span></td></tr>
+<tr id="a-cont"><td><i class="dot b"></i>Content<br><small class="fn">content.md</small></td><td>Evidence Brief(493 형식, 외부용·사내용), 한 줄 요약, 재사용 불가 그림의 새 도표. 제품별 HTML을 직접 만들지 않고 데이터만 씀</td><td>판정 결과, 공개 수치</td><td>brief/data/{id}.json → brief/{id}.html · {id}-internal.html</td><td><span class="tag">Sonnet · 병렬 가능</span></td></tr>
+<tr id="a-qa"><td><i class="dot q"></i>QA<br><small class="fn">qa.md</small></td><td>고위험 항목 전수 + 나머지 20% 원문 대조, 화면 점검. 브리프는 외부용·사내용 전체 장면, 넘침·인쇄·전체 화면, 다른 제품 회귀 점검</td><td>완성본</td><td>승인 또는 반려(수정 전·후·근거)</td><td><span class="tag o">Opus · 독립 문맥</span></td></tr>
 </tbody>
 </table>
 </div>
@@ -375,16 +375,16 @@ html{scroll-padding-top:24px}
 <div class="in">
 <h2><span class="no">5</span>Evidence Brief: 493 형식 통일</h2>
 <ul class="cl">
-<li>기준 제품: 493 Medical Insight-ICH 공개용·내부용 브리프 (설정 <code>brief.reference</code>)</li>
+<li>기준 제품: 493 Medical Insight-ICH 외부용·사내용 브리프 (설정 <code>brief.reference</code>)</li>
 <li>형식 문서: <code>packs/medical-ai/BRIEF_FORMAT.md</code> · 문서와 실제 화면이 다르면 실제 화면이 우선</li>
 <li>요청: <code>BRIEF_REQUEST.md</code>에 제품명·URL을 채워 메인 세션에 붙여 넣음</li>
-<li>제품별 데이터 파일 1개 → 공개용 · 내부용 동시 생성</li>
+<li>제품별 데이터 파일 1개 → 외부용 · 사내용 동시 생성</li>
 </ul>
 <div class="steps">
-<div class="step"><b>brief/data/{id}.json</b><span>장면별 문장·수치·그래프 값·참고문헌. "internal": true 항목은 내부용에만</span></div>
+<div class="step"><b>brief/data/{id}.json</b><span>장면별 문장·수치·그래프 값·참고문헌. "internal": true 항목은 사내용에만</span></div>
 <div class="step"><b>build_brief.py</b><span>공통 틀(evidence-brief.css·js)에 데이터를 넣어 HTML 생성</span></div>
-<div class="step"><b>{id}.html</b><span>공개용: Brief → Summary → How it works → Paper n → Report n → Clinical use → References</span></div>
-<div class="step"><b>{id}-internal.html</b><span>내부용: 공개용 + Limitations(불리한 결과·근거 부족) + 검토표(이해상충·버전·중복 코호트)</span></div>
+<div class="step"><b>{id}.html</b><span>외부용: Brief → Summary → How it works → Paper n → Report n → Clinical use → References</span></div>
+<div class="step"><b>{id}-internal.html</b><span>사내용: 외부용 + Limitations(불리한 결과·근거 부족) + 검토표(이해상충·버전·중복 코호트)</span></div>
 </div>
 <h3 style="font-size:18px;margin:28px 0 8px">브리프 확장 8단계 (ORCHESTRATOR.md)</h3>
 <div class="cyc">
@@ -393,7 +393,7 @@ html{scroll-padding-top:24px}
 <div><b>3 표본 확인</b><span>Orchestrator: Agent 보고 중 수치·제품 귀속을 표본으로 직접 원문 확인</span></div>
 <div><b>4 데이터 작성</b><span>Content: 공통 틀에 들어갈 데이터만 씀 (제품별 HTML 금지)</span></div>
 <div><b>5 틀 수정</b><span>Frontend: 틀에 없는 장면 유형이 필요할 때만 공통 틀을 고침</span></div>
-<div><b>6 검사</b><span>QA: 공개용·내부용 전체 장면, 넘침·이미지·링크·인쇄·전체 화면, 다른 제품 회귀 점검</span></div>
+<div><b>6 검사</b><span>QA: 외부용·사내용 전체 장면, 넘침·이미지·링크·인쇄·전체 화면, 다른 제품 회귀 점검</span></div>
 <div><b>7 배포</b><span>Build &amp; Release: 자동 검증 통과 → <code>brief.live_url</code>에서 새로고침 후 반영 확인</span></div>
 <div><b>8 보고</b><span>실제 주소, 변경사항, 검증 결과, 미확인 근거·추가 검토 항목</span></div>
 </div>
@@ -422,7 +422,7 @@ html{scroll-padding-top:24px}
 <div><b>수시</b><span>새 허가·고시·급여 결정이 나온 제품만<br>→ 조사부터 배포까지 다시 진행</span></div>
 <div><b>분기</b><span>Orchestrator와 QA가 근거 수준 기준·화면 점검</span></div>
 </div>
-<p class="meta" style="margin-top:20px">원칙: 내부용 Brief·가격·영업 메모는 비공개 저장소에 보관.<br>현재: 설정 <code>brief.internal_public: true</code> — 내부용 브리프가 공개 사이트에 있음 (이전 검토 필요)</p>
+<p class="meta" style="margin-top:20px">원칙: 사내용 Brief·가격·영업 메모는 비공개 저장소에 보관.<br>현재: 설정 <code>brief.internal_public: true</code> — 사내용 브리프가 공개 사이트에 있음 (이전 검토 필요)</p>
 </div>
 </section>
 
@@ -577,7 +577,7 @@ cont:{name:'Content',tag:'Sonnet · 병렬 가능',role:'Evidence Brief 데이�
   ]},
 "summary": {"groups": [ ... {"label": "Park 2025 · 판독자 B",
    "result": "정확도 0.96→0.93", "internal": true} ]}`,
- mock:`<div class="mt">Heuron PD Evidence Brief</div><div class="fl"><span>Brief</span><span>Summary</span><span>How it works</span><span>Paper 1~5</span><span>Report 1</span><span class="on">Limitations · 내부용</span><span class="on">검토표 · 내부용</span><span>Clinical use</span><span>References</span></div><p class="mm" style="margin-top:8px">데이터 1개 → 공개용 11장 · 내부용 14장</p>`,
+ mock:`<div class="mt">Heuron PD Evidence Brief</div><div class="fl"><span>Brief</span><span>Summary</span><span>How it works</span><span>Paper 1~5</span><span>Report 1</span><span class="on">Limitations · 사내용</span><span class="on">검토표 · 사내용</span><span>Clinical use</span><span>References</span></div><p class="mm" style="margin-top:8px">데이터 1개 → 외부용 11장 · 사내용 14장</p>`,
  note:'제품별 HTML은 직접 쓰지 않음. 장면 제목은 결과 문장, 모든 수치에 출처 번호',src:'제품 820 Heuron PD · brief/data/820.json (2026-12-17)'},
 qa:{name:'QA',tag:'Opus · 독립 문맥',op:1,role:'원문 대조 감사',
  in:['완성 화면','원문 PDF · 논문 표'],
@@ -589,7 +589,7 @@ qa:{name:'QA',tag:'Opus · 독립 문맥',op:1,role:'원문 대조 감사',
   basis: Sci Rep 2020 표 2 (비율값을 %로 변환)
   cause: 빌드 덮어쓰기 오류`,
  mock:`<div class="rw"><b>ANRISK 민감도</b></div><div class="bar"><span>수정 전</span><i style="width:2%"></i><b>0.805%</b></div><div class="bar"><span>수정 후</span><i class="a" style="width:80%"></i><b>80.5%</b></div><div class="rw mm">반려 → Build 수정 → 재검사 후 승인</div>`,
- note:'고위험 항목(대표 성능 · 허가 · 급여)은 전수 대조. 브리프는 공개용·내부용 전체 장면과 다른 제품 회귀까지 확인',src:'감사 예시: ANRISK (KT 개편 검토 2026-12-16)'}
+ note:'고위험 항목(대표 성능 · 허가 · 급여)은 전수 대조. 브리프는 외부용·사내용 전체 장면과 다른 제품 회귀까지 확인',src:'감사 예시: ANRISK (KT 개편 검토 2026-12-16)'}
 };
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const box=document.getElementById('ex');
