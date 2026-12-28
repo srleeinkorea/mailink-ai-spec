@@ -232,3 +232,24 @@
 .kt-pm .pmt .pms,.kt-pm .pmt thead .pms{text-align:left;white-space:normal;min-width:170px;font-size:12.5px}
 .kt-pm details{margin-top:12px}.kt-pm summary{margin-bottom:8px}
 @media(max-width:700px){.kt-pm .pmt th:first-child{position:sticky;left:0;z-index:1;min-width:118px;max-width:132px;background:var(--card);border-right:1px solid var(--line);font-size:12.5px}.kt-pm .pmt thead th:first-child{background:var(--sec)}.kt-pm .pmt th,.kt-pm .pmt td{padding:8px 9px}}
+/* 논문 요약 상세 원고 */
+.ps{font-size:14.5px;line-height:1.65}
+#revM .ps .rv2k{font-size:21px}
+#revM .ps .rv2s{padding:16px 0}
+#revM .ps .rv2s h4{font-size:16px;margin-bottom:8px}
+#revM .ps .rv2s p+p{margin-top:8px}
+#revM .ps .psl,#revM .ps .psl li{max-width:none}
+.ps .psl{margin:12px 0 0;padding-left:18px}.ps .psl li{margin:4px 0}
+.pst{overflow-x:auto}.pst+h5{margin-top:18px}
+#revM .pst table{width:100%;min-width:0;border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums}
+.pst th,.pst td{padding:8px 10px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line);background:none;text-transform:none;letter-spacing:0;white-space:normal;word-break:keep-all}
+#revM .pst tbody tr:last-child>*{border-bottom:1px solid var(--line)}
+.pst thead th{font-size:13px;font-weight:600;color:var(--fg2);border-bottom-color:var(--line2)}
+#revM .pst tbody th{font-size:14px;font-weight:600;color:var(--fg)}
+#revM .psf{padding-top:4px}#revM .psf+.psf{margin-top:26px}
+#revM .psf h5{font-size:15px;margin:0 0 8px}
+.psf .kt-fig-zoom{display:block;width:100%;padding:0;border:0;background:transparent;cursor:zoom-in}
+.psf .kt-fig-zoom img{display:block;width:100%;max-height:440px;object-fit:contain;background:#fff;border:1px solid var(--line);border-radius:6px}
+.psk{display:flex;gap:16px;font-size:13px}.psk i{display:inline-block;width:12px;height:12px;margin-right:6px;vertical-align:-1px}
+.psx{max-width:640px}.psx svg{display:block;width:100%;height:auto}.psx line{stroke:var(--line)}.psx text{font-size:12px;fill:var(--fg2)}.psx .n{font-weight:700;fill:var(--fg)}
+@media(max-width:600px){.pst th,.pst td{padding:7px 6px;font-size:13px}.psx text{font-size:18px}}
