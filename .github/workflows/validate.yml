@@ -16,4 +16,5 @@ jobs:
       - run: pip install PyYAML
       - run: python scripts/build.py
       - run: python scripts/validate_data.py
+      - run: python scripts/build_paper_pdfs.py
       - run: python scripts/test_knowledge.py

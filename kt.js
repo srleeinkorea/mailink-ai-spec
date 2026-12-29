@@ -137,7 +137,7 @@ function ktOriginal(s){
 }
 function ktPaperRow(s,p){
  const km=ktKey(s,p),rk=p.id+'::'+revKey(s);STK.set(rk,{s,p});
- return `<article class="pl2"><p class="pl2m">${[s.year,s.venue||ktSourceLabel(s),ktDesign(s)].filter(Boolean).map(x=>ktText(x)).join(' · ')}${ktWos(s)}</p><p class="pl2k">${km?esc(km):'요약 작성 전'}</p><p class="pl2t">${esc(s.title)}</p><button type="button" class="pl2b" data-rev="${esc(rk)}">논문 요약</button></article>`;
+ return `<article class="pl2"><p class="pl2m">${[s.year,s.venue||ktSourceLabel(s),ktDesign(s)].filter(Boolean).map(x=>ktText(x)).join(' · ')}${ktWos(s)}</p><p class="pl2k">${km?esc(km):'요약 작성 전'}</p><p class="pl2t">${ktTitleLink(s)}</p><button type="button" class="pl2b" data-rev="${esc(rk)}">논문 요약</button></article>`;
 }
 function ktPaperList(p,other=false){
  const S=other?ktOther(p):ktIntro(p);if(!S.length)return `<p class="ius">${other?'등록된 기타 자료가 없습니다.':'동료심사 논문 확인 필요'}</p>`;
@@ -417,7 +417,11 @@ function ktAppraise(s){
  const m=(k,v)=>`<span class="ap ${v}">${{o:'○',x:'×',u:'–'}[v]} ${k}<i class="sr">${{o:' 해당',x:' 해당 없음',u:' 미기재'}[v]}</i></span>`;
  return `<b>${ktDesign(s)}</b>${m('다기관',multi)}${m('외부 검증',ext)}`;
 }
-function ktTitleLink(s){const u=s.doi?'https://doi.org/'+s.doi:s.url;return u?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(s.title)} ↗</a>`:`${esc(s.title)} <small>원문 확인 필요</small>`;}
+/* 논문명 클릭: 저장소에 원문 PDF가 있으면(paper_pdfs.js, CC BY·CC0) 모달로, 없으면 출판사 페이지를 새 창으로 연다 */
+function ktTitleLink(s){
+ const f=(window.KT_PDFS||{})[(s.doi||'').toLowerCase()];
+ if(f)return `<a href="${esc(f.f)}" data-pdf="${esc(f.f)}" data-pdft="${esc(s.title)}" data-pdfs="${esc([s.venue,s.year,f.v,f.l,'doi:'+s.doi].filter(Boolean).join(' · '))}" title="원문 PDF 보기">${esc(s.title)} <span class="pdft">PDF</span></a>`;
+ const u=s.doi?'https://doi.org/'+s.doi:s.url;return u?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(s.title)} ↗</a>`:`${esc(s.title)} <small>원문 확인 필요</small>`;}
 function ktLimits(s){
  return [s.expert?`<span class="nbox">${ktText(s.expert)}</span>`:'',s.coi?`<span class="coi"><b>이해관계</b> ${ktText(s.coi)}</span>`:''].filter(Boolean).join('')||'<span class="spec-none">—</span>';
 }

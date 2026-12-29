@@ -505,14 +505,15 @@ button.hn{all:unset;display:block;margin-top:8px;font-size:38px;line-height:1.1;
 </div></footer>
 <div class="cmpbar" id="cmpbar"><span id="cmpTxt" style="font-size:13px"></span><button class="btn sm" id="cmpClr">해제</button><button class="btn sm pri" id="cmpGo">비교하기</button></div>
 
-<link rel="stylesheet" href="kt.css?v=20261228-sum">
+<link rel="stylesheet" href="kt.css?v=20261229-pdf">
 <link rel="stylesheet" href="deck.css?v=20261217-2">
 <script src="journals.js?v=20261217-wos"></script>
 <script src="paper_notes.js?v=20261229-ps"></script>
+<script src="paper_pdfs.js?v=20261229-pdf"></script>
 <script src="mfds_docs.js?v=20261217-nm"></script>
 <script src="evidence-charts.js?v=3"></script>
 <script src="zoom.js?v=20261221-zoom"></script>
-<script src="kt.js?v=20261229-ps"></script>
+<script src="kt.js?v=20261229-pdf"></script>
 <script src="deck.js?v=20261229-pd"></script>
 <script src="auto.js?v=20261222-auto"></script>
 <script src="add.js?v=20261228-link"></script>
@@ -1193,7 +1194,7 @@ function bar(){
 document.addEventListener("change",e=>{const t=e.target;if(t.dataset.f){const k=t.dataset.f;st.f[k]=t.checked?[...st.f[k],t.value]:st.f[k].filter(x=>x!==t.value);rows();return}if(t.dataset.pick){const id=t.dataset.pick;st.pick=t.checked?[...st.pick.filter(x=>x!==id),id].slice(-4):st.pick.filter(x=>x!==id);if(st.pick.length===4&&t.checked)rows();bar()}});
 document.addEventListener("toggle",e=>{const d=e.target;if(d.matches&&d.matches("details.fg")){if(d.open){st.open=d.dataset.g;document.querySelectorAll("details.fg[open]").forEach(x=>{if(x!==d)x.open=false})}else if(st.open===d.dataset.g)st.open=null}},true);
 document.addEventListener("click",e=>{
-  {const b=e.target.closest&&e.target.closest("[data-pdf]");if(b){const dm=document.getElementById("mfdsM");if(dm&&dm.open)dm.close();let m=document.getElementById("pdfm");if(!m){m=document.createElement("div");m.id="pdfm";m.innerHTML='<div class="bx"><div class="hd"><span></span><span><a target="_blank" rel="noopener">새 창으로 열기 ↗</a><button aria-label="닫기">×</button></span></div><iframe title="PDF 문서"></iframe></div>';document.body.appendChild(m);m.addEventListener("click",ev=>{if(ev.target===m||ev.target.tagName==="BUTTON"){m.classList.remove("on");m.querySelector("iframe").src="about:blank"}})}
+  {const b=e.target.closest&&e.target.closest("[data-pdf]");if(b){if(b.tagName==="A"){if(e.ctrlKey||e.metaKey||e.shiftKey)return;e.preventDefault()}const dm=document.getElementById("mfdsM");if(dm&&dm.open)dm.close();let m=document.getElementById("pdfm");if(!m){m=document.createElement("div");m.id="pdfm";m.innerHTML='<div class="bx"><div class="hd"><span></span><span><a target="_blank" rel="noopener">새 창으로 열기 ↗</a><button aria-label="닫기">×</button></span></div><iframe title="PDF 문서"></iframe></div>';document.body.appendChild(m);m.addEventListener("click",ev=>{if(ev.target===m||ev.target.tagName==="BUTTON"){m.classList.remove("on");m.querySelector("iframe").src="about:blank"}})}
     m.querySelector(".hd span").textContent=b.dataset.pdft+" (출처: "+(b.dataset.pdfs||"식약처 의료기기안심책방")+")";m.querySelector("iframe").src=b.dataset.pdf;m.querySelector(".hd a").href=b.dataset.pdf;m.classList.add("on");return}}
   {const c=e.target.closest&&e.target.closest(".rest .clp,.sp2 .clp");if(c){c.classList.toggle("open");return}}
   const t=e.target;

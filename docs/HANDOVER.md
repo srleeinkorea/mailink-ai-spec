@@ -86,6 +86,7 @@ GitHub Actions 검증 → GitHub Pages 배포
 |---|---|
 | `mfds/` | 식약처 허가 성능 문서, `mfds/docs/`는 의료기기안심책방 공개 원본 PDF (`{제품ID}_{D·L}_{항목}.pdf`, D=현행·L=전환 전 허가) |
 | `fda/` | FDA 510(k) Summary PDF |
+| `papers/` | 인용 논문 원문 PDF. 재배포가 허용된 CC BY·CC0 논문만 보관. 목록은 `data/paper_pdfs.json`, 추가 후 `python scripts/build_paper_pdfs.py` 실행 (화면용 `paper_pdfs.js` 생성) |
 | `hta/` | 한국보건의료연구원 신의료기술평가보고서 (공공누리 4유형) |
 | `reports/` | 제품별 AI 리포트 화면 PDF |
 | `catalog/` | 제조사 카탈로그 |
