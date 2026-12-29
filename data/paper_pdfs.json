@@ -778,6 +778,20 @@
    "version": "출판본",
    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10138086.1/PMC10138086.1.pdf",
    "pages": 13
+  },
+  "10.1148/ryai.240039": {
+   "file": "10.1148_ryai.240039.pdf",
+   "license": "CC BY",
+   "version": "저자 채택본",
+   "source": "https://nva.sikt.no/registration/0198cc945973-5a8f603d-acb9-4ac3-a7c7-57baf74c559c",
+   "pages": 19
+  },
+  "10.1001/jamanetworkopen.2024.37402": {
+   "file": "10.1001_jamanetworkopen.2024.37402.pdf",
+   "license": "CC BY",
+   "version": "출판본",
+   "source": "https://nva.sikt.no/registration/0198cc6862d1-b9cb06c1-2c0a-4fb2-bfba-f4d1ffbe4ffd",
+   "pages": 11
   }
  }
 }
