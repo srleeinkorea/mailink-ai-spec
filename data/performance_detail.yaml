@@ -105,7 +105,7 @@
   - {t: '당뇨망막병증, 의뢰 권장 등급 구분 (확증 임상시험)', n: 584안, m: {sens: '91.4% (87.6–94.3)', spec: '99.3% (97.5–99.9)', ppv: '99.3% (97.4–99.9)', npv: '91.5% (87.8–94.4)', acc: '95.2% (93.1–96.8)'}, src: 신의료기술평가보고서 PV-2023-10 19쪽, url: 'hta/NECA_PV-2023-10.pdf#page=19'}
 '820':
   evals:
-  - {t: Heuron IPD · 진단이 애매한 파킨슨증 (3T MRI), n: 176명, m: {sens: 92.7%, spec: 81.9%, acc: 86.9%}, src: Parkinsonism & Related Disorders 2026, url: 'https://doi.org/10.1016/j.parkreldis.2026.108198'}
+  - {t: Heuron IPD · 진단이 애매한 파킨슨증 (3T MRI), n: 176명, m: {sens: 92.7%, spec: 81.9%, ppv: 81.7%, npv: 92.8%, acc: 86.9%}, src: Parkinsonism & Related Disorders 2026, url: 'https://doi.org/10.1016/j.parkreldis.2026.108198'}
   - {t: 'Heuron IPD · 도파민 운반체 PET 이상 예측 (환자 단위)', n: '렘수면행동장애(iRBD) 74명', m: {sens: '78% (63.3–88.0)', spec: '66.7% (49.6–80.2)', ppv: '74.4% (59.8–85.1)', npv: '71.0% (53.4–83.9)', acc: '73.0% (61.9–81.8)', f1: '0.762'}, src: Frontiers in Neurology 2026, url: 'https://doi.org/10.3389/fneur.2026.1756028'}
 '854':
   evals:
