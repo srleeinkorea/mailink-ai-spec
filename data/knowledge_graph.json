@@ -3527,7 +3527,7 @@
    "sample": "절제된 부분고형 폐선암 환자 122명",
    "condition": "후향적 · 단일 코호트 · 예후 분석(Cox 회귀)",
    "version": null,
-   "limitations": "초록에 제품명이 없어 해당 제품 연구인지 원문 확인 필요(반자동 소프트웨어로만 기재). AI 성능 연구가 아닌 예후 연구이며 후향적·소규모.",
+   "limitations": "AI 성능 연구가 아닌 예후 연구이며 후향적·소규모.",
    "conflicts": null,
    "source_id": "src_69fa3575753ac44d"
   },
@@ -3551,7 +3551,7 @@
    "sample": "3개월 추적 CT 시행 참여자 361명(결절 378개)",
    "condition": "후향적 · 영국 UKLS 시험 데이터 · 기술적 성능 평가",
    "version": "버전 미기재",
-   "limitations": "초록에 제품명이 없어 해당 제품 연구인지 원문 확인 필요. 단일 시험 데이터의 기술 검증으로 임상 결과는 평가하지 않음.",
+   "limitations": "단일 시험 데이터의 기술 검증으로 임상 결과는 평가하지 않음.",
    "conflicts": null,
    "source_id": "src_e17dee2c180ab5f0"
   },
@@ -3683,7 +3683,7 @@
    "sample": "흉부 X선 320건(폐암 105명, 대조 103명)",
    "condition": "후향적 코호트 · 단일기관 · 영국",
    "version": null,
-   "limitations": "초록에 제품명이 없어 해당 제품 연구인지 원문 확인 필요. 후향적·단일기관·소규모.",
+   "limitations": "후향적·단일기관·소규모.",
    "conflicts": null,
    "source_id": "src_0abeebea3d3db04c"
   },
@@ -3695,7 +3695,7 @@
    "sample": "흉부 X선 603,028건, 환자 140,841명 (기흉 유병률 2.0%)",
    "condition": "후향적 · 단일기관(818병상 종합병원) · 실제 임상 도입 전후 이중차분 분석",
    "version": null,
-   "limitations": "후향적·단일기관 관찰연구로 그룹 배정이 무작위가 아니며, 효과는 산소치료에 한정됨. 초록에 제품명이 없어 해당 제품 연구인지 원문 확인 필요.",
+   "limitations": "후향적·단일기관 관찰연구로 그룹 배정이 무작위가 아니며, 효과는 산소치료에 한정됨.",
    "conflicts": null,
    "source_id": "src_f30108a5a233ef5f"
   },
@@ -3791,7 +3791,7 @@
    "sample": "환자 683명",
    "condition": "후향적 · 단일기관 추정 · 미판독 흉부 X선의 AI 결절에 대한 비영상의학과 의사 대응 평가",
    "version": null,
-   "limitations": "후향적·단일 환경 연구로 AI 자체 성능보다 업무 흐름 문제를 다룸. 초록에 제품명이 없어 해당 제품 연구인지 원문 확인 필요.",
+   "limitations": "후향적·단일 환경 연구로 AI 자체 성능보다 업무 흐름 문제를 다룸.",
    "conflicts": null,
    "source_id": "src_12abb04ab8aa8a56"
   },
@@ -3803,7 +3803,7 @@
    "sample": "골연령 손 X선 326명; 판독자 연구 손 95건·흉부 140건",
    "condition": "후향적 · 네덜란드 7개 병원 · 상용 AI 9종 독립 외부 검증 및 판독자 비교(Project AIR)",
    "version": null,
-   "limitations": "후향적 연구이며 초록이 잘려 폐결절 성능 확인 불가, 제품별 익명 처리 가능성. 초록에 제품명이 없어 해당 제품 연구인지 원문 확인 필요.",
+   "limitations": "후향적 연구이며 초록이 잘려 폐결절 성능 확인 불가, 제품별 익명 처리 가능성.",
    "conflicts": null,
    "source_id": "src_9aeac866632f8641"
   },
@@ -3839,7 +3839,7 @@
    "sample": "환자 114명",
    "condition": "후향적 · 단일기관 추정 · COVID-19 폐렴 외래환자 예후 예측",
    "version": null,
-   "limitations": "후향적·소규모(114명) 연구이며 COVID-19 특정 집단에 한정됨, 버전 미기재.",
+   "limitations": "후향적·소규모(114명) 연구이며 COVID-19 특정 집단에 한정됨.",
    "conflicts": null,
    "source_id": "src_5b90803afc189e44"
   },
@@ -3851,7 +3851,7 @@
    "sample": "표본 A 539건(505명), B 637건(302명), C 546건(83명)",
    "condition": "후향적 · 2개 기관 · 3개 표본 외부 검증",
    "version": null,
-   "limitations": "후향적 연구이며 일반적 부적절 위치 민감도는 72.5%까지 낮음. 초록에 제품명이 없어 해당 제품 연구인지 원문 확인 필요.",
+   "limitations": "후향적 연구이며 일반적 부적절 위치 민감도는 72.5%까지 낮음.",
    "conflicts": null,
    "source_id": "src_d848bab90d7c7cf9"
   },
@@ -3875,7 +3875,7 @@
    "sample": "흉부 X선 120건(폐암 60, 대조 60)",
    "condition": "후향적 · 판독자 연구(판독자 30명, 고·저정확도 AI 2종 비교)",
    "version": null,
-   "limitations": "후향적·소규모 판독자 연구로 실제 임상 환경과 다름. 초록에는 제품명이 없으나, 제조사가 이 제품의 근거로 신의료기술평가에 제출한 논문.",
+   "limitations": "후향적·소규모 판독자 연구로 실제 임상 환경과 다름.",
    "conflicts": null,
    "source_id": "src_50fd40ed05056c0f"
   },
@@ -3899,7 +3899,7 @@
    "sample": "대상 확인 필요",
    "condition": "리뷰·총설(사회과학적 분석, 행위자-연결망 이론)",
    "version": null,
-   "limitations": "사회과학적 총설로 성능 데이터가 없는 1차 근거가 아님. 초록에는 제품명이 없으나, 제조사가 이 제품의 근거로 신의료기술평가에 제출한 논문.",
+   "limitations": "사회과학적 총설로 성능 데이터가 없는 1차 근거가 아님.",
    "conflicts": null,
    "source_id": "src_9736c496ea74b6ad"
   },
@@ -3983,7 +3983,7 @@
    "sample": "건강검진 10,476명 (각 군 5,238)",
    "condition": "무작위 대조시험 (실용적·공개표지, 단일기관)",
    "version": null,
-   "limitations": "단일기관·공개표지 설계. 생존 같은 장기 결과는 보지 않음. 초록에는 제품명이 없으나, 제조사가 이 제품의 근거로 신의료기술평가에 제출한 논문.",
+   "limitations": "단일기관·공개표지 설계. 생존 같은 장기 결과는 보지 않음.",
    "conflicts": null,
    "source_id": "src_4c389d2750e84ee7"
   },
@@ -4055,7 +4055,7 @@
    "sample": "흉부 X선 497건, 판독자 6명",
    "condition": "다기관 판독자 연구 · 무작위 교차 설계 · 미국 보스턴 2개 병원",
    "version": null,
-   "limitations": "판독자 6명의 소규모 실험 환경 연구로 실제 진료 효과는 아님. 초록에는 제품명이 없으나, 제조사가 이 제품의 근거로 신의료기술평가에 제출한 논문.",
+   "limitations": "판독자 6명의 소규모 실험 환경 연구로 실제 진료 효과는 아님.",
    "conflicts": null,
    "source_id": "src_cf2a4ba2d34a4b27"
   },
@@ -4079,7 +4079,7 @@
    "sample": "정상 판독 흉부 X선 4208건(3778명)",
    "condition": "후향적 · 단일기관 · 연속 증례",
    "version": null,
-   "limitations": "후향적·단일기관 1개월 자료. 초록에는 제품명이 없으나, 제조사가 이 제품의 근거로 신의료기술평가에 제출한 논문.",
+   "limitations": "후향적·단일기관 1개월 자료.",
    "conflicts": null,
    "source_id": "src_a2220a0e171ffe6f"
   },
@@ -4091,7 +4091,7 @@
    "sample": "흉부 X선 1352건(각 군 676건)",
    "condition": "후향적 코호트 · 단일기관 · 도입 전후 비교",
    "version": null,
-   "limitations": "단일기관 전후 비교라 시기 차이에 따른 교란 가능. 초록에는 제품명이 없으나, 제조사가 이 제품의 근거로 신의료기술평가에 제출한 논문.",
+   "limitations": "단일기관 전후 비교라 시기 차이에 따른 교란 가능.",
    "conflicts": null,
    "source_id": "src_7c344f71ca1b2beb"
   },
@@ -4139,7 +4139,7 @@
    "sample": "흉부 X선 169장 (Lung-RADS 4 결절 118명)",
    "condition": "후향적 판독자 연구 + RCT 표본수 산출 (전문의 4명)",
    "version": null,
-   "limitations": "후향적·소규모 판독자 연구. 초록에는 제품명이 없으나, 제조사가 이 제품의 근거로 신의료기술평가에 제출한 논문.",
+   "limitations": "후향적·소규모 판독자 연구.",
    "conflicts": null,
    "source_id": "src_3caf40f6c064e051"
   },
@@ -4175,7 +4175,7 @@
    "sample": "CAD군 2916건(1521명), 기존군 5681건(3456명)",
    "condition": "후향적 진단 코호트 · 단일기관 · 도입 전후 비교(성향점수 매칭)",
    "version": null,
-   "limitations": "단일기관 전후 비교의 후향적 연구. 초록에는 제품명이 없으나, 제조사가 이 제품의 근거로 신의료기술평가에 제출한 논문.",
+   "limitations": "단일기관 전후 비교의 후향적 연구.",
    "conflicts": null,
    "source_id": "src_ea8bbe676f3bfcc9"
   },
@@ -4187,7 +4187,7 @@
    "sample": "대상 확인 필요",
    "condition": "후향적 · 다기관(5개 기관) · 판독자 연구",
    "version": null,
-   "limitations": "환자군과 대조군 출처 기관이 달라 선택 편향 가능. 초록에는 제품명이 없으나, 제조사가 이 제품의 근거로 신의료기술평가에 제출한 논문.",
+   "limitations": "환자군과 대조군 출처 기관이 달라 선택 편향 가능.",
    "conflicts": null,
    "source_id": "src_f2706cbdd13caaed"
   },
@@ -4199,7 +4199,7 @@
    "sample": "영상 519건(폐암 98명, 비폐암 196명), 판독자 8명",
    "condition": "판독자 연구 · 미국 NLST 데이터",
    "version": null,
-   "limitations": "선별된 증례의 실험적 판독 환경. 초록에는 제품명이 없으나, 제조사가 이 제품의 근거로 신의료기술평가에 제출한 논문.",
+   "limitations": "선별된 증례의 실험적 판독 환경.",
    "conflicts": null,
    "source_id": "src_84e5a2d2750aa2d2"
   },
@@ -4211,7 +4211,7 @@
    "sample": "대상자 244명",
    "condition": "환자-대조군 · 판독자 연구",
    "version": null,
-   "limitations": "이상 비율 60%의 환자-대조군 설계로 실제 유병률과 다름. 초록에는 제품명이 없으나, 제조사가 이 제품의 근거로 신의료기술평가에 제출한 논문.",
+   "limitations": "이상 비율 60%의 환자-대조군 설계로 실제 유병률과 다름.",
    "conflicts": null,
    "source_id": "src_11cfc05ba60e5be1"
   },
@@ -4283,7 +4283,7 @@
    "sample": "흉부 X선 218건(미검출 폐암 168명·187병변, 정상 50건)",
    "condition": "후향적 · 판독자 연구(흉부영상 전문의 4명)",
    "version": null,
-   "limitations": "미검출 폐암 위주로 선별된 데이터라 실제 유병률과 다름. 초록에는 제품명이 없으나, 제조사가 이 제품의 근거로 신의료기술평가에 제출한 논문.",
+   "limitations": "미검출 폐암 위주로 선별된 데이터라 실제 유병률과 다름.",
    "conflicts": null,
    "source_id": "src_77658863c29ed213"
   },
@@ -4295,7 +4295,7 @@
    "sample": "참여자 5485명(결절 데이터 577건)",
    "condition": "외부 검증 · 미국 NLST 데이터(23개 기관)",
    "version": null,
-   "limitations": "고위험 흡연자 집단의 과거 데이터를 쓴 후향적 검증. 초록에는 제품명이 없으나, 제조사가 이 제품의 근거로 신의료기술평가에 제출한 논문.",
+   "limitations": "고위험 흡연자 집단의 과거 데이터를 쓴 후향적 검증.",
    "conflicts": null,
    "source_id": "src_d09e2fc954eac4b7"
   },
@@ -4307,7 +4307,7 @@
    "sample": "흉부 X선 10285건(10202명, 폐암 10건)",
    "condition": "후향적 · 외부 검증 · 한국 건강검진 집단",
    "version": null,
-   "limitations": "폐암 10건으로 매우 적어 민감도 추정이 불안정. 초록에는 제품명이 없으나, 제조사가 이 제품의 근거로 신의료기술평가에 제출한 논문.",
+   "limitations": "폐암 10건으로 매우 적어 민감도 추정이 불안정.",
    "conflicts": null,
    "source_id": "src_c0f11dabb57ff612"
   },
@@ -4319,7 +4319,7 @@
    "sample": "무증상자 흉부 X선 19686건",
    "condition": "후향적 · 외부 검증 · 무증상자 결핵 체계적 선별",
    "version": null,
-   "limitations": "결핵 환자가 4명뿐이라 민감도 추정이 불안정하며 젊은 무증상자 집단에 한정. 초록에는 제품명이 없으나, 제조사가 이 제품의 근거로 신의료기술평가에 제출한 논문.",
+   "limitations": "결핵 환자가 4명뿐이라 민감도 추정이 불안정하며 젊은 무증상자 집단에 한정.",
    "conflicts": null,
    "source_id": "src_95278ceaf1ef4fa1"
   },
@@ -4343,7 +4343,7 @@
    "sample": "환자 1135명",
    "condition": "후향적 · 단일기관 응급실 · 보정(calibration) 연구",
    "version": null,
-   "limitations": "단일기관 데이터로 재보정해 다른 기관 적용성은 미확인. 초록에는 제품명이 없으나, 제조사가 이 제품의 근거로 신의료기술평가에 제출한 논문.",
+   "limitations": "단일기관 데이터로 재보정해 다른 기관 적용성은 미확인.",
    "conflicts": null,
    "source_id": "src_85579ee8489bdc11"
   },
@@ -4367,7 +4367,7 @@
    "sample": "환자 1757명",
    "condition": "후향적 · 다기관(3개 기관) 진단 코호트 · 판독자 연구",
    "version": null,
-   "limitations": "후향적 연구이며 민감도 자체는 70% 수준. 초록에는 제품명이 없으나, 제조사가 이 제품의 근거로 신의료기술평가에 제출한 논문.",
+   "limitations": "후향적 연구이며 민감도 자체는 70% 수준.",
    "conflicts": null,
    "source_id": "src_7f823f41a3c4225e"
   },
@@ -4379,7 +4379,7 @@
    "sample": "환자 169명",
    "condition": "후향적 · 단일기관 · 재현성 연구",
    "version": null,
-   "limitations": "절제된 결절 환자만 대상으로 한 단일기관 연구. 초록에는 제품명이 없으나, 제조사가 이 제품의 근거로 신의료기술평가에 제출한 논문.",
+   "limitations": "절제된 결절 환자만 대상으로 한 단일기관 연구.",
    "conflicts": null,
    "source_id": "src_22189b69e32814d9"
   },
@@ -4391,7 +4391,7 @@
    "sample": "환자 1135명",
    "condition": "후향적 · 단일기관 응급실 · 전공의 판독 비교",
    "version": null,
-   "limitations": "후향적·단일기관 3개월 자료. 초록에는 제품명이 없으나, 제조사가 이 제품의 근거로 신의료기술평가에 제출한 논문.",
+   "limitations": "후향적·단일기관 3개월 자료.",
    "conflicts": null,
    "source_id": "src_761fae3445c0cbf3"
   },
@@ -4415,7 +4415,7 @@
    "sample": "개발 89834건, 외부 검증 1015건",
    "condition": "개발 및 다기관 외부 검증(5개 기관) · 판독자 연구(의사 15명)",
    "version": null,
-   "limitations": "검증 데이터가 정상·이상 균형 선별이라 실제 유병률과 다름. 초록에는 제품명이 없으나, 제조사가 이 제품의 근거로 신의료기술평가에 제출한 논문.",
+   "limitations": "검증 데이터가 정상·이상 균형 선별이라 실제 유병률과 다름.",
    "conflicts": null,
    "source_id": "src_a8c20b94f4b4d0c7"
   },
@@ -4499,7 +4499,7 @@
    "sample": "흉부 X선 18,869장 (2개 병원)",
    "condition": "후향적 · 한 병원에서 학습, 다른 병원에서 시험 (학회 초록)",
    "version": null,
-   "limitations": "학회 초록이며 제품 버전이 적혀 있지 않음",
+   "limitations": null,
    "conflicts": null,
    "source_id": "src_a886639ca728120d"
   },
@@ -4595,7 +4595,7 @@
    "sample": "ILD 197명+대조 197명, 2차 기관 102건",
    "condition": "후향적 · 판독자 연구 · 2개 기관(2차 기관 검증 포함)",
    "version": null,
-   "limitations": "초록에 제품명이 없어 해당 제품 연구인지 원문 확인 필요. 수술 확진 환자와 정상 대조군의 환자-대조 설계로 성능이 과대평가될 수 있음.",
+   "limitations": "수술 확진 환자와 정상 대조군의 환자-대조 설계로 성능이 과대평가될 수 있음.",
    "conflicts": null,
    "source_id": "src_5620ae54ff87a435"
   },
@@ -4631,7 +4631,7 @@
    "sample": "대상 확인 필요",
    "condition": "알고리즘 개발 연구 · 내부·외부 데이터셋 검증",
    "version": null,
-   "limitations": "기술 개발 논문으로 대상 수·성능 수치가 초록에 없고 임상적 유용성은 평가하지 않음. 초록에 제품명이 없어 해당 제품 연구인지 원문 확인 필요.",
+   "limitations": "기술 개발 논문으로 대상 수·성능 수치가 초록에 없고 임상적 유용성은 평가하지 않음.",
    "conflicts": null,
    "source_id": "src_80ebd6c0f5f411b1"
   },
@@ -4859,7 +4859,7 @@
    "sample": "내부 5,066명(암 105), 외부 7,017명(암 111)",
    "condition": "후향적 · 모델 개발(전이학습) · 외부 검증 (미국 2개 코호트)",
    "version": null,
-   "limitations": "검출이 아닌 위험 예측 모델로, 자체 개발 모델이며 상용 검출 제품과의 관계가 불명확. 초록에 제품명이 없어 해당 제품 연구인지 원문 확인 필요.",
+   "limitations": "검출이 아닌 위험 예측 모델로, 자체 개발 모델이며 상용 검출 제품과의 관계가 불명확.",
    "conflicts": null,
    "source_id": "src_993bf63111826ab0"
   },
@@ -4871,7 +4871,7 @@
    "sample": "판독자 연구 여성 258명(암 65건)",
    "condition": "후향적 · 미국·한국 14개 기관 개발·검증 + 다기관 판독자 연구(영상의학과 전문의 15명)",
    "version": null,
-   "limitations": "개발사 루닛이 주도한 후향적 연구이며 판독자 연구 규모가 작음. 본문에서 Lunit INSIGHT DBT를 확인했지만 버전은 적혀 있지 않음. 유방영상 전문의 7명은 민감도에 유의한 변화가 없음.",
+   "limitations": "개발사 루닛이 주도한 후향적 연구이며 판독자 연구 규모가 작음. 유방영상 전문의 7명은 민감도에 유의한 변화가 없음.",
    "conflicts": null,
    "source_id": "src_83be2543a9bae137"
   },
@@ -4883,7 +4883,7 @@
    "sample": "DBT 검사 학습 5,174 · 검증 1,000 · 테스트 655건",
    "condition": "후향적 · 모델 개발 · 미국 9개 기관 데이터",
    "version": null,
-   "limitations": "연구용 모델 개발 논문으로 상용 제품 성능을 직접 보여주지 않으며 테스트셋이 작음. 본문에도 제품명이 없음.",
+   "limitations": "연구용 모델 개발 논문으로 상용 제품 성능을 직접 보여주지 않으며 테스트셋이 작음.",
    "conflicts": null,
    "source_id": "src_164969d8773984c6"
   },
@@ -4943,7 +4943,7 @@
    "sample": "여성 206,929명 (유방암 4,168건)",
    "condition": "예후 연구 · 인구기반 검진 코호트 (캐나다 브리티시컬럼비아)",
    "version": null,
-   "limitations": "검출 AI가 아닌 위험 예측 모델 연구. 초록에 제품명이 없어 해당 제품 연구인지 원문 확인 필요.",
+   "limitations": "검출 AI가 아닌 위험 예측 모델 연구.",
    "conflicts": null,
    "source_id": "src_92d7a9b185f69172"
   },
@@ -4955,7 +4955,7 @@
    "sample": "여성 24,543명 (암 148건)",
    "condition": "전향적 다기관 코호트(AI-STREAM, 한국)의 후향적 2차 분석",
    "version": null,
-   "limitations": "2차 분석이며 추적 1년으로 짧음. 초록에 제품명이 없어 해당 제품 연구인지 원문 확인 필요.",
+   "limitations": "2차 분석이며 추적 1년으로 짧음.",
    "conflicts": null,
    "source_id": "src_769d84b587d0eba0"
   },
@@ -4967,7 +4967,7 @@
    "sample": "여성 82,899명 (유방암 1,011건)",
    "condition": "후향적 · 한국 코호트 · 중앙 7.3년 추적",
    "version": null,
-   "limitations": "후향적 단일 국가 연구이며 초록 수치가 일부 누락. 초록에 제품명이 없어 해당 제품 연구인지 원문 확인 필요.",
+   "limitations": "후향적 단일 국가 연구이며 초록 수치가 일부 누락.",
    "conflicts": null,
    "source_id": "src_70109414c15d61b1"
   },
@@ -4979,7 +4979,7 @@
    "sample": "여성 1,063명 (유방 2,126건, 암 29건)",
    "condition": "전향적 · 단일기관 · 전문의 5명 비교",
    "version": null,
-   "limitations": "단일기관이며 암 29건으로 적음. 초록에 제품명이 없어 해당 제품 연구인지 원문 확인 필요.",
+   "limitations": "단일기관이며 암 29건으로 적음.",
    "conflicts": null,
    "source_id": "src_6678a79311d54bb0"
   },
@@ -4991,7 +4991,7 @@
    "sample": "AI·사람 판독 불일치 유방암 26례",
    "condition": "후향적 · 다기관 데이터셋 기반 판독자 연구(영상의학과 전문의 14명)",
    "version": null,
-   "limitations": "26례의 소규모 후향적 연구로 결론이 잠정적임. 본문에서 제품 확인: Lunit INSIGHT MMG 버전 미기재.",
+   "limitations": "26례의 소규모 후향적 연구로 결론이 잠정적임.",
    "conflicts": null,
    "source_id": "src_213487c9625c2830"
   },
@@ -5015,7 +5015,7 @@
    "sample": "유방암 1,998건",
    "condition": "후향적 · 과거 음성 영상 재분석",
    "version": null,
-   "limitations": "후향적 연구이며 기관·AI 버전이 초록에 없고 수치 정의가 다소 불명확. 본문에서 제품 확인: Lunit INSIGHT MMG 버전 미기재.",
+   "limitations": "후향적 연구이며 수치 정의가 다소 불명확.",
    "conflicts": null,
    "source_id": "src_7ade8b57200335c2"
   },
@@ -5075,7 +5075,7 @@
    "sample": "검진 129,434건",
    "condition": "후향적 · 인구기반 검진 데이터 (노르웨이) · 상용 vs 자체 모델 비교",
    "version": null,
-   "limitations": "후향적 연구이며 상용 모델명이 명시되지 않음. 초록에 제품명이 없어 해당 제품 연구인지 원문 확인 필요.",
+   "limitations": "후향적 연구.",
    "conflicts": null,
    "source_id": "src_9bc375a894dc5606"
   },
@@ -5087,7 +5087,7 @@
    "sample": "개발 10,099명(유방암 478명), 외부 검증 18,360명(유방암 332명)",
    "condition": "전향적 코호트(WashU) 개발 · 외부 검증(Emory) · 미국",
    "version": null,
-   "limitations": "자체 개발한 위험 예측 모델 연구로 검출용 제품 평가가 아님. 초록에 제품명이 없어 해당 제품 연구인지 원문 확인 필요.",
+   "limitations": "자체 개발한 위험 예측 모델 연구로 검출용 제품 평가가 아님.",
    "conflicts": null,
    "source_id": "src_17058931e5f6ae8a"
   },
@@ -5099,7 +5099,7 @@
    "sample": "환자 398명, 유방암 414건",
    "condition": "후향적 · 홍콩 2개 3차 기관 · 유증상 클리닉 환자",
    "version": null,
-   "limitations": "후향적 연구이며 유증상 환자 대상이라 검진 환경에 일반화하기 어려움. 초록에 제품명이 없어 해당 제품 연구인지 원문 확인 필요.",
+   "limitations": "후향적 연구이며 유증상 환자 대상이라 검진 환경에 일반화하기 어려움.",
    "conflicts": null,
    "source_id": "src_82b6d68239d87736"
   },
@@ -5111,7 +5111,7 @@
    "sample": "26,722건 (검진암 332 · 간격암 174 · 다음 회차암 254)",
    "condition": "후향적 · 외부 검증 · 영국 2개 기관 · 상용 AI 3종 비교",
    "version": null,
-   "limitations": "초록에서 제품명이 익명(DL-1~3)이라 루닛 수치를 특정할 수 없음",
+   "limitations": null,
    "conflicts": null,
    "source_id": "src_ee07684621dbe2a4"
   },
@@ -5159,7 +5159,7 @@
    "sample": "유방촬영 2,052건 (중간기 암 514, 정상 1,548)",
    "condition": "후향적 · 검진 데이터 · 전문가 패널 재검토",
    "version": null,
-   "limitations": "후향적 농축 데이터셋이며 기관·국가가 초록에 없음. 초록에 제품명이 없어 해당 제품 연구인지 원문 확인 필요.",
+   "limitations": "후향적 농축 데이터셋이며 기관·국가가 초록에 없음.",
    "conflicts": null,
    "source_id": "src_0aec8965e2b54639"
   },
@@ -5171,7 +5171,7 @@
    "sample": "대상 확인 필요",
    "condition": "무작위 대조시험 (ScreenTrustMRI, 2차 평가변수 보고)",
    "version": null,
-   "limitations": "주평가변수(진행암) 결과가 아닌 중간 보고이며 대상자 수가 초록에 없음. 초록에 제품명이 없어 해당 제품 연구인지 원문 확인 필요.",
+   "limitations": "주평가변수(진행암) 결과가 아닌 중간 보고이며 대상자 수가 초록에 없음.",
    "conflicts": null,
    "source_id": "src_3567e71c8a383509"
   },
@@ -5183,7 +5183,7 @@
    "sample": "개발 21,438명 36,995검사, 외부 검증 16,894건",
    "condition": "모델 개발 · 외부 검증 · Mirai 및 임상 위험모델 비교",
    "version": null,
-   "limitations": "위험 예측용 자체 개발 모델이며 암 농축 데이터 사용. 초록에 제품명이 없어 해당 제품 연구인지 원문 확인 필요.",
+   "limitations": "위험 예측용 자체 개발 모델이며 암 농축 데이터 사용.",
    "conflicts": null,
    "source_id": "src_a3c0eed2a0447405"
   },
@@ -5219,7 +5219,7 @@
    "sample": "검사 65,325건 (3년 내 암 455건)",
    "condition": "후향적 · 단일기관 (스웨덴 Karolinska)",
    "version": null,
-   "limitations": "후향적·단일기관 연구이며 초록 수치 일부가 누락. 초록에 제품명이 없어 해당 제품 연구인지 원문 확인 필요.",
+   "limitations": "후향적·단일기관 연구이며 초록 수치 일부가 누락.",
    "conflicts": null,
    "source_id": "src_e43f8cbb134f0e82"
   },
@@ -5231,7 +5231,7 @@
    "sample": "유방 1,109건(촬영 후 초음파 유도 생검)",
    "condition": "후향적 · 단일기관 추정 · 개발/검증 코호트로 예측모델 구성",
    "version": null,
-   "limitations": "후향적 연구이며 생검 시행 환자만 포함해 선택 편향 가능. 초록에 제품명이 없어 해당 제품 연구인지 원문 확인 필요.",
+   "limitations": "후향적 연구이며 생검 시행 환자만 포함해 선택 편향 가능.",
    "conflicts": null,
    "source_id": "src_1422053b3f8d965e"
   },
@@ -5255,7 +5255,7 @@
    "sample": "환자 78,849명(검진 발견암 887, 간격암 439, 다음 회차암 688)",
    "condition": "후향적 · 영국 2개 검진 기관 · 상용 딥러닝 3종 비교",
    "version": null,
-   "limitations": "후향적 연구이며 제품이 익명(DL-1~3)이라 특정 제품 성능 확인 어려움. 초록에 제품명이 없어 해당 제품 연구인지 원문 확인 필요.",
+   "limitations": "후향적 연구이며 제품이 익명(DL-1~3)이라 특정 제품 성능 확인 어려움.",
    "conflicts": null,
    "source_id": "src_75c98439293999f9"
   },
@@ -5267,7 +5267,7 @@
    "sample": "유방촬영 200건(암 80건)",
    "condition": "후향적 · 판독자 연구(숙련 2명·초보 2명, 상용 AI 2종 비교)",
    "version": null,
-   "limitations": "판독자 4명·200건의 소규모 연구이며 제품이 익명 처리됨. 초록에 제품명이 없어 해당 제품 연구인지 원문 확인 필요.",
+   "limitations": "판독자 4명·200건의 소규모 연구이며 제품이 익명 처리됨.",
    "conflicts": null,
    "source_id": "src_e31bb50bc0eb0b57"
   },
@@ -5303,7 +5303,7 @@
    "sample": "여성 55,581명(검진 발견 유방암 269명)",
    "condition": "전향적 · 인구기반 · 쌍판독 비열등성 연구(ScreenTrustCAD) · 스웨덴 단일 병원",
    "version": null,
-   "limitations": "단일 병원 연구이며 Lunit이 연구비를 지원함. 초록에 제품명이 없어 해당 제품 연구인지 원문 확인 필요.",
+   "limitations": "단일 병원 연구이며 Lunit이 연구비를 지원함.",
    "conflicts": null,
    "source_id": "src_21cf5583341f223a"
   },
@@ -5339,7 +5339,7 @@
    "sample": "여성 276명, 유방 550건",
    "condition": "후향적 · 단일기관 추정 · 생검 전후 연속 촬영 일관성 평가",
    "version": null,
-   "limitations": "후향적·단일 집단(수술 환자) 연구. 초록에 제품명이 없어 해당 제품 연구인지 원문 확인 필요.",
+   "limitations": "후향적·단일 집단(수술 환자) 연구.",
    "conflicts": null,
    "source_id": "src_17ed3899e5824b5e"
   },
@@ -5351,7 +5351,7 @@
    "sample": "여성 3,158명(AI 사용 1,579 vs 미사용 1,579)",
    "condition": "후향적 · 단일 3차 기관 · 성향점수 매칭 코호트(한국)",
    "version": null,
-   "limitations": "후향적·단일기관 연구이며 시기가 달라 기간 효과 가능. 초록에 제품명이 없어 해당 제품 연구인지 원문 확인 필요.",
+   "limitations": "후향적·단일기관 연구이며 시기가 달라 기간 효과 가능.",
    "conflicts": null,
    "source_id": "src_2616239eacc1c0c8"
   },
@@ -5423,7 +5423,7 @@
    "sample": "환자 896명, 유방암 930건",
    "condition": "후향적 · 유방암 환자 분석 (2017년)",
    "version": null,
-   "limitations": "암 환자만 포함해 특이도를 평가할 수 없는 후향적 연구. 초록에 제품명이 없어 해당 제품 연구인지 원문 확인 필요.",
+   "limitations": "암 환자만 포함해 특이도를 평가할 수 없는 후향적 연구.",
    "conflicts": null,
    "source_id": "src_62e8465e2a74b545"
   },
@@ -5459,7 +5459,7 @@
    "sample": "유방촬영 211건 (암 110건)",
    "condition": "후향적 · 터키 인구기반 검진 프로그램 시뮬레이션",
    "version": null,
-   "limitations": "211건의 소규모 농축 데이터셋. 본문에서 제품 확인: Lunit INSIGHT MMG 버전 미기재.",
+   "limitations": "211건의 소규모 농축 데이터셋.",
    "conflicts": null,
    "source_id": "src_3acf2019861f5dbb"
   },
@@ -5471,7 +5471,7 @@
    "sample": "유방촬영 435건 (환자 420명, 악성 149)",
    "condition": "후향적 · 생검 시행 미세석회화 증례",
    "version": null,
-   "limitations": "후향적 연구이며 생검 시행 증례만 포함. 본문에서 제품 확인: Lunit INSIGHT MMG 버전 미기재.",
+   "limitations": "후향적 연구이며 생검 시행 증례만 포함.",
    "conflicts": null,
    "source_id": "src_f999e19c0c1e8cab"
   },
@@ -5483,7 +5483,7 @@
    "sample": "여성 7,364명 (유방암 547명)",
    "condition": "후향적 · 시뮬레이션 연구 (스톡홀름)",
    "version": null,
-   "limitations": "후향적 시뮬레이션이며 정상군 가중치 적용. 초록에 제품명이 없어 해당 제품 연구인지 원문 확인 필요.",
+   "limitations": "후향적 시뮬레이션이며 정상군 가중치 적용.",
    "conflicts": null,
    "source_id": "src_8e50c8ed5d2bbaab"
   },
@@ -5495,7 +5495,7 @@
    "sample": "여성 8,805명(유방암 739명, 대조 8,066명)",
    "condition": "후향적 · 사례-대조 · 스웨덴 단일 학술병원 · 상용 AI 3종 외부 평가",
    "version": null,
-   "limitations": "후향적 사례-대조 설계이며 제품이 익명(AI-1~3)으로 표기됨. 초록에 제품명이 없어 해당 제품 연구인지 원문 확인 필요.",
+   "limitations": "후향적 사례-대조 설계이며 제품이 익명(AI-1~3)으로 표기됨.",
    "conflicts": null,
    "source_id": "src_b921a72c611d9593"
   },
@@ -5507,7 +5507,7 @@
    "sample": "개발 170,230건; 판독자 연구 320건(암 160)",
    "condition": "후향적 · 한국·미국·영국 5개 기관 개발 · 다기관 관찰자 맹검 판독자 연구(영상의학과 전문의 14명)",
    "version": null,
-   "limitations": "개발사(Lunit) 지원 개발 연구로 후향적·농축된 판독 세트 사용. 초록에 제품명이 없어 해당 제품 연구인지 원문 확인 필요.",
+   "limitations": "개발사(Lunit) 지원 개발 연구로 후향적·농축된 판독 세트 사용.",
    "conflicts": null,
    "source_id": "src_5d38352e040dddd9"
   },
@@ -5519,7 +5519,7 @@
    "sample": "디지털 유방촬영 29,107건(암 4,339, 정상 24,768)",
    "condition": "후향적 · 5개 기관 · 알고리즘 개발 예비 연구",
    "version": null,
-   "limitations": "초기 개발 단계 예비 연구로 외부 검증이 없음. 초록에 제품명이 없어 해당 제품 연구인지 원문 확인 필요.",
+   "limitations": "초기 개발 단계 예비 연구로 외부 검증이 없음.",
    "conflicts": null,
    "source_id": "src_ca787d7f16e08380"
   },
@@ -5567,7 +5567,7 @@
    "sample": "검진자 361명 (석회화 분석 327명)",
    "condition": "후향적 분석 · 폐암 검진 코호트 · 저선량 vs 초저선량 CT 비교",
    "version": null,
-   "limitations": "소프트웨어 이름과 버전이 초록에 없고 검진 코호트 한정. 논문에는 제품명이 AVIEW로만 적혀 있어 AVIEW CAC와 같은 제품인지 미확인. 본문에서 제품 확인: AVIEW (Coreline Soft).",
+   "limitations": "검진 코호트 한정. 본문에서 제품 확인: AVIEW (Coreline Soft).",
    "conflicts": null,
    "source_id": "src_61084671bca205c6"
   },
@@ -5783,7 +5783,7 @@
    "sample": "iRBD 환자 74명",
    "condition": "후향적 · 진단 정확도 연구 (DAT PET 기준)",
    "version": null,
-   "limitations": "소규모(74명) 후향적 연구이며 특정 질환군에 한정됨. 본문에서 Heuron IPD 사용 확인. 버전은 적혀 있지 않음. 본문에서 제품 확인: Heuron IPD.",
+   "limitations": "소규모(74명) 후향적 연구이며 특정 질환군에 한정됨. 본문에서 Heuron IPD 사용 확인. 본문에서 제품 확인: Heuron IPD.",
    "conflicts": null,
    "source_id": "src_57be62de6297e55d"
   },
@@ -5807,7 +5807,7 @@
    "sample": "iRBD 환자 66명, 건강 대조 30명",
    "condition": "후향적+전향적 혼합 · 단일기관 추정 · 진단정확도 연구",
    "version": null,
-   "limitations": "소규모 연구이며 반자동 템플릿 방법을 사용해 AI 제품 평가가 아님. 초록에 제품명이 없어 해당 제품 연구인지 원문 확인 필요.",
+   "limitations": "소규모 연구이며 반자동 템플릿 방법을 사용해 AI 제품 평가가 아님.",
    "conflicts": null,
    "source_id": "src_a8fad9d966a7f0c5"
   },
@@ -5879,7 +5879,7 @@
    "sample": "다제조사 실험 대상자 4명",
    "condition": "기술 개발 · 다기관·다제조사(3개 벤더) MRI 실험",
    "version": null,
-   "limitations": "MRI 촬영 기법 개발 연구로 AI 진단 성능 근거가 아니며 대상자가 매우 적음. 초록에 제품명이 없어 해당 제품 연구인지 원문 확인 필요.",
+   "limitations": "MRI 촬영 기법 개발 연구로 AI 진단 성능 근거가 아니며 대상자가 매우 적음.",
    "conflicts": null,
    "source_id": "src_7f92841408addd4c"
   },
@@ -5903,7 +5903,7 @@
    "sample": "257명(신경퇴행성 파킨슨증 157, 비퇴행성 54, 건강인 46)",
    "condition": "전향적 · 다기관(10개 병원, 3개 MRI 제조사) · 진단정확도 연구",
    "version": null,
-   "limitations": "AI가 아닌 사람 영상의학과 전문의 SMwI 성능 연구로 제품 자체의 근거는 간접적임. 초록에 제품명이 없어 해당 제품 연구인지 원문 확인 필요.",
+   "limitations": "AI가 아닌 사람 영상의학과 전문의 SMwI 성능 연구로 제품 자체의 근거는 간접적임.",
    "conflicts": null,
    "source_id": "src_815a316d7406da0b"
   },
@@ -5915,7 +5915,7 @@
    "sample": "내부 IPD 267명·대조 160명, 외부 IPD 24명·대조 27명",
    "condition": "후향적 · 내부(단일기관) + 외부(3개 기관) 검증 · 알고리즘 개발",
    "version": null,
-   "limitations": "후향적 연구이며 외부 검증 규모가 작음(51명). 초록에 제품명이 없어 해당 제품 연구인지 원문 확인 필요.",
+   "limitations": "후향적 연구이며 외부 검증 규모가 작음(51명).",
    "conflicts": null,
    "source_id": "src_e03c9645494e3791"
   },
@@ -6131,7 +6131,7 @@
    "sample": "대상 확인 필요",
    "condition": "전향적 · 다기관 · IRB 승인 1차 의료기관 임상 평가 (학회 논문, 대상자 수 미기재)",
    "version": null,
-   "limitations": "원문 확인 결과 저자 전원 파이헬스케어 소속이며 대상 질환 4종이 같지만, 논문에 제품명(X-EYE)·버전 기재가 없어 동일 시스템 여부는 제조사 확인 필요. 대상자 수·기관 수도 적혀 있지 않음.",
+   "limitations": "대상자 수·기관 수도 적혀 있지 않음.",
    "conflicts": "저자 4명 전원 파이헬스케어 소속 (1명 고려대 겸직)",
    "source_id": "src_d91ceeeee5e9acbc"
   },
@@ -6215,7 +6215,7 @@
    "sample": "환자 2,126명 (여 1,525, 남 601)",
    "condition": "후향적 · 손·팔꿈치 골연령 비교",
    "version": null,
-   "limitations": "후향적 단일 연구로 보이며 제품 버전과 기관 정보가 초록에 없음",
+   "limitations": null,
    "conflicts": null,
    "source_id": "src_657eba6ec03c9265"
   },
@@ -6275,7 +6275,7 @@
    "sample": "교정 진단 아동 200명 (6~17세, 남녀 각 100명)",
    "condition": "후향적 · 단일 치과병원(원광대 대전치과병원)",
    "version": "버전 미기재",
-   "limitations": "단일 치과병원의 교정 진단 표본이고 연령별 사례 수가 적음. 의사 판독과는 비교하지 않음. 논문의 방법 절에는 분석에 쓴 버전 번호 미보고. 운영 버전은 해당 사이트에서 확인함.",
+   "limitations": "단일 치과병원의 교정 진단 표본이고 연령별 사례 수가 적음. 의사 판독과는 비교하지 않음. 운영 버전은 해당 사이트에서 확인함.",
    "conflicts": null,
    "source_id": "src_881629bc71e69b3a"
   },
@@ -6287,7 +6287,7 @@
    "sample": "의대생 53명, 초음파 38장(환자 28명, 이형성증 14 · 정상 24)",
    "condition": "판독자 연구 · AI 보조 전후 비교 (전문의 측정 기준)",
    "version": null,
-   "limitations": "본문에 엠에이아이티 AI 소프트웨어 사용이 명시됨. 제품명과 버전은 적혀 있지 않음. 시험 영상이 38장으로 적고 의료진이 아닌 의대생이 대상이며, 교신저자가 제조사 소속. 화질이 좋은 영상만 사용",
+   "limitations": "본문에 엠에이아이티 AI 소프트웨어 사용이 명시됨. 시험 영상이 38장으로 적고 의료진이 아닌 의대생이 대상이며, 교신저자가 제조사 소속. 화질이 좋은 영상만 사용",
    "conflicts": null,
    "source_id": "src_1f23fc6dc68a9efb"
   },

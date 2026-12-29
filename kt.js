@@ -541,7 +541,7 @@ function ktRev(s,p,B,F){
  ${sec('임상적 의미',h?.m?`<p>${esc(h.m)}</p>`:'')}
  ${sec('한계·주의',lim.length?`<ul>${lim.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:'')}
  ${sec('그림',figs)}
- ${sec('연구 정보',dl([['대상',ktText(s.subj||s.n||'')],['설계',ktText(s.design||'')],['방법',s.method?esc(s.method):''],['제품 버전',s.version?esc(s.version):''],['이해관계',s.coi?esc(s.coi):''],['수록 보고서',H]]))}
+ ${sec('연구 정보',dl([['대상',ktText(s.subj||s.n||'')],['설계',ktText(s.design||'')],['방법',s.method?esc(s.method):''],['제품 버전',s.version?esc(s.version):''],['제품 확인',s.name_note?esc(s.name_note):''],['이해관계',s.coi?esc(s.coi):''],['수록 보고서',H]]))}
  ${sec('서지 정보',dl([['학술지',esc([s.venue,b&&[b.vol&&`Vol. ${b.vol}`,b.iss&&`No. ${b.iss}`,b.pg&&`pp. ${b.pg}`].filter(Boolean).join(', ')].filter(has).join(' · '))],['게재일',esc(b?.date||s.year||'')],['저자',b?.au?.length?esc(cut(b.au,6,'명')):''],['소속',b?.inst?.length?esc(cut(b.inst,4,'곳')):''],['DOI',s.doi?`<a href="https://doi.org/${esc(s.doi)}" target="_blank" rel="noopener">${esc(s.doi)}</a>`:''],['PMID',(s.pmid||b?.pmid)?`<a href="https://pubmed.ncbi.nlm.nih.gov/${esc(s.pmid||b.pmid)}/" target="_blank" rel="noopener">${esc(s.pmid||b.pmid)}</a>`:''],['열람·라이선스',esc([b&&OAK[b.oa],(f?.license||b?.lic||'').toUpperCase()].filter(has).join(' · '))]]))}
  <p class="rvs">한 줄 요약·요약은 초록·공개 자료 기준 정리 (원문 전체 대조 전) · 서지: ${esc(B.source||'OpenAlex')}${F.asof?` · 그림: Europe PMC (${esc(F.asof)} 조회)`:''}</p>`;
 }
