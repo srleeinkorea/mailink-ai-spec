@@ -855,6 +855,20 @@
    "version": "출판본",
    "source": "https://www.thelancet.com/action/showPdf?pii=S2589-7500%2820%2930185-0",
    "pages": 7
+  },
+  "10.1148/radiol.2019191225": {
+   "file": "10.1148_radiol.2019191225.pdf",
+   "license": "CC BY",
+   "version": "출판본",
+   "source": "https://web.archive.org/web/20221117170714/http://pubs.rsna.org/doi/pdf/10.1148/radiol.2019191225",
+   "pages": 8
+  },
+  "10.1186/s43055-024-01353-5": {
+   "file": "10.1186_s43055_024_01353_5.pdf",
+   "license": "CC BY",
+   "version": "출판본",
+   "source": "https://web.archive.org/web/20260408173203/https://link.springer.com/content/pdf/10.1186/s43055-024-01353-5.pdf",
+   "pages": 14
   }
  }
 }
