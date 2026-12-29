@@ -13,6 +13,7 @@ brief/data/<id>.json  →  brief/<id>.html (외부 발표용) · brief/<id>-inte
 """
 import html
 import json
+import math
 import re
 import sys
 from pathlib import Path
@@ -61,31 +62,78 @@ class Brief:
                 f'<figcaption>{self.t(f.get("cap", ""))}</figcaption></figure>')
 
     # ---------- 그래프 ----------
-    def forest(self, c):
-        lo, hi = c['axis'][0], c['axis'][1]
-        ticks = c['axis'][2]
-        pos = lambda v: (v - lo) / (hi - lo) * 100
-        grid = ''.join(f'<u class="{"rf" if c.get("ref") == t else ""}" style="left:{pos(t):.1f}%"></u>' for t in ticks)
-        rows = []
-        for r in c['rows']:
-            if not self.show(r):
-                continue
-            bar = ''
-            if r.get('lo') is not None:
-                bar = f'<s class="{r["cls"]}" style="left:{pos(r["lo"]):.1f}%;width:{pos(r["hi"]) - pos(r["lo"]):.1f}%"></s>'
-            ci = f'<small>({r["ci"]})</small>' if r.get('ci') else ''
-            rows.append(f'<div class="fw"><span>{self.t(r["label"])}</span><i>{grid}{bar}'
-                        f'<em class="{r["cls"]}" style="left:{pos(r["v"]):.1f}%"></em></i><b>{r.get("text", r["v"])}{ci}</b></div>')
-        ax = ''.join(f'<small style="left:{pos(t):.1f}%">{t}</small>' for t in ticks)
-        rows.append(f'<div class="fw ax"><span></span><i>{ax}</i><b></b></div>')
-        return self.chart_wrap(c, f'<div class="fo{" dense" if len(rows) > 6 else ""}" role="group" aria-label="{E(c["title"])}">{"".join(rows)}</div>')
+    # 막대(bars)·점(forest) 공통 배치: 이름 | 그림 | 수치 세 열. 이름이 빈 행은 바로 위 행과 한 묶음으로 보고
+    # 이름을 묶음 가운데에 둠. 수치는 숫자·표시(*)·보조 수치를 따로 세워 줄을 맞춤. 축은 항상 표시.
+    @staticmethod
+    def width(s, size):
+        """글자 폭 어림값(px). 이름·수치 열 너비를 내용에 맞추는 데 씀"""
+        s = html.unescape(re.sub(r'<[^>]+>', '', str(s)))
+        return sum(size * (1 if ord(ch) > 0x1100 else .32 if ch in ' .,()|:~' else .72 if 'A' <= ch <= 'Z' else .6) for ch in s)
 
-    def bars(self, c):
-        mx = c.get('max', 100)
-        rows = ''.join(
-            f'<div class="br"><span>{self.t(r["label"])}</span><i><em class="{r["cls"]}" style="width:{r["v"] / mx * 100:.1f}%"></em></i><b>{r.get("text", r["v"])}</b></div>'
-            for r in c['rows'] if self.show(r))
-        return self.chart_wrap(c, f'<div class="bars">{rows}</div>')
+    @staticmethod
+    def ticks(mx):
+        step = next(k * 10 ** e for e in range(-3, 5) for k in (1, 2, 2.5, 5) if mx / (k * 10 ** e) <= 5.01)
+        return [round(step * i, 6) for i in range(int(mx / step + 1.001))]
+
+    @staticmethod
+    def value(r):
+        """'0.92 *' → 수치 / 표시 / 보조 수치"""
+        m = re.match(r'^(.*?)(?: (\(.*\)))?(?: (\*|ns))?$', str(r.get('text', r['v'])))
+        sub = f'({r["ci"]})' if r.get('ci') else r.get('n') or m[2] or ''
+        return m[1], m[3] or '', sub
+
+    def plot(self, c, narrow=False):
+        rows = [r for r in c['rows'] if self.show(r)]
+        dot = c['type'] == 'forest'
+        if c.get('axis'):
+            lo, hi, ticks = c['axis']
+        else:
+            lo, hi = 0, c.get('max', 100)
+            ticks = self.ticks(hi)
+        f = math.log if c.get('log') else float
+        pos = lambda v: max(0, min(100, (f(v) - f(lo)) / (f(hi) - f(lo)) * 100))
+        dec = max(len(str(t).split('.')[1]) if isinstance(t, float) and t % 1 else 0 for t in ticks)
+        vals = [self.value(r) for r in rows]
+        lw = min(max(self.width(r['label'], 14) for r in rows) + 6, 100 if narrow else 150)
+        mw = max(self.width(v[0], 17) for v in vals) + 3
+        sw = 9 if all(v[1] in ('', '*') for v in vals) and any(v[1] for v in vals) else 18 if any(v[1] for v in vals) else 0
+        nw = max(self.width(v[2], 12.5) for v in vals)
+        under = narrow and nw > 60  # 좁은 칸에서는 보조 수치를 수치 아래에 둠
+        vw = max(mw + sw, nw) + 2 if under else mw + sw + (nw + 8 if nw else 0)
+        groups = []
+        for r, v in zip(rows, vals):
+            if r['label'] or not groups:
+                groups.append((r['label'], []))
+            groups[-1][1].append((r, v))
+        n = len(rows)
+        h = c.get('h') or (40 if n <= 3 and not narrow else 32 if n <= 4 else 29 if n <= 6 else 26)
+        out = []
+        for name, items in groups:
+            cells = ''
+            for r, v in items:
+                if dot:
+                    mark = f'<s class="{r["cls"]}" style="left:{pos(r["lo"]):.1f}%;width:{pos(r["hi"]) - pos(r["lo"]):.1f}%"></s>' if r.get('lo') is not None else ''
+                    mark += f'<em class="{r["cls"]}" style="left:{pos(r["v"]):.1f}%"></em>'
+                else:
+                    mark = f'<em class="{r["cls"]}" style="width:{pos(r["v"]):.1f}%"></em>'
+                cells += f'<i>{mark}</i><b><q>{v[0]}</q><sup>{v[1]}</sup><small>{v[2]}</small></b>'
+            out.append(f'<div class="gp"><span style="grid-row:1/span {len(items)}">{self.t(name)}</span>{cells}</div>')
+        grid = ''.join(f'<u class="{"rf" if c.get("ref") == t else ""}" style="left:{pos(t):.2f}%"></u>' for t in ticks)
+        ax = ''.join(f'<small style="left:{pos(t):.2f}%">{t:.{dec}f}{c.get("unit", "")}</small>' for t in ticks)
+        style = f'--lw:{lw:.0f}px;--vw:{vw:.0f}px;--mw:{mw:.0f}px;--sw:{sw}px;--h:{h}px'
+        return (f'<div class="ch {"dt" if dot else "bs"}{" un" if under else ""}" style="{style}" role="group" aria-label="{E(c["title"])}">'
+                f'<div class="gl">{grid}</div>{"".join(out)}<div class="ax">{ax}</div></div>')
+
+    def panels(self, c, narrow=False):
+        """평가항목마다 축을 따로 두는 그래프. 수치 범위나 분모가 다른 지표를 함께 보일 때 사용"""
+        out = []
+        for p in c['panels']:
+            if not self.show(p):
+                continue
+            note = f'<span class="{"sg" if p.get("sig") else ""}">{self.t(p["p"])}</span>' if p.get('p') else ''
+            desc = f'<p>{self.t(p["def"])}</p>' if p.get('def') else ''
+            out.append(f'<section class="mpn"><h6>{self.t(p["title"])}{note}</h6>{desc}{self.plot({"h": 25, **p}, narrow)}</section>')
+        return self.chart_wrap(c, f'<div class="mp">{"".join(out)}</div>')
 
     def chart_wrap(self, c, body):
         h5 = f'<h5 class="{"t2" if c.get("second") else ""}">{E(c["title"])}</h5>'
@@ -95,13 +143,13 @@ class Brief:
         cap = f'<p class="cap">{self.t(c["cap"])}</p>' if c.get('cap') else ''
         return h5 + leg + body + cap
 
-    def chart(self, c):
+    def chart(self, c, narrow=False):
         if not c or not self.show(c):
             return ''
-        if c['type'] == 'forest':
-            return self.forest(c)
-        if c['type'] == 'bars':
-            return self.bars(c)
+        if c['type'] in ('forest', 'bars'):
+            return self.chart_wrap(c, self.plot(c, narrow))
+        if c['type'] == 'panels':
+            return self.panels(c, narrow)
         if c['type'] == 'figure':
             return self.fig(c, 'fig1' + (' tall' if c.get('tall') else '') + (' wide' if c.get('wide') else ''))
         raise ValueError(c['type'])
@@ -189,7 +237,7 @@ class Brief:
         title = f'{kind} {n}' if kind == 'Paper' else f'Report {n}'
         key = str(n) if kind == 'Paper' else label(title)
         return (title, key, 'sl paper',
-                f'<aside class="dk"><p class="k">{label(title)}<span>{E(p["tag"])}</span></p><p class="num">{E(p["num"])}<small>{E(p.get("unit", ""))}</small></p>'
+                f'<aside class="dk"><p class="k">{label(title)}<span>{E(p["tag"])}</span></p><p class="num{" ln" if len(p["num"]) + len(p.get("unit", "")) > 7 else ""}">{E(p["num"])}<small>{E(p.get("unit", ""))}</small></p>'
                 f'<p class="lab">{p["lab"]}</p><div class="pl">{left}</div></aside>'
                 f'<div class="bd"><h2>{self.t(p["h2"])}</h2>{keys}<div class="pp{" kpd" if keys else ""}"><div class="pm">{charts}{pnote}</div>'
                 f'<div class="pr">{tables}<section class="m"><h4>임상적 의의</h4><p>{self.t(p["meaning"])}</p></section>{caveat}</div></div>'
@@ -199,7 +247,7 @@ class Brief:
         L = self.d['limitations']
         cols = []
         for c in L['cols']:
-            parts = [self.fig(c.get('figure')), self.chart(c.get('chart')), self.table(c.get('table'))]
+            parts = [self.fig(c.get('figure')), self.chart(c.get('chart'), True), self.table(c.get('table'))]
             if c.get('src'):
                 parts.append(f'<p class="src">{self.t(c["src"])}</p>')
             if c.get('lk'):

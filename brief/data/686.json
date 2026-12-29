@@ -3,7 +3,7 @@
  "vendor": "자이메드",
  "category": "안과·심혈관",
  "lead": "안저사진에서 경동맥 죽상경화 가능성을 나타내는 점수(DL-FAS)를 계산하고 경동맥·관상동맥 석회화 위험을 고위험·저위험으로 제시",
- "version": "20261228-noun",
+ "version": "20261229-chart",
  "brief": {
   "headline": "안저사진 기반 경동맥 죽상경화<br>위험 점수 제시",
   "tags": [
@@ -349,7 +349,7 @@
    ],
    "meaning": "제품의 기반이 된 개발 연구. 점수는 Framingham 위험 점수와 독립적으로 심혈관 사망을 예측.",
    "public_note": "초록만 확인. 심혈관 사망 예측은 이 제품의 허가된 사용목적이 아님.",
-   "limit": "한 기관 검진 코호트이고 사망 78명으로 사건 수가 적어 신뢰구간이 넓음. 저위험군에서는 연관이 유의하지 않음. 논문 모델과 허가 버전의 관계는 명시되어 있지 않음.",
+   "limit": "한 기관 검진 코호트이고 사망 78명으로 사건 수가 적어 신뢰구간이 넓음. 저위험군에서는 연관이 유의하지 않음.",
    "limit_internal": "후속 JMIR 논문은 이 결과를 8.83배로 인용하여 초록(8.33)과 다르며, 브리프에는 초록 값 사용. 저자 장주영·박상민은 이후 자이메드 소속으로 표기.",
    "footer": "출처: Abstract [[2]]. 전문 미확인. NRI (Net Reclassification Index, 순재분류 지수). CI (Confidence Interval, 신뢰구간) · HR (Hazard Ratio, 위험비) · PPV (Positive Predictive Value, 양성예측도) · NPV (Negative Predictive Value, 음성예측도) · AUROC (Area Under the ROC Curve, 수신자 조작 특성 곡선 아래 면적)."
   }

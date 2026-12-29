@@ -363,6 +363,15 @@ def main():
             t["mailink_status"] = NA
     import review_fixes
     review_fixes.apply(products)
+    # 제품명·버전이 적혀 있지 않다는 문장은 '한계·주의'가 아니라 '연구 정보 > 제품 확인'에 표시
+    unnamed = re.compile(r'(제품명|소프트웨어 이름|버전).*(없|않음|미기재|미보고|미확인)|제품명이? 익명')
+    for p in products:
+        for st in p['evidence'].get('studies') or []:
+            parts = re.split(r'(?<=\.)\s+', st.get('expert') or '')
+            moved = [x for x in parts if unnamed.search(x) and '포함되지' not in x]
+            if moved:
+                st['expert'] = ' '.join(x for x in parts if x not in moved) or None
+                st['name_note'] = ' '.join(moved)
     # 급여화 단계 (2026-12-16): 혁신의료기술·평가유예 신의료기술 고시와 평가결과 공표 원문
     from urllib.parse import quote
     rb = yaml.safe_load((ROOT / "data" / "reimbursement.yaml").read_text(encoding="utf-8")) or {}

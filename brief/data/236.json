@@ -3,7 +3,7 @@
  "vendor": "코어라인소프트",
  "category": "심혈관",
  "lead": "흉부 CT에서 관상동맥 석회화를 자동으로 검출해 혈관별·전체 Agatston 점수를 계산하고 위험 범주 제시",
- "version": "20261228-noun",
+ "version": "20261229-chart",
  "brief": {
   "headline": "흉부 CT 관상동맥 석회화<br>자동 검출 및 점수 산출",
   "tags": [
@@ -360,14 +360,15 @@
      "second": true,
      "axis": [
       0,
-      5,
+      6,
       [
        0,
        1,
        2,
        3,
        4,
-       5
+       5,
+       6
       ]
      ],
      "ref": 1,
@@ -377,7 +378,7 @@
        "cls": "rd",
        "v": 1.43,
        "lo": 0.41,
-       "hi": 5.0,
+       "hi": 5.01,
        "text": "1.43",
        "ci": "0.41–5.01"
       },
@@ -400,7 +401,7 @@
        "ci": "1.24–4.39"
       }
      ],
-     "cap": "진한 세로선은 위험비 1을 의미. 1~100점의 신뢰구간 상한 5.01은 축 범위를 벗어나 일부만 표시."
+     "cap": "진한 세로선은 위험비 1을 의미."
     }
    ],
    "tables": [
@@ -439,8 +440,8 @@
    ],
    "meaning": "정기 흉부 CT에서 자동으로 산출한 석회화 점수와 심혈관 사건의 연관성 확인. 특히 400 초과 환자를 심혈관 위험 관리 대상으로 우선 검토할 근거.",
    "limit": "후향적 관찰 연구로 인과관계나 점수 확인 후 치료 변화의 효과는 평가하지 않음. 400 이하 구간은 0점과 위험 차이가 유의하지 않음. 대장암·위암 환자에 한정됨.",
-   "limit_internal": "초록에 제품명이 없고, 문헌고찰(McDonald 2026)의 표에 AVIEW-CAC를 사용한 연구로 기재됨(본문 미확인). Choi 2022와 저자(Cha MJ, Cho I, You SC)·기관이 겹쳐 대상자 일부 중복 가능성 있음. 저자 1명이 헬스케어 기업 대표로 이해상충을 신고.",
-   "public_note": "초록만 확인. 초록에는 제품명이 없고, 문헌고찰(McDonald 2026)의 표에 AVIEW-CAC를 사용한 연구로 기재됨.",
+   "limit_internal": "초록만 확인. Choi 2022와 저자(Cha MJ, Cho I, You SC)·기관이 겹쳐 대상자 일부 중복 가능성 있음. 저자 1명이 헬스케어 기업 대표로 이해상충을 신고.",
+   "public_note": "초록만 확인.",
    "footer": "출처: Abstract [[2]] · 본문 미확인 · Fine-Gray 경쟁위험 모형, 2개 기관 메타분석 · <a href=\"https://doi.org/10.1161/CIRCOUTCOMES.124.011656\" target=\"_blank\" rel=\"noopener\">doi:10.1161/CIRCOUTCOMES.124.011656</a>. CI (Confidence Interval, 신뢰구간) · HR (Hazard Ratio, 위험비) · MACE (Major Adverse Cardiovascular Events, 주요 심혈관 사건)."
   },
   {
@@ -625,7 +626,7 @@
     }
    ],
    "meaning": "방사선량을 크게 낮춘 검진 CT에서도 석회화 범주가 대체로 유지되어, 폐암검진 CT를 이용한 심혈관 위험 동시 확인 가능성 제시",
-   "public_note": "논문에는 제품명이 AVIEW로만 기재되어 있어 AVIEW CAC와 같은 제품인지 미확인",
+   "public_note": "AVIEW CAC와 같은 제품인지 미확인",
    "limit": "초저선량에서 100~399점의 43.2%, 400 이상의 27.3%가 한 단계 낮게 분류. 단일기관·단일 장비이며 수동 계측이나 심전도 동기화 CT와 비교하지 않음.",
    "footer": "출처: Table 1, Results [[4]] · <a href=\"https://doi.org/10.1007/s00330-024-11254-w\" target=\"_blank\" rel=\"noopener\">doi:10.1007/s00330-024-11254-w</a>. κw (weighted kappa, 가중 카파) · ICC (Intraclass Correlation Coefficient, 급내상관계수)."
   },
