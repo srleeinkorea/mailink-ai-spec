@@ -1,7 +1,14 @@
 {
- "note": "재배포가 허용된(CC BY·CC0) 논문 원문만 papers/에 보관. CC BY-NC(비영리)·라이선스 미확인·유료 논문은 넣지 않음",
+ "note": "CC 라이선스가 확인된 논문 원문만 papers/에 원본 그대로 보관. CC BY-NC 계열은 2026-12-29 사용자 결정으로 포함. 라이선스 미확인·유료 논문은 넣지 않음",
  "asof": "2026-12-29",
  "works": {
+  "10.1007/s00259-024-06948-8": {
+   "file": "10.1007_s00259_024_06948_8.pdf",
+   "license": "CC BY-NC-ND",
+   "version": "출판본",
+   "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11754321.1/PMC11754321.1.pdf",
+   "pages": 10
+  },
   "10.1007/s00330-021-08397-5": {
    "file": "10.1007_s00330_021_08397_5.pdf",
    "license": "CC BY",
@@ -57,6 +64,34 @@
    "version": "출판본",
    "source": "https://pure.amsterdamumc.nl/ws/files/140593968/Histological-proven-ai-performance-in-the-ukls-ct-lung-cancer-screening-study.pdf",
    "pages": 10
+  },
+  "10.1016/j.ejro.2024.100629": {
+   "file": "10.1016_j.ejro.2024.100629.pdf",
+   "license": "CC BY-NC-ND",
+   "version": "출판본",
+   "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11732583.1/PMC11732583.1.pdf",
+   "pages": 9
+  },
+  "10.1016/j.lana.2022.100388": {
+   "file": "10.1016_j.lana.2022.100388.pdf",
+   "license": "CC BY-NC-ND",
+   "version": "출판본",
+   "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9904090.1/PMC9904090.1.pdf",
+   "pages": 9
+  },
+  "10.1038/s41467-025-57469-3": {
+   "file": "10.1038_s41467_025_57469_3.pdf",
+   "license": "CC BY-NC-ND",
+   "version": "출판본",
+   "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11885569.1/PMC11885569.1.pdf",
+   "pages": 11
+  },
+  "10.1038/s41467-026-70637-3": {
+   "file": "10.1038_s41467_026_70637_3.pdf",
+   "license": "CC BY-NC-ND",
+   "version": "출판본",
+   "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13168252.1/PMC13168252.1.pdf",
+   "pages": 12
   },
   "10.1038/s41598-018-21215-1": {
    "file": "10.1038_s41598_018_21215_1.pdf",
@@ -121,12 +156,40 @@
    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11116413.1/PMC11116413.1.pdf",
    "pages": 7
   },
+  "10.1038/s41598-024-70780-1": {
+   "file": "10.1038_s41598_024_70780_1.pdf",
+   "license": "CC BY-NC-ND",
+   "version": "출판본",
+   "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11343866.1/PMC11343866.1.pdf",
+   "pages": 9
+  },
   "10.1038/s41598-024-78568-z": {
    "file": "10.1038_s41598_024_78568_z.pdf",
    "license": "CC BY",
    "version": "출판본",
    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11561337.1/PMC11561337.1.pdf",
    "pages": 10
+  },
+  "10.1038/s41598-024-82775-z": {
+   "file": "10.1038_s41598_024_82775_z.pdf",
+   "license": "CC BY-NC-ND",
+   "version": "출판본",
+   "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11682289.1/PMC11682289.1.pdf",
+   "pages": 11
+  },
+  "10.1038/s41598-025-06164-w": {
+   "file": "10.1038_s41598_025_06164_w.pdf",
+   "license": "CC BY-NC-ND",
+   "version": "출판본",
+   "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12215708.1/PMC12215708.1.pdf",
+   "pages": 15
+  },
+  "10.1038/s41598-026-55530-9": {
+   "file": "10.1038_s41598_026_55530_9.pdf",
+   "license": "CC BY-NC-ND",
+   "version": "출판본",
+   "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13457881.1/PMC13457881.1.pdf",
+   "pages": 12
   },
   "10.1038/s41746-023-00798-8": {
    "file": "10.1038_s41746_023_00798_8.pdf",
@@ -142,6 +205,13 @@
    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10148851.1/PMC10148851.1.pdf",
    "pages": 8
   },
+  "10.1093/cid/ciab639": {
+   "file": "10.1093_cid_ciab639.pdf",
+   "license": "CC BY-NC-ND",
+   "version": "출판본",
+   "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9049274.1/PMC9049274.1.pdf",
+   "pages": 11
+  },
   "10.1093/cid/ciy967": {
    "file": "10.1093_cid_ciy967.pdf",
    "license": "CC BY",
@@ -149,12 +219,40 @@
    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6695514.1/PMC6695514.1.pdf",
    "pages": 9
   },
+  "10.1097/md.0000000000025663": {
+   "file": "10.1097_md.0000000000025663.pdf",
+   "license": "CC BY-NC",
+   "version": "출판본",
+   "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8078463.1/PMC8078463.1.pdf",
+   "pages": 8
+  },
   "10.1109/mlsp68619.2026.11772568": {
    "file": "10.1109_mlsp68619.2026.11772568.pdf",
    "license": "CC BY",
    "version": "저자 공개 원고",
    "source": "https://arxiv.org/pdf/2608.09752",
    "pages": 6
+  },
+  "10.1136/bmjdh-2026-000053": {
+   "file": "10.1136_bmjdh_2026_000053.pdf",
+   "license": "CC BY-NC",
+   "version": "출판본",
+   "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13536142.1/PMC13536142.1.pdf",
+   "pages": 15
+  },
+  "10.1136/bmjopen-2023-080554": {
+   "file": "10.1136_bmjopen_2023_080554.pdf",
+   "license": "CC BY-NC",
+   "version": "출판본",
+   "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11667380.1/PMC11667380.1.pdf",
+   "pages": 5
+  },
+  "10.1136/tsaco-2024-001700": {
+   "file": "10.1136_tsaco_2024_001700.pdf",
+   "license": "CC BY-NC",
+   "version": "출판본",
+   "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12530378.1/PMC12530378.1.pdf",
+   "pages": 10
   },
   "10.1148/radiol.231173": {
    "file": "10.1148_radiol.231173.pdf",
@@ -176,6 +274,20 @@
    "version": "출판본",
    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11605135.1/PMC11605135.1.pdf",
    "pages": 7
+  },
+  "10.1177/15330338221075172": {
+   "file": "10.1177_15330338221075172.pdf",
+   "license": "CC BY-NC",
+   "version": "출판본",
+   "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8796113.1/PMC8796113.1.pdf",
+   "pages": 11
+  },
+  "10.1183/13993003.03061-2020": {
+   "file": "10.1183_13993003.03061_2020.pdf",
+   "license": "CC BY-NC",
+   "version": "출판본",
+   "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8134811.1/PMC8134811.1.pdf",
+   "pages": 12
   },
   "10.1186/s12890-021-01768-0": {
    "file": "10.1186_s12890_021_01768_0.pdf",
@@ -211,6 +323,13 @@
    "version": "출판본",
    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13769795.1/PMC13769795.1.pdf",
    "pages": 12
+  },
+  "10.1259/bjr.20230210": {
+   "file": "10.1259_bjr.20230210.pdf",
+   "license": "CC BY-NC",
+   "version": "출판본",
+   "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10607417.1/PMC10607417.1.pdf",
+   "pages": 8
   },
   "10.1371/journal.pdig.0000813": {
    "file": "10.1371_journal.pdig.0000813.pdf",
@@ -296,6 +415,41 @@
    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12289065.1/PMC12289065.1.pdf",
    "pages": 11
   },
+  "10.14366/usg.24171": {
+   "file": "10.14366_usg.24171.pdf",
+   "license": "CC BY-NC",
+   "version": "출판본",
+   "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11938798.1/PMC11938798.1.pdf",
+   "pages": 10
+  },
+  "10.14366/usg.26033": {
+   "file": "10.14366_usg.26033.pdf",
+   "license": "CC BY-NC",
+   "version": "출판본",
+   "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13554587.1/PMC13554587.1.pdf",
+   "pages": 9
+  },
+  "10.21037/jtd-2025-604": {
+   "file": "10.21037_jtd_2025_604.pdf",
+   "license": "CC BY-NC-ND",
+   "version": "출판본",
+   "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12170011.1/PMC12170011.1.pdf",
+   "pages": 15
+  },
+  "10.21037/jtd-21-1342": {
+   "file": "10.21037_jtd_21_1342.pdf",
+   "license": "CC BY-NC-ND",
+   "version": "출판본",
+   "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8743417.1/PMC8743417.1.pdf",
+   "pages": 20
+  },
+  "10.21037/qims-2026-0880": {
+   "file": "10.21037_qims_2026_0880.pdf",
+   "license": "CC BY-NC-ND",
+   "version": "출판본",
+   "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13545582.1/PMC13545582.1.pdf",
+   "pages": 10
+  },
   "10.2196/77335": {
    "file": "10.2196_77335.pdf",
    "license": "CC BY",
@@ -309,6 +463,97 @@
    "version": "출판본",
    "source": "https://pure.coventry.ac.uk/ws/files/123235239/Ghiasvand2025VoR.pdf",
    "pages": 267
+  },
+  "10.3348/jksr.2021.0128": {
+   "file": "10.3348_jksr.2021.0128.pdf",
+   "license": "CC BY-NC",
+   "version": "출판본",
+   "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9574274.1/PMC9574274.1.pdf",
+   "pages": 9
+  },
+  "10.3348/jksr.2024.0061": {
+   "file": "10.3348_jksr.2024.0061.pdf",
+   "license": "CC BY-NC",
+   "version": "출판본",
+   "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12149878.1/PMC12149878.1.pdf",
+   "pages": 16
+  },
+  "10.3348/jksr.2024.0144": {
+   "file": "10.3348_jksr.2024.0144.pdf",
+   "license": "CC BY-NC",
+   "version": "출판본",
+   "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13062396.1/PMC13062396.1.pdf",
+   "pages": 14
+  },
+  "10.3348/kjr.2020.0536": {
+   "file": "10.3348_kjr.2020.0536.pdf",
+   "license": "CC BY-NC",
+   "version": "출판본",
+   "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7458860.1/PMC7458860.1.pdf",
+   "pages": 11
+  },
+  "10.3348/kjr.2021.0476": {
+   "file": "10.3348_kjr.2021.0476.pdf",
+   "license": "CC BY-NC",
+   "version": "출판본",
+   "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9081685.1/PMC9081685.1.pdf",
+   "pages": 12
+  },
+  "10.3348/kjr.2022.0189": {
+   "file": "10.3348_kjr.2022.0189.pdf",
+   "license": "CC BY-NC",
+   "version": "출판본",
+   "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9523233.1/PMC9523233.1.pdf",
+   "pages": 10
+  },
+  "10.3348/kjr.2022.0193": {
+   "file": "10.3348_kjr.2022.0193.pdf",
+   "license": "CC BY-NC",
+   "version": "출판본",
+   "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9434734.1/PMC9434734.1.pdf",
+   "pages": 6
+  },
+  "10.3348/kjr.2022.0263": {
+   "file": "10.3348_kjr.2022.0263.pdf",
+   "license": "CC BY-NC",
+   "version": "출판본",
+   "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9747265.1/PMC9747265.1.pdf",
+   "pages": 10
+  },
+  "10.3348/kjr.2022.0651": {
+   "file": "10.3348_kjr.2022.0651.pdf",
+   "license": "CC BY-NC",
+   "version": "출판본",
+   "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9971841.1/PMC9971841.1.pdf",
+   "pages": 12
+  },
+  "10.3348/kjr.2023.0092": {
+   "file": "10.3348_kjr.2023.0092.pdf",
+   "license": "CC BY-NC",
+   "version": "출판본",
+   "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10613838.1/PMC10613838.1.pdf",
+   "pages": 13
+  },
+  "10.3348/kjr.2025.0208": {
+   "file": "10.3348_kjr.2025.0208.pdf",
+   "license": "CC BY-NC",
+   "version": "출판본",
+   "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12318656.1/PMC12318656.1.pdf",
+   "pages": 11
+  },
+  "10.3348/kjr.2025.0237": {
+   "file": "10.3348_kjr.2025.0237.pdf",
+   "license": "CC BY-NC",
+   "version": "출판본",
+   "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12394822.1/PMC12394822.1.pdf",
+   "pages": 11
+  },
+  "10.3349/ymj.2022.63.7.683": {
+   "file": "10.3349_ymj.2022.63.7.683.pdf",
+   "license": "CC BY-NC",
+   "version": "출판본",
+   "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9226834.1/PMC9226834.1.pdf",
+   "pages": 9
   },
   "10.3389/fcvm.2023.1137892": {
    "file": "10.3389_fcvm.2023.1137892.pdf",
@@ -436,6 +681,34 @@
    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9269794.1/PMC9269794.1.pdf",
    "pages": 12
   },
+  "10.4048/jbc.2024.0303": {
+   "file": "10.4048_jbc.2024.0303.pdf",
+   "license": "CC BY-NC",
+   "version": "출판본",
+   "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12230290.1/PMC12230290.1.pdf",
+   "pages": 9
+  },
+  "10.4274/dir.2024.242790": {
+   "file": "10.4274_dir.2024.242790.pdf",
+   "license": "CC BY-NC",
+   "version": "출판본",
+   "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12591090.1/PMC12591090.1.pdf",
+   "pages": 6
+  },
+  "10.4274/dir.2025.253301": {
+   "file": "10.4274_dir.2025.253301.pdf",
+   "license": "CC BY-NC",
+   "version": "출판본",
+   "source": "https://dirjournal.org/pdf/beb8919b-f013-4ea1-b1c8-40332e840fe1/articles/dir.2025.253301/DIR-2025.253301.pdf",
+   "pages": 8
+  },
+  "10.4274/dir.2026.263984": {
+   "file": "10.4274_dir.2026.263984.pdf",
+   "license": "CC BY-NC",
+   "version": "출판본",
+   "source": "https://dirjournal.org/pdf/beb8919b-f013-4ea1-b1c8-40332e840fe1/articles/dir.2026.263984/DIR-3984.pdf",
+   "pages": 9
+  },
   "10.5588/ijtld.22.0687": {
    "file": "10.5588_ijtld.22.0687.pdf",
    "license": "CC BY",
@@ -448,6 +721,13 @@
    "license": "CC BY",
    "version": "출판본",
    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11636493.1/PMC11636493.1.pdf",
+   "pages": 7
+  },
+  "10.6065/apem.2346050.025": {
+   "file": "10.6065_apem.2346050.025.pdf",
+   "license": "CC BY-NC",
+   "version": "출판본",
+   "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11076234.1/PMC11076234.1.pdf",
    "pages": 7
   }
  }

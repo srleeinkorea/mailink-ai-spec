@@ -417,7 +417,7 @@ function ktAppraise(s){
  const m=(k,v)=>`<span class="ap ${v}">${{o:'○',x:'×',u:'–'}[v]} ${k}<i class="sr">${{o:' 해당',x:' 해당 없음',u:' 미기재'}[v]}</i></span>`;
  return `<b>${ktDesign(s)}</b>${m('다기관',multi)}${m('외부 검증',ext)}`;
 }
-/* 논문명 클릭: 저장소에 원문 PDF가 있으면(paper_pdfs.js, CC BY·CC0) 모달로, 없으면 출판사 페이지를 새 창으로 연다 */
+/* 논문명 클릭: 저장소에 원문 PDF가 있으면(paper_pdfs.js, CC 라이선스 논문) 모달로, 없으면 출판사 페이지를 새 창으로 연다 */
 function ktTitleLink(s){
  const f=(window.KT_PDFS||{})[(s.doi||'').toLowerCase()];
  if(f)return `<a href="${esc(f.f)}" data-pdf="${esc(f.f)}" data-pdft="${esc(s.title)}" data-pdfs="${esc([s.venue,s.year,f.v,f.l,'doi:'+s.doi].filter(Boolean).join(' · '))}" title="원문 PDF 보기">${esc(s.title)} <span class="pdft">PDF</span></a>`;
