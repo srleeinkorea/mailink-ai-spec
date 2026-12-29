@@ -729,6 +729,55 @@
    "version": "출판본",
    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11076234.1/PMC11076234.1.pdf",
    "pages": 7
+  },
+  "10.1016/j.lungcan.2022.01.002": {
+   "file": "10.1016_j.lungcan.2022.01.002.pdf",
+   "license": "CC BY",
+   "version": "출판본",
+   "source": "https://pure.rug.nl/ws/portalfiles/portal/208422264/1_s2.0_S0169500222000022_main.pdf",
+   "pages": 9
+  },
+  "10.1016/j.ijid.2022.05.037": {
+   "file": "10.1016_j.ijid.2022.05.037.pdf",
+   "license": "CC BY-NC-ND",
+   "version": "출판본",
+   "source": "https://www.obvia.ca/sites/obvia.ca/files/ressources/202205-EXT-Pub-DiagnosticAcc_Tuberculosis%C2%A0-EN.pdf",
+   "pages": 6
+  },
+  "10.1001/jamanetworkopen.2019.1095": {
+   "file": "10.1001_jamanetworkopen.2019.1095.pdf",
+   "license": "CC BY",
+   "version": "출판본",
+   "source": "https://bktimes.net/data/board_notice/1554087472-94.pdf",
+   "pages": 13
+  },
+  "10.1016/j.acra.2025.05.025": {
+   "file": "10.1016_j.acra.2025.05.025.pdf",
+   "license": "CC BY-NC-ND",
+   "version": "출판본",
+   "source": "https://openaccess.acibadem.edu.tr/server/api/core/bitstreams/75845c50-83f9-4260-bf0c-84731c4bfee3/content",
+   "pages": 12
+  },
+  "10.1148/radiol.232303": {
+   "file": "10.1148_radiol.232303.pdf",
+   "license": "CC BY",
+   "version": "출판본",
+   "source": "https://www.repository.cam.ac.uk/bitstreams/ee89e4b7-9a6b-416c-9cd4-7faf4873373d/download",
+   "pages": 13
+  },
+  "10.1016/s2589-7500(23)00153-x": {
+   "file": "10.1016_s2589_7500_23_00153_x.pdf",
+   "license": "CC BY",
+   "version": "출판본",
+   "source": "https://via.ritzau.dk/files/13561686/13727959/27489/da",
+   "pages": 9
+  },
+  "10.3390/diagnostics13081430": {
+   "file": "10.3390_diagnostics13081430.pdf",
+   "license": "CC BY",
+   "version": "출판본",
+   "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10138086.1/PMC10138086.1.pdf",
+   "pages": 13
   }
  }
 }
