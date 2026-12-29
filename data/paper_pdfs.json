@@ -869,6 +869,41 @@
    "version": "출판본",
    "source": "https://web.archive.org/web/20260408173203/https://link.springer.com/content/pdf/10.1186/s43055-024-01353-5.pdf",
    "pages": 14
+  },
+  "10.1007/s00330-026-12825-9": {
+   "file": "10.1007_s00330_026_12825_9.pdf",
+   "license": "CC BY",
+   "version": "저자 채택본",
+   "source": "https://content.openalex.org/works/W7204662088.pdf",
+   "pages": 20
+  },
+  "10.1016/j.crad.2022.08.129": {
+   "file": "10.1016_j.crad.2022.08.129.pdf",
+   "license": "CC BY",
+   "version": "출판본",
+   "source": "https://www.clinicalradiologyonline.net/action/showPdf?pii=S0009-9260%2822%2900492-5",
+   "pages": 7
+  },
+  "10.1016/j.jacr.2024.11.009": {
+   "file": "10.1016_j.jacr.2024.11.009.pdf",
+   "license": "CC BY-NC-ND",
+   "version": "출판본",
+   "source": "https://www.jacr.org/action/showPdf?pii=S1546-1440%2824%2900919-0",
+   "pages": 7
+  },
+  "10.1001/jamanetworkopen.2022.29289": {
+   "file": "10.1001_jamanetworkopen.2022.29289.pdf",
+   "license": "CC BY-NC-ND",
+   "version": "출판본",
+   "source": "https://web.archive.org/web/20220901083752/https://jamanetwork.com/journals/jamanetworkopen/articlepdf/2795798/ahn_2022_oi_220833_1661274150.26442.pdf",
+   "pages": 15
+  },
+  "10.1186/s43055-022-00868-z": {
+   "file": "10.1186_s43055_022_00868_z.pdf",
+   "license": "CC BY",
+   "version": "출판본",
+   "source": "https://content.openalex.org/works/W4292174251.pdf",
+   "pages": 9
   }
  }
 }
