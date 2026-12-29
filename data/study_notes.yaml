@@ -692,11 +692,11 @@
   expert: 소규모(74명) 후향적 연구이며 특정 질환군에 한정됨. 본문에서 Heuron IPD 사용 확인. 버전은 적혀 있지 않음.
   url: https://doi.org/10.3389/fneur.2026.1756028
 '820|Automated assessment of susceptibility map-weighted imaging ':
-  design: 진단 정확도 연구 (최종 임상진단·DAT SPECT 기준)
-  n: 임상적으로 불확실한 파킨슨증 환자 176명
-  result: 정확도 86.9%, 민감도 92.7%, 특이도 81.9%
-  plain: 진단이 애매한 파킨슨증 환자에서 Heuron IPD(v1.0.1.9)가 3T MRI의 nigrosome-1을 분석해 퇴행성 파킨슨증을 구별하는 정확도 평가. 176명 중 82명이 퇴행성, 94명이 비퇴행성으로 진단. 소프트웨어는 정확도 86.9%, 민감도 92.7%, 특이도 81.9%를 보임.
-  expert: 기관 수와 전향적·후향적 여부가 초록에 없고 3T MRI에 한정됨
+  design: 진단 정확도 연구 · 네덜란드 3개 병원 (최종 임상진단·DAT SPECT 기준)
+  n: 임상적으로 불확실한 파킨슨증 환자 176명 (퇴행성 82명, 비퇴행성 94명)
+  result: 정확도 86.9%, 민감도 92.7%, 특이도 81.9%, 양성예측도 81.7%, 음성예측도 92.8%
+  plain: 진단이 애매한 파킨슨증 환자에서 Heuron IPD(v1.0.1.9)가 3T MRI의 nigrosome-1을 분석해 퇴행성 파킨슨증을 구별하는 정확도 평가. 176명 중 82명이 퇴행성, 94명이 비퇴행성으로 진단. 소프트웨어는 정확도 86.9%, 민감도 92.7%, 특이도 81.9%를 보임. 좌우 중 한쪽만 이상으로 판정된 24명을 제외하면 정확도 92.8%.
+  expert: DAT SPECT를 받은 환자를 후향적으로 선정했으며 MRI를 평균 1.8년 뒤에 촬영. 기준 진단에 병리 확인이 없고 비전형 파킨슨증이 적음. 단일 3T 장비이며 휴런이 연구비 지원. 같은 저자의 판독 보조 연구(European Radiology Experimental 2026)와 같은 환자군이므로 독립된 근거로 합산하지 않음.
   url: https://doi.org/10.1016/j.parkreldis.2026.108198
 508|Re-Assessment of Applicability of Greulich and Pyle-Based Bo:
   design: 후향적 · 건강 소아 손 X선 분석 (한국)
