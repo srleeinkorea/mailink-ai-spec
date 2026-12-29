@@ -792,6 +792,69 @@
    "version": "출판본",
    "source": "https://nva.sikt.no/registration/0198cc6862d1-b9cb06c1-2c0a-4fb2-bfba-f4d1ffbe4ffd",
    "pages": 11
+  },
+  "10.1016/j.parkreldis.2026.108198": {
+   "file": "10.1016_j.parkreldis.2026.108198.pdf",
+   "license": "CC BY",
+   "version": "출판본",
+   "source": "https://www.prd-journal.com/action/showPdf?pii=S1353-8020%2826%2900024-6",
+   "pages": 6
+  },
+  "10.1001/jamanetworkopen.2020.17135": {
+   "file": "10.1001_jamanetworkopen.2020.17135.pdf",
+   "license": "CC BY",
+   "version": "출판본",
+   "source": "https://scispace.com/pdf/validation-of-a-deep-learning-algorithm-for-the-detection-of-uas871oam7.pdf",
+   "pages": 14
+  },
+  "10.1016/j.ejrad.2025.112101": {
+   "file": "10.1016_j.ejrad.2025.112101.pdf",
+   "license": "CC BY",
+   "version": "출판본",
+   "source": "https://www.ejradiology.com/article/S0720-048X(25)00187-1/pdf",
+   "pages": 8
+  },
+  "10.1016/s2589-7500(20)30003-0": {
+   "file": "10.1016_s2589_7500_20_30003_0.pdf",
+   "license": "CC BY-NC-ND",
+   "version": "출판본",
+   "source": "https://www.thelancet.com/article/S2589750020300030/pdf",
+   "pages": 11
+  },
+  "10.1016/j.ejrad.2025.112561": {
+   "file": "10.1016_j.ejrad.2025.112561.pdf",
+   "license": "CC BY",
+   "version": "출판본",
+   "source": "https://www.ejradiology.com/article/S0720-048X%2825%2900647-3/pdf",
+   "pages": 5
+  },
+  "10.12809/hkmj2310920": {
+   "file": "10.12809_hkmj2310920.pdf",
+   "license": "CC BY-NC-ND",
+   "version": "출판본",
+   "source": "https://www.hkmj.org/system/files/hkmj2310920.pdf",
+   "pages": 10
+  },
+  "10.1148/radiol.223299": {
+   "file": "10.1148_radiol.223299.pdf",
+   "license": "CC BY",
+   "version": "출판본",
+   "source": "https://nottingham-repository.worktribe.com/output/25085871",
+   "pages": 9
+  },
+  "10.1016/s2589-7500(24)00118-3": {
+   "file": "10.1016_s2589_7500_24_00118_3.pdf",
+   "license": "CC BY",
+   "version": "출판본",
+   "source": "https://www.thelancet.com/action/showPdf?pii=S2589-7500%2824%2900118-3",
+   "pages": 9
+  },
+  "10.1016/s2589-7500(20)30185-0": {
+   "file": "10.1016_s2589_7500_20_30185_0.pdf",
+   "license": "CC BY",
+   "version": "출판본",
+   "source": "https://www.thelancet.com/action/showPdf?pii=S2589-7500%2820%2930185-0",
+   "pages": 7
   }
  }
 }
