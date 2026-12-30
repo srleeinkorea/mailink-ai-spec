@@ -1140,10 +1140,11 @@
       "title": "AI 기반 흉부 X-ray 1차 판독 전향 검증 (러시아)",
       "venue": "Diagnostics",
       "year": 2023,
+      "doi": "10.3390/diagnostics13081430",
       "n": "4,752건",
       "design": "전향적",
       "result": "AUROC 0.84, 민감도 77%, 특이도 81% (후향적 평가보다 낮음)",
-      "url": "https://doaj.org/article/f6c380f1a88b4eea8dc933d343769728",
+      "url": "https://www.mdpi.com/2075-4418/13/8/1430",
       "version": "CXR3 (v3.x)",
       "version_detail": "v3.1",
       "plain": "러시아(모스크바)에서 실제 진료 중 4,752건에 AI를 1차 판독자로 적용. AUROC 0.84, 민감도 77%, 특이도 81%로, 같은 제품의 후향적 평가보다 낮음.",
@@ -1151,9 +1152,9 @@
       "material_type": "paper",
       "design_type": "PRO",
       "knowledge_ids": {
-       "study_id": "study_12008a3468a35da7",
-       "link_id": "study_link_70a7663d900d254e",
-       "source_id": "src_8dc605696b5f2486"
+       "study_id": "study_aa081390c0714799",
+       "link_id": "study_link_10d84c209abce536",
+       "source_id": "src_e793d184505a5ce8"
       }
      },
      {
@@ -4120,7 +4121,7 @@
    "knowledge_ids": {
     "product_id": "768",
     "study_link_ids": [
-     "study_link_70a7663d900d254e",
+     "study_link_10d84c209abce536",
      "study_link_31432ff4fe434a31",
      "study_link_fab1921afc2bb5f0",
      "study_link_f2b673c704f81232",
@@ -4267,7 +4268,7 @@
      "src_893615816355d225",
      "src_8a2e1f55a8d1ce1c",
      "src_8b3245cba5bf59ec",
-     "src_8dc605696b5f2486",
+     "src_e793d184505a5ce8",
      "src_931b774007fafdeb",
      "src_95094830748dc30e",
      "src_95278ceaf1ef4fa1",
