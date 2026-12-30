@@ -583,15 +583,21 @@ function ktPaperSummary(R,s,p,b,F,u,sec,dl){
  }
  const tabs='<div class="ps-compare-bar"><div class="ps-compare-tabs" role="tablist" aria-label="논문 요약 버전"><button type="button" class="on" role="tab" aria-selected="true" data-ps-tab="c">C ver</button><button type="button" role="tab" aria-selected="false" data-ps-tab="gpt">GPT ver</button></div><span class="ps-compare-note">임시 비교 · 이 논문에만 적용</span></div>';
  const style='<style>.ps-compare-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:8px 0 12px;border-bottom:1px solid var(--line);margin-bottom:8px}.ps-compare-tabs{display:inline-flex;gap:4px;padding:3px;border:1px solid var(--line);border-radius:9px;background:var(--sec)}.ps-compare-tabs button{border:1px solid transparent;border-radius:7px;padding:7px 14px;background:transparent;color:var(--fg2);font:inherit;font-size:13px;font-weight:650;cursor:pointer}.ps-compare-tabs button.on{background:var(--card);border-color:var(--line);color:var(--fg);box-shadow:0 1px 3px rgba(0,0,0,.08)}.ps-compare-note{font-size:11.5px;color:var(--fg2)}.ps-compare [hidden]{display:none!important}</style>';
- return '<div class="ps-compare">'+style+tabs+'<div data-ps-panel="c">'+current+'</div><div data-ps-panel="gpt" hidden>'+ktPaperSummaryGPT()+'</div></div>';
+ return '<div class="ps-compare">'+style+tabs+'<div data-ps-panel="c">'+current+'</div><div data-ps-panel="gpt" hidden>'+ktPaperSummaryGPT(R,s,u)+'</div></div>';
 }
-function ktPaperSummaryGPT(){
+function ktPaperSummaryGPT(R,s,u){
  const t='<h5>판독 방식별 암 검출 및 판정 결과 (분모 55,581명)</h5><div class="pst" tabindex="0" role="region" aria-label="판독 방식별 주요 결과"><table><thead><tr><th>판독 방식</th><th>암 검출</th><th>이상 판정</th><th>합의 후 재내원</th></tr></thead><tbody>'+
  '<tr><th>전문의 2명</th><td>250건 (0.45%)</td><td>4,104건 (7.38%)</td><td>1,629건 (2.93%)</td></tr>'+
  '<tr><th>전문의 1명과 AI</th><td>261건 (0.47%)</td><td>4,972건 (8.95%)</td><td>1,556건 (2.80%)</td></tr>'+
  '<tr><th>AI 단독</th><td>246건 (0.44%)</td><td>3,162건 (5.69%)</td><td>861건 (1.55%)</td></tr>'+
  '<tr><th>전문의 2명과 AI</th><td>269건 (0.48%)</td><td>6,002건 (10.80%)</td><td>1,716건 (3.09%)</td></tr>'+
  '</tbody></table></div>';
+ const methodVisual=(R.design?ktFlowSvg(R.design):'')+(R.matrix?ktMatrix(R.matrix):'');
+ const resultVisual=(R.results||[]).map(x=>x.forest?'<h5>'+esc(x.t)+'</h5>'+ktForest(x.forest)+'<p class="rvs">출처: '+esc(x.src||'원문 Table 2')+'</p>':'').join('');
+ const figureVisual=(R.figs||[]).map(g=>'<div class="psf"><h5>'+esc(g.label)+(g.title?' · '+esc(g.title):'')+'</h5>'+
+ (g.img?'<button type="button" class="kt-fig-zoom" aria-label="'+esc(g.label)+' 확대 보기" title="클릭하여 확대"><img src="'+esc(g.img)+'" alt="'+esc(g.label+' '+(g.title||''))+'" loading="lazy" referrerpolicy="no-referrer"></button>':'')+
+ (g.items||[]).map(([k,v])=>'<p><b>'+esc(k)+':</b> '+esc(v)+'</p>').join('')+
+ '<p class="rvs">원문 그림 · <a href="'+esc(u)+'" target="_blank" rel="noopener">논문 원문에서 확인 ↗</a></p></div>').join('');
  return '<div class="ps"><p class="rv2m">The Lancet Digital Health · 2023 · 전향적 인구 기반 paired-reader 비열등성 연구</p>'+
  '<h3 class="rv2k">스웨덴 유방암 검진에서 AI를 활용한 판독 방식별 암 검출 및 판정 부담 비교</h3>'+
  '<section class="rv2s"><h4>논문 요약</h4>'+
@@ -603,11 +609,11 @@ function ktPaperSummaryGPT(){
  '<li><b>AI 제품:</b> Lunit INSIGHT MMG v1.1.6 · 이상 점수 기준 53.4</li>'+
  '<li><b>비열등성 기준:</b> 암 검출의 상대적 감소 15% 이내</li></ul></section>'+
  '<section class="rv2s"><h4>1. 연구 개요</h4><p>유방암 검진의 기존 표준인 전문의 2명 판독에서 한 명을 AI로 대체할 수 있는지, AI 단독 및 전문의 2명에 AI를 추가한 방식은 어떤 결과를 보이는지 평가.</p></section>'+
- '<section class="rv2s"><h4>2. 연구 방법</h4><p>동일한 검진 영상에 네 가지 판독 조합을 적용한 전향적 paired-reader 연구. 전문의 2명과 AI는 독립적으로 초기 판정하며, 하나라도 이상 소견을 표시하면 전문의 2명이 AI 결과를 포함해 합의 판독 후 추가검사 목적의 재내원 여부 결정.</p>'+
+ '<section class="rv2s"><h4>2. 연구 방법</h4><p>동일한 검진 영상에 네 가지 판독 조합을 적용한 전향적 paired-reader 연구. 전문의 2명과 AI는 독립적으로 초기 판정하며, 하나라도 이상 소견을 표시하면 전문의 2명이 AI 결과를 포함해 합의 판독 후 추가검사 목적의 재내원 여부 결정.</p>'+methodVisual+
  '<ul class="psl"><li><b>연구 기관:</b> 스웨덴 병원 1곳</li><li><b>참조표준:</b> 검진 후 3개월 이내 조직검사로 확진된 유방암</li>'+
  '<li><b>AI 기준:</b> 후향적 검사 6,625건으로 점수 53.4 설정 후 연구 중 고정</li>'+
  '<li><b>통계:</b> 비열등성 한계 15%, 단측 유의수준 0.025</li></ul></section>'+
- '<section class="rv2s"><h4>3. 주요 결과</h4>'+t+
+ '<section class="rv2s"><h4>3. 주요 결과</h4>'+resultVisual+t+figureVisual+
  '<ul class="psl"><li><b>전문의 1명과 AI:</b> 암 261건 대 250건. 상대 비율 1.04 (95% CI 1.00–1.09), 비열등성 확인.</li>'+
  '<li><b>AI 단독:</b> 암 246건. 상대 비율 0.98 (95% CI 0.93–1.04), 비열등성 확인.</li>'+
  '<li><b>전문의 2명과 AI:</b> 암 269건. 상대 비율 1.08 (95% CI 1.04–1.11), 비열등성 확인.</li>'+
