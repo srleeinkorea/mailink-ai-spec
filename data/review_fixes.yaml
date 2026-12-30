@@ -371,7 +371,7 @@
     : confirmed: Lunit INSIGHT MMG 버전 미기재
     ? 'Artificial intelligence for breast cancer detection in screening mammography in Sweden: a prospective, population-based, paired-reader, non-inferiority study'
     : confirmed: Lunit INSIGHT MMG v1.1.6
-      result: '영상의학과 전문의 1명+AI가 영상의학과 전문의 2명 대비 비열등: 암 검출 261건 vs 250건/55,581명(4.7 vs 4.5/1,000, 상대비 1.04, 95% CI 1.00~1.09). 정정문 있음(10.1016/S2589-7500(23)00181-4)'
+      result: '영상의학과 전문의 1명과 AI가 영상의학과 전문의 2명 대비 비열등: 암 검출 261건 vs 250건/55,581명(4.7 vs 4.5/1,000, 상대비 1.04, 95% CI 1.00~1.09). 정정문 있음(10.1016/S2589-7500(23)00181-4)'
     Validation of a dynamic risk prediction model incorporating prior mammograms in a diverse population:
       bg: 위험 예측 모델 (본문에 Lunit 제품명 없음)
     Development and validation of dynamic 5-year breast cancer risk model using repeated mammograms:

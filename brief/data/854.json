@@ -112,7 +112,7 @@
       "label": "Dembrower 2023",
       "target": "스웨덴 1개 병원 · 55,581명 (전향적)",
       "version": "v1.1.6",
-      "result": "전문의 1명+AI 암 발견 상대비 <b>1.04</b> (1.00–1.09)",
+      "result": "전문의 1명과 AI 암 발견 상대비 <b>1.04</b> (1.00–1.09)",
       "meaning": "처음 독립 판독의 전문의 1명을 AI로 대체 시 비열등성 확인"
      }
     ]
@@ -322,7 +322,7 @@
    "tag": "이중 판독 대체 · 스웨덴",
    "num": "1.04",
    "unit": "",
-   "lab": "암 발견 상대비 (영상의학과 전문의 1명+AI)<br>전문의 2명 대비 · 95% CI 1.00–1.09",
+   "lab": "암 발견 상대비 (영상의학과 전문의 1명과 AI)<br>전문의 2명 대비 · 95% CI 1.00–1.09",
    "bib": {
     "journal": "Lancet Digit Health · 2023",
     "title": "Artificial intelligence for breast cancer detection in screening mammography in Sweden: a prospective, population-based, paired-reader, non-inferiority study",
@@ -360,7 +360,7 @@
      ],
      "rows": [
       {
-       "label": "전문의 1명+AI",
+       "label": "전문의 1명과 AI",
        "cls": "ai",
        "v": 1.04,
        "lo": 1.0,
@@ -376,7 +376,7 @@
        "text": "0.98"
       },
       {
-       "label": "전문의 2명+AI",
+       "label": "전문의 2명과 AI",
        "cls": "ai",
        "v": 1.08,
        "lo": 1.04,
@@ -400,7 +400,7 @@
       ],
       {
        "cells": [
-        "전문의 1명+AI",
+        "전문의 1명과 AI",
         "<b>261</b>"
        ],
        "hi": true
@@ -410,7 +410,7 @@
        "246"
       ],
       [
-       "전문의 2명+AI",
+       "전문의 2명과 AI",
        "269"
       ]
      ]
