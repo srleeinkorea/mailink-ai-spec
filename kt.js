@@ -425,7 +425,7 @@ function ktTitleLink(s){
 function ktPaperPdfButton(s){
  const f=(window.KT_PDFS||{})[(s.doi||'').toLowerCase()],doi=(s.doi||'').toLowerCase();
  const u=doi==='10.1148/radiol.221894'?'https://pubs.rsna.org/doi/pdf/10.1148/radiol.221894':(s.doi?'https://doi.org/'+s.doi:s.url||'');
- const pdf=f?f.f:(doi==='10.1148/radiol.221894'?u:'');
+ const pdf=f?f.f:'';
  const src=f?[s.venue,s.year,f.v,f.l,s.doi?'doi:'+s.doi:''].filter(Boolean).join(' · '):[s.venue,s.year,pdf?'출판사 PDF':'PDF 미보관',s.doi?'doi:'+s.doi:''].filter(Boolean).join(' · ');
  return '<button type="button" class="pdft pdf-open" data-pdf="'+esc(pdf)+'" '+(pdf?'':'data-pdf-url="'+esc(u)+'" ')+'data-pdft="'+esc(s.title)+'" data-pdfs="'+esc(src)+'" aria-label="'+esc(s.title)+' PDF 보기" title="PDF 보기">PDF</button>';
 }
