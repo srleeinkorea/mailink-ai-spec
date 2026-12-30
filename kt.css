@@ -270,3 +270,10 @@
 #revM .ps .psv{margin:12px 0 4px}
 #revM .ps .psv{border:1px solid var(--line);border-radius:6px;padding:14px 16px;background:#fff}
 #revM .ps .psv .psk{margin:8px 0 0}
+/* 그림 틀은 본문 너비로 통일하고 내용은 가운데 정렬 (2026-12-30) */
+#revM .ps .psv,#revM .ps .psmx,#revM .ps .psf .kt-fig-zoom{max-width:none;width:100%}
+#revM .ps .psv .psx{max-width:720px;margin:0 auto}
+#revM .ps .psv .psk{text-align:center}
+#revM .ps .psf .kt-fig-zoom img{width:auto;max-width:100%;max-height:620px;margin:0 auto;padding:16px;object-fit:contain}
+#revM .ps .psf .kt-fig-zoom{border:1px solid var(--line);border-radius:6px;background:#fff;text-align:center}
+#revM .ps .psf .kt-fig-zoom img{border:0;border-radius:0;display:block}
