@@ -553,7 +553,7 @@ function ktPaperSummary7(R,s,li,paras,table,fig,sec,src){
  ${sec('6. 임상적 의미 및 한계',t(paras(R.meaning||[])+(R.limits?.length?li(R.limits):'')))}
  ${src.replace('<h4>출처</h4>','<h4>7. 출처</h4>')}</div>`;
 }
-function ktPaperSummary(R,s,p,b,F,u,sec,dl){
+function ktPaperSummaryC(R,s,p,b,F,u,sec,dl){
  const li=L=>`<ul class="psl">${L.map(([k,v])=>`<li><b>${esc(k)}:</b> ${esc(v)}</li>`).join('')}</ul>`,paras=L=>L.map(t=>`<p>${esc(t)}</p>`).join('');
  const table=t=>`${t.t?`<h5>${esc(t.t)}</h5>`:''}<div class="pst" tabindex="0" role="region" aria-label="${esc(t.t||'주요 결과')}"><table><thead><tr>${t.head.map(h=>`<th scope="col">${esc(h)}</th>`).join('')}</tr></thead><tbody>${t.rows.map(([l,...C])=>`<tr><th scope="row">${esc(l)}</th>${C.map(c=>`<td>${esc(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
  const d=(s.doi||'').toLowerCase(),X=F.redraw?.[p.id+'|'+d]||F.redraw?.[d];
@@ -568,6 +568,60 @@ function ktPaperSummary(R,s,p,b,F,u,sec,dl){
  ${sec('출처',`<p>${esc(R.cite)} <a href="${esc(u)}" target="_blank" rel="noopener">원문 ↗</a>${(R.more||[]).map(([t,h])=>`<br><a href="${esc(h)}" target="_blank" rel="noopener">${esc(t)} ↗</a>`).join('')}</p>`+dl([['제품 버전',esc(R.ver||'')],['이해관계',esc(R.coi||'')],['라이선스',esc(R.lic||'')],['PMID',(s.pmid||b?.pmid)?`<a href="https://pubmed.ncbi.nlm.nih.gov/${esc(s.pmid||b.pmid)}/" target="_blank" rel="noopener">${esc(s.pmid||b.pmid)}</a>`:''],['확인 범위',esc(R.basis)]]))}</div>`;
 }
 
+function ktPaperSummaryTab(btn,version){
+ const root=btn.closest('.ps-compare');if(!root)return;
+ root.querySelectorAll('[data-ps-tab]').forEach(b=>{const on=b.dataset.psTab===version;b.classList.toggle('on',on);b.setAttribute('aria-selected',String(on));});
+ root.querySelectorAll('[data-ps-panel]').forEach(p=>{p.hidden=p.dataset.psPanel!==version;});
+}
+function ktPaperSummary(R,s,p,b,F,u,sec,dl){
+ const current=ktPaperSummaryC(R,s,p,b,F,u,sec,dl);
+ const d=(s.doi||'').toLowerCase();
+ if(String(p.id)!=='854'||d!=='10.1016/j.ejrad.2025.112101')return current;
+ if(!window.__ktPaperCompareHandler){
+  window.__ktPaperCompareHandler=true;
+  document.addEventListener('click',function(e){const btn=e.target.closest&&e.target.closest('[data-ps-tab]');if(btn)ktPaperSummaryTab(btn,btn.dataset.psTab);});
+ }
+ const tabs='<div class="ps-compare-bar"><div class="ps-compare-tabs" role="tablist" aria-label="논문 요약 버전"><button type="button" class="on" role="tab" aria-selected="true" data-ps-tab="c">C ver</button><button type="button" role="tab" aria-selected="false" data-ps-tab="gpt">GPT ver</button></div><span class="ps-compare-note">임시 비교 · 이 논문에만 적용</span></div>';
+ const style='<style>.ps-compare-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:8px 0 12px;border-bottom:1px solid var(--line);margin-bottom:8px}.ps-compare-tabs{display:inline-flex;gap:4px;padding:3px;border:1px solid var(--line);border-radius:9px;background:var(--sec)}.ps-compare-tabs button{border:1px solid transparent;border-radius:7px;padding:7px 14px;background:transparent;color:var(--fg2);font:inherit;font-size:13px;font-weight:650;cursor:pointer}.ps-compare-tabs button.on{background:var(--card);border-color:var(--line);color:var(--fg);box-shadow:0 1px 3px rgba(0,0,0,.08)}.ps-compare-note{font-size:11.5px;color:var(--fg2)}.ps-compare [hidden]{display:none!important}</style>';
+ return '<div class="ps-compare">'+style+tabs+'<div data-ps-panel="c">'+current+'</div><div data-ps-panel="gpt" hidden>'+ktPaperSummaryGPT()+'</div></div>';
+}
+function ktPaperSummaryGPT(){
+ const tbl='<h5>판독 방식별 평균 진단 성능</h5><div class="pst" tabindex="0" role="region" aria-label="판독 방식별 민감도 및 특이도"><table><thead><tr><th scope="col">판독 방식</th><th scope="col">민감도</th><th scope="col">특이도</th></tr></thead><tbody>'+
+ '<tr><th scope="row">전문의 단독</th><td>69.2% (SD 15.6)</td><td>91.8%</td></tr>'+
+ '<tr><th scope="row">전문의 단독 + AI 동시 보조</th><td>84.5% (SD 8.1)</td><td>90.8%</td></tr>'+
+ '<tr><th scope="row">AI 단독</th><td>초록에 수치 미기재</td><td>초록에 수치 미기재</td></tr>'+
+ '<tr><th scope="row">전문의 2명 모의 판독</th><td>87.4% (SD 8.8)</td><td>84.0%</td></tr>'+
+ '<tr><th scope="row">전문의 1명 + AI 모의 독립 판독</th><td>91.8% (SD 3.4)</td><td>83.0%</td></tr>'+
+ '</tbody></table></div>';
+ return '<div class="ps"><p class="rv2m">European Journal of Radiology · 2025 · 후향적 다판독자 연구</p>'+
+ '<h3 class="rv2k">유방촬영 단독·AI 보조·모의 이중 판독의 진단 성능 비교</h3>'+
+ '<section class="rv2s"><h4>논문 요약</h4>'+
+ '<p>영상의학과 전문의 26명이 유방촬영 150건을 다섯 가지 방식으로 판독해 AI 단독 판독, 동시 보조, 모의 이중 판독의 성능을 비교한 후향적 다판독자 연구. 전문의 단독 판독에 AI를 동시에 제공했을 때 평균 민감도는 69.2%에서 84.5%로 향상(p < 0.001), 특이도는 91.8%에서 90.8%로 유의한 차이 없음(p = 0.06). AI를 독립적인 두 번째 판독자로 활용한 모의 판독에서는 전문의 2명 모의 판독보다 민감도가 87.4%에서 91.8%로 높았으며(p = 0.016), 특이도 차이는 유의하지 않음(p = 0.17).</p>'+
+ '<ul class="psl"><li><b>논문:</b> Brancato B 등. Eur J Radiol. 2025;187:112101.</li>'+
+ '<li><b>대상:</b> 유방촬영 150건(병리 확진 암 30건, 2년 추적으로 비암 확인 120건)</li>'+
+ '<li><b>판독자:</b> 경력이 다양한 영상의학과 전문의 26명</li>'+
+ '<li><b>비교 방식:</b> 전문의 단독, AI 단독, AI 동시 보조, 전문의 2명 모의 판독, 전문의 1명과 AI의 모의 독립 판독</li>'+
+ '<li><b>AI 판정 기준:</b> 암 가능성 10% 이상인 사례를 독립 판독 결과로 표시</li>'+
+ '<li><b>AI 제품:</b> Lunit INSIGHT MMG(버전 초록 미기재)</li></ul></section>'+
+ '<section class="rv2s"><h4>1. 연구 개요</h4><p>유방촬영 판독에서 AI를 전문의의 동시 보조 도구 또는 독립적인 추가 판독자로 활용했을 때 암 검출 민감도와 특이도가 어떻게 달라지는지 평가.</p></section>'+
+ '<section class="rv2s"><h4>2. 연구 방법</h4><p>동일한 150건의 유방촬영을 26명의 전문의와 AI가 다섯 가지 방식으로 평가. 모의 이중 판독은 개별 판독 결과를 사후 조합한 분석으로 실제 임상 합의 판독과 구분 필요.</p>'+
+ '<ul class="psl"><li><b>연구 설계:</b> 후향적 대조 다판독자 연구</li><li><b>참조 기준:</b> 암은 병리 결과, 비암은 2년 추적관찰</li><li><b>통계 분석:</b> McNemar 검정 및 단변량·다변량 로지스틱 회귀</li><li><b>AI 독립 판독 기준:</b> 암 가능성 10% 이상</li></ul></section>'+
+ '<section class="rv2s"><h4>3. 주요 결과</h4>'+tbl+
+ '<ul class="psl"><li><b>AI 동시 보조:</b> 민감도 향상 p < 0.001, 특이도 차이 p = 0.06</li>'+
+ '<li><b>모의 독립 판독:</b> 전문의 2명 모의 판독 대비 민감도 향상 p = 0.016, 특이도 차이 p = 0.17</li>'+
+ '<li><b>기준선 민감도 중앙값 미만 판독자:</b> AI 보조 후 민감도 56.7%에서 79.7%로 향상(p < 0.001)</li></ul>'+
+ '<p class="rvs">AI 단독 판독은 연구 방법에 포함됐으나, 초록에는 해당 방식의 민감도·특이도 수치 미기재.</p></section>'+
+ '<section class="rv2s"><h4>4. 결과 해설</h4><ul class="psl"><li><b>민감도 개선:</b> AI 동시 보조와 모의 독립 판독 모두 암 검출 민감도 향상 확인.</li>'+
+ '<li><b>특이도:</b> 두 비교에서 통계적으로 유의한 차이 확인되지 않음. 동등성이 입증된 것은 아님.</li>'+
+ '<li><b>판독자별 효과:</b> 기준선 민감도가 낮았던 판독자군에서 개선 폭이 더 큼.</li></ul></section>'+
+ '<section class="rv2s"><h4>5. 임상적 의미 및 한계</h4><p>AI를 전문의 판독에 동시에 제공하거나 독립적인 추가 판독자로 활용할 가능성 제시.</p>'+
+ '<ul class="psl"><li>후향적 연구이며 분석 대상 150건의 암 비율이 20%인 농축 데이터셋</li>'+
+ '<li>모의 이중 판독 결과로 실제 검진 환경의 판독 흐름과 차이</li>'+
+ '<li>실제 검진 대상자에서의 업무 효율성 및 임상적 효과는 별도 검증 필요</li></ul></section>'+
+ '<section class="rv2s"><h4>6. 출처</h4><p>Brancato B, Magni V, Saieva C, et al. AI-supported approaches for mammography single and double reading: A controlled multireader study. Eur J Radiol. 2025;187:112101.</p>'+
+ '<p><a href="https://doi.org/10.1016/j.ejrad.2025.112101" target="_blank" rel="noopener">DOI 원문 ↗</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/40262459/" target="_blank" rel="noopener">PubMed ↗</a></p>'+
+ '<p class="rvs">원문 확인 범위: PubMed 초록 확인 · 본문 전문 미확인. 초록에 보고되지 않은 AI 단독 성능 및 세부 신뢰구간은 추정하지 않음.</p></section></div>';
+}
 function ktRev(s,p,B,F){
  const d=(s.doi||'').toLowerCase(),b=d&&B.works?B.works[d]:null,f=d&&F.works?F.works[d]:null;
  const h=(p.evidence.highlights||[]).find(x=>d&&(x.doi||'').toLowerCase()===d),km=ktKey(s,p),u=s.doi?'https://doi.org/'+s.doi:s.url;
