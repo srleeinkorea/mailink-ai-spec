@@ -582,7 +582,26 @@ function ktPaperSummary(R,s,p,b,F,u,sec,dl){
   document.addEventListener('click',function(e){const btn=e.target.closest&&e.target.closest('[data-ps-tab]');if(btn)ktPaperSummaryTab(btn,btn.dataset.psTab);});
  }
  const tabs='<div class="ps-compare-bar"><div class="ps-compare-tabs" role="tablist" aria-label="논문 요약 버전"><button type="button" class="on" role="tab" aria-selected="true" data-ps-tab="c">C ver</button><button type="button" role="tab" aria-selected="false" data-ps-tab="gpt">GPT ver</button></div><span class="ps-compare-note">임시 비교 · 이 논문에만 적용</span></div>';
- const style='<style>.ps-compare-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:8px 0 12px;border-bottom:1px solid var(--line);margin-bottom:8px}.ps-compare-tabs{display:inline-flex;gap:4px;padding:3px;border:1px solid var(--line);border-radius:9px;background:var(--sec)}.ps-compare-tabs button{border:1px solid transparent;border-radius:7px;padding:7px 14px;background:transparent;color:var(--fg2);font:inherit;font-size:13px;font-weight:650;cursor:pointer}.ps-compare-tabs button.on{background:var(--card);border-color:var(--line);color:var(--fg);box-shadow:0 1px 3px rgba(0,0,0,.08)}.ps-compare-note{font-size:11.5px;color:var(--fg2)}.ps-compare [hidden]{display:none!important}</style>';
+ const style='<style>
+ .ps-custom-figs{display:grid;gap:12px;margin:10px 0}
+ .ps-custom-fig{max-width:720px;border:1px solid var(--line);border-radius:9px;padding:12px;background:var(--card)}
+ .ps-flow{display:grid;justify-items:center;gap:5px;text-align:center}
+ .ps-flow>div{width:min(100%,390px);border:1px solid var(--line);border-radius:8px;padding:9px;background:var(--sec);display:grid;gap:2px}
+ .ps-flow strong{font-size:20px;color:var(--pri)}
+ .ps-flow small,.ps-metric-pair small{font-size:11px;color:var(--fg2)}
+ .ps-flow i{font-style:normal;color:var(--fg3);font-size:18px;line-height:1}
+ .ps-metric-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+ .ps-metric-pair>div{border:1px solid var(--line);border-radius:8px;padding:12px;display:grid;gap:4px;background:var(--sec)}
+ .ps-metric-pair span,.ps-diff-bars span{font-size:12px;color:var(--fg2)}
+ .ps-metric-pair b{font-size:23px;color:var(--pri)}
+ .ps-diff-bars{display:grid;gap:10px}
+ .ps-diff-bars>div{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:5px 10px;align-items:center}
+ .ps-diff-bars b{font-size:14px;font-variant-numeric:tabular-nums}
+ .ps-diff-bars i{grid-column:1/-1;height:9px;background:var(--sec);border-radius:8px;overflow:hidden}
+ .ps-diff-bars i em{display:block;height:100%;background:var(--pri);border-radius:8px}
+ .ps-diff-bars i.neg em{background:var(--fg3)}
+ @media(max-width:520px){.ps-metric-pair{grid-template-columns:1fr}}
+ .ps-compare-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:8px 0 12px;border-bottom:1px solid var(--line);margin-bottom:8px}.ps-compare-tabs{display:inline-flex;gap:4px;padding:3px;border:1px solid var(--line);border-radius:9px;background:var(--sec)}.ps-compare-tabs button{border:1px solid transparent;border-radius:7px;padding:7px 14px;background:transparent;color:var(--fg2);font:inherit;font-size:13px;font-weight:650;cursor:pointer}.ps-compare-tabs button.on{background:var(--card);border-color:var(--line);color:var(--fg);box-shadow:0 1px 3px rgba(0,0,0,.08)}.ps-compare-note{font-size:11.5px;color:var(--fg2)}.ps-compare [hidden]{display:none!important}</style>';
  return '<div class="ps-compare">'+style+tabs+'<div data-ps-panel="c">'+current+'</div><div data-ps-panel="gpt" hidden>'+ktPaperSummaryGPT(R,s,u)+'</div></div>';
 }
 function ktPaperSummaryGPT(R,s,u){
@@ -594,10 +613,16 @@ function ktPaperSummaryGPT(R,s,u){
  '</tbody></table></div>';
  const methodVisual=(R.design?ktFlowSvg(R.design):'')+(R.matrix?ktMatrix(R.matrix):'');
  const resultVisual=(R.results||[]).map(x=>x.forest?'<h5>'+esc(x.t)+'</h5>'+ktForest(x.forest)+'<p class="rvs">출처: '+esc(x.src||'원문 Table 2')+'</p>':'').join('');
- const figureVisual=(R.figs||[]).map(g=>'<div class="psf"><h5>'+esc(g.label)+(g.title?' · '+esc(g.title):'')+'</h5>'+
- (g.img?'<button type="button" class="kt-fig-zoom" aria-label="'+esc(g.label)+' 확대 보기" title="클릭하여 확대"><img src="'+esc(g.img)+'" alt="'+esc(g.label+' '+(g.title||''))+'" loading="lazy" referrerpolicy="no-referrer"></button>':'')+
- (g.items||[]).map(([k,v])=>'<p><b>'+esc(k)+':</b> '+esc(v)+'</p>').join('')+
- '<p class="rvs">원문 그림 · <a href="'+esc(u)+'" target="_blank" rel="noopener">논문 원문에서 확인 ↗</a></p></div>').join('');
+ const figureVisual='<div class="ps-custom-figs">'+
+ '<div class="ps-custom-fig"><h5>Figure 1. 연구 대상자 선정</h5>'+
+ '<div class="ps-flow"><div><b>검진 참여 여성</b><strong>59,375명</strong></div><i aria-hidden="true">↓</i><div><b>최종 분석 대상</b><strong>55,581명</strong><small>정정문 반영</small></div><i aria-hidden="true">↓</i><div><b>3개월 이내 조직검사 확진 암</b><strong>269명</strong></div></div>'+
+ '<p class="rvs">원문 Figure 1의 주요 인원으로 재구성 · 정정문 반영</p></div>'+
+ '<div class="ps-custom-fig"><h5>Figure 2. 판독 방식에 따른 상대적 변화</h5>'+
+ '<div class="ps-metric-pair"><div><span>이상 판정 비율</span><b>1.22배</b><small>상대적으로 22% 증가</small></div><div><span>암이 아닌 재내원 비율</span><b>0.94배</b><small>상대적으로 6% 감소</small></div></div>'+
+ '<p class="rvs">전문의 2명 판독 대비 전문의 1명 + AI 조합 · 원문 Figure 2의 상대 비율 재구성</p></div>'+
+ '<div class="ps-custom-fig"><h5>Figure 3. 검진 여성 10만 명당 차이</h5>'+
+ '<div class="ps-diff-bars"><div><span>이상 판정</span><b>+1,562명</b><i><em style="width:100%"></em></i></div><div><span>추가검사 목적의 재내원</span><b>−131명</b><i class="neg"><em style="width:8.4%"></em></i></div><div><span>검진 발견 암</span><b>+20명</b><i><em style="width:1.3%"></em></i></div></div>'+
+ '<p class="rvs">전문의 2명 판독 대비 전문의 1명 + AI 조합 · 원문 Figure 3의 10만 명당 환산값 재구성</p></div></div>';
  return '<div class="ps"><p class="rv2m">The Lancet Digital Health · 2023 · 전향적 인구 기반 paired-reader 비열등성 연구</p>'+
  '<h3 class="rv2k">스웨덴 유방암 검진에서 AI를 활용한 판독 방식별 암 검출 및 판정 부담 비교</h3>'+
  '<section class="rv2s"><h4>논문 요약</h4>'+
