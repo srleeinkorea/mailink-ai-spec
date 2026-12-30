@@ -1037,6 +1037,13 @@
    "version": "출판본",
    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11140510/pdf/ryai.230318.pdf",
    "pages": 12
+  },
+  "10.1016/j.rxeng.2022.11.007": {
+   "file": "10.1016_j.rxeng.2022.11.007.pdf",
+   "license": "저작권자 허가",
+   "version": "출판사 선공개 스페인어판 (10.1016/j.rx.2022.11.012)",
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9886647/pdf/main.pdf",
+   "pages": 11
   }
  }
 }
