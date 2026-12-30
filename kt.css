@@ -261,3 +261,4 @@
 .pstip{position:relative;border-bottom:1px dotted currentColor;cursor:help;outline-offset:2px}
 .pstip .pstip-b{display:none;position:absolute;left:0;top:calc(100% + 6px);z-index:30;width:max-content;max-width:min(320px,80vw);padding:8px 10px;border-radius:6px;background:#222;color:#fff;font-size:13px;font-weight:400;line-height:1.5;white-space:normal;box-shadow:0 4px 14px rgba(0,0,0,.2)}
 .pstip:hover .pstip-b,.pstip:focus .pstip-b,.pstip:focus-within .pstip-b{display:block}
+.psflowv svg text{font-size:13px}.psmx table{max-width:560px}.psdot{color:#1f5fa8}
