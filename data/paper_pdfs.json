@@ -911,6 +911,104 @@
    "version": "출판본",
    "source": "https://www.ksri.kr/board_files/5/20241008/defe941daf6318e61950a0dee671a91b.pdf",
    "pages": 6
+  },
+  "10.1007/s10278-022-00608-9": {
+   "file": "10.1007_s10278_022_00608_9.pdf",
+   "license": "저작권자 허가",
+   "version": "출판본",
+   "source": "https://web.archive.org/web/20250202223853id_/https://pmc.ncbi.nlm.nih.gov/articles/PMC9485384/pdf/10278_2022_Article_608.pdf",
+   "pages": 8
+  },
+  "10.1007/s10278-023-00863-4": {
+   "file": "10.1007_s10278_023_00863_4.pdf",
+   "license": "저작권자 허가",
+   "version": "출판본",
+   "source": "https://web.archive.org/web/20250206143419id_/https://pmc.ncbi.nlm.nih.gov/articles/PMC10501993/pdf/10278_2023_Article_863.pdf",
+   "pages": 9
+  },
+  "10.1007/s10278-024-01323-3": {
+   "file": "10.1007_s10278_024_01323_3.pdf",
+   "license": "저작권자 허가",
+   "version": "출판본",
+   "source": "https://doi.org/10.1007/s10278-024-01323-3",
+   "pages": 9
+  },
+  "10.1117/1.jmi.10.s2.s22405": {
+   "file": "10.1117_1.jmi.10.s2.s22405.pdf",
+   "license": "저작권자 허가",
+   "version": "출판본",
+   "source": "https://web.archive.org/web/20250206120225id_/https://pmc.ncbi.nlm.nih.gov/articles/PMC10075995/pdf/JMI-010-S22405.pdf",
+   "pages": 8
+  },
+  "10.1148/radiol.2018180237": {
+   "file": "10.1148_radiol.2018180237.pdf",
+   "license": "저작권자 허가",
+   "version": "출판본",
+   "source": "https://web.archive.org/web/20220616004151id_/http://pubs.rsna.org/doi/pdf/10.1148/radiol.2018180237",
+   "pages": 11
+  },
+  "10.1148/radiol.2020200165": {
+   "file": "10.1148_radiol.2020200165.pdf",
+   "license": "저작권자 허가",
+   "version": "출판본",
+   "source": "https://web.archive.org/web/20220617222705id_/http://pubs.rsna.org/doi/pdf/10.1148/radiol.2020200165",
+   "pages": 11
+  },
+  "10.1148/radiol.2021202818": {
+   "file": "10.1148_radiol.2021202818.pdf",
+   "license": "저작권자 허가",
+   "version": "출판본",
+   "source": "https://web.archive.org/web/20220616033759id_/http://pubs.rsna.org/doi/pdf/10.1148/radiol.2021202818",
+   "pages": 10
+  },
+  "10.1148/radiol.230981": {
+   "file": "10.1148_radiol.230981.pdf",
+   "license": "저작권자 허가",
+   "version": "출판본",
+   "source": "https://doi.org/10.1148/radiol.230981",
+   "pages": 14
+  },
+  "10.1148/radiol.241050": {
+   "file": "10.1148_radiol.241050.pdf",
+   "license": "저작권자 허가",
+   "version": "출판본",
+   "source": "https://web.archive.org/web/20250730130416id_/https://pubs.rsna.org/doi/pdf/10.1148/radiol.241050",
+   "pages": 10
+  },
+  "10.1148/ryai.220159": {
+   "file": "10.1148_ryai.220159.pdf",
+   "license": "저작권자 허가",
+   "version": "출판본",
+   "source": "https://web.archive.org/web/20250206154513id_/https://pmc.ncbi.nlm.nih.gov/articles/PMC10245183/pdf/ryai.220159.pdf",
+   "pages": 6
+  },
+  "10.1148/ryct.2020190222": {
+   "file": "10.1148_ryct.2020190222.pdf",
+   "license": "저작권자 허가",
+   "version": "출판본",
+   "source": "https://web.archive.org/web/20221219191706id_/https://pubs.rsna.org/doi/pdf/10.1148/ryct.2020190222",
+   "pages": 10
+  },
+  "10.1609/aaai.v40i47.41470": {
+   "file": "10.1609_aaai.v40i47.41470.pdf",
+   "license": "저작권자 허가",
+   "version": "출판본",
+   "source": "https://web.archive.org/web/20260319171915id_/https://ojs.aaai.org/index.php/AAAI/article/download/41470/45431",
+   "pages": 6
+  },
+  "10.2214/ajr.17.18224": {
+   "file": "10.2214_ajr.17.18224.pdf",
+   "license": "저작권자 허가",
+   "version": "출판본",
+   "source": "https://doi.org/10.2214/ajr.17.18224",
+   "pages": 7
+  },
+  "10.3174/ajnr.a8585": {
+   "file": "10.3174_ajnr.a8585.pdf",
+   "license": "저작권자 허가",
+   "version": "출판본",
+   "source": "https://web.archive.org/web/20261218085555id_/https://www.ajnr.org/content/ajnr/46/5/999.full.pdf",
+   "pages": 9
   }
  }
 }
