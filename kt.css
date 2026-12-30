@@ -254,5 +254,5 @@
 .psx{max-width:640px}.psx svg{display:block;width:100%;height:auto}.psx line{stroke:var(--line)}.psx text{font-size:12px;fill:var(--fg2)}.psx .n{font-weight:700;fill:var(--fg)}
 @media(max-width:600px){.pst th,.pst td{padding:7px 6px;font-size:13px}.psx text{font-size:18px}}
 .pl2t a{color:inherit;text-decoration:underline;text-underline-offset:2px}.pl2t a:hover{color:var(--pri)}
-.pdft{display:inline-block;border:1px solid var(--pri);color:var(--pri);border-radius:4px;padding:0 5px;font-size:10.5px;font-weight:700;line-height:16px;white-space:nowrap}
+.pdft{display:inline-block;border:1px solid var(--pri);color:var(--pri);border-radius:4px;padding:0 5px;font-size:10.5px;font-weight:700;line-height:16px;white-space:nowrap}.pdft.pdf-open{font-family:inherit;background:transparent;vertical-align:baseline;cursor:pointer}.pdft.pdf-open:hover{background:var(--pri);color:#fff}
 #pdfm .hd{gap:16px}#pdfm .hd>span:last-child{flex:none;white-space:nowrap;display:flex;align-items:center}#pdfm .hd>span:first-child{min-width:0;overflow-wrap:anywhere;line-height:1.5}
