@@ -64,7 +64,7 @@
   spec: 80
   url: hta/NECA_PV-2025-7.pdf#page=17
 '256':
-  other: '음성 오분류율 AI 0.8%, 영상의학과 전문의 11.1% (EJC 2025, AVIEW LCS v1.1.42.92, 초록만 확인) / HANSE(Sci Rep 2024, Aview v2.5, 946건): Lung-RADS 최종 판독 일치율 75%'
+  other: '음성 오분류율 AI 0.8%, 영상의학과 전문의 11.1% (EJC 2025, AVIEW LCS v1.1.42.92) / HANSE(Sci Rep 2024, Aview v2.5, 946건): Lung-RADS 최종 판독 일치율 75%'
   basis: 유럽 폐암 검진 기저 저선량 CT 3,678건, AI 단독, 전문가 패널 기준
   url: https://doi.org/10.1016/j.ejca.2024.115214
 '508':
