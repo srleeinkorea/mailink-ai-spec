@@ -19,7 +19,7 @@
     headline: "전향적 4,752건 AUC 0.84 · 민감도 77% · 특이도 81%"
     studies:
       - {title: "건강검진 코호트 흉부 X-ray 이상 소견 검출 다기관 평가", venue: PLoS ONE, year: 2021, design: "다기관 후향적 · 독립 연구팀", result: "CT 기준 AUC 0.771 (민감도 69.6%, 특이도 74.0%), X선 기준 AUC 0.872", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC7894861"}
-      - {title: "AI 기반 흉부 X-ray 1차 판독 전향 검증 (러시아)", venue: Diagnostics, year: 2023, n: "4,752건", design: 전향적, result: "AUC 0.84, 민감도 77%, 특이도 81% (후향적 평가보다 낮음)", url: "https://doaj.org/article/f6c380f1a88b4eea8dc933d343769728"}
+      - {title: "AI 기반 흉부 X-ray 1차 판독 전향 검증 (러시아)", venue: Diagnostics, year: 2023, doi: "10.3390/diagnostics13081430", n: "4,752건", design: 전향적, result: "AUC 0.84, 민감도 77%, 특이도 81% (후향적 평가보다 낮음)", url: "https://www.mdpi.com/2075-4418/13/8/1430"}
     notes: "논문 상당수는 이전 버전(INSIGHT CXR) 기준. CXR4 전용 독립 검증은 미확인."
 
 "854":
