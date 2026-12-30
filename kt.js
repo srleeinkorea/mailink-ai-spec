@@ -509,7 +509,7 @@ function ktVBars(c){
 }
 /* 7개 섹션 논문 요약 (2026-12-30 통합 프롬프트). R.methods가 있는 원고만 이 형식으로 표시하고, 나머지는 기존 5개 섹션 유지 */
 function ktForest(c){
- const W=600,L=130,R0=150,T=10,rh=30,H=T+rh*c.rows.length+30,x=v=>L+(W-L-R0)*(v-c.min)/(c.max-c.min);
+ const W=640,L=190,R0=150,T=10,rh=30,H=T+rh*c.rows.length+30,x=v=>L+(W-L-R0)*(v-c.min)/(c.max-c.min);
  const ticks=[];for(let v=c.min;v<=c.max+1e-9;v+=c.step)ticks.push(+v.toFixed(2));
  const label=c.rows.map(r=>`${r.l} ${r.v} (${r.lo}~${r.hi})`).join('. ');
  return `<div class="psv"><div class="psx"><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(c.y+'. '+label)}">${ticks.map(v=>`<line x1="${x(v)}" x2="${x(v)}" y1="${T}" y2="${H-26}"/><text x="${x(v)}" y="${H-10}" text-anchor="middle">${v.toFixed(2)}</text>`).join('')}<line x1="${x(1)}" x2="${x(1)}" y1="${T}" y2="${H-26}" style="stroke:#333;stroke-width:1.4"/>${c.margin?`<line x1="${x(c.margin)}" x2="${x(c.margin)}" y1="${T}" y2="${H-26}" style="stroke:#c0392b;stroke-dasharray:4 3;stroke-width:1.4"/>`:''}${c.rows.map((r,i)=>{const y=T+rh*i+rh/2;return `<text x="4" y="${y+4}">${esc(r.l)}</text><line x1="${x(r.lo)}" x2="${x(r.hi)}" y1="${y}" y2="${y}" style="stroke:#1f5fa8;stroke-width:2.4"/><rect x="${x(r.v)-5}" y="${y-5}" width="10" height="10" fill="#1f5fa8"/><text class="n" x="${W-R0+10}" y="${y+4}">${r.v.toFixed(2)} (${r.lo.toFixed(2)}~${r.hi.toFixed(2)})</text>`}).join('')}</svg></div><p class="psk">${esc(c.y)}${c.margin?` · 붉은 점선: 비열등성 한계 ${c.margin}`:''} · 검은 선: 기준(1.00)</p></div>`;
