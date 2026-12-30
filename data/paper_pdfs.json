@@ -1009,6 +1009,27 @@
    "version": "출판본",
    "source": "https://web.archive.org/web/20261218085555id_/https://www.ajnr.org/content/ajnr/46/5/999.full.pdf",
    "pages": 9
+  },
+  "10.1007/s00330-020-07219-4": {
+   "file": "10.1007_s00330_020_07219_4.pdf",
+   "license": "저작권자 허가",
+   "version": "출판본",
+   "source": "https://pure.amsterdamumc.nl/ws/portalfiles/portal/141799281/Deep-learningbased-automated-detection-algorithm-for-active-pulmonary-tuberculosis-on-chest-radiographs-diagnostic-per.pdf",
+   "pages": 13
+  },
+  "10.1016/j.ejrad.2023.111241": {
+   "file": "10.1016_j.ejrad.2023.111241.pdf",
+   "license": "저작권자 허가",
+   "version": "출판본",
+   "source": "https://www.ejradiology.com/article/S0720-048X(23)00555-7/pdf",
+   "pages": 6
+  },
+  "10.1148/ryai.230375": {
+   "file": "10.1148_ryai.230375.pdf",
+   "license": "저작권자 허가",
+   "version": "출판본",
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11140504/pdf/ryai.230375.pdf",
+   "pages": 9
   }
  }
 }
