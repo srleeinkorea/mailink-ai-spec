@@ -261,4 +261,12 @@
 .pstip{position:relative;border-bottom:1px dotted currentColor;cursor:help;outline-offset:2px}
 .pstip .pstip-b{display:none;position:absolute;left:0;top:calc(100% + 6px);z-index:30;width:max-content;max-width:min(320px,80vw);padding:8px 10px;border-radius:6px;background:#222;color:#fff;font-size:13px;font-weight:400;line-height:1.5;white-space:normal;box-shadow:0 4px 14px rgba(0,0,0,.2)}
 .pstip:hover .pstip-b,.pstip:focus .pstip-b,.pstip:focus-within .pstip-b{display:block}
-.psflowv svg text{font-size:13px}.psmx table{max-width:560px}.psdot{color:#1f5fa8}
+.psflowv svg text{font-size:12px}.psdot{color:#1f5fa8}
+/* 7개 섹션 요약: 도식·그래프·원문 그림 너비 통일 (최대 720px) */
+#revM .ps .psv,#revM .ps .psmx,#revM .ps .psf .kt-fig-zoom{max-width:720px}
+#revM .ps .psx{max-width:none}
+#revM .ps .psmx table{width:100%;max-width:none}
+#revM .ps .psf .kt-fig-zoom img{max-height:none;height:auto;object-fit:initial;padding:8px}
+#revM .ps .psv{margin:12px 0 4px}
+#revM .ps .psv{border:1px solid var(--line);border-radius:6px;padding:14px 16px;background:#fff}
+#revM .ps .psv .psk{margin:8px 0 0}
