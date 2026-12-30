@@ -137,7 +137,7 @@ function ktOriginal(s){
 }
 function ktPaperRow(s,p){
  const km=ktKey(s,p),rk=p.id+'::'+revKey(s);STK.set(rk,{s,p});
- return `<article class="pl2"><p class="pl2m">${[s.year,s.venue||ktSourceLabel(s),ktDesign(s)].filter(Boolean).map(x=>ktText(x)).join(' · ')}${ktWos(s)}</p><p class="pl2k">${km?esc(km):'요약 작성 전'}</p><p class="pl2t">${ktTitleLink(s)}</p><button type="button" class="pl2b" data-rev="${esc(rk)}">논문 요약</button></article>`;
+ return `<article class="pl2"><p class="pl2m">${[s.year,s.venue||ktSourceLabel(s),ktDesign(s)].filter(Boolean).map(x=>ktText(x)).join(' · ')}${ktWos(s)}</p><p class="pl2k">${km?esc(km):'요약 작성 전'}</p><p class="pl2t">${ktTitleLink(s)}</p>${ktPaperPdfButton(s)} <button type="button" class="pl2b" data-rev="${esc(rk)}">논문 요약</button></article>`;
 }
 function ktPaperList(p,other=false){
  const S=other?ktOther(p):ktIntro(p);if(!S.length)return `<p class="ius">${other?'등록된 기타 자료가 없습니다.':'동료심사 논문 확인 필요'}</p>`;
@@ -417,12 +417,15 @@ function ktAppraise(s){
  const m=(k,v)=>`<span class="ap ${v}">${{o:'○',x:'×',u:'–'}[v]} ${k}<i class="sr">${{o:' 해당',x:' 해당 없음',u:' 미기재'}[v]}</i></span>`;
  return `<b>${ktDesign(s)}</b>${m('다기관',multi)}${m('외부 검증',ext)}`;
 }
-/* 논문명은 모두 모달로 연다. PDF 미보관 논문은 상태와 공식 원문 링크를 모달에 표시한다. */
+/* 논문명은 원문 PDF가 등록된 경우 기존 PDF 모달로 연다. */
 function ktTitleLink(s){
  const f=(window.KT_PDFS||{})[(s.doi||'').toLowerCase()];
- const u=s.doi?'https://doi.org/'+s.doi:s.url||'';
- if(f)return `<a href="${esc(f.f)}" data-pdf="${esc(f.f)}" data-pdft="${esc(s.title)}" data-pdfs="${esc([s.venue,s.year,f.v,f.l,'doi:'+s.doi].filter(Boolean).join(' · '))}" title="원문 PDF 보기">${esc(s.title)} <span class="pdft">PDF</span></a>`;
- return `<a href="#" data-pdf="" data-pdf-url="${esc(u)}" data-pdft="${esc(s.title)}" data-pdfs="${esc([s.venue,s.year,'PDF 미보관',s.doi?'doi:'+s.doi:''].filter(Boolean).join(' · '))}" title="논문 원문 정보 보기">${esc(s.title)} <span class="pdft">PDF 미보관</span></a>`;
+ if(f)return '<a href="'+esc(f.f)+'" data-pdf="'+esc(f.f)+'" data-pdft="'+esc(s.title)+'" data-pdfs="'+esc([s.venue,s.year,f.v,f.l,'doi:'+s.doi].filter(Boolean).join(' · '))+'" title="원문 PDF 보기">'+esc(s.title)+' <span class="pdft">PDF</span></a>';
+ const u=s.doi?'https://doi.org/'+s.doi:s.url;return u?'<a href="'+esc(u)+'" target="_blank" rel="noopener">'+esc(s.title)+' ↗</a>':esc(s.title)+' <small>원문 확인 필요</small>';}
+function ktPaperPdfButton(s){
+ const f=(window.KT_PDFS||{})[(s.doi||'').toLowerCase()],u=s.doi?'https://doi.org/'+s.doi:s.url||'';
+ const src=f?[s.venue,s.year,f.v,f.l,s.doi?'doi:'+s.doi:''].filter(Boolean).join(' · '):[s.venue,s.year,'PDF 미보관',s.doi?'doi:'+s.doi:''].filter(Boolean).join(' · ');
+ return '<button type="button" class="pdfb" data-pdf="'+esc(f?f.f:'')+'" '+(f?'':'data-pdf-url="'+esc(u)+'" ')+'data-pdft="'+esc(s.title)+'" data-pdfs="'+esc(src)+'" title="'+(f?'원문 PDF 보기':'PDF 미보관 안내 보기')+'">📄 PDF 보기</button>';
 }
 function ktLimits(s){
  return [s.expert?`<span class="nbox">${ktText(s.expert)}</span>`:'',s.coi?`<span class="coi"><b>이해관계</b> ${ktText(s.coi)}</span>`:''].filter(Boolean).join('')||'<span class="spec-none">—</span>';
