@@ -19,7 +19,7 @@
     "study_link_da954f123b7907eb"
    ],
    "metric_ids": [
-    "metric_64ad1350cc0dba1a",
+    "metric_4e9d2335cb7ed563",
     "metric_7cc6be06caf2606d"
    ],
    "range_metric_ids": [],
@@ -210,7 +210,6 @@
     "src_893615816355d225",
     "src_8a2e1f55a8d1ce1c",
     "src_8b3245cba5bf59ec",
-    "src_e793d184505a5ce8",
     "src_931b774007fafdeb",
     "src_95094830748dc30e",
     "src_95278ceaf1ef4fa1",
@@ -248,6 +247,7 @@
     "src_e2954a11325db6b2",
     "src_e39100fea2bde07a",
     "src_e78e1f0718eab1fa",
+    "src_e793d184505a5ce8",
     "src_e857ba2cf2fc3603",
     "src_ea8bbe676f3bfcc9",
     "src_efcf9b2fbc43e2f3",
@@ -4219,11 +4219,11 @@
    "id": "study_link_0838d1d4f87bf17a",
    "product_id": "768",
    "study_id": "study_6e164d3a3bfce6c8",
-   "result": "CT 기준 의뢰 필요 이상 10.5%; 기준 정의에 따라 성능 차이(세부 수치는 초록에서 잘림)",
+   "result": "CT 기준 의뢰 필요 이상 10.5%; AUROC는 CT 기준 0.771, X선에서 명확한 이상 기준 0.872",
    "sample": "5887명",
    "condition": "후향적 · 한국 3개 기관 건강검진 코호트 · CT 기준",
    "version": null,
-   "limitations": "후향적 연구이며 건강검진 저유병 집단에 한정. 초록에 주요 성능 수치가 잘려 원문 확인 필요.",
+   "limitations": "후향적 연구이며 건강검진 저유병 집단에 한정.",
    "conflicts": null,
    "source_id": "src_6e164d3a3bfce6c8"
   },
@@ -4979,7 +4979,7 @@
    "sample": "여성 1,063명 (유방 2,126건, 암 29건)",
    "condition": "전향적 · 단일기관 · 전문의 5명 비교",
    "version": null,
-   "limitations": "단일기관이며 암 29건으로 적음.",
+   "limitations": "단일기관이며 암 29건으로 적음. 본문에서 제품 확인: Lunit INSIGHT MMG v1.1.7.1.",
    "conflicts": null,
    "source_id": "src_6678a79311d54bb0"
   },
@@ -5303,7 +5303,7 @@
    "sample": "여성 55,581명(검진 발견 유방암 269명)",
    "condition": "전향적 · 인구기반 · 쌍판독 비열등성 연구(ScreenTrustCAD) · 스웨덴 단일 병원",
    "version": null,
-   "limitations": "단일 병원 연구이며 Lunit이 연구비를 지원함.",
+   "limitations": "단일 병원 연구이며 Lunit이 연구비를 지원함. 본문에서 제품 확인: Lunit INSIGHT MMG v1.1.6.",
    "conflicts": null,
    "source_id": "src_21cf5583341f223a"
   },
@@ -5339,7 +5339,7 @@
    "sample": "여성 276명, 유방 550건",
    "condition": "후향적 · 단일기관 추정 · 생검 전후 연속 촬영 일관성 평가",
    "version": null,
-   "limitations": "후향적·단일 집단(수술 환자) 연구.",
+   "limitations": "후향적·단일 집단(수술 환자) 연구. 본문에서 제품 확인: Lunit INSIGHT MMG v1.1.0.1.",
    "conflicts": null,
    "source_id": "src_17ed3899e5824b5e"
   },
@@ -5495,7 +5495,7 @@
    "sample": "여성 8,805명(유방암 739명, 대조 8,066명)",
    "condition": "후향적 · 사례-대조 · 스웨덴 단일 학술병원 · 상용 AI 3종 외부 평가",
    "version": null,
-   "limitations": "후향적 사례-대조 설계이며 제품이 익명(AI-1~3)으로 표기됨.",
+   "limitations": "후향적 사례-대조 설계.",
    "conflicts": null,
    "source_id": "src_b921a72c611d9593"
   },
@@ -6401,15 +6401,15 @@
   }
  },
  "metrics": {
-  "metric_64ad1350cc0dba1a": {
-   "id": "metric_64ad1350cc0dba1a",
+  "metric_4e9d2335cb7ed563": {
+   "id": "metric_4e9d2335cb7ed563",
    "product_id": "256",
    "name": "음성 오분류율",
    "value": 0.8,
    "reported_value": "0.8%",
    "unit": "percent",
-   "sample": "유럽 폐암 검진 기저 저선량 CT 3,678건, AI 단독, 전문가 패널 기준 (영상의학과 전문의 11.1%, 초록만 확인)",
-   "condition": "유럽 폐암 검진 기저 저선량 CT 3,678건, AI 단독, 전문가 패널 기준 (영상의학과 전문의 11.1%, 초록만 확인)",
+   "sample": "유럽 폐암 검진 기저 저선량 CT 3,678건, AI 단독, 전문가 패널 기준 (영상의학과 전문의 11.1%)",
+   "condition": "유럽 폐암 검진 기저 저선량 CT 3,678건, AI 단독, 전문가 패널 기준 (영상의학과 전문의 11.1%)",
    "product_version": "본문 기재",
    "integrated_version": "AVIEW LCS",
    "source_id": "src_a624667935a5aada",

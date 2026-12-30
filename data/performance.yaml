@@ -7,7 +7,7 @@
     v: 75%
     r: 2
   refs:
-  - t: 유럽 폐암 검진 기저 저선량 CT 3,678건, AI 단독, 전문가 패널 기준 (영상의학과 전문의 11.1%, 초록만 확인)
+  - t: 유럽 폐암 검진 기저 저선량 CT 3,678건, AI 단독, 전문가 패널 기준 (영상의학과 전문의 11.1%)
     src: European Journal of Cancer 2025
     url: https://doi.org/10.1016/j.ejca.2024.115214
   - t: 독일 폐암 검진(HANSE) 946명, Aview v2.5 (최종 판독에 Aview 결과가 쓰임)
