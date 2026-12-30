@@ -12,7 +12,7 @@ W = json.loads((ROOT / "data" / "paper_pdfs.json").read_text(encoding="utf-8"))[
 err = []
 for doi, w in W.items():
     f = ROOT / "papers" / w["file"]
-    if w["license"] not in ("CC BY", "CC0", "CC BY-NC", "CC BY-NC-ND"):
+    if w["license"] not in ("CC BY", "CC0", "CC BY-NC", "CC BY-NC-ND", "저작권자 허가"):
         err.append(f"{doi}: 허용 목록에 없는 라이선스 ({w['license']})")
     if not f.exists() or f.read_bytes()[:5] != b"%PDF-":
         err.append(f"{doi}: PDF 없음 또는 손상 ({w['file']})")
