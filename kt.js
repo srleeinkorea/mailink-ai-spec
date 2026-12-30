@@ -576,7 +576,7 @@ function ktPaperSummaryTab(btn,version){
 function ktPaperSummary(R,s,p,b,F,u,sec,dl){
  const current=ktPaperSummaryC(R,s,p,b,F,u,sec,dl);
  const d=(s.doi||'').toLowerCase();
- if(String(p.id)!=='854'||d!=='10.1016/j.ejrad.2025.112101')return current;
+ if(String(p.id)!=='854'||d!=='10.1016/s2589-7500(23)00153-x')return current;
  if(!window.__ktPaperCompareHandler){
   window.__ktPaperCompareHandler=true;
   document.addEventListener('click',function(e){const btn=e.target.closest&&e.target.closest('[data-ps-tab]');if(btn)ktPaperSummaryTab(btn,btn.dataset.psTab);});
@@ -586,41 +586,44 @@ function ktPaperSummary(R,s,p,b,F,u,sec,dl){
  return '<div class="ps-compare">'+style+tabs+'<div data-ps-panel="c">'+current+'</div><div data-ps-panel="gpt" hidden>'+ktPaperSummaryGPT()+'</div></div>';
 }
 function ktPaperSummaryGPT(){
- const tbl='<h5>판독 방식별 평균 진단 성능</h5><div class="pst" tabindex="0" role="region" aria-label="판독 방식별 민감도 및 특이도"><table><thead><tr><th scope="col">판독 방식</th><th scope="col">민감도</th><th scope="col">특이도</th></tr></thead><tbody>'+
- '<tr><th scope="row">전문의 단독</th><td>69.2% (SD 15.6)</td><td>91.8%</td></tr>'+
- '<tr><th scope="row">전문의 단독 + AI 동시 보조</th><td>84.5% (SD 8.1)</td><td>90.8%</td></tr>'+
- '<tr><th scope="row">AI 단독</th><td>초록에 수치 미기재</td><td>초록에 수치 미기재</td></tr>'+
- '<tr><th scope="row">전문의 2명 모의 판독</th><td>87.4% (SD 8.8)</td><td>84.0%</td></tr>'+
- '<tr><th scope="row">전문의 1명 + AI 모의 독립 판독</th><td>91.8% (SD 3.4)</td><td>83.0%</td></tr>'+
+ const t='<h5>판독 방식별 암 검출 및 판정 결과 (분모 55,581명)</h5><div class="pst" tabindex="0" role="region" aria-label="판독 방식별 주요 결과"><table><thead><tr><th>판독 방식</th><th>암 검출</th><th>이상 판정</th><th>합의 후 재내원</th></tr></thead><tbody>'+
+ '<tr><th>전문의 2명</th><td>250건 (0.45%)</td><td>4,104건 (7.38%)</td><td>1,629건 (2.93%)</td></tr>'+
+ '<tr><th>전문의 1명 + AI</th><td>261건 (0.47%)</td><td>4,972건 (8.95%)</td><td>1,556건 (2.80%)</td></tr>'+
+ '<tr><th>AI 단독</th><td>246건 (0.44%)</td><td>3,162건 (5.69%)</td><td>861건 (1.55%)</td></tr>'+
+ '<tr><th>전문의 2명 + AI</th><td>269건 (0.48%)</td><td>6,002건 (10.80%)</td><td>1,716건 (3.09%)</td></tr>'+
  '</tbody></table></div>';
- return '<div class="ps"><p class="rv2m">European Journal of Radiology · 2025 · 후향적 다판독자 연구</p>'+
- '<h3 class="rv2k">유방촬영 단독·AI 보조·모의 이중 판독의 진단 성능 비교</h3>'+
+ return '<div class="ps"><p class="rv2m">The Lancet Digital Health · 2023 · 전향적 인구 기반 paired-reader 비열등성 연구</p>'+
+ '<h3 class="rv2k">스웨덴 유방암 검진에서 AI를 활용한 판독 방식별 암 검출 및 판정 부담 비교</h3>'+
  '<section class="rv2s"><h4>논문 요약</h4>'+
- '<p>영상의학과 전문의 26명이 유방촬영 150건을 다섯 가지 방식으로 판독해 AI 단독 판독, 동시 보조, 모의 이중 판독의 성능을 비교한 후향적 다판독자 연구. 전문의 단독 판독에 AI를 동시에 제공했을 때 평균 민감도는 69.2%에서 84.5%로 향상(p < 0.001), 특이도는 91.8%에서 90.8%로 유의한 차이 없음(p = 0.06). AI를 독립적인 두 번째 판독자로 활용한 모의 판독에서는 전문의 2명 모의 판독보다 민감도가 87.4%에서 91.8%로 높았으며(p = 0.016), 특이도 차이는 유의하지 않음(p = 0.17).</p>'+
- '<ul class="psl"><li><b>논문:</b> Brancato B 등. Eur J Radiol. 2025;187:112101.</li>'+
- '<li><b>대상:</b> 유방촬영 150건(병리 확진 암 30건, 2년 추적으로 비암 확인 120건)</li>'+
- '<li><b>판독자:</b> 경력이 다양한 영상의학과 전문의 26명</li>'+
- '<li><b>비교 방식:</b> 전문의 단독, AI 단독, AI 동시 보조, 전문의 2명 모의 판독, 전문의 1명과 AI의 모의 독립 판독</li>'+
- '<li><b>AI 판정 기준:</b> 암 가능성 10% 이상인 사례를 독립 판독 결과로 표시</li>'+
- '<li><b>AI 제품:</b> Lunit INSIGHT MMG(버전 초록 미기재)</li></ul></section>'+
- '<section class="rv2s"><h4>1. 연구 개요</h4><p>유방촬영 판독에서 AI를 전문의의 동시 보조 도구 또는 독립적인 추가 판독자로 활용했을 때 암 검출 민감도와 특이도가 어떻게 달라지는지 평가.</p></section>'+
- '<section class="rv2s"><h4>2. 연구 방법</h4><p>동일한 150건의 유방촬영을 26명의 전문의와 AI가 다섯 가지 방식으로 평가. 모의 이중 판독은 개별 판독 결과를 사후 조합한 분석으로 실제 임상 합의 판독과 구분 필요.</p>'+
- '<ul class="psl"><li><b>연구 설계:</b> 후향적 대조 다판독자 연구</li><li><b>참조 기준:</b> 암은 병리 결과, 비암은 2년 추적관찰</li><li><b>통계 분석:</b> McNemar 검정 및 단변량·다변량 로지스틱 회귀</li><li><b>AI 독립 판독 기준:</b> 암 가능성 10% 이상</li></ul></section>'+
- '<section class="rv2s"><h4>3. 주요 결과</h4>'+tbl+
- '<ul class="psl"><li><b>AI 동시 보조:</b> 민감도 향상 p < 0.001, 특이도 차이 p = 0.06</li>'+
- '<li><b>모의 독립 판독:</b> 전문의 2명 모의 판독 대비 민감도 향상 p = 0.016, 특이도 차이 p = 0.17</li>'+
- '<li><b>기준선 민감도 중앙값 미만 판독자:</b> AI 보조 후 민감도 56.7%에서 79.7%로 향상(p < 0.001)</li></ul>'+
- '<p class="rvs">AI 단독 판독은 연구 방법에 포함됐으나, 초록에는 해당 방식의 민감도·특이도 수치 미기재.</p></section>'+
- '<section class="rv2s"><h4>4. 결과 해설</h4><ul class="psl"><li><b>민감도 개선:</b> AI 동시 보조와 모의 독립 판독 모두 암 검출 민감도 향상 확인.</li>'+
- '<li><b>특이도:</b> 두 비교에서 통계적으로 유의한 차이 확인되지 않음. 동등성이 입증된 것은 아님.</li>'+
- '<li><b>판독자별 효과:</b> 기준선 민감도가 낮았던 판독자군에서 개선 폭이 더 큼.</li></ul></section>'+
- '<section class="rv2s"><h4>5. 임상적 의미 및 한계</h4><p>AI를 전문의 판독에 동시에 제공하거나 독립적인 추가 판독자로 활용할 가능성 제시.</p>'+
- '<ul class="psl"><li>후향적 연구이며 분석 대상 150건의 암 비율이 20%인 농축 데이터셋</li>'+
- '<li>모의 이중 판독 결과로 실제 검진 환경의 판독 흐름과 차이</li>'+
- '<li>실제 검진 대상자에서의 업무 효율성 및 임상적 효과는 별도 검증 필요</li></ul></section>'+
- '<section class="rv2s"><h4>6. 출처</h4><p>Brancato B, Magni V, Saieva C, et al. AI-supported approaches for mammography single and double reading: A controlled multireader study. Eur J Radiol. 2025;187:112101.</p>'+
- '<p><a href="https://doi.org/10.1016/j.ejrad.2025.112101" target="_blank" rel="noopener">DOI 원문 ↗</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/40262459/" target="_blank" rel="noopener">PubMed ↗</a></p>'+
- '<p class="rvs">원문 확인 범위: PubMed 초록 확인 · 본문 전문 미확인. 초록에 보고되지 않은 AI 단독 성능 및 세부 신뢰구간은 추정하지 않음.</p></section></div>';
+ '<p>스웨덴 유방암 검진에서 기존 전문의 2명 판독 중 한 명을 AI로 대체해도 검진 발견 암이 줄지 않는지 평가한 전향적 인구 기반 비열등성 연구. 최종 분석 대상 55,581명에서 전문의 1명과 AI 조합은 암 261건을 검출해 전문의 2명 판독의 250건 대비 비열등성 기준을 충족. 다만 이상 판정은 21% 증가했고, 전문의 2명의 합의 판독 후 추가검사 목적의 재내원은 4% 감소.</p>'+
+ '<ul class="psl"><li><b>논문:</b> Dembrower K 등. Lancet Digit Health. 2023;5(10):e703–e711 (ScreenTrustCAD)</li>'+
+ '<li><b>대상:</b> 40~74세 여성 55,581명(정정문 반영)</li><li><b>연구 기간:</b> 2021년 4월~2022년 6월</li>'+
+ '<li><b>판독자:</b> 영상의학과 전문의 11명(경력 중앙값 17년)</li>'+
+ '<li><b>비교 방식:</b> 동일 검진 영상에 전문의 2명, 전문의 1명+AI, AI 단독, 전문의 2명+AI 적용</li>'+
+ '<li><b>AI 제품:</b> Lunit INSIGHT MMG v1.1.6 · 이상 점수 기준 53.4</li>'+
+ '<li><b>비열등성 기준:</b> 암 검출의 상대적 감소 15% 이내</li></ul></section>'+
+ '<section class="rv2s"><h4>1. 연구 개요</h4><p>유방암 검진의 기존 표준인 전문의 2명 판독에서 한 명을 AI로 대체할 수 있는지, AI 단독 및 전문의 2명에 AI를 추가한 방식은 어떤 결과를 보이는지 평가.</p></section>'+
+ '<section class="rv2s"><h4>2. 연구 방법</h4><p>동일한 검진 영상에 네 가지 판독 조합을 적용한 전향적 paired-reader 연구. 전문의 2명과 AI는 독립적으로 초기 판정하며, 하나라도 이상 소견을 표시하면 전문의 2명이 AI 결과를 포함해 합의 판독 후 추가검사 목적의 재내원 여부 결정.</p>'+
+ '<ul class="psl"><li><b>연구 기관:</b> 스웨덴 병원 1곳</li><li><b>참조표준:</b> 검진 후 3개월 이내 조직검사로 확진된 유방암</li>'+
+ '<li><b>AI 기준:</b> 후향적 검사 6,625건으로 점수 53.4 설정 후 연구 중 고정</li>'+
+ '<li><b>통계:</b> 비열등성 한계 15%, 단측 유의수준 0.025</li></ul></section>'+
+ '<section class="rv2s"><h4>3. 주요 결과</h4>'+t+
+ '<ul class="psl"><li><b>전문의 1명 + AI:</b> 암 261건 대 250건. 상대 비율 1.04 (95% CI 1.00–1.09), 비열등성 확인.</li>'+
+ '<li><b>AI 단독:</b> 암 246건. 상대 비율 0.98 (95% CI 0.93–1.04), 비열등성 확인.</li>'+
+ '<li><b>전문의 2명 + AI:</b> 암 269건. 상대 비율 1.08 (95% CI 1.04–1.11), 비열등성 확인.</li>'+
+ '<li><b>전문의 1명 + AI의 판정 부담:</b> 이상 판정 21% 증가(7.38%→8.95%), 합의 후 재내원 4% 감소(2.93%→2.80%).</li></ul>'+
+ '<p class="rvs">재내원은 합의 판독 후 추가검사를 위해 다시 방문하도록 한 비율. 전체 민감도·특이도와 동일한 지표가 아님.</p></section>'+
+ '<section class="rv2s"><h4>4. 결과 해설</h4><ul class="psl"><li><b>암 검출 유지:</b> 전문의 한 명을 AI로 대체한 조합에서 기존 전문의 2명 판독 대비 비열등성 확인.</li>'+
+ '<li><b>초기 이상 판정 증가:</b> AI가 더 많은 검사를 이상으로 표시했으나, 합의 판독을 거치며 재내원 비율은 감소.</li>'+
+ '<li><b>운영 측면:</b> 초기 판독 인력 절감 가능성과 함께 합의 판독 업무량 증가를 고려할 필요.</li>'+
+ '<li><b>해석 범위:</b> 검진 발견 암 비교 결과로, 위음성률·간격암·사망률 감소를 입증한 것은 아님.</li></ul></section>'+
+ '<section class="rv2s"><h4>5. 임상적 의미 및 한계</h4><p>전문의 1명과 AI의 조합은 판독 인력 부족 환경에서 기존 이중 판독을 보완하거나 대체할 가능성을 제시. 다만 AI가 표시한 이상 소견을 확인할 전문의 합의 판독 체계가 함께 필요.</p>'+
+ '<ul class="psl"><li>단일 병원·단일 MRI가 아닌 유방촬영 장비 및 제품 1개에 국한된 연구</li>'+
+ '<li>절대 민감도, 음성예측도 및 간격암 비교 불가</li><li>합의 판독자가 AI 결과를 확인하는 연구 절차로 실제 운영과 차이</li>'+
+ '<li>다중 비교 보정 미실시, 유방 보형물 보유 여성 제외</li><li>환자 예후 및 사망률 개선은 평가하지 않음</li></ul></section>'+
+ '<section class="rv2s"><h4>6. 출처</h4><p>Dembrower K, Crippa A, Colón E, et al. Artificial intelligence for breast cancer detection in screening mammography in Sweden: a prospective, population-based, paired-reader, non-inferiority study. Lancet Digit Health. 2023;5(10):e703–e711.</p>'+
+ '<p><a href="https://doi.org/10.1016/S2589-7500(23)00153-X" target="_blank" rel="noopener">논문 원문 ↗</a> · <a href="https://doi.org/10.1016/S2589-7500(23)00181-4" target="_blank" rel="noopener">정정문 ↗</a> · <a href="https://clinicaltrials.gov/study/NCT04778670" target="_blank" rel="noopener">임상시험 등록 ↗</a></p>'+
+ '<p class="rvs">원문 본문·표 대조 및 정정문 반영. 부록은 미확인. 연구비 일부 루닛 지원, 연구비 지원 기관은 연구 수행에 관여하지 않은 것으로 기재.</p></section></div>';
 }
 function ktRev(s,p,B,F){
  const d=(s.doi||'').toLowerCase(),b=d&&B.works?B.works[d]:null,f=d&&F.works?F.works[d]:null;
