@@ -417,11 +417,13 @@ function ktAppraise(s){
  const m=(k,v)=>`<span class="ap ${v}">${{o:'○',x:'×',u:'–'}[v]} ${k}<i class="sr">${{o:' 해당',x:' 해당 없음',u:' 미기재'}[v]}</i></span>`;
  return `<b>${ktDesign(s)}</b>${m('다기관',multi)}${m('외부 검증',ext)}`;
 }
-/* 논문명 클릭: 저장소에 원문 PDF가 있으면(paper_pdfs.js, CC 라이선스 논문) 모달로, 없으면 출판사 페이지를 새 창으로 연다 */
+/* 논문명은 모두 모달로 연다. PDF 미보관 논문은 상태와 공식 원문 링크를 모달에 표시한다. */
 function ktTitleLink(s){
  const f=(window.KT_PDFS||{})[(s.doi||'').toLowerCase()];
+ const u=s.doi?'https://doi.org/'+s.doi:s.url||'';
  if(f)return `<a href="${esc(f.f)}" data-pdf="${esc(f.f)}" data-pdft="${esc(s.title)}" data-pdfs="${esc([s.venue,s.year,f.v,f.l,'doi:'+s.doi].filter(Boolean).join(' · '))}" title="원문 PDF 보기">${esc(s.title)} <span class="pdft">PDF</span></a>`;
- const u=s.doi?'https://doi.org/'+s.doi:s.url;return u?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(s.title)} ↗</a>`:`${esc(s.title)} <small>원문 확인 필요</small>`;}
+ return `<a href="#" data-pdf="" data-pdf-url="${esc(u)}" data-pdft="${esc(s.title)}" data-pdfs="${esc([s.venue,s.year,'PDF 미보관',s.doi?'doi:'+s.doi:''].filter(Boolean).join(' · '))}" title="논문 원문 정보 보기">${esc(s.title)} <span class="pdft">PDF 미보관</span></a>`;
+}
 function ktLimits(s){
  return [s.expert?`<span class="nbox">${ktText(s.expert)}</span>`:'',s.coi?`<span class="coi"><b>이해관계</b> ${ktText(s.coi)}</span>`:''].filter(Boolean).join('')||'<span class="spec-none">—</span>';
 }
