@@ -423,9 +423,11 @@ function ktTitleLink(s){
  if(f)return '<a href="'+esc(f.f)+'" data-pdf="'+esc(f.f)+'" data-pdft="'+esc(s.title)+'" data-pdfs="'+esc([s.venue,s.year,f.v,f.l,'doi:'+s.doi].filter(Boolean).join(' · '))+'" title="원문 PDF 보기">'+esc(s.title)+' <span class="pdft">PDF</span></a>';
  const u=s.doi?'https://doi.org/'+s.doi:s.url;return u?'<a href="'+esc(u)+'" target="_blank" rel="noopener">'+esc(s.title)+' ↗</a>':esc(s.title)+' <small>원문 확인 필요</small>';}
 function ktPaperPdfButton(s){
- const f=(window.KT_PDFS||{})[(s.doi||'').toLowerCase()],u=s.doi?'https://doi.org/'+s.doi:s.url||'';
- const src=f?[s.venue,s.year,f.v,f.l,s.doi?'doi:'+s.doi:''].filter(Boolean).join(' · '):[s.venue,s.year,'PDF 미보관',s.doi?'doi:'+s.doi:''].filter(Boolean).join(' · ');
- return '<button type="button" class="pdfb" data-pdf="'+esc(f?f.f:'')+'" '+(f?'':'data-pdf-url="'+esc(u)+'" ')+'data-pdft="'+esc(s.title)+'" data-pdfs="'+esc(src)+'" title="'+(f?'원문 PDF 보기':'PDF 미보관 안내 보기')+'">📄 PDF 보기</button>';
+ const f=(window.KT_PDFS||{})[(s.doi||'').toLowerCase()],doi=(s.doi||'').toLowerCase();
+ const u=doi==='10.1148/radiol.221894'?'https://pubs.rsna.org/doi/pdf/10.1148/radiol.221894':(s.doi?'https://doi.org/'+s.doi:s.url||'');
+ const pdf=f?f.f:(doi==='10.1148/radiol.221894'?u:'');
+ const src=f?[s.venue,s.year,f.v,f.l,s.doi?'doi:'+s.doi:''].filter(Boolean).join(' · '):[s.venue,s.year,pdf?'출판사 PDF':'PDF 미보관',s.doi?'doi:'+s.doi:''].filter(Boolean).join(' · ');
+ return '<button type="button" class="pdft pdf-open" data-pdf="'+esc(pdf)+'" '+(pdf?'':'data-pdf-url="'+esc(u)+'" ')+'data-pdft="'+esc(s.title)+'" data-pdfs="'+esc(src)+'" aria-label="'+esc(s.title)+' PDF 보기" title="PDF 보기">PDF</button>';
 }
 function ktLimits(s){
  return [s.expert?`<span class="nbox">${ktText(s.expert)}</span>`:'',s.coi?`<span class="coi"><b>이해관계</b> ${ktText(s.coi)}</span>`:''].filter(Boolean).join('')||'<span class="spec-none">—</span>';
