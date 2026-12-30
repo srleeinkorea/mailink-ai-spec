@@ -582,7 +582,7 @@ function ktPaperSummary(R,s,p,b,F,u,sec,dl){
   document.addEventListener('click',function(e){const btn=e.target.closest&&e.target.closest('[data-ps-tab]');if(btn)ktPaperSummaryTab(btn,btn.dataset.psTab);});
  }
  const tabs='<div class="ps-compare-bar"><div class="ps-compare-tabs" role="tablist" aria-label="논문 요약 버전"><button type="button" class="on" role="tab" aria-selected="true" data-ps-tab="c">C ver</button><button type="button" role="tab" aria-selected="false" data-ps-tab="gpt">GPT ver</button></div><span class="ps-compare-note">임시 비교 · 이 논문에만 적용</span></div>';
- const style='<style>
+ const style=`<style>
  .ps-custom-figs{display:grid;gap:12px;margin:10px 0}
  .ps-custom-fig{max-width:720px;border:1px solid var(--line);border-radius:9px;padding:12px;background:var(--card)}
  .ps-flow{display:grid;justify-items:center;gap:5px;text-align:center}
@@ -601,7 +601,7 @@ function ktPaperSummary(R,s,p,b,F,u,sec,dl){
  .ps-diff-bars i em{display:block;height:100%;background:var(--pri);border-radius:8px}
  .ps-diff-bars i.neg em{background:var(--fg3)}
  @media(max-width:520px){.ps-metric-pair{grid-template-columns:1fr}}
- .ps-compare-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:8px 0 12px;border-bottom:1px solid var(--line);margin-bottom:8px}.ps-compare-tabs{display:inline-flex;gap:4px;padding:3px;border:1px solid var(--line);border-radius:9px;background:var(--sec)}.ps-compare-tabs button{border:1px solid transparent;border-radius:7px;padding:7px 14px;background:transparent;color:var(--fg2);font:inherit;font-size:13px;font-weight:650;cursor:pointer}.ps-compare-tabs button.on{background:var(--card);border-color:var(--line);color:var(--fg);box-shadow:0 1px 3px rgba(0,0,0,.08)}.ps-compare-note{font-size:11.5px;color:var(--fg2)}.ps-compare [hidden]{display:none!important}</style>';
+ .ps-compare-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:8px 0 12px;border-bottom:1px solid var(--line);margin-bottom:8px}.ps-compare-tabs{display:inline-flex;gap:4px;padding:3px;border:1px solid var(--line);border-radius:9px;background:var(--sec)}.ps-compare-tabs button{border:1px solid transparent;border-radius:7px;padding:7px 14px;background:transparent;color:var(--fg2);font:inherit;font-size:13px;font-weight:650;cursor:pointer}.ps-compare-tabs button.on{background:var(--card);border-color:var(--line);color:var(--fg);box-shadow:0 1px 3px rgba(0,0,0,.08)}.ps-compare-note{font-size:11.5px;color:var(--fg2)}.ps-compare [hidden]{display:none!important}</style>`;
  return '<div class="ps-compare">'+style+tabs+'<div data-ps-panel="c">'+current+'</div><div data-ps-panel="gpt" hidden>'+ktPaperSummaryGPT(R,s,u)+'</div></div>';
 }
 function ktPaperSummaryGPT(R,s,u){
