@@ -256,3 +256,8 @@
 .pl2t a{color:inherit;text-decoration:underline;text-underline-offset:2px}.pl2t a:hover{color:var(--pri)}
 .pdft{display:inline-block;border:1px solid var(--pri);color:var(--pri);border-radius:4px;padding:0 5px;font-size:10.5px;font-weight:700;line-height:16px;white-space:nowrap}
 #pdfm .hd{gap:16px}#pdfm .hd>span:last-child{flex:none;white-space:nowrap;display:flex;align-items:center}#pdfm .hd>span:first-child{min-width:0;overflow-wrap:anywhere;line-height:1.5}
+/* 7개 섹션 논문 요약: 흐름·호버 도움말 (2026-12-30) */
+.ps .psflow{margin:12px 0 0;padding-left:22px}.ps .psflow li{margin:5px 0}
+.pstip{position:relative;border-bottom:1px dotted currentColor;cursor:help;outline-offset:2px}
+.pstip .pstip-b{display:none;position:absolute;left:0;top:calc(100% + 6px);z-index:30;width:max-content;max-width:min(320px,80vw);padding:8px 10px;border-radius:6px;background:#222;color:#fff;font-size:13px;font-weight:400;line-height:1.5;white-space:normal;box-shadow:0 4px 14px rgba(0,0,0,.2)}
+.pstip:hover .pstip-b,.pstip:focus .pstip-b,.pstip:focus-within .pstip-b{display:block}
