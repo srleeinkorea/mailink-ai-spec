@@ -459,7 +459,7 @@ function ktResTable(t){
  return `<h5 class="rt-t">${esc(t.t)}</h5><div class="rt-w" tabindex="0" role="region" aria-label="${esc(t.t)}"><table class="rt"><thead><tr>${t.head.map(h=>`<th scope="col">${esc(h)}</th>`).join('')}</tr></thead><tbody>${t.rows.map(([l,s,...C])=>`<tr><th scope="row">${esc(l)}${s?`<small>${esc(s)}</small>`:''}</th>${C.map((c,i)=>`<td data-l="${esc(t.head[i+1])}">${cell(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div><p class="rvs">출처: ${esc(t.src)} · 소수점 첫째 자리로 반올림해 표시 값의 차이와 0.1%p 다를 수 있음 · CI (Confidence Interval, 신뢰구간)</p>`;
 }
 /* 논문 요약 모달 (index.html openRev에서 호출). 비어 있는 항목은 표시하지 않는다. */
-let KT_FIG=null;function ktFigs(){const j=u=>fetch(u).then(r=>r.ok?r.json():{works:{}}).catch(()=>({works:{}}));return KT_FIG||(KT_FIG=Promise.all([j('data/figures.json?v=20261228-s3'),j('data/figure_redraw.json?v=20261230-pl'),j('data/paper_summary.json?v=20261231-cver2')]).then(([a,b,c])=>({...a,redraw:b.works||{},redraw_asof:b.asof,summary:c.works||{}})));}
+let KT_FIG=null;function ktFigs(){const j=u=>fetch(u).then(r=>r.ok?r.json():{works:{}}).catch(()=>({works:{}}));return KT_FIG||(KT_FIG=Promise.all([j('data/figures.json?v=20261228-s3'),j('data/figure_redraw.json?v=20261230-pl'),j('data/paper_summary.json?v=20261231-cver3')]).then(([a,b,c])=>({...a,redraw:b.works||{},redraw_asof:b.asof,summary:c.works||{}})));}
 /* 원문 그림을 쓸 수 없는 논문: 논문 공개 수치로 새로 그린 도표 (data/figure_redraw.json) */
 
 /* Heuron PD featured papers only. Source-specific interpretations for the Evidence tab review dialog. */
@@ -544,7 +544,8 @@ function ktPaperSummary7(R,s,li,paras,table,fig,sec,src){
  ktTips.used=new Set();const t=h=>ktTips(h,R.terms);
  const flow=R.flow?.length?`<ol class="psflow">${R.flow.map(([k,v])=>`<li><b>${esc(k)}</b> ${esc(v)}</li>`).join('')}</ol>`:'';
  const res=(R.results||[]).map(b=>b.forest?`${b.t?`<h5>${esc(b.t)}</h5>`:''}${ktForest(b.forest)}${b.src?`<p class="rvs">원문 그림 아님 · ${esc(b.src)}</p>`:''}`:table(b)+(b.note?`<p class="rvs">${esc(b.note)}</p>`:'')).join('');
- return `<div class="ps"><p class="rv2m">${ktSourceLabel(s)} · ${ktText(ktDesign(s))}${ktWos(s)}</p><h3 class="rv2k">${esc(R.title)}</h3>
+ const key=R.key?.length?`<div class="pskey"><b>핵심</b><ul>${R.key.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`:'';
+ return `<div class="ps ps7"><p class="rv2m">${ktSourceLabel(s)} · ${ktText(ktDesign(s))}${ktWos(s)}</p><h3 class="rv2k">${esc(R.title)}</h3>${key}
  ${sec('1. 연구 개요',t(paras(R.overview||[])))}
  ${sec('2. 연구 방법',(R.design?ktFlowSvg(R.design):'')+(R.matrix?ktMatrix(R.matrix):'')+t(li(R.methods)+flow))}
  ${sec('3. 주요 결과',t(res+(R.points?.length?li(R.points):'')))}
@@ -554,7 +555,8 @@ function ktPaperSummary7(R,s,li,paras,table,fig,sec,src){
  ${src.replace('<h4>출처</h4>','<h4>7. 출처</h4>')}</div>`;
 }
 function ktPaperSummaryC(R,s,p,b,F,u,sec,dl){
- const li=L=>`<ul class="psl">${L.map(([k,v])=>`<li><b>${esc(k)}:</b> ${esc(v)}</li>`).join('')}</ul>`,paras=L=>L.map(t=>`<p>${esc(t)}</p>`).join('');
+ const seven=!!R.methods,ref=h=>seven?h.replace(/\s*\(((?:pp?\.|Table|Fig\.)[^()]*)\)(\.?)$/,'$2 <span class="psref">$1</span>'):h;
+ const li=L=>`<ul class="psl">${L.map(([k,v])=>seven?`<li><b>${esc(k)}</b><span>${ref(esc(v))}</span></li>`:`<li><b>${esc(k)}:</b> ${esc(v)}</li>`).join('')}</ul>`,paras=L=>L.map(t=>Array.isArray(t)?`<div class="psb"><h5>${esc(t[0])}</h5><p>${ref(esc(t[1]))}</p></div>`:`<p>${ref(esc(t))}</p>`).join('');
  const table=t=>`${t.t?`<h5>${esc(t.t)}</h5>`:''}<div class="pst" tabindex="0" role="region" aria-label="${esc(t.t||'주요 결과')}"><table><thead><tr>${t.head.map(h=>`<th scope="col">${esc(h)}</th>`).join('')}</tr></thead><tbody>${t.rows.map(([l,...C])=>`<tr><th scope="row">${esc(l)}</th>${C.map(c=>`<td>${esc(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
  const d=(s.doi||'').toLowerCase(),X=F.redraw?.[p.id+'|'+d]||F.redraw?.[d];
  const fig=g=>`<div class="psf"><h5>${esc(g.label)}${g.title?`. ${esc(g.title)}`:''}</h5>${g.chart?ktVBars(g.chart)+`<p class="rvs">원문 그림 아님 · ${esc(g.chart.src)}</p>`:g.redraw&&X?.charts?`<div class="rv2c">${X.charts.map(c=>renderEvidenceChart(c,esc)).join('')}</div><p class="rvs">원문 그림 아님 · 논문 공개 수치로 새로 그림</p>`:g.flow?ktFlowSvg(g.flow)+`<p class="rvs">원문 그림 아님 · ${esc(g.flow.src)}</p>`:g.img?`<button type="button" class="kt-fig-zoom" aria-label="${esc(g.label)} 확대 보기" title="클릭하여 확대"><img src="${esc(g.img)}" alt="${esc(g.label+' '+g.title)}" loading="lazy" referrerpolicy="no-referrer"></button><p class="rvs">원문 그림을 변경 없이 표시 · ${esc(R.lic)} · <a href="${esc(u)}" target="_blank" rel="noopener">원문에서 확인 ↗</a></p>`:''}${li(g.items)}</div>`;
