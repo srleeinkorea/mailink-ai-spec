@@ -581,80 +581,151 @@ function ktPaperSummary(R,s,p,b,F,u,sec,dl){
   window.__ktPaperCompareHandler=true;
   document.addEventListener('click',function(e){const btn=e.target.closest&&e.target.closest('[data-ps-tab]');if(btn)ktPaperSummaryTab(btn,btn.dataset.psTab);});
  }
- const tabs='<div class="ps-compare-bar"><div class="ps-compare-tabs" role="tablist" aria-label="논문 요약 버전"><button type="button" class="on" role="tab" aria-selected="true" data-ps-tab="c">C ver</button><button type="button" role="tab" aria-selected="false" data-ps-tab="gpt">GPT ver</button></div><span class="ps-compare-note">임시 비교 · 이 논문에만 적용</span></div>';
+ const tabs='<div class="ps-compare-bar"><div class="ps-compare-tabs" role="tablist" aria-label="논문 요약 버전"><button type="button" role="tab" aria-selected="false" data-ps-tab="c">C ver</button><button type="button" class="on" role="tab" aria-selected="true" data-ps-tab="gpt">GPT ver</button></div><span class="ps-compare-note">임시 비교 · 이 논문에만 적용</span></div>';
  const style=`<style>
- .ps-custom-figs{display:grid;gap:12px;margin:10px 0}
- .ps-custom-fig{max-width:720px;border:1px solid var(--line);border-radius:9px;padding:12px;background:var(--card)}
- .ps-flow{display:grid;justify-items:center;gap:5px;text-align:center}
- .ps-flow>div{width:min(100%,390px);border:1px solid var(--line);border-radius:8px;padding:9px;background:var(--sec);display:grid;gap:2px}
- .ps-flow strong{font-size:20px;color:var(--pri)}
- .ps-flow small,.ps-metric-pair small{font-size:11px;color:var(--fg2)}
- .ps-flow i{font-style:normal;color:var(--fg3);font-size:18px;line-height:1}
- .ps-metric-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
- .ps-metric-pair>div{border:1px solid var(--line);border-radius:8px;padding:12px;display:grid;gap:4px;background:var(--sec)}
- .ps-metric-pair span,.ps-diff-bars span{font-size:12px;color:var(--fg2)}
- .ps-metric-pair b{font-size:23px;color:var(--pri)}
- .ps-diff-bars{display:grid;gap:10px}
- .ps-diff-bars>div{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:5px 10px;align-items:center}
- .ps-diff-bars b{font-size:14px;font-variant-numeric:tabular-nums}
- .ps-diff-bars i{grid-column:1/-1;height:9px;background:var(--sec);border-radius:8px;overflow:hidden}
- .ps-diff-bars i em{display:block;height:100%;background:var(--pri);border-radius:8px}
- .ps-diff-bars i.neg em{background:var(--fg3)}
- @media(max-width:520px){.ps-metric-pair{grid-template-columns:1fr}}
  .ps-compare-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:8px 0 12px;border-bottom:1px solid var(--line);margin-bottom:8px}.ps-compare-tabs{display:inline-flex;gap:4px;padding:3px;border:1px solid var(--line);border-radius:9px;background:var(--sec)}.ps-compare-tabs button{border:1px solid transparent;border-radius:7px;padding:7px 14px;background:transparent;color:var(--fg2);font:inherit;font-size:13px;font-weight:650;cursor:pointer}.ps-compare-tabs button.on{background:var(--card);border-color:var(--line);color:var(--fg);box-shadow:0 1px 3px rgba(0,0,0,.08)}.ps-compare-note{font-size:11.5px;color:var(--fg2)}.ps-compare [hidden]{display:none!important}</style>`;
- return '<div class="ps-compare">'+style+tabs+'<div data-ps-panel="c">'+current+'</div><div data-ps-panel="gpt" hidden>'+ktPaperSummaryGPT(R,s,u)+'</div></div>';
+ return '<div class="ps-compare">'+style+tabs+'<div data-ps-panel="c" hidden>'+current+'</div><div data-ps-panel="gpt">'+ktPaperSummaryGPT(s)+'</div></div>';
 }
-function ktPaperSummaryGPT(R,s,u){
- const t='<h5>판독 방식별 암 검출 및 판정 결과 (분모 55,581명)</h5><div class="pst" tabindex="0" role="region" aria-label="판독 방식별 주요 결과"><table><thead><tr><th>판독 방식</th><th>암 검출</th><th>이상 판정</th><th>합의 후 재내원</th></tr></thead><tbody>'+
- '<tr><th>전문의 2명</th><td>250건 (0.45%)</td><td>4,104건 (7.38%)</td><td>1,629건 (2.93%)</td></tr>'+
- '<tr><th>전문의 1명과 AI</th><td>261건 (0.47%)</td><td>4,972건 (8.95%)</td><td>1,556건 (2.80%)</td></tr>'+
- '<tr><th>AI 단독</th><td>246건 (0.44%)</td><td>3,162건 (5.69%)</td><td>861건 (1.55%)</td></tr>'+
- '<tr><th>전문의 2명과 AI</th><td>269건 (0.48%)</td><td>6,002건 (10.80%)</td><td>1,716건 (3.09%)</td></tr>'+
- '</tbody></table></div>';
- const methodVisual=(R.design?ktFlowSvg(R.design):'')+(R.matrix?ktMatrix(R.matrix):'');
- const resultVisual=(R.results||[]).map(x=>x.forest?'<h5>'+esc(x.t)+'</h5>'+ktForest(x.forest)+'<p class="rvs">출처: '+esc(x.src||'원문 Table 2')+'</p>':'').join('');
- const figureVisual='<div class="ps-custom-figs">'+
- '<div class="ps-custom-fig"><h5>Figure 1. 연구 대상자 선정</h5>'+
- '<div class="ps-flow"><div><b>검진 참여 여성</b><strong>59,375명</strong></div><i aria-hidden="true">↓</i><div><b>최종 분석 대상</b><strong>55,581명</strong><small>정정문 반영</small></div><i aria-hidden="true">↓</i><div><b>3개월 이내 조직검사 확진 암</b><strong>269명</strong></div></div>'+
- '<p class="rvs">원문 Figure 1의 주요 인원으로 재구성 · 정정문 반영</p></div>'+
- '<div class="ps-custom-fig"><h5>Figure 2. 판독 방식에 따른 상대적 변화</h5>'+
- '<div class="ps-metric-pair"><div><span>이상 판정 비율</span><b>1.22배</b><small>상대적으로 22% 증가</small></div><div><span>암이 아닌 재내원 비율</span><b>0.94배</b><small>상대적으로 6% 감소</small></div></div>'+
- '<p class="rvs">전문의 2명 판독 대비 전문의 1명 + AI 조합 · 원문 Figure 2의 상대 비율 재구성</p></div>'+
- '<div class="ps-custom-fig"><h5>Figure 3. 검진 여성 10만 명당 차이</h5>'+
- '<div class="ps-diff-bars"><div><span>이상 판정</span><b>+1,562명</b><i><em style="width:100%"></em></i></div><div><span>추가검사 목적의 재내원</span><b>−131명</b><i class="neg"><em style="width:8.4%"></em></i></div><div><span>검진 발견 암</span><b>+20명</b><i><em style="width:1.3%"></em></i></div></div>'+
- '<p class="rvs">전문의 2명 판독 대비 전문의 1명 + AI 조합 · 원문 Figure 3의 10만 명당 환산값 재구성</p></div></div>';
- return '<div class="ps"><p class="rv2m">The Lancet Digital Health · 2023 · 전향적 인구 기반 paired-reader 비열등성 연구</p>'+
- '<h3 class="rv2k">스웨덴 유방암 검진에서 AI를 활용한 판독 방식별 암 검출 및 판정 부담 비교</h3>'+
- '<section class="rv2s"><h4>논문 요약</h4>'+
- '<p>스웨덴 유방암 검진에서 기존 전문의 2명 판독 중 한 명을 AI로 대체해도 검진 발견 암이 줄지 않는지 평가한 전향적 인구 기반 비열등성 연구. 최종 분석 대상 55,581명에서 전문의 1명과 AI 조합은 암 261건을 검출해 전문의 2명 판독의 250건 대비 비열등성 기준을 충족. 다만 이상 판정은 21% 증가했고, 전문의 2명의 합의 판독 후 추가검사 목적의 재내원은 4% 감소.</p>'+
- '<ul class="psl"><li><b>논문:</b> Dembrower K 등. Lancet Digit Health. 2023;5(10):e703–e711 (ScreenTrustCAD)</li>'+
- '<li><b>대상:</b> 40~74세 여성 55,581명(정정문 반영)</li><li><b>연구 기간:</b> 2021년 4월~2022년 6월</li>'+
- '<li><b>판독자:</b> 영상의학과 전문의 11명(경력 중앙값 17년)</li>'+
- '<li><b>비교 방식:</b> 동일 검진 영상에 전문의 2명, 전문의 1명과 AI, AI 단독, 전문의 2명과 AI 적용</li>'+
- '<li><b>AI 제품:</b> Lunit INSIGHT MMG v1.1.6 · 이상 점수 기준 53.4</li>'+
- '<li><b>비열등성 기준:</b> 암 검출의 상대적 감소 15% 이내</li></ul></section>'+
- '<section class="rv2s"><h4>1. 연구 개요</h4><p>유방암 검진의 기존 표준인 전문의 2명 판독에서 한 명을 AI로 대체할 수 있는지, AI 단독 및 전문의 2명에 AI를 추가한 방식은 어떤 결과를 보이는지 평가.</p></section>'+
- '<section class="rv2s"><h4>2. 연구 방법</h4><p>동일한 검진 영상에 네 가지 판독 조합을 적용한 전향적 paired-reader 연구. 전문의 2명과 AI는 독립적으로 초기 판정하며, 하나라도 이상 소견을 표시하면 전문의 2명이 AI 결과를 포함해 합의 판독 후 추가검사 목적의 재내원 여부 결정.</p>'+methodVisual+
- '<ul class="psl"><li><b>연구 기관:</b> 스웨덴 병원 1곳</li><li><b>참조표준:</b> 검진 후 3개월 이내 조직검사로 확진된 유방암</li>'+
- '<li><b>AI 기준:</b> 후향적 검사 6,625건으로 점수 53.4 설정 후 연구 중 고정</li>'+
- '<li><b>통계:</b> 비열등성 한계 15%, 단측 유의수준 0.025</li></ul></section>'+
- '<section class="rv2s"><h4>3. 주요 결과</h4>'+resultVisual+t+figureVisual+
- '<ul class="psl"><li><b>전문의 1명과 AI:</b> 암 261건 대 250건. 상대 비율 1.04 (95% CI 1.00–1.09), 비열등성 확인.</li>'+
- '<li><b>AI 단독:</b> 암 246건. 상대 비율 0.98 (95% CI 0.93–1.04), 비열등성 확인.</li>'+
- '<li><b>전문의 2명과 AI:</b> 암 269건. 상대 비율 1.08 (95% CI 1.04–1.11), 비열등성 확인.</li>'+
- '<li><b>전문의 1명과 AI의 판정 부담:</b> 이상 판정 21% 증가(7.38%→8.95%), 합의 후 재내원 4% 감소(2.93%→2.80%).</li></ul>'+
- '<p class="rvs">재내원은 합의 판독 후 추가검사를 위해 다시 방문하도록 한 비율. 전체 민감도·특이도와 동일한 지표가 아님.</p></section>'+
- '<section class="rv2s"><h4>4. 결과 해설</h4><ul class="psl"><li><b>암 검출 유지:</b> 전문의 한 명을 AI로 대체한 조합에서 기존 전문의 2명 판독 대비 비열등성 확인.</li>'+
- '<li><b>초기 이상 판정 증가:</b> AI가 더 많은 검사를 이상으로 표시했으나, 합의 판독을 거치며 재내원 비율은 감소.</li>'+
- '<li><b>운영 측면:</b> 초기 판독 인력 절감 가능성과 함께 합의 판독 업무량 증가를 고려할 필요.</li>'+
- '<li><b>해석 범위:</b> 검진 발견 암 비교 결과로, 위음성률·간격암·사망률 감소를 입증한 것은 아님.</li></ul></section>'+
- '<section class="rv2s"><h4>5. 임상적 의미 및 한계</h4><p>전문의 1명과 AI의 조합은 판독 인력 부족 환경에서 기존 이중 판독을 보완하거나 대체할 가능성을 제시. 다만 AI가 표시한 이상 소견을 확인할 전문의 합의 판독 체계가 함께 필요.</p>'+
- '<ul class="psl"><li>단일 병원·단일 MRI가 아닌 유방촬영 장비 및 제품 1개에 국한된 연구</li>'+
- '<li>절대 민감도, 음성예측도 및 간격암 비교 불가</li><li>합의 판독자가 AI 결과를 확인하는 연구 절차로 실제 운영과 차이</li>'+
- '<li>다중 비교 보정 미실시, 유방 보형물 보유 여성 제외</li><li>환자 예후 및 사망률 개선은 평가하지 않음</li></ul></section>'+
- '<section class="rv2s"><h4>6. 출처</h4><p>Dembrower K, Crippa A, Colón E, et al. Artificial intelligence for breast cancer detection in screening mammography in Sweden: a prospective, population-based, paired-reader, non-inferiority study. Lancet Digit Health. 2023;5(10):e703–e711.</p>'+
- '<p><a href="https://doi.org/10.1016/S2589-7500(23)00153-X" target="_blank" rel="noopener">논문 원문 ↗</a> · <a href="https://doi.org/10.1016/S2589-7500(23)00181-4" target="_blank" rel="noopener">정정문 ↗</a> · <a href="https://clinicaltrials.gov/study/NCT04778670" target="_blank" rel="noopener">임상시험 등록 ↗</a></p>'+
- '<p class="rvs">원문 본문·표 대조 및 정정문 반영. 부록은 미확인. 연구비 일부 루닛 지원, 연구비 지원 기관은 연구 수행에 관여하지 않은 것으로 기재.</p></section></div>';
+function ktPaperSummaryGPT(s){
+ const tip=(label,desc)=>`<abbr class="g-eb-tip gl" tabindex="0" data-tip-t="${esc(label)}" data-tip="${esc(desc)}" title="${esc(desc)}">${esc(label)}</abbr>`;
+ const jif=KT_JIF[String(s.venue||'').replace(/\s+20\d\d$/,'')];
+ const n=55581, fmt=x=>x.toLocaleString('en-US'), pct=x=>(100*x/n).toFixed(2)+'%';
+ const rows=[
+  {name:'전문의 2명',readers:[1,1,0],cancer:250,abnormal:4104,recall:1629,biopsy:386,noCancer:[3854,1379,136],note:'스웨덴 표준',rr:1},
+  {name:'전문의 1명 + AI',readers:[1,0,1],cancer:261,abnormal:4972,recall:1556,biopsy:403,noCancer:[4711,1295,142],note:'주 비교군',rr:1.04,low:1.00,high:1.09,superiority:'0.017'},
+  {name:'AI 단독',readers:[0,0,1],cancer:246,abnormal:3162,recall:861,biopsy:349,noCancer:[2916,615,103],note:'추가 비교군',rr:.98,low:.93,high:1.04,superiority:'0.73'},
+  {name:'전문의 2명 + AI',readers:[1,1,1],cancer:269,abnormal:6002,recall:1716,biopsy:414,noCancer:[5733,1447,145],note:'추가 비교군',rr:1.08,low:1.04,high:1.11,superiority:'<0.0001'}
+ ];
+ const pos=x=>((x-.8)/.35*100).toFixed(4)+'%';
+ const marker=(x,kind)=>`<i class="${kind}" style="left:${pos(x)}" aria-hidden="true"></i>`;
+ const cells=(r)=>[r.abnormal,r.recall,r.biopsy].map(v=>`<td><strong>${fmt(v)}</strong><small>${pct(v)}</small></td>`).join('');
+ const ciRow=(r,i)=>`<div class="g-eb-ci-row${i===1?' g-eb-primary':''}">
+ <div class="g-eb-ci-name"><b>${r.name}</b><span>${r.note}</span></div>
+ <div class="g-eb-n"><strong>${r.cancer}</strong><small>${pct(r.cancer)}</small></div>
+ <div class="g-eb-track" role="img" aria-label="${r.low!==undefined?`상대비 ${r.rr.toFixed(2)}, 95% 신뢰구간 ${r.low.toFixed(2)}~${r.high.toFixed(2)}`:'기준군 상대비 1.00'}">
+ ${marker(.85,'g-eb-limit')}${marker(1,'g-eb-baseline')}${r.low!==undefined?`<i class="g-eb-range" style="left:${pos(r.low)};width:${((r.high-r.low)/.35*100).toFixed(4)}%"></i>`:''}${marker(r.rr,'g-eb-point')}</div>
+ <div class="g-eb-ci-value"><b>${r.rr.toFixed(2)}</b><small>${r.low!==undefined?`(${r.low.toFixed(2)}–${r.high.toFixed(2)})`:'기준'}</small></div></div>`;
+ const section=(heading,body)=>`<section class="g-eb-section"><h4>${heading}</h4>${body}</section>`;
+ const card=(label,value,detail='')=>`<div class="g-eb-stat"><span>${label}</span><strong>${value}</strong>${detail?`<small>${detail}</small>`:''}</div>`;
+ const readCard=(r,i)=>`<div class="g-eb-reader${i===1?' g-eb-primary':''}"><span>${r.note}</span><b>${r.name}</b><div class="g-eb-readers">${r.readers.map((on,j)=>`<span class="${on?'is-used':'not-used'}" aria-label="${['전문의 1','전문의 2','AI'][j]} ${on?'포함':'제외'}">${['MD1','MD2','AI'][j]}${on?'':' ×'}</span>`).join('')}</div></div>`;
+ return `<article class="gpt-eb">
+ <style>
+ .gpt-eb{width:100%;min-width:0;color:var(--fg);font-size:14px;line-height:1.6;word-break:keep-all;overflow-wrap:break-word;container-type:inline-size}
+ .gpt-eb *{box-sizing:border-box}.gpt-eb h3,.gpt-eb h4,.gpt-eb h5,.gpt-eb p{margin:0}
+ .gpt-eb h3{font-size:clamp(20px,4cqi,28px);line-height:1.34;letter-spacing:-.65px}
+ .gpt-eb h4{font-size:18px;font-weight:780;letter-spacing:-.3px;margin-bottom:12px}
+ .gpt-eb h5{font-size:15px;font-weight:740;margin-bottom:10px}
+ .gpt-eb p{margin:7px 0}.gpt-eb small{font-size:12px;color:var(--fg2);display:block}.gpt-eb ul{padding-left:20px;margin:6px 0}.gpt-eb li{margin:5px 0}
+ .gpt-eb .g-eb-meta{font-size:12px;color:var(--fg2);margin-bottom:7px;font-weight:650}
+ .gpt-eb .g-eb-head{padding:12px 0 18px;border-bottom:1px solid var(--line)}
+ .gpt-eb .g-eb-sub{color:var(--fg2);margin:7px 0 15px}
+ .gpt-eb .g-eb-takeaway{background:var(--pri-soft);border-left:4px solid var(--pri);padding:12px 15px;border-radius:0 9px 9px 0;color:var(--fg);font-weight:650}
+ .gpt-eb .g-eb-section{padding:20px 0;border-bottom:1px solid var(--line);min-width:0}
+ .gpt-eb .g-eb-section:last-child{border-bottom:0}
+ .gpt-eb .g-eb-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,155px),1fr));gap:10px;width:100%;margin:12px 0}
+ .gpt-eb .g-eb-stat,.gpt-eb .g-eb-reader,.gpt-eb .g-eb-box{border:1px solid var(--line);border-radius:10px;background:var(--card);padding:12px;min-width:0}
+ .gpt-eb .g-eb-stat{display:flex;flex-direction:column;gap:3px;text-align:center;justify-content:center}
+ .gpt-eb .g-eb-stat>span,.gpt-eb .g-eb-reader>span{font-size:12px;color:var(--fg2);font-weight:650}
+ .gpt-eb .g-eb-stat strong{font-size:22px;line-height:1.3;letter-spacing:-.5px;color:var(--pri);font-variant-numeric:tabular-nums}
+ .gpt-eb .g-eb-note{font-size:12px;color:var(--fg2);line-height:1.55;margin-top:9px}
+ .gpt-eb .g-eb-flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:12px 0}
+ .gpt-eb .g-eb-step{position:relative;display:flex;flex-direction:column;justify-content:center;gap:4px;min-width:0;min-height:100px;text-align:center;padding:10px 7px;border:1px solid var(--line);border-radius:10px;background:var(--sec)}
+ .gpt-eb .g-eb-step:not(:last-child):after{content:'›';position:absolute;right:-12px;top:50%;transform:translate(50%,-50%);color:var(--fg3);font-size:20px;font-weight:700}
+ .gpt-eb .g-eb-step b{font-size:15px;line-height:1.35}.gpt-eb .g-eb-step strong{color:var(--pri);font-size:21px;font-variant-numeric:tabular-nums}
+ .gpt-eb .g-eb-primary{background:var(--pri-soft);border-color:var(--pri)}
+ .gpt-eb .g-eb-reader{display:flex;flex-direction:column;gap:5px;text-align:center;justify-content:center}.gpt-eb .g-eb-reader>b{font-size:14px}
+ .gpt-eb .g-eb-readers{display:flex;justify-content:center;gap:4px;flex-wrap:wrap}
+ .gpt-eb .g-eb-readers span{border:1px solid var(--line2);border-radius:5px;padding:3px 5px;font-size:11px;font-weight:700;white-space:nowrap}
+ .gpt-eb .g-eb-readers .is-used{color:var(--pri-t);background:var(--card);border-color:var(--pri)}
+ .gpt-eb .g-eb-readers .not-used{color:var(--fg3);text-decoration:line-through;background:var(--sec)}
+ .gpt-eb .g-eb-result{border:1px solid var(--line);border-radius:11px;padding:14px;background:var(--card);margin-top:12px;min-width:0}
+ .gpt-eb .g-eb-ci-row,.gpt-eb .g-eb-ci-axis{display:grid;grid-template-columns:minmax(110px,1.2fr) minmax(65px,.6fr) minmax(120px,2fr) minmax(83px,.75fr);align-items:center;gap:10px;padding:10px 8px}
+ .gpt-eb .g-eb-ci-row{border:1px solid transparent;border-bottom:1px solid var(--line);min-width:0}
+ .gpt-eb .g-eb-ci-row.g-eb-primary{border:1px solid var(--pri);border-radius:7px}
+ .gpt-eb .g-eb-ci-name b{display:block;font-size:13px}.gpt-eb .g-eb-ci-name span{font-size:11px;color:var(--fg2)}
+ .gpt-eb .g-eb-ci-value,.gpt-eb .g-eb-n{text-align:center;font-variant-numeric:tabular-nums;white-space:nowrap}
+ .gpt-eb .g-eb-ci-value b,.gpt-eb .g-eb-n strong{font-size:16px;line-height:1.3}
+ .gpt-eb .g-eb-ci-value small,.gpt-eb .g-eb-n small{font-size:11px}
+ .gpt-eb .g-eb-track{position:relative;height:31px;border-bottom:1px solid var(--line2);background:linear-gradient(90deg,var(--sec) 0 14.2857%,transparent 14.2857%)}
+ .gpt-eb .g-eb-track i{position:absolute;display:block;transform:translateX(-50%)}
+ .gpt-eb .g-eb-track .g-eb-limit{height:100%;top:0;border-left:2px dashed #b86e19}
+ .gpt-eb .g-eb-track .g-eb-baseline{height:100%;top:0;border-left:1px solid var(--fg3)}
+ .gpt-eb .g-eb-track .g-eb-range{height:4px;top:calc(50% - 2px);transform:none;background:var(--pri);border-radius:4px}
+ .gpt-eb .g-eb-track .g-eb-point{width:10px;height:10px;top:calc(50% - 5px);background:var(--pri);border:1px solid var(--card);border-radius:50%}
+ .gpt-eb .g-eb-ci-axis{font-size:11px;color:var(--fg2);padding-top:7px;padding-bottom:4px;text-align:center}
+ .gpt-eb .g-eb-axis-track{position:relative;height:22px}.gpt-eb .g-eb-axis-track b{position:absolute;transform:translateX(-50%);font-size:10px;white-space:nowrap}
+ .gpt-eb .g-eb-ci-legend{display:flex;gap:10px 18px;flex-wrap:wrap;justify-content:center;color:var(--fg2);font-size:12px;margin-top:8px}
+ .gpt-eb .g-eb-ci-legend span{display:inline-flex;align-items:center;gap:5px}.gpt-eb .g-eb-ci-legend i{width:18px;border-top:2px dashed #b86e19}.gpt-eb .g-eb-ci-legend .base{border-top:2px solid var(--fg3)}
+ .gpt-eb .g-eb-table-wrap{overflow-x:auto;max-width:100%;border:1px solid var(--line);border-radius:10px;margin-top:10px}
+ .gpt-eb table{width:100%;border-collapse:collapse;font-size:12.5px;min-width:440px;table-layout:fixed}
+ .gpt-eb th,.gpt-eb td{padding:11px 8px;border-bottom:1px solid var(--line);text-align:center;vertical-align:middle;white-space:normal}
+ .gpt-eb thead th{background:var(--sec);font-weight:650}.gpt-eb thead th:first-child,.gpt-eb tbody th{text-align:left}
+ .gpt-eb tbody th{font-weight:650}.gpt-eb td strong{font-size:15px;font-variant-numeric:tabular-nums}.gpt-eb td small{font-size:11px}
+ .gpt-eb tr:last-child td,.gpt-eb tr:last-child th{border-bottom:0}
+ .gpt-eb .g-eb-change{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,142px),1fr));gap:10px;margin:12px 0}
+ .gpt-eb .g-eb-change .g-eb-stat{background:var(--sec)}
+ .gpt-eb .g-eb-change .g-eb-stat strong{font-size:22px}
+ .gpt-eb .g-eb-meaning{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,235px),1fr));gap:10px;margin-top:12px}
+ .gpt-eb .g-eb-box h5{margin-bottom:5px}.gpt-eb .g-eb-box p{margin:4px 0}
+ .gpt-eb .g-eb-tip{color:inherit;text-decoration:underline dotted;text-underline-offset:3px;cursor:help}
+ .gpt-eb details{padding:10px 12px;border:1px solid var(--line);border-radius:8px;margin-top:12px}
+ .gpt-eb summary{font-size:13px;color:var(--pri);font-weight:650;cursor:pointer}
+ .gpt-eb .g-eb-links{display:flex;gap:8px 18px;flex-wrap:wrap;margin:10px 0}
+ .gpt-eb a{color:var(--pri);font-weight:650}
+ @container (max-width:580px){
+ .gpt-eb .g-eb-ci-row,.gpt-eb .g-eb-ci-axis{grid-template-columns:minmax(0,1fr) 65px 91px;gap:6px;padding:7px 5px}
+ .gpt-eb .g-eb-ci-row .g-eb-track{grid-column:1/-1;grid-row:2;margin:0 7px;height:25px}.gpt-eb .g-eb-axis-track{grid-column:1/-1;grid-row:2;margin:0 7px}
+ .gpt-eb .g-eb-ci-axis>span:nth-child(4){grid-column:3;grid-row:1}
+ .gpt-eb .g-eb-flow{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.gpt-eb .g-eb-step:not(:last-child):after{display:none}
+ .gpt-eb .g-eb-result{padding:9px}
+ }
+ </style>
+ <header class="g-eb-head">
+ <p class="g-eb-meta">ScreenTrustCAD · The Lancet Digital Health · 2023;5:e703–e711 ${ktWos(s)}</p>
+ <h3>스웨덴 유방암 검진에서 전문의 1명과 AI 조합의 암 검출 비열등성 확인</h3>
+ <p class="g-eb-sub">전향적 인구 기반 동일 대상 판독자 비교 연구 · 비열등성 설계 · 단일기관</p>
+ <div class="g-eb-takeaway"><b>핵심 결론</b> · 스웨덴 유방암 검진의 표준인 전문의 2명 독립 판독 대비 전문의 1명과 AI 조합의 암 검출 비열등성 확인. 초기 이상 판정 증가와 추가검사 목적 재소환 감소를 동반한 결과</div>
+ </header>
+ ${section('연구 목적 및 대상',`<p>스웨덴 국가 유방촬영 검진 지침에 따른 표준 판독 절차에서 전문의 1명을 AI로 대체할 가능성 평가. AI 단독 및 전문의 2명과 AI 조합을 포함한 네 가지 초기 판독 방식 비교</p>
+ <div class="g-eb-grid">${card('검진 대상 연령','40–74세','정규 검진 참여 여성')}${card('판독 전문의','11명','경력 중앙값 17년')}${card('연구 기간','2021–2022','2021.04.01–2022.06.09')}</div>
+ <div class="g-eb-flow" aria-label="연구 대상자 선정 흐름">
+ <div class="g-eb-step"><b>검진 참여</b><strong>59,375명</strong></div>
+ <div class="g-eb-step"><b>선정 기준 충족</b><strong>58,344명</strong><small>1,031명 제외*</small></div>
+ <div class="g-eb-step g-eb-primary"><b>최종 분석</b><strong>55,581명</strong><small>보형물 보유 2,763명 제외</small></div>
+ <div class="g-eb-step"><b>검진 발견 암</b><strong>269명</strong><small>조직검사 414명 중 확진</small></div></div>
+ <p class="g-eb-note">* 특별 감시 프로그램 참여 820명 및 연령 기준 외 211명. 출처: 원문 Figure 1, Table 1(정정본)</p>
+ <div class="g-eb-meaning"><div class="g-eb-box"><h5>연구 기관</h5><p>스웨덴 스톡홀름 Capio Sankt Göran Hospital</p><small>Philips Microdose SI Universal 유방촬영 장비</small></div><div class="g-eb-box"><h5>AI 제품 및 판정 기준</h5><p>Lunit INSIGHT MMG v1.1.6 · 이상 점수 53.4</p><small>후향적 유방촬영 6,625건으로 기준 설정 후 연구 기간 중 고정</small></div></div>`)}
+ ${section('판독 절차 및 비교 설계',`<h5>실제 연구에서 시행한 판독·진단 절차</h5>
+ <div class="g-eb-flow"><div class="g-eb-step"><b>초기 독립 판독</b><span>전문의 2명 + AI</span><small>상호 판정 비공개</small></div><div class="g-eb-step"><b>하나라도 이상 판정</b><span>합의 판독 대상</span><small>모두 정상 시 결과 통보</small></div><div class="g-eb-step"><b>전문의 2명 합의 판독</b><span>AI 결과 확인 가능</span><small>추가검사 여부 결정</small></div><div class="g-eb-step"><b>재소환 및 추가검사</b><span>필요 시 조직검사</span><small>병리 결과로 확진</small></div></div>
+ <h5>동일한 검진 영상에 대한 네 가지 초기 판독 조합</h5>
+ <div class="g-eb-grid">${rows.map(readCard).join('')}</div>
+ <p class="g-eb-note">MD1·MD2: 초기 판독 전문의 1·2. 초기 판독 참여 조합을 달리한 동일 대상 ${tip('paired-reader','동일한 검진 영상에 여러 판독자의 판정을 적용하여 대상자 차이에 따른 영향을 줄인 비교 설계')} 비교. 전문의 1명 조합에는 최초 판독 전문의(MD1) 사용. 네 개 독립 무작위 배정군 연구가 아닌 단일군 연구. AI 단독 역시 이후 합의 판독 및 임상 진단에 전문의 참여</p>
+ <div class="g-eb-meaning"><div class="g-eb-box"><h5>일차 평가변수</h5><p>유방촬영 후 3개월 이내 검진으로 발견된 조직검사 확진 유방암</p><small>침윤암 및 유관상피내암 포함</small></div><div class="g-eb-box"><h5>${tip('비열등성','사전에 정한 허용 한계보다 성능 저하가 크지 않음을 통계적으로 평가하는 방식')} 판정 기준</h5><p>암 검출 상대비의 허용 하한 0.85<br>단측 유의수준 0.025</p><small>스웨덴 표준 대비 상대적 감소 15% 이내</small></div></div>`)}
+ ${section('암 검출 성능',`<p>동일한 분석 대상 55,581명에서 스웨덴 표준 판독 대비 각 조합의 암 검출 수 및 상대비 비교</p>
+ <div class="g-eb-result"><h5>검진 발견 유방암 · 비열등성 평가</h5>
+ <div class="g-eb-ci-axis"><span>초기 판독 방식</span><span>검출(명)</span><div class="g-eb-axis-track"><b style="left:${pos(.85)}">0.85</b><b style="left:${pos(1)}">1.00</b><b style="left:${pos(1.15)};transform:translateX(-100%)">1.15</b></div><span>상대비<br>(${tip('95% CI','95% 신뢰구간. 추정치 주변의 통계적 불확실성 범위')})</span></div>
+ ${rows.map(ciRow).join('')}
+ <div class="g-eb-ci-legend"><span><i></i>비열등성 한계 0.85</span><span><i class="base"></i>표준 기준 1.00</span></div>
+ <p class="g-eb-note">상대비: 각 판독 조합에서 검출한 암 수를 스웨덴 표준 판독의 250명으로 나눈 값. 출처: 원문 Table 2, Figure 2A · 수치 기반 자체 시각화</p></div>
+ <ul><li><b>주 비교:</b> 전문의 1명 + AI 조합에서 표준 판독 대비 11명 추가 검출. 비열등성 확인(p&lt;0.0001); 원문 우월성 검정 p=0.017</li><li>AI 단독 및 전문의 2명 + AI 역시 비열등성 기준 충족(각 p&lt;0.0001). AI 단독의 우월성 미확인(p=0.73)</li><li>전문의 2명 + AI의 암 검출 우월성 확인(p&lt;0.0001). 다중 비교 보정 미실시로 해석 주의</li></ul>`)}
+ ${section('판독 업무량 및 추가검사 부담',`<p>초기 이상 판정은 합의 판독 대상 규모, 재소환은 합의 판독 후 추가검사 대상으로 결정된 규모를 의미. 모두 동일한 분석 대상 55,581명 기준</p>
+ <div class="g-eb-table-wrap" tabindex="0" role="region" aria-label="판독 조합별 이상 판정 재소환 및 조직검사 결과"><table><thead><tr><th scope="col">초기 판독 방식</th><th scope="col">이상 판정<br><small>합의 판독 대상</small></th><th scope="col">${tip('재소환','검진 결과 확인을 위해 추가 영상검사 등으로 다시 방문하도록 결정한 환자')}<br><small>합의 판독 후</small></th><th scope="col">조직검사</th></tr></thead>
+ <tbody>${rows.map((r,i)=>`<tr ${i===1?'class="g-eb-primary"':''}><th scope="row">${r.name}</th>${cells(r)}</tr>`).join('')}</tbody></table></div>
+ <h5 style="margin-top:15px">전문의 1명 + AI 적용 시의 운영상 변화</h5>
+ <div class="g-eb-change">${card('초기 이상 판정','+21%','4,104명 대비 4,972명 · +868명')}${card('합의 후 재소환','−4%','1,629명 대비 1,556명 · −73명')}${card('조직검사','+4%','386명 대비 403명 · +17명')}</div>
+ <p><b>해석:</b> 초기 의심 소견의 증가와 전문의 합의 판독 부담 확대. 반면 추가검사 목적 재소환 감소 및 암 검출 유지. 초기 판독 인력 절감 가능성과 합의 판독 업무량 변화의 동시 고려 필요</p>
+ <details><summary>암 미확진 여성의 단계별 판정 결과 및 상대비</summary>
+ <p class="g-eb-note">아래 수치는 전체 판정 건수가 아닌 검진 발견 암 미확진 여성에 해당하는 건수. 음성 대상의 병리학적 질병 부재가 모두 확인된 것은 아니므로 절대 위양성률과 구분</p>
+ <div class="g-eb-table-wrap" tabindex="0" role="region" aria-label="암 미확진 여성의 단계별 결과"><table><thead><tr><th>판독 방식</th><th>이상 판정</th><th>재소환</th><th>조직검사</th></tr></thead><tbody>${rows.map((r,i)=>`<tr ${i===1?'class="g-eb-primary"':''}><th scope="row">${r.name}</th>${r.noCancer.map((v,j)=>`<td><strong>${fmt(v)}</strong><small>${i===0?'기준':(v/rows[0].noCancer[j]).toFixed(2)+'배'}</small></td>`).join('')}</tr>`).join('')}</tbody></table></div>
+ <p class="g-eb-note">주 비교군의 암 미확진 여성 이상 판정 상대비 1.22(95% CI 1.19–1.25), 재소환 상대비 0.94(0.92–0.96), 조직검사 상대비 1.04(0.99–1.10). 출처: 원문 Table 2, Figure 2B</p></details>
+ <p class="g-eb-note">출처: 원문 Table 2 · 전체 대상 대비 비율 직접 환산·표시. 상대 변화율은 원문 보고값의 백분율 환산</p>`)}
+ ${section('임상적 의미 및 적용 조건',`<div class="g-eb-meaning"><div class="g-eb-box"><h5>확인된 근거</h5><ul><li>실제 검진 절차에 AI를 독립 판독자로 포함한 전향적 평가</li><li>전문의 1명 + AI의 암 검출 비열등성</li><li>판독 조합에 따른 합의 판독·재소환·조직검사 부담의 차이</li></ul></div><div class="g-eb-box"><h5>임상 적용 시 고려사항</h5><ul><li>초기 전문의 판독 건수 절감 가능성 및 추가 합의 판독 업무량 평가</li><li>AI 결과를 검토하는 전문의 합의 판독 체계 유지</li><li>도입 전 현지 검진 절차·장비·대상군에 대한 검증 및 도입 후 성능 모니터링</li></ul></div></div>
+ <h5 style="margin-top:15px">연구의 한계</h5><ul><li>단일기관·특정 유방촬영 장비·AI 버전에 한정된 결과로 타국 검진 환경으로 일반화 제한</li><li>${tip('검진 양성자 중심 검증 설계','추가 검사 대상자 위주로 조직검사를 시행하여 검진 음성자의 실제 암 여부를 일괄 확인하지 않은 설계')}: 절대 민감도·특이도·음성예측도 직접 산출 불가</li><li>단일군 동일 대상 비교 설계로 판독 조합별 ${tip('간격암','검진에서 발견되지 않고 다음 정기 검진 전 진단되는 암')} 발생률 비교 불가</li><li>실제 합의 판독 과정에서는 모든 AI 정보 확인 가능. 네 가지 판독 조합별 독립적인 후속 진료 절차 재현 아님</li><li>유방 보형물 보유 여성 및 정규 검진 대상 외 여성 제외, 다중 비교 보정 미실시</li><li>환자 예후·유방암 사망률 개선 및 실제 비용 절감 미입증</li></ul>
+ <p class="g-eb-note">본 결과는 초기 영상 판독 방식의 비교 근거이며 전문의의 임상적 판단 없이 AI 단독 진단을 수행할 수 있다는 의미 아님</p>`)}
+ ${section('논문 정보 및 검증 범위',`<p>Dembrower K, Crippa A, Colón E, Eklund M, Strand F, and the ScreenTrustCAD Trial Consortium. Artificial intelligence for breast cancer detection in screening mammography in Sweden: a prospective, population-based, paired-reader, non-inferiority study. <i>Lancet Digital Health.</i> 2023;5:e703–e711.</p>
+ <div class="g-eb-links"><a href="https://doi.org/10.1016/S2589-7500(23)00153-X" target="_blank" rel="noopener">논문 원문</a><a href="https://doi.org/10.1016/S2589-7500(23)00181-4" target="_blank" rel="noopener">정정문</a><a href="https://clinicaltrials.gov/study/NCT04778670" target="_blank" rel="noopener">임상시험 등록 NCT04778670</a></div>
+ <ul><li><b>출처 확인:</b> 제공된 정정 반영 논문 본문, Table 1–2, Figure 1–3 대조. 부록 미확인</li><li><b>도해:</b> 원문 자료의 수치·절차를 바탕으로 독립 구성. 원문 Figure 이미지 복제 아님</li><li><b>연구비:</b> Swedish Research Council, Swedish Cancer Society, Region Stockholm, Lunit 지원. 원문상 지원 기관의 연구 설계·자료 수집·분석·해석·보고서 작성 참여 없음</li><li><b>저널 지표:</b> ${ktJournal(s)} · ${ktWos(s)||"색인 미확인"} · ${jif?`JIF ${jif[0].toFixed(1)} (${jif[1]}년)`:"JIF 미확인"} · ${ktJcr(s)} · 저널 단위 지표로 개별 논문의 성과와 구분</li><li><b>저자 역할:</b> Karin Dembrower(제1저자·교신저자)</li></ul>`)}
+ </article>`;
 }
 function ktRev(s,p,B,F){
  const d=(s.doi||'').toLowerCase(),b=d&&B.works?B.works[d]:null,f=d&&F.works?F.works[d]:null;
