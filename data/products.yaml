@@ -135,7 +135,7 @@ products:
     product: Lunit INSIGHT MMG
     vendor: 루닛
     category: 유방
-    general: {input_data: 유방 촬영, body_part: 유방, disease: 유방암, task: "유방암 검출, 유방 밀도 평가"}
+    general: {input_data: 유방 촬영, body_part: 유방, disease: 유방암, task: "유방암 검출, 유방 치밀도 평가"}
     regulatory: {kr_status: 평가유예 신의료기술 고시 확인, mfds: null, ce: null, fda: null}
     evidence: {papers: null, hair_url: null}
     technical: {input_format: null, output: null, output_format: null, processing_time: null, population: null}

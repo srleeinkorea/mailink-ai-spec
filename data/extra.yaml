@@ -30,7 +30,7 @@
   general:
     task: 유방암 검출 (악성 가능성 점수, 병변 분류)
     vendor_url: https://www.lunit.io/en/breast-cancer-ecosystem/insight-mmg/
-    vendor_note: 국내 허가 문서에는 유방 밀도 등급(A~D)과 1~10점 표시 기능이 있음. 점수는 중증도가 아닌 악성 가능성
+    vendor_note: 국내 허가 문서에는 유방 치밀도 등급(A~D)과 1~10점 표시 기능이 있음. 점수는 중증도가 아닌 악성 가능성
 '256':
   regulatory:
     fda: 510(k) K201710 (Class II)
