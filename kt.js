@@ -659,8 +659,8 @@ function ktPaperSummaryGPT(s){
  .gpt-eb .g-eb-table-wrap{overflow-x:auto;max-width:100%;border:1px solid var(--line);border-radius:10px;margin-top:10px}
  .gpt-eb table{width:100%;border-collapse:collapse;font-size:12.5px;min-width:440px;table-layout:fixed}
  .gpt-eb th,.gpt-eb td{padding:11px 8px;border-bottom:1px solid var(--line);text-align:center;vertical-align:middle;white-space:normal}
- .gpt-eb thead th{background:var(--sec);font-weight:650}.gpt-eb thead th:first-child,.gpt-eb tbody th{text-align:left}
- .gpt-eb tbody th{font-weight:650}.gpt-eb td strong{font-size:15px;font-variant-numeric:tabular-nums}.gpt-eb td small{font-size:11px}
+ .gpt-eb thead th{background:var(--sec);color:var(--fg);font-size:12px;font-weight:700}.gpt-eb thead th:first-child,.gpt-eb tbody th{text-align:left}
+ .gpt-eb tbody th{background:var(--card);color:var(--fg);font-size:12.5px;font-weight:650}.gpt-eb tbody tr.g-eb-primary th{background:var(--pri-soft);color:var(--fg)}.gpt-eb td strong{font-size:15px;font-variant-numeric:tabular-nums}.gpt-eb td small{font-size:11px}
  .gpt-eb tr:last-child td,.gpt-eb tr:last-child th{border-bottom:0}
  .gpt-eb .g-eb-change{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,142px),1fr));gap:10px;margin:12px 0}
  .gpt-eb .g-eb-change .g-eb-stat{background:var(--sec)}
