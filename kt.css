@@ -304,3 +304,17 @@
 #revM .ps7 .psbk .psf{padding-top:0}
 #revM .ps7 .psmx+.psf{margin-top:22px}
 #revM .ps7 .psf+.psl{margin-top:22px}
+/* 7개 섹션 요약: 세부 항목 접기, 한 줄 그림 설명 (2026-12-31) */
+.ps7 .psfold{border:1px solid var(--line);border-radius:6px}
+.ps7 .psfold>summary{padding:10px 14px;font-size:14px;font-weight:600;color:var(--pri);cursor:pointer;list-style:none}
+.ps7 .psfold>summary::-webkit-details-marker{display:none}
+.ps7 .psfold>summary::before{content:'+';display:inline-block;width:18px;font-weight:700}
+.ps7 .psfold[open]>summary::before{content:'\2212'}
+.ps7 .psfold[open]>summary{border-bottom:1px solid var(--line)}
+.ps7 .psfoldb{padding:16px 14px 14px}
+#revM .ps7 .psfoldb .psl{border-bottom:0}
+#revM .ps7 .psfoldb .psl li:first-child{border-top:0;padding-top:0}
+#revM .ps7 .pscap{margin:8px 0 0;font-size:14px;line-height:1.65;color:var(--fg2)}
+#revM .ps7 .psbh{margin:0 0 6px;font-size:14.5px;font-weight:700;color:var(--fg)}
+#revM .ps7 .psbul{margin:0;padding-left:20px}
+.ps7 .psbul li{margin:5px 0}
