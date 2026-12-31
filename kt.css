@@ -277,44 +277,64 @@
 #revM .ps .psf .kt-fig-zoom img{width:auto;max-width:100%;max-height:620px;margin:0 auto;padding:16px;object-fit:contain}
 #revM .ps .psf .kt-fig-zoom{border:1px solid var(--line);border-radius:6px;background:#fff;text-align:center}
 #revM .ps .psf .kt-fig-zoom img{border:0;border-radius:0;display:block}
-/* 7개 섹션 요약 가독성: 가운데 한 단 본문, 핵심 상자, 문단 소제목은 위에, 항목 목록은 2단 (2026-12-31) */
-#revM .ps7{max-width:760px;margin:0 auto;font-size:15.5px;line-height:1.75}
-#revM .ps7 .rv2s{padding:28px 0 24px}
-#revM .ps7 .rv2s h4{font-size:18px;margin-bottom:14px}
+/* 7개 섹션 요약: 가운데 한 단, 고정폭 번호 라벨, 가는 선 위주 (2026-12-31) */
+#revM .ps7{--mono:ui-monospace,"SF Mono",Consolas,"Liberation Mono",monospace;max-width:760px;margin:0 auto;padding-bottom:24px;font-size:15.5px;line-height:1.75;letter-spacing:-.005em;color:var(--fg)}
+#revM .ps7 .rv2m{margin:22px 0 8px;font-size:12px;letter-spacing:.02em;color:var(--fg3)}
+#revM .ps7 .rv2k{margin:0 0 22px;font-size:25px;font-weight:700;line-height:1.35;letter-spacing:-.025em}
+#revM .ps7 .rv2s{padding:26px 0 30px;border:0;border-top:1px solid var(--fg)}
+#revM .ps7 .rv2s h4{display:flex;align-items:baseline;gap:12px;margin:0 0 18px;font-size:19px;font-weight:700;letter-spacing:-.02em}
+.ps7 .psn{font:600 13.5px/1 var(--mono);font-style:normal;letter-spacing:.04em;color:var(--pri-t)}
 #revM .ps7 .rv2s p+p{margin-top:12px}
-.pskey{margin:16px 0 6px;padding:14px 18px;border-left:4px solid var(--pri);border-radius:6px;background:color-mix(in srgb,var(--pri) 7%,transparent)}
-.pskey>b{display:block;margin-bottom:6px;font-size:13px;color:var(--pri)}
-.pskey ul{margin:0;padding-left:18px}.pskey li{margin:4px 0;font-weight:500}
+/* Key message: 번호 붙은 3단 */
+.pskey{margin:0 0 34px;padding:0;border-top:1px solid var(--fg)}
+.pskey>b{display:block;padding:12px 0 10px;font:600 11.5px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--pri-t)}
+.pskey ul{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:0;padding:0;list-style:none;counter-reset:k;border-top:1px solid var(--line)}
+.pskey li{counter-increment:k;margin:0;padding:14px 18px 4px 0;font-size:14.5px;font-weight:500;line-height:1.6;word-break:keep-all}
+.pskey li+li{padding-left:18px;border-left:1px solid var(--line)}
+.pskey li::before{content:'0' counter(k);display:block;margin-bottom:8px;font:400 22px/1 var(--mono);color:var(--fg3)}
+@media(max-width:640px){.pskey ul{grid-template-columns:1fr}.pskey li{padding:14px 0 12px}.pskey li+li{padding-left:0;border-left:0;border-top:1px solid var(--line)}}
+/* 문단·목록 */
 .ps7 .psb+.psb{margin-top:18px}
-#revM .ps7 .psb h5{margin:0 0 3px;font-size:13.5px;font-weight:700;line-height:1.5;color:var(--pri)}
+#revM .ps7 .psb h5{margin:0 0 3px;font-size:13.5px;font-weight:700;line-height:1.5;color:var(--fg2)}
 #revM .ps7 .psb p{margin:0}
 #revM .ps7 .psl{list-style:none;padding:0;margin:16px 0 0;border-bottom:1px solid var(--line)}
-.ps7 .psl li{display:grid;grid-template-columns:112px minmax(0,1fr);column-gap:20px;align-items:baseline;padding:11px 0;margin:0;border-top:1px solid var(--line)}
-.ps7 .psl li>b{font-size:14.5px;font-weight:700;color:var(--fg)}
-#revM .ps7 .psf .psl{margin-top:12px}
-.psref{margin-left:2px;font-size:12.5px;color:var(--fg2);white-space:nowrap}
+.ps7 .psl li{display:grid;grid-template-columns:104px minmax(0,1fr);column-gap:20px;align-items:baseline;padding:11px 0;margin:0;border-top:1px solid var(--line);font-size:14.5px;line-height:1.7}
+.ps7 .psl li>b{font-size:13px;font-weight:600;color:var(--fg3)}
+.psref{margin-left:4px;font:400 11.5px/1 var(--mono);color:var(--fg3);white-space:nowrap}
 @media(max-width:640px){.ps7 .psl li{grid-template-columns:1fr;row-gap:2px}}
-#revM .ps7 .pst table{font-size:13.5px}#revM .ps7 .pst tbody th,#revM .ps7 .pst td{white-space:nowrap}#revM .ps7 .pst th,#revM .ps7 .pst td{padding:8px 8px}
-/* 7개 섹션 요약: 결과를 주제별 묶음으로 (2026-12-31) */
-.ps7 .psfd+.psfd{margin-top:36px;padding-top:30px;border-top:1px solid var(--line)}
-#revM .ps7 .psfh{display:flex;align-items:baseline;gap:10px;margin:0 0 12px;font-size:16.5px;line-height:1.5;color:var(--fg)}
-.ps7 .psfh i{flex:none;display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--pri);color:#fff;font-size:12.5px;font-style:normal;font-weight:700;transform:translateY(-1px)}
+/* 표: 진한 머리행 */
+#revM .ps7 .pst table,#revM .ps7 .psmx table{font-size:13.5px;border-collapse:collapse}
+#revM .ps7 .pst tbody th,#revM .ps7 .pst td{white-space:nowrap}
+#revM .ps7 .pst th,#revM .ps7 .pst td{padding:9px 8px}
+#revM .ps7 .pst thead th,#revM .ps7 .psmx thead th{background:var(--fg);color:var(--card);font-size:12.5px;font-weight:600;border:0}
+#revM .ps7 .pst thead th:first-child,#revM .ps7 .psmx thead th:first-child{border-radius:4px 0 0 4px}
+#revM .ps7 .pst thead th:last-child,#revM .ps7 .psmx thead th:last-child{border-radius:0 4px 4px 0}
+#revM .ps7 .pst thead .pstip,#revM .ps7 .psmx thead .pstip{border-bottom-color:transparent}
+/* 그림 */
+#revM .ps7 .psv,#revM .ps7 .psf .kt-fig-zoom{border:0;border-radius:8px;background:var(--sec)}
+#revM .ps7 .psf .kt-fig-zoom{background:#fff;box-shadow:inset 0 0 0 1px var(--line)}
+#revM .ps7 .psf h5,#revM .ps7 .pst+h5,#revM .ps7 .psbk>h5{margin:0 0 10px;font-size:13px;font-weight:600;letter-spacing:0;color:var(--fg2)}
+#revM .ps7 .rvs{margin-top:8px;font-size:11.5px;color:var(--fg3)}
+#revM .ps7 .pscap{margin:10px 0 0;font-size:13.5px;line-height:1.65;color:var(--fg2)}
+/* 결과 묶음 */
+.ps7 .psfd+.psfd{margin-top:34px;padding-top:28px;border-top:1px solid var(--line)}
+#revM .ps7 .psfh{margin:0 0 10px;font-size:17px;font-weight:700;line-height:1.5;letter-spacing:-.015em;color:var(--fg)}
+.ps7 .psfh i{display:block;margin-bottom:8px;font-size:12.5px;font-weight:700;line-height:1;font-style:normal;letter-spacing:.02em;font-variant-numeric:tabular-nums;color:var(--pri-t)}
 .ps7 .psbk+.psbk{margin-top:18px}
 #revM .ps7 .psbk .psl{margin-top:0}
 #revM .ps7 .psbk .psf{padding-top:0}
-#revM .ps7 .psmx+.psf{margin-top:22px}
-#revM .ps7 .psf+.psl{margin-top:22px}
-/* 7개 섹션 요약: 세부 항목 접기, 한 줄 그림 설명 (2026-12-31) */
-.ps7 .psfold{border:1px solid var(--line);border-radius:6px}
-.ps7 .psfold>summary{padding:10px 14px;font-size:14px;font-weight:600;color:var(--pri);cursor:pointer;list-style:none}
+#revM .ps7 .psmx+.psbk{margin-top:22px}
+/* 접기: 선 사이 한 줄 */
+.ps7 .psfold{border:0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.ps7 .psfold>summary{display:flex;justify-content:space-between;align-items:center;padding:11px 2px;font-size:13.5px;font-weight:600;color:var(--fg2);cursor:pointer;list-style:none}
 .ps7 .psfold>summary::-webkit-details-marker{display:none}
-.ps7 .psfold>summary::before{content:'+';display:inline-block;width:18px;font-weight:700}
-.ps7 .psfold[open]>summary::before{content:'\2212'}
-.ps7 .psfold[open]>summary{border-bottom:1px solid var(--line)}
-.ps7 .psfoldb{padding:16px 14px 14px}
+.ps7 .psfold>summary::after{content:'';width:7px;height:7px;margin-right:4px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:translateY(-2px) rotate(45deg);transition:transform .15s}
+.ps7 .psfold[open]>summary::after{transform:translateY(2px) rotate(225deg)}
+.ps7 .psfold>summary:hover{color:var(--fg)}
+.ps7 .psfoldb{padding:6px 0 20px}
 #revM .ps7 .psfoldb .psl{border-bottom:0}
-#revM .ps7 .psfoldb .psl li:first-child{border-top:0;padding-top:0}
-#revM .ps7 .pscap{margin:8px 0 0;font-size:14px;line-height:1.65;color:var(--fg2)}
-#revM .ps7 .psbh{margin:0 0 6px;font-size:14.5px;font-weight:700;color:var(--fg)}
-#revM .ps7 .psbul{margin:0;padding-left:20px}
-.ps7 .psbul li{margin:5px 0}
+#revM .ps7 .psfoldb .psl li:first-child{border-top:0}
+#revM .ps7 .psbh{margin:10px 0 10px;font-size:12.5px;font-weight:700;line-height:1;letter-spacing:.02em;color:var(--pri-t)}
+#revM .ps7 .psbul{margin:0;padding:0;list-style:none;border-top:1px solid var(--line)}
+.ps7 .psbul li{position:relative;margin:0;padding:10px 0 10px 18px;border-bottom:1px solid var(--line);font-size:14.5px;line-height:1.65}
+.ps7 .psbul li::before{content:'';position:absolute;left:2px;top:1.25em;width:6px;height:1px;background:var(--fg3)}

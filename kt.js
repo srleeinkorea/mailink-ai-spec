@@ -547,11 +547,12 @@ function ktPaperSummary7(R,s,li,paras,table,fig,sec,src){
  const res=(R.results||[]).map(b=>b.forest?`${b.t?`<h5>${esc(b.t)}</h5>`:''}${ktForest(b.forest)}${b.src?`<p class="rvs">원문 그림 아님 · ${esc(b.src)}</p>`:''}`:table(b)+(b.note?`<p class="rvs">${esc(b.note)}</p>`:'')).join('');
  const blocks=L=>(L||[]).map(b=>`<div class="psbk">${blk(b)}</div>`).join('');
  const blk=b=>b.fold?`<details class="psfold"><summary>${esc(b.fold)}</summary><div class="psfoldb">${blocks(b.blocks)}</div></details>`:b.bul?`${b.t?`<h5 class="psbh">${esc(b.t)}</h5>`:''}<ul class="psbul">${b.bul.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:b.p?paras([b.p]):b.list?li(b.list):b.fig?fig(b.fig):b.forest?`${b.t?`<h5>${esc(b.t)}</h5>`:''}${ktForest(b.forest)}${b.src?`<p class="rvs">원문 그림 아님 · ${esc(b.src)}</p>`:''}`:b.head?table(b)+(b.note?`<p class="rvs">${esc(b.note)}</p>`:''):'';
- const story=R.findings?.length?R.findings.map((f,i)=>`<div class="psfd"><h5 class="psfh"><i>${i+1}</i>${esc(f.h)}</h5>${blocks(f.blocks)}</div>`).join(''):'';
+ const story=R.findings?.length?R.findings.map((f,i)=>`<div class="psfd"><h5 class="psfh"><i>결과 ${String(i+1).padStart(2,"0")}</i>${esc(f.h)}</h5>${blocks(f.blocks)}</div>`).join(''):'';
+ const nh=(n,x)=>`<i class="psn">0${n}</i>${x}`;
  const key=R.key?.length?`<div class="pskey"><b>Key message</b><ul>${R.key.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`:'';
- return `<div class="ps ps7"><p class="rv2m">${ktSourceLabel(s)} · ${ktText(ktDesign(s))}${ktWos(s)}</p><h3 class="rv2k">${esc(R.title)}</h3>${key}
- ${sec('1. 연구 개요',t(paras(R.overview||[])))}
- ${story?sec('2. 연구 방법',(R.design?ktFlowSvg(R.design):'')+(R.matrix?ktMatrix(R.matrix):'')+t(blocks(R.mblocks)))+sec('3. 주요 결과',t(story))+sec('4. 임상적 의미 및 한계',t(blocks(R.cblocks)))+src.replace('<h4>출처</h4>','<h4>5. 출처</h4>')+'</div>':''}`+(story?'':`
+ return `<div class="ps ps7${story?' ps7n':''}"><p class="rv2m">${ktSourceLabel(s)} · ${ktText(ktDesign(s))}${ktWos(s)}</p><h3 class="rv2k">${esc(R.title)}</h3>${key}
+ ${sec(story?nh(1,'연구 개요'):'1. 연구 개요',t(paras(R.overview||[])))}
+ ${story?sec(nh(2,'연구 방법'),(R.design?ktFlowSvg(R.design):'')+(R.matrix?ktMatrix(R.matrix):'')+t(blocks(R.mblocks)))+sec(nh(3,'주요 결과'),t(story))+sec(nh(4,'임상적 의미 및 한계'),t(blocks(R.cblocks)))+src.replace('<h4>출처</h4>','<h4>'+nh(5,'출처')+'</h4>')+'</div>':''}`+(story?'':`
  ${sec('2. 연구 방법',(R.design?ktFlowSvg(R.design):'')+(R.matrix?ktMatrix(R.matrix):'')+t(li(R.methods)+flow))}
  ${sec('3. 주요 결과',t(res+(R.points?.length?li(R.points):'')))}
  ${sec('4. 결과 해설',t(paras(R.interp||[])))}
