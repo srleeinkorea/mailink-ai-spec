@@ -3,7 +3,7 @@
  "vendor": "휴런",
  "category": "신경",
  "lead": "뇌 MRI를 자동 분석해 뇌 영역을 분할하고 영역별 부피와 피질 두께 등 정량 정보 제공",
- "version": "20261229-chart",
+ "version": "20270101-term",
  "brief": {
   "headline": "뇌 MRI 영역별 부피 자동 측정과<br>위축 정도 정량 제시",
   "tags": [
@@ -17,19 +17,19 @@
     "value": "0.842",
     "unit": "",
     "metric": "해마 부피 ICC · vs FreeSurfer (좌)",
-    "note": "우측 0.807 · NeuroQuant와는 0.724·0.621, 78명 [[1]]"
+    "note": "우측 0.807 · NeuroQuant와는 0.724·0.621, 78명 · 버전 미기재 [[1]]"
    },
    {
     "value": "3.93",
     "unit": "cm³",
     "metric": "좌측 해마 평균 부피 · Heuron AD",
-    "note": "FreeSurfer 3.60 · NeuroQuant 3.37, 같은 환자 [[1]]"
+    "note": "FreeSurfer 3.60 · NeuroQuant 3.37, 같은 환자 · 버전 미기재 [[1]]"
    },
    {
     "value": "188",
     "unit": "cm³",
     "metric": "좌측 대뇌피질 회백질 평균 부피",
-    "note": "FreeSurfer 214 · NeuroQuant 230, 같은 환자 [[1]]"
+    "note": "FreeSurfer 214 · NeuroQuant 230, 같은 환자 · 버전 미기재 [[1]]"
    }
   ],
   "ft": "제인 21-4995호 (2등급 인증) · Heuron AD (모델 AD-ADC01) · 동료심사 논문 1편(측정 일치도) · 진단 정확도 연구 미확인 · ICC (Intraclass Correlation Coefficient, 급내상관계수) · 확인 기준일 2026-12-18",
@@ -516,7 +516,7 @@
    "link": "iheuron.com"
   }
  ],
- "refs_note": "그래프는 논문 수치로 새로 그렸습니다(원문 CC BY 4.0). 제품 화면은 제조사 자료입니다. 확인 기준일 2026-12-18.",
+ "refs_note": "그래프는 논문 수치로 새로 그림(원문 CC BY 4.0). 제품 화면은 제조사 자료임. 확인 기준일 2026-12-18.",
  "notes": {
   "Brief": {
    "public": "안녕하세요. 오늘은 휴런의 Heuron AD를 소개해 드리겠습니다. 이 제품은 뇌 MRI를 자동으로 여러 영역으로 나누고, 영역별 부피와 피질 두께를 수치로 보여 줍니다. 기억 저하 환자 78명에서 연구용 분석 도구인 FreeSurfer와 비교했을 때, 해마 부피의 일치도는 왼쪽 0.842, 오른쪽 0.807이었습니다. 1에 가까울수록 두 도구의 값이 비슷하게 움직인다는 뜻입니다. 또 다른 상용 도구인 NeuroQuant와는 왼쪽 0.724, 오른쪽 0.621로 더 낮았습니다. 다만 확인한 논문은 이 일치도 연구 한 편이고, 진단 정확도를 본 연구는 아직 확인하지 못했습니다.",

@@ -211,7 +211,7 @@ class Brief:
 
     def s_how(self):
         h = self.d['how']
-        steps = ''.join(f'<li><b>{E(a)}</b><strong>{E(b)}</strong><span>{E(c)}</span></li>' for a, b, c in h['steps'])
+        steps = ''.join(f'<li><b>{E(a)}</b><strong>{E(b)}</strong><span>{self.t(E(c))}</span></li>' for a, b, c in h['steps'])
         outs = ''.join(f'<dt>{E(a)}</dt><dd>{self.t(b)}</dd>' for a, b in h['outputs'])
         why = f'<div class="flow-impact"><b>평가 필요성</b> · {self.t(h["why"])}</div>' if h.get('why') else ''
         return ('How it works', LABEL['How it works'], 'sl flow-page',
