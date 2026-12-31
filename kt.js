@@ -585,15 +585,18 @@ function ktPaperSummaryTab(btn,version){
 function ktPaperSummary(R,s,p,b,F,u,sec,dl){
  const current=ktPaperSummaryC(R,s,p,b,F,u,sec,dl);
  const d=(s.doi||'').toLowerCase();
- if(String(p.id)!=='854'||d!=='10.1016/s2589-7500(23)00153-x')return current;
+ const k=String(p.id)==='768'&&d==='10.3390/diagnostics13081430'?'768|id8:12008a34':String(p.id)+'|'+(d||'id8:'+(s.knowledge_ids?.study_id||'').slice(6,14));
+ const pilot=String(p.id)==='854'&&d==='10.1016/s2589-7500(23)00153-x';
+ const brief=window.KT_GPT_BRIEFS?.[k];
+ if(!pilot&&!brief)return current;
  if(!window.__ktPaperCompareHandler){
   window.__ktPaperCompareHandler=true;
   document.addEventListener('click',function(e){const btn=e.target.closest&&e.target.closest('[data-ps-tab]');if(btn)ktPaperSummaryTab(btn,btn.dataset.psTab);});
  }
- const tabs='<div class="ps-compare-bar"><div class="ps-compare-tabs" role="tablist" aria-label="논문 요약 버전"><button type="button" role="tab" aria-selected="false" data-ps-tab="c">C ver</button><button type="button" class="on" role="tab" aria-selected="true" data-ps-tab="gpt">GPT ver</button></div><span class="ps-compare-note">임시 비교 · 이 논문에만 적용</span></div>';
+ const tabs='<div class="ps-compare-bar"><div class="ps-compare-tabs" role="tablist" aria-label="논문 요약 버전"><button type="button" role="tab" aria-selected="false" data-ps-tab="c">C ver</button><button type="button" class="on" role="tab" aria-selected="true" data-ps-tab="gpt">GPT ver</button></div><span class="ps-compare-note">논문 원문 기반 독립 비교</span></div>';
  const style=`<style>
  .ps-compare-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:8px 0 12px;border-bottom:1px solid var(--line);margin-bottom:8px}.ps-compare-tabs{display:inline-flex;gap:4px;padding:3px;border:1px solid var(--line);border-radius:9px;background:var(--sec)}.ps-compare-tabs button{border:1px solid transparent;border-radius:7px;padding:7px 14px;background:transparent;color:var(--fg2);font:inherit;font-size:13px;font-weight:650;cursor:pointer}.ps-compare-tabs button.on{background:var(--card);border-color:var(--line);color:var(--fg);box-shadow:0 1px 3px rgba(0,0,0,.08)}.ps-compare-note{font-size:11.5px;color:var(--fg2)}.ps-compare [hidden]{display:none!important}</style>`;
- return '<div class="ps-compare">'+style+tabs+'<div data-ps-panel="c" hidden>'+current+'</div><div data-ps-panel="gpt">'+ktPaperSummaryGPT(s)+'</div></div>';
+ return '<div class="ps-compare">'+style+tabs+'<div data-ps-panel="c" hidden>'+current+'</div><div data-ps-panel="gpt">'+(pilot?ktPaperSummaryGPT(s):ktGptBrief(s,brief))+'</div></div>';
 }
 function ktPaperSummaryGPT(s){
  const tip=(label,desc)=>`<abbr class="g-eb-tip gl" tabindex="0" data-tip-t="${esc(label)}" data-tip="${esc(desc)}" title="${esc(desc)}">${esc(label)}</abbr>`;
@@ -749,7 +752,7 @@ function ktRev(s,p,B,F){
  const pdFigList=String(p.id)==='820'&&['10.1186/s41747-026-00832-w','10.3348/kjr.2025.0208'].includes(d)?f?.figs?.filter(g=>g.label):f?.figs;
  const figs=pdFigList?.length?`<div class="rv2f">${pdFigList.map((g,i)=>`<figure${i>3?' hidden':''}><button type="button" class="kt-fig-zoom" aria-label="그림 확대 보기" title="클릭하여 확대" style="display:block;width:100%;padding:0;border:0;background:transparent;cursor:zoom-in"><img src="${esc(g.img)}" alt="${esc((g.label||'')+' '+(g.title||''))}" loading="lazy"></button><figcaption><b>${esc(g.label||'')}</b> ${ktPdFigureNote(d,p,g.label)?`<p style="margin:6px 0;line-height:1.55">${esc(ktPdFigureNote(d,p,g.label))}</p>`:esc(g.title||'')}${!ktPdFigureNote(d,p,g.label)&&g.caption&&g.caption!==g.title?`<small>${esc(g.caption)}</small>`:''}</figcaption></figure>`).join('')}</div>${pdFigList.length>4?`<button type="button" class="evx" onclick="this.previousElementSibling.querySelectorAll('figure[hidden]').forEach(x=>x.hidden=false);this.remove()">그림 ${pdFigList.length-4}개 더 보기</button>`:''}<p class="rvs">출처: ${esc(f.cite||'')} · ${esc(String(f.license_xml||f.license||'라이선스 원문 확인').toUpperCase())} · <a href="${esc(f.url)}" target="_blank" rel="noopener">${esc(f.source||'Europe PMC')} 원문 ↗</a> · 원문 그림을 변경 없이 표시</p>`
   :(()=>{const k=d||('id8:'+(s.knowledge_ids?.study_id||'').slice(6,14)),X=F.redraw?.[p.id+'|'+k]||F.redraw?.[k];return X?.charts?.length?`${X.img?`<figure class="rv2o"><button type="button" class="kt-fig-zoom" aria-label="그림 확대 보기" title="클릭하여 확대" style="display:block;width:100%;padding:0;border:0;background:transparent;cursor:zoom-in"><img src="${esc(X.img)}" alt="${esc(X.img_alt||'')}" loading="lazy" onerror="this.closest('figure').remove()"></button><figcaption>${esc(X.img_cap||'')}</figcaption></figure>`:''}<div class="rv2c">${X.charts.map(chart=>renderEvidenceChart(chart,esc)).join('')}</div><p class="rvs">원문 그림 아님 · ${esc(({'초록':'논문 초록'})[X.src||'초록']||X.src)} 수치로 새로 그림${X.why?` · ${esc(X.why)}`:''}${(X.orig||u)?` · <a href="${esc(X.orig||(f?.pmcid?`https://europepmc.org/article/PMC/${f.pmcid}`:u))}" target="_blank" rel="noopener">${esc(X.orig_label||'원문 그림 보기')} ↗</a>`:''}</p>`:''})()||(u?`<p class="ius">원문 그림은 공개 라이선스 본문이 없어 원문에서 확인 · <a href="${esc(f?.pmcid?`https://europepmc.org/article/PMC/${f.pmcid}`:u)}" target="_blank" rel="noopener">원문 그림 보기 ↗</a></p>`:'');
- const R=F.summary?.[p.id+'|'+(d||'id8:'+(s.knowledge_ids?.study_id||'').slice(6,14))]; if(R)return ktPaperSummary(R,s,p,b,F,u,sec,dl);
+ const R=F.summary?.[p.id+'|'+(d||'id8:'+(s.knowledge_ids?.study_id||'').slice(6,14))]||(String(p.id)==='768'&&d==='10.3390/diagnostics13081430'?F.summary?.['768|id8:12008a34']:null); if(R)return ktPaperSummary(R,s,p,b,F,u,sec,dl);
  const featured=ktPdReview(d,p,sec,dl,figs,s,b,f); if(featured)return featured;
  const H=s.hta?`신의료기술평가보고서 ${esc(s.hta.no)} ${esc(s.hta.page)}쪽`:'';
  return `<p class="rv2m">${[[s.venue,s.year].filter(Boolean).join(' '),ktSourceLabel(s),ktDesign(s)].filter(Boolean).map(x=>ktText(x)).join(' · ')}${ktWos(s)}</p>
