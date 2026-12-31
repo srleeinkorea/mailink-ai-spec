@@ -459,7 +459,7 @@ function ktResTable(t){
  return `<h5 class="rt-t">${esc(t.t)}</h5><div class="rt-w" tabindex="0" role="region" aria-label="${esc(t.t)}"><table class="rt"><thead><tr>${t.head.map(h=>`<th scope="col">${esc(h)}</th>`).join('')}</tr></thead><tbody>${t.rows.map(([l,s,...C])=>`<tr><th scope="row">${esc(l)}${s?`<small>${esc(s)}</small>`:''}</th>${C.map((c,i)=>`<td data-l="${esc(t.head[i+1])}">${cell(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div><p class="rvs">출처: ${esc(t.src)} · 소수점 첫째 자리로 반올림해 표시 값의 차이와 0.1%p 다를 수 있음 · CI (Confidence Interval, 신뢰구간)</p>`;
 }
 /* 논문 요약 모달 (index.html openRev에서 호출). 비어 있는 항목은 표시하지 않는다. */
-let KT_FIG=null;function ktFigs(){const j=u=>fetch(u).then(r=>r.ok?r.json():{works:{}}).catch(()=>({works:{}}));return KT_FIG||(KT_FIG=Promise.all([j('data/figures.json?v=20261228-s3'),j('data/figure_redraw.json?v=20261230-pl'),j('data/paper_summary.json?v=20261231-cver6')]).then(([a,b,c])=>({...a,redraw:b.works||{},redraw_asof:b.asof,summary:c.works||{}})));}
+let KT_FIG=null;function ktFigs(){const j=u=>fetch(u).then(r=>r.ok?r.json():{works:{}}).catch(()=>({works:{}}));return KT_FIG||(KT_FIG=Promise.all([j('data/figures.json?v=20261228-s3'),j('data/figure_redraw.json?v=20261230-pl'),j('data/paper_summary.json?v=20261231-cver8')]).then(([a,b,c])=>({...a,redraw:b.works||{},redraw_asof:b.asof,summary:c.works||{}})));}
 /* 원문 그림을 쓸 수 없는 논문: 논문 공개 수치로 새로 그린 도표 (data/figure_redraw.json) */
 
 /* Heuron PD featured papers only. Source-specific interpretations for the Evidence tab review dialog. */
@@ -549,7 +549,7 @@ function ktPaperSummary7(R,s,li,paras,table,fig,sec,src){
  const blk=b=>b.fold?`<details class="psfold"><summary>${esc(b.fold)}</summary><div class="psfoldb">${blocks(b.blocks)}</div></details>`:b.bul?`${b.t?`<h5 class="psbh">${esc(b.t)}</h5>`:''}<ul class="psbul">${b.bul.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:b.p?paras([b.p]):b.list?li(b.list):b.fig?fig(b.fig):b.forest?`${b.t?`<h5>${esc(b.t)}</h5>`:''}${ktForest(b.forest)}${b.src?`<p class="rvs">원문 그림 아님 · ${esc(b.src)}</p>`:''}`:b.head?table(b)+(b.note?`<p class="rvs">${esc(b.note)}</p>`:''):'';
  const story=R.findings?.length?R.findings.map((f,i)=>`<div class="psfd"><h5 class="psfh"><i>결과 ${String(i+1).padStart(2,"0")}</i>${esc(f.h)}</h5>${blocks(f.blocks)}</div>`).join(''):'';
  const nh=(n,x)=>`<i class="psn">0${n}</i>${x}`;
- const key=R.key?.length?`<div class="pskey"><b>Key message</b><ul>${R.key.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`:'';
+ const key=R.key?.length?`<div class="pskey"><b>Key message</b><ul>${R.key.map(x=>x.text?`<li class="pskr"><b>${esc(x.label)}</b><div><p>${esc(x.text)}</p><p class="pskc"><span>임상적 해석</span>${esc(x.clin)}</p></div></li>`:`<li>${esc(x)}</li>`).join('')}</ul></div>`:'';
  return `<div class="ps ps7${story?' ps7n':''}"><p class="rv2m">${ktSourceLabel(s)} · ${ktText(ktDesign(s))}${ktWos(s)}</p><h3 class="rv2k">${esc(R.title)}</h3>${key}
  ${sec(story?nh(1,'연구 개요'):'1. 연구 개요',t(paras(R.overview||[])))}
  ${story?sec(nh(2,'연구 방법'),(R.design?ktFlowSvg(R.design):'')+(R.matrix?ktMatrix(R.matrix):'')+t(blocks(R.mblocks)))+sec(nh(3,'주요 결과'),t(story))+sec(nh(4,'임상적 의미 및 한계'),t(blocks(R.cblocks)))+src.replace('<h4>출처</h4>','<h4>'+nh(5,'출처')+'</h4>')+'</div>':''}`+(story?'':`
