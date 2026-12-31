@@ -52,7 +52,9 @@ const assert=require('node:assert/strict');
   await page.evaluate(()=>document.querySelector('#gpt-render-qa')?.remove());
   await page.goto('http://127.0.0.1:8765/#/p/854',{waitUntil:'domcontentloaded'});
   await page.waitForFunction(()=>typeof ktRev==='function');
-  const workflow=await page.evaluate(async map=>{
+  for(const mode of ['light','dark']){
+  const workflow=await page.evaluate(async ({map,mode})=>{
+    document.documentElement.setAttribute('data-theme',mode);
     const p=await fetch('products.json').then(r=>r.json());const F=await ktFigs();const B={works:{}};const issues=[];let count=0;
     const all=[...Object.keys(window.KT_GPT_BRIEFS),'854|10.1016/s2589-7500(23)00153-x'];
     for(const k of all){
@@ -65,7 +67,11 @@ const assert=require('node:assert/strict');
       count++;root.remove();
     }
     return {pass:!issues.length,count,issues};
-  },map);console.log('C↔GPT tabs: '+JSON.stringify(workflow));if(!workflow.pass)errors.push(workflow);
+  },{map,mode});
+  assert.equal(workflow.count,126,'Expected all 126 published papers');
+  log.push({viewport:w,mode,tabs:workflow});
+  console.log('C↔GPT tabs: '+JSON.stringify({viewport:w,mode,...workflow}));if(!workflow.pass)errors.push(workflow);
+  }
   await page.close();
  }
  await browser.close();fs.writeFileSync('qa-output/result.json',JSON.stringify({log,errors},null,2));if(errors.length){console.error(errors);process.exitCode=1}
