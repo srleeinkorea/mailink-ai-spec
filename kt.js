@@ -459,7 +459,7 @@ function ktResTable(t){
  return `<h5 class="rt-t">${esc(t.t)}</h5><div class="rt-w" tabindex="0" role="region" aria-label="${esc(t.t)}"><table class="rt"><thead><tr>${t.head.map(h=>`<th scope="col">${esc(h)}</th>`).join('')}</tr></thead><tbody>${t.rows.map(([l,s,...C])=>`<tr><th scope="row">${esc(l)}${s?`<small>${esc(s)}</small>`:''}</th>${C.map((c,i)=>`<td data-l="${esc(t.head[i+1])}">${cell(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div><p class="rvs">출처: ${esc(t.src)} · 소수점 첫째 자리로 반올림해 표시 값의 차이와 0.1%p 다를 수 있음 · CI (Confidence Interval, 신뢰구간)</p>`;
 }
 /* 논문 요약 모달 (index.html openRev에서 호출). 비어 있는 항목은 표시하지 않는다. */
-let KT_FIG=null;function ktFigs(){const j=u=>fetch(u).then(r=>r.ok?r.json():{works:{}}).catch(()=>({works:{}}));return KT_FIG||(KT_FIG=Promise.all([j('data/figures.json?v=20261228-s3'),j('data/figure_redraw.json?v=20261230-pl'),j('data/paper_summary.json?v=20261231-cver3')]).then(([a,b,c])=>({...a,redraw:b.works||{},redraw_asof:b.asof,summary:c.works||{}})));}
+let KT_FIG=null;function ktFigs(){const j=u=>fetch(u).then(r=>r.ok?r.json():{works:{}}).catch(()=>({works:{}}));return KT_FIG||(KT_FIG=Promise.all([j('data/figures.json?v=20261228-s3'),j('data/figure_redraw.json?v=20261230-pl'),j('data/paper_summary.json?v=20261231-cver5')]).then(([a,b,c])=>({...a,redraw:b.works||{},redraw_asof:b.asof,summary:c.works||{}})));}
 /* 원문 그림을 쓸 수 없는 논문: 논문 공개 수치로 새로 그린 도표 (data/figure_redraw.json) */
 
 /* Heuron PD featured papers only. Source-specific interpretations for the Evidence tab review dialog. */
@@ -516,8 +516,9 @@ function ktForest(c){
 }
 function ktTips(html,T){
  if(!T?.length)return html;const used=ktTips.used;
- for(const [k,v] of T){if(used.has(k))continue;const e=esc(k),i=html.indexOf(e);if(i<0)continue;
-  const j=html.lastIndexOf('<',i),g=html.lastIndexOf('>',i);if(j>g||html.lastIndexOf('<svg',i)>html.lastIndexOf('</svg>',i))continue;
+ for(const [k,v] of T){if(used.has(k))continue;const e=esc(k);let i=html.indexOf(e);
+  while(i>=0&&(html.lastIndexOf('<',i)>html.lastIndexOf('>',i)||html.lastIndexOf('<svg',i)>html.lastIndexOf('</svg>',i)))i=html.indexOf(e,i+1);
+  if(i<0)continue;
   html=html.slice(0,i)+`<span class="pstip" tabindex="0" role="button" aria-label="${e}: ${esc(v)}">${e}<span class="pstip-b" role="tooltip">${esc(v)}</span></span>`+html.slice(i+e.length);used.add(k);}
  return html;
 }
@@ -544,15 +545,18 @@ function ktPaperSummary7(R,s,li,paras,table,fig,sec,src){
  ktTips.used=new Set();const t=h=>ktTips(h,R.terms);
  const flow=R.flow?.length?`<ol class="psflow">${R.flow.map(([k,v])=>`<li><b>${esc(k)}</b> ${esc(v)}</li>`).join('')}</ol>`:'';
  const res=(R.results||[]).map(b=>b.forest?`${b.t?`<h5>${esc(b.t)}</h5>`:''}${ktForest(b.forest)}${b.src?`<p class="rvs">원문 그림 아님 · ${esc(b.src)}</p>`:''}`:table(b)+(b.note?`<p class="rvs">${esc(b.note)}</p>`:'')).join('');
+ const blk=b=>b.p?paras([b.p]):b.list?li(b.list):b.fig?fig(b.fig):b.forest?`${b.t?`<h5>${esc(b.t)}</h5>`:''}${ktForest(b.forest)}${b.src?`<p class="rvs">원문 그림 아님 · ${esc(b.src)}</p>`:''}`:b.head?table(b)+(b.note?`<p class="rvs">${esc(b.note)}</p>`:''):'';
+ const story=R.findings?.length?R.findings.map((f,i)=>`<div class="psfd"><h5 class="psfh"><i>${i+1}</i>${esc(f.h)}</h5>${f.blocks.map(b=>`<div class="psbk">${blk(b)}</div>`).join('')}</div>`).join(''):'';
  const key=R.key?.length?`<div class="pskey"><b>핵심</b><ul>${R.key.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`:'';
  return `<div class="ps ps7"><p class="rv2m">${ktSourceLabel(s)} · ${ktText(ktDesign(s))}${ktWos(s)}</p><h3 class="rv2k">${esc(R.title)}</h3>${key}
  ${sec('1. 연구 개요',t(paras(R.overview||[])))}
+ ${story?sec('2. 연구 방법',(R.design?ktFlowSvg(R.design):'')+(R.matrix?ktMatrix(R.matrix):'')+t((R.mfig?fig(R.mfig):'')+li(R.methods)))+sec('3. 주요 결과와 해설',t(story))+sec('4. 임상적 의미 및 한계',t(paras(R.meaning||[])+(R.limits?.length?li(R.limits):'')))+src.replace('<h4>출처</h4>','<h4>5. 출처</h4>')+'</div>':''}`+(story?'':`
  ${sec('2. 연구 방법',(R.design?ktFlowSvg(R.design):'')+(R.matrix?ktMatrix(R.matrix):'')+t(li(R.methods)+flow))}
  ${sec('3. 주요 결과',t(res+(R.points?.length?li(R.points):'')))}
  ${sec('4. 결과 해설',t(paras(R.interp||[])))}
- ${sec('5. 그림·표 해설',t(R.figs.map(fig).join('')))}
+ ${sec('5. 그림·표 해설',t((R.figs||[]).map(fig).join('')))}
  ${sec('6. 임상적 의미 및 한계',t(paras(R.meaning||[])+(R.limits?.length?li(R.limits):'')))}
- ${src.replace('<h4>출처</h4>','<h4>7. 출처</h4>')}</div>`;
+ ${src.replace('<h4>출처</h4>','<h4>7. 출처</h4>')}</div>`);
 }
 function ktPaperSummaryC(R,s,p,b,F,u,sec,dl){
  const seven=!!R.methods,ref=h=>seven?h.replace(/\s*\(((?:pp?\.|Table|Fig\.)[^()]*)\)(\.?)$/,'$2 <span class="psref">$1</span>'):h;

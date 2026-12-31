@@ -295,3 +295,12 @@
 .psref{margin-left:2px;font-size:12.5px;color:var(--fg2);white-space:nowrap}
 @media(max-width:640px){.ps7 .psl li{grid-template-columns:1fr;row-gap:2px}}
 #revM .ps7 .pst table{font-size:13.5px}#revM .ps7 .pst tbody th,#revM .ps7 .pst td{white-space:nowrap}#revM .ps7 .pst th,#revM .ps7 .pst td{padding:8px 8px}
+/* 7개 섹션 요약: 결과를 주제별 묶음으로 (2026-12-31) */
+.ps7 .psfd+.psfd{margin-top:36px;padding-top:30px;border-top:1px solid var(--line)}
+#revM .ps7 .psfh{display:flex;align-items:baseline;gap:10px;margin:0 0 12px;font-size:16.5px;line-height:1.5;color:var(--fg)}
+.ps7 .psfh i{flex:none;display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--pri);color:#fff;font-size:12.5px;font-style:normal;font-weight:700;transform:translateY(-1px)}
+.ps7 .psbk+.psbk{margin-top:18px}
+#revM .ps7 .psbk .psl{margin-top:0}
+#revM .ps7 .psbk .psf{padding-top:0}
+#revM .ps7 .psmx+.psf{margin-top:22px}
+#revM .ps7 .psf+.psl{margin-top:22px}
