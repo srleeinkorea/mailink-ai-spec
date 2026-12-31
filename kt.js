@@ -203,7 +203,7 @@ function ktClinicalDocs(p){
 function ktNoReimb(p){const t=p.regulatory.reimb?.type||'';return /해당 없음/.test(t)?'해당 없음':!t||/미확인/.test(t)?'미확인':'';}
 function ktAccess(p){
  const r=p.regulatory,b=r.reimb||{},g=b.gongpyo||{},none=ktNoReimb(p);
- return `<div class="kt-reg-badges">${ktBadges(p)}</div>${kv([['식약처 구분',r.kr_status],['식약처 등급·번호',r.mfds||'확인 필요'],['식약처 제출문서·공개자료',(/비해당/.test(r.kr_status||'')?'의료기기 비해당':mfdsDocuments(p))+(p.evidence.clinical_documents?.length?`<a href="#" data-jump="clinical">제출 임상자료 공개 요약 ${p.evidence.clinical_documents.length}건 · 주요 결과·원문 →</a>`:''),1],['CE',regulatoryHtml(r,'ce')||'확인 필요',1],['FDA',regulatoryHtml(r,'fda')||'확인 필요',1],...(none?[['기타 해외 등록',r.overseas||r.other]]:[])])}
+ return `<div class="kt-reg-badges">${ktBadges(p)}</div>${kv([['식약처 구분',r.kr_status],['식약처 등급·번호',r.mfds||'확인 필요'],['식약처 제출문서·공개자료',(/비해당/.test(r.kr_status||'')?'의료기기 비해당':ktFoldH('식약처 공개 문서 · 항목별 보기',mfdsDocuments(p)))+(p.evidence.clinical_documents?.length?`<a href="#" data-jump="clinical">제출 임상자료 공개 요약 ${p.evidence.clinical_documents.length}건 · 주요 결과·원문 →</a>`:''),1],['CE',ktRegFold(regulatoryHtml(r,'ce'))||'확인 필요',1],['FDA',ktRegFold(regulatoryHtml(r,'fda'))||'확인 필요',1],...(none?[['기타 해외 등록',r.overseas||r.other]]:[])])}
  <h3>급여·사용 조건</h3>${none?kv([['급여 구분',`<span>${none}</span>`,1]]):`${kv([['급여 구분',b.type||'확인 필요'],['사용기간',b.period||(/해당 없음/.test(b.type||'')?'해당 없음':'확인 필요')],['가격',hiraPriceHtml(b.price)||'확인 필요',1]])}
  <details class="kt-fold"><summary>고시 전문·사용대상·평가보고서</summary>${kv([['고시번호',b.notice||r.hta_report?.notice||'확인 필요'],['고시 참고',b.note],...Object.entries(g).map(([k,v])=>{const t=Array.isArray(v)?v.join('\n'):v;return [k,typeof t==='string'?esc(t).replace(/\n/g,'<br>'):t,typeof t==='string']})])}${r.hta_report||b.pdf||b.url?`<div class="kt-docrow">${r.hta_report?htaBtn(r.hta_report,p,'신의료기술평가보고서 전체 보기'):''}${b.pdf?`<button class="pdfb" type="button" data-pdf="${esc(b.pdf)}#page=${b.page||1}" data-pdft="${esc(p.product)} · 고시·평가결과">고시·평가결과 원문 보기</button>`:''}${b.url?`<a href="${esc(b.url)}" target="_blank" rel="noopener">공식 출처 ↗</a>`:''}</div>`:''}${kv([['허가 확인 메모',[r.reg_note,r.fda_note].filter(has).join(' · ')],['기타 해외 등록',r.overseas||r.other],['출시 시기',p.market?.on_market_since]])}</details>`}`;
 }
@@ -220,7 +220,7 @@ function ktEvidence(p){
   ['ev-docs','허가 임상자료','',ktClinicalDocs(p).replace('<h4>임상시험 결과·제출 임상자료</h4>','')],
   S.length?['ev-all','전체 논문',`${S.length}편 · ${[['META','메타분석'],['RCT','RCT'],['PRO','전향적'],['RET','후향적']].map(([k,t])=>[t,S.filter(s=>s.design_type===k).length]).filter(x=>x[1]).map(([t,n])=>t+' '+n).join(' · ')} · 대표 논문·독립 검증·설계·표본 순`,ktPaperList(p)]:null,
   etc?['ev-etc','기타 자료','',etc]:null
- ].filter(Boolean);
+ ].filter(Boolean).sort((a,b)=>(b[0]==='ev-top')-(a[0]==='ev-top'));
  return sec.map(([id,t,sub,html,extra])=>`<div class="evs" id="${id}"><h3 class="evh">${t}${sub?`<small>${sub}</small>`:''}${extra||''}</h3>${html}</div>`).join('');
 }
 /* 논문별 Key message: data/paper_notes.txt → paper_notes.js */
@@ -277,7 +277,7 @@ function ktAside(p){
  const perf=r1.length?`<div class="asv"><b>${r1.map(t=>`${esc(t.k)} ${esc(t.v)}`).join(' · ')}</b></div>${ref?`<small class="asr">${ktText(ref.t)} · ${ktText(ref.src)}</small>`:''}${km?`<small class="asr">의미: ${esc(km)}</small>`:''}`:`<b>${l==='E'?'공개 성능 수치 미확인':ktText(p.evidence.headline||'공개 성능 수치 미확인')}</b>`;
  const oth=[...T.filter(t=>t.r>1).map(t=>({v:`${t.k} ${t.v}`,d:f.refs?.[t.r-1]?.t||'',src:f.refs?.[t.r-1]?.src||''})),...(f.more||[]).map(m=>{const i=m.t.indexOf(': ');return i>0?{v:m.t.slice(i+2),d:m.t.slice(0,i),src:m.src}:{v:m.t,d:'',src:m.src}})].slice(0,4);
  const othH=oth.length?`<dt>연구별 성능</dt><dd>${oth.map(o=>`<div class="asv"><b>${ktText(o.v)}</b><small>${[o.d,o.src].filter(Boolean).map(ktText).join(' · ')}</small></div>`).join('')}</dd>`:'';
- return `<div class="pc ktas"><div class="rt">${cardRt(p)}</div></div>${adPending(p)?'':'<a href="#" class="asm" data-jump="ev">Evidence에서 전체 근거 →</a>'}`;
+ return `<div class="pc ktas"><div class="rt">${cardRt(p)}</div></div>${adPending(p)?'':`<p class="asg"><b>근거 수준 ${l}</b>${esc(KT_LVS[l]||'')}</p>`}${adPending(p)?'':'<a href="#" class="asm" data-jump="ev">Evidence에서 전체 근거 →</a>'}`;
 }
 const ktLinks=g=>{const L=[['회사소개',g.company_url],['제품소개',g.product_url]].filter(x=>x[1]);return L.length?`<nav class="kt-links" aria-label="공식 사이트">${L.map(([t,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${t} <span aria-hidden="true">↗</span></a>`).join('')}</nav>`:''};
 /* 사이트에서 추가한 제품은 전용 브리프가 만들어진 뒤에만 브리프 버튼을 보인다. */
@@ -286,9 +286,10 @@ function detail(p){
  CURP=p;const g=p.general,t=p.technical,e=p.evidence,l=lvOf(p),f=t.perf||{},tiles=f.tiles||[];
  const coreMetric=M(p).auroc_display?'AUROC '+M(p).auroc_display:tiles[0]?tiles[0].k+' '+tiles[0].v:'';
  const headline=l==='E'?`성능 근거 미확인 · 참고자료 ${ktOther(p).length}건`:(tiles.length?`${coreMetric} · ${(f.refs?.[0]?.t||'대상 확인 필요').split('(')[0]} · ${f.refs?.[0]?.src||'기준 확인 필요'}`:e.headline||'핵심 결과 확인 필요');
- const sections=[['tech','Spec',ktSpec(p)],['access','인증·급여',adPending(p)?(p.added.auto||p.added.ledger_no?auAccess(p):AD_TODO):ktAccess(p)],['ev','Evidence',adPending(p)?(p.added.auto?auEvidence(p):AD_TODO):ktEvidence(p)],...(p.vendor_claims?.claims?.length?[['vendor','제조사 기재 확인',ktVendorClaims(p)]]:[]),['src','출처',srcTable(srcList(p,e.studies||[]))+(adPending(p)?'':ktPending(p))]];
- app.innerHTML=`<div class="wrap kt-detail"><div class="crumb"><a href="#/">마이링크 연동 AI</a> / ${esc(p.product)}</div><section class="kt-intro" id="s-intro"><div class="dh"><div><span class="ius">${p.category===AD_UNKNOWN?'임상 분야 확인 필요':esc(p.category)}</span><h1>${esc(p.product)}</h1>${p.aka?`<p class="ius" title="식약처 허가 제품명으로 표기합니다">식약처 허가 제품명 · 이전 표기 ${esc(p.aka)}</p>`:''}<div class="co">${vLink(p.vendor)}</div><p class="psl">${ktGp(g.summary_line||g.task||'제품 설명 확인 필요')}</p>${ktLinks(g)}<dl class="psum"><dt>입력</dt><dd>${ktText(g.input_data||'확인 필요')}</dd><dt>${ktOutputLabel(p)}</dt><dd>${ktPdOutput(p,true)}</dd></dl></div><aside class="evbox compact-evidence">${ktAside(p)}${ktHasBrief(p)?`<button type="button" class="dkb2" data-deck="${esc(p.id)}">외부 발표용</button><button type="button" class="dkb2 int" data-deck="${esc(p.id)}i">내부 발표용</button>`:''}</aside></div>${adBanner(p)}${productGallery(p)||'<p>제품 화면 확인 필요</p>'}</section>
+ const sections=[['tech','Spec',ktSpec(p)],['ev','Evidence',adPending(p)?(p.added.auto?auEvidence(p):AD_TODO):ktEvidence(p)],['access','인증·급여',adPending(p)?(p.added.auto||p.added.ledger_no?auAccess(p):AD_TODO):ktAccess(p)],...(p.vendor_claims?.claims?.length?[['vendor','제조사 기재 확인',ktVendorClaims(p)]]:[]),['src','출처',ktSrcFold(srcList(p,e.studies||[]))+(adPending(p)?'':ktPending(p))]];
+ app.innerHTML=`<div class="wrap kt-detail"><div class="crumb"><a href="#/">마이링크 연동 AI</a> / ${esc(p.product)}</div><section class="kt-intro" id="s-intro"><div class="dh"><div><span class="ius">${p.category===AD_UNKNOWN?'임상 분야 확인 필요':esc(p.category)}</span><h1>${esc(p.product)}</h1>${p.aka?`<p class="ius" title="식약처 허가 제품명으로 표기합니다">식약처 허가 제품명 · 이전 표기 ${esc(p.aka)}</p>`:''}<div class="co">${vLink(p.vendor)}</div><p class="psl">${ktGp(g.summary_line||g.task||'제품 설명 확인 필요')}</p>${ktLinks(g)}<dl class="psum"><dt>입력</dt><dd>${ktText(g.input_data||'확인 필요')}</dd><dt>${ktOutputLabel(p)}</dt><dd>${ktPdOutput(p,true)}</dd></dl>${ktIntroSay(p)}</div><aside class="evbox compact-evidence">${ktAside(p)}${ktHasBrief(p)?`<button type="button" class="dkb2" data-deck="${esc(p.id)}">외부 발표용</button><button type="button" class="dkb2 int" data-deck="${esc(p.id)}i">내부 발표용</button>`:''}</aside></div>${adBanner(p)}${productGallery(p)||'<p>제품 화면 확인 필요</p>'}</section>
  <nav class="tabs" id="tabs"><a href="#" data-jump="intro">제품 소개</a>${sections.map(([k,title])=>`<a href="#" data-jump="${k}">${title}</a>`).join('')}</nav>${sections.map(([k,title,html])=>`<section class="ds" id="s-${k}"><h2>${title}</h2>${html}</section>`).join('')}<p><a href="#/">← 목록으로</a></p></div>`;
+ ktGloss(app.querySelector('.kt-detail'));
  const ss=[...document.querySelectorAll('.kt-intro,.kt-detail>.ds,.kt-detail .ds')],links=[...document.querySelectorAll('#tabs a')];
  const io=new IntersectionObserver(entries=>entries.forEach(x=>{if(x.isIntersecting)links.forEach(a=>a.classList.toggle('on','s-'+a.dataset.jump===x.target.id))}),{rootMargin:'-60px 0px -65% 0px'});ss.forEach(x=>io.observe(x));
 }
@@ -459,7 +460,7 @@ function ktResTable(t){
  return `<h5 class="rt-t">${esc(t.t)}</h5><div class="rt-w" tabindex="0" role="region" aria-label="${esc(t.t)}"><table class="rt"><thead><tr>${t.head.map(h=>`<th scope="col">${esc(h)}</th>`).join('')}</tr></thead><tbody>${t.rows.map(([l,s,...C])=>`<tr><th scope="row">${esc(l)}${s?`<small>${esc(s)}</small>`:''}</th>${C.map((c,i)=>`<td data-l="${esc(t.head[i+1])}">${cell(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div><p class="rvs">출처: ${esc(t.src)} · 소수점 첫째 자리로 반올림해 표시 값의 차이와 0.1%p 다를 수 있음 · CI (Confidence Interval, 신뢰구간)</p>`;
 }
 /* 논문 요약 모달 (index.html openRev에서 호출). 비어 있는 항목은 표시하지 않는다. */
-let KT_FIG=null;function ktFigs(){const j=u=>fetch(u).then(r=>r.ok?r.json():{works:{}}).catch(()=>({works:{}}));return KT_FIG||(KT_FIG=Promise.all([j('data/figures.json?v=20261228-s3'),j('data/figure_redraw.json?v=20261230-pl'),j('data/paper_summary.json?v=20261231-cver17')]).then(([a,b,c])=>({...a,redraw:b.works||{},redraw_asof:b.asof,summary:c.works||{}})));}
+let KT_FIG=null;function ktFigs(){const j=u=>fetch(u).then(r=>r.ok?r.json():{works:{}}).catch(()=>({works:{}}));return KT_FIG||(KT_FIG=Promise.all([j('data/figures.json?v=20261228-s3'),j('data/figure_redraw.json?v=20261230-pl'),j('data/paper_summary.json?v=20261231-cver18')]).then(([a,b,c])=>({...a,redraw:b.works||{},redraw_asof:b.asof,summary:c.works||{}})));}
 /* 원문 그림을 쓸 수 없는 논문: 논문 공개 수치로 새로 그린 도표 (data/figure_redraw.json) */
 
 /* Heuron PD featured papers only. Source-specific interpretations for the Evidence tab review dialog. */
@@ -692,7 +693,7 @@ function ktPaperSummaryGPT(s){
  <p class="g-eb-meta">ScreenTrustCAD · The Lancet Digital Health · 2023;5:e703–e711 ${ktWos(s)}</p>
  <h3>스웨덴 유방암 검진에서 전문의 1명과 AI 조합의 암 검출 비열등성 확인</h3>
  <p class="g-eb-sub">전향적 인구 기반 동일 대상 판독자 비교 연구 · 비열등성 설계 · 단일기관</p>
- <div class="g-eb-takeaway"><b>핵심 결론</b> · 스웨덴 유방암 검진의 표준인 전문의 2명 독립 판독 대비 전문의 1명과 AI 조합의 암 검출 비열등성 확인. 초기 이상 판정 증가와 추가검사 목적 재소환 감소를 동반한 결과</div>
+ <div class="g-eb-takeaway"><b>핵심 결론</b> · 스웨덴 유방암 검진의 표준인 전문의 2명 독립 판독 대비 전문의 1명과 AI 조합의 암 검출 비열등성 확인. 초기 이상 판정 증가와 추가검사 목적 소환 감소를 동반한 결과</div>
  </header>
  ${section('연구 목적 및 대상',`<p>스웨덴 국가 유방촬영 검진 지침에 따른 표준 판독 절차에서 전문의 1명을 AI로 대체할 가능성 평가. AI 단독 및 전문의 2명과 AI 조합을 포함한 네 가지 초기 판독 방식 비교</p>
  <div class="g-eb-grid">${card('검진 대상 연령','40–74세','정규 검진 참여 여성')}${card('판독 전문의','11명','경력 중앙값 17년')}${card('연구 기간','2021–2022','2021.04.01–2022.06.09')}</div>
@@ -704,7 +705,7 @@ function ktPaperSummaryGPT(s){
  <p class="g-eb-note">* 특별 감시 프로그램 참여 820명 및 연령 기준 외 211명. 출처: 원문 Figure 1, Table 1(정정본)</p>
  <div class="g-eb-meaning"><div class="g-eb-box"><h5>연구 기관</h5><p>스웨덴 스톡홀름 Capio Sankt Göran Hospital</p><small>Philips Microdose SI Universal 유방촬영 장비</small></div><div class="g-eb-box"><h5>AI 제품 및 판정 기준</h5><p>Lunit INSIGHT MMG v1.1.6 · 이상 점수 53.4</p><small>후향적 유방촬영 6,625건으로 기준 설정 후 연구 기간 중 고정</small></div></div>`)}
  ${section('판독 절차 및 비교 설계',`<h5>실제 연구에서 시행한 판독·진단 절차</h5>
- <div class="g-eb-flow"><div class="g-eb-step"><b>초기 독립 판독</b><span>전문의 2명 + AI</span><small>상호 판정 비공개</small></div><div class="g-eb-step"><b>하나라도 이상 판정</b><span>합의 판독 대상</span><small>모두 정상 시 결과 통보</small></div><div class="g-eb-step"><b>전문의 2명 합의 판독</b><span>AI 결과 확인 가능</span><small>추가검사 여부 결정</small></div><div class="g-eb-step"><b>재소환 및 추가검사</b><span>필요 시 조직검사</span><small>병리 결과로 확진</small></div></div>
+ <div class="g-eb-flow"><div class="g-eb-step"><b>초기 독립 판독</b><span>전문의 2명 + AI</span><small>상호 판정 비공개</small></div><div class="g-eb-step"><b>하나라도 이상 판정</b><span>합의 판독 대상</span><small>모두 정상 시 결과 통보</small></div><div class="g-eb-step"><b>전문의 2명 합의 판독</b><span>AI 결과 확인 가능</span><small>추가검사 여부 결정</small></div><div class="g-eb-step"><b>소환 및 추가검사</b><span>필요 시 조직검사</span><small>병리 결과로 확진</small></div></div>
  <h5>동일한 검진 영상에 대한 네 가지 초기 판독 조합</h5>
  <div class="g-eb-grid">${rows.map(readCard).join('')}</div>
  <p class="g-eb-note">MD1·MD2: 초기 판독 전문의 1·2. 초기 판독 참여 조합을 달리한 동일 대상 ${tip('paired-reader','동일한 검진 영상에 여러 판독자의 판정을 적용하여 대상자 차이에 따른 영향을 줄인 비교 설계')} 비교. 전문의 1명 조합에는 최초 판독 전문의(MD1) 사용. 네 개 독립 무작위 배정군 연구가 아닌 단일군 연구. AI 단독 역시 이후 합의 판독 및 임상 진단에 전문의 참여. MD2 판독 누락 124건(0.2%)은 사전 통계계획에 따라 AI 판정으로 대체</p>
@@ -716,18 +717,18 @@ function ktPaperSummaryGPT(s){
  <div class="g-eb-ci-legend"><span><i></i>비열등성 한계 0.85</span><span><i class="base"></i>표준 기준 1.00</span></div>
  <p class="g-eb-note">상대비: 각 판독 조합에서 검출한 암 수를 스웨덴 표준 판독의 250명으로 나눈 값. 출처: 원문 Table 2, Figure 2A · 수치 기반 자체 시각화</p></div>
  <ul><li><b>주 비교:</b> 전문의 1명 + AI 조합에서 표준 판독 대비 11명 추가 검출. 비열등성 확인(p&lt;0.0001); 원문 우월성 검정 p=0.017</li><li>AI 단독 및 전문의 2명 + AI 역시 비열등성 기준 충족(각 p&lt;0.0001). AI 단독의 우월성 미확인(p=0.73)</li><li>전문의 2명 + AI의 암 검출 우월성 확인(p&lt;0.0001). 다중 비교 보정 미실시로 해석 주의</li></ul>`)}
- ${section('판독 업무량 및 추가검사 부담',`<p>초기 이상 판정은 합의 판독 대상 규모, 재소환은 합의 판독 후 추가검사 대상으로 결정된 규모를 의미. 모두 동일한 분석 대상 55,581명 기준</p>
- <div class="g-eb-table-wrap" tabindex="0" role="region" aria-label="판독 조합별 이상 판정 재소환 및 조직검사 결과"><table><thead><tr><th scope="col">초기 판독 방식</th><th scope="col">이상 판정<br><small>합의 판독 대상</small></th><th scope="col">${tip('재소환','검진 결과 확인을 위해 추가 영상검사 등으로 다시 방문하도록 결정한 환자')}<br><small>합의 판독 후</small></th><th scope="col">조직검사</th></tr></thead>
+ ${section('판독 업무량 및 추가검사 부담',`<p>초기 이상 판정은 합의 판독 대상 규모, 소환은 합의 판독 후 추가검사 대상으로 결정된 규모를 의미. 모두 동일한 분석 대상 55,581명 기준</p>
+ <div class="g-eb-table-wrap" tabindex="0" role="region" aria-label="판독 조합별 이상 판정 소환 및 조직검사 결과"><table><thead><tr><th scope="col">초기 판독 방식</th><th scope="col">이상 판정<br><small>합의 판독 대상</small></th><th scope="col">${tip('소환','검진 결과 확인을 위해 추가 영상검사 등으로 다시 방문하도록 결정한 환자')}<br><small>합의 판독 후</small></th><th scope="col">조직검사</th></tr></thead>
  <tbody>${rows.map((r,i)=>`<tr ${i===1?'class="g-eb-primary"':''}><th scope="row">${r.name}</th>${cells(r)}</tr>`).join('')}</tbody></table></div>
  <h5 style="margin-top:15px">전문의 1명 + AI 적용 시의 운영상 변화</h5>
- <div class="g-eb-change">${card('초기 이상 판정','+21%','4,104명 대비 4,972명 · +868명')}${card('합의 후 재소환','−4%','1,629명 대비 1,556명 · −73명')}${card('조직검사','+4%','386명 대비 403명 · +17명')}</div>
- <p><b>해석:</b> 초기 의심 소견의 증가와 전문의 합의 판독 부담 확대. 반면 추가검사 목적 재소환 감소 및 암 검출 유지. 초기 판독 인력 절감 가능성과 합의 판독 업무량 변화의 동시 고려 필요</p>
+ <div class="g-eb-change">${card('초기 이상 판정','+21%','4,104명 대비 4,972명 · +868명')}${card('합의 후 소환','−4%','1,629명 대비 1,556명 · −73명')}${card('조직검사','+4%','386명 대비 403명 · +17명')}</div>
+ <p><b>해석:</b> 초기 의심 소견의 증가와 전문의 합의 판독 부담 확대. 반면 추가검사 목적 소환 감소 및 암 검출 유지. 초기 판독 인력 절감 가능성과 합의 판독 업무량 변화의 동시 고려 필요</p>
  <details><summary>암 미확진 여성의 단계별 판정 결과 및 상대비</summary>
  <p class="g-eb-note">아래 수치는 전체 판정 건수가 아닌 검진 발견 암 미확진 여성에 해당하는 건수. 음성 대상의 병리학적 질병 부재가 모두 확인된 것은 아니므로 절대 위양성률과 구분</p>
- <div class="g-eb-table-wrap" tabindex="0" role="region" aria-label="암 미확진 여성의 단계별 결과"><table><thead><tr><th>판독 방식</th><th>이상 판정</th><th>재소환</th><th>조직검사</th></tr></thead><tbody>${rows.map((r,i)=>`<tr ${i===1?'class="g-eb-primary"':''}><th scope="row">${r.name}</th>${r.noCancer.map((v,j)=>`<td><strong>${fmt(v)}</strong><small>${i===0?'기준':(v/rows[0].noCancer[j]).toFixed(2)+'배'}</small></td>`).join('')}</tr>`).join('')}</tbody></table></div>
- <p class="g-eb-note">주 비교군의 암 미확진 여성 이상 판정 상대비 1.22(95% CI 1.19–1.25), 재소환 상대비 0.94(0.92–0.96), 조직검사 상대비 1.04(0.99–1.10). 출처: 원문 Table 2, Figure 2B</p></details>
+ <div class="g-eb-table-wrap" tabindex="0" role="region" aria-label="암 미확진 여성의 단계별 결과"><table><thead><tr><th>판독 방식</th><th>이상 판정</th><th>소환</th><th>조직검사</th></tr></thead><tbody>${rows.map((r,i)=>`<tr ${i===1?'class="g-eb-primary"':''}><th scope="row">${r.name}</th>${r.noCancer.map((v,j)=>`<td><strong>${fmt(v)}</strong><small>${i===0?'기준':(v/rows[0].noCancer[j]).toFixed(2)+'배'}</small></td>`).join('')}</tr>`).join('')}</tbody></table></div>
+ <p class="g-eb-note">주 비교군의 암 미확진 여성 이상 판정 상대비 1.22(95% CI 1.19–1.25), 소환 상대비 0.94(0.92–0.96), 조직검사 상대비 1.04(0.99–1.10). 출처: 원문 Table 2, Figure 2B</p></details>
  <p class="g-eb-note">출처: 원문 Table 2 · 전체 대상 대비 비율 직접 환산·표시. 상대 변화율은 원문 보고값의 백분율 환산. 상대비는 원문 분석 설명과 실제 수치를 기준으로 비교 조합 ÷ 표준 조합으로 계산(표 각주 표기 방향과 상이)</p>`)}
- ${section('임상적 의미 및 적용 조건',`<div class="g-eb-meaning"><div class="g-eb-box"><h5>확인된 근거</h5><ul><li>실제 검진 절차에 AI를 독립 판독자로 포함한 전향적 평가</li><li>전문의 1명 + AI의 암 검출 비열등성</li><li>판독 조합에 따른 합의 판독·재소환·조직검사 부담의 차이</li></ul></div><div class="g-eb-box"><h5>임상 적용 시 고려사항</h5><ul><li>초기 전문의 판독 건수 절감 가능성 및 추가 합의 판독 업무량 평가</li><li>AI 결과를 검토하는 전문의 합의 판독 체계 유지</li><li>도입 전 현지 검진 절차·장비·대상군에 대한 검증 및 도입 후 성능 모니터링</li></ul></div></div>
+ ${section('임상적 의미 및 적용 조건',`<div class="g-eb-meaning"><div class="g-eb-box"><h5>확인된 근거</h5><ul><li>실제 검진 절차에 AI를 독립 판독자로 포함한 전향적 평가</li><li>전문의 1명 + AI의 암 검출 비열등성</li><li>판독 조합에 따른 합의 판독·소환·조직검사 부담의 차이</li></ul></div><div class="g-eb-box"><h5>임상 적용 시 고려사항</h5><ul><li>초기 전문의 판독 건수 절감 가능성 및 추가 합의 판독 업무량 평가</li><li>AI 결과를 검토하는 전문의 합의 판독 체계 유지</li><li>도입 전 현지 검진 절차·장비·대상군에 대한 검증 및 도입 후 성능 모니터링</li></ul></div></div>
  <h5 style="margin-top:15px">연구의 한계</h5><ul><li>단일기관·특정 유방촬영 장비·AI 버전에 한정된 결과로 타국 검진 환경으로 일반화 제한</li><li>${tip('검진 양성자 중심 검증 설계','추가 검사 대상자 위주로 조직검사를 시행하여 검진 음성자의 실제 암 여부를 일괄 확인하지 않은 설계')}: 절대 민감도·특이도·음성예측도 직접 산출 불가</li><li>단일군 동일 대상 비교 설계로 판독 조합별 ${tip('간격암','검진에서 발견되지 않고 다음 정기 검진 전 진단되는 암')} 발생률 비교 불가</li><li>실제 합의 판독 과정에서는 모든 AI 정보 확인 가능. 네 가지 판독 조합별 독립적인 후속 진료 절차 재현 아님</li><li>유방 보형물 보유 여성 및 정규 검진 대상 외 여성 제외, 다중 비교 보정 미실시</li><li>환자 예후·유방암 사망률 개선 및 실제 비용 절감 미입증</li></ul>
  <p class="g-eb-note">본 결과는 초기 영상 판독 방식의 비교 근거이며 전문의의 임상적 판단 없이 AI 단독 진단을 수행할 수 있다는 의미 아님</p>`)}
  ${section('논문 정보 및 검증 범위',`<p>Dembrower K, Crippa A, Colón E, Eklund M, Strand F, and the ScreenTrustCAD Trial Consortium. Artificial intelligence for breast cancer detection in screening mammography in Sweden: a prospective, population-based, paired-reader, non-inferiority study. <i>Lancet Digital Health.</i> 2023;5:e703–e711.</p>
@@ -810,3 +811,34 @@ document.addEventListener('click', event => {
   dialog.showModal();
   dialog.addEventListener('close',()=>{image.removeAttribute('src');trigger.focus({preventScroll:true});},{once:true});
 });
+
+/* 제품 페이지 보완 (2026-12-31): 첫 화면 안내, 긴 표 접기, 용어 풀이 */
+const ktFoldH=(t,h)=>h&&h.length>400?`<details class="kt-fold"><summary>${t}</summary>${h}</details>`:h;
+const ktRegFold=h=>{if(!h)return h;const m=h.match(/^<div class="registry-entry"><p>(.*?)<\/p>([\s\S]*)<\/div>$/);return m&&m[2].length>200?`<div class="registry-entry"><p>${m[1]}</p><details class="kt-fold"><summary>등록 정보 자세히 보기</summary>${m[2]}</details></div>`:h};
+function ktSrcFold(L){const A=L.filter(x=>x.kind!=='논문·자료'),B=L.filter(x=>x.kind==='논문·자료');return (A.length?srcTable(A):'')+(B.length?`<details class="kt-fold"><summary>논문·자료 ${B.length}건 · Evidence의 논문 목록과 같은 자료</summary>${srcTable(B)}</details>`:'')}
+const KT_GUIDE=[['AI의 역할','의료진의 판독과 판단을 돕는 도구. 최종 판단은 의료진이 내림'],['근거 수준 A~E','공개된 연구의 양과 질을 이 사이트 기준으로 나눈 등급. A가 가장 높음. 제품의 우열을 뜻하지 않음'],['AUROC','질환이 있는 경우와 없는 경우를 구분하는 능력. 0.5는 우연 수준, 1에 가까울수록 정확'],['민감도','실제 질환이 있는 사람 중 AI가 이상으로 찾아낸 비율'],['특이도','실제 질환이 없는 사람 중 AI가 정상으로 판정한 비율'],['수치 비교','연구마다 대상과 기준이 달라 제품 간 수치를 직접 비교하기 어려움'],['확인 필요','공개 자료에서 아직 확인하지 못한 항목. 기능이나 자료가 없다는 뜻이 아님'],['점선 밑줄','마우스를 올리거나 누르면 용어 풀이 표시']];
+function ktIntroSay(p){
+ if(adPending(p))return '';
+ const H=(p.evidence.highlights||[]).slice(0,3);
+ return `${H.length?`<div class="kt-say"><b>대표 연구 결과</b><ul>${H.map(h=>`<li>${esc(h.t)}</li>`).join('')}</ul><a href="#" data-evj="ev-top">대표 논문 보기 →</a></div>`:''}<details class="kt-fold kt-guide"><summary>처음 보는 독자를 위한 읽는 법</summary><dl>${KT_GUIDE.map(([k,v])=>`<dt>${k}</dt><dd>${v}</dd>`).join('')}</dl></details>`;
+}
+const KT_GLOSS=[['평가유예 신의료기술','안전성이 확인된 기술을 정식 평가 전에 일정 기간 비급여로 쓸 수 있게 한 제도'],['혁신의료기술','잠재 가치가 인정된 기술을 근거를 쌓는 조건으로 일정 기간 쓸 수 있게 한 제도'],['양성예측도','AI가 이상으로 판정한 사람 중 실제 질환이 있는 비율(positive predictive value, PPV)'],['음성예측도','AI가 정상으로 판정한 사람 중 실제 질환이 없는 비율(negative predictive value, NPV)'],['AUROC','area under the receiver operating characteristic curve. 질환 유무를 구분하는 능력. 0.5는 우연 수준, 1에 가까울수록 정확'],['민감도','sensitivity. 실제 질환이 있는 사람 중 이상으로 찾아낸 비율'],['특이도','specificity. 실제 질환이 없는 사람 중 정상으로 판정한 비율'],['비열등성','non-inferiority. 미리 정한 허용 범위 안에서 비교 대상보다 나쁘지 않음. 더 낫다는 뜻은 아님'],['이중 판독','double reading. 영상 한 건을 판독자 2명이 각자 판독하는 방식'],['합의 판독','consensus discussion. 이상 판정이 나온 검사를 판독자들이 함께 다시 검토하는 단계'],['소환율','recall rate. 검진받은 사람 중 추가 검사를 받도록 다시 부른 비율'],['간격암','interval cancer. 검진에서 정상 판정을 받은 뒤 다음 검진 전에 진단되는 암'],['위양성','false positive. 질환이 없는데 이상으로 판정된 경우'],['메타분석','meta-analysis. 여러 연구의 결과를 통계적으로 합쳐 분석하는 방법'],['전향적','prospective. 계획을 먼저 세우고 그 뒤에 생기는 자료를 모으는 연구 방식'],['후향적','retrospective. 이미 쌓인 기록을 돌아보며 분석하는 연구 방식'],['외부 검증','external validation. 개발에 쓰지 않은 다른 기관의 자료로 성능을 확인하는 것'],['EUDAMED','European Database on Medical Devices. 유럽연합의 의료기기 등록 데이터베이스'],['510(k)','미국 FDA(Food and Drug Administration, 식품의약국)의 시판 전 신고 절차. 기존 허가 제품과 동등함을 확인받음'],['DICOM','Digital Imaging and Communications in Medicine. 의료 영상 저장·전송 표준 형식'],['PACS','picture archiving and communication system. 병원의 의료 영상 저장·조회 시스템']];
+function ktGloss(root){
+ try{if(!root||(typeof ED!=='undefined'&&ED.on))return}catch(e){}
+ const SKIP='a,button,summary,h1,h2,nav,script,style,svg,table,select,option,textarea,input,label,.pstip,.kt-guide,[title],dialog';
+ root.querySelectorAll(':scope>.kt-intro,:scope>.ds').forEach(sec=>{
+  const used=new Set(),w=document.createTreeWalker(sec,NodeFilter.SHOW_TEXT),N=[];let n;while(n=w.nextNode())N.push(n);
+  for(const node of N){
+   if(!node.parentElement||node.parentElement.closest(SKIP))continue;
+   let cur=node;
+   for(const [k,v] of KT_GLOSS){
+    if(used.has(k))continue;const tx=cur.nodeValue,i=tx.indexOf(k);if(i<0)continue;
+    if(/^[A-Za-z0-9]/.test(k)&&(/[A-Za-z0-9]/.test(tx[i-1]||'')||/[A-Za-z0-9]/.test(tx[i+k.length]||'')))continue;
+    used.add(k);const mid=cur.splitText(i),rest=mid.splitText(k.length),sp=document.createElement('span');
+    sp.className='pstip';sp.tabIndex=0;sp.setAttribute('role','button');sp.setAttribute('aria-label',k+': '+v);
+    const b=document.createElement('span');b.className='pstip-b';b.setAttribute('role','tooltip');b.textContent=v;
+    mid.parentNode.replaceChild(sp,mid);sp.append(k,b);cur=rest;
+   }
+  }
+ });
+}
