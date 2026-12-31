@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>MAI-EVIDENCE HUB</title>
-<meta name="description" content="마이링크 연동 의료 AI의 Spec과 임상 근거 비교">
+<title>MAI-EVIDENCE HUB · 마이링크 연동 의료 AI 제품의 허가·임상 근거·급여 정보</title>
+<meta name="description" content="maiLink(마이허브 의료 AI 통합 플랫폼)에 연동된 의료 AI 제품의 허가, 임상 근거, 급여 정보를 공개 원문으로 정리한 자료">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <style>
 :root{
@@ -493,20 +493,75 @@ button.hn{all:unset;display:block;margin-top:8px;font-size:38px;line-height:1.1;
 </style>
 </head>
 <body>
+<a class="skip" href="#/" onclick="event.preventDefault();const m=document.getElementById('app');m.focus();m.scrollIntoView()">본문으로 건너뛰기</a>
 <header class="top"><div class="wrap">
   <a class="logo" href="#/"><i>m</i>MAI-EVIDENCE HUB<small>연동 AI의 임상 근거 · Spec</small></a>
   <div class="sp"></div>
   <button class="btn" id="themeBtn" aria-label="테마 전환">◐</button>
 </div></header>
-<main id="app"></main>
+<main id="app" tabindex="-1"></main>
 <footer><div class="wrap">
-  <span>내부 Knowledge Transfer 자료 · 2026-12-16 검토. 평가 대상·버전·자료 종류를 함께 확인 바람.</span>
+  <span>공개 자료를 정리한 참고 자료이며 의료적 판단을 대신하지 않음 · 2026-12-16 검토. 평가 대상·버전·자료 종류를 함께 확인 바람. <a href="#/about">자료 소개·지표 기준</a></span>
   
 </div></footer>
 <div class="cmpbar" id="cmpbar"><span id="cmpTxt" style="font-size:13px"></span><button class="btn sm" id="cmpClr">해제</button><button class="btn sm pri" id="cmpGo">비교하기</button></div>
 
 <link rel="stylesheet" href="kt.css?v=20261231-cver10">
 <link rel="stylesheet" href="deck.css?v=20261217-2">
+<style>
+/* ---- 최초 페이지 개선 2026-12-31: 밝은 머리 영역, 읽는 법, 카드 정리, 접근성 ---- */
+.skip{position:absolute;left:-9999px;top:8px;z-index:100;padding:10px 14px;border-radius:6px;background:var(--pri);color:#fff;font-weight:700}.skip:focus{left:8px}
+#app:focus{outline:0}
+footer a{margin-left:6px;text-decoration:underline;text-underline-offset:3px}
+.hb{background:var(--sec);color:var(--fg);padding:30px 0 26px;border-bottom:1px solid var(--line)}
+.hb h1{font-size:28px}
+.hb p{color:var(--fg2)}.hb p a{color:var(--pri-t);font-size:13px;margin-left:0}
+.hb .hl{max-width:880px;margin:8px 0 14px;font-size:15px;line-height:1.65}
+.hdo{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;list-style:none;margin:0 0 14px;padding:0}
+.hdo li{padding:10px 14px;border-left:3px solid var(--acc);background:var(--card);border-radius:4px;font-size:13px;line-height:1.5;color:var(--fg2)}
+.hdo b{display:block;font-size:14px;color:var(--fg)}
+.hgd{margin:0 0 16px;background:var(--card)}.hgd p{margin:8px 0 4px;font-size:13px}
+.hg{border:1px solid var(--line2);background:var(--card)}
+.hc{border-left-color:var(--line)}.hc h2{color:var(--fg2)}
+.hn small{color:var(--fg2)}button.hn:hover{color:var(--acc)}button.hn:focus-visible,.hst button:focus-visible{outline:2px solid var(--pri)}
+.hs{color:var(--fg2)}.hst{border-top-color:var(--line)}
+.hst>*{color:var(--fg2)}.hst button:hover{background:var(--sec);color:var(--fg)}
+.hst em{color:var(--fg)}.hst button em{color:var(--pri-t)}
+.hst .gl{border-bottom:1px dotted var(--fg3);cursor:help}
+@media (max-width:1000px){.hc:nth-child(n+3){border-top:1px solid var(--line)}}
+@media (max-width:600px){.hb{padding:20px 0 18px}.hb h1{font-size:23px}.hb .hl{font-size:14px;margin-bottom:12px}
+ .hdo{grid-template-columns:1fr;gap:6px}.hdo li{padding:8px 12px}.hdo b{display:inline;margin-right:6px}
+ .hg{grid-template-columns:1fr 1fr}.hc{padding:12px 14px;border-left:0}.hc+.hc{border-top:0}.hc:nth-child(even){border-left:1px solid var(--line)}.hc:nth-child(n+3){border-top:1px solid var(--line)}
+ .hn,button.hn{font-size:26px}.hs{margin-bottom:0}.hst{display:none}}
+/* 보조 글자 명암비 (밝은 테마) */
+@media (prefers-color-scheme:light){:root:not([data-theme="dark"]) :is(.pc,.lh,.ogb,.lgd,.side,.hb){--fg3:#5c667b}}
+:root[data-theme="light"] :is(.pc,.lh,.ogb,.lgd,.side,.hb){--fg3:#5c667b}
+/* 범례 */
+.lgd{display:flex;flex-wrap:wrap;align-items:center;gap:6px 18px;margin:8px 0 0;padding:10px 12px;border-radius:4px;background:var(--sec);font-size:12.5px;line-height:1.6;color:var(--fg2)}
+.lgd b{color:var(--fg)}.lgd .lv{width:20px;height:20px;font-size:11.5px;vertical-align:middle}.lgd .rb{display:inline-flex;align-items:center;gap:5px;flex-wrap:wrap}
+/* 카드 */
+.pc{grid-template-columns:36px 1fr 270px}
+.pk{display:flex;flex-direction:column;align-items:center;gap:3px;padding:2px 0;font-size:12px;font-weight:600;color:var(--fg2);cursor:pointer;align-self:start}
+.pk .ck{width:18px;height:18px;margin:0}
+.pc .sl{margin:4px 0 8px;font-size:14.5px;line-height:1.55;color:var(--fg)}
+.gi .dz{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+.pc .ev{display:flex;align-items:center;gap:8px;font-size:13px;line-height:1.4}.pc .ev b{font-weight:700}
+.pc .evn{font-size:12.5px;color:var(--fg2);line-height:1.9}
+.pc .rt .kt-metrics small{font-size:12px}.pc .rt .kt-metrics sup{display:none}
+.pc .rt .metric-basis{white-space:normal;overflow:visible;font-size:12px;line-height:1.5;color:var(--fg2);margin:0}
+.pc .rt .nomx{font-size:12.5px;color:var(--fg2);margin:2px 0}
+.rgf{border:1px solid var(--line);border-radius:7px;padding:6px 9px}.rgf summary{cursor:pointer;font-size:12px;font-weight:600;color:var(--fg2)}
+.rgf .ktrg{border:0;padding:4px 0 0}.rgf .ktrg-h{display:none}
+.rgf .ktrg-r{grid-template-columns:46px 46px minmax(20px,1fr) 46px 34px;font-size:12px}.rgf .ktrg-r span,.rgf .ktrg-r em{font-size:12px;color:var(--fg2)}
+.pc .rb span.rg{font-size:12px;padding:3px 7px;color:var(--fg2)}.pc .rb span.rg.on{color:#fff}
+.pc.ktas{grid-template-columns:none}
+@media (max-width:1000px){.pc{grid-template-columns:36px minmax(0,1fr)}}
+@media (max-width:600px){.pc{grid-template-columns:minmax(0,1fr)}
+ .pc>.pk{flex-direction:row;justify-self:end;gap:8px;min-height:44px;padding:0 12px;border:1px solid var(--line2);border-radius:8px;font-size:13px}
+ .pc .gallery.compact{max-width:240px}
+ details.fg summary,.ogb button,.vt button,.rtf button{min-height:44px}.search,.sel{min-height:44px}.lh .search{flex:1 0 100%}
+ .lgd{font-size:12.5px;gap:4px 14px}}
+</style>
 <script src="journals.js?v=20261217-wos"></script>
 <script src="paper_notes.js?v=20261231-terms"></script>
 <script src="paper_pdfs.js?v=20261230-pdf149"></script>
@@ -524,7 +579,7 @@ button.hn{all:unset;display:block;margin-top:8px;font-size:38px;line-height:1.1;
 <script src="add.js?v=20261231-ham1"></script>
 <script>
 const CATS=["흉부","유방","심혈관","신경","안과","근골격","영상 처리","검진 데이터"];
-const LV={A:"다기관·전향/독립 검증",B:"논문·외부 검증",C:"규제자료·소규모 연구",D:"회사 발표·보도 위주",E:"성능 근거 미확인"};
+const LV={A:"전향 연구·독립 검증 여러 건",B:"동료심사 논문·외부 검증",C:"규제자료·소규모 연구",D:"제조사 발표·보도 위주",E:"공개 논문·규제 자료 미확인"};
 const NA="—";
 const VURL={"코어라인소프트":"https://corelinesoft.com","루닛":"https://www.lunit.io","뷰노":"https://vuno.co","빔웍스":"https://www.beamworks.co.kr","자이메드":"https://www.ixaimed.com","휴런":"https://iheuron.com","퍼플에이아이":"https://www.purple-ai.co","아크":"https://aiark.io","파이헬스케어":"https://www.pie-healthcare.com","마이허브 (maihub Corp.)":"https://maihub.ai","엠에이아이티":"https://maithealth.com","탈로스":"https://taloscorp.io","셀바스AI":"https://www.selvasai.com"};
 const mfdsNo=p=>{const m=(p.regulatory.mfds||"").match(/(D\s*)?(제허|제인|제신|수허|수인|수신)\s*(\d{2}-\d+)\s*호?/);return m?{d:!!m[1],n:(m[1]?"D ":"")+m[2]+" "+m[3]+"호",q:m[2]+m[3]+"호"}:null};
@@ -557,7 +612,9 @@ function modality(p){const t=(p.general.input_data||"")+" "+(p.technical.input_f
 const MG={"X-ray":"X-ray",Mammography:"유방촬영 (MMG·DBT)",DBT:"유방촬영 (MMG·DBT)",CTA:"CT (CTA 포함)",CT:"CT (CTA 포함)",MRI:"MRI",PET:"PET",Ultrasound:"초음파","Fundus photo":"안저 사진",ECG:"심전도","Health check data":"검진 데이터"};
 const modGroup=p=>MG[(modality(p)||"").split(", ")[0]]||(p.category==="검진 데이터"?"검진 데이터":"기타");
 const useT=p=>has(p.regulatory.intended_use)?`<span class="use" title="${esc(p.regulatory.intended_use)}">${esc(p.regulatory.intended_use)}</span>`:has(p.general.task)?`<span class="use">${esc(p.general.task)}</span> <span class="lmi">${/비해당/.test(p.regulatory.kr_status||"")?"의료기기 비해당 · 주요 기능 기준":"식약처 문구 미확인 · 주요 기능 기준"}</span>`:`<span class="dash">${NA}</span>`;
-const gi=p=>[["사용목적",useT(p)],["Subspeciality",esc(p.category||NA)],["Modality",esc(modality(p)||NA)],["Disease targeted",has(p.general.disease)?esc(p.general.disease):`<span class="dash">${NA}</span>`],["Training data",`<div class="trl"><span>${has(p.technical.training_n)?esc(p.technical.training_n)+" "+yrC(p.technical.training_yr,p.technical.training_yb):`<span class="dash">${NA}</span>`}</span>${has(p.technical.training_asof)?`<span class="lmi"><b>수집 기간</b> ${esc(p.technical.training_asof)}</span>`:""}${has((p.technical.limits||{}).training)?`<span class="lmi">${esc(p.technical.limits.training)}</span>`:""}</div>`]];
+const MK={Mammography:"유방촬영",DBT:"디지털 유방 단층촬영 (DBT)",CTA:"CT 혈관조영 (CTA)",Ultrasound:"초음파","Fundus photo":"안저 사진",ECG:"심전도","Health check data":"검진 데이터"};
+const modKo=p=>[...new Set((modality(p)||"").split(", ").filter(Boolean).map(m=>MK[m]||m))].join(", ");
+const gi=p=>[["임상 분야",esc(p.category||NA)],["영상·검사",esc(modKo(p)||"확인 필요")],["대상 질환",has(p.general.disease)?`<span class="dz" title="${esc(p.general.disease)}">${esc(p.general.disease)}</span>`:"확인 필요"]];
 const DT={META:[1,"메타분석·체계적 고찰 (Meta-analysis · Systematic review)"],RCT:[2,"무작위 대조시험 (Randomized controlled trial, RCT)"],PRO:[3,"전향 연구 (Prospective study)"],RET:[4,"후향·검증 연구 (Retrospective · Validation study)"],REG:[5,"규제기관 제출 자료 (Regulatory submission)"],VND:[6,"제조사 발표·보도 (Manufacturer data · Press)"]};
 const FTL={1:"기술적 성능",2:"진단 정확도",3:"진단 판단 영향",4:"치료 결정 영향",5:"환자 결과",6:"사회·경제적 효과"};
 const sTxt=s=>[s.title,s.venue,s.design,s.result].filter(Boolean).join(" ");
@@ -594,9 +651,14 @@ const rngR=(p,k)=>{const [n,re0,ok]=RNG[k],A=[];(p.evidence.studies||[]).filter(
 const aucR=p=>rngR(p,0);
 const aucLine=p=>ktRangeBars(p);
 
-const cardRt=p=>adPending(p)?adCard(p):`<div class="ev">${lvBadge(lvOf(p))} ${lvOf(p)==="E"?`성능 근거 미확인 · 참고자료 ${ktOther(p).length}건`:`근거 ${lvOf(p)} · 논문 ${ktPapers(p).length}건`}</div><div class="chips" style="margin:0">${dChip(best(p).d)}${fChip(best(p).f)}</div>
-        ${mx(p)}${aucLine(p)||(has(M(p).other)?`<div class="mo">${esc(M(p).other)}${M(p).vendor?" (회사 발표)":""}</div>`:has(M(p).auroc)?"":`<div class="mo dash">성능 지표 ${NA}</div>`)}
-        <div class="rb">${ktBadgesShort(p)}${has(p.technical.processing_time)?`<span title="처리 시간: ${esc(p.technical.processing_time)}">⏱ ${esc(ktShortTime(p.technical.processing_time))}</span>`:""}</div>`;
+/* 인허가 배지: 색과 함께 상태를 글자로 적는다 */
+const hmBadges=p=>/비해당/.test(p.regulatory.kr_status||"")?`<span class="rg gl" tabindex="0" data-tip-t="의료기기 비해당" data-tip="식약처 기준으로 의료기기에 해당하지 않아 허가·인증·신고 대상이 아닌 제품임.">의료기기 비해당</span>`
+ :ktBadgesShort(p).replace(/<span class="rg gl ([a-z]*)"([^>]*)>(MFDS|CE|FDA)(<i class="warn"[^>]*>!<\/i>)?<\/span>/g,(m,c,a,k,w)=>`<span class="rg gl ${c}"${a}>${k} ${w?(c==="sep"?"별도 품목":"범위 다름"):c==="on"?"보유":"확인 필요"}</span>`);
+const rgFold=p=>{const h=ktRangeBars(p);return h?`<details class="rgf"${matchMedia("(max-width:600px)").matches?"":" open"}><summary>자료별 범위 (최저~최고)</summary>${h}</details>`:""};
+const cardRt=p=>{if(adPending(p))return adCard(p);const l=lvOf(p),d=best(p).d,T=(p.technical.perf?.tiles||[]).length,o=M(p).other;
+  return`<div class="ev">${lvBadge(l)} <span><b>근거 수준 ${l}</b> · ${esc(LV[l])}</span></div><div class="evn">${l==="E"?`참고자료 ${ktOther(p).length}건`:`논문 ${ktPapers(p).length}건`}${d?` · 가장 높은 연구 설계 ${dChip(d)}`:""}</div>
+        ${T?mx(p):has(o)?"":`<p class="ius nomx">공개된 성능 수치를 확인하지 못함</p>`}${rgFold(p)||(has(o)?`<div class="mo">${esc(o)}${M(p).vendor?" (제조사 기재)":""}</div>`:"")}
+        <div class="rb" role="group" aria-label="인허가">${hmBadges(p)}</div>`};
 const mx=p=>ktMetrics(p)+ktMetricBasis(p);
 let P=[],st={q:"",cat:"",mod:"",lv:"",sort:["lv",1],pick:[]};if(location.hash==="#/spec")st.view="res";
 const galleryPosition={};
@@ -764,18 +826,24 @@ function list(){
   const papers=p=>(p.evidence.studies||[]).filter(s=>s.material_type==="paper"&&!s.bg).length;
   const withPaper=P.filter(papers),nPaper=new Set(P.flatMap(p=>(p.evidence.studies||[]).filter(s=>s.material_type==="paper"&&!s.bg).map(s=>(s.doi||s.title).toLowerCase().trim()))).size;
   const regN=k=>P.filter(p=>regs(p).includes(k)).length,htaP=P.filter(p=>htaOf(p).some(k=>k!==HTA[2]));
-  const hrow=(t,g,v,n)=>`<button data-hf="${g}" data-v="${esc(v)}" title="${esc(t)} 제품만 보기"><span>${t}</span><em>${n}개</em></button>`;
+  const GL=Object.fromEntries(KT_GLOSS),tp=(t,d)=>d?` class="gl" data-tip-t="${esc(t)}" data-tip="${esc(d)}"`:"";
+  const HD={"CE (유럽)":"유럽 시장 판매에 필요한 적합성 인증 표시(CE, Conformité Européenne). 공식 인증서·등록 정보에서 이 제품이 확인된 경우만 셈.","FDA (미국)":"미국 식품의약국(FDA, Food and Drug Administration)의 공식 데이터베이스에서 이 제품의 허가·신고가 확인된 경우만 셈.","의료기기 비해당":"식약처 기준으로 의료기기에 해당하지 않아 허가·인증·신고 대상이 아닌 제품.","NECA 평가보고서":"한국보건의료연구원(NECA, National Evidence-based Healthcare Collaborating Agency)의 신의료기술평가 보고서.","식약처 성능 문서":"식약처 허가사항 가운데 성능 항목을 확보한 제품 수.","등록 논문":"제품별 논문 목록에서 중복을 뺀 논문 수.","혁신의료기술":GL["혁신의료기술"],"평가유예 신의료기술":GL["평가유예 신의료기술"],"비급여 가격 상한 고시":"건강보험이 적용되지 않는 비급여 항목으로 쓰되, 받을 수 있는 금액의 상한을 고시로 정한 것."};
+  const hrow=(t,g,v,n)=>`<button data-hf="${g}" data-v="${esc(v)}" aria-label="${esc(t)} ${n}개, 이 조건의 제품만 보기"><span${tp(t,HD[t])}>${t}</span><em>${n}개</em></button>`;
+  const hfix=(t,n)=>`<div><span${tp(t,HD[t])}>${t}</span><em>${n}</em></div>`;
   const cats={};P.forEach(p=>{const c=p.category||"기타";cats[c]=(cats[c]||0)+1});
+  const GUIDE=[...KT_GUIDE.filter(x=>x[0]!=="점선 밑줄"),["자료별 범위","논문·허가 자료마다 보고한 AI 단독 성능의 가장 낮은 값과 가장 높은 값. 대상과 기준이 달라 제품 간 순위가 아님"],["인허가 표시","MFDS(Ministry of Food and Drug Safety, 식약처) · CE(Conformité Européenne, 유럽 적합성 인증) · FDA(Food and Drug Administration, 미국 식품의약국). '보유'는 공식 등록을 확인함, '확인 필요'는 등록 근거를 찾지 못함(미보유로 확정한 것이 아님), '범위 다름'·'별도 품목'은 허가된 기능이나 제품이 연동 제품과 다름"],["신의료기술·수가","혁신의료기술: "+GL["혁신의료기술"]+". 평가유예 신의료기술: "+GL["평가유예 신의료기술"]+". 비급여 가격 상한 고시: "+HD["비급여 가격 상한 고시"]],["풀이 보기","카드의 수치와 인허가 표시에 마우스를 올리거나 누르면 풀이와 출처 표시"]];
   app.innerHTML=`<section class="hb"><div class="wrap">
-    <h1>마이링크 연동 의료 AI</h1>
-    <p>연동 AI 제품 허가 + 임상 근거 + 급여 정보를 공개 원문 기준으로 정리 <a href="#/about">지표 기준</a></p>
+    <h1>마이링크 연동 의료 AI 제품의 근거와 Spec</h1>
+    <p class="hl">maiLink(마이링크)에 연동된 의료 AI 제품 ${P.length}개의 허가, 임상 근거, 급여 정보를 공개 원문으로 확인해 정리함. maiLink는 여러 회사의 의료 AI를 병원에서 함께 쓰도록 연결하는 마이허브의 플랫폼임.</p>
+    <ul class="hdo"><li><b>제품 찾기</b>검색과 필터로 임상 분야·근거 수준·인허가별 제품 확인</li><li><b>제품 비교</b>카드의 '비교'를 2개 이상 선택</li><li><b>근거 원문 확인</b>제품명을 눌러 논문과 허가 문서 확인</li></ul>
+    <details class="kt-fold kt-guide hgd"><summary>처음 보는 독자를 위한 읽는 법</summary><dl>${GUIDE.map(([k,v])=>`<dt>${k}</dt><dd>${esc(v)}</dd>`).join("")}</dl><p><a href="#/about">근거 수준과 지표 기준 자세히 보기 →</a></p></details>
     <div class="hg">
-      <div class="hc"><h2>연동 제품</h2><b class="hn">${P.length}<small>개</small></b><div class="hs">제조사 ${new Set(P.map(p=>p.vendor)).size}개사 · 임상 분야 ${Object.keys(cats).filter(c=>c!==AD_UNKNOWN).length}개</div>
-        <div class="hcat">${Object.entries(cats).sort((a,b)=>b[1]-a[1]).map(([c,n])=>`<button data-hcat="${esc(c)}">${esc(c)} <em>${n}</em></button>`).join("")}</div></div>
-      <div class="hc"><h2>인허가</h2><button class="hn" data-hf="reg" data-v="MFDS" title="국내 인허가 제품만 보기">${regN("MFDS")}<small>개</small></button><div class="hs">국내 허가 · 인증 · 신고 (식약처)</div>
-        <div class="hst">${hrow("CE (유럽)","reg","CE",regN("CE"))}${hrow("FDA (미국)","reg","FDA",regN("FDA"))}<div><span>의료기기 비해당</span><em>${P.filter(p=>/비해당/.test(p.regulatory.kr_status||"")).length}개</em></div></div></div>
-      <div class="hc"><h2>임상 논문</h2><b class="hn">${withPaper.length}<small>개</small></b><div class="hs">논문 확보 제품</div>
-        <div class="hst"><div><span>등록 논문</span><em>${nPaper}편</em></div><div><span>식약처 성능 문서</span><em>${P.filter(p=>p.technical.perf_pdf).length}개</em></div><div><span>NECA 평가보고서</span><em>${P.filter(p=>p.regulatory.reimb?.pdf).length}개</em></div></div></div>
+      <div class="hc"><h2>연동 제품</h2><b class="hn">${P.length}<small>개</small></b><div class="hs">maiLink에 연동된 의료 AI 제품</div>
+        <div class="hst">${hfix("제조사",new Set(P.map(p=>p.vendor)).size+"개사")}${hfix("임상 분야",Object.keys(cats).filter(c=>c!==AD_UNKNOWN).length+"개")}</div></div>
+      <div class="hc"><h2>인허가</h2><button class="hn" data-hf="reg" data-v="MFDS" aria-label="국내 인허가 ${regN("MFDS")}개, 이 조건의 제품만 보기">${regN("MFDS")}<small>개</small></button><div class="hs">국내 허가 · 인증 · 신고 (식약처)</div>
+        <div class="hst">${hrow("CE (유럽)","reg","CE",regN("CE"))}${hrow("FDA (미국)","reg","FDA",regN("FDA"))}${hfix("의료기기 비해당",P.filter(p=>/비해당/.test(p.regulatory.kr_status||"")).length+"개")}</div></div>
+      <div class="hc"><h2>임상 논문</h2><b class="hn">${withPaper.length}<small>개</small></b><div class="hs">논문을 확보한 제품</div>
+        <div class="hst">${hfix("등록 논문",nPaper+"편")}${hfix("식약처 성능 문서",P.filter(p=>p.technical.perf_pdf).length+"개")}${hfix("NECA 평가보고서",P.filter(p=>p.regulatory.reimb?.pdf).length+"개")}</div></div>
       <div class="hc"><h2>신의료기술 · 수가</h2><b class="hn">${htaP.length}<small>개</small></b><div class="hs">고시 기간 내 ${htaP.filter(htaLive).length}개</div>
         <div class="hst">${HTA.map(k=>hrow(k,"hta",k,P.filter(p=>htaOf(p).includes(k)).length)).join("")}</div></div>
     </div>
@@ -784,9 +852,9 @@ function list(){
       <div class="side" id="side"></div>
       <div>
         <div class="lh">
-          <input class="search" id="q" type="search" placeholder="제품명, 제조사, 질환, 성능 검색" value="${esc(st.q)}">
-          <div class="count" id="cnt"></div>
-          <select class="sel" id="fsort">${[["lv","근거 수준순"],["auc","AUROC 높은 순"],["n","연구 많은 순"],["name","이름순"],["id","ID순"]].map(([v,t])=>`<option value="${v}"${st.sort[0]===v?" selected":""}>${t}</option>`).join("")}</select>
+          <input class="search" id="q" type="search" aria-label="제품 검색" placeholder="제품명, 제조사, 질환 검색" value="${esc(st.q)}">
+          <div class="count" id="cnt" role="status" aria-live="polite"></div>
+          <select class="sel" id="fsort" aria-label="정렬">${[["lv","근거 수준순"],["n","연구 많은 순"],["name","이름순"],["id","ID순"]].map(([v,t])=>`<option value="${v}"${st.sort[0]===v?" selected":""}>${t}</option>`).join("")}</select>
         </div>
         <div class="vt" id="vt"></div><div class="cards" id="rows"></div>
       </div>
@@ -812,7 +880,7 @@ const regs=p=>['MFDS','CE','FDA'].filter(k=>ktStatus(p,k)==='보유');
 const HTA=["혁신의료기술","평가유예 신의료기술","비급여 가격 상한 고시"];
 const htaOf=p=>{const r=p.regulatory.reimb||{};return[...(HTA.slice(0,2).includes(r.type)?[r.type]:[]),...(r.price?.ceiling_krw?[HTA[2]]:[])]};
 const htaLive=p=>{const m=/(\d{4}-\d\d-\d\d) ~ (\d{4}-\d\d-\d\d)/.exec(p.regulatory.reimb?.period||""),t=new Date().toLocaleDateString("sv-SE");return!!m&&m[1]<=t&&t<=m[2]};
-const FG=[["vendor","제조사",p=>[p.vendor]],["prod","제품명",p=>[p.product]],["lv","근거 수준",p=>[lvOf(p)]],["reg","허가",regs],["hta","신의료기술·수가",htaOf]];
+const FG=[["cat","임상 분야",p=>[p.category||"기타"]],["mod","영상·검사",p=>[modGroup(p)]],["lv","근거 수준",p=>[lvOf(p)]],["reg","인허가",regs],["hta","신의료기술·수가",htaOf],["vendor","제조사",p=>[p.vendor]]];
 st.f={cat:[],mod:[],lv:[],dt:[],reg:[],hta:[],vendor:[],prod:[]};
 const passF=(p,skip)=>FG.every(([k,,fn])=>k===skip||!st.f[k].length||fn(p).some(v=>st.f[k].includes(v)));
 function filtered(){
@@ -823,7 +891,7 @@ function side(){
   const q=st.q.trim().toLowerCase(),base=P.filter(p=>!q||[p.product,p.aka,p.vendor,p.general.disease,p.general.task,p.general.body_part,p.evidence.headline].join(" ").toLowerCase().includes(q));
   const any=FG.some(([k])=>st.f[k].length);
   document.getElementById("side").innerHTML=FG.map(([k,t,fn])=>{
-    const opts=k==="dt"?Object.values(DT).map(x=>x[1]):k==="cat"?CATS:k==="lv"?Object.keys(LV):k==="reg"?["MFDS","CE","FDA"]:k==="hta"?HTA:[...new Set(P.flatMap(fn))].sort((a,b)=>String(a).localeCompare(String(b),"ko"));
+    const opts=k==="dt"?Object.values(DT).map(x=>x[1]):k==="lv"?Object.keys(LV):k==="reg"?["MFDS","CE","FDA"]:k==="hta"?HTA:[...new Set(P.flatMap(fn))].sort((a,b)=>String(a).localeCompare(String(b),"ko"));
     const pool=base.filter(p=>passF(p,k));
     const nsel=st.f[k].length;
     return`<details class="fg" data-g="${k}"${st.open===k?" open":""}><summary class="${nsel?"on":""}">${t}${nsel?` <b>${nsel}</b>`:""} <i>▾</i></summary><div class="pop">${opts.map(o=>{const n=pool.filter(p=>fn(p).includes(o)).length,c=st.f[k].includes(o);
@@ -835,26 +903,28 @@ function rows(){
   const f={id:(a,b)=>+a.id-+b.id,name:c,lv:(a,b)=>lvOf(a).localeCompare(lvOf(b))||nStudies(b)-nStudies(a)||c(a,b),n:(a,b)=>nStudies(a)-nStudies(b)||c(a,b),auc:(a,b)=>(M(a).auroc??-1)-(M(b).auroc??-1)||c(a,b)}[k];
   const L=filtered().sort((a,b)=>f(a,b)*d);
   document.getElementById("cnt").innerHTML=`<b>${L.length}</b>개 제품${L.length<P.length?` / 전체 ${P.length}`:""}`;
-  document.getElementById("vt").innerHTML=[["card","Overview"],["res","Papers"]].map(([v,t])=>`<button data-view="${v}" class="${(st.view||"card")===v?"on":""}">${t}</button>`).join("");
+  document.getElementById("vt").innerHTML=[["card","제품 카드"],["res","논문 표"]].map(([v,t])=>`<button data-view="${v}" class="${(st.view||"card")===v?"on":""}">${t}</button>`).join("");
   const R2=document.getElementById("rows");R2.className=(st.view||"card")==="card"?"cards":"vtbl";
-  if(st.view==="res"){R2.innerHTML=L.length?resView(L):'<div class="empty">조건에 맞는 제품이 없음.</div>';return}
+  if(st.view==="res"){R2.innerHTML=L.length?resView(L):'<div class="empty">조건에 맞는 제품이 없음. 검색어를 줄이거나 필터를 해제 바람.</div>';return}
   const card=p=>{const n=nStudies(p),e=p.evidence,g=p.general,R=regs(p);
     return`<article class="pc">
-      <input type="checkbox" class="ck" data-pick="${p.id}"${st.pick.includes(p.id)?" checked":""} aria-label="비교 선택" title="비교에 추가">
+      <label class="pk" title="2개 이상 선택하면 나란히 비교할 수 있음"><input type="checkbox" class="ck" data-pick="${p.id}"${st.pick.includes(p.id)?" checked":""} aria-label="${esc(p.product)} 비교에 추가"><span>비교</span></label>
       <div class="pc-main${p.image?.file?'':' no-shot'}">
         ${productGallery(p,true)}
         <div>
         <h3><a href="#/p/${p.id}">${esc(p.product)}</a></h3>
         <div class="vn">${vLink(p.vendor)}</div>
+        ${has(g.summary_line||g.task)?`<p class="sl">${esc(g.summary_line||g.task)}</p>`:""}
         <dl class="gi">${gi(p).map(([k,v])=>`<dt>${k}</dt><dd>${v}</dd>`).join("")}</dl>
 
         </div>
       </div>
       <div class="rt">${cardRt(p)}</div></article>`};
-  const OG={part:["분야별",p=>p.category||"기타"],mod:["모달리티별",modGroup],lv:["근거 수준별",p=>lvOf(p)+" · "+LV[lvOf(p)]],vendor:["제조사별",p=>p.vendor]};
+  const OG={part:["분야별",p=>p.category||"기타"],mod:["영상·검사별",modGroup],lv:["근거 수준별",p=>lvOf(p)+" · "+LV[lvOf(p)]],vendor:["제조사별",p=>p.vendor]};
   const gk=st.og||"",gf=OG[gk];
   let html=`<div class="ogb"><span>묶어 보기</span>${[["","전체 목록"],...Object.entries(OG).map(([k,v])=>[k,v[0]])].map(([k,t])=>`<button data-og="${k}" class="${gk===k?"on":""}">${t}</button>`).join("")}</div>`;
-  if(!L.length){document.getElementById("rows").innerHTML=html+'<div class="empty">조건에 맞는 제품이 없음.</div>';return}
+  html+=`<div class="lgd"><b>표시 읽는 법</b><span>${lvBadge("A")}~${lvBadge("E")} 근거 수준. 공개된 연구의 양과 질을 나눈 등급이며 제품의 우열이 아님</span><span class="rb"><span class="rg on">보유</span> 공식 등록 확인 <span class="rg">확인 필요</span> 등록 근거를 찾지 못함</span><span>성능 수치는 연구마다 대상과 기준이 달라 제품 간 순위가 아님</span><span>'비교'를 2개 이상 선택하면 나란히 비교 가능</span></div>`;
+  if(!L.length){document.getElementById("rows").innerHTML=html+'<div class="empty">조건에 맞는 제품이 없음. 검색어를 줄이거나 필터를 해제 바람.</div>';return}
   if(!gf){document.getElementById("rows").innerHTML=html+L.map(card).join("");return}
   const G={};L.forEach(p=>{const k=gf[1](p);(G[k]=G[k]||[]).push(p)});
   const keys=Object.keys(G).sort((x,y)=>gk==="lv"?x.localeCompare(y):G[y].length-G[x].length||KO(x,y));
