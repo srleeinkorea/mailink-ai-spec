@@ -53,13 +53,19 @@ const assert=require('node:assert/strict');
   await page.goto('http://127.0.0.1:8765/#/p/854',{waitUntil:'domcontentloaded'});
   await page.waitForFunction(()=>typeof ktRev==='function');
   const workflow=await page.evaluate(async map=>{
-    const p=await fetch('products.json').then(r=>r.json());const product=p.products.find(p=>String(p.id)==='854');const F=await ktFigs();const B={works:{}};
-    const k=Object.keys(window.KT_GPT_BRIEFS).find(x=>x.startsWith('854|'));
-    const s=map[k];const root=document.createElement('div');root.id='gpt-tabs-qa';root.innerHTML=ktRev(s,product,B,F);document.body.append(root);
-    const gpt=root.querySelector('[data-ps-panel=gpt]'),c=root.querySelector('[data-ps-panel=c]');
-    if(!gpt||!c)return {pass:false,reason:'tab missing',key:k};
-    const first=!gpt.hidden&&c.hidden;root.querySelector('[data-ps-tab=c]').click();const second=gpt.hidden&&!c.hidden;root.querySelector('[data-ps-tab=gpt]').click();const third=!gpt.hidden&&c.hidden;root.remove();return {pass:first&&second&&third,key:k};
-  },map);console.log('C↔GPT tab: '+JSON.stringify(workflow));if(!workflow.pass)errors.push(workflow);
+    const p=await fetch('products.json').then(r=>r.json());const F=await ktFigs();const B={works:{}};const issues=[];let count=0;
+    const all=[...Object.keys(window.KT_GPT_BRIEFS),'854|10.1016/s2589-7500(23)00153-x'];
+    for(const k of all){
+      const product=p.products.find(p=>String(p.id)===k.split('|')[0]);const s=map[k];const root=document.createElement('div');root.id='gpt-tabs-qa';root.innerHTML=ktRev(s,product,B,F);document.body.append(root);
+      const gpt=root.querySelector('[data-ps-panel=gpt]'),c=root.querySelector('[data-ps-panel=c]');
+      if(!gpt||!c){issues.push({key:k,reason:'tab missing'});root.remove();continue}
+      const first=!gpt.hidden&&c.hidden;root.querySelector('[data-ps-tab=c]').click();const second=gpt.hidden&&!c.hidden;root.querySelector('[data-ps-tab=gpt]').click();const third=!gpt.hidden&&c.hidden;
+      if(!(first&&second&&third))issues.push({key:k,reason:'tab toggle'});
+      if(!gpt.textContent.trim()||!c.textContent.trim())issues.push({key:k,reason:'empty panel'});
+      count++;root.remove();
+    }
+    return {pass:!issues.length,count,issues};
+  },map);console.log('C↔GPT tabs: '+JSON.stringify(workflow));if(!workflow.pass)errors.push(workflow);
   await page.close();
  }
  await browser.close();fs.writeFileSync('qa-output/result.json',JSON.stringify({log,errors},null,2));if(errors.length){console.error(errors);process.exitCode=1}
