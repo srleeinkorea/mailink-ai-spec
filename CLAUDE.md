@@ -2,7 +2,7 @@
 
 ## 기본
 - 사용자에게 보내는 진행 안내·보고는 모두 한국어로 작성함
-- 사이트 화면 문체는 "-습니다", 내부 문서는 "-함/-음"
+- 사이트 화면 문체와 내부 문서 모두 "-함/-음/-임"체 (2026-12-31 사용자 결정, 안내 문구는 "~ 바람", "~할 것")
 - 약어는 정식 명칭(영문, 한국어 뜻)을 함께 적음
 - 처음 보는 구조는 `docs/HANDOVER.md` 참고
 - 빌드·검증: `python scripts/build.py` → `python scripts/validate_data.py` → `python scripts/test_knowledge.py`

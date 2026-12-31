@@ -10,7 +10,7 @@ function ktStatus(p,key){
 }
 function ktBadges(p){
  if(/비해당/.test(p.regulatory.kr_status||''))return '<span class="reg-badge">의료기기 비해당</span>';
- return ['MFDS','CE','FDA'].map(k=>{const s=ktStatus(p,k);return `<span class="reg-badge ${s==='보유'?'held':s==='별도 품목'?'separate':''}" title="${k==='CE'&&s==='미확인'?'해당 제품의 인증 범위 미확인. 제조사 인증서만으로 보유로 표시하지 않습니다.':k==='FDA'&&s==='보유'?'공식 DB의 제품명·버전 기준. 현재 연동 버전과의 동일 여부는 상세 근거를 확인하세요.':''}">${k} · ${s}</span>`}).join('');
+ return ['MFDS','CE','FDA'].map(k=>{const s=ktStatus(p,k);return `<span class="reg-badge ${s==='보유'?'held':s==='별도 품목'?'separate':''}" title="${k==='CE'&&s==='미확인'?'해당 제품의 인증 범위 미확인. 제조사 인증서만으로 보유로 표시하지 않음.':k==='FDA'&&s==='보유'?'공식 DB의 제품명·버전 기준. 현재 연동 버전과의 동일 여부는 상세 근거를 확인 바람.':''}">${k} · ${s}</span>`}).join('');
 }
 /* Overview 범위 막대. 자료(논문·제출 임상자료·허가자료)마다 AI 단독 대표값 1개를 골라 집계했다.
    제외: 의사+AI 병용값, 예후 예측, 하위군, 메타분석 통합값, 정상 배제 등 다른 용도의 기준점, 익명 제품.
@@ -33,7 +33,7 @@ function ktRangeBars(p){
  const R=KT_RANGE[p.id];if(!R)return '';
  return `<div class="ktrg"><div class="ktrg-h">자료별 범위 (최저~최고)</div>${R.map(([m,lo,hi,n,a,b])=>{
   const au=m==='AUROC',f=v=>au?(v<1?String(+v.toFixed(3)):'1.0'):v+'%',pos=v=>au?(v-.5)/.5*100:v;
-  const tip=`최저 ${f(lo)}: ${a}\n최고 ${f(hi)}: ${b}\n자료 ${n}건의 AI 단독 성능입니다. 대상·질환·기준이 서로 달라 제품 간 순위로 볼 수 없습니다.`;
+  const tip=`최저 ${f(lo)}: ${a}\n최고 ${f(hi)}: ${b}\n자료 ${n}건의 AI 단독 성능임. 대상·질환·기준이 서로 달라 제품 간 순위로 볼 수 없음.`;
   return `<div class="ktrg-r gl" tabindex="0" data-tip-t="${m} 범위" data-tip="${esc(tip)}"><span>${m}</span><b>${f(lo)}</b><i><u style="left:${pos(lo).toFixed(1)}%;width:${Math.max(3,pos(hi)-pos(lo)).toFixed(1)}%"></u></i><b>${f(hi)}</b><em>${n}건</em></div>`;
  }).join('')}</div>`;
 }
@@ -41,20 +41,20 @@ function ktRangeBars(p){
 function ktExplain(k,v){
  const N=(String(v).match(/\d+(?:\.\d+)?/g)||[]).map(Number),x=N[0],t=(f=n=>n)=>N.length>1&&/~/.test(v)?`${f(N[0])}~${f(N[1])}`:`${f(x)}`,R=n=>Math.round(n),c=n=>Math.round(100-n);
  const cnt=()=>t(R),les=/병변/.test(k)?'병변':'경우';
- if(/95% CI/.test(k))return '결과의 불확실성을 감안한 범위(95% 신뢰구간)의 가장 낮은 값입니다. 실제 성능이 이보다 낮을 가능성은 크지 않다는 뜻입니다.';
- if(/AUROC/.test(k)){const a=N.length?N.map(n=>R(n*100)).join('·'):'';return `이상이 있는 경우와 없는 경우를 구분하는 능력입니다. 0.5는 우연, 1.0은 완벽한 구분입니다.${a?`\n${v}: 이상이 있는 쪽과 없는 쪽을 하나씩 뽑으면 100번 중 약 ${a}번 이상이 있는 쪽에 더 높은 점수를 줍니다.`:''}`;}
- if(/민감도/.test(k))return `실제로 이상이 있는 ${les}를 AI가 찾아내는 비율입니다. 높을수록 놓침이 적습니다.\n${v}: 이상이 있는 ${les} 100건 중 ${x===100&&N.length<2?'':'약 '}${cnt()}건을 찾습니다.`;
- if(/특이도/.test(k))return `실제로 이상이 없는 경우를 AI가 정상으로 판정하는 비율입니다. 높을수록 불필요한 추가 검사가 적습니다.\n${v}: 정상 100건 중 ${x===100&&N.length<2?'':'약 '}${cnt()}건을 정상으로 판정합니다.`;
- if(/위양성률/.test(k))return `이상이 없는데 AI가 이상으로 표시하는 비율입니다(100 − 특이도). 낮을수록 좋습니다.\n${v}: 정상 100건 중 ${x===100&&N.length<2?'':'약 '}${cnt()}건을 이상으로 표시합니다.`;
- if(/정확도/.test(k))return `정상과 이상을 합쳐 맞게 판정한 비율입니다. 대상 중 환자 비율에 따라 달라집니다.\n${v}: 100건 중 ${x===100&&N.length<2?'':'약 '}${cnt()}건을 맞게 판정합니다.`;
- if(/F1/.test(k))return `정밀도(양성 판정 중 실제 환자 비율)와 재현율(민감도)의 조화평균입니다. 1에 가까울수록 놓침과 잘못된 양성 판정이 모두 적습니다.\n계산식: 2 × (정밀도 × 재현율) ÷ (정밀도 + 재현율)`;
- if(/NPV/.test(k))return `AI가 음성으로 판정했을 때 실제로도 음성일 확률(음성예측도)입니다. 질환이 드문 집단에서는 높게 나옵니다.\n${v}: 음성 판정 1,000건 중 약 ${R(x*10)}건이 실제 음성입니다.`;
- if(/ICC/.test(k))return `AI와 사람의 측정값이 얼마나 일치하는지 나타냅니다. 1에 가까울수록 일치하며, 보통 0.9 이상이면 매우 높은 일치로 봅니다.`;
- if(/κ/.test(k))return `우연히 일치할 가능성을 뺀 분류 일치도입니다. 1은 완전 일치, 0은 우연 수준이며, 보통 0.8을 넘으면 매우 높은 일치로 봅니다.`;
- if(/MAE/.test(k))return `AI 값과 기준 값의 차이를 평균한 오차입니다. 낮을수록 정확합니다.\n${v}: 기준과 평균 ${v} 차이가 납니다.`;
- if(/HR/.test(k))return `기준 집단과 비교한 사건 발생 위험의 비율(위험비)입니다. 1보다 크면 위험이 높습니다.\n${v}: 기준 집단의 약 ${v}배입니다. AI의 정확도를 뜻하는 값은 아닙니다.`;
- if(/발생률비/.test(k))return `가장 위험한 집단의 발생률이 가장 낮은 집단의 몇 배인지 나타냅니다.\n${v}: 약 ${R(x)}배입니다.`;
- if(/오즈비/.test(k))return `가장 위험한 집단과 가장 낮은 집단의 질환 오즈(있을 확률÷없을 확률)를 비교한 값입니다. 클수록 집단 구분이 뚜렷합니다.`;
+ if(/95% CI/.test(k))return '결과의 불확실성을 감안한 범위(95% 신뢰구간)의 가장 낮은 값임. 실제 성능이 이보다 낮을 가능성은 크지 않다는 뜻임.';
+ if(/AUROC/.test(k)){const a=N.length?N.map(n=>R(n*100)).join('·'):'';return `이상이 있는 경우와 없는 경우를 구분하는 능력임. 0.5는 우연, 1.0은 완벽한 구분임.${a?`\n${v}: 이상이 있는 쪽과 없는 쪽을 하나씩 뽑으면 100번 중 약 ${a}번 이상이 있는 쪽에 더 높은 점수를 줌.`:''}`;}
+ if(/민감도/.test(k))return `실제로 이상이 있는 ${les}를 AI가 찾아내는 비율임. 높을수록 놓침이 적음.\n${v}: 이상이 있는 ${les} 100건 중 ${x===100&&N.length<2?'':'약 '}${cnt()}건을 찾음.`;
+ if(/특이도/.test(k))return `실제로 이상이 없는 경우를 AI가 정상으로 판정하는 비율임. 높을수록 불필요한 추가 검사가 적음.\n${v}: 정상 100건 중 ${x===100&&N.length<2?'':'약 '}${cnt()}건을 정상으로 판정함.`;
+ if(/위양성률/.test(k))return `이상이 없는데 AI가 이상으로 표시하는 비율임(100 − 특이도). 낮을수록 좋음.\n${v}: 정상 100건 중 ${x===100&&N.length<2?'':'약 '}${cnt()}건을 이상으로 표시함.`;
+ if(/정확도/.test(k))return `정상과 이상을 합쳐 맞게 판정한 비율임. 대상 중 환자 비율에 따라 달라짐.\n${v}: 100건 중 ${x===100&&N.length<2?'':'약 '}${cnt()}건을 맞게 판정함.`;
+ if(/F1/.test(k))return `정밀도(양성 판정 중 실제 환자 비율)와 재현율(민감도)의 조화평균임. 1에 가까울수록 놓침과 잘못된 양성 판정이 모두 적음.\n계산식: 2 × (정밀도 × 재현율) ÷ (정밀도 + 재현율)`;
+ if(/NPV/.test(k))return `AI가 음성으로 판정했을 때 실제로도 음성일 확률(음성예측도)임. 질환이 드문 집단에서는 높게 나옴.\n${v}: 음성 판정 1,000건 중 약 ${R(x*10)}건이 실제 음성임.`;
+ if(/ICC/.test(k))return `AI와 사람의 측정값이 얼마나 일치하는지 나타냄. 1에 가까울수록 일치하며, 보통 0.9 이상이면 매우 높은 일치로 봄.`;
+ if(/κ/.test(k))return `우연히 일치할 가능성을 뺀 분류 일치도임. 1은 완전 일치, 0은 우연 수준이며, 보통 0.8을 넘으면 매우 높은 일치로 봄.`;
+ if(/MAE/.test(k))return `AI 값과 기준 값의 차이를 평균한 오차임. 낮을수록 정확함.\n${v}: 기준과 평균 ${v} 차이가 남.`;
+ if(/HR/.test(k))return `기준 집단과 비교한 사건 발생 위험의 비율(위험비)임. 1보다 크면 위험이 높음.\n${v}: 기준 집단의 약 ${v}배임. AI의 정확도를 뜻하는 값은 아님.`;
+ if(/발생률비/.test(k))return `가장 위험한 집단의 발생률이 가장 낮은 집단의 몇 배인지 나타냄.\n${v}: 약 ${R(x)}배임.`;
+ if(/오즈비/.test(k))return `가장 위험한 집단과 가장 낮은 집단의 질환 오즈(있을 확률÷없을 확률)를 비교한 값임. 클수록 집단 구분이 뚜렷함.`;
  return '';
 }
 /* Overview용 짧은 처리 시간. 조건·출처는 상세 페이지의 원문을 따른다. */
@@ -80,17 +80,17 @@ function ktBadgesShort(p){
  const kr=ktStatus(p,'MFDS')==='보유',F=reg.fda?.records||[],own=F.filter(x=>x.relation!=='separate_product'),sep=F.filter(x=>x.relation==='separate_product'),ce=ktStatus(p,'CE'),cr=reg.ce?.records||[];
  const other=KT_FDA_OTHER_PRODUCT.has(String(p.id));
  const fda=own.length?b('FDA','on',false,'FDA 허가',own.map(ds).join('\n')+(sep.length?'\n별도 품목: '+sep.map(ds).join('\n'):''))
-  :sep.length?b('FDA',other?'sep':'on',true,other?'FDA: 같은 회사의 다른 제품이 허가됨':'FDA 허가 있음 · 연동 제품과 범위가 다름',sep.map(ds).join('\n')+(other?'\n연동 제품 자체의 FDA 허가는 확인되지 않았습니다.':'\n연동 제품의 기능 전체가 허가된 것은 아닙니다.'))
-  :b('FDA','',false,'FDA','공식 등록 근거를 확인하지 못했습니다. 미허가로 확정한 것은 아닙니다.');
- return b('MFDS',kr?'on':'',false,kr?`식약처 ${r.kr_status||''}`:'식약처',kr?(r.mfds||'보유'):'허가·인증·신고 근거를 확인하지 못했습니다.')
-  +b('CE',ce==='보유'?'on':'',false,'CE',ce==='보유'?cr.filter(x=>x.product_match).map(x=>`${x.number} · ${x.holder}`).join('\n'):cr.length?`제조사 인증서(${cr[0].number})는 확인했으나, 이 제품이 인증 범위에 포함되는지는 확인되지 않았습니다.`:'공식 인증서 근거를 확인하지 못했습니다. 미보유로 확정한 것은 아닙니다.')+fda;
+  :sep.length?b('FDA',other?'sep':'on',true,other?'FDA: 같은 회사의 다른 제품이 허가됨':'FDA 허가 있음 · 연동 제품과 범위가 다름',sep.map(ds).join('\n')+(other?'\n연동 제품 자체의 FDA 허가는 확인되지 않았음.':'\n연동 제품의 기능 전체가 허가된 것은 아님.'))
+  :b('FDA','',false,'FDA','공식 등록 근거를 확인하지 못했음. 미허가로 확정한 것은 아님.');
+ return b('MFDS',kr?'on':'',false,kr?`식약처 ${r.kr_status||''}`:'식약처',kr?(r.mfds||'보유'):'허가·인증·신고 근거를 확인하지 못했음.')
+  +b('CE',ce==='보유'?'on':'',false,'CE',ce==='보유'?cr.filter(x=>x.product_match).map(x=>`${x.number} · ${x.holder}`).join('\n'):cr.length?`제조사 인증서(${cr[0].number})는 확인했으나, 이 제품이 인증 범위에 포함되는지는 확인되지 않았음.`:'공식 인증서 근거를 확인하지 못했음. 미보유로 확정한 것은 아님.')+fda;
 }
 function ktMetricBasis(p){const x=p.technical.perf?.refs?.[0];return x?`<p class="ius metric-basis" title="${ktText(x.t)} · ${ktText(x.src)}"><b>지표 기준</b> ${ktText(x.t)} · ${ktText(x.src)}</p>`:'';}
 function ktRanges(p){
  const data=p.evidence.range_data||{},R=data.records||[];
- if(!R.length)return `<p class="ius">자료별 범위: 확인 필요 · 출처와 평가 기준이 확인된 AI 단독 수치만 집계합니다.</p>`;
+ if(!R.length)return `<p class="ius">자료별 범위: 확인 필요 · 출처와 평가 기준이 확인된 AI 단독 수치만 집계함.</p>`;
  const groups={};for(const x of R)(groups[x.metric]??=[]).push(x);
- return `<details class="kt-range"><summary>자료별 범위 · 확인된 대표자료 포함</summary><p class="ius">${ktText(data.note)} 대상·버전·질환이 다른 자료의 단순 최저·최고이며 제품 간 순위를 뜻하지 않습니다.</p>${Object.entries(groups).map(([k,L])=>{
+ return `<details class="kt-range"><summary>자료별 범위 · 확인된 대표자료 포함</summary><p class="ius">${ktText(data.note)} 대상·버전·질환이 다른 자료의 단순 최저·최고이며 제품 간 순위를 뜻하지 않음.</p>${Object.entries(groups).map(([k,L])=>{
   const vals=L.flatMap(x=>x.values),lo=Math.min(...vals),hi=Math.max(...vals),pct=k!=='AUROC'?'%':'',n=new Set(L.map(x=>(x.url||x.source).split('#')[0])).size;
   return `<div class="range-line"><b>${ktText(k)}</b><span>${lo}${pct}${hi!==lo?' ~ '+hi+pct:''}</span><span>${n}건${lo===hi?' · 단일 점추정치':''}</span></div><ul class="range-sources">${L.map(x=>`<li>${x.url?`<a href="${esc(x.url)}" target="_blank" rel="noopener">${ktText(x.source)} ↗</a>`:ktText(x.source)} · ${x.values.map(v=>v+pct).join(' / ')} · ${ktText(x.target)}</li>`).join('')}</ul>`;
  }).join('')}</details>`;
@@ -140,14 +140,14 @@ function ktPaperRow(s,p){
  return `<article class="pl2"><p class="pl2m">${[s.year,s.venue||ktSourceLabel(s),ktDesign(s)].filter(Boolean).map(x=>ktText(x)).join(' · ')}${ktWos(s)}</p><p class="pl2k">${km?esc(km):'요약 작성 전'}</p><p class="pl2t">${ktTitleLink(s)}</p><button type="button" class="pl2b" data-rev="${esc(rk)}">논문 요약</button></article>`;
 }
 function ktPaperList(p,other=false){
- const S=other?ktOther(p):ktIntro(p);if(!S.length)return `<p class="ius">${other?'등록된 기타 자료가 없습니다.':'동료심사 논문 확인 필요'}</p>`;
+ const S=other?ktOther(p):ktIntro(p);if(!S.length)return `<p class="ius">${other?'등록된 기타 자료가 없음.':'동료심사 논문 확인 필요'}</p>`;
  return `<div class="paper-list">${S.slice(0,10).map(s=>ktPaperRow(s,p)).join('')}${S.length>10?`<details class="paper-all"><summary>전체 보기 · 나머지 ${S.length-10}건 (총 ${S.length}건)</summary>${S.slice(10).map(s=>ktPaperRow(s,p)).join('')}</details>`:''}</div>`;
 }
 function ktCore(p){
  const S=ktPapers(p),H=p.evidence.highlights||[],selected=[];
  for(const h of H){const s=S.find(s=>s.doi&&s.doi.toLowerCase()===h.doi?.toLowerCase());if(s&&!selected.includes(s))selected.push(s);if(selected.length===3)break;}
  for(const s of S){if(selected.length>=Math.min(3,S.length))break;if(!selected.includes(s)&&s.result)selected.push(s);}
- if(!selected.length)return '<p class="ius">직접 성능을 확인할 핵심 논문은 확인 필요입니다. 공개 임상자료와 기타 자료를 함께 확인하세요.</p>';
+ if(!selected.length)return '<p class="ius">직접 성능을 확인할 핵심 논문은 확인 필요임. 공개 임상자료와 기타 자료를 함께 확인 바람.</p>';
  return `<div class="core-evidence">${selected.map(s=>`<article><span class="ius">${ktDesign(s)} · ${s.year||'연도 확인 필요'} · ${esc(s.venue||'')}</span><h4>${esc(s.title)}</h4><p>대상: ${ktText(s.n||'확인 필요')}</p><p>${ktText(s.result||'확인 필요')}</p>${ktOriginal(s)}</article>`).join('')}</div>`;
 }
 function ktTraining(p){
@@ -158,15 +158,15 @@ function ktTraining(p){
 const KT_GP='왼손·손목 X선을 성별·나이별 표준 영상 도감과 비교해, 가장 비슷한 영상의 나이를 골연령으로 정하는 방식. 이 제품은 GP 방식으로 학습한 AI가 골연령 추정.\n참고: 도감은 1931~1942년 미국 아동 영상이 바탕이라, 한국 소아의 실제 나이와 차이가 있을 수 있음.\n\n다른 골연령 평가 방식\n· TW(Tanner-Whitehouse, TW2·TW3): 손·손목 뼈를 하나씩 등급으로 매기고 점수를 합산\n· Fels: 손·손목 뼈의 여러 성숙 지표를 통계적으로 계산\n· Sauvegrain: 팔꿈치 X선으로 평가하며, 주로 사춘기에 사용';
 function ktGp(v){return has(v)?ktText(v).replace(/Greulich-Pyle \(GP\) 방식의 골연령 모델|GP 방식/,m=>`<span class="gl" tabindex="0" data-tip-t="${m}" data-tip="${esc(KT_GP)}">${m}</span>`):v;}
 /* Heuron PD: clinical context, separate from the approved intended use. */
-const KT_PD_PURPOSE = '흑질은 중뇌에서 도파민을 만들어 운동을 조절하는 부위입니다. 파킨슨병에서는 이 부위의 도파민 신경세포가 감소합니다.\n\n① 나이그로좀 자동 분석 — 나이그로좀-1은 흑질 내 작은 신경세포 집단으로, 파킨슨병 등 신경퇴행성 파킨슨증에서는 특정 MRI의 정상 고신호(제비꼬리 징후)가 감소하거나 소실될 수 있습니다. 육안 식별이 어렵고 판독자별 차이가 있어 자동 분석은 일관된 이상 소견 평가를 돕습니다.\n\n② 뉴로멜라닌 정량 분석 — 도파민 신경세포 내 색소인 뉴로멜라닌과 관련된 MRI 신호나 영역의 크기가 신경세포 소실에 따라 감소할 수 있습니다. 정량화하면 육안으로 판단하기 어려운 차이를 수치로 비교할 수 있습니다.\n\n두 결과는 상호 보완적인 영상 정보이며, 단독으로 파킨슨병을 확진하거나 진행 정도를 단정할 수 없습니다.\n근거: PMID 30363419, 33418131, 37915245.';
+const KT_PD_PURPOSE = '흑질은 중뇌에서 도파민을 만들어 운동을 조절하는 부위임. 파킨슨병에서는 이 부위의 도파민 신경세포가 감소함.\n\n① 나이그로좀 자동 분석 — 나이그로좀-1은 흑질 내 작은 신경세포 집단으로, 파킨슨병 등 신경퇴행성 파킨슨증에서는 특정 MRI의 정상 고신호(제비꼬리 징후)가 감소하거나 소실될 수 있음. 육안 식별이 어렵고 판독자별 차이가 있어 자동 분석은 일관된 이상 소견 평가를 도움.\n\n② 뉴로멜라닌 정량 분석 — 도파민 신경세포 내 색소인 뉴로멜라닌과 관련된 MRI 신호나 영역의 크기가 신경세포 소실에 따라 감소할 수 있음. 정량화하면 육안으로 판단하기 어려운 차이를 수치로 비교할 수 있음.\n\n두 결과는 상호 보완적인 영상 정보이며, 단독으로 파킨슨병을 확진하거나 진행 정도를 단정할 수 없음.\n근거: PMID 30363419, 33418131, 37915245.';
 function ktPurposeLabel(p){
  return String(p.id)==='820' ? `사용목적 <button type="button" class="gl ez" style="background:transparent" aria-label="나이그로좀과 뉴로멜라닌의 분석 이유" data-tip-t="왜 이 두 가지를 분석할까?" data-tip="${esc(KT_PD_PURPOSE)}">?</button>` : '사용목적';
 }
 /* Heuron PD: explain the clinical purpose of each existing output, not new functionality. */
 const KT_PD_OUTPUT_TIPS = {
- '나이그로좀 영역 시각화':'나이그로좀-1은 매우 작고 MRI에서 주변 조직과 구분하기 어려울 수 있습니다. 분석 영역을 영상에 표시하면 의료인이 AI가 어느 부위를 평가했는지 확인하고 좌우 소견과 원본 영상을 대조할 수 있습니다.\n근거: PMID 30363419, 40736409.',
- '도파민 신경세포 변성 유무':'흑질의 도파민 신경세포 소실은 파킨슨병의 주요 병리 변화입니다. 나이그로좀 고신호의 감소·소실 같은 MRI 소견을 통해 신경퇴행성 파킨슨증 가능성을 판단하는 데 참고할 수 있습니다. MRI는 신경세포 자체를 직접 관찰하는 검사가 아니며, 이 결과는 변성 유무의 확정 판정이 아닙니다.\n근거: PMID 30363419.',
- '흑질 고신호 정량':'나이그로좀-1에 해당하는 흑질의 고신호(DNH)는 신경퇴행성 파킨슨증에서 감소하거나 소실될 수 있습니다. 영상 신호의 특징을 수치화하면 단순 육안 판정 외에 좌우 차이와 이상 정도를 객관적으로 비교하는 데 도움이 됩니다. 수치가 신경세포 수나 질환 진행 정도를 직접 의미하지는 않습니다.\n근거: PMID 30363419, 37915245.'
+ '나이그로좀 영역 시각화':'나이그로좀-1은 매우 작고 MRI에서 주변 조직과 구분하기 어려울 수 있음. 분석 영역을 영상에 표시하면 의료인이 AI가 어느 부위를 평가했는지 확인하고 좌우 소견과 원본 영상을 대조할 수 있음.\n근거: PMID 30363419, 40736409.',
+ '도파민 신경세포 변성 유무':'흑질의 도파민 신경세포 소실은 파킨슨병의 주요 병리 변화임. 나이그로좀 고신호의 감소·소실 같은 MRI 소견을 통해 신경퇴행성 파킨슨증 가능성을 판단하는 데 참고할 수 있음. MRI는 신경세포 자체를 직접 관찰하는 검사가 아니며, 이 결과는 변성 유무의 확정 판정이 아님.\n근거: PMID 30363419.',
+ '흑질 고신호 정량':'나이그로좀-1에 해당하는 흑질의 고신호(DNH)는 신경퇴행성 파킨슨증에서 감소하거나 소실될 수 있음. 영상 신호의 특징을 수치화하면 단순 육안 판정 외에 좌우 차이와 이상 정도를 객관적으로 비교하는 데 도움이 됨. 수치가 신경세포 수나 질환 진행 정도를 직접 의미하지는 않음.\n근거: PMID 30363419, 37915245.'
 };
 function ktPdOutput(p,compact=false){
  const html=compact?ktText(p.technical.output||'확인 필요'):ktLines(p.technical.output);
@@ -175,7 +175,7 @@ function ktPdOutput(p,compact=false){
 }
 function ktOutputLabel(p){
  if(String(p.id)!=='820')return '출력';
- const tip='시각화는 분석 위치를 확인하고, 변성 관련 소견은 진단 판단을 돕고, 고신호 정량은 육안으로 구분하기 어려운 차이를 수치로 비교하기 위한 정보입니다. 각 출력 항목에 마우스를 올리면 자세한 이유를 볼 수 있습니다.';
+ const tip='시각화는 분석 위치를 확인하고, 변성 관련 소견은 진단 판단을 돕고, 고신호 정량은 육안으로 구분하기 어려운 차이를 수치로 비교하기 위한 정보임. 각 출력 항목에 마우스를 올리면 자세한 이유를 볼 수 있음.';
  return `출력 <button type="button" class="gl ez" style="background:transparent" aria-label="출력 항목의 임상적 활용 이유" data-tip-t="왜 이 결과를 제공할까?" data-tip="${esc(tip)}">?</button>`;
 }
 function ktSpec(p){
@@ -196,8 +196,8 @@ function ktVendorClaims(p){
 }
 function ktClinicalDocs(p){
  const D=p.evidence.clinical_documents||[];
- if(!D.length&&/비해당/.test(p.regulatory.kr_status||''))return '<p class="ius">의료기기 비해당 제품의 건강관리 관련 연구입니다. 의료기기 허가 임상자료와 구분됩니다.</p>';
- return `<div class="clinical-docs" id="s-clinical"><h4>임상시험 결과·제출 임상자료</h4>${D.length?'<p class="ius">문서별 주요 결과와 공개 평가보고서의 해당 페이지입니다. 제출 임상시험 결과보고서 전체 원문과 구분됩니다.</p>':'<p class="ius">제품과 허가번호가 일치하는 공개 임상시험 결과보고서 원문·요약: 확인 필요</p>'}${D.map(x=>`<article class="clinical-document"><span class="ius">${esc(x.type)}</span><h5>${esc(x.title)}</h5><p>대상: ${ktText(x.target)}${x.design?' · '+ktText(x.design):''}</p><p><b>주요 결과</b> ${ktText(x.result)}</p><button class="pdfb" type="button" data-pdf="${esc(x.file)}#page=${x.page}" data-pdft="${esc(x.title)} · ${x.page}${x.end_page?'~'+x.end_page:''}쪽">결과 원문 ${x.page}${x.end_page?'~'+x.end_page:''}쪽 보기</button> <button class="pdfb" type="button" data-pdf="${esc(x.file)}" data-pdft="${esc(x.source)} 전체 공개 평가보고서">공개 평가보고서 전체 보기</button><div class="ius">출처: ${esc(x.source)} · ${esc(x.note||'제출보고서 전체 원문은 미확보입니다.')}</div></article>`).join('')}</div>`;
+ if(!D.length&&/비해당/.test(p.regulatory.kr_status||''))return '<p class="ius">의료기기 비해당 제품의 건강관리 관련 연구임. 의료기기 허가 임상자료와 구분됨.</p>';
+ return `<div class="clinical-docs" id="s-clinical"><h4>임상시험 결과·제출 임상자료</h4>${D.length?'<p class="ius">문서별 주요 결과와 공개 평가보고서의 해당 페이지임. 제출 임상시험 결과보고서 전체 원문과 구분됨.</p>':'<p class="ius">제품과 허가번호가 일치하는 공개 임상시험 결과보고서 원문·요약: 확인 필요</p>'}${D.map(x=>`<article class="clinical-document"><span class="ius">${esc(x.type)}</span><h5>${esc(x.title)}</h5><p>대상: ${ktText(x.target)}${x.design?' · '+ktText(x.design):''}</p><p><b>주요 결과</b> ${ktText(x.result)}</p><button class="pdfb" type="button" data-pdf="${esc(x.file)}#page=${x.page}" data-pdft="${esc(x.title)} · ${x.page}${x.end_page?'~'+x.end_page:''}쪽">결과 원문 ${x.page}${x.end_page?'~'+x.end_page:''}쪽 보기</button> <button class="pdfb" type="button" data-pdf="${esc(x.file)}" data-pdft="${esc(x.source)} 전체 공개 평가보고서">공개 평가보고서 전체 보기</button><div class="ius">출처: ${esc(x.source)} · ${esc(x.note||'제출보고서 전체 원문은 미확보임.')}</div></article>`).join('')}</div>`;
 }
 /* 급여 자료가 없는 제품은 구분만 표시하고 사용기간·가격·고시·보고서 칸은 만들지 않는다. */
 function ktNoReimb(p){const t=p.regulatory.reimb?.type||'';return /해당 없음/.test(t)?'해당 없음':!t||/미확인/.test(t)?'미확인':'';}
@@ -287,7 +287,7 @@ function detail(p){
  const coreMetric=M(p).auroc_display?'AUROC '+M(p).auroc_display:tiles[0]?tiles[0].k+' '+tiles[0].v:'';
  const headline=l==='E'?`성능 근거 미확인 · 참고자료 ${ktOther(p).length}건`:(tiles.length?`${coreMetric} · ${(f.refs?.[0]?.t||'대상 확인 필요').split('(')[0]} · ${f.refs?.[0]?.src||'기준 확인 필요'}`:e.headline||'핵심 결과 확인 필요');
  const sections=[['tech','Spec',ktSpec(p)],['ev','Evidence',adPending(p)?(p.added.auto?auEvidence(p):AD_TODO):ktEvidence(p)],['access','인증·급여',adPending(p)?(p.added.auto||p.added.ledger_no?auAccess(p):AD_TODO):ktAccess(p)],...(p.vendor_claims?.claims?.length?[['vendor','제조사 기재 확인',ktVendorClaims(p)]]:[]),['src','출처',ktSrcFold(srcList(p,e.studies||[]))+(adPending(p)?'':ktPending(p))]];
- app.innerHTML=`<div class="wrap kt-detail"><div class="crumb"><a href="#/">마이링크 연동 AI</a> / ${esc(p.product)}</div><section class="kt-intro" id="s-intro"><div class="dh"><div><span class="ius">${p.category===AD_UNKNOWN?'임상 분야 확인 필요':esc(p.category)}</span><h1>${esc(p.product)}</h1>${p.aka?`<p class="ius" title="식약처 허가 제품명으로 표기합니다">식약처 허가 제품명 · 이전 표기 ${esc(p.aka)}</p>`:''}<div class="co">${vLink(p.vendor)}</div><p class="psl">${ktGp(g.summary_line||g.task||'제품 설명 확인 필요')}</p>${ktLinks(g)}<dl class="psum"><dt>입력</dt><dd>${ktText(g.input_data||'확인 필요')}</dd><dt>${ktOutputLabel(p)}</dt><dd>${ktPdOutput(p,true)}</dd></dl>${ktIntroSay(p)}</div><aside class="evbox compact-evidence">${ktAside(p)}${ktHasBrief(p)?`<button type="button" class="dkb2" data-deck="${esc(p.id)}">외부 발표용</button><button type="button" class="dkb2 int" data-deck="${esc(p.id)}i">내부 발표용</button>`:''}</aside></div>${adBanner(p)}${productGallery(p)||'<p>제품 화면 확인 필요</p>'}</section>
+ app.innerHTML=`<div class="wrap kt-detail"><div class="crumb"><a href="#/">마이링크 연동 AI</a> / ${esc(p.product)}</div><section class="kt-intro" id="s-intro"><div class="dh"><div><span class="ius">${p.category===AD_UNKNOWN?'임상 분야 확인 필요':esc(p.category)}</span><h1>${esc(p.product)}</h1>${p.aka?`<p class="ius" title="식약처 허가 제품명으로 표기함">식약처 허가 제품명 · 이전 표기 ${esc(p.aka)}</p>`:''}<div class="co">${vLink(p.vendor)}</div><p class="psl">${ktGp(g.summary_line||g.task||'제품 설명 확인 필요')}</p>${ktLinks(g)}<dl class="psum"><dt>입력</dt><dd>${ktText(g.input_data||'확인 필요')}</dd><dt>${ktOutputLabel(p)}</dt><dd>${ktPdOutput(p,true)}</dd></dl>${ktIntroSay(p)}</div><aside class="evbox compact-evidence">${ktAside(p)}${ktHasBrief(p)?`<button type="button" class="dkb2" data-deck="${esc(p.id)}">외부 발표용</button><button type="button" class="dkb2 int" data-deck="${esc(p.id)}i">내부 발표용</button>`:''}</aside></div>${adBanner(p)}${productGallery(p)||'<p>제품 화면 확인 필요</p>'}</section>
  <nav class="tabs" id="tabs"><a href="#" data-jump="intro">제품 소개</a>${sections.map(([k,title])=>`<a href="#" data-jump="${k}">${title}</a>`).join('')}</nav>${sections.map(([k,title,html])=>`<section class="ds" id="s-${k}"><h2>${title}</h2>${html}</section>`).join('')}<p><a href="#/">← 목록으로</a></p></div>`;
  ktGloss(app.querySelector('.kt-detail'));
  const ss=[...document.querySelectorAll('.kt-intro,.kt-detail>.ds,.kt-detail .ds')],links=[...document.querySelectorAll('#tabs a')];
@@ -346,7 +346,7 @@ function ktMfdsDocs(p){
  const here0=c=>docs.find(x=>c==='p'?/작용원리/.test(x.title):c==='f'?/성능/.test(x.title):false);
  const page=(no,k)=>`${base}/${k==='D'?'digitSearch':'search'}/data/MNU20237?itemNoFullname=${encodeURIComponent(no.replace(/^D /,'').replace(/\s/g,''))}&searchYn=true`;
  const perf=docs.filter(x=>/성능/.test(x.title)).map(x=>`<p class="md-sum"><b>허가 성능 기준</b>${x.part?` ${esc(x.part)} ·`:''} ${esc(x.result)}</p>`).join('');
- if(!M)return `<div class="mfds-document-list">${perf}<p class="ius">식약처에 공개된 항목별 문서를 확인하지 못했습니다.</p>${mfdsLink(p)}</div>`;
+ if(!M)return `<div class="mfds-document-list">${perf}<p class="ius">식약처에 공개된 항목별 문서를 확인하지 못했음.</p>${mfdsLink(p)}</div>`;
  // 한 제품이 여러 허가 품목으로 구성된 경우(예: Heuron PD = Heuron IPD + Heuron NM) 품목마다 표를 따로 그림
  const tab=(G,key,here)=>{
   const K=['D','L'].filter(k=>G[k]),head=k=>k==='D'?'현행 허가':G.D?'전환 전 허가':'허가';
@@ -358,34 +358,34 @@ function ktMfdsDocs(p){
   const cap=M.parts?`<h4 class="md-part">${esc(G.label||'')}</h4>`:'';
   return `${cap}<div class="md-wrap"><table class="md-tab"><thead><tr><th scope="col">공개 항목</th>${K.map(k=>`<th scope="col">${head(k)}<small><a href="${esc(page(G[k].no,k))}" target="_blank" rel="noopener">${esc(G[k].no)} ↗</a></small></th>`).join('')}</tr></thead><tbody>${KT_MFDS_ITEMS.filter(([c])=>K.some(k=>G[k].f[c])||here(c)).map(([c,t,n])=>`<tr><th scope="row">${t}</th>${K.map(k=>`<td>${cell(k,c,n)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`};
  const tables=tab(M,p.id,here0)+(M.parts||[]).map(G=>tab(G,`${p.id}/${G.code}`,()=>null)).join('');
- const parts=M.parts?`${esc(p.product)}의 허가 문서는 ${[M,...M.parts].map(G=>esc(G.label)).join(' · ')} 품목별로 따로 공개되어 있습니다. `:'';
- return `<div class="mfds-document-list">${perf}${tables}${mfdsLink(p)}<p class="ius">${parts}${M.note?esc(M.note)+'입니다. ':''}${M.D&&M.L?'작용원리·외형·성능 등은 디지털의료기기로 전환되기 전 허가번호로 공개되어 있습니다. ':''}식약처가 공개한 항목만 표시합니다. 문서는 식약처 의료기기안심책방 공개 원본을 그대로 보관한 것입니다(2026-12-17 저장). 임상시험·시험검사 성적서 원문은 공개되지 않습니다. 2026-12-17 조회</p></div>`;
+ const parts=M.parts?`${esc(p.product)}의 허가 문서는 ${[M,...M.parts].map(G=>esc(G.label)).join(' · ')} 품목별로 따로 공개되어 있음. `:'';
+ return `<div class="mfds-document-list">${perf}${tables}${mfdsLink(p)}<p class="ius">${parts}${M.note?esc(M.note)+'임. ':''}${M.D&&M.L?'작용원리·외형·성능 등은 디지털의료기기로 전환되기 전 허가번호로 공개되어 있음. ':''}식약처가 공개한 항목만 표시함. 문서는 식약처 의료기기안심책방 공개 원본을 그대로 보관한 것임(2026-12-17 저장). 임상시험·시험검사 성적서 원문은 공개되지 않음. 2026-12-17 조회</p></div>`;
 }
 /* Web of Science 색인 배지. data/journal_wos.json(Clarivate Master Journal List 공개 검색) → journals.js wos */
 function ktWosOf(s){const v=String(s?.venue||'').replace(/\s+20\d\d$/,''),I=window.KT_JOURNALS?.items||{};return (I[v]||I[v==='PLoS ONE'?'PLOS ONE':'']||{}).wos||null;}
 function ktIndexMeaning(code){
  const D={
-  SCIE:'Science Citation Index Expanded · 자연과학·공학·의학 분야의 학술지를 평가·색인하는 Web of Science 핵심 컬렉션입니다. 흔히 말하는 SCI급의 대표적인 현재 색인입니다.',
-  SCI:'Science Citation Index · 과거에 사용되던 과학기술 분야 색인 명칭입니다. 현재 저널 정보에서는 통상 SCIE 여부를 확인합니다.',
-  SSCI:'Social Sciences Citation Index · 사회과학 분야 학술지를 평가·색인하는 Web of Science 핵심 컬렉션입니다.',
-  AHCI:'Arts & Humanities Citation Index · 예술·인문학 분야 학술지를 평가·색인하는 Web of Science 핵심 컬렉션입니다.',
-  ESCI:'Emerging Sources Citation Index · Web of Science의 등재 초기·신흥 학술지 컬렉션입니다. SCIE·SSCI·AHCI와는 구분해 표시합니다.',
-  SCOPUS:'Scopus · Elsevier가 운영하는 초록·인용 데이터베이스입니다. Web of Science 색인과는 별도의 데이터베이스입니다.',
-  KCI:'Korea Citation Index · 한국연구재단이 운영하는 국내 학술지 인용·색인 데이터베이스입니다.'
+  SCIE:'Science Citation Index Expanded · 자연과학·공학·의학 분야의 학술지를 평가·색인하는 Web of Science 핵심 컬렉션임. 흔히 말하는 SCI급의 대표적인 현재 색인임.',
+  SCI:'Science Citation Index · 과거에 사용되던 과학기술 분야 색인 명칭임. 현재 저널 정보에서는 통상 SCIE 여부를 확인함.',
+  SSCI:'Social Sciences Citation Index · 사회과학 분야 학술지를 평가·색인하는 Web of Science 핵심 컬렉션임.',
+  AHCI:'Arts & Humanities Citation Index · 예술·인문학 분야 학술지를 평가·색인하는 Web of Science 핵심 컬렉션임.',
+  ESCI:'Emerging Sources Citation Index · Web of Science의 등재 초기·신흥 학술지 컬렉션임. SCIE·SSCI·AHCI와는 구분해 표시함.',
+  SCOPUS:'Scopus · Elsevier가 운영하는 초록·인용 데이터베이스임. Web of Science 색인과는 별도의 데이터베이스임.',
+  KCI:'Korea Citation Index · 한국연구재단이 운영하는 국내 학술지 인용·색인 데이터베이스임.'
  };
- return D[code]||'학술지 색인 데이터베이스에 등재되었음을 뜻합니다. 등재 사실만으로 개별 논문의 연구 품질이 보장되는 것은 아닙니다.';
+ return D[code]||'학술지 색인 데이터베이스에 등재되었음을 뜻함. 등재 사실만으로 개별 논문의 연구 품질이 보장되는 것은 아님.';
 }
 function ktWos(s){
  const w=ktWosOf(s);if(!w)return '';
  const codes=w.split('+'),sc=codes.includes('SCIE');
- const tip=codes.map(k=>k+': '+ktIndexMeaning(k)).join('\n\n')+'\n\n조회 기준: Clarivate Master Journal List '+(window.KT_JOURNALS?.wos_asof||'기준일 미상')+'. 색인은 저널 단위 정보이며 논문 자체의 품질 등급은 아닙니다.';
- return ` <span class="wosb ${sc?'wos-scie':'wos-esci'} gl" tabindex="0" data-tip-t="저널 색인: ${esc(w.replace('+',' · '))}" data-tip="${esc(tip)}" title="${esc(tip)}" aria-label="${esc('저널 색인 '+w+'. 마우스를 올리면 의미를 확인할 수 있습니다.')}">${sc?'SCIE':w}</span>`;
+ const tip=codes.map(k=>k+': '+ktIndexMeaning(k)).join('\n\n')+'\n\n조회 기준: Clarivate Master Journal List '+(window.KT_JOURNALS?.wos_asof||'기준일 미상')+'. 색인은 저널 단위 정보이며 논문 자체의 품질 등급은 아님.';
+ return ` <span class="wosb ${sc?'wos-scie':'wos-esci'} gl" tabindex="0" data-tip-t="저널 색인: ${esc(w.replace('+',' · '))}" data-tip="${esc(tip)}" title="${esc(tip)}" aria-label="${esc('저널 색인 '+w+'. 마우스를 올리면 의미를 확인할 수 있음.')}">${sc?'SCIE':w}</span>`;
 }
 /* 저널명에 마우스를 올리거나 누르면 뜨는 저널 정보. 자체 점수를 만들지 않고 외부 지표만 나열한다. */
 function ktJcr(s){
  const q=s.jcr_quartile||s.jcr_q||null,field=s.jcr_category||s.jcr_field||null,year=s.jcr_year||null;
  const v=q?String(q).toUpperCase():'미확인';
- const tip=[field?'JCR 분야: '+field:'JCR 분야: 미확인',year?'JCR 기준 연도: '+year:'JCR 기준 연도: 미확인','JCR 사분위는 분야별 저널 순위이며 개별 논문의 품질 점수가 아닙니다.'].join(' · ');
+ const tip=[field?'JCR 분야: '+field:'JCR 분야: 미확인',year?'JCR 기준 연도: '+year:'JCR 기준 연도: 미확인','JCR 사분위는 분야별 저널 순위이며 개별 논문의 품질 점수가 아님.'].join(' · ');
  return `<span class="jif ${q?'':'none'}" title="${esc(tip)}">${q?esc(v):'JCR Q 미확인'}</span>`;
 }
 function ktAuthorRole(s){
@@ -405,9 +405,9 @@ function ktJournal(s){
   L.push('전문가 등급: '+(x.jufo?`JUFO ${x.jufo}/3 (${['','기본','선도','최상위'][x.jufo]})`:'JUFO 1~3등급에서 확인 안 됨'));
   L.push('MEDLINE 색인: '+(x.med?'등재':'확인 안 됨'));
   if(x.doaj)L.push('오픈액세스 목록(DOAJ): 등재');
-  L.push(`저널 단위 정보이며 개별 논문의 질과는 다릅니다. ${window.KT_JOURNALS.date} 조회`);
- }else if(/^(RSNA|ECR|KATRDIC)\b|Proceedings|Workshop|학회\)/.test(v))L.push('학회 발표·논문집입니다. IF·JUFO·MEDLINE 같은 학술지 지표를 적용하지 않습니다.');
- else L.push('공개 지표를 확인하지 못했습니다.');
+  L.push(`저널 단위 정보이며 개별 논문의 질과는 다름. ${window.KT_JOURNALS.date} 조회`);
+ }else if(/^(RSNA|ECR|KATRDIC)\b|Proceedings|Workshop|학회\)/.test(v))L.push('학회 발표·논문집임. IF·JUFO·MEDLINE 같은 학술지 지표를 적용하지 않음.');
+ else L.push('공개 지표를 확인하지 못했음.');
  return `<span class="gl jn" tabindex="0" data-tip-t="${esc(v)}" data-tip="${esc(L.join('\n'))}">${ktText(v)}</span>`;
 }
 /* 연구 설계 문구와 제목에 적힌 내용만 판정한다. 적혀 있지 않으면 미기재(–). */
@@ -445,7 +445,7 @@ function ktSpecGroup(p){
  return `<tbody>${S.map((s,i)=>`<tr${i>=MAX?' data-extra hidden':''}>${i?'':info}<td class="p-ti">${ktTitleLink(s)}</td><td>${ktJournal(s)}${ktWos(s)}${ktJif(s)}<div class="jcr-cell">${ktJcr(s)}</div></td><td class="p-yr">${s.year||'—'}</td><td>${ktAuthorRole(s)}</td><td class="p-ap">${ktAppraise(s)}</td><td>${ktText(s.n||s.subj||'확인 필요')}</td><td>${ktText(s.result||'확인 필요')}${ktNote(s,p)}</td><td class="p-li">${ktLimits(s)}</td></tr>`).join('')}${more>0?`<tr class="spec-more"><td colspan="8"><button type="button" aria-expanded="false" data-n="${more}" onclick="ktSpecMore(this)">나머지 ${more}건 더 보기</button></td></tr>`:''}</tbody>`;
 }
 function resView(L){
- return `<div class="vertical-spec"><p class="ius spec-note">위양성률은 공개된 특이도로 계산한 값입니다(100 − 특이도). 제품마다 평가 대상과 기준이 달라 수치로 제품 간 우열을 비교할 수 없습니다.<br>평가: ○ 해당 · × 해당 없음 · – 미기재(연구 설계 문구와 제목 기준). 색인과 JIF는 저널 기준 정보이며 JIF·JCR Q는 논문 자체의 품질 점수가 아닙니다. JIF는 공개 출처와 기준 연도를 함께 표시합니다. JCR Q와 저자 역할은 논문별 근거가 확인된 경우에만 표시하고, 확인되지 않은 값은 미확인으로 남깁니다. 저널명에 마우스를 올리면 발행처, h-index, 전문가 등급(JUFO), MEDLINE 색인 여부가 나옵니다. 의의는 정리된 요약을 바탕으로 작성한 해석이며 저자의 결론과 다를 수 있습니다.</p><div class="spec-wrap"><table class="spec-table"><thead><tr>${[['제품','c-prod'],['논문명','p-ti'],['저널 · 색인 · JIF · JCR Q','p-jo'],['출판연도','p-yr'],['저자 역할','p-role'],['평가','p-ap'],['대상','p-n'],['주요 결과 · 의의','p-re'],['참고','p-li']].map(([t,c])=>`<th scope="col" class="${c}">${t}</th>`).join('')}</tr></thead>${L.map(ktSpecGroup).join('')}</table></div></div>`;
+ return `<div class="vertical-spec"><p class="ius spec-note">위양성률은 공개된 특이도로 계산한 값임(100 − 특이도). 제품마다 평가 대상과 기준이 달라 수치로 제품 간 우열을 비교할 수 없음.<br>평가: ○ 해당 · × 해당 없음 · – 미기재(연구 설계 문구와 제목 기준). 색인과 JIF는 저널 기준 정보이며 JIF·JCR Q는 논문 자체의 품질 점수가 아님. JIF는 공개 출처와 기준 연도를 함께 표시함. JCR Q와 저자 역할은 논문별 근거가 확인된 경우에만 표시하고, 확인되지 않은 값은 미확인으로 남김. 저널명에 마우스를 올리면 발행처, h-index, 전문가 등급(JUFO), MEDLINE 색인 여부가 나옴. 의의는 정리된 요약을 바탕으로 작성한 해석이며 저자의 결론과 다를 수 있음.</p><div class="spec-wrap"><table class="spec-table"><thead><tr>${[['제품','c-prod'],['논문명','p-ti'],['저널 · 색인 · JIF · JCR Q','p-jo'],['출판연도','p-yr'],['저자 역할','p-role'],['평가','p-ap'],['대상','p-n'],['주요 결과 · 의의','p-re'],['참고','p-li']].map(([t,c])=>`<th scope="col" class="${c}">${t}</th>`).join('')}</tr></thead>${L.map(ktSpecGroup).join('')}</table></div></div>`;
 }
 /* 원문 링크: 전문이 공개된 논문은 Europe PMC 전문을 먼저, 출판사(DOI) 페이지는 함께 표시. 출판사 사이트가 열리지 않아도 원문을 볼 수 있게 한다. */
 function ktOrigLinks(f,u,label='원문'){
@@ -774,7 +774,7 @@ document.addEventListener('error', event => {
   if (!btn || event.target.tagName !== 'IMG' || btn.closest('.rv2o')) return;
   const p = document.createElement('p');
   p.className = 'ius';
-  p.textContent = '그림을 불러오지 못했습니다. 원문에서 확인해 주세요.';
+  p.textContent = '그림을 불러오지 못했음. 원문에서 확인 바람.';
   btn.replaceWith(p);
 }, true);
 

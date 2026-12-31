@@ -13,7 +13,7 @@
    "type": "제출 임상시험 결과 공개 요약",
    "full_report_available": false,
    "source_url": "https://hta.neca.re.kr/publicationservice/pblcnmdltchevl/pblcNmdltchEvlRptpDetail.do?pblctnSeq=1026",
-   "note": "공개 신의료기술평가보고서에 수록된 요약입니다. 식약처에 제출한 임상시험 결과보고서 전체 원문은 확보되지 않았습니다."
+   "note": "공개 신의료기술평가보고서에 수록된 요약임. 식약처에 제출한 임상시험 결과보고서 전체 원문은 확보되지 않았음."
   }
  ],
  "9004": [
@@ -21,13 +21,13 @@
    "title": "식약처 임상시험 결과보고서 기반 문헌 공개 요약 (Sung et al., 2021)",
    "target": "흉부 X-ray 228장(정상 114·비정상 114), 평가자 6명",
    "design": "후향·다중판독·교차 시험",
-   "result": "평가자 통합 JAFROC FOM 0.895→0.953 (p=0.002). NECA 표 3.1의 일차 지표이며, 같은 표의 AUROC 0.932→0.978과는 다른 지표입니다.",
+   "result": "평가자 통합 JAFROC FOM 0.895→0.953 (p=0.002). NECA 표 3.1의 일차 지표이며, 같은 표의 AUROC 0.932→0.978과는 다른 지표임.",
    "file": "hta/NECA_PV-2025-1.pdf",
    "page": 18,
    "source": "한국보건의료연구원 PV-2025-1, 표 3.1",
    "type": "허가 임상시험 기반 문헌의 공개 평가 요약",
    "full_report_available": false,
-   "note": "성능시험성적서 제출 사실은 PDF 17쪽에 기재됐으나, 성적서 전체 원문과 제출 임상시험 결과보고서 전체는 미확보입니다."
+   "note": "성능시험성적서 제출 사실은 PDF 17쪽에 기재됐으나, 성적서 전체 원문과 제출 임상시험 결과보고서 전체는 미확보임."
   }
  ],
  "293": [
@@ -43,7 +43,7 @@
    "type": "제출 임상시험 결과 공개 요약",
    "full_report_available": false,
    "source_url": "https://hta.neca.re.kr/publicationservice/pblcnmdltchevl/pblcNmdltchEvlRptpDetail.do?pblctnSeq=1132",
-   "note": "공개 신의료기술평가보고서에 수록된 요약입니다. 식약처에 제출한 임상시험 결과보고서 전체 원문은 확보되지 않았습니다.",
+   "note": "공개 신의료기술평가보고서에 수록된 요약임. 식약처에 제출한 임상시험 결과보고서 전체 원문은 확보되지 않았음.",
    "end_page": 18
   },
   {
@@ -56,7 +56,7 @@
    "source": "한국보건의료연구원 PV-2025-7, 표 3.1",
    "type": "제출 임상시험 결과 공개 요약",
    "full_report_available": false,
-   "note": "제출 결과보고서 전체 원문은 미확보입니다."
+   "note": "제출 결과보고서 전체 원문은 미확보임."
   }
  ],
  "9001": [],
@@ -75,7 +75,7 @@
    "type": "제출 임상시험 결과 공개 요약",
    "full_report_available": false,
    "source_url": "https://hta.neca.re.kr/publicationservice/pblcnmdltchevl/pblcNmdltchEvlRptpDetail.do?pblctnSeq=1046",
-   "note": "공개 신의료기술평가보고서에 수록된 요약입니다. 식약처에 제출한 임상시험 결과보고서 전체 원문은 확보되지 않았습니다."
+   "note": "공개 신의료기술평가보고서에 수록된 요약임. 식약처에 제출한 임상시험 결과보고서 전체 원문은 확보되지 않았음."
   }
  ],
  "653": [],
@@ -97,7 +97,7 @@
    "type": "제출 임상시험 결과 공개 요약",
    "full_report_available": false,
    "source_url": "https://hta.neca.re.kr/publicationservice/pblcnmdltchevl/pblcNmdltchEvlRptpDetail.do?pblctnSeq=1079",
-   "note": "공개 신의료기술평가보고서에 수록된 요약입니다. 식약처에 제출한 임상시험 결과보고서 전체 원문은 확보되지 않았습니다."
+   "note": "공개 신의료기술평가보고서에 수록된 요약임. 식약처에 제출한 임상시험 결과보고서 전체 원문은 확보되지 않았음."
   },
   {
    "title": "뇌 CT 영상으로 의료진의 뇌출혈 진단을 보조하는 소프트웨어의 임상적 성능 평가 (서울대병원 실증 연구)",
@@ -111,7 +111,7 @@
    "type": "신청자 제출 실사용 임상자료 공개 요약",
    "full_report_available": false,
    "source_url": "https://hta.neca.re.kr/publicationservice/pblcnmdltchevl/pblcNmdltchEvlRptpDetail.do?pblctnSeq=1079",
-   "note": "공개 신의료기술평가보고서에 수록된 요약입니다. 식약처에 제출한 임상시험 결과보고서 전체 원문은 확보되지 않았습니다."
+   "note": "공개 신의료기술평가보고서에 수록된 요약임. 식약처에 제출한 임상시험 결과보고서 전체 원문은 확보되지 않았음."
   },
   {
    "title": "의료AI 클리닉 사업 뇌출혈 AI 도입 전후 비교 (아주대병원)",
@@ -125,7 +125,7 @@
    "type": "신청자 제출 실사용 임상자료 공개 요약",
    "full_report_available": false,
    "source_url": "https://hta.neca.re.kr/publicationservice/pblcnmdltchevl/pblcNmdltchEvlRptpDetail.do?pblctnSeq=1079",
-   "note": "공개 신의료기술평가보고서에 수록된 요약입니다. 식약처에 제출한 임상시험 결과보고서 전체 원문은 확보되지 않았습니다."
+   "note": "공개 신의료기술평가보고서에 수록된 요약임. 식약처에 제출한 임상시험 결과보고서 전체 원문은 확보되지 않았음."
   }
  ],
  "456": [],
@@ -142,7 +142,7 @@
    "type": "제출 임상시험 결과 공개 요약",
    "full_report_available": false,
    "source_url": "https://hta.neca.re.kr/publicationservice/pblcnmdltchevl/pblcNmdltchEvlRptpDetail.do?pblctnSeq=1014",
-   "note": "공개 신의료기술평가보고서에 수록된 요약입니다. 식약처에 제출한 임상시험 결과보고서 전체 원문은 확보되지 않았습니다."
+   "note": "공개 신의료기술평가보고서에 수록된 요약임. 식약처에 제출한 임상시험 결과보고서 전체 원문은 확보되지 않았음."
   },
   {
    "title": "인공지능 기반 나이관련 황반변성 진단보조 소프트웨어(Wisky-AMD)의 유효성 평가 확증 임상시험",
@@ -156,7 +156,7 @@
    "type": "제출 임상시험 결과 공개 요약",
    "full_report_available": false,
    "source_url": "https://hta.neca.re.kr/publicationservice/pblcnmdltchevl/pblcNmdltchEvlRptpDetail.do?pblctnSeq=1014",
-   "note": "공개 신의료기술평가보고서에 수록된 요약입니다. 식약처에 제출한 임상시험 결과보고서 전체 원문은 확보되지 않았습니다."
+   "note": "공개 신의료기술평가보고서에 수록된 요약임. 식약처에 제출한 임상시험 결과보고서 전체 원문은 확보되지 않았음."
   },
   {
    "title": "인공지능 기반 당뇨망막병증 진단보조 소프트웨어(Wisky-DR)의 유효성 평가 확증 임상시험",
@@ -170,7 +170,7 @@
    "type": "제출 임상시험 결과 공개 요약",
    "full_report_available": false,
    "source_url": "https://hta.neca.re.kr/publicationservice/pblcnmdltchevl/pblcNmdltchEvlRptpDetail.do?pblctnSeq=1014",
-   "note": "공개 신의료기술평가보고서에 수록된 요약입니다. 식약처에 제출한 임상시험 결과보고서 전체 원문은 확보되지 않았습니다."
+   "note": "공개 신의료기술평가보고서에 수록된 요약임. 식약처에 제출한 임상시험 결과보고서 전체 원문은 확보되지 않았음."
   }
  ],
  "531": [],

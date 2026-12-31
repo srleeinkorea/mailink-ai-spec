@@ -21,7 +21,7 @@
      "product_match": true
     }
    ],
-   "note": "제조사 명의 MDR 인증서가 확인되었습니다. 현재 연동 제품명·모델·버전의 인증 범위 포함 여부는 확정하지 않았습니다.",
+   "note": "제조사 명의 MDR 인증서가 확인되었음. 현재 연동 제품명·모델·버전의 인증 범위 포함 여부는 확정하지 않았음.",
    "registry_url": "https://ec.europa.eu/tools/eudamed/#/screen/search-device",
    "search_term": "AVIEW LCS",
    "eudamed": [
@@ -58,7 +58,7 @@
      "checked_at": "2026-12-17"
     }
    ],
-   "eudamed_note": "EUDAMED 기기(UDI) 등록 정보 기준. 인증서 번호는 EUDAMED 공개 데이터에 없어 인증기관 DB로 따로 확인합니다."
+   "eudamed_note": "EUDAMED 기기(UDI) 등록 정보 기준. 인증서 번호는 EUDAMED 공개 데이터에 없어 인증기관 DB로 따로 확인함."
   },
   "fda": {
    "status": "records_verified",
@@ -101,7 +101,7 @@
      "checked_at": "2026-12-16"
     }
    ],
-   "note": "미국 등록 제품명·버전·사용목적을 기준으로 기재했습니다.",
+   "note": "미국 등록 제품명·버전·사용목적을 기준으로 기재했음.",
    "registry_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm",
    "search_term": "AVIEW LCS"
   }
@@ -128,7 +128,7 @@
      "product_match": true
     }
    ],
-   "note": "제조사 명의 MDR 인증서가 확인되었습니다. 현재 연동 제품명·모델·버전의 인증 범위 포함 여부는 확정하지 않았습니다.",
+   "note": "제조사 명의 MDR 인증서가 확인되었음. 현재 연동 제품명·모델·버전의 인증 범위 포함 여부는 확정하지 않았음.",
    "registry_url": "https://ec.europa.eu/tools/eudamed/#/screen/search-device",
    "search_term": "Lunit INSIGHT CXR",
    "eudamed": [
@@ -149,7 +149,7 @@
      "checked_at": "2026-12-17"
     }
    ],
-   "eudamed_note": "EUDAMED 기기(UDI) 등록 정보 기준. 인증서 번호는 EUDAMED 공개 데이터에 없어 인증기관 DB로 따로 확인합니다."
+   "eudamed_note": "EUDAMED 기기(UDI) 등록 정보 기준. 인증서 번호는 EUDAMED 공개 데이터에 없어 인증기관 DB로 따로 확인함."
   },
   "fda": {
    "status": "records_verified",
@@ -168,7 +168,7 @@
      "checked_at": "2026-12-16"
     }
    ],
-   "note": "미국 등록 제품명·버전·사용목적을 기준으로 기재했습니다.",
+   "note": "미국 등록 제품명·버전·사용목적을 기준으로 기재했음.",
    "registry_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm",
    "search_term": "Lunit INSIGHT CXR"
   }
@@ -195,7 +195,7 @@
      "product_match": true
     }
    ],
-   "note": "제조사 명의 MDR 인증서가 확인되었습니다. 현재 연동 제품명·모델·버전의 인증 범위 포함 여부는 확정하지 않았습니다.",
+   "note": "제조사 명의 MDR 인증서가 확인되었음. 현재 연동 제품명·모델·버전의 인증 범위 포함 여부는 확정하지 않았음.",
    "registry_url": "https://ec.europa.eu/tools/eudamed/#/screen/search-device",
    "search_term": "VUNO Med-Chest X-ray",
    "eudamed": [
@@ -216,7 +216,7 @@
      "checked_at": "2026-12-17"
     }
    ],
-   "eudamed_note": "EUDAMED 기기(UDI) 등록 정보 기준. 인증서 번호는 EUDAMED 공개 데이터에 없어 인증기관 DB로 따로 확인합니다."
+   "eudamed_note": "EUDAMED 기기(UDI) 등록 정보 기준. 인증서 번호는 EUDAMED 공개 데이터에 없어 인증기관 DB로 따로 확인함."
   },
   "fda": {
    "status": "records_verified",
@@ -235,7 +235,7 @@
      "checked_at": "2026-12-16"
     }
    ],
-   "note": "미국 등록 제품명·버전·사용목적을 기준으로 기재했습니다.",
+   "note": "미국 등록 제품명·버전·사용목적을 기준으로 기재했음.",
    "registry_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm",
    "search_term": "VUNO Med-Chest X-ray"
   }
@@ -245,11 +245,11 @@
    "status": "unverified",
    "summary": "EUDAMED 미등록 (2026-12-17 조회)",
    "records": [],
-   "note": "제조사·유통사 표기를 인증서 확인의 근거로 사용하지 않았습니다. 인증 미보유를 뜻하지 않습니다.",
+   "note": "제조사·유통사 표기를 인증서 확인의 근거로 사용하지 않았음. 인증 미보유를 뜻하지 않음.",
    "registry_url": "https://ec.europa.eu/tools/eudamed/#/screen/search-device",
    "search_term": "CadAI-B",
    "eudamed": [],
-   "eudamed_note": "EUDAMED 기기(UDI) 등록 정보 기준. 인증서 번호는 EUDAMED 공개 데이터에 없어 인증기관 DB로 따로 확인합니다."
+   "eudamed_note": "EUDAMED 기기(UDI) 등록 정보 기준. 인증서 번호는 EUDAMED 공개 데이터에 없어 인증기관 DB로 따로 확인함."
   },
   "fda": {
    "status": "records_verified",
@@ -268,7 +268,7 @@
      "checked_at": "2026-12-16"
     }
    ],
-   "note": "미국 등록 제품명·버전·사용목적을 기준으로 기재했습니다.",
+   "note": "미국 등록 제품명·버전·사용목적을 기준으로 기재했음.",
    "registry_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm",
    "search_term": "CadAI-B"
   }
@@ -295,7 +295,7 @@
      "product_match": true
     }
    ],
-   "note": "제조사 명의 MDR 인증서가 확인되었습니다. 현재 연동 제품명·모델·버전의 인증 범위 포함 여부는 확정하지 않았습니다.",
+   "note": "제조사 명의 MDR 인증서가 확인되었음. 현재 연동 제품명·모델·버전의 인증 범위 포함 여부는 확정하지 않았음.",
    "registry_url": "https://ec.europa.eu/tools/eudamed/#/screen/search-device",
    "search_term": "Lunit INSIGHT DBT",
    "eudamed": [
@@ -316,7 +316,7 @@
      "checked_at": "2026-12-17"
     }
    ],
-   "eudamed_note": "EUDAMED 기기(UDI) 등록 정보 기준. 인증서 번호는 EUDAMED 공개 데이터에 없어 인증기관 DB로 따로 확인합니다."
+   "eudamed_note": "EUDAMED 기기(UDI) 등록 정보 기준. 인증서 번호는 EUDAMED 공개 데이터에 없어 인증기관 DB로 따로 확인함."
   },
   "fda": {
    "status": "records_verified",
@@ -359,7 +359,7 @@
      "checked_at": "2026-12-16"
     }
    ],
-   "note": "미국 등록 제품명·버전·사용목적을 기준으로 기재했습니다.",
+   "note": "미국 등록 제품명·버전·사용목적을 기준으로 기재했음.",
    "registry_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm",
    "search_term": "Lunit INSIGHT DBT"
   }
@@ -386,7 +386,7 @@
      "product_match": true
     }
    ],
-   "note": "제조사 명의 MDR 인증서가 확인되었습니다. 현재 연동 제품명·모델·버전의 인증 범위 포함 여부는 확정하지 않았습니다.",
+   "note": "제조사 명의 MDR 인증서가 확인되었음. 현재 연동 제품명·모델·버전의 인증 범위 포함 여부는 확정하지 않았음.",
    "registry_url": "https://ec.europa.eu/tools/eudamed/#/screen/search-device",
    "search_term": "Lunit INSIGHT MMG",
    "eudamed": [
@@ -407,7 +407,7 @@
      "checked_at": "2026-12-17"
     }
    ],
-   "eudamed_note": "EUDAMED 기기(UDI) 등록 정보 기준. 인증서 번호는 EUDAMED 공개 데이터에 없어 인증기관 DB로 따로 확인합니다."
+   "eudamed_note": "EUDAMED 기기(UDI) 등록 정보 기준. 인증서 번호는 EUDAMED 공개 데이터에 없어 인증기관 DB로 따로 확인함."
   },
   "fda": {
    "status": "records_verified",
@@ -438,7 +438,7 @@
      "checked_at": "2026-12-16"
     }
    ],
-   "note": "미국 등록 제품명·버전·사용목적을 기준으로 기재했습니다.",
+   "note": "미국 등록 제품명·버전·사용목적을 기준으로 기재했음.",
    "registry_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm",
    "search_term": "Lunit INSIGHT MMG"
   }
@@ -465,7 +465,7 @@
      "product_match": true
     }
    ],
-   "note": "제조사 명의 MDR 인증서가 확인되었습니다. 현재 연동 제품명·모델·버전의 인증 범위 포함 여부는 확정하지 않았습니다.",
+   "note": "제조사 명의 MDR 인증서가 확인되었음. 현재 연동 제품명·모델·버전의 인증 범위 포함 여부는 확정하지 않았음.",
    "registry_url": "https://ec.europa.eu/tools/eudamed/#/screen/search-device",
    "search_term": "AVIEW CAC",
    "eudamed": [
@@ -502,7 +502,7 @@
      "checked_at": "2026-12-17"
     }
    ],
-   "eudamed_note": "EUDAMED 기기(UDI) 등록 정보 기준. 인증서 번호는 EUDAMED 공개 데이터에 없어 인증기관 DB로 따로 확인합니다."
+   "eudamed_note": "EUDAMED 기기(UDI) 등록 정보 기준. 인증서 번호는 EUDAMED 공개 데이터에 없어 인증기관 DB로 따로 확인함."
   },
   "fda": {
    "status": "records_verified",
@@ -533,7 +533,7 @@
      "checked_at": "2026-12-16"
     }
    ],
-   "note": "미국 등록 제품명·버전·사용목적을 기준으로 기재했습니다.",
+   "note": "미국 등록 제품명·버전·사용목적을 기준으로 기재했음.",
    "registry_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm",
    "search_term": "AVIEW CAC"
   }
@@ -543,17 +543,17 @@
    "status": "unverified",
    "summary": "EUDAMED 미등록 (2026-12-17 조회)",
    "records": [],
-   "note": "제조사·유통사 표기를 인증서 확인의 근거로 사용하지 않았습니다. 인증 미보유를 뜻하지 않습니다.",
+   "note": "제조사·유통사 표기를 인증서 확인의 근거로 사용하지 않았음. 인증 미보유를 뜻하지 않음.",
    "registry_url": "https://ec.europa.eu/tools/eudamed/#/screen/search-device",
    "search_term": "SmartECG-AFrisk",
    "eudamed": [],
-   "eudamed_note": "EUDAMED 기기(UDI) 등록 정보 기준. 인증서 번호는 EUDAMED 공개 데이터에 없어 인증기관 DB로 따로 확인합니다."
+   "eudamed_note": "EUDAMED 기기(UDI) 등록 정보 기준. 인증서 번호는 EUDAMED 공개 데이터에 없어 인증기관 DB로 따로 확인함."
   },
   "fda": {
    "status": "unverified",
    "summary": "공식 FDA 등록 근거 미확보",
    "records": [],
-   "note": "등록 근거 미확보는 FDA 미허가를 뜻하지 않습니다.",
+   "note": "등록 근거 미확보는 FDA 미허가를 뜻하지 않음.",
    "registry_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm",
    "search_term": "SmartECG-AFrisk"
   }
@@ -563,17 +563,17 @@
    "status": "unverified",
    "summary": "EUDAMED 미등록 (2026-12-17 조회)",
    "records": [],
-   "note": "제조사·유통사 표기를 인증서 확인의 근거로 사용하지 않았습니다. 인증 미보유를 뜻하지 않습니다.",
+   "note": "제조사·유통사 표기를 인증서 확인의 근거로 사용하지 않았음. 인증 미보유를 뜻하지 않음.",
    "registry_url": "https://ec.europa.eu/tools/eudamed/#/screen/search-device",
    "search_term": "SmartECG-CV Risk",
    "eudamed": [],
-   "eudamed_note": "EUDAMED 기기(UDI) 등록 정보 기준. 인증서 번호는 EUDAMED 공개 데이터에 없어 인증기관 DB로 따로 확인합니다."
+   "eudamed_note": "EUDAMED 기기(UDI) 등록 정보 기준. 인증서 번호는 EUDAMED 공개 데이터에 없어 인증기관 DB로 따로 확인함."
   },
   "fda": {
    "status": "unverified",
    "summary": "공식 FDA 등록 근거 미확보",
    "records": [],
-   "note": "등록 근거 미확보는 FDA 미허가를 뜻하지 않습니다.",
+   "note": "등록 근거 미확보는 FDA 미허가를 뜻하지 않음.",
    "registry_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm",
    "search_term": "SmartECG-CV Risk"
   }
@@ -583,17 +583,17 @@
    "status": "unverified",
    "summary": "EUDAMED 미등록 (2026-12-17 조회)",
    "records": [],
-   "note": "제조사·유통사 표기를 인증서 확인의 근거로 사용하지 않았습니다. 인증 미보유를 뜻하지 않습니다.",
+   "note": "제조사·유통사 표기를 인증서 확인의 근거로 사용하지 않았음. 인증 미보유를 뜻하지 않음.",
    "registry_url": "https://ec.europa.eu/tools/eudamed/#/screen/search-device",
    "search_term": "SmartECG-EF",
    "eudamed": [],
-   "eudamed_note": "EUDAMED 기기(UDI) 등록 정보 기준. 인증서 번호는 EUDAMED 공개 데이터에 없어 인증기관 DB로 따로 확인합니다."
+   "eudamed_note": "EUDAMED 기기(UDI) 등록 정보 기준. 인증서 번호는 EUDAMED 공개 데이터에 없어 인증기관 DB로 따로 확인함."
   },
   "fda": {
    "status": "unverified",
    "summary": "공식 FDA 등록 근거 미확보",
    "records": [],
-   "note": "등록 근거 미확보는 FDA 미허가를 뜻하지 않습니다.",
+   "note": "등록 근거 미확보는 FDA 미허가를 뜻하지 않음.",
    "registry_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm",
    "search_term": "SmartECG-EF"
   }
@@ -603,17 +603,17 @@
    "status": "unverified",
    "summary": "EUDAMED 미등록 (2026-12-17 조회)",
    "records": [],
-   "note": "제조사·유통사 표기를 인증서 확인의 근거로 사용하지 않았습니다. 인증 미보유를 뜻하지 않습니다.",
+   "note": "제조사·유통사 표기를 인증서 확인의 근거로 사용하지 않았음. 인증 미보유를 뜻하지 않음.",
    "registry_url": "https://ec.europa.eu/tools/eudamed/#/screen/search-device",
    "search_term": "XAIMED Retina AI DL-FAS",
    "eudamed": [],
-   "eudamed_note": "EUDAMED 기기(UDI) 등록 정보 기준. 인증서 번호는 EUDAMED 공개 데이터에 없어 인증기관 DB로 따로 확인합니다."
+   "eudamed_note": "EUDAMED 기기(UDI) 등록 정보 기준. 인증서 번호는 EUDAMED 공개 데이터에 없어 인증기관 DB로 따로 확인함."
   },
   "fda": {
    "status": "unverified",
    "summary": "공식 FDA 등록 근거 미확보",
    "records": [],
-   "note": "등록 근거 미확보는 FDA 미허가를 뜻하지 않습니다.",
+   "note": "등록 근거 미확보는 FDA 미허가를 뜻하지 않음.",
    "registry_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm",
    "search_term": "XAIMED Retina AI DL-FAS"
   }
@@ -623,11 +623,11 @@
    "status": "unverified",
    "summary": "EUDAMED 미등록 (2026-12-17 조회) · Heuron은 IPD만 등록, AD 제품 등록 없음",
    "records": [],
-   "note": "제조사·유통사 표기를 인증서 확인의 근거로 사용하지 않았습니다. 인증 미보유를 뜻하지 않습니다.",
+   "note": "제조사·유통사 표기를 인증서 확인의 근거로 사용하지 않았음. 인증 미보유를 뜻하지 않음.",
    "registry_url": "https://ec.europa.eu/tools/eudamed/#/screen/search-device",
    "search_term": "Heuron AD",
    "eudamed": [],
-   "eudamed_note": "EUDAMED 기기(UDI) 등록 정보 기준. 인증서 번호는 EUDAMED 공개 데이터에 없어 인증기관 DB로 따로 확인합니다."
+   "eudamed_note": "EUDAMED 기기(UDI) 등록 정보 기준. 인증서 번호는 EUDAMED 공개 데이터에 없어 인증기관 DB로 따로 확인함."
   },
   "fda": {
    "status": "records_verified",
@@ -647,7 +647,7 @@
      "gudid_url": "https://accessgudid.nlm.nih.gov/devices/08800086200408"
     }
    ],
-   "note": "미국 등록 제품명·버전·사용목적을 기준으로 기재했습니다.",
+   "note": "미국 등록 제품명·버전·사용목적을 기준으로 기재했음.",
    "registry_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm",
    "search_term": "Heuron AD"
   }
@@ -657,7 +657,7 @@
    "status": "eudamed_registered",
    "summary": "별도 품목: Heuron IPD(H-PD-D05) — EUDAMED MDR Class IIa · EU 시장 유통",
    "records": [],
-   "note": "제조사·유통사 표기를 인증서 확인의 근거로 사용하지 않았습니다. 인증 미보유를 뜻하지 않습니다.",
+   "note": "제조사·유통사 표기를 인증서 확인의 근거로 사용하지 않았음. 인증 미보유를 뜻하지 않음.",
    "registry_url": "https://ec.europa.eu/tools/eudamed/#/screen/search-device",
    "search_term": "Heuron IPD",
    "eudamed": [
@@ -694,7 +694,7 @@
      "checked_at": "2026-12-17"
     }
    ],
-   "eudamed_note": "EUDAMED 기기(UDI) 등록 정보 기준. 인증서 번호는 EUDAMED 공개 데이터에 없어 인증기관 DB로 따로 확인합니다."
+   "eudamed_note": "EUDAMED 기기(UDI) 등록 정보 기준. 인증서 번호는 EUDAMED 공개 데이터에 없어 인증기관 DB로 따로 확인함."
   },
   "fda": {
    "status": "records_verified",
@@ -713,7 +713,7 @@
      "checked_at": "2026-12-16"
     }
    ],
-   "note": "미국 등록 제품명·버전·사용목적을 기준으로 기재했습니다.",
+   "note": "미국 등록 제품명·버전·사용목적을 기준으로 기재했음.",
    "registry_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm",
    "search_term": "Heuron IPD"
   }
@@ -723,17 +723,17 @@
    "status": "unverified",
    "summary": "EUDAMED 미등록 (2026-12-17 조회)",
    "records": [],
-   "note": "제조사·유통사 표기를 인증서 확인의 근거로 사용하지 않았습니다. 인증 미보유를 뜻하지 않습니다.",
+   "note": "제조사·유통사 표기를 인증서 확인의 근거로 사용하지 않았음. 인증 미보유를 뜻하지 않음.",
    "registry_url": "https://ec.europa.eu/tools/eudamed/#/screen/search-device",
    "search_term": "Medical Insight-CTA Aneurysm",
    "eudamed": [],
-   "eudamed_note": "EUDAMED 기기(UDI) 등록 정보 기준. 인증서 번호는 EUDAMED 공개 데이터에 없어 인증기관 DB로 따로 확인합니다."
+   "eudamed_note": "EUDAMED 기기(UDI) 등록 정보 기준. 인증서 번호는 EUDAMED 공개 데이터에 없어 인증기관 DB로 따로 확인함."
   },
   "fda": {
    "status": "unverified",
    "summary": "공식 FDA 등록 근거 미확보",
    "records": [],
-   "note": "등록 근거 미확보는 FDA 미허가를 뜻하지 않습니다.",
+   "note": "등록 근거 미확보는 FDA 미허가를 뜻하지 않음.",
    "registry_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm",
    "search_term": "Medical Insight-CTA Aneurysm"
   }
@@ -743,11 +743,11 @@
    "status": "unverified",
    "summary": "EUDAMED 미등록 (2026-12-17 조회)",
    "records": [],
-   "note": "제조사·유통사 표기를 인증서 확인의 근거로 사용하지 않았습니다. 인증 미보유를 뜻하지 않습니다.",
+   "note": "제조사·유통사 표기를 인증서 확인의 근거로 사용하지 않았음. 인증 미보유를 뜻하지 않음.",
    "registry_url": "https://ec.europa.eu/tools/eudamed/#/screen/search-device",
    "search_term": "Medical Insight-ICH",
    "eudamed": [],
-   "eudamed_note": "EUDAMED 기기(UDI) 등록 정보 기준. 인증서 번호는 EUDAMED 공개 데이터에 없어 인증기관 DB로 따로 확인합니다."
+   "eudamed_note": "EUDAMED 기기(UDI) 등록 정보 기준. 인증서 번호는 EUDAMED 공개 데이터에 없어 인증기관 DB로 따로 확인함."
   },
   "fda": {
    "status": "records_verified",
@@ -766,7 +766,7 @@
      "checked_at": "2026-12-16"
     }
    ],
-   "note": "미국 등록 제품명·버전·사용목적을 기준으로 기재했습니다.",
+   "note": "미국 등록 제품명·버전·사용목적을 기준으로 기재했음.",
    "registry_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm",
    "search_term": "Medical Insight-ICH"
   }
@@ -776,17 +776,17 @@
    "status": "unverified",
    "summary": "EUDAMED 미등록 (2026-12-17 조회)",
    "records": [],
-   "note": "제조사·유통사 표기를 인증서 확인의 근거로 사용하지 않았습니다. 인증 미보유를 뜻하지 않습니다.",
+   "note": "제조사·유통사 표기를 인증서 확인의 근거로 사용하지 않았음. 인증 미보유를 뜻하지 않음.",
    "registry_url": "https://ec.europa.eu/tools/eudamed/#/screen/search-device",
    "search_term": "Medical Insight-LVO (Infarct)",
    "eudamed": [],
-   "eudamed_note": "EUDAMED 기기(UDI) 등록 정보 기준. 인증서 번호는 EUDAMED 공개 데이터에 없어 인증기관 DB로 따로 확인합니다."
+   "eudamed_note": "EUDAMED 기기(UDI) 등록 정보 기준. 인증서 번호는 EUDAMED 공개 데이터에 없어 인증기관 DB로 따로 확인함."
   },
   "fda": {
    "status": "unverified",
    "summary": "공식 FDA 등록 근거 미확보",
    "records": [],
-   "note": "등록 근거 미확보는 FDA 미허가를 뜻하지 않습니다.",
+   "note": "등록 근거 미확보는 FDA 미허가를 뜻하지 않음.",
    "registry_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm",
    "search_term": "Medical Insight-LVO (Infarct)"
   }
@@ -796,7 +796,7 @@
    "status": "eudamed_registered",
    "summary": "EUDAMED: MDD Class IIa · 모델 WISKY · EU 시장 유통 중단",
    "records": [],
-   "note": "제조사·유통사 표기를 인증서 확인의 근거로 사용하지 않았습니다. 인증 미보유를 뜻하지 않습니다.",
+   "note": "제조사·유통사 표기를 인증서 확인의 근거로 사용하지 않았음. 인증 미보유를 뜻하지 않음.",
    "registry_url": "https://ec.europa.eu/tools/eudamed/#/screen/search-device",
    "search_term": "Wisky",
    "eudamed": [
@@ -817,13 +817,13 @@
      "checked_at": "2026-12-17"
     }
    ],
-   "eudamed_note": "EUDAMED 기기(UDI) 등록 정보 기준. 인증서 번호는 EUDAMED 공개 데이터에 없어 인증기관 DB로 따로 확인합니다."
+   "eudamed_note": "EUDAMED 기기(UDI) 등록 정보 기준. 인증서 번호는 EUDAMED 공개 데이터에 없어 인증기관 DB로 따로 확인함."
   },
   "fda": {
    "status": "unverified",
    "summary": "공식 FDA 등록 근거 미확보",
    "records": [],
-   "note": "등록 근거 미확보는 FDA 미허가를 뜻하지 않습니다.",
+   "note": "등록 근거 미확보는 FDA 미허가를 뜻하지 않음.",
    "registry_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm",
    "search_term": "Wisky"
   }
@@ -833,17 +833,17 @@
    "status": "unverified",
    "summary": "EUDAMED 미등록 (2026-12-17 조회) · PIE Co., Ltd.(조명기기, 별도 회사)만 등록, 파이헬스케어 X-EYE 없음",
    "records": [],
-   "note": "제조사·유통사 표기를 인증서 확인의 근거로 사용하지 않았습니다. 인증 미보유를 뜻하지 않습니다.",
+   "note": "제조사·유통사 표기를 인증서 확인의 근거로 사용하지 않았음. 인증 미보유를 뜻하지 않음.",
    "registry_url": "https://ec.europa.eu/tools/eudamed/#/screen/search-device",
    "search_term": "닥터아이 X-EYE",
    "eudamed": [],
-   "eudamed_note": "EUDAMED 기기(UDI) 등록 정보 기준. 인증서 번호는 EUDAMED 공개 데이터에 없어 인증기관 DB로 따로 확인합니다."
+   "eudamed_note": "EUDAMED 기기(UDI) 등록 정보 기준. 인증서 번호는 EUDAMED 공개 데이터에 없어 인증기관 DB로 따로 확인함."
   },
   "fda": {
    "status": "unverified",
    "summary": "공식 FDA 등록 근거 미확보",
    "records": [],
-   "note": "등록 근거 미확보는 FDA 미허가를 뜻하지 않습니다.",
+   "note": "등록 근거 미확보는 FDA 미허가를 뜻하지 않음.",
    "registry_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm",
    "search_term": "닥터아이 X-EYE"
   }
@@ -853,17 +853,17 @@
    "status": "unverified",
    "summary": "EUDAMED 미등록 (2026-12-17 조회) · VUNO의 VN-M-01(구 VUNO Med-BoneAge) 및 마이허브 명의 등록 없음",
    "records": [],
-   "note": "제조사·유통사 표기를 인증서 확인의 근거로 사용하지 않았습니다. 인증 미보유를 뜻하지 않습니다.",
+   "note": "제조사·유통사 표기를 인증서 확인의 근거로 사용하지 않았음. 인증 미보유를 뜻하지 않음.",
    "registry_url": "https://ec.europa.eu/tools/eudamed/#/screen/search-device",
    "search_term": "mai:BoneAge",
    "eudamed": [],
-   "eudamed_note": "EUDAMED 기기(UDI) 등록 정보 기준. 인증서 번호는 EUDAMED 공개 데이터에 없어 인증기관 DB로 따로 확인합니다."
+   "eudamed_note": "EUDAMED 기기(UDI) 등록 정보 기준. 인증서 번호는 EUDAMED 공개 데이터에 없어 인증기관 DB로 따로 확인함."
   },
   "fda": {
    "status": "unverified",
    "summary": "공식 FDA 등록 근거 미확보",
    "records": [],
-   "note": "등록 근거 미확보는 FDA 미허가를 뜻하지 않습니다.",
+   "note": "등록 근거 미확보는 FDA 미허가를 뜻하지 않음.",
    "registry_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm",
    "search_term": "mai:BoneAge"
   }
@@ -873,17 +873,17 @@
    "status": "unverified",
    "summary": "EUDAMED 미등록 (2026-12-17 조회)",
    "records": [],
-   "note": "제조사·유통사 표기를 인증서 확인의 근거로 사용하지 않았습니다. 인증 미보유를 뜻하지 않습니다.",
+   "note": "제조사·유통사 표기를 인증서 확인의 근거로 사용하지 않았음. 인증 미보유를 뜻하지 않음.",
    "registry_url": "https://ec.europa.eu/tools/eudamed/#/screen/search-device",
    "search_term": "Pine-DXC",
    "eudamed": [],
-   "eudamed_note": "EUDAMED 기기(UDI) 등록 정보 기준. 인증서 번호는 EUDAMED 공개 데이터에 없어 인증기관 DB로 따로 확인합니다."
+   "eudamed_note": "EUDAMED 기기(UDI) 등록 정보 기준. 인증서 번호는 EUDAMED 공개 데이터에 없어 인증기관 DB로 따로 확인함."
   },
   "fda": {
    "status": "unverified",
    "summary": "공식 FDA 등록 근거 미확보",
    "records": [],
-   "note": "등록 근거 미확보는 FDA 미허가를 뜻하지 않습니다.",
+   "note": "등록 근거 미확보는 FDA 미허가를 뜻하지 않음.",
    "registry_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm",
    "search_term": "Pine-DXC"
   }
@@ -893,17 +893,17 @@
    "status": "unverified",
    "summary": "EUDAMED 미등록 (2026-12-17 조회)",
    "records": [],
-   "note": "제조사·유통사 표기를 인증서 확인의 근거로 사용하지 않았습니다. 인증 미보유를 뜻하지 않습니다.",
+   "note": "제조사·유통사 표기를 인증서 확인의 근거로 사용하지 않았음. 인증 미보유를 뜻하지 않음.",
    "registry_url": "https://ec.europa.eu/tools/eudamed/#/screen/search-device",
    "search_term": "The A DDH",
    "eudamed": [],
-   "eudamed_note": "EUDAMED 기기(UDI) 등록 정보 기준. 인증서 번호는 EUDAMED 공개 데이터에 없어 인증기관 DB로 따로 확인합니다."
+   "eudamed_note": "EUDAMED 기기(UDI) 등록 정보 기준. 인증서 번호는 EUDAMED 공개 데이터에 없어 인증기관 DB로 따로 확인함."
   },
   "fda": {
    "status": "unverified",
    "summary": "공식 FDA 등록 근거 미확보",
    "records": [],
-   "note": "등록 근거 미확보는 FDA 미허가를 뜻하지 않습니다.",
+   "note": "등록 근거 미확보는 FDA 미허가를 뜻하지 않음.",
    "registry_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm",
    "search_term": "The A DDH"
   }
@@ -913,17 +913,17 @@
    "status": "unverified",
    "summary": "EUDAMED 미등록 (2026-12-17 조회)",
    "records": [],
-   "note": "제조사·유통사 표기를 인증서 확인의 근거로 사용하지 않았습니다. 인증 미보유를 뜻하지 않습니다.",
+   "note": "제조사·유통사 표기를 인증서 확인의 근거로 사용하지 않았음. 인증 미보유를 뜻하지 않음.",
    "registry_url": "https://ec.europa.eu/tools/eudamed/#/screen/search-device",
    "search_term": "The A F&A",
    "eudamed": [],
-   "eudamed_note": "EUDAMED 기기(UDI) 등록 정보 기준. 인증서 번호는 EUDAMED 공개 데이터에 없어 인증기관 DB로 따로 확인합니다."
+   "eudamed_note": "EUDAMED 기기(UDI) 등록 정보 기준. 인증서 번호는 EUDAMED 공개 데이터에 없어 인증기관 DB로 따로 확인함."
   },
   "fda": {
    "status": "unverified",
    "summary": "공식 FDA 등록 근거 미확보",
    "records": [],
-   "note": "등록 근거 미확보는 FDA 미허가를 뜻하지 않습니다.",
+   "note": "등록 근거 미확보는 FDA 미허가를 뜻하지 않음.",
    "registry_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm",
    "search_term": "The A F&A"
   }
@@ -933,17 +933,17 @@
    "status": "unverified",
    "summary": "EUDAMED 미등록 (2026-12-17 조회)",
    "records": [],
-   "note": "제조사·유통사 표기를 인증서 확인의 근거로 사용하지 않았습니다. 인증 미보유를 뜻하지 않습니다.",
+   "note": "제조사·유통사 표기를 인증서 확인의 근거로 사용하지 않았음. 인증 미보유를 뜻하지 않음.",
    "registry_url": "https://ec.europa.eu/tools/eudamed/#/screen/search-device",
    "search_term": "The A TELE&EOS",
    "eudamed": [],
-   "eudamed_note": "EUDAMED 기기(UDI) 등록 정보 기준. 인증서 번호는 EUDAMED 공개 데이터에 없어 인증기관 DB로 따로 확인합니다."
+   "eudamed_note": "EUDAMED 기기(UDI) 등록 정보 기준. 인증서 번호는 EUDAMED 공개 데이터에 없어 인증기관 DB로 따로 확인함."
   },
   "fda": {
    "status": "unverified",
    "summary": "공식 FDA 등록 근거 미확보",
    "records": [],
-   "note": "등록 근거 미확보는 FDA 미허가를 뜻하지 않습니다.",
+   "note": "등록 근거 미확보는 FDA 미허가를 뜻하지 않음.",
    "registry_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm",
    "search_term": "The A TELE&EOS"
   }
@@ -953,17 +953,17 @@
    "status": "unverified",
    "summary": "EUDAMED 미등록 (2026-12-17 조회)",
    "records": [],
-   "note": "제조사·유통사 표기를 인증서 확인의 근거로 사용하지 않았습니다. 인증 미보유를 뜻하지 않습니다.",
+   "note": "제조사·유통사 표기를 인증서 확인의 근거로 사용하지 않았음. 인증 미보유를 뜻하지 않음.",
    "registry_url": "https://ec.europa.eu/tools/eudamed/#/screen/search-device",
    "search_term": "ANRISK",
    "eudamed": [],
-   "eudamed_note": "EUDAMED 기기(UDI) 등록 정보 기준. 인증서 번호는 EUDAMED 공개 데이터에 없어 인증기관 DB로 따로 확인합니다."
+   "eudamed_note": "EUDAMED 기기(UDI) 등록 정보 기준. 인증서 번호는 EUDAMED 공개 데이터에 없어 인증기관 DB로 따로 확인함."
   },
   "fda": {
    "status": "unverified",
    "summary": "공식 FDA 등록 근거 미확보",
    "records": [],
-   "note": "등록 근거 미확보는 FDA 미허가를 뜻하지 않습니다.",
+   "note": "등록 근거 미확보는 FDA 미허가를 뜻하지 않음.",
    "registry_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm",
    "search_term": "ANRISK"
   }
@@ -973,17 +973,17 @@
    "status": "unverified",
    "summary": "EUDAMED 미등록 (2026-12-17 조회) · SELVAS Healthcare(별도 회사)의 체성분·혈압계만 등록, Selvy Checkup 없음",
    "records": [],
-   "note": "제조사·유통사 표기를 인증서 확인의 근거로 사용하지 않았습니다. 인증 미보유를 뜻하지 않습니다.",
+   "note": "제조사·유통사 표기를 인증서 확인의 근거로 사용하지 않았음. 인증 미보유를 뜻하지 않음.",
    "registry_url": "https://ec.europa.eu/tools/eudamed/#/screen/search-device",
    "search_term": "Selvy Checkup",
    "eudamed": [],
-   "eudamed_note": "EUDAMED 기기(UDI) 등록 정보 기준. 인증서 번호는 EUDAMED 공개 데이터에 없어 인증기관 DB로 따로 확인합니다."
+   "eudamed_note": "EUDAMED 기기(UDI) 등록 정보 기준. 인증서 번호는 EUDAMED 공개 데이터에 없어 인증기관 DB로 따로 확인함."
   },
   "fda": {
    "status": "unverified",
    "summary": "공식 FDA 등록 근거 미확보",
    "records": [],
-   "note": "등록 근거 미확보는 FDA 미허가를 뜻하지 않습니다.",
+   "note": "등록 근거 미확보는 FDA 미허가를 뜻하지 않음.",
    "registry_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm",
    "search_term": "Selvy Checkup"
   }

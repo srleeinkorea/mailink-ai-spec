@@ -10,15 +10,15 @@ const AD_LEDGER_URL="mfds/ledger/manufacture_261214.xlsx";
 const AD_FIELDS=[
  {k:"product",t:"제품명",max:100,req:1,ph:"예: 제조사가 공개한 정식 제품명"},
  {k:"vendor",t:"제조사",max:100,req:1,list:()=>[...new Set(P.map(p=>p.vendor))].sort()},
- {k:"product_en",t:"영문 제품명",max:100,ask:1,hint:"FDA·PubMed는 영문으로 검색합니다."},
- {k:"vendor_en",t:"제조사 영문명",max:100,ask:1,hint:"이름이 비슷한 다른 회사 제품과 구분할 때 씁니다."},
+ {k:"product_en",t:"영문 제품명",max:100,ask:1,hint:"FDA·PubMed는 영문으로 검색함."},
+ {k:"vendor_en",t:"제조사 영문명",max:100,ask:1,hint:"이름이 비슷한 다른 회사 제품과 구분할 때 씀."},
  {k:"category",t:"임상 분야",max:30,ask:1,options:()=>CATS},
  {k:"input_data",t:"입력 검사",max:100,ask:1,ph:"예: 흉부 X-ray, 뇌 MRI",list:()=>[...new Set(P.map(p=>p.general.input_data).filter(Boolean))].sort()},
  {k:"task",t:"주요 기능",max:1000,area:1,ph:"제조사 자료에 적힌 기능을 그대로 한 문장으로"},
  {k:"source_url",t:"출처 주소",max:500,type:"url",ph:"https://",hint:"위 내용을 확인할 수 있는 공개 페이지 (제조사 제품 페이지 등)"},
  {k:"ledger_no",max:40,hidden:1},
  {k:"disease",t:"대상 질환",max:200},
- {k:"id",t:"maiLink 제품 ID",max:6,hint:"숫자만 입력합니다. 비워 두면 임시 ID를 자동으로 붙이며, 저장 후에는 바꿀 수 없습니다."}
+ {k:"id",t:"maiLink 제품 ID",max:6,hint:"숫자만 입력함. 비워 두면 임시 ID를 자동으로 붙이며, 저장 후에는 바꿀 수 없음."}
 ];
 /* 목록에서 뺀 제품의 조사 자료가 남아 있는 ID. 새 제품에 쓰면 남의 근거가 붙으므로 막음 (scripts/added_products.py와 같게) */
 const AD_RESERVED=/^(714|90\d\d)$/;
@@ -30,12 +30,12 @@ const adUrl=v=>{try{const u=new URL(v);return /^https?:$/.test(u.protocol)&&!!u.
 /* 값이 올바르면 빈 문자열, 아니면 화면에 보일 이유 */
 function adError(e){
  for(const f of AD_FIELDS){const v=e[f.k];
-  if(!v){if(f.req)return `${f.t}을(를) 입력해 주세요.`;continue}
-  if(typeof v!=="string"||v.length>f.max)return `${f.t}은(는) ${f.max}자까지 입력할 수 있습니다.`}
- if(e.category&&!CATS.includes(e.category))return "임상 분야를 목록에서 골라 주세요.";
- if(e.source_url&&!adUrl(e.source_url))return "출처 주소는 https:// 로 시작하는 전체 주소를 입력해 주세요.";
- if(e.id&&!/^[1-9]\d{0,5}$/.test(e.id))return "maiLink 제품 ID는 1~6자리 숫자로 입력해 주세요.";
- if(e.id&&AD_RESERVED.test(e.id))return `ID ${e.id}에는 이전 조사 자료가 남아 있어 사용할 수 없습니다. 비워 두면 임시 ID가 붙습니다.`;
+  if(!v){if(f.req)return `${f.t}을(를) 입력 바람.`;continue}
+  if(typeof v!=="string"||v.length>f.max)return `${f.t}은(는) ${f.max}자까지 입력할 수 있음.`}
+ if(e.category&&!CATS.includes(e.category))return "임상 분야를 목록에서 고를 것.";
+ if(e.source_url&&!adUrl(e.source_url))return "출처 주소는 https:// 로 시작하는 전체 주소를 입력 바람.";
+ if(e.id&&!/^[1-9]\d{0,5}$/.test(e.id))return "maiLink 제품 ID는 1~6자리 숫자로 입력 바람.";
+ if(e.id&&AD_RESERVED.test(e.id))return `ID ${e.id}에는 이전 조사 자료가 남아 있어 사용할 수 없음. 비워 두면 임시 ID가 붙음.`;
  return ""}
 const adValid=e=>!!e&&!!e.id&&!adError(e)&&[AD_PENDING,AD_DONE].includes(e.status);
 /* 빌드된 제품이 있으면 조사된 값은 두고 기본 정보만 덮어씀. 없으면 빈 제품을 만듦 */
@@ -57,14 +57,14 @@ async function adLoad(base){
   try{const r=await fetch(file+"?v="+Date.now(),{cache:"no-store"}),j=r.ok?await r.json():[];return Array.isArray(j)?j:[]}catch{return []}};
  [AD.list,AD.hidden]=await Promise.all([read(AD_FILE),read(AD_HIDE)]);
  return adShown()}
-const AD_TODO='<p class="ius">조사 전입니다. 공개 원문을 확인한 뒤 채워집니다.</p>';
-const adBanner=p=>adPending(p)?`<div class="note ad-note"><b>조사 전 제품</b> ${p.added.auto?"이름으로 자동 수집한 자료만 있습니다. 이 제품의 자료가 맞는지, 내용이 정확한지는 아직 확인하지 않았습니다.":"기본 정보만 등록되어 있습니다. 허가·급여·임상 근거는 아직 조사하지 않았습니다."}</div>`:"";
-const adCard=p=>`<div class="ev"><span class="chip">조사 전</span></div><p class="ius">${auCount(p)?`자동 수집 (검증 전): ${auCount(p)}`:"허가·급여·임상 근거는 아직 조사하지 않았습니다."}</p>`;
+const AD_TODO='<p class="ius">조사 전임. 공개 원문을 확인한 뒤 채워짐.</p>';
+const adBanner=p=>adPending(p)?`<div class="note ad-note"><b>조사 전 제품</b> ${p.added.auto?"이름으로 자동 수집한 자료만 있음. 이 제품의 자료가 맞는지, 내용이 정확한지는 아직 확인하지 않았음.":"기본 정보만 등록되어 있음. 허가·급여·임상 근거는 아직 조사하지 않았음."}</div>`:"";
+const adCard=p=>`<div class="ev"><span class="chip">조사 전</span></div><p class="ius">${auCount(p)?`자동 수집 (검증 전): ${auCount(p)}`:"허가·급여·임상 근거는 아직 조사하지 않았음."}</p>`;
 
 function adInput(f,v,edit){
  if(f.hidden)return `<input type="hidden" name="${f.k}" value="${esc(v||"")}">`;
  const a=`id="ad-${f.k}" name="${f.k}" maxlength="${f.max}"${f.req?" required":""}${f.hint?` aria-describedby="adh-${f.k}"`:""}${f.ph?` placeholder="${esc(f.ph)}"`:""}`;
- const c=f.options?`<select id="ad-${f.k}" name="${f.k}"${f.req?" required":""}><option value="">선택하세요</option>${f.options().map(o=>`<option${o===v?" selected":""}>${esc(o)}</option>`).join("")}</select>`
+ const c=f.options?`<select id="ad-${f.k}" name="${f.k}"${f.req?" required":""}><option value="">선택 바람</option>${f.options().map(o=>`<option${o===v?" selected":""}>${esc(o)}</option>`).join("")}</select>`
   :f.area?`<textarea ${a} rows="3">${esc(v||"")}</textarea>`
   :`<input ${a} type="${f.type||"text"}" value="${esc(v||"")}" autocomplete="off"${f.k==="id"?' inputmode="numeric" pattern="[1-9][0-9]{0,5}"'+(edit?" readonly":""):""}${f.list?` list="adl-${f.k}"`:""}>${f.list?`<datalist id="adl-${f.k}">${f.list().map(o=>`<option value="${esc(o)}">`).join("")}</datalist>`:""}`;
  return `<div class="ad-f"><label for="ad-${f.k}">${f.t}${f.req?' <em>필수</em>':""}</label>${c}${f.hint?`<small id="adh-${f.k}">${esc(f.hint)}</small>`:""}</div>`}
@@ -76,16 +76,16 @@ function adOpen(id,tab="add"){
  AD.auto=auUnpack(old?.auto);AD.pick=old?.auto?.ledger||null;AD.busy=null;AD.unpicked=false;
  d.innerHTML=`<div class="ad"><div class="ad-h"><h1 id="adTitle">${old?"제품 수정":"제품 관리"}</h1><button type="button" class="btn sm" data-ad-close>닫기</button></div>
  ${old?"":`<div class="ad-tabs"><button type="button" class="btn sm${del?"":" pri"}" data-ad-tab="add" aria-pressed="${!del}">제품 추가</button><button type="button" class="btn sm${del?" pri":""}" data-ad-tab="del" aria-pressed="${del}">수정·삭제·복원</button></div>`}
- ${del?`<p class="ad-err" id="adErr" role="alert"></p>${adManage()}`:`<p>제품명과 제조사를 입력하고 '추가'를 누르면 허가·논문·임상시험 자료를 자동으로 찾습니다. 찾은 자료는 '검증 전'으로 표시됩니다.</p>
- <div class="note"><b>저장하면 공개 사이트에 올라갑니다.</b> 공개된 정보만 입력해 주세요. 환자 정보, 계약 가격, 미공개 연구 자료는 입력하지 마세요.</div>
+ ${del?`<p class="ad-err" id="adErr" role="alert"></p>${adManage()}`:`<p>제품명과 제조사를 입력하고 '추가'를 누르면 허가·논문·임상시험 자료를 자동으로 찾음. 찾은 자료는 '검증 전'으로 표시됨.</p>
+ <div class="note"><b>저장하면 공개 사이트에 올라감.</b> 공개된 정보만 입력 바람. 환자 정보, 계약 가격, 미공개 연구 자료는 입력하지 말 것.</div>
  <form id="adForm">${old?"":'<ol class="ad-steps"><li>입력</li><li>자동 조회</li><li>제품 확인</li><li>최종 업로드</li></ol>'}
  <div data-s="1 edit">${F("req")}</div><div data-s="2" id="adProg" role="status"></div>
- <div data-s="3 edit">${old?"":'<h2 id="adAskT" tabindex="-1">이 제품이 맞는지 확인해 주세요</h2><div id="adSum"></div>'}<div class="ad-led" id="adLed" aria-live="polite"></div><div class="ad-led" id="adAuto"></div>
- <fieldset id="adAsk"><legend>추가로 필요한 정보</legend><p class="ius">자동으로 확인할 수 없는 항목입니다. 모르면 비워 두세요.</p>${F("ask")}<button type="button" class="btn sm" id="adEn">영문 이름으로 다시 찾기</button></fieldset>
- <details class="kt-fold" id="adMore"${old?" open":""}><summary>선택 정보 (비워 두어도 됩니다)</summary>${F("more")}</details></div>
+ <div data-s="3 edit">${old?"":'<h2 id="adAskT" tabindex="-1">이 제품이 맞는지 확인 바람</h2><div id="adSum"></div>'}<div class="ad-led" id="adLed" aria-live="polite"></div><div class="ad-led" id="adAuto"></div>
+ <fieldset id="adAsk"><legend>추가로 필요한 정보</legend><p class="ius">자동으로 확인할 수 없는 항목임. 모르면 비워 둘 것.</p>${F("ask")}<button type="button" class="btn sm" id="adEn">영문 이름으로 다시 찾기</button></fieldset>
+ <details class="kt-fold" id="adMore"${old?" open":""}><summary>선택 정보 (비워 두어도 됨)</summary>${F("more")}</details></div>
  <p class="ad-err" id="adErr" role="alert"></p><div class="ad-act"><button type="submit" class="btn pri"></button>${old?'<button type="button" class="btn" data-ad-tab="del">취소</button>':'<button type="button" class="btn" id="adPrev">다시 입력</button>'}</div>
- <p class="ius" data-s="1">아직 저장되지 않습니다. 조회 결과를 확인하고 '최종 업로드'를 눌러야 사이트에 올라갑니다.</p>
- <p class="ius" data-s="3 edit">저장하려면 이 저장소의 Contents 쓰기 권한이 있는 GitHub 토큰이 필요합니다. 처음 한 번만 입력합니다. <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">토큰 만들기 ↗</a></p></form>`}</div>`;
+ <p class="ius" data-s="1">아직 저장되지 않음. 조회 결과를 확인하고 '최종 업로드'를 눌러야 사이트에 올라감.</p>
+ <p class="ius" data-s="3 edit">저장하려면 이 저장소의 Contents 쓰기 권한이 있는 GitHub 토큰이 필요함. 처음 한 번만 입력함. <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">토큰 만들기 ↗</a></p></form>`}</div>`;
  d.querySelectorAll("[data-ad-close]").forEach(b=>b.addEventListener("click",()=>d.close()));
  d.querySelectorAll("[data-ad-tab]").forEach(b=>b.addEventListener("click",()=>adOpen(null,b.dataset.adTab)));
  if(!d.open)d.showModal();d.scrollTop=0;
@@ -125,7 +125,7 @@ function adManage(){
  const hid=AD.hidden.map(h=>[h,adAll().find(p=>p.id===h.id)]).filter(x=>x[1]);
  return `<label class="ad-f" for="adQ">제품 찾기</label><input class="search" id="adQ" type="search" placeholder="제품명, 제조사">
  <h2>사이트에 있는 제품 (${P.length})</h2><div class="tbl"><table><tbody>${[...P].sort((a,b)=>!!b.added-!!a.added||a.product.localeCompare(b.product,"ko")).map(p=>row(p.id,p.product,p.vendor,p.added?`추가한 제품 · ${esc(p.added.status)}`:"",`${p.added?`<button type="button" class="btn sm" data-ad-edit="${p.id}">수정</button> `:""}<button type="button" class="btn sm" data-ad-del="${p.id}">삭제</button>`)).join("")}</tbody></table></div>
- ${hid.length?`<h2>삭제한 제품 (${hid.length})</h2><p class="ius">조사 자료는 보존되어 있으며 언제든 복원할 수 있습니다.</p><div class="tbl"><table><tbody>${hid.map(([h,p])=>row(p.id,p.product,p.vendor,`${esc(String(h.at).slice(0,10))} 삭제`,`<button type="button" class="btn sm" data-ad-back="${p.id}">복원</button>`)).join("")}</tbody></table></div>`:""}`}
+ ${hid.length?`<h2>삭제한 제품 (${hid.length})</h2><p class="ius">조사 자료는 보존되어 있으며 언제든 복원할 수 있음.</p><div class="tbl"><table><tbody>${hid.map(([h,p])=>row(p.id,p.product,p.vendor,`${esc(String(h.at).slice(0,10))} 삭제`,`<button type="button" class="btn sm" data-ad-back="${p.id}">복원</button>`)).join("")}</tbody></table></div>`:""}`}
 function adAsk(form){
  const E=form.elements,p=E.product.value.trim(),v=E.vendor.value.trim();
  const show=(k,on)=>{E[k].closest(".ad-f").hidden=!on&&!E[k].value};
@@ -142,7 +142,7 @@ async function adRun(form,next){
  if(head(key)!==head(AD.key)){adUnpick(form);AD.unpicked=false}
  AD.key=key;
  const rows={ledger:["식약처 디지털의료기기 대장","run","조회 중"],...Object.fromEntries(Object.keys(AU_SRC).map(k=>[k,[AU_SRC[k][0],"run","조회 중"]]))};
- const draw=()=>{if(live())adProg("공개 자료를 찾고 있습니다",Object.values(rows))};
+ const draw=()=>{if(live())adProg("공개 자료를 찾고 있음",Object.values(rows))};
  const done=(k,s,x)=>{rows[k]=[rows[k][0],s,x];draw()};
  adStep(form,"2");draw();
  const [,a]=await Promise.all([
@@ -155,17 +155,17 @@ async function adRun(form,next){
 function adSum(form){
  const box=document.getElementById("adSum");if(!box||!AD.auto)return;
  const v=adValues(form),n=k=>{const r=AD.auto[k];return r.state==="failed"?"조회하지 못함":r.state==="skipped"?"조회하지 않음":`${r.items.filter(x=>x.on).length}건 선택`};
- box.innerHTML=kv([["제품명",v.product],["제조사",v.vendor],["식약처 품목",AD.pick?`${AD.pick.name} (${AD.pick.no})`:"선택하지 않음"],["미국 FDA 허가",n("fda")],["논문",n("papers")],["등록 임상시험",n("trials")]])+'<p class="ius">아래에서 이 제품의 자료가 맞는지 확인하고, 아닌 것은 선택을 풀어 주세요. 제품이 다르면 \'다시 입력\'을 눌러 주세요.</p>'}
+ box.innerHTML=kv([["제품명",v.product],["제조사",v.vendor],["식약처 품목",AD.pick?`${AD.pick.name} (${AD.pick.no})`:"선택하지 않음"],["미국 FDA 허가",n("fda")],["논문",n("papers")],["등록 임상시험",n("trials")]])+'<p class="ius">아래에서 이 제품의 자료가 맞는지 확인하고, 아닌 것은 선택을 풀 것. 제품이 다르면 \'다시 입력\'을 누를 것.</p>'}
 function adAutoBox(form){
  const box=document.getElementById("adAuto"),a=AD.auto,E=form.elements;
  const again=`<button type="button" class="btn sm" id="adAgain">자동 조회 다시 하기</button>`;
  if(!a)box.innerHTML=again;
  else box.innerHTML=Object.keys(AU_SRC).map(k=>{const r=a[k],on=r.items.filter(x=>x.on).length,ask=r.items.some(x=>!x.on);
   const head=`<b>${{fda:"미국 FDA 허가",papers:"논문",trials:"등록 임상시험"}[k]}</b> <span class="ius">${AU_SRC[k][0]} · ${esc(a.at)} 조회</span>`;
-  if(r.state==="failed")return `<section>${head}<p class="ius">조회하지 못했습니다. 이대로 추가하거나 다시 조회할 수 있습니다.</p></section>`;
-  if(r.state==="skipped")return `<section>${head}<p class="ius">영문 이름이 없어 조회하지 않았습니다.</p></section>`;
-  if(!r.items.length)return `<section>${head}<p class="ius">맞는 자료를 찾지 못했습니다.</p></section>`;
-  return `<section>${head}<p class="ius">${on?`${on}건을 골라 두었습니다. `:""}${ask?"선택되지 않은 자료는 이 제품인지 구분할 수 없었습니다. 맞는 것만 골라 주세요.":"다른 제품의 자료가 있으면 선택을 풀어 주세요."}${r.total>r.items.length?` 검색 결과 ${r.total}건 중 확인된 ${r.items.length}건만 보입니다.`:""}</p>
+  if(r.state==="failed")return `<section>${head}<p class="ius">조회하지 못했음. 이대로 추가하거나 다시 조회할 수 있음.</p></section>`;
+  if(r.state==="skipped")return `<section>${head}<p class="ius">영문 이름이 없어 조회하지 않았음.</p></section>`;
+  if(!r.items.length)return `<section>${head}<p class="ius">맞는 자료를 찾지 못했음.</p></section>`;
+  return `<section>${head}<p class="ius">${on?`${on}건을 골라 두었음. `:""}${ask?"선택되지 않은 자료는 이 제품인지 구분할 수 없었음. 맞는 것만 고를 것.":"다른 제품의 자료가 있으면 선택을 풀 것."}${r.total>r.items.length?` 검색 결과 ${r.total}건 중 확인된 ${r.items.length}건만 보임.`:""}</p>
   <div class="ad-pick">${r.items.map((x,i)=>`<label><input type="checkbox" data-au="${k}" value="${i}"${x.on?" checked":""}><span>${esc(x.title)}<small>${esc(x.info)} · <a href="${auUrl(k,x.id)}" target="_blank" rel="noopener">${esc(x.id)} ↗</a>${x.why?` · ${esc(x.why)}`:""}</small></span></label>`).join("")}</div></section>`}).join("")+again;
  box.querySelectorAll("[data-au]").forEach(c=>c.addEventListener("change",()=>{a[c.dataset.au].items[+c.value].on=c.checked;adSum(form)}));
  document.getElementById("adAgain").addEventListener("click",()=>adRun(form,form.dataset.step))}
@@ -193,12 +193,12 @@ function adPick(form,x){const E=form.elements;adUnpick(form);E.ledger_no.value=x
 async function adSuggest(form,auto){
  const box=document.getElementById("adLed"),p=form.elements.product.value.trim(),v=form.elements.vendor.value.trim(),no=form.elements.ledger_no;
  if(!p||!v){box.innerHTML="";return 0}
- let L;try{L=await ledger()}catch{LED=null;box.innerHTML='<p class="ius">식약처 대장을 불러오지 못했습니다. 그대로 추가할 수 있습니다.</p>';return -1}
+ let L;try{L=await ledger()}catch{LED=null;box.innerHTML='<p class="ius">식약처 대장을 불러오지 못했음. 그대로 추가할 수 있음.</p>';return -1}
  if(!box.isConnected||p!==form.elements.product.value.trim()||v!==form.elements.vendor.value.trim())return 0;
  const F=adFind(L,p,v),src=`<a href="${AD_LEDGER_URL}" target="_blank" rel="noopener">식약처 디지털의료기기 제조 대장 ↗</a> ('26.12.14 기준)`;
  if(auto&&!no.value&&!AD.unpicked&&F.items.filter(x=>x.s===3).length===1&&F.total===1)adPick(form,F.items[0]);
- if(!F.items.length){box.innerHTML=`<p class="ius">${src}에서 이름이 맞는 품목을 찾지 못했습니다. 허가가 없다는 뜻은 아니며, 그대로 추가할 수 있습니다.</p>`;return 0}
- box.innerHTML=`<b>${F.named?(no.value?"식약처 품목을 찾았습니다. 다른 제품이면 선택을 풀어 주세요.":"이 제품이 맞나요?"):"제품명이 맞는 품목은 없고, 같은 제조사의 품목이 있습니다."}</b> <span class="ius">${src}${F.total>5?` · ${F.total}건 중 5건`:""}. 고르면 사용목적 원문이 '주요 기능'에 채워집니다.</span>
+ if(!F.items.length){box.innerHTML=`<p class="ius">${src}에서 이름이 맞는 품목을 찾지 못했음. 허가가 없다는 뜻은 아니며, 그대로 추가할 수 있음.</p>`;return 0}
+ box.innerHTML=`<b>${F.named?(no.value?"식약처 품목을 찾았음. 다른 제품이면 선택을 풀 것.":"이 제품이 맞나요?"):"제품명이 맞는 품목은 없고, 같은 제조사의 품목이 있음."}</b> <span class="ius">${src}${F.total>5?` · ${F.total}건 중 5건`:""}. 고르면 사용목적 원문이 '주요 기능'에 채워짐.</span>
  <ul>${F.items.map((x,i)=>`<li><div><b>${esc(x.name)}</b><div class="ius">${esc(x.vendor)} · ${esc(x.no)} · ${esc(x.date)}</div><div class="ius">${esc(x.use.length>120?x.use.slice(0,120)+"…":x.use)}</div></div><button type="button" class="btn sm${x.no===no.value?" pri":""}" data-led="${i}" aria-pressed="${x.no===no.value}">${x.no===no.value?"선택됨":"선택"}</button></li>`).join("")}</ul>`;
  box.querySelectorAll("[data-led]").forEach(b=>b.addEventListener("click",()=>{
   const x=F.items[+b.dataset.led];if(no.value===x.no){AD.unpicked=true;adUnpick(form)}else adPick(form,x);
@@ -211,8 +211,8 @@ function adClash(v,list,old){
  const hid=new Set(AD.hidden.map(h=>h.id));
  const x=[...AD.base.filter(p=>!p.added),...list].find(x=>x.id!==old?.id&&(adKey(x)===adKey(v)||!old&&x.id===v.id));
  if(!x)return "";
- if(hid.has(x.id))return `삭제한 제품 목록에 있습니다 (${x.product}). '수정·삭제·복원'에서 복원해 주세요.`;
- return adKey(x)===adKey(v)?`이미 등록된 제품입니다 (ID ${x.id}).`:`ID ${v.id}은(는) 이미 사용 중입니다.`}
+ if(hid.has(x.id))return `삭제한 제품 목록에 있음 (${x.product}). '수정·삭제·복원'에서 복원 바람.`;
+ return adKey(x)===adKey(v)?`이미 등록된 제품임 (ID ${x.id}).`:`ID ${v.id}은(는) 이미 사용 중임.`}
 const adValues=form=>{const v={};for(const f of AD_FIELDS){const x=form.elements[f.k].value.replace(/\s+/g," ").trim();if(x)v[f.k]=x}return v};
 /* 삭제한 제품의 ID가 다시 쓰이지 않도록 순번 대신 6자리 난수를 사용 */
 const adNextId=list=>{const used=new Set([...AD.base,...list].map(x=>x.id));let id;do id=String(900000+Math.floor(Math.random()*100000));while(used.has(id));return id};
@@ -220,42 +220,42 @@ async function adSubmit(form,old){
  const err=document.getElementById("adErr"),step=form.dataset.step,v=adValues(form);
  if(AD.busy||!["3","edit"].includes(step))return;
  err.textContent=adError(v)||adClash(v,AD.list,old);if(err.textContent)return;
- if(adNameKey(form)!==AD.key){await adRun(form,step);if(form.dataset.step===step)err.textContent="이름이 바뀌어 다시 찾았습니다. 결과를 확인한 뒤 한 번 더 눌러 주세요.";return}
+ if(adNameKey(form)!==AD.key){await adRun(form,step);if(form.dataset.step===step)err.textContent="이름이 바뀌어 다시 찾았음. 결과를 확인한 뒤 한 번 더 누를 것.";return}
  const auto=auPack(AD.auto);if(auto){if(AD.pick)auto.ledger=AD.pick;v.auto=auto}
  if(old&&!await edAsk("수정 내용을 저장할까요?",{msg:`${v.product} · ${v.vendor}`,ok:"저장"}))return;
- const up=s=>adProg("사이트에 올리고 있습니다",[["저장소에 저장",s?"ok":"run",s?"완료":"저장 중"],["제품 페이지 연결",s>1?"ok":"run",s>1?"완료":"대기 중"]]);
+ const up=s=>adProg("사이트에 올리고 있음",[["저장소에 저장",s?"ok":"run",s?"완료":"저장 중"],["제품 페이지 연결",s>1?"ok":"run",s>1?"완료":"대기 중"]]);
  AD.busy={};adStep(form,"up");up(0);
  try{let saved;
   await adSave(AD_FILE,list=>{
    const clash=adClash(v,list,old);if(clash)throw clash;
-   if(old&&!list.some(e=>e.id===old.id))throw "다른 곳에서 삭제된 제품입니다. 새로고침 후 다시 확인해 주세요.";
+   if(old&&!list.some(e=>e.id===old.id))throw "다른 곳에서 삭제된 제품임. 새로고침 후 다시 확인 바람.";
    const cur=old&&list.find(e=>e.id===old.id);
    saved={...v,id:old?old.id:v.id||adNextId(list),status:cur?cur.status:AD_PENDING,at:new Date().toISOString()};
    return cur?list.map(e=>e.id===old.id?saved:e):[...list,saved]},`제품 ${old?"수정":"추가"}: ${v.product}`);
   up(2);await new Promise(r=>setTimeout(r,600));document.getElementById("adDlg").close();
   if(location.hash==="#/p/"+saved.id)route();else location.hash="#/p/"+saved.id;
-  await edAsk("사이트에 올렸습니다.",{msg:"다른 방문자에게는 1~2분 뒤에 보입니다."})}
- catch(e){err.textContent=typeof e==="string"?e:"저장하지 못했습니다. 인터넷 연결을 확인해 주세요."}
+  await edAsk("사이트에 올렸음.",{msg:"다른 방문자에게는 1~2분 뒤에 보임."})}
+ catch(e){err.textContent=typeof e==="string"?e:"저장하지 못했음. 인터넷 연결을 확인 바람."}
  finally{AD.busy=null;if(form.isConnected&&document.getElementById("adDlg").open)adStep(form,step)}}
 async function adManageSave(file,change,message){
- try{await adSave(file,change,message)}catch(x){const e=document.getElementById("adErr");e.textContent=typeof x==="string"?x:"저장하지 못했습니다. 인터넷 연결을 확인해 주세요.";e.scrollIntoView({block:"nearest"});return false}
+ try{await adSave(file,change,message)}catch(x){const e=document.getElementById("adErr");e.textContent=typeof x==="string"?x:"저장하지 못했음. 인터넷 연결을 확인 바람.";e.scrollIntoView({block:"nearest"});return false}
  const m=location.hash.match(/^#\/p\/(.+)$/);st.pick=st.pick.filter(id=>P.some(p=>p.id===id));
  if(m&&!P.some(p=>p.id===m[1]))location.hash="#/";else route();
  adOpen(null,"del");return true}
 async function adDelete(id){
  const p=P.find(x=>x.id===id);if(!p)return;
  const wipe=adPending(p);
- if(!await edAsk(`${p.product}을(를) 삭제할까요?`,{ok:"삭제",msg:wipe?"입력한 정보와 자동으로 모은 자료가 함께 지워지며, 이 화면에서 되돌릴 수 없습니다.":"목록·상세·비교 화면에서 사라집니다. 조사 자료는 보존되며 '삭제한 제품'에서 복원할 수 있습니다."}))return;
- if(wipe)await adManageSave(AD_FILE,list=>{if(list.find(x=>x.id===id)?.status===AD_DONE)throw "그 사이 조사가 끝난 제품입니다. 새로고침 후 다시 확인해 주세요.";return list.filter(x=>x.id!==id)},`제품 삭제: ${p.product}`);
+ if(!await edAsk(`${p.product}을(를) 삭제할까요?`,{ok:"삭제",msg:wipe?"입력한 정보와 자동으로 모은 자료가 함께 지워지며, 이 화면에서 되돌릴 수 없음.":"목록·상세·비교 화면에서 사라짐. 조사 자료는 보존되며 '삭제한 제품'에서 복원할 수 있음."}))return;
+ if(wipe)await adManageSave(AD_FILE,list=>{if(list.find(x=>x.id===id)?.status===AD_DONE)throw "그 사이 조사가 끝난 제품임. 새로고침 후 다시 확인 바람.";return list.filter(x=>x.id!==id)},`제품 삭제: ${p.product}`);
  else await adManageSave(AD_HIDE,list=>[...list.filter(x=>x.id!==id),{id,at:new Date().toISOString()}],`제품 내리기: ${p.product}`)}
 async function adRestore(id){
  const p=adAll().find(x=>x.id===id);if(p)await adManageSave(AD_HIDE,list=>list.filter(x=>x.id!==id),`제품 복원: ${p.product}`)}
 /* 저장소의 최신 목록을 읽어 change를 적용한 뒤 저장. 그 사이 다른 저장이 있었으면 한 번 다시 시도 */
 async function adSave(file,change,message){
  let t=localStorage.getItem(ED_TOK);
- if(!t){t=await edAsk("GitHub 토큰 입력",{input:"password",ok:"저장",msg:`저장소 ${ED_REPO}의 Contents 쓰기 권한이 있는 토큰. 이 브라우저에만 보관되고 사이트에는 올라가지 않습니다.`});if(!t)throw "토큰을 입력하지 않아 저장하지 않았습니다."}
+ if(!t){t=await edAsk("GitHub 토큰 입력",{input:"password",ok:"저장",msg:`저장소 ${ED_REPO}의 Contents 쓰기 권한이 있는 토큰. 이 브라우저에만 보관되고 사이트에는 올라가지 않음.`});if(!t)throw "토큰을 입력하지 않아 저장하지 않았음."}
  const api=`https://api.github.com/repos/${ED_REPO}/contents/${file}`,h={Authorization:"Bearer "+t.trim(),Accept:"application/vnd.github+json"};
- const fail=s=>{if([401,403,404].includes(s)){localStorage.removeItem(ED_TOK);return `토큰 권한을 확인해 주세요 (${s}). 다시 저장하면 토큰을 새로 입력할 수 있습니다.`}return `저장하지 못했습니다 (${s}).`};
+ const fail=s=>{if([401,403,404].includes(s)){localStorage.removeItem(ED_TOK);return `토큰 권한을 확인 바람 (${s}). 다시 저장하면 토큰을 새로 입력할 수 있음.`}return `저장하지 못했음 (${s}).`};
  for(let i=0;;i++){
   const g=await fetch(api+"?ref=main",{headers:h,cache:"no-store"});if(!g.ok)throw fail(g.status);
   localStorage.setItem(ED_TOK,t.trim());

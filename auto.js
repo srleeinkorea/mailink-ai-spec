@@ -71,11 +71,11 @@ const auItems=(p,k)=>(p.added?.auto?.[k]?.items||[]).filter(x=>AU_ID[k].test(x?.
 function auList(p,k){
  const a=p.added?.auto,s=a?.[k]?.state,[name,url]=AU_SRC[k],src=`<a href="${url}" target="_blank" rel="noopener">${name} ↗</a>`,L=auItems(p,k);
  if(L.length)return `<ul class="au-list">${L.map(x=>`<li><a href="${auUrl(k,x.id)}" target="_blank" rel="noopener">${esc(x.title)} ↗</a><div class="ius">${esc(x.info)} · ${esc(x.id)}</div></li>`).join("")}</ul><p class="ius">출처: ${src} · ${esc(a.at)} 조회</p>`;
- return `<p class="ius">${s==="ok"?`${src}에서 이 제품으로 확인된 자료가 없습니다 (${esc(a.at)} 조회). 자료가 없다고 확정한 것은 아닙니다.`:s==="failed"?`${src}을(를) 조회하지 못했습니다 (${esc(a.at)}).`:"아직 조회하지 않았습니다."}</p>`}
+ return `<p class="ius">${s==="ok"?`${src}에서 이 제품으로 확인된 자료가 없음 (${esc(a.at)} 조회). 자료가 없다고 확정한 것은 아님.`:s==="failed"?`${src}을(를) 조회하지 못했음 (${esc(a.at)}).`:"아직 조회하지 않았음."}</p>`}
 const auSec=(t,n,h)=>`<h3>${t}${n?` <span class="ius">${n}건</span>`:""} ${n?AU_MARK:""}</h3>${h}`;
 function auAccess(p){
  const l=p.added?.auto?.ledger,no=p.added?.ledger_no;
- const kr=no?kv([["허가·인증·신고번호",l?.no||no],["대장 품목명",l?.name],["업체명",l?.vendor],["구분·등급",l?[l.kind,l.grade&&l.grade+"등급"].filter(Boolean).join(" · "):null],["일자",l?.date]])+`<p class="ius">출처: <a href="${AD_LEDGER_URL}" target="_blank" rel="noopener">식약처 디지털의료기기 제조 대장 ↗</a> ('26.12.14 기준)</p>`:'<p class="ius">연결된 식약처 대장 품목이 없습니다. 허가가 없다고 확정한 것은 아닙니다.</p>';
- return `<h3>식약처 ${no?AU_MARK:""}</h3>${kr}${auSec("미국 FDA",auItems(p,"fda").length,auList(p,"fda"))}<h3>CE·급여</h3><p class="ius">제품명으로 자동 조회할 수 있는 공개 DB가 없어 조사 전입니다. 공개 원문을 확인한 뒤 채워집니다.</p>`}
-const auEvidence=p=>`${auSec("논문",auItems(p,"papers").length,auList(p,"papers"))}${auSec("등록 임상시험",auItems(p,"trials").length,auList(p,"trials"))}<p class="ius">제목·서지 정보만 모은 것입니다. 근거 수준과 성능 수치는 원문을 확인한 뒤 표시합니다.</p>`;
+ const kr=no?kv([["허가·인증·신고번호",l?.no||no],["대장 품목명",l?.name],["업체명",l?.vendor],["구분·등급",l?[l.kind,l.grade&&l.grade+"등급"].filter(Boolean).join(" · "):null],["일자",l?.date]])+`<p class="ius">출처: <a href="${AD_LEDGER_URL}" target="_blank" rel="noopener">식약처 디지털의료기기 제조 대장 ↗</a> ('26.12.14 기준)</p>`:'<p class="ius">연결된 식약처 대장 품목이 없음. 허가가 없다고 확정한 것은 아님.</p>';
+ return `<h3>식약처 ${no?AU_MARK:""}</h3>${kr}${auSec("미국 FDA",auItems(p,"fda").length,auList(p,"fda"))}<h3>CE·급여</h3><p class="ius">제품명으로 자동 조회할 수 있는 공개 DB가 없어 조사 전임. 공개 원문을 확인한 뒤 채워짐.</p>`}
+const auEvidence=p=>`${auSec("논문",auItems(p,"papers").length,auList(p,"papers"))}${auSec("등록 임상시험",auItems(p,"trials").length,auList(p,"trials"))}<p class="ius">제목·서지 정보만 모은 것임. 근거 수준과 성능 수치는 원문을 확인한 뒤 표시함.</p>`;
 const auCount=p=>[["허가 정보",(p.added?.ledger_no?1:0)+auItems(p,"fda").length],["논문",auItems(p,"papers").length],["임상시험",auItems(p,"trials").length]].filter(x=>x[1]).map(([t,n])=>`${t} ${n}건`).join(" · ");

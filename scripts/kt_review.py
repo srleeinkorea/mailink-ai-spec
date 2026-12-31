@@ -55,7 +55,7 @@ def apply(products):
                     continue
                 ref=t['perf']['refs'][tile['r']-1]
                 e['range_data'].setdefault('records',[]).append(dict(metric=label,values=[float(str(tile['v']).rstrip('%'))],source=ref['src'],url=ref.get('url'),target=ref['t'],label=tile['k'],representative=True))
-        e['range_policy'] = '자료별 범위는 출처·평가 대상이 확인된 AI 단독 점추정치와 확인된 대표자료를 포함합니다. 동일 출처는 한 번만 집계하며 판독 보조·비교 제품·신뢰구간·하위군은 제외합니다.'
+        e['range_policy'] = '자료별 범위는 출처·평가 대상이 확인된 AI 단독 점추정치와 확인된 대표자료를 포함함. 동일 출처는 한 번만 집계하며 판독 보조·비교 제품·신뢰구간·하위군은 제외함.'
         for s in e.get('studies', []):
             s['material_type'] = material_type(s)
             s['design_type'] = design_type(s)
@@ -92,17 +92,17 @@ def apply(products):
             e['headline'] = 'Heuron IPD 분류 AUROC 좌 0.967 / 우 0.976 · 검증 237명 (AJNR 2025)'
         if key == '293':
             e['metrics']['reader'] = '국내 확증 임상 1,000장·판독자 15명: AUROC 0.891→0.937 (PV-2025-7, 17쪽). 별도 미국 허가 품목 CadAI-B Dx, 797건·판독자 16명: AULROC 0.766→0.873 (FDA K260086, 17쪽).'
-            e['metrics']['other'] = '대표값은 국내 확증 임상 1,000장의 AI 단독 성능입니다. FDA CadAI-B Dx와 국내 판독 보조 결과는 시험·지표가 다릅니다.'
+            e['metrics']['other'] = '대표값은 국내 확증 임상 1,000장의 AI 단독 성능임. FDA CadAI-B Dx와 국내 판독 보조 결과는 시험·지표가 다름.'
         if key == '9001':
             for item in t.get('training_src',[]):
                 item['basis_label'] = '허가 자료 기준' if '식약처' in item.get('src','') else '개발 논문 기준' if '논문' in item.get('src','') else 'FDA 변경 허가 자료 기준'
                 if '식약처' in item.get('src',''):
-                    item['yb'] = '최초 허가일입니다. 이 DBT 학습자료 항목이 작성·변경된 시점은 확인 필요'
+                    item['yb'] = '최초 허가일임. 이 DBT 학습자료 항목이 작성·변경된 시점은 확인 필요'
             t['training_asof'] = None
         if key == '655':
             t['perf']['tiles'] = [dict(k='내부 검증 AUROC (남)',v='0.96',r=1),dict(k='내부 검증 AUROC (여)',v='0.94',r=1),dict(k='외부 검증 AUROC (여)',v='0.90',r=1)]
             t['perf']['refs'][0]['t'] = '361,239명 개발 코호트, 심혈관질환 2년 예측. 남 0.96·여 0.94는 NHIS 내부 검증, 여 0.90은 Rotterdam 외부 검증. 서로 다른 검증 집단.'
-            t['perf']['note'] = 'PLOS ONE 2019 초록과 본문 대조: 여성 0.94와 0.90은 각각 내부·외부 검증 결과로 수치 충돌이 아닙니다. 현행 10개 질환 전체 성능과 구분됩니다.'
+            t['perf']['note'] = 'PLOS ONE 2019 초록과 본문 대조: 여성 0.94와 0.90은 각각 내부·외부 검증 결과로 수치 충돌이 아님. 현행 10개 질환 전체 성능과 구분됨.'
             for s in e.get('studies',[]):
                 if s.get('doi') == '10.1371/journal.pone.0222809':
                     s['result'] = '심혈관질환 2년 예측 AUROC: NHIS 내부 검증 남 0.96·여 0.94, Rotterdam 외부 검증 여 0.90. 검증 집단이 서로 다름.'
@@ -114,7 +114,7 @@ def apply(products):
         if not e.get('clinical_documents') and not re.search('비해당',r.get('kr_status','')):
             pending.append('식약처 제출 임상시험 결과보고서 전체 원문·공개 요약: 확인 필요')
         elif e.get('clinical_documents'):
-            pending.append('식약처 제출 임상시험 결과보고서 전체 원문: 미확보. 아래 문서는 공개 평가보고서의 요약이며 제출보고서 전체와 구분됩니다.')
+            pending.append('식약처 제출 임상시험 결과보고서 전체 원문: 미확보. 아래 문서는 공개 평가보고서의 요약이며 제출보고서 전체와 구분됨.')
         if key == '9001':pending.append('DBT 학습 데이터 약 18만 장 항목의 변경 허가일·수집기간 및 개발 논문 데이터와의 중복 여부: 확인 필요')
         if key == '293':pending.append('국내 확증 임상 ROC 결과와 2026 Ultrasonography 논문 AULROC 결과의 데이터 중복·분석 차이: 확인 필요')
         if key == '820':pending.append('AJNR 2025 연구 버전과 현재 maiLink 연동 버전의 동일 여부: 확인 필요')
