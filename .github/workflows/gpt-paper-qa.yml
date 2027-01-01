@@ -1,7 +1,7 @@
 name: GPT paper briefs render QA
 on:
   push:
-    branches: [gpt-paper-qa-20270101]
+    branches: [gpt-paper-qa-20270101-full-audit]
 permissions:
   contents: read
 jobs:
