@@ -74,5 +74,62 @@ const assert=require('node:assert/strict');
   }
   await page.close();
  }
+ // Verify the actual deployed site, without intercepting or substituting network responses.
+ const vm=require('node:vm');
+ const ctx={window:{}};vm.createContext(ctx);
+ for(const file of ['other','breast','cxr1','cxr2'])vm.runInContext(fs.readFileSync('gpt-paper-data-'+file+'.js','utf8'),ctx);
+ const expected=JSON.parse(JSON.stringify(ctx.window.KT_GPT_BRIEFS));
+ const live='https://srleeinkorea.github.io/mailink-ai-spec/';
+ const liveKeys=[...Object.keys(expected),'854|10.1016/s2589-7500(23)00153-x'];
+ const liveReports=[];
+ for(const [w,h] of [[1440,1000],[390,844]]){
+  for(const mode of ['light','dark']){
+   const page=await browser.newPage({viewport:{width:w,height:h}});
+   const issues=[];let passed=0;
+   try{
+    for(const id of [...new Set(liveKeys.map(k=>k.split('|')[0]))]){
+     await page.goto(live+'#/p/'+id,{waitUntil:'domcontentloaded',timeout:30000});
+     await page.waitForFunction(()=>window.KT_GPT_BRIEFS&&typeof ktGptBrief==='function'&&document.querySelector('[data-rev]'),{},{timeout:30000});
+     const actual=await page.evaluate(()=>window.KT_GPT_BRIEFS);
+     assert.deepEqual(actual,expected,'Deployed GPT data differs from checked-out main data');
+     await page.evaluate(mode=>document.documentElement.setAttribute('data-theme',mode),mode);
+     for(const k of liveKeys.filter(k=>k.startsWith(id+'|'))){
+      try{
+       const doi=k==='768|id8:12008a34'?'10.3390/diagnostics13081430':k.split('|')[1];
+       const rk=await page.evaluate(({id,doi})=>{
+        const matches=[...STK.entries()].filter(([key,x])=>String(x.p?.id)===id&&((String(x.s.doi||'').toLowerCase()===doi)||(doi.startsWith('id8:')&&String(x.s.knowledge_ids?.study_id||'').slice(6,14)===doi.slice(4))));
+        return matches[0]?.[0]||null;
+       },{id,doi});
+       if(!rk)throw new Error('Product study key missing');
+       // Open the ancestors of the actual study button if its details group is collapsed.
+       const count=await page.evaluate(rk=>{const btns=[...document.querySelectorAll('[data-rev]')].filter(x=>x.dataset.rev===rk);for(const b of btns){for(let n=b.parentElement;n;n=n.parentElement){if(n.tagName==='DETAILS')n.open=true;}}return btns.length;},rk);
+       if(!count)throw new Error('Study button missing');
+       const btn=page.locator('[data-rev='+JSON.stringify(rk)+']:visible').first();
+       await btn.click({timeout:4000});
+       const modal=page.locator('#revM[open]');
+       const gpt=modal.locator('[data-ps-panel=gpt]'),c=modal.locator('[data-ps-panel=c]');
+       await gpt.waitFor({state:'visible',timeout:8000});
+       if(!(await gpt.innerText()).trim())throw new Error('Empty GPT panel');
+       await modal.locator('[data-ps-tab=c]').click();
+       await c.waitFor({state:'visible',timeout:4000});
+       if(await gpt.isVisible())throw new Error('GPT panel still visible after C switch');
+       await modal.locator('[data-ps-tab=gpt]').click();
+       await gpt.waitFor({state:'visible',timeout:4000});
+       if(await c.isVisible())throw new Error('C panel still visible after GPT switch');
+       const overflow=await gpt.evaluate(el=>{const a=el.querySelector('.gpt-brief');return a? a.scrollWidth>a.clientWidth+2:false;});
+       if(overflow)throw new Error('GPT brief horizontal overflow');
+       passed++;
+       await modal.locator('[data-close]').click();
+      }catch(e){issues.push({key:k,error:String(e).slice(0,350)});await page.evaluate(()=>document.querySelector('#revM[open]')?.close());}
+     }
+    }
+   }catch(e){issues.push({error:String(e).slice(0,350)});}
+   const result={viewport:w,mode,passed,expected:liveKeys.length,issues};liveReports.push(result);
+   console.log('LIVE_PUBLIC_QA '+JSON.stringify(result));
+   if(issues.length||passed!==liveKeys.length)errors.push({live:result});
+   await page.close();
+  }
+ }
+ fs.writeFileSync('qa-output/live-result.json',JSON.stringify(liveReports,null,2));
  await browser.close();fs.writeFileSync('qa-output/result.json',JSON.stringify({log,errors},null,2));if(errors.length){console.error(errors);process.exitCode=1}
 })().catch(e=>{console.error(e);process.exitCode=1});
