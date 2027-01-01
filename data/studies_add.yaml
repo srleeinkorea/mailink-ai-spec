@@ -593,6 +593,7 @@
     verified_from: 원문 전체
     url: https://doi.org/10.1093/cid/ciae528
     added: '2027-01-01'
+    coi: 'FIND 소속 저자 2명이 CAD 라이선스를 무상으로 사용함. 연구비: 영국 MRC, Wellcome'
   - title: 'PET–CT benchmarked detection and 5-year progression of asymptomatic tuberculosis: a longitudinal, prospective cohort study'
     venue: The Lancet Respiratory Medicine
     year: 2026
@@ -643,6 +644,7 @@
     verified_from: 원문 전체
     url: https://doi.org/10.1093/ofid/ofag699
     added: '2027-01-01'
+    coi: '이해상충 없음으로 기재. 연구비: 미국 NIH NIAID (R01AI130058)'
   - title: 'Diagnostic accuracy of chest X-ray interpretation for tuberculosis by three artificial intelligence-based software in a screening use-case: an individual patient meta-analysis of global data'
     venue: medRxiv preprint (사전논문)
     year: 2022
@@ -761,8 +763,8 @@
     version: v3.1.5.0
     version_detail: 본문 Methods 기재 (Lunit INSIGHT CXR version 3.1.5.0)
     plain: 루닛 AI 결과로 판독 순서를 정하고 보고서 초안 도구를 함께 쓰자 흉부 X선 보고서 작성과 회신이 크게 빨라짐.
-    expert: AI 우선순위 작업 목록과 타사 보고서 생성 도구(Augmento, DeepTek)를 함께 적용해 Lunit 단독 효과를 분리할 수 없음. 순서 무작위화가 없는 설계이고 진단 정확도는 평가하지 않음. [원문 확인 2027-01-01]
-    coi: 이해상충 없음으로 신고
+    expert: AI 우선순위 작업 목록과 타사 보고서 생성 도구(Augmento, DeepTek)를 함께 적용해 Lunit 단독 효과를 분리할 수 없음. 순서 무작위화가 없는 설계이고 진단 정확도는 평가하지 않음. 타사 Augmento(DeepTek)의 작업 목록 정렬·보고서 작성 도구를 함께 적용한 결과여서 Lunit 단독 효과로 분리할 수 없음(저자도 밝힘). [원문 확인 2027-01-01]
+    coi: 이해상충 없음으로 신고. Lunit INSIGHT CXR·Augmento 도입 비용은 싱가포르 보건부와 Smart Nation IB Fund가 지원
     fulltext: '2027-01-01'
     verified_from: 원문 전체
     url: https://doi.org/10.2196/92181
@@ -861,8 +863,8 @@
     version: v4.7.2
     version_detail: 본문 Methods 기재 (Lunit INSIGHT CXR, version 4.7.2)
     plain: AI 성능을 평가할 때 '전문가 합의'를 정답으로 쓰면 민감도가 실제보다 좋게 나온다는 점을 Lunit INSIGHT CXR로 보여 준 연구임.
-    expert: 제품 성능 자체보다 평가 방법론이 주제이며 표본이 100건임. v4.7.2가 허가 문서의 CXR4와 같은 버전인지 확인되지 않음. [원문 확인 2027-01-01]
-    coi: 저자 2명이 루닛 연구비 수혜, 1명은 루닛 스톡옵션 보유(본 연구와 무관하다고 기재)
+    expert: 제품 성능 자체보다 평가 방법론이 주제이며 표본이 100건임. v4.7.2가 허가 문서의 CXR4와 같은 버전인지 확인되지 않음. 제품은 평가 대상이 아니라 참조 기준 비교에 쓰인 도구이고 폐암 50건·정상 50건을 골라 모은 자료여서 수치를 제품 성능으로 쓰기 어려움. 7명 다수결 민감도가 본문 67.3%, Table 2 68.8%로 다름. [원문 확인 2027-01-01]
+    coi: 저자 2명이 루닛 연구비 수혜(Coreline Soft·Monitor 연구비도 기재), 그중 1명은 루닛 스톡옵션과 Promedius 주식 보유(본 연구와 무관하다고 기재)
     fulltext: '2027-01-01'
     verified_from: 원문 전체
     url: https://doi.org/10.3348/kjr.2022.0548
@@ -874,12 +876,12 @@
     pmid: '41153311'
     n: 흉부 X선 125건 · 판독자 18인
     design: 후향적 · 대만 단일기관 · 눈가림 다판독자 연구(6개 집단 18인, AI 보조 전후 1개월 간격)
-    result: 기흉 검출에서 AI 단독의 AUC (area under the curve, 곡선 아래 면적)는 0.965(95% CI 0.926–0.995)였음. AI 보조 시 6개 집단 모두 성능이 유의하게 향상됐고(p<0.01), 저연차 전공의·방사선사 등 경험이 적은 집단에서 향상 폭이 컸음.
+    result: 기흉 검출에서 AI 단독의 AUC (area under the curve, 곡선 아래 면적)는 0.965(95% CI 0.926–0.995)였음. 초록은 AI 보조 시 6개 집단 모두 유의하게 향상됐다고(p<0.01) 적었으나, 본문·표에는 같은 집단의 전후 비교 p값이 없고 전문의 집단은 전후 95% CI가 겹침. 저연차 전공의·방사선사 등 경험이 적은 집단에서 향상 폭이 컸음.
     version: v3.1.4.1
     version_detail: 본문 Methods 기재 (Lunit Insight CXR ver 3.1.4.1)
     plain: 기흉을 찾는 데 AI 도움을 받으면 영상의학과 전문의부터 방사선사까지 모두 정확도가 올랐고, 경험이 적을수록 도움이 컸음.
     expert: 한 명의 영상의학과 의사가 고른 125건의 보강 표본이어서 실제 유병률과 다름. 단일기관 연구임. [원문 확인 2027-01-01]
-    coi: 이해상충 없음으로 신고
+    coi: '이해상충 없음으로 신고. 연구비: 대만 국가과학기술위원회(NSTC), 가오슝 재향군인병원'
     fulltext: '2027-01-01'
     verified_from: 원문 전체
     url: https://doi.org/10.3390/diagnostics15202639
@@ -907,12 +909,12 @@
     doi: 10.3390/diagnostics12061465
     pmid: '35741276'
     n: 948명
-    design: 후향적 · 독일 응급실 · 호흡곤란 환자 · 영상의학과 의사 2인 판독을 참조 기준으로 함
+    design: 후향적 · 독일 단일기관 · 폐 감염이 의심되는 호흡기 증상으로 입원이 필요한 환자의 입원 시 흉부 X선 · 고년차 전공의 1명과 영상의학과 의사 1명의 합의 판독을 참조 기준으로 함
     result: 폐렴 관련 음영 검출에서 AUROC (area under the receiver operating characteristic curve, 수신자 조작 특성 곡선 아래 면적) 0.923, 민감도 95.4%, 특이도 66.0%, 양성예측도 80.2%, 음성예측도 90.8%였음.
     version: CXR3 (세부 버전 미기재)
     version_detail: 본문 Methods 기재 (Lunit INSIGHT CXR3 DL algorithm)
     plain: 응급실 호흡곤란 환자의 흉부 X선에서 Lunit INSIGHT CXR3가 폐렴 음영을 높은 민감도로 찾았으나 특이도는 66%로 낮았음.
-    expert: 참조 기준이 영상의학과 판독(CT·미생물 확진 아님)이고 코로나19 유행기 자료임. 특이도가 낮아 위양성 부담이 있음. [원문 확인 2027-01-01]
+    expert: 참조 기준이 영상의학과 판독(CT·미생물 확진 아님)이고 코로나19 유행기 자료임. 특이도가 낮아 위양성 부담이 있음. 코로나19 양상 분류 성능(민감도 50.5% 등)은 AI가 아니라 의사 판독의 결과임. [원문 확인 2027-01-01]
     coi: 이해상충 없음으로 신고
     fulltext: '2027-01-01'
     verified_from: 원문 전체
@@ -997,8 +999,8 @@
     version: v3 (세부 버전 미기재)
     version_detail: 본문 Methods 기재 (Lunit INSIGHT CXR, version 3)
     plain: 코로나19 환자에서 AI가 매긴 경화·흉수 점수가 높으면 스테로이드 치료 반응이 나쁜 경향을 보임.
-    expert: 허가된 사용목적이 아닌 치료 반응 예측 활용임. 단일기관 후향 연구이고 오즈비가 1에 가까움. 같은 연구의 사전공개본(Preprints.org)이 있음. [원문 확인 2027-01-01]
-    coi: 이해상충 없음으로 신고
+    expert: 허가된 사용목적이 아닌 치료 반응 예측 활용임. 단일기관 후향 연구이고 오즈비가 1에 가까움. 같은 연구의 사전공개본(Preprints.org)이 있음. AI는 평가 대상이 아니라 병변 정도를 재는 측정 도구로 쓰였음. [원문 확인 2027-01-01]
+    coi: 이해상충 없음으로 신고. 연세대학교 의과대학 교수 연구비
     fulltext: '2027-01-01'
     verified_from: 원문 전체
     url: https://doi.org/10.3390/jcm12185852
@@ -1403,7 +1405,7 @@
     pmid: '41694823'
     n: 검증 338명(유방 676개, 암 127개) · 판독자 연구 40건
     design: 후향적 · 단일기관(일본 쇼와의과대학병원) · 환자-대조군 외부 검증 + 40건 판독자 연구 · 독립 연구팀(후지필름 연구비)
-    result: AI 단독 민감도 79%, 특이도 89%, AUC (area under the curve, 곡선 아래 면적) 0.897(95% 신뢰구간 0.860–0.934). 판독자 연구에서 AI 보조 시 AUC가 0.750에서 0.756(BI-RADS 기준, p=0.505), 0.750에서 0.761(악성 가능성 기준, p=0.110)로 변했으나 유의한 차이 없음.
+    result: AI 단독 민감도 79%(100/127), 특이도 89.8%(493/549, 초록 표기 89%), AUC (area under the curve, 곡선 아래 면적) 0.897(95% 신뢰구간 0.860–0.934). 판독자 연구에서 AI 보조 시 AUC가 0.750에서 0.756(BI-RADS 기준, p=0.505), 0.750에서 0.761(악성 가능성 기준, p=0.110)로 변했으나 유의한 차이 없음.
     version: v1.1.7.2
     version_detail: 본문 Introduction 기재
     plain: 일본 밖 자료로 학습한 AI를 일본 여성 유방촬영에 적용해도 단독 성능은 유지되었으나, 의사 판독을 유의하게 높이지는 못했음.
@@ -1425,7 +1427,7 @@
     version_detail: 본문 Methods(AI-CAD Assessment) 기재
     plain: 유방암 치료를 받은 여성의 추적 유방촬영에서 AI가 반대쪽 유방암을 의사 판독보다 조금 더 찾았고, 일부는 1년 이상 먼저 표시했음.
     expert: 환자-대조군 설계이고 치밀 유방이 79.9%인 집단임. 민감도 자체는 60% 안팎으로 낮으며, 수술 흉터가 포함된 영상에서 성능이 떨어질 수 있다고 저자가 언급함. [원문 확인 2027-01-01]
-    coi: 공저자 1명이 Lunit 전 직원. Lunit이 무상 기술 지원 제공(설계·분석 비관여로 기재)
+    coi: 공저자 1명이 Lunit 전 직원. Lunit이 무상 기술 지원 제공(설계·분석 비관여로 기재). 다른 저자 2명은 DCGen 이사·지분, 그중 1명은 Devicor 연구비와 제약사 자문료
     fulltext: '2027-01-01'
     verified_from: 원문 전체
     url: https://doi.org/10.1245/s10434-026-19348-z
@@ -1442,7 +1444,7 @@
     version_detail: 본문 Methods 기재
     plain: AI가 유방촬영에 표시한 병변 윤곽으로 종양 크기를 재면 MRI와 대체로 비슷했으나, 퍼진 형태의 병변에서는 작게 재는 경향이 있었음.
     expert: AI 이상 점수 10 이상인 환자만 포함해 AI가 놓친 암은 분석에서 빠짐. 허가된 사용목적(검출 보조)을 벗어난 크기 측정 활용임. [원문 확인 2027-01-01]
-    coi: 이해상충 없음으로 기재
+    coi: 이해상충 없음, 외부 연구비 없음으로 기재
     fulltext: '2027-01-01'
     verified_from: 원문 전체
     url: https://doi.org/10.3390/tomography11070072
@@ -1474,12 +1476,13 @@
     version: v1.1.7.2
     version_detail: 본문 Methods(AI inferences and data quality control) 기재
     plain: AI의 판정 기준점을 맞출 때 쓴 자료가 실제 검진 대상과 다르면 암 발견율이 크게 달라질 수 있음을 보여 준 연구임.
-    expert: 세 제품을 묶어 기준점 설정 방법의 영향을 본 연구로, 제품별 정확도 비교가 목적이 아님. 이 연구에서 유방 치밀도 분류도 Lunit INSIGHT MMG 출력을 사용함. [원문 확인 2027-01-01]
-    coi: 교신 저자 그룹 F.S.가 Lunit 강연료 수령, F.S.·F.C.는 ClearScanAI 주요 주주. 스웨덴 혁신청(Vinnova) 등 공공 연구비
+    expert: 세 제품을 묶어 기준점 설정 방법의 영향을 본 연구로, 제품별 정확도 비교가 목적이 아님. 이 연구에서 유방 치밀도 분류도 Lunit INSIGHT MMG 출력을 사용함. 세 AI의 결과가 부호로만 보고되어 어느 값이 이 제품의 것인지 원문에서 특정할 수 없음(제품별 성능 수치로 쓰지 말 것). 보고된 범위는 세 AI의 최소~최대 값임. [원문 확인 2027-01-01]
+    coi: F.S.가 Lunit·Pfizer 강연료 수령, F.S.·F.C.는 ClearScanAI 주요 주주. M.D.·S.Z.는 특허와 Siemens Healthineers 강연료, S.Z.는 ScreenPoint Medical 연구 계약, C.L.은 Sectra AB 직원·주주. 스웨덴 혁신청(Vinnova) 등 공공 연구비
     fulltext: '2027-01-01'
     verified_from: 원문 전체
     url: https://doi.org/10.1038/s41746-025-01623-0
     added: '2027-01-01'
+    n: '환자-대조군 자료: 암 6,028명 7,790건, 정상 27,422명 38,509건. 2017년 코호트 자료: 암 867건, 정상 40,022건'
   - title: 'High risk score of breast cancer by artificial intelligence (AI) on screening mammograms: a review of negative and cancer cases'
     venue: European Radiology
     year: 2026
@@ -1487,12 +1490,12 @@
     pmid: '42091662'
     n: 검진 유방촬영 130,031건(여성 42,371명) 중 재검토 240건(암 없음 120건, 검진 발견암 120건)
     design: 후향적 · 노르웨이 국가 검진(BreastScreen Norway) · AI 2종(상용 Lunit INSIGHT MMG + 자체 개발 모델) 고위험 점수 사례 영상 재검토 · 독립 연구팀
-    result: 두 AI 모두 상위 5% 점수를 주었으나 6년 내 암이 없었던 120건에서는 석회화 단독이 가장 흔한 AI 표시 소견이었고(모델 A 72%, 모델 B 68%), 이 중 76%는 의사가 양성(판독 점수 1)으로 판단함. 검진 발견암 120건에서는 침상 종괴(29%)가 가장 흔했음. 암이 없었던 군에서 매우 치밀한 유방(BI-RADS d)이 더 많았음(11% 대 3%).
+    result: 두 AI 모두 상위 5% 점수를 주었으나 6년 내 암이 없었던 120건에서는 석회화 단독이 가장 흔한 AI 표시 소견이었음(모델 A 72%, 모델 B 68%). 이 120건 가운데 약 76%(91건, 계산값)는 두 판독 의사가 모두 정상(판독 점수 1)으로 판단함. 검진 발견암 120건에서는 침상 종괴(29%)가 가장 흔했음. 암이 없었던 군에서 매우 치밀한 유방(BI-RADS d)이 더 많았음(11% 대 3%).
     version: v1.1.7.2
     version_detail: 본문 Methods(AI model A and B) 기재
     plain: AI가 높은 점수를 주었지만 암이 아니었던 사례는 주로 석회화였고, 실제 암 사례는 뾰족한 모양의 종괴가 많았음.
-    expert: '선별된 240건의 기술적 분석으로 정확도 지표를 제시하지 않음. 모델 A가 Lunit INSIGHT MMG임. 같은 자료의 전체 성능은 등록된 Radiology: Artificial Intelligence 2025 논문(10.1148/ryai.240039)에 있음. [원문 확인 2027-01-01]'
-    coi: 노르웨이 암등록소가 Lunit과 소프트웨어 사용 연구 협약 체결. 저자 중 Lunit 직원·자문 없음, Lunit은 자료 접근·연구 관여 없음으로 기재
+    expert: '선별된 240건의 기술적 분석으로 정확도 지표를 제시하지 않음. 모델 A가 Lunit INSIGHT MMG임. 같은 자료의 전체 성능은 등록된 Radiology: Artificial Intelligence 2025 논문(10.1148/ryai.240039)에 있음. 대상이 두 모델 모두 상위 5%인 검사여서 Lunit만의 특성은 아님. [원문 확인 2027-01-01]'
+    coi: '노르웨이 암등록소가 Lunit과 소프트웨어 사용 연구 협약 체결. 저자 중 Lunit 직원·자문 없음, Lunit은 자료 접근·연구 관여 없음으로 기재. 연구비: Pink Ribbon, 노르웨이 남동부 지역 보건청, Østfold 병원'
     fulltext: '2027-01-01'
     verified_from: 원문 전체
     url: https://doi.org/10.1007/s00330-026-12579-4
@@ -1504,7 +1507,7 @@
     pmid: '42313161'
     n: 검진 130,031건 중 연속 3회 검진 61세트(모델 A 43건, 모델 B 47건, 공통 29건)
     design: 후향적 · 노르웨이 국가 검진(BreastScreen Norway) · AI 2종(상용 Lunit INSIGHT MMG + 자체 개발 모델) · 진단 2년·4년 전 영상 재검토 · 독립 연구팀
-    result: 진단 4년 전 영상에서 AI 표시가 나중에 확인된 암 위치와 한 촬영 방향 이상에서 일치한 비율은 모델 A(Lunit) 61%, 모델 B 57%였음. 같은 영상을 영상의학과 의사는 89%에서 음성 또는 비특이적 미세 징후로 분류함.
+    result: 진단 4년 전 영상에서 AI 표시가 나중에 확인된 암 위치와 한 촬영 방향 이상에서 일치한 비율은 모델 A(Lunit) 61%, 모델 B 57%였음. 표시 위치가 맞은 사례 가운데 89%(모델 A 23/26, 모델 B 24/27)를 영상의학과 의사는 음성 또는 비특이적 미세 징후로 분류함.
     version: v1.1.7.2
     version_detail: 본문 Methods(The AI models) 기재
     plain: 검진에서 암이 발견되기 2~4년 전 사진에서도 AI가 나중에 암이 생긴 자리를 상당수 표시했으나, 당시 사람 눈에는 의심 소견이 거의 없었음.
@@ -1586,11 +1589,11 @@
     pmid: '41331340'
     n: 검진 여성 65명, 영상의학과 의사 14명
     design: 후향적 판독자 연구 · 다판독자·다증례 교차 설계(AI 보조 유무) · 독립 연구팀
-    result: AI 보조 시 일반 영상의학과 의사와 유방 세부전공 의사 모두에서 기준 판독과의 일치도가 높아졌음. 일반 영상의학과 의사의 유방 치밀도 분류 카파 값은 50.01%에서 81.38%로 상승했고, 세부전공 의사의 향상 폭은 더 작았음.
+    result: AI 보조 시 일반 영상의학과 의사의 유방 치밀도 분류 카파 값은 50.01%에서 81.38%로 높아졌음. 초록은 두 집단 모두 일치도가 높아졌다고 적었으나, Table 1에서 유방 세부전공 의사의 병변 위치 일치도는 54.36%에서 41.29%로 낮아졌고 BI-RADS 범주는 39.28%에서 39.33%로 거의 같았음.
     version: v1.1.3.0
     version_detail: 본문 Methods 기재
     plain: AI를 함께 보면 의사들 사이의 판독 결과가 더 비슷해졌고, 유방 전문이 아닌 의사에게서 그 효과가 더 컸음.
-    expert: 65명의 소규모 자료이고 기준 판독이 전문가 1명의 초기 판독임. 암 검출 정확도가 아니라 판독 일치도를 본 연구임. [원문 확인 2027-01-01]
+    expert: 65명의 소규모 자료이고 기준 판독이 전문가 1명의 초기 판독임. 암 검출 정확도가 아니라 판독 일치도를 본 연구임. 악성은 65명 중 7건뿐이고 AI 보조 유무의 차이를 직접 검정한 p값은 없음. [원문 확인 2027-01-01]
     coi: 이해상충 없음으로 기재
     fulltext: '2027-01-01'
     verified_from: 원문 전체
@@ -1709,7 +1712,7 @@
     version: v1.1.7, v1.1.9
     version_detail: 본문 Methods(Algorithms) 기재. 결과는 알고리즘을 DL-1a 등 부호로 표기함
     plain: 영국 검진 자료에서 여러 회사의 유방촬영 AI 8종을 같은 조건으로 비교한 결과, 단독 성능은 제품마다 달랐고 사람 판독자와 함께 쓸 때는 대부분 이중 판독에 뒤지지 않았음.
-    expert: Lunit INSIGHT MMG 두 버전(1.1.7, 1.1.9)이 포함되나 결과가 부호로 표기되어 이 자료만으로 제품별 수치를 특정하지 못함(본문 표·보충자료 확인 필요). 저자는 새 버전이 반드시 더 낫지는 않다고 밝힘. 후향적 모의 분석임. [원문 확인 2027-01-01]
+    expert: Lunit INSIGHT MMG 두 버전(1.1.7, 1.1.9)이 포함되나 결과가 부호로 표기되어 이 자료만으로 제품별 수치를 특정하지 못함(본문 표·보충자료 확인 필요). 저자는 새 버전이 반드시 더 낫지는 않다고 밝힘. 후향적 모의 분석임. 8종(DL-1a~DL-5b)의 결과가 부호로만 보고되어 어느 값이 이 제품의 것인지 원문에서 특정할 수 없음(제품별 성능 수치로 쓰지 말 것). 같은 회사의 두 버전 쌍 사이에도 결과 차이가 큼. [원문 확인 2027-01-01]
     coi: 저자 4명이 Merantix·ScreenPoint Medical·Lunit·iCAD·Google·Therapixel·Volpara와 연구 협약. 연구비는 Future Dreams 자선단체·영국 NIHR·Cancer Research UK
     fulltext: '2027-01-01'
     verified_from: 원문 전체
@@ -1789,7 +1792,7 @@
     version: v1.1.4.3
     version_detail: 본문 Methods 기재
     plain: 유방 치밀도를 재는 방법에 따라 결과가 달라지고, 그 차이가 유방암 위험 계산에도 영향을 준다는 연구임.
-    expert: 결과에서 프로그램을 S1~S3로 표기해, 읽은 범위에서는 어느 것이 Lunit INSIGHT MMG인지 특정하지 못함(본문 표 확인 필요). 암 검출이 아니라 유방 치밀도 출력 기능에 관한 자료임. [원문 확인 2027-01-01]
+    expert: 결과에서 프로그램을 S1~S3로 표기해, 읽은 범위에서는 어느 것이 Lunit INSIGHT MMG인지 특정하지 못함(본문 표 확인 필요). 암 검출이 아니라 유방 치밀도 출력 기능에 관한 자료임. 세 프로그램(Volpara, Lunit INSIGHT MMG, Quantra)의 결과가 부호로만 보고되어 어느 값이 이 제품의 것인지 원문에서 특정할 수 없음(제품별 성능 수치로 쓰지 말 것). 암 검출이 아니라 유방 치밀도 출력에 관한 자료임. [원문 확인 2027-01-01]
     coi: Lunit 연구비(06-2022-3030)와 서울대병원 연구비 지원. 저자 이해상충 없음으로 기재
     fulltext: '2027-01-01'
     verified_from: 원문 전체
@@ -1898,11 +1901,11 @@
     doi: 10.1186/s43055-023-01166-y
     n: 유방 병변 1,524개(악성 1,165개, 양성 359개)
     design: 후향적 · 이집트 · BI-RADS 4·5 유방 병변 · 조영증강 유방촬영(CEM, contrast-enhanced mammography)과 AI 판독 병용 평가 · 독립 연구팀
-    result: 디지털 유방촬영의 민감도는 AI 보조 시 93.9%, 조영증강 병용 시 94.4%였고 둘을 함께 쓰면 97.2%로 높아졌음(p<0.001). 음성예측도는 80.6%·79.6%에서 89.8%로, 정확도는 91.1%·88.8%에서 94.0%로 높아졌음.
+    result: AI 점수를 참고한 유방촬영 판정의 민감도는 93.9%, 조영증강 유방촬영은 94.4%였고 둘을 함께 쓰면 97.2%였음(p<0.001). 음성예측도는 80.6%·79.6%에서 89.8%로 높아졌음. 특이도는 AI 참고 82.2%, 조영증강 70.7%, 병용 81.1%였음. 병용 정확도는 본문 94.0%이나 Table 3 건수로 계산하면 93.4%임.
     version: ver. 1.10.2(원문 표기)
     version_detail: 본문 Methods에 'Lunit INSIGHT MMG ver. 1.10.2 ... version 2021'로 기재(제조사 버전 체계와 맞는지 확인 필요)
     plain: 의심 병변을 볼 때 AI 판독과 조영증강 유방촬영을 함께 쓰면 각각 따로 쓸 때보다 암을 조금 더 정확히 가려냈음.
-    expert: BI-RADS 4·5 병변만 포함해 악성 비율이 76.5%로 매우 높은 집단임. 원문의 버전 표기가 불분명함. 초록과 Methods 일부를 읽음. [원문 확인 2027-01-01]
+    expert: BI-RADS 4·5 병변만 포함해 악성 비율이 76.5%로 매우 높은 집단임. 원문의 버전 표기가 불분명함. 초록과 Methods 일부를 읽음. 대상이 모두 이미 BI-RADS 4·5인 병변이어서 AI 없는 유방촬영과 비교한 값이 아님. AI 기준점 41%는 같은 자료에서 사후에 정한 값임. 원문 안에서 양성 비율·여성 수가 서로 맞지 않는 곳이 있음. [원문 확인 2027-01-01]
     coi: 이해상충 없음으로 기재
     fulltext: '2027-01-01'
     verified_from: 원문 전체
@@ -1912,17 +1915,18 @@
     venue: Egyptian Journal of Radiology and Nuclear Medicine
     year: 2024
     doi: 10.1186/s43055-024-01272-5
-    n: 수술 후 유방촬영 577건(의심·악성 소견 62건은 조직검사로 확인)
+    n: 수술 후 유방촬영 577건 중 504건 분석(보형물 재건 73건 제외). 재발 18건(3.6%)
     design: 후향적 코호트 · 이집트 · 유방암 수술 후 유방촬영 · 수술 부위 재발 평가 · 독립 연구팀
-    result: AI 점수는 깨끗한 수술 부위 평균 15%(0–26%), 수술 후 양성 변화 평균 48.2%(10–88%), 재발암 평균 87.7%(65–99%)였음. 수술 부위 암 예측의 ROC 곡선 아래 면적은 0.906, 양성 변화와 재발을 가르는 최적 기준점은 56.5%였고, 병리·초음파 결과와의 일치도는 카파 0.894였음.
+    result: AI 점수는 깨끗한 수술 부위 평균 15%(0–26%), 수술 후 양성 변화 평균 48.2%(10–88%), 재발암 평균 87.7%(65–99%)였음. 수술 부위 암 예측의 ROC 곡선 아래 면적은 0.906이었음. 기준점은 Discussion 56.5%, Results 51%로 표기가 엇갈림. 병리·초음파 결과와의 일치도는 본문에 카파 0.894로 적혀 있으나 Table 2 건수로 계산하면 약 0.37임.
     version: ver. 1.10.2(원문 표기)
     version_detail: 본문 Methods에 'Lunit INSIGHT MMG ver. 1.10.2 ... version 2021'로 기재(제조사 버전 체계와 맞는지 확인 필요)
     plain: 유방암 수술 후 추적 사진에서 AI 점수가 낮으면 수술 부위 재발이 아닐 가능성이 컸음.
-    expert: 수술 후 양성 변화의 점수 범위(10–88%)가 재발(65–99%)과 겹침. 제품 기본 기준점(10%)이 아니라 56.5%를 사용해야 구분이 되었음. 단일기관 후향 자료임. [원문 확인 2027-01-01]
+    expert: 수술 후 양성 변화의 점수 범위(10–88%)가 재발(65–99%)과 겹침. AI 양성 71건 중 53건이 위양성이었음. 재발이 18건뿐인 단일기관 후향 자료이며 원문 안에서 수치가 서로 맞지 않는 곳이 여럿 있음. [원문 확인 2027-01-02]
     fulltext: '2027-01-01'
     verified_from: 원문 전체
     url: https://doi.org/10.1186/s43055-024-01272-5
     added: '2027-01-01'
+    coi: 연구비 없음, 이해상충 없음으로 기재
   - title: 'Advancing mammography: evaluating the performance of artificial intelligence in estimating mammographic breast density'
     venue: Egyptian Journal of Radiology and Nuclear Medicine
     year: 2025
@@ -1931,7 +1935,7 @@
     design: 후향적 · 이집트 · 유방 치밀도 분류 일치도(AI 대 영상의학과 의사 2명) · 독립 연구팀
     result: 유방 치밀도 분류에서 AI와 판독자 1 사이 일치도는 카파 0.879, 판독자 2와는 카파 0.599였음.
     plain: AI가 매긴 유방 치밀도 등급이 한 의사와는 매우 잘, 다른 의사와는 중간 정도로 일치했음.
-    expert: 판독자에 따라 일치도 차이가 큼. 암 검출이 아니라 유방 치밀도 출력 기능 평가이며, 원문이 제품을 'Lunit INSIGHT FFDM'(후지필름 장비 탑재)으로 표기해 INSIGHT MMG와 같은 제품인지 확인이 필요함. [원문 확인 2027-01-01]
+    expert: 판독자에 따라 일치도 차이가 큼. 암 검출이 아니라 유방 치밀도 출력 기능 평가이며, 원문이 제품을 'Lunit INSIGHT FFDM'(후지필름 장비 탑재)으로 표기해 INSIGHT MMG와 같은 제품인지 확인이 필요함. 원문의 제품 표기가 방법 절 "Lunit INSIGHT FFDM software (version 2019)", 고찰 "Lunit INSIGHT MMG"로 엇갈리고 세부 버전 번호가 없음. 암 검출이 아니라 유방 치밀도 출력을 본 자료임. [원문 확인 2027-01-01]
     fulltext: '2027-01-01'
     verified_from: 원문 전체
     url: https://doi.org/10.1186/s43055-025-01636-5
@@ -2762,7 +2766,7 @@
     version_detail: 본문 Materials and Methods 'Bone Age Assessment' 기재
     plain: 성조숙증 여아의 최종 키를 예측할 때 AI가 읽은 골연령을 써도 소아내분비 전문의가 읽은 골연령을 쓴 것과 정확도가 비슷했음. AI가 더 정확하다고 확인된 것은 아님.
     expert: 단일기관 후향 연구이며 1,254명 중 122명만 포함되어 선택 치우침 가능성이 있고 남아는 분석하지 못함. 개인별 예측 오차 범위가 ±6~10 cm로 넓어 개별 환자 예측에는 주의가 필요함. [원문 확인 2027-01-01]
-    coi: 이해상충 없음으로 기재. 연구비는 한국보건산업진흥원(보건복지부) 과제. 저자에 제조사 소속 없음
+    coi: 이해상충 없음으로 기재. 연구비는 한국보건산업진흥원(보건복지부) 과제와 한국연구재단. 저자에 제조사 소속 없음
     fulltext: '2027-01-01'
     verified_from: 원문 전체
     url: https://doi.org/10.3348/kjr.2025.1221
@@ -2929,11 +2933,12 @@
     version: v1.0.0.2
     version_detail: 본문 기재
     plain: AI 점수가 높은 소수의 검사를 먼저 판독하면 검진에서 발견되는 암의 절반가량을 빠르게 추가 검사로 연결할 수 있음을 보인 연구임.
-    expert: 제조사와의 협약으로 두 알고리즘이 AI1·AI2로 가려져 있어 수치를 Lunit INSIGHT DBT에 특정해 쓸 수 없음. 암 25건의 소규모 자료이고, 평가한 기준점은 허가된 작동 기준과 다를 수 있다고 저자가 밝힘. 짧은 보고 형식의 논문임. [원문 확인 2027-01-01]
+    expert: 제조사와의 협약으로 두 알고리즘이 AI1·AI2로 가려져 있어 수치를 Lunit INSIGHT DBT에 특정해 쓸 수 없음. 암 25건의 소규모 자료이고, 평가한 기준점은 허가된 작동 기준과 다를 수 있다고 저자가 밝힘. 짧은 보고 형식의 논문임. 두 AI(Lunit v1.0.0.2, iCAD Profound)의 결과가 부호로만 보고되어 어느 값이 이 제품의 것인지 원문에서 특정할 수 없음(제품별 성능 수치로 쓰지 말 것). 확인한 본문은 PMC의 편집 전 저자 원고임. [원문 확인 2027-01-01]
     fulltext: '2027-01-01'
     verified_from: 원문 전체
     url: https://doi.org/10.1016/j.jacr.2026.04.023
     added: '2027-01-01'
+    coi: '연구비: UC Davis 암센터 WeCARE, Krueger v. Wyeth 집단소송 잔여 합의금, Safeway 재단. 저자 전원 비영리 기관 소속으로 기재. 저자 1명이 게재 학술지 부편집장'
 '9005':
   studies:
   - title: VUNO Med-Fundus AI 12개 소견 검증 (Ophthalmology 게재, 보도 기준)
@@ -3413,12 +3418,12 @@
     pmid: '42662502'
     n: 206명 등록 (부피 분석 표는 아밀로이드 음성 105명·양성 95명)
     design: 전향적 코호트 · 단일기관(대만 기억 클리닉) · 2년 추적 · 독립 연구팀 (Heuron AD는 평가 대상이 아니라 부피 측정 도구로 사용됨)
-    result: Heuron AD로 3T MRI(magnetic resonance imaging, 자기공명영상)에서 미리 정한 17개 영역 부피를 측정했을 때 아밀로이드 PET(positron emission tomography, 양전자방출단층촬영) 양성군은 9개 영역에서 부피가 유의하게 작았음. 편도체·하두정엽·상측두엽 부피로 아밀로이드 양성을 예측한 모형의 AUC(area under the curve, 곡선 아래 면적)는 0.79(본문 0.795)였음. 해마 부피는 변수 선택에는 남았으나 최종 다변량 모형에서 유의하지 않았음(p=0.100).
+    result: Heuron AD로 3T MRI(magnetic resonance imaging, 자기공명영상)의 영역별 부피를 측정했을 때 아밀로이드 PET(positron emission tomography, 양전자방출단층촬영) 양성군은 여러 영역에서 부피가 유의하게 작았음(본문 9개 영역, Table 3에서 p<0.05인 영역은 10개). 편도체·하두정엽·상측두엽 부피로 아밀로이드 양성을 예측한 모형의 AUC(area under the curve, 곡선 아래 면적)는 0.79(본문 0.795)였음. 해마 부피는 최종 다변량 모형에서 유의하지 않았음(p=0.100).
     version: v1.0.4.0
     version_detail: 본문 Methods 기재 (Heuron AD deep learning segmentation tool, version 1.0.4.0)
     plain: 대만 기억 클리닉 환자의 뇌 MRI 부피를 Heuron AD로 재어 아밀로이드 PET 결과와 비교한 연구임. 편도체 등 일부 영역 부피가 아밀로이드 양성 여부를 어느 정도 가려냈음.
-    expert: Heuron AD의 측정 정확도 자체를 검증한 연구가 아니라 제품을 측정 도구로 쓴 실사용 사례임. 단일기관 관찰 연구이며 부피 기반 예측 모형은 외부 검증이 없음. [원문 확인 2027-01-01]
-    coi: 저자 이해상충 없음으로 기재. 휴런 소속 저자 없음
+    expert: Heuron AD의 측정 정확도 자체를 검증한 연구가 아니라 제품을 측정 도구로 쓴 실사용 사례임. 단일기관 관찰 연구이며 부피 기반 예측 모형은 외부 검증이 없음. Heuron AD는 평가 대상이 아니라 부피 측정 도구로 쓰였고 측정 정확도 검증은 없음. AUC는 연구진이 만든 통계 모형의 값(같은 집단에서 만들고 평가)이며 제품 성능이 아님. [원문 확인 2027-01-01]
+    coi: '저자 이해상충 없음으로 기재. 휴런 소속 저자 없음. 연구비: Cardinal Tien Hospital, 대만 국가과학기술위원회(NSTC)'
     fulltext: '2027-01-01'
     verified_from: 원문 전체
     url: https://doi.org/10.1002/dad2.70454
