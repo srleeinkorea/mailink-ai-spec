@@ -42,7 +42,7 @@ const assert=require('node:assert/strict');
    },{map,w,mode}); 
    log.push({viewport:w,mode,...audit});console.log(JSON.stringify({viewport:w,mode,...audit}));
    if(audit.issues.length)errors.push(...audit.issues.map(JSON.stringify));
-   const samples=keys.filter(k=>/lungcan\.2022\.01\.002|1117\/1\.jmi|radiol\.221894|10\.4274\/dir\.2026/.test(k));
+   const samples=keys.filter(k=>/lungcan\.2022\.01\.002|1117\/1\.jmi|radiol\.221894|radiol\.242566|10\.4274\/dir\.2026/.test(k));
    for(const k of samples){
     await page.evaluate(({k,map})=>{let x=document.querySelector('#gpt-render-qa');x.firstChild.innerHTML=ktGptBrief(map[k],window.KT_GPT_BRIEFS[k]);x.scrollTop=0},{k,map});
     await page.screenshot({path:'qa-output/'+w+'-'+mode+'-'+k.replace(/[^a-zA-Z0-9]/g,'-')+'.png'});
@@ -68,7 +68,7 @@ const assert=require('node:assert/strict');
     }
     return {pass:!issues.length,count,issues};
   },{map,mode});
-  assert.equal(workflow.count,126,'Expected all 126 published papers');
+  assert.equal(workflow.count,127,'Expected all 127 GPT briefs');
   log.push({viewport:w,mode,tabs:workflow});
   console.log('C↔GPT tabs: '+JSON.stringify({viewport:w,mode,...workflow}));if(!workflow.pass)errors.push(workflow);
   }
