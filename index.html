@@ -572,7 +572,7 @@ footer a{margin-left:6px;text-decoration:underline;text-underline-offset:3px}
 <script src="gpt-paper-data-cxr1.js?v=20270101-source-audit-b2"></script>
 <script src="gpt-paper-data-cxr2.js?v=20270101-source-audit-b2"></script>
 <script src="gpt-paper-brief.js?v=20261231-gpt-brief-b1"></script>
-<script src="kt.js?v=20270101-papers2"></script>
+<script src="kt.js?v=20270102-papers3"></script>
 <script src="deck.js?v=20261230-pl"></script>
 <script src="auto.js?v=20261231-ham1"></script>
 <script src="add.js?v=20261231-ham1"></script>
@@ -809,7 +809,7 @@ fetch(ED_FILE+"?v="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():[]).the
 let edK=0,edKT=0;addEventListener("keydown",e=>{const t=e.target;if(e.ctrlKey||e.metaKey||e.altKey||t.isContentEditable||t.closest("dialog")||/^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName))return;if(e.code!=="KeyE"){edK=0;return}const now=Date.now();edK=now-edKT<1500?edK+1:1;edKT=now;if(edK>=5){edK=0;e.preventDefault();setTimeout(edToggle,0)}});
 
 
-fetch("products.json?v=kt-20270101-papers1",{cache:"no-cache"}).then(r=>r.json()).then(d=>adLoad(d.products)).then(L=>{P=L;route()}).catch(()=>{app.innerHTML='<div class="wrap"><p class="empty">데이터를 불러오지 못했음.</p></div>'});
+fetch("products.json?v=kt-20270102-papers3",{cache:"no-cache"}).then(r=>r.json()).then(d=>adLoad(d.products)).then(L=>{P=L;route()}).catch(()=>{app.innerHTML='<div class="wrap"><p class="empty">데이터를 불러오지 못했음.</p></div>'});
 addEventListener("hashchange",route);
 function route(){
   const m=location.hash.match(/^#\/p\/(.+)$/);
