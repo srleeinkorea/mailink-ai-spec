@@ -16,7 +16,20 @@
     "study_link_b6377d2bd389849b",
     "study_link_c0ec04b0929de474",
     "study_link_ee58c404191c21c3",
-    "study_link_da954f123b7907eb"
+    "study_link_da954f123b7907eb",
+    "study_link_e1a01695d9c3b794",
+    "study_link_14cceaa5876add61",
+    "study_link_323a3e27083ae4e6",
+    "study_link_29021f34719eada2",
+    "study_link_3247730e8c582651",
+    "study_link_36ad28bd4978b47c",
+    "study_link_15cb9c959e80f145",
+    "study_link_7ff8fb0f207b9cab",
+    "study_link_8337e3a66ef37fd7",
+    "study_link_f54d01f99b7dfb98",
+    "study_link_b15fbcbf38499491",
+    "study_link_c6c14cead2c7e221",
+    "study_link_90a26a0840965fea"
    ],
    "metric_ids": [
     "metric_4e9d2335cb7ed563",
@@ -31,30 +44,43 @@
     "reg_0d148b5f8fbf1dd7"
    ],
    "source_ids": [
+    "src_04707c25aa7a5cd6",
     "src_06d6dbe7b8bcb2d3",
     "src_0cf889f660ac9dd2",
     "src_212d168635e162bb",
     "src_2c44c0cf36004a6a",
+    "src_50bf50fe97a8f71e",
     "src_6213aa59a48c92bf",
+    "src_62ff73a98271d659",
     "src_64477023b6cd1f2b",
+    "src_65e2b1437d056d03",
+    "src_65f5ff29d3e00d42",
     "src_66174c488868c267",
     "src_69fa3575753ac44d",
     "src_6dd464364ec4ad70",
     "src_7b1acb2f69f07a50",
     "src_821009f6818aeb91",
+    "src_890e0e53d8339b4e",
     "src_8c5a55b26b23402a",
+    "src_8ccc88fded773459",
     "src_9247165fbf81e193",
     "src_99047fb5b110c5b8",
+    "src_9fc85babd3cbf638",
     "src_a3808d020cf9914a",
     "src_a624667935a5aada",
     "src_ae6cd3d16c04de0b",
+    "src_af43c7ab92d77429",
     "src_b1d57ea29560fe86",
     "src_b2c024f4494383dd",
     "src_be1524adc24395e8",
+    "src_bfeed5913159c2f9",
     "src_c5f72829b5b1a916",
     "src_cb9d85361edc8604",
+    "src_cd6598c6f8c148cf",
+    "src_cd7aa0ed0748c5a6",
     "src_e17dee2c180ab5f0",
     "src_ecad33867ff5f6fc",
+    "src_f847f779cfea5fde",
     "src_f9492003c02a9c2c"
    ]
   },
@@ -136,6 +162,36 @@
     "study_link_c92eb3d2ce0bd64d",
     "study_link_03cf3470a653a92f",
     "study_link_98cb702198025473",
+    "study_link_8a88e2138d041fb5",
+    "study_link_0051386cda038bdd",
+    "study_link_f98ea4243351c36f",
+    "study_link_fc92edc0a7257ee0",
+    "study_link_67d92165a6fe7241",
+    "study_link_814bf24331196739",
+    "study_link_4e945defb370b2f0",
+    "study_link_9c75ba237dfd9b70",
+    "study_link_7316d1f3eb05540e",
+    "study_link_b2c325f63aa9520f",
+    "study_link_63a6f70e8758f226",
+    "study_link_48d0d6f520a6b984",
+    "study_link_d8cfdf7b2d58079d",
+    "study_link_df42d9fba13da6b3",
+    "study_link_78409f7999ee8072",
+    "study_link_b855ec7af9a1780e",
+    "study_link_23d1b3feb5b63f29",
+    "study_link_b3eaa00529a18cc1",
+    "study_link_34b0e9126fe50854",
+    "study_link_4c4fd2a0651ad56a",
+    "study_link_12c7f567f2451f66",
+    "study_link_4f7561236ee9f34f",
+    "study_link_0e2dbda7d41a394c",
+    "study_link_25de3dc144bc1d96",
+    "study_link_c5378dba3b929929",
+    "study_link_60e0a1a4271e37aa",
+    "study_link_fe6529aae4a43814",
+    "study_link_dc1ce08d92c0d71a",
+    "study_link_ffdfa277606ef59b",
+    "study_link_3ce6a3621064d778",
     "study_link_536369b6290e8832",
     "study_link_ab5ab4b7baf0d26c",
     "study_link_ed9baaaab799652f"
@@ -168,21 +224,32 @@
     "src_0abbab5e6c7660c9",
     "src_0abeebea3d3db04c",
     "src_0c3f362e4f95cba3",
+    "src_0f57123472564da7",
     "src_10a0d0b096d72166",
     "src_11cfc05ba60e5be1",
     "src_12abb04ab8aa8a56",
     "src_19aaf03877d64667",
     "src_1c6acf4f3b5cea6f",
+    "src_1c71280fb536773c",
     "src_22189b69e32814d9",
+    "src_279a01dad7bd8188",
     "src_2dbc5f8bbaa42143",
+    "src_2eeb4a3e3b8dabf9",
+    "src_31558fc774571e6f",
+    "src_34e97e62c684557c",
     "src_3901e232077cf1ab",
+    "src_3992b716ee8492b0",
+    "src_3a3a8ba5d8d9306d",
     "src_3caf40f6c064e051",
+    "src_4132117df8f845b2",
     "src_46d58b30bb7f1d1d",
     "src_4a87a07a09e42d4e",
     "src_4b4a94f094cf3d11",
     "src_4c389d2750e84ee7",
     "src_50fd40ed05056c0f",
+    "src_55259710bfe0f94a",
     "src_56782cef9ddf8caa",
+    "src_57a1dfaedad8883c",
     "src_5b89f32bc27b04e9",
     "src_5b90803afc189e44",
     "src_5bb4260aa7ef1868",
@@ -193,20 +260,27 @@
     "src_62fea6828666a707",
     "src_6441c121db674e21",
     "src_64477023b6cd1f2b",
+    "src_6565383e3007cd84",
     "src_66593d2b5ffd3e4a",
     "src_67dba2aa21ff15af",
+    "src_6ac3cf2577ed8378",
+    "src_6b3395717ad12801",
     "src_6e164d3a3bfce6c8",
     "src_6fa7b9cbbbfc683a",
+    "src_70aa0c79c19e5589",
     "src_732a0516d55429c5",
     "src_761fae3445c0cbf3",
     "src_77658863c29ed213",
+    "src_7af9182e25955a21",
     "src_7b9f31120e2fc7f6",
     "src_7c344f71ca1b2beb",
+    "src_7da91843d4b736b7",
     "src_7f823f41a3c4225e",
     "src_82a20e53133395e2",
     "src_836aa9dd35f18130",
     "src_84e5a2d2750aa2d2",
     "src_85579ee8489bdc11",
+    "src_8917e782a8bb65d4",
     "src_893615816355d225",
     "src_8a2e1f55a8d1ce1c",
     "src_8b3245cba5bf59ec",
@@ -215,6 +289,7 @@
     "src_95278ceaf1ef4fa1",
     "src_9656ca22d08bbc01",
     "src_9736c496ea74b6ad",
+    "src_9898afcfa5b11103",
     "src_9aeac866632f8641",
     "src_9d0d284b6faebbe2",
     "src_a21f20fe0a4e2228",
@@ -225,23 +300,29 @@
     "src_a951696eabc4ba4e",
     "src_ac60a97824c7c043",
     "src_b447cd339b94ccb6",
+    "src_b476a82c6565dc06",
     "src_b517a94c863cfdaa",
     "src_b5241d298ccd9fbb",
     "src_b5787569739aaaba",
     "src_ba451d58d03e027a",
     "src_ba56c22fe837208d",
+    "src_bbb86c3957f80d97",
     "src_c0f11dabb57ff612",
     "src_c4eed28a11d733fd",
     "src_c6160596772130b7",
+    "src_c651b20c10b8ce6a",
     "src_c8af454a23972a73",
     "src_cf2a4ba2d34a4b27",
     "src_d09e2fc954eac4b7",
+    "src_d1d27612483695f2",
     "src_d2d542fd68839205",
     "src_d6930994fc88c5ad",
     "src_d6e055f631041870",
     "src_d848bab90d7c7cf9",
+    "src_d85e8431e04594e1",
     "src_d9c8ab7e31b9eee5",
     "src_dc97ac52aafb1124",
+    "src_dda99cfa08706214",
     "src_df7e29f1d08cf139",
     "src_e2674a0e0bce3b15",
     "src_e2954a11325db6b2",
@@ -249,14 +330,19 @@
     "src_e78e1f0718eab1fa",
     "src_e793d184505a5ce8",
     "src_e857ba2cf2fc3603",
+    "src_e907c0f50483a11e",
     "src_ea8bbe676f3bfcc9",
     "src_efcf9b2fbc43e2f3",
+    "src_f05f9e28958eb508",
+    "src_f22b085f22585ee4",
     "src_f2706cbdd13caaed",
     "src_f2db88b8e373d974",
     "src_f30108a5a233ef5f",
+    "src_f4006daa7922be5a",
     "src_f958c89e983eabe1",
     "src_fad9668db5b007c1",
-    "src_fca6d4f21f465a26"
+    "src_fca6d4f21f465a26",
+    "src_ffcf81253dd6b500"
    ]
   },
   "9004": {
@@ -282,7 +368,9 @@
     "study_link_fc7d5b7a9fe52cb9",
     "study_link_aed089442851bccf",
     "study_link_396b7cea56921e8f",
-    "study_link_02aae593e4ff2881"
+    "study_link_02aae593e4ff2881",
+    "study_link_2706ccb3227823ef",
+    "study_link_9ce6cb0ec58a2bdd"
    ],
    "metric_ids": [
     "metric_b15001247184dfff",
@@ -307,6 +395,7 @@
     "src_1b686197824068fc",
     "src_2d0eea349a72fb27",
     "src_2d42d91f24d69b48",
+    "src_387c6341c850986b",
     "src_5044454361bb0387",
     "src_5620ae54ff87a435",
     "src_5cfd3ca04763dcac",
@@ -320,6 +409,7 @@
     "src_90278d0cdb0cf47c",
     "src_911c984a08f1b915",
     "src_99d614a44b906721",
+    "src_9aeac866632f8641",
     "src_9ee31e5ce641aa13",
     "src_a144f71bd8f24e50",
     "src_a3832c8e54f864fd",
@@ -343,6 +433,8 @@
     "study_link_6f41b0a92593671c",
     "study_link_82b8a2ee01eadc34",
     "study_link_e14ea6803b25fc4a",
+    "study_link_593347587dd12a66",
+    "study_link_ecd5c386bd5fddd2",
     "study_link_184a0dce731bfd90",
     "study_link_293dbaabec051c8f",
     "study_link_df32381a08e5d63b",
@@ -371,6 +463,7 @@
    ],
    "source_ids": [
     "src_049cf3a965115861",
+    "src_06958cf5cb2d6ca1",
     "src_06d6dbe7b8bcb2d3",
     "src_0957cf44a8113c89",
     "src_1b6c40081e8c32b9",
@@ -389,6 +482,7 @@
     "src_cb4ab2901720fa0d",
     "src_d53e025bf9e55abd",
     "src_df7e29f1d08cf139",
+    "src_e6a7826e664499e6",
     "src_f03933b91640d170",
     "src_f0ab3c24c4c49546",
     "src_f4da80442c611e9f"
@@ -407,7 +501,9 @@
     "study_link_3ab6bfaaef265d59",
     "study_link_df1610d2ecd4aac8",
     "study_link_05c0fb53587ea3f7",
-    "study_link_d56f45b311fd8268"
+    "study_link_d56f45b311fd8268",
+    "study_link_61b19dbee20d182b",
+    "study_link_637dcea0afb44d2e"
    ],
    "metric_ids": [
     "metric_df88eb11ef1733d2",
@@ -435,12 +531,14 @@
     "src_621217622ad8d738",
     "src_64477023b6cd1f2b",
     "src_6c0d1a6bf0e0b9cd",
+    "src_6c4343db86b2a75c",
     "src_728268fbf5db1728",
     "src_7e180e4357cab463",
     "src_83be2543a9bae137",
     "src_8ca2ab665e5bd1fe",
     "src_993bf63111826ab0",
     "src_a56af5a8ffa467cb",
+    "src_a76971627da35e8f",
     "src_c008115367794ee2",
     "src_c1d22610517f197f",
     "src_c21613ecb0033aec",
@@ -505,7 +603,43 @@
     "study_link_106e6525b8a27837",
     "study_link_825c66f0ec01ee3e",
     "study_link_3cd1230e6715e097",
-    "study_link_c136276754f4e712"
+    "study_link_c136276754f4e712",
+    "study_link_2b38954621c7f7ff",
+    "study_link_3e67afe36b83847d",
+    "study_link_b90a86a619b82d26",
+    "study_link_5d59bc92b5f49d87",
+    "study_link_baebb6501b569023",
+    "study_link_906f85eed42ffe08",
+    "study_link_04567ad5edcb0db0",
+    "study_link_326a4374cddbb227",
+    "study_link_de33827646a36951",
+    "study_link_db31b52ab4421a35",
+    "study_link_6d54493770b718ce",
+    "study_link_99683487028b6203",
+    "study_link_4107668aac5f3065",
+    "study_link_819a4b63325ae758",
+    "study_link_6c60533c159279e3",
+    "study_link_817f2e6baefb351b",
+    "study_link_b12e1a7d89c6874e",
+    "study_link_46ba828ed06a27ab",
+    "study_link_a4c62d08797b4a61",
+    "study_link_0f9ed090d3b9e121",
+    "study_link_586f543e5487b99c",
+    "study_link_38ca40d1cac19150",
+    "study_link_1a1ea935ec7f73c4",
+    "study_link_13fdf4be3d2cde84",
+    "study_link_e07877dc04660959",
+    "study_link_35d5a93839c2ae4c",
+    "study_link_70d161c078a33b8a",
+    "study_link_032ec35dbad56501",
+    "study_link_bad7806426061ca5",
+    "study_link_7404a681bb4d95ff",
+    "study_link_98a3011968ddb3f9",
+    "study_link_c2f252116d29553d",
+    "study_link_736eb3b41d41f60b",
+    "study_link_f6d3b17cd97bdbde",
+    "study_link_9383a1f22eec6c19",
+    "study_link_d78a866cba2900e9"
    ],
    "metric_ids": [
     "metric_2017ae55fa857e8d",
@@ -525,12 +659,16 @@
    ],
    "source_ids": [
     "src_026a5e16b26c6650",
+    "src_05a7fa5becd51654",
+    "src_06d1a6e0749b7ed8",
     "src_06d6dbe7b8bcb2d3",
     "src_0aec8965e2b54639",
     "src_0e8a109a25bd1466",
     "src_112a838b4a07d239",
+    "src_13e79d401787fa1e",
     "src_1422053b3f8d965e",
     "src_165046cfaf331bf6",
+    "src_166b6ed32b94cee5",
     "src_17058931e5f6ae8a",
     "src_175c33efaf5e7e7e",
     "src_17ed3899e5824b5e",
@@ -541,28 +679,46 @@
     "src_21cf5583341f223a",
     "src_2616239eacc1c0c8",
     "src_26664cb2644a155f",
+    "src_26d99cc628f236f5",
+    "src_2a8bc378125e25db",
+    "src_2b227ccbd0497550",
     "src_2f660fa908e8c67b",
     "src_30cc34ff1ac643c5",
+    "src_312a40945cd0d029",
+    "src_32b73d05d82b82a9",
+    "src_33595da66c2d7f99",
+    "src_3449d40e318b26ce",
     "src_3567e71c8a383509",
+    "src_3607b75b73ace972",
     "src_3627f407917a5650",
     "src_3acf2019861f5dbb",
     "src_3c2e8cc04d73c440",
+    "src_405f5820a3c4a36d",
+    "src_418e1028e5f5d99c",
     "src_443d6a3298737598",
+    "src_48488747feec3071",
     "src_4bba31b38bdfa2c6",
+    "src_4ebd3a7caff37d99",
+    "src_524359d3b789c676",
     "src_53d5edaa21e5b768",
     "src_5784e2ce70c499f1",
+    "src_57eec3e872989ae9",
     "src_5d38352e040dddd9",
     "src_606e86b3c80d9579",
+    "src_615e6a40d2326e6e",
     "src_621217622ad8d738",
     "src_62e8465e2a74b545",
     "src_64477023b6cd1f2b",
     "src_6678a79311d54bb0",
+    "src_6caf9f9d9169e44e",
+    "src_6d3c53189678b748",
     "src_70109414c15d61b1",
     "src_717a4aeab26f11b4",
     "src_75c98439293999f9",
     "src_769d84b587d0eba0",
     "src_785ed7d64c353e5f",
     "src_7ade8b57200335c2",
+    "src_7e3d18d6ce17430d",
     "src_82b6d68239d87736",
     "src_8e50c8ed5d2bbaab",
     "src_9021273316616235",
@@ -571,24 +727,38 @@
     "src_9a22aa3d8f837a24",
     "src_9a501d5151a7c81d",
     "src_9bc375a894dc5606",
+    "src_9dec776079ce5d82",
     "src_a26c39d1502e27b3",
     "src_a3c0eed2a0447405",
     "src_a56af5a8ffa467cb",
     "src_a6666ef9f0a88d46",
+    "src_a6993f8466e2d39f",
     "src_ad4d35312377852f",
+    "src_b0c4c2e1d381cbee",
     "src_b921a72c611d9593",
+    "src_bb12379d567bfe31",
+    "src_bb901205a8fd0b8a",
+    "src_bcc4154fbc09d4d5",
+    "src_be768c1db45ba96b",
+    "src_c5e4b7c59211e5ab",
+    "src_c68d364b09b7355e",
     "src_c89ea1f790a0f409",
     "src_ca787d7f16e08380",
     "src_ce3debccde6edd5f",
     "src_ce7222a182188e9e",
+    "src_d74175cb1a0d0ec1",
     "src_def6727c1329e2d7",
     "src_e227fbc63ea81e66",
     "src_e31bb50bc0eb0b57",
     "src_e43f8cbb134f0e82",
+    "src_e7f401b778fe8f1a",
     "src_e91774c95f25ec11",
     "src_ee07684621dbe2a4",
+    "src_f01beed31318bff8",
     "src_f233f95d2c4587c4",
-    "src_f999e19c0c1e8cab"
+    "src_f999e19c0c1e8cab",
+    "src_fab20b7e6c808887",
+    "src_fd5f84b4be9a95ad"
    ]
   },
   "236": {
@@ -603,7 +773,24 @@
     "study_link_052f51d8daa101ca",
     "study_link_19b6224bda30785d",
     "study_link_5ac4a7d2847785e8",
-    "study_link_f4d838091f1f2fdd"
+    "study_link_f4d838091f1f2fdd",
+    "study_link_376de22528873e1f",
+    "study_link_c9432a120efeda36",
+    "study_link_a986ff678ca7f271",
+    "study_link_211124cb2a84279b",
+    "study_link_c0c5e5a69a29b00b",
+    "study_link_884087b5a4dc01fb",
+    "study_link_a3fc4320043e593b",
+    "study_link_0a31a4b630b92f2c",
+    "study_link_f52109367729f196",
+    "study_link_da5e61e07acf59c2",
+    "study_link_75510edbbeba5cb8",
+    "study_link_39279156e097fa0c",
+    "study_link_0561e1ad1cb22ac8",
+    "study_link_254e6e64446bda78",
+    "study_link_fde11b80f7b5e596",
+    "study_link_629f9a93d0a180a3",
+    "study_link_8c50b38560e28eeb"
    ],
    "metric_ids": [
     "metric_0cd87d308fc6cdef",
@@ -617,27 +804,43 @@
     "reg_df0010386b0bd78b"
    ],
    "source_ids": [
+    "src_03bcec1e2a62b900",
     "src_06d6dbe7b8bcb2d3",
     "src_071f38001a2e33bc",
     "src_0f2b4eb122481ff7",
     "src_139cd4976ead9e29",
+    "src_1be565c20dffd7d2",
     "src_212d168635e162bb",
+    "src_25902980876ddc2e",
+    "src_2b6fc68fba81090c",
+    "src_31e4bd997f4419ca",
+    "src_4304f50f706706fe",
     "src_48088bdf33480dbd",
     "src_4c79534751135841",
     "src_53d4f600f1c424c7",
+    "src_5bee39852cfc8fea",
     "src_61084671bca205c6",
+    "src_618bf32fcabd13cf",
+    "src_627b4f392599b83f",
     "src_64477023b6cd1f2b",
     "src_66174c488868c267",
     "src_6bd29d321f097bb1",
     "src_6c8e7973a59b110c",
     "src_7caf62d8f3eaba75",
     "src_80e422c3928601b8",
+    "src_8f745cc29738c77d",
+    "src_92619e0baa4bfb53",
     "src_996f2eb2e4788aaf",
+    "src_a6d921f5006569a3",
     "src_b3a75e5cff5321bc",
     "src_b802cb0d2ef29eea",
     "src_bc7f0e78a3dc4333",
+    "src_bdc7065190fc645d",
+    "src_c0ac9194153289ac",
     "src_db9430282da1d9c5",
-    "src_e7b7cd339fe7e133"
+    "src_e7b7cd339fe7e133",
+    "src_f33698f9b3d9f31d",
+    "src_f80fbbe370057b6b"
    ]
   },
   "309": {
@@ -647,6 +850,8 @@
    "study_link_ids": [
     "study_link_c02671eb8e237b4a",
     "study_link_09c1391ea5ede6f1",
+    "study_link_213034896b32d4d6",
+    "study_link_00b15602c7047a1a",
     "study_link_4869080fb0b25baa"
    ],
    "metric_ids": [
@@ -671,6 +876,7 @@
    "source_ids": [
     "src_06d6dbe7b8bcb2d3",
     "src_09d6040cd80e529d",
+    "src_0c3b8f76f1f6c0b4",
     "src_1265ab29c5f057d4",
     "src_14e88f785ece6dd8",
     "src_283d1a848e12c639",
@@ -697,7 +903,8 @@
    "vendor": "딥카디오",
    "study_link_ids": [
     "study_link_b26734c087f81c01",
-    "study_link_24f64d3736ac7e33"
+    "study_link_24f64d3736ac7e33",
+    "study_link_6660829d4f46cef1"
    ],
    "metric_ids": [
     "metric_704b00cae0702933",
@@ -714,6 +921,7 @@
     "src_6067b9bf31dc06a2",
     "src_64477023b6cd1f2b",
     "src_8557e79c28325115",
+    "src_b96bb06bc40528e5",
     "src_d4786421d85df65e"
    ]
   },
@@ -781,7 +989,8 @@
    "study_link_ids": [
     "study_link_83b484ae61e0c435",
     "study_link_af70cfa0434d7c96",
-    "study_link_29e04cb9208dfd78"
+    "study_link_29e04cb9208dfd78",
+    "study_link_665885c5855416a4"
    ],
    "metric_ids": [
     "metric_e2672a5036bfc2d2"
@@ -799,7 +1008,8 @@
     "src_7f61ac94505fd531",
     "src_8d5aa92385591623",
     "src_abd9409e3e76ffb8",
-    "src_bd69a0e545ac7f6e"
+    "src_bd69a0e545ac7f6e",
+    "src_dc945c70443bc84e"
    ]
   },
   "820": {
@@ -823,7 +1033,8 @@
     "study_link_6508d41cd0056f12",
     "study_link_5444fa9e2c51db66",
     "study_link_c47d9dadfea9fd19",
-    "study_link_10f001bc4c795d49"
+    "study_link_10f001bc4c795d49",
+    "study_link_2322acbdd32a4e64"
    ],
    "metric_ids": [
     "metric_4277e405f810b5a9",
@@ -842,6 +1053,7 @@
    "source_ids": [
     "src_0381f955a58c5ec6",
     "src_06d6dbe7b8bcb2d3",
+    "src_0f865600998aef2b",
     "src_0f8e290e1a090575",
     "src_14b2d07417386a62",
     "src_15e0f3ef64ec8b1a",
@@ -934,6 +1146,7 @@
     "study_link_c2c8d8ab5f2c5254",
     "study_link_40abcf4a3ffc8670",
     "study_link_dfda4e40b10f9368",
+    "study_link_8e05ee51bcc45101",
     "study_link_4f1e2fa7094ba24b",
     "study_link_30485273533ad762",
     "study_link_e64376a8df6ee3b3",
@@ -967,6 +1180,7 @@
     "src_6746b1ba73c5294b",
     "src_6f109410a921fef2",
     "src_ae07321f2de9402f",
+    "src_c7836e10749ff97a",
     "src_da96b8f4879a9f55",
     "src_df7e29f1d08cf139",
     "src_e49fd3eae8e04619",
@@ -1053,7 +1267,10 @@
     "study_link_8317411bc9f0c85e",
     "study_link_1db6f441d39bd859",
     "study_link_470a9cc83b789d82",
-    "study_link_b9a19dba4c4794c0"
+    "study_link_b9a19dba4c4794c0",
+    "study_link_6e253280e394c369",
+    "study_link_cb5e9a84e28f6f35",
+    "study_link_47deb54dde41c712"
    ],
    "metric_ids": [
     "metric_b27b67a74524c7cb",
@@ -1068,12 +1285,15 @@
     "src_00771d5cafb344e4",
     "src_06d6dbe7b8bcb2d3",
     "src_0c01ed7d27ba70ea",
+    "src_221b161b2c00d5fa",
     "src_2af12aa6162f89b3",
+    "src_3b61fb5602246d35",
     "src_43240c2e10aa2c24",
     "src_43e26ff52420fa5a",
     "src_442a91ea63e23bc1",
     "src_64477023b6cd1f2b",
     "src_657eba6ec03c9265",
+    "src_7028a07b9259dcdb",
     "src_71bd301445d49c40",
     "src_80e3fe379bf5b4c5",
     "src_881629bc71e69b3a",
@@ -1220,7 +1440,8 @@
    "vendor": "셀바스AI",
    "study_link_ids": [
     "study_link_05e4f4bc339e84ce",
-    "study_link_3b87d45b332846aa"
+    "study_link_3b87d45b332846aa",
+    "study_link_8d35095a7418315d"
    ],
    "metric_ids": [
     "metric_1d8dde86c9c52153",
@@ -1235,7 +1456,8 @@
     "src_64477023b6cd1f2b",
     "src_6688e33bf1fcdf18",
     "src_991ab47bf13bd62a",
-    "src_b6179557d6211996"
+    "src_b6179557d6211996",
+    "src_d84bf80b47a4eaa1"
    ]
   }
  },
@@ -1328,6 +1550,123 @@
    "venue": "Quantitative Imaging in Medicine and Surgery",
    "doi": "10.21037/qims-2026-0880",
    "source_id": "src_cb9d85361edc8604",
+   "material_type": "paper"
+  },
+  "study_cd6598c6f8c148cf": {
+   "id": "study_cd6598c6f8c148cf",
+   "title": "Computer-aided diagnosis system versus conventional reading system in low-dose (< 2 mSv) computed tomography: comparative study for patients at risk of lung cancer",
+   "year": 2022,
+   "venue": "São Paulo Medical Journal",
+   "doi": "10.1590/1516-3180.2022.0130.r1.29042022",
+   "source_id": "src_cd6598c6f8c148cf",
+   "material_type": "paper"
+  },
+  "study_50bf50fe97a8f71e": {
+   "id": "study_50bf50fe97a8f71e",
+   "title": "Determination of the optimum definition of growth evaluation for indeterminate pulmonary nodules detected in lung cancer screening",
+   "year": 2022,
+   "venue": "PLOS ONE",
+   "doi": "10.1371/journal.pone.0274583",
+   "source_id": "src_50bf50fe97a8f71e",
+   "material_type": "paper"
+  },
+  "study_62ff73a98271d659": {
+   "id": "study_62ff73a98271d659",
+   "title": "Absolute ground truth-based validation of computer-aided nodule detection and volumetry in low-dose CT imaging",
+   "year": 2024,
+   "venue": "Physica Medica",
+   "doi": "10.1016/j.ejmp.2024.103344",
+   "source_id": "src_62ff73a98271d659",
+   "material_type": "paper"
+  },
+  "study_bfeed5913159c2f9": {
+   "id": "study_bfeed5913159c2f9",
+   "title": "Software using artificial intelligence for nodule and cancer detection in CT lung cancer screening: systematic review of test accuracy studies",
+   "year": 2024,
+   "venue": "Thorax",
+   "doi": "10.1136/thorax-2024-221662",
+   "source_id": "src_bfeed5913159c2f9",
+   "material_type": "paper"
+  },
+  "study_890e0e53d8339b4e": {
+   "id": "study_890e0e53d8339b4e",
+   "title": "Comparison of nodule volumetric classification by using two different nodule segmentation algorithms in an LDCT lung cancer baseline screening dataset",
+   "year": 2025,
+   "venue": "European Journal of Radiology",
+   "doi": "10.1016/j.ejrad.2025.112290",
+   "source_id": "src_890e0e53d8339b4e",
+   "material_type": "paper"
+  },
+  "study_65e2b1437d056d03": {
+   "id": "study_65e2b1437d056d03",
+   "title": "The Lithuanian Lung Cancer Screening Model: Results of a Pilot Study",
+   "year": 2025,
+   "venue": "Cancers",
+   "doi": "10.3390/cancers17121956",
+   "source_id": "src_65e2b1437d056d03",
+   "material_type": "paper"
+  },
+  "study_8ccc88fded773459": {
+   "id": "study_8ccc88fded773459",
+   "title": "Artificial intelligence system for identification of overlooked lung metastasis in abdominopelvic computed tomography scans of patients with malignancy",
+   "year": 2025,
+   "venue": "Diagnostic and Interventional Radiology",
+   "doi": "10.4274/dir.2024.242835",
+   "source_id": "src_8ccc88fded773459",
+   "material_type": "paper"
+  },
+  "study_04707c25aa7a5cd6": {
+   "id": "study_04707c25aa7a5cd6",
+   "title": "Artificial intelligence as an independent reader of risk-dominant lung nodules: influence of CT reconstruction parameters",
+   "year": 2026,
+   "venue": "European Radiology",
+   "doi": "10.1007/s00330-025-11949-8",
+   "source_id": "src_04707c25aa7a5cd6",
+   "material_type": "paper"
+  },
+  "study_af43c7ab92d77429": {
+   "id": "study_af43c7ab92d77429",
+   "title": "Missed Incidental Lung Cancer on Neck CT: Determinants and Impact on Diagnostic Delay and Stage Shift",
+   "year": 2026,
+   "venue": "Korean Journal of Radiology",
+   "doi": "10.3348/kjr.2025.1681",
+   "source_id": "src_af43c7ab92d77429",
+   "material_type": "paper"
+  },
+  "study_65f5ff29d3e00d42": {
+   "id": "study_65f5ff29d3e00d42",
+   "title": "Evaluating the impact of deep learning-based image denoising on low-dose CT for lung cancer screening",
+   "year": 2026,
+   "venue": "Journal of Applied Clinical Medical Physics",
+   "doi": "10.1002/acm2.70480",
+   "source_id": "src_65f5ff29d3e00d42",
+   "material_type": "paper"
+  },
+  "study_9fc85babd3cbf638": {
+   "id": "study_9fc85babd3cbf638",
+   "title": "Retrospective Evaluation of an AI-Based Computer-Aided Detection Algorithm for Lung Cancer Detection on Cardiac CT: A Multicenter Study",
+   "year": 2026,
+   "venue": "Journal of Korean Medical Science",
+   "doi": "10.3346/jkms.2026.41.e208",
+   "source_id": "src_9fc85babd3cbf638",
+   "material_type": "paper"
+  },
+  "study_cd7aa0ed0748c5a6": {
+   "id": "study_cd7aa0ed0748c5a6",
+   "title": "Comparison of three commercial AI tools for detection and malignancy assessment of incidental lung nodules",
+   "year": 2026,
+   "venue": "Frontiers in Medicine",
+   "doi": "10.3389/fmed.2026.1806511",
+   "source_id": "src_cd7aa0ed0748c5a6",
+   "material_type": "paper"
+  },
+  "study_f847f779cfea5fde": {
+   "id": "study_f847f779cfea5fde",
+   "title": "Scientific evidence of commercial artificial intelligence products for pulmonary nodule assessment on CT scans: a systematic review",
+   "year": 2026,
+   "venue": "European Radiology",
+   "doi": "10.1007/s00330-026-12745-8",
+   "source_id": "src_f847f779cfea5fde",
    "material_type": "paper"
   },
   "study_aa081390c0714799": {
@@ -1987,6 +2326,276 @@
    "source_id": "src_d9c8ab7e31b9eee5",
    "material_type": "paper"
   },
+  "study_6b3395717ad12801": {
+   "id": "study_6b3395717ad12801",
+   "title": "Evaluation of computer-aided detection products in community and facility tuberculosis screening: 2025 policy update",
+   "year": 2026,
+   "venue": "ERJ Open Research",
+   "doi": "10.1183/23120541.00215-2026",
+   "source_id": "src_6b3395717ad12801",
+   "material_type": "paper"
+  },
+  "study_2eeb4a3e3b8dabf9": {
+   "id": "study_2eeb4a3e3b8dabf9",
+   "title": "A multi-country head-to-head accuracy comparison of automated chest X-ray algorithms for tuberculosis",
+   "year": 2026,
+   "venue": "Annals of the American Thoracic Society",
+   "doi": "10.1093/annalsats/aaoag011",
+   "source_id": "src_2eeb4a3e3b8dabf9",
+   "material_type": "paper"
+  },
+  "study_34e97e62c684557c": {
+   "id": "study_34e97e62c684557c",
+   "title": "Tuberculosis detection from chest x-rays for triaging in a high tuberculosis-burden setting: an evaluation of five artificial intelligence algorithms",
+   "year": 2021,
+   "venue": "The Lancet Digital Health",
+   "doi": "10.1016/s2589-7500(21)00116-3",
+   "source_id": "src_34e97e62c684557c",
+   "material_type": "paper"
+  },
+  "study_d85e8431e04594e1": {
+   "id": "study_d85e8431e04594e1",
+   "title": "Accuracy and operational performance of computer-aided detection software use cases for TB screening: a retrospective comparative evaluation in Ho Chi Minh City, Viet Nam",
+   "year": 2026,
+   "venue": "BMJ Public Health",
+   "doi": "10.1136/bmjph-2026-005566",
+   "source_id": "src_d85e8431e04594e1",
+   "material_type": "paper"
+  },
+  "study_bbb86c3957f80d97": {
+   "id": "study_bbb86c3957f80d97",
+   "title": "Diagnostic Accuracy of Chest X-ray Computer-Aided Detection Software for Detection of Prevalent and Incident Tuberculosis in Household Contacts",
+   "year": 2025,
+   "venue": "Clinical Infectious Diseases",
+   "doi": "10.1093/cid/ciae528",
+   "source_id": "src_bbb86c3957f80d97",
+   "material_type": "paper"
+  },
+  "study_3a3a8ba5d8d9306d": {
+   "id": "study_3a3a8ba5d8d9306d",
+   "title": "PET–CT benchmarked detection and 5-year progression of asymptomatic tuberculosis: a longitudinal, prospective cohort study",
+   "year": 2026,
+   "venue": "The Lancet Respiratory Medicine",
+   "doi": "10.1016/s2213-2600(26)00056-1",
+   "source_id": "src_3a3a8ba5d8d9306d",
+   "material_type": "paper"
+  },
+  "study_ffcf81253dd6b500": {
+   "id": "study_ffcf81253dd6b500",
+   "title": "Evaluation of an ultra-portable X-ray system with automated interpretation for tuberculosis active case finding in carceral settings: a diagnostic test accuracy study",
+   "year": 2025,
+   "venue": "BMC Infectious Diseases",
+   "doi": "10.1186/s12879-025-11835-0",
+   "source_id": "src_ffcf81253dd6b500",
+   "material_type": "paper"
+  },
+  "study_57a1dfaedad8883c": {
+   "id": "study_57a1dfaedad8883c",
+   "title": "Combining Sputum Pooling and Automated Chest X-Ray Evaluation in Efficient Algorithms for Tuberculosis Active Case Finding: A Simulation Study",
+   "year": 2026,
+   "venue": "Open Forum Infectious Diseases",
+   "doi": "10.1093/ofid/ofag699",
+   "source_id": "src_57a1dfaedad8883c",
+   "material_type": "paper"
+  },
+  "study_f22b085f22585ee4": {
+   "id": "study_f22b085f22585ee4",
+   "title": "Diagnostic accuracy of chest X-ray interpretation for tuberculosis by three artificial intelligence-based software in a screening use-case: an individual patient meta-analysis of global data",
+   "year": 2022,
+   "venue": "medRxiv preprint (사전논문)",
+   "doi": "10.1101/2022.01.24.22269730",
+   "source_id": "src_f22b085f22585ee4",
+   "material_type": "other"
+  },
+  "study_0f57123472564da7": {
+   "id": "study_0f57123472564da7",
+   "title": "Validation of several TB-CAD chest-X-ray applications in individuals with presumptive TB visiting peripheral health institutes in Delhi State",
+   "year": 2025,
+   "venue": "Research Square preprint (사전논문)",
+   "doi": "10.21203/rs.3.rs-7739612/v1",
+   "source_id": "src_0f57123472564da7",
+   "material_type": "other"
+  },
+  "study_7da91843d4b736b7": {
+   "id": "study_7da91843d4b736b7",
+   "title": "Benchmarking the diagnostic test accuracy of certified AI products for screening pulmonary tuberculosis in digital chest radiographs: Preliminary evidence from a rapid review and meta-analysis",
+   "year": 2023,
+   "venue": "International Journal of Medical Informatics",
+   "doi": "10.1016/j.ijmedinf.2023.105159",
+   "source_id": "src_7da91843d4b736b7",
+   "material_type": "paper"
+  },
+  "study_6ac3cf2577ed8378": {
+   "id": "study_6ac3cf2577ed8378",
+   "title": "Effect of multimodal diagnostic approach using deep learning-based automated detection algorithm for active pulmonary tuberculosis",
+   "year": 2023,
+   "venue": "Scientific Reports",
+   "doi": "10.1038/s41598-023-47146-0",
+   "source_id": "src_6ac3cf2577ed8378",
+   "material_type": "paper"
+  },
+  "study_f05f9e28958eb508": {
+   "id": "study_f05f9e28958eb508",
+   "title": "AI Solution for Identifying Actionable Abnormalities on Chest Radiographs: A Retrospective Case-Control Study",
+   "year": 2026,
+   "venue": "Journal of the Korean Society of Radiology",
+   "doi": "10.3348/jksr.2025.0071",
+   "source_id": "src_f05f9e28958eb508",
+   "material_type": "paper"
+  },
+  "study_279a01dad7bd8188": {
+   "id": "study_279a01dad7bd8188",
+   "title": "How threshold customisation affects the performance of a multiclass X-ray AI model for primary care triage: a retrospective study",
+   "year": 2026,
+   "venue": "BMJ Open",
+   "doi": "10.1136/bmjopen-2025-111127",
+   "source_id": "src_279a01dad7bd8188",
+   "material_type": "paper"
+  },
+  "study_7af9182e25955a21": {
+   "id": "study_7af9182e25955a21",
+   "title": "Primary Care Doctors' Perspectives and Experiences With a Chest X-Ray AI Triage Program: Qualitative Study",
+   "year": 2026,
+   "venue": "Journal of Medical Internet Research",
+   "doi": "10.2196/103006",
+   "source_id": "src_7af9182e25955a21",
+   "material_type": "paper"
+  },
+  "study_e907c0f50483a11e": {
+   "id": "study_e907c0f50483a11e",
+   "title": "Impact of AI-Triaged Worklists and AI-Assisted Report Generation on Radiology Turnaround Times: Prospective Real-World Study",
+   "year": 2026,
+   "venue": "Journal of Medical Internet Research",
+   "doi": "10.2196/92181",
+   "source_id": "src_e907c0f50483a11e",
+   "material_type": "paper"
+  },
+  "study_c651b20c10b8ce6a": {
+   "id": "study_c651b20c10b8ce6a",
+   "title": "Effects of Implementing Artificial Intelligence-Based Computer-Aided Detection for Chest Radiographs in Daily Practice on the Rate of Referral to Chest Computed Tomography in Pulmonology Outpatient Clinic",
+   "year": 2023,
+   "venue": "Korean Journal of Radiology",
+   "doi": "10.3348/kjr.2023.0255",
+   "source_id": "src_c651b20c10b8ce6a",
+   "material_type": "paper"
+  },
+  "study_8917e782a8bb65d4": {
+   "id": "study_8917e782a8bb65d4",
+   "title": "Concordance rate of radiologists and a commercialized deep-learning solution for chest X-ray: Real-world experience with a multicenter health screening cohort",
+   "year": 2022,
+   "venue": "PLOS ONE",
+   "doi": "10.1371/journal.pone.0264383",
+   "source_id": "src_8917e782a8bb65d4",
+   "material_type": "paper"
+  },
+  "study_31558fc774571e6f": {
+   "id": "study_31558fc774571e6f",
+   "title": "Independent evaluation of the accuracy of 5 artificial intelligence software for detecting lung nodules on chest X-rays",
+   "year": 2024,
+   "venue": "Quantitative Imaging in Medicine and Surgery",
+   "doi": "10.21037/qims-24-160",
+   "source_id": "src_31558fc774571e6f",
+   "material_type": "paper"
+  },
+  "study_70aa0c79c19e5589": {
+   "id": "study_70aa0c79c19e5589",
+   "title": "Effectiveness of artificial intelligence for detecting operable lung cancer on chest radiographs",
+   "year": 2024,
+   "venue": "Translational Lung Cancer Research",
+   "doi": "10.21037/tlcr-24-745",
+   "source_id": "src_70aa0c79c19e5589",
+   "material_type": "paper"
+  },
+  "study_4132117df8f845b2": {
+   "id": "study_4132117df8f845b2",
+   "title": "Clinical outcomes and actual consequence of lung nodules incidentally detected on chest radiographs by artificial intelligence",
+   "year": 2023,
+   "venue": "Scientific Reports",
+   "doi": "10.1038/s41598-023-47194-6",
+   "source_id": "src_4132117df8f845b2",
+   "material_type": "paper"
+  },
+  "study_f4006daa7922be5a": {
+   "id": "study_f4006daa7922be5a",
+   "title": "Effects of Expert-Determined Reference Standards in Evaluating the Diagnostic Performance of a Deep Learning Model: A Malignant Lung Nodule Detection Task on Chest Radiographs",
+   "year": 2023,
+   "venue": "Korean Journal of Radiology",
+   "doi": "10.3348/kjr.2022.0548",
+   "source_id": "src_f4006daa7922be5a",
+   "material_type": "paper"
+  },
+  "study_9898afcfa5b11103": {
+   "id": "study_9898afcfa5b11103",
+   "title": "Impact of AI Assistance in Pneumothorax Detection on Chest Radiographs Among Readers of Varying Experience",
+   "year": 2025,
+   "venue": "Diagnostics",
+   "doi": "10.3390/diagnostics15202639",
+   "source_id": "src_9898afcfa5b11103",
+   "material_type": "paper"
+  },
+  "study_dda99cfa08706214": {
+   "id": "study_dda99cfa08706214",
+   "title": "Artificial Intelligence-Based Automated Detection of Chest X-ray Abnormalities as Support for Young Radiologists",
+   "year": 2026,
+   "venue": "Current Medical Imaging",
+   "doi": "10.2174/0115734056407511250904090252",
+   "source_id": "src_dda99cfa08706214",
+   "material_type": "paper"
+  },
+  "study_55259710bfe0f94a": {
+   "id": "study_55259710bfe0f94a",
+   "title": "Artificial Intelligence-Based Detection of Pneumonia in Chest Radiographs",
+   "year": 2022,
+   "venue": "Diagnostics",
+   "doi": "10.3390/diagnostics12061465",
+   "source_id": "src_55259710bfe0f94a",
+   "material_type": "paper"
+  },
+  "study_b476a82c6565dc06": {
+   "id": "study_b476a82c6565dc06",
+   "title": "Development of a new prognostic model to predict pneumonia outcome using artificial intelligence-based chest radiograph results",
+   "year": 2024,
+   "venue": "Scientific Reports",
+   "doi": "10.1038/s41598-024-65488-1",
+   "source_id": "src_b476a82c6565dc06",
+   "material_type": "paper"
+  },
+  "study_3992b716ee8492b0": {
+   "id": "study_3992b716ee8492b0",
+   "title": "Multimodal AI-based 28-day mortality prediction of pneumonia patients at ED discharge: a multicenter study",
+   "year": 2026,
+   "venue": "Scientific Reports",
+   "doi": "10.1038/s41598-026-42378-2",
+   "source_id": "src_3992b716ee8492b0",
+   "material_type": "paper"
+  },
+  "study_1c71280fb536773c": {
+   "id": "study_1c71280fb536773c",
+   "title": "Early Changes in AI-Derived Chest Radiograph Scores and Clinical Course in Pediatric Mycoplasma pneumoniae Pneumonia",
+   "year": 2026,
+   "venue": "Yonsei Medical Journal",
+   "doi": "10.3349/ymj.2026.0883",
+   "source_id": "src_1c71280fb536773c",
+   "material_type": "paper"
+  },
+  "study_d1d27612483695f2": {
+   "id": "study_d1d27612483695f2",
+   "title": "Predicting Short-Term Outcome of COVID-19 Pneumonia Using Deep Learning-Based Automatic Detection Algorithm Analysis of Serial Chest Radiographs",
+   "year": 2025,
+   "venue": "Bioengineering",
+   "doi": "10.3390/bioengineering12101054",
+   "source_id": "src_d1d27612483695f2",
+   "material_type": "paper"
+  },
+  "study_6565383e3007cd84": {
+   "id": "study_6565383e3007cd84",
+   "title": "Novel Risks of Unfavorable Corticosteroid Response in Patients with Mild-to-Moderate COVID-19 Identified Using Artificial Intelligence-Assisted Analysis of Chest Radiographs",
+   "year": 2023,
+   "venue": "Journal of Clinical Medicine",
+   "doi": "10.3390/jcm12185852",
+   "source_id": "src_6565383e3007cd84",
+   "material_type": "paper"
+  },
   "study_ac60a97824c7c043": {
    "id": "study_ac60a97824c7c043",
    "title": "Development and Validation of a Multimodal-Based Prognosis and Intervention Prediction Model for COVID-19 Patients in a Multicenter Cohort",
@@ -2185,6 +2794,15 @@
    "source_id": "src_2d0eea349a72fb27",
    "material_type": "paper"
   },
+  "study_387c6341c850986b": {
+   "id": "study_387c6341c850986b",
+   "title": "The diagnostic performance and clinical value of deep learning-based nodule detection system concerning influence of location of pulmonary nodule",
+   "year": 2023,
+   "venue": "Insights into Imaging",
+   "doi": "10.1186/s13244-023-01497-4",
+   "source_id": "src_387c6341c850986b",
+   "material_type": "paper"
+  },
   "study_26f0c1609eb979d7": {
    "id": "study_26f0c1609eb979d7",
    "title": "Real-time AI-CAD for breast ultrasound: a prospective, multicenter, multinational study",
@@ -2211,6 +2829,24 @@
    "doi": "10.3390/cancers18030536",
    "source_id": "src_d53e025bf9e55abd",
    "material_type": "paper"
+  },
+  "study_e6a7826e664499e6": {
+   "id": "study_e6a7826e664499e6",
+   "title": "Real-Time Artificial Intelligence-Assisted Ultrasound System for Differentiating Ductal Carcinoma In Situ and Invasive Ductal Carcinoma",
+   "year": 2025,
+   "venue": "Journal of Surgical Ultrasound",
+   "doi": "10.46268/jsu.2025.12.2.36",
+   "source_id": "src_e6a7826e664499e6",
+   "material_type": "paper"
+  },
+  "study_06958cf5cb2d6ca1": {
+   "id": "study_06958cf5cb2d6ca1",
+   "title": "Impact of artificial intelligence on inter-reader variability in breast ultrasound interpretation: An international multireader multicase study.",
+   "year": 2026,
+   "venue": "ASCO Annual Meeting 2026 (학회 초록, Journal of Clinical Oncology 44권 16호 부록)",
+   "doi": "10.1200/jco.2026.44.16_suppl.e12552",
+   "source_id": "src_06958cf5cb2d6ca1",
+   "material_type": "conference_abstract"
   },
   "study_6cf557dfd5f01019": {
    "id": "study_6cf557dfd5f01019",
@@ -2337,6 +2973,24 @@
    "doi": "10.1007/s00330-021-07796-y",
    "source_id": "src_c008115367794ee2",
    "material_type": "background"
+  },
+  "study_6c4343db86b2a75c": {
+   "id": "study_6c4343db86b2a75c",
+   "title": "AI-assisted digital breast tomosynthesis as a decision-support tool for post-neoadjuvant surgical planning in breast cancer",
+   "year": 2026,
+   "venue": "Langenbeck's Archives of Surgery",
+   "doi": "10.1007/s00423-026-04116-0",
+   "source_id": "src_6c4343db86b2a75c",
+   "material_type": "paper"
+  },
+  "study_a76971627da35e8f": {
+   "id": "study_a76971627da35e8f",
+   "title": "Using Artificial Intelligence to Improve Timeliness of Follow-Up in Breast Cancer Screening",
+   "year": 2026,
+   "venue": "Journal of the American College of Radiology",
+   "doi": "10.1016/j.jacr.2026.04.023",
+   "source_id": "src_a76971627da35e8f",
+   "material_type": "paper"
   },
   "study_5c5af57f81d224ec": {
    "id": "study_5c5af57f81d224ec",
@@ -2797,6 +3451,330 @@
    "source_id": "src_ca787d7f16e08380",
    "material_type": "paper"
   },
+  "study_c68d364b09b7355e": {
+   "id": "study_c68d364b09b7355e",
+   "title": "Performance of a Screening Mammography AI Algorithm Repurposed for Symptomatic Mammography in a Tertiary Outpatient Clinic",
+   "year": 2026,
+   "venue": "Diagnostics",
+   "doi": "10.3390/diagnostics16070984",
+   "source_id": "src_c68d364b09b7355e",
+   "material_type": "paper"
+  },
+  "study_6d3c53189678b748": {
+   "id": "study_6d3c53189678b748",
+   "title": "Comparison of Diagnostic Performance in Mammography Assessment: Radiologist with Reference to Clinical Information Versus Standalone Artificial Intelligence Detection",
+   "year": 2022,
+   "venue": "Diagnostics",
+   "doi": "10.3390/diagnostics13010117",
+   "source_id": "src_6d3c53189678b748",
+   "material_type": "paper"
+  },
+  "study_405f5820a3c4a36d": {
+   "id": "study_405f5820a3c4a36d",
+   "title": "Evaluation of the Applicability of an Overseas-Trained Artificial Intelligence System for Mammography Interpretation in Japan",
+   "year": 2026,
+   "venue": "Cureus",
+   "doi": "10.7759/cureus.101466",
+   "source_id": "src_405f5820a3c4a36d",
+   "material_type": "paper"
+  },
+  "study_3449d40e318b26ce": {
+   "id": "study_3449d40e318b26ce",
+   "title": "Enhancing Early Detection of Contralateral Breast Cancer in Breast Cancer Survivors Using AI-Assisted Mammography",
+   "year": 2026,
+   "venue": "Annals of Surgical Oncology",
+   "doi": "10.1245/s10434-026-19348-z",
+   "source_id": "src_3449d40e318b26ce",
+   "material_type": "paper"
+  },
+  "study_32b73d05d82b82a9": {
+   "id": "study_32b73d05d82b82a9",
+   "title": "AI-CAD-Guided Mammographic Assessment of Tumor Size and T Stage: Concordance with MRI for Clinical Staging in Breast Cancer Patients Considered for NAC",
+   "year": 2025,
+   "venue": "Tomography",
+   "doi": "10.3390/tomography11070072",
+   "source_id": "src_32b73d05d82b82a9",
+   "material_type": "paper"
+  },
+  "study_e7f401b778fe8f1a": {
+   "id": "study_e7f401b778fe8f1a",
+   "title": "Optimizing Artificial Intelligence Thresholds for Mammographic Lesion Detection: A Retrospective Study on Diagnostic Performance and Radiologist–Artificial Intelligence Discordance",
+   "year": 2025,
+   "venue": "Diagnostics",
+   "doi": "10.3390/diagnostics15111368",
+   "source_id": "src_e7f401b778fe8f1a",
+   "material_type": "paper"
+  },
+  "study_26d99cc628f236f5": {
+   "id": "study_26d99cc628f236f5",
+   "title": "Simulating mismatch between calibration and target population in AI for mammography the retrospective VAIB study",
+   "year": 2025,
+   "venue": "NPJ Digital Medicine",
+   "doi": "10.1038/s41746-025-01623-0",
+   "source_id": "src_26d99cc628f236f5",
+   "material_type": "paper"
+  },
+  "study_bb12379d567bfe31": {
+   "id": "study_bb12379d567bfe31",
+   "title": "High risk score of breast cancer by artificial intelligence (AI) on screening mammograms: a review of negative and cancer cases",
+   "year": 2026,
+   "venue": "European Radiology",
+   "doi": "10.1007/s00330-026-12579-4",
+   "source_id": "src_bb12379d567bfe31",
+   "material_type": "paper"
+  },
+  "study_be768c1db45ba96b": {
+   "id": "study_be768c1db45ba96b",
+   "title": "Location of AI risk markers and associated mammographic features in screening mammograms obtained years before screen-detected breast cancer",
+   "year": 2026,
+   "venue": "European Radiology",
+   "doi": "10.1007/s00330-026-12689-z",
+   "source_id": "src_be768c1db45ba96b",
+   "material_type": "paper"
+  },
+  "study_bb901205a8fd0b8a": {
+   "id": "study_bb901205a8fd0b8a",
+   "title": "Effect of Benign Biopsy Findings on an Artificial Intelligence–Based Cancer Detector in Screening Mammography: Retrospective Case-Control Study",
+   "year": 2023,
+   "venue": "JMIR AI",
+   "doi": "10.2196/48123",
+   "source_id": "src_bb901205a8fd0b8a",
+   "material_type": "paper"
+  },
+  "study_9dec776079ce5d82": {
+   "id": "study_9dec776079ce5d82",
+   "title": "Reader bias in breast cancer screening related to cancer prevalence and artificial intelligence decision support—a reader study",
+   "year": 2024,
+   "venue": "European Radiology",
+   "doi": "10.1007/s00330-023-10514-5",
+   "source_id": "src_9dec776079ce5d82",
+   "material_type": "paper"
+  },
+  "study_b0c4c2e1d381cbee": {
+   "id": "study_b0c4c2e1d381cbee",
+   "title": "Economic evaluation of artificial intelligence for cancer detection in the UK breast screening programme",
+   "year": 2026,
+   "venue": "British Journal of Cancer",
+   "doi": "10.1038/s41416-026-03465-3",
+   "source_id": "src_b0c4c2e1d381cbee",
+   "material_type": "paper"
+  },
+  "study_13e79d401787fa1e": {
+   "id": "study_13e79d401787fa1e",
+   "title": "The evaluation of artificial intelligence in mammography-based breast cancer screening: Is breast-level analysis enough?",
+   "year": 2025,
+   "venue": "European Radiology",
+   "doi": "10.1007/s00330-025-11733-8",
+   "source_id": "src_13e79d401787fa1e",
+   "material_type": "paper"
+  },
+  "study_33595da66c2d7f99": {
+   "id": "study_33595da66c2d7f99",
+   "title": "AI assistance improves reader agreement in digital mammography: A multireader crossover study of general and breast subspecialty radiologists",
+   "year": 2025,
+   "venue": "Scientific Reports",
+   "doi": "10.1038/s41598-025-31065-3",
+   "source_id": "src_33595da66c2d7f99",
+   "material_type": "paper"
+  },
+  "study_fd5f84b4be9a95ad": {
+   "id": "study_fd5f84b4be9a95ad",
+   "title": "Artificial Intelligence Improves Detection of Supplemental Screening Ultrasound-detected Breast Cancers in Mammography",
+   "year": 2023,
+   "venue": "Journal of Breast Cancer",
+   "doi": "10.4048/jbc.2023.26.e39",
+   "source_id": "src_fd5f84b4be9a95ad",
+   "material_type": "paper"
+  },
+  "study_c5e4b7c59211e5ab": {
+   "id": "study_c5e4b7c59211e5ab",
+   "title": "Diagnostic performance with and without artificial intelligence assistance in real-world screening mammography",
+   "year": 2024,
+   "venue": "European Journal of Radiology Open",
+   "doi": "10.1016/j.ejro.2023.100545",
+   "source_id": "src_c5e4b7c59211e5ab",
+   "material_type": "paper"
+  },
+  "study_bcc4154fbc09d4d5": {
+   "id": "study_bcc4154fbc09d4d5",
+   "title": "Efficacy of Mammographic Artificial Intelligence-Based Computer-Aided Detection in Predicting Pathologic Complete Response to Neoadjuvant Chemotherapy",
+   "year": 2024,
+   "venue": "Life",
+   "doi": "10.3390/life14111449",
+   "source_id": "src_bcc4154fbc09d4d5",
+   "material_type": "paper"
+  },
+  "study_524359d3b789c676": {
+   "id": "study_524359d3b789c676",
+   "title": "AI analytics can be used as imaging biomarkers for predicting invasive upgrade of ductal carcinoma in situ",
+   "year": 2024,
+   "venue": "Insights into Imaging",
+   "doi": "10.1186/s13244-024-01673-0",
+   "source_id": "src_524359d3b789c676",
+   "material_type": "paper"
+  },
+  "study_166b6ed32b94cee5": {
+   "id": "study_166b6ed32b94cee5",
+   "title": "Artificial intelligence-based computer-assisted detection/diagnosis (AI-CAD) for screening mammography: Outcomes of AI-CAD in the mammographic interpretation workflow",
+   "year": 2023,
+   "venue": "European Journal of Radiology Open",
+   "doi": "10.1016/j.ejro.2023.100509",
+   "source_id": "src_166b6ed32b94cee5",
+   "material_type": "paper"
+  },
+  "study_57eec3e872989ae9": {
+   "id": "study_57eec3e872989ae9",
+   "title": "Positive Predictive Values of Abnormality Scores From a Commercial Artificial Intelligence-Based Computer-Aided Diagnosis for Mammography",
+   "year": 2024,
+   "venue": "Korean Journal of Radiology",
+   "doi": "10.3348/kjr.2023.0907",
+   "source_id": "src_57eec3e872989ae9",
+   "material_type": "paper"
+  },
+  "study_7e3d18d6ce17430d": {
+   "id": "study_7e3d18d6ce17430d",
+   "title": "Independent evaluation of eight deep learning breast cancer detection algorithms as a second reader and for triage in a UK breast screening cohort",
+   "year": 2026,
+   "venue": "European Radiology",
+   "doi": "10.1007/s00330-026-12997-4",
+   "source_id": "src_7e3d18d6ce17430d",
+   "material_type": "paper"
+  },
+  "study_f01beed31318bff8": {
+   "id": "study_f01beed31318bff8",
+   "title": "AI performance on an interval cancer mammography dataset and its role in audit triage",
+   "year": 2026,
+   "venue": "European Radiology Breast",
+   "doi": "10.1007/s44502-026-00009-6",
+   "source_id": "src_f01beed31318bff8",
+   "material_type": "paper"
+  },
+  "study_4ebd3a7caff37d99": {
+   "id": "study_4ebd3a7caff37d99",
+   "title": "Performance of Digital Mammography-Based Artificial Intelligence Computer-Aided Diagnosis on Synthetic Mammography From Digital Breast Tomosynthesis",
+   "year": 2025,
+   "venue": "Korean Journal of Radiology",
+   "doi": "10.3348/kjr.2024.0664",
+   "source_id": "src_4ebd3a7caff37d99",
+   "material_type": "paper"
+  },
+  "study_fab20b7e6c808887": {
+   "id": "study_fab20b7e6c808887",
+   "title": "Application of a Commercial Artificial Intelligence Software in Unilateral Mammography: Simulating Total Mastectomy Scenarios",
+   "year": 2025,
+   "venue": "Journal of Imaging Informatics in Medicine",
+   "doi": "10.1007/s10278-025-01432-7",
+   "source_id": "src_fab20b7e6c808887",
+   "material_type": "paper"
+  },
+  "study_05a7fa5becd51654": {
+   "id": "study_05a7fa5becd51654",
+   "title": "Strengths and challenges of the artificial intelligence in the assessment of dense breasts",
+   "year": 2022,
+   "venue": "BJR Open",
+   "doi": "10.1259/bjro.20220018",
+   "source_id": "src_05a7fa5becd51654",
+   "material_type": "paper"
+  },
+  "study_615e6a40d2326e6e": {
+   "id": "study_615e6a40d2326e6e",
+   "title": "Variability in Breast Density Estimation and Its Impact on Breast Cancer Risk Assessment",
+   "year": 2024,
+   "venue": "Journal of Breast Cancer",
+   "doi": "10.4048/jbc.2024.0101",
+   "source_id": "src_615e6a40d2326e6e",
+   "material_type": "paper"
+  },
+  "study_418e1028e5f5d99c": {
+   "id": "study_418e1028e5f5d99c",
+   "title": "Mammographic Density Assessment by Artificial Intelligence-Based Computer-Assisted Diagnosis: A Comparison with Automated Volumetric Assessment",
+   "year": 2022,
+   "venue": "Journal of Digital Imaging",
+   "doi": "10.1007/s10278-021-00555-x",
+   "source_id": "src_418e1028e5f5d99c",
+   "material_type": "paper"
+  },
+  "study_48488747feec3071": {
+   "id": "study_48488747feec3071",
+   "title": "Mammographic density assessment: comparison of radiologists, automated volumetric measurement, and artificial intelligence-based computer-assisted diagnosis",
+   "year": 2024,
+   "venue": "Acta Radiologica",
+   "doi": "10.1177/02841851241257794",
+   "source_id": "src_48488747feec3071",
+   "material_type": "paper"
+  },
+  "study_312a40945cd0d029": {
+   "id": "study_312a40945cd0d029",
+   "title": "Measuring Breast Density at Scale With AI: Insights From BreastScreen NSW",
+   "year": 2026,
+   "venue": "Journal of Medical Imaging and Radiation Oncology",
+   "doi": "10.1111/1754-9485.70146",
+   "source_id": "src_312a40945cd0d029",
+   "material_type": "paper"
+  },
+  "study_3607b75b73ace972": {
+   "id": "study_3607b75b73ace972",
+   "title": "Artificial Intelligence for Breast Cancer Detection on Mammography: Factors Related to Cancer Detection",
+   "year": 2024,
+   "venue": "Academic Radiology",
+   "doi": "10.1016/j.acra.2023.12.006",
+   "source_id": "src_3607b75b73ace972",
+   "material_type": "paper"
+  },
+  "study_2a8bc378125e25db": {
+   "id": "study_2a8bc378125e25db",
+   "title": "Evaluation of artificial intelligence algorithms from Lunit for detection of breast cancer with mammogram in a South-East Asian population",
+   "year": 2026,
+   "venue": "Breast Disease",
+   "doi": "10.1177/15581551261503778",
+   "source_id": "src_2a8bc378125e25db",
+   "material_type": "paper"
+  },
+  "study_a6993f8466e2d39f": {
+   "id": "study_a6993f8466e2d39f",
+   "title": "Performance of AI-aided mammography in breast cancer diagnosis: Does breast density matter?",
+   "year": 2023,
+   "venue": "Egyptian Journal of Radiology and Nuclear Medicine",
+   "doi": "10.1186/s43055-023-01129-3",
+   "source_id": "src_a6993f8466e2d39f",
+   "material_type": "paper"
+  },
+  "study_6caf9f9d9169e44e": {
+   "id": "study_6caf9f9d9169e44e",
+   "title": "The synergy between AI and radiologist in advancing digital mammography: comparative study between stand-alone radiologist and concurrent use of artificial intelligence in BIRADS 4 and 5 female patients",
+   "year": 2023,
+   "venue": "Egyptian Journal of Radiology and Nuclear Medicine",
+   "doi": "10.1186/s43055-023-01136-4",
+   "source_id": "src_6caf9f9d9169e44e",
+   "material_type": "paper"
+  },
+  "study_d74175cb1a0d0ec1": {
+   "id": "study_d74175cb1a0d0ec1",
+   "title": "The integration of artificial intelligence with contrast-enhanced mammogram in the work up of suspicious breast lesions: what do you expect?",
+   "year": 2023,
+   "venue": "Egyptian Journal of Radiology and Nuclear Medicine",
+   "doi": "10.1186/s43055-023-01166-y",
+   "source_id": "src_d74175cb1a0d0ec1",
+   "material_type": "paper"
+  },
+  "study_2b227ccbd0497550": {
+   "id": "study_2b227ccbd0497550",
+   "title": "Artificial intelligence as a negative predictive tool for breast cancer postoperative recurrence",
+   "year": 2024,
+   "venue": "Egyptian Journal of Radiology and Nuclear Medicine",
+   "doi": "10.1186/s43055-024-01272-5",
+   "source_id": "src_2b227ccbd0497550",
+   "material_type": "paper"
+  },
+  "study_06d1a6e0749b7ed8": {
+   "id": "study_06d1a6e0749b7ed8",
+   "title": "Advancing mammography: evaluating the performance of artificial intelligence in estimating mammographic breast density",
+   "year": 2025,
+   "venue": "Egyptian Journal of Radiology and Nuclear Medicine",
+   "doi": "10.1186/s43055-025-01636-5",
+   "source_id": "src_06d1a6e0749b7ed8",
+   "material_type": "paper"
+  },
   "study_2b1120325a890f61": {
    "id": "study_2b1120325a890f61",
    "title": "슬라이스 두께별 자동 CAC 점수 일치도",
@@ -2869,6 +3847,159 @@
    "source_id": "src_6bd29d321f097bb1",
    "material_type": "paper"
   },
+  "study_4c79534751135841": {
+   "id": "study_4c79534751135841",
+   "title": "Fully Automatic Coronary Calcium Score Software Empowered by Artificial Intelligence Technology: Validation Study Using Three CT Cohorts",
+   "year": 2021,
+   "venue": "Korean Journal of Radiology",
+   "doi": "10.3348/kjr.2021.0148",
+   "source_id": "src_4c79534751135841",
+   "material_type": "paper"
+  },
+  "study_c0ac9194153289ac": {
+   "id": "study_c0ac9194153289ac",
+   "title": "Influence of computed tomography slice thickness on deep learning-based, automatic coronary artery calcium scoring software performance",
+   "year": 2023,
+   "venue": "Quantitative Imaging in Medicine and Surgery",
+   "doi": "10.21037/qims-22-835",
+   "source_id": "src_c0ac9194153289ac",
+   "material_type": "paper"
+  },
+  "study_1be565c20dffd7d2": {
+   "id": "study_1be565c20dffd7d2",
+   "title": "Impact of Deep Learning-Based Image Conversion on Fully Automated Coronary Artery Calcium Scoring Using Thin-Slice, Sharp-Kernel, Non-Gated, Low-Dose Chest CT Scans: A Multi-Center Study",
+   "year": 2025,
+   "venue": "Korean Journal of Radiology",
+   "doi": "10.3348/kjr.2025.0177",
+   "source_id": "src_1be565c20dffd7d2",
+   "material_type": "paper"
+  },
+  "study_f33698f9b3d9f31d": {
+   "id": "study_f33698f9b3d9f31d",
+   "title": "Artificial intelligence using a deep learning versus expert computed tomography human reading in calcium score and coronary artery calcium data and reporting system classification",
+   "year": 2023,
+   "venue": "Coronary Artery Disease",
+   "doi": "10.1097/mca.0000000000001244",
+   "source_id": "src_f33698f9b3d9f31d",
+   "material_type": "paper"
+  },
+  "study_4304f50f706706fe": {
+   "id": "study_4304f50f706706fe",
+   "title": "Diagnostic Value of Fully Automated Artificial Intelligence Powered Coronary Artery Calcium Scoring from 18F-FDG PET/CT",
+   "year": 2022,
+   "venue": "Diagnostics",
+   "doi": "10.3390/diagnostics12081876",
+   "source_id": "src_4304f50f706706fe",
+   "material_type": "paper"
+  },
+  "study_92619e0baa4bfb53": {
+   "id": "study_92619e0baa4bfb53",
+   "title": "Opportunistic deep learning powered calcium scoring in oncologic patients with very high coronary artery calcium (≥ 1000) undergoing 18F-FDG PET/CT",
+   "year": 2022,
+   "venue": "Scientific Reports",
+   "doi": "10.1038/s41598-022-20005-0",
+   "source_id": "src_92619e0baa4bfb53",
+   "material_type": "paper"
+  },
+  "study_bdc7065190fc645d": {
+   "id": "study_bdc7065190fc645d",
+   "title": "Automated coronary artery calcium scoring in patients with breast cancer to assess the risk of heart disease following adjuvant radiation therapy",
+   "year": 2022,
+   "venue": "The Breast",
+   "doi": "10.1016/j.breast.2022.07.003",
+   "source_id": "src_bdc7065190fc645d",
+   "material_type": "paper"
+  },
+  "study_f80fbbe370057b6b": {
+   "id": "study_f80fbbe370057b6b",
+   "title": "Fully automated calcium scoring predicts all-cause mortality at 12 years in the MILD lung cancer screening trial",
+   "year": 2023,
+   "venue": "PLOS ONE",
+   "doi": "10.1371/journal.pone.0285593",
+   "source_id": "src_f80fbbe370057b6b",
+   "material_type": "paper"
+  },
+  "study_8f745cc29738c77d": {
+   "id": "study_8f745cc29738c77d",
+   "title": "Automated Coronary Artery Calcium and Quantitative Emphysema in Lung Cancer Screening: Association With Mortality, Lung Cancer Incidence, and Airflow Obstruction",
+   "year": 2023,
+   "venue": "Journal of Thoracic Imaging",
+   "doi": "10.1097/rti.0000000000000698",
+   "source_id": "src_8f745cc29738c77d",
+   "material_type": "paper"
+  },
+  "study_2b6fc68fba81090c": {
+   "id": "study_2b6fc68fba81090c",
+   "title": "Long-term outcomes of lung cancer screening in males and females",
+   "year": 2023,
+   "venue": "Lung Cancer",
+   "doi": "10.1016/j.lungcan.2023.107387",
+   "source_id": "src_2b6fc68fba81090c",
+   "material_type": "paper"
+  },
+  "study_5bee39852cfc8fea": {
+   "id": "study_5bee39852cfc8fea",
+   "title": "Automated Measurement of Coronary Artery Calcifications and Routine Perioperative Blood Tests Predict Survival in Resected Stage I Lung Cancer",
+   "year": 2025,
+   "venue": "JTO Clinical and Research Reports",
+   "doi": "10.1016/j.jtocrr.2025.100788",
+   "source_id": "src_5bee39852cfc8fea",
+   "material_type": "paper"
+  },
+  "study_618bf32fcabd13cf": {
+   "id": "study_618bf32fcabd13cf",
+   "title": "Predicting Adverse Cardiac Events After Radiotherapy for Locally Advanced Non–Small Cell Lung Cancer",
+   "year": 2023,
+   "venue": "JACC: CardioOncology",
+   "doi": "10.1016/j.jaccao.2023.08.007",
+   "source_id": "src_618bf32fcabd13cf",
+   "material_type": "paper"
+  },
+  "study_03bcec1e2a62b900": {
+   "id": "study_03bcec1e2a62b900",
+   "title": "Risk Factors of Cardiotoxicity After Breast Cancer Radiation Therapy",
+   "year": 2025,
+   "venue": "Advances in Radiation Oncology",
+   "doi": "10.1016/j.adro.2025.101911",
+   "source_id": "src_03bcec1e2a62b900",
+   "material_type": "paper"
+  },
+  "study_a6d921f5006569a3": {
+   "id": "study_a6d921f5006569a3",
+   "title": "Novel risk score for predicting acute cardiovascular and cerebrovascular events after chest radiotherapy in patients with breast or lung cancer",
+   "year": 2026,
+   "venue": "European Journal of Preventive Cardiology",
+   "doi": "10.1093/eurjpc/zwae323",
+   "source_id": "src_a6d921f5006569a3",
+   "material_type": "paper"
+  },
+  "study_31e4bd997f4419ca": {
+   "id": "study_31e4bd997f4419ca",
+   "title": "Consolidation ICIs Alter cardiac subregion radiosensitivity in NSCLC patients treated with Chemo-Radiotherapy",
+   "year": 2026,
+   "venue": "Clinical and Translational Radiation Oncology",
+   "doi": "10.1016/j.ctro.2025.101069",
+   "source_id": "src_31e4bd997f4419ca",
+   "material_type": "paper"
+  },
+  "study_627b4f392599b83f": {
+   "id": "study_627b4f392599b83f",
+   "title": "Body composition’s effect on the bone–vascular axis of osteoporosis discovered in AI-based CT analysis of COPD patients",
+   "year": 2026,
+   "venue": "European Radiology",
+   "doi": "10.1007/s00330-026-12677-3",
+   "source_id": "src_627b4f392599b83f",
+   "material_type": "paper"
+  },
+  "study_25902980876ddc2e": {
+   "id": "study_25902980876ddc2e",
+   "title": "Exploring the prevalence and clinical impact of carotid plaque burden by Doppler ultrasound in lung cancer screening participants with limited coronary artery calcification",
+   "year": 2026,
+   "venue": "European Radiology",
+   "doi": "10.1007/s00330-026-12390-1",
+   "source_id": "src_25902980876ddc2e",
+   "material_type": "paper"
+  },
   "study_d7c21c0615186c73": {
    "id": "study_d7c21c0615186c73",
    "title": "인하대병원 데이터셋 검증",
@@ -2886,6 +4017,24 @@
    "doi": "10.1038/s41598-021-92172-5",
    "source_id": "src_9b9ae3143b1a8c76",
    "material_type": "paper"
+  },
+  "study_09d6040cd80e529d": {
+   "id": "study_09d6040cd80e529d",
+   "title": "A multicenter randomized controlled study to evaluate the efficacy of an artificial intelligence–based electrocardiography for the detection of atrial fibrillation in patients with suspected symptoms (DEEP-AF)",
+   "year": 2026,
+   "venue": "Heart Rhythm O2",
+   "doi": "10.1016/j.hroo.2026.07.009",
+   "source_id": "src_09d6040cd80e529d",
+   "material_type": "paper"
+  },
+  "study_0c3b8f76f1f6c0b4": {
+   "id": "study_0c3b8f76f1f6c0b4",
+   "title": "AI-enabled ECG risk predicts incident atrial fibrillation with incremental value of AI-estimated heart age: comparison with the CHARGE-AF model from the UK Biobank",
+   "year": 2026,
+   "venue": "Europace 28 (Supplement_1), EHRA 2026 (학회 초록)",
+   "doi": "10.1093/europace/euag105.1204",
+   "source_id": "src_0c3b8f76f1f6c0b4",
+   "material_type": "conference_abstract"
   },
   "study_a976adb6a5ddd7fd": {
    "id": "study_a976adb6a5ddd7fd",
@@ -2913,6 +4062,15 @@
    "doi": "10.1093/europace/euad122.614",
    "source_id": "src_6067b9bf31dc06a2",
    "material_type": "conference_abstract"
+  },
+  "study_b96bb06bc40528e5": {
+   "id": "study_b96bb06bc40528e5",
+   "title": "Prognostic Value of AI-Enabled Electrocardiography for All-Cause Mortality and Major Adverse Cardiovascular Events: Systematic Review and Meta-Analysis",
+   "year": 2026,
+   "venue": "Journal of Medical Internet Research",
+   "doi": "10.2196/105695",
+   "source_id": "src_b96bb06bc40528e5",
+   "material_type": "paper"
   },
   "study_a4022d5763b17f53": {
    "id": "study_a4022d5763b17f53",
@@ -2967,6 +4125,15 @@
    "doi": null,
    "source_id": "src_00a9c17c90970339",
    "material_type": "manufacturer_or_press"
+  },
+  "study_dc945c70443bc84e": {
+   "id": "study_dc945c70443bc84e",
+   "title": "Clinical impact of amyloid PET in memory clinic: A 2-year longitudinal real-world study in Taiwan",
+   "year": 2026,
+   "venue": "Alzheimer's & Dementia: Diagnosis, Assessment & Disease Monitoring",
+   "doi": "10.1002/dad2.70454",
+   "source_id": "src_dc945c70443bc84e",
+   "material_type": "paper"
   },
   "study_eff9274e5b43bf93": {
    "id": "study_eff9274e5b43bf93",
@@ -3121,6 +4288,15 @@
    "source_id": "src_db5e362c07cff127",
    "material_type": "background"
   },
+  "study_0f865600998aef2b": {
+   "id": "study_0f865600998aef2b",
+   "title": "Automated nigrosome-1 analysis using susceptibility map-weighted imaging for differentiating dementia with Lewy bodies from Alzheimer's disease",
+   "year": 2026,
+   "venue": "AJNR American Journal of Neuroradiology",
+   "doi": "10.3174/ajnr.a9741",
+   "source_id": "src_0f865600998aef2b",
+   "material_type": "paper"
+  },
   "study_6c672618b5d156c6": {
    "id": "study_6c672618b5d156c6",
    "title": "뇌동맥류 AI 확증 임상시험 (서울대병원·아주대병원)",
@@ -3165,6 +4341,15 @@
    "doi": "10.1038/s41598-024-61960-0",
    "source_id": "src_4c18ded819811158",
    "material_type": "paper"
+  },
+  "study_c7836e10749ff97a": {
+   "id": "study_c7836e10749ff97a",
+   "title": "Scalable frameworks for local evaluation of AI-enabled imaging devices using PACS-integrated large language models",
+   "year": 2026,
+   "venue": "medRxiv preprint (사전논문)",
+   "doi": "10.64898/2026.11.25.26368956",
+   "source_id": "src_c7836e10749ff97a",
+   "material_type": "other"
   },
   "study_3fb54e3286a07b6e": {
    "id": "study_3fb54e3286a07b6e",
@@ -3355,6 +4540,33 @@
    "source_id": "src_881629bc71e69b3a",
    "material_type": "paper"
   },
+  "study_221b161b2c00d5fa": {
+   "id": "study_221b161b2c00d5fa",
+   "title": "Deep Learning-Based Bone Age Assessment for Predicting Final Adult Height in Girls With Central Precocious Puberty",
+   "year": 2026,
+   "venue": "Korean Journal of Radiology",
+   "doi": "10.3348/kjr.2025.1221",
+   "source_id": "src_221b161b2c00d5fa",
+   "material_type": "paper"
+  },
+  "study_7028a07b9259dcdb": {
+   "id": "study_7028a07b9259dcdb",
+   "title": "Accuracy of predicted adult height using the Greulich-Pyle method and artificial intelligence medical device",
+   "year": 2023,
+   "venue": "Clinical and Experimental Pediatrics (편집인에게 보내는 글, 자료 포함)",
+   "doi": "10.3345/cep.2022.01116",
+   "source_id": "src_7028a07b9259dcdb",
+   "material_type": "paper"
+  },
+  "study_3b61fb5602246d35": {
+   "id": "study_3b61fb5602246d35",
+   "title": "Utilization of an Artificial Intelligence Program Using the Greulich-Pyle Method to Evaluate Bone Age in the Skeletal Maturation Stage",
+   "year": 2023,
+   "venue": "The Journal of the Korean Academy of Pediatric Dentistry",
+   "doi": "10.5933/jkapd.2023.50.1.89",
+   "source_id": "src_3b61fb5602246d35",
+   "material_type": "paper"
+  },
   "study_1f23fc6dc68a9efb": {
    "id": "study_1f23fc6dc68a9efb",
    "title": "Enhancing Medical Students' Disease Detection Skills: Leveraging Artificial Intelligence Software for Diagnosing Developmental Dysplasia Using Ultrasound Imaging",
@@ -3443,6 +4655,15 @@
    "venue": "PLOS ONE",
    "doi": "10.1371/journal.pone.0222809",
    "source_id": "src_5119743dbdc07f71",
+   "material_type": "paper"
+  },
+  "study_d84bf80b47a4eaa1": {
+   "id": "study_d84bf80b47a4eaa1",
+   "title": "Development and External Validation of a Deep Learning Algorithm for Prognostication of Cardiovascular Outcomes",
+   "year": 2020,
+   "venue": "Korean Circulation Journal",
+   "doi": "10.4070/kcj.2019.0105",
+   "source_id": "src_d84bf80b47a4eaa1",
    "material_type": "paper"
   }
  },
@@ -3566,6 +4787,162 @@
    "limitations": "본문에 AVIEW LCS 46.11로 적혀 있음. 기준은 같은 AI가 얇은 CT에서 찾은 결절이며, 코어라인소프트가 연구비 지원. 국내 허가에서 결절 검출은 AVIEW LungCAD가 맡으므로 AVIEW LCS 자체의 성능이 아님. 조영증강 CT를 쓴 소규모 연구이며 10mm 미만 결절만 분석.",
    "conflicts": null,
    "source_id": "src_cb9d85361edc8604"
+  },
+  "study_link_e1a01695d9c3b794": {
+   "id": "study_link_e1a01695d9c3b794",
+   "product_id": "256",
+   "study_id": "study_cd6598c6f8c148cf",
+   "result": "컴퓨터 보조 진단 체계(이후 영상의학과 검토 없이 사용)에서 환자당 검출 결절 수와 고형 결절 수가 기존 판독보다 많았음(둘 다 P<0.0001). 암으로 진단된 환자 비율은 11%(102명) 대 7%(20명)(P=0.0345), 결절 비율은 15%(154개) 대 8%(17개)(P=0.0035)로 보고됨.",
+   "sample": "기존 판독 301명(결절 226개), 컴퓨터 보조 판독 944명(결절 1,048개)",
+   "condition": "후향적 비교(서로 다른 환자군) · 민간 기관 3곳 · 독립 연구팀",
+   "version": "버전 미기재",
+   "limitations": "두 군이 같은 환자가 아니어서 환자 구성 차이가 결과에 섞였을 수 있고, 민감도·특이도 같은 짝 비교 지표가 없음. 암 확진 기준과 위양성 부담 서술이 제한적임. [원문 확인 2027-01-01]",
+   "conflicts": "이해관계 없음으로 기재, 외부 연구비 없음으로 기재",
+   "source_id": "src_cd6598c6f8c148cf"
+  },
+  "study_link_14cceaa5876add61": {
+   "id": "study_link_14cceaa5876add61",
+   "product_id": "256",
+   "study_id": "study_50bf50fe97a8f71e",
+   "result": "소프트웨어 반자동 분할로 잰 부피 증가 25% 이상 기준은 지름 증가 1.5mm 초과 기준보다 폐암 진단 민감도가 높고(69.2% 대 42.3%, p=0.023) 특이도는 낮았음(82.0% 대 96.6%, p=0.002). 영상의학과 의사의 주관적 판단은 민감도 53.9%(p=0.289), 특이도 98.9%(p=0.002)였음. 부피 배가 시간(VDT, volume doubling time) 600일 기준의 민감도는 61.5%, 특이도는 87.6%였음.",
+   "sample": "결절 115개(115명, 고형 93·부분고형 22)",
+   "condition": "후향적 · 검진 저선량 CT 추적 자료 · 제조사 기술 지원",
+   "version": "버전 미기재",
+   "limitations": "결절 115개의 소규모 자료이고 측정자는 영상의학과 의사 1명임. 제품 자체 정확도가 아니라 성장 판정 기준을 비교한 연구임. [원문 확인 2027-01-01]",
+   "conflicts": "코어라인소프트가 기술 지원(연구 설계·분석에는 관여하지 않았다고 기재). 저자 일부가 코어라인소프트 연구비 수령(본 연구와 무관으로 기재)",
+   "source_id": "src_50bf50fe97a8f71e"
+  },
+  "study_link_323a3e27083ae4e6": {
+   "id": "study_link_323a3e27083ae4e6",
+   "product_id": "256",
+   "study_id": "study_62ff73a98271d659",
+   "result": "모든 촬영 조건에서 검출 민감도는 최소 83%, 정밀도는 최소 91%였음. 재구성 방식과 선량은 검출과 유의한 관련이 없었고 결절 지름은 유의한 관련이 있었음(p<0.0001). 6mm 초과 결절의 부피 측정값은 선량·재구성과 무관하게 실측 부피의 10% 이내였고, 결절 지름과 형태가 부피 정확도를 좌우했음(p<0.001).",
+   "sample": "팬텀 1종(결절 지름 6종 4~9mm × 형태 3종, 선량 3단계)",
+   "condition": "팬텀 실험(3D 프린팅 결절, 마이크로 CT 실측값 기준) · 독립 연구팀(벨기에)",
+   "version": "AVIEW LCS+(버전 미기재)",
+   "limitations": "고형 결절만 넣은 팬텀 연구라 간유리 결절과 실제 환자 영상에는 그대로 적용하기 어려움. 초록만 확인했고 6mm 이하 결절의 오차 크기는 초록에 수치가 없음. [초록만 확인 2027-01-01]",
+   "conflicts": null,
+   "source_id": "src_62ff73a98271d659"
+  },
+  "study_link_29021f34719eada2": {
+   "id": "study_link_29021f34719eada2",
+   "product_id": "256",
+   "study_id": "study_bfeed5913159c2f9",
+   "result": "포함된 11개 연구 모두 비뚤림 위험이 높다고 평가됨. 보조 없는 판독과 비교해 인공지능 보조 판독은 조치가 필요한 결절 검출·분류 민감도가 5~20%, 악성 결절은 3~15% 높았고 특이도는 각각 3~7%, 6~8% 낮았음(원문 표기 그대로의 증감 폭). 암 유병률 0.5% 가정 시 검진 100만 명당 암 150~750건을 더 찾지만 암이 없는 59,700~79,600명이 불필요한 CT 추적을 받는 것으로 추정됨.",
+   "sample": "11개 연구, 19,770명(소프트웨어 6종)",
+   "condition": "체계적 문헌고찰(서술적 종합) · 독립 연구팀(영국 Warwick Evidence, 국립보건연구원 지원)",
+   "version": "버전 미기재",
+   "limitations": "이미 등록된 영국 국립보건연구원 보건의료기술평가 보고서(doi:10.3310/jytw8921)의 학술지 판이라 내용이 겹침. 제품별 수치가 아니라 여러 제품을 묶은 범위 값임. [원문 확인 2027-01-01]",
+   "conflicts": "저자 전원 또는 일부가 영국 국립보건연구원(NIHR) 지원. 제조사 관여 기재 없음",
+   "source_id": "src_bfeed5913159c2f9"
+  },
+  "study_link_3247730e8c582651": {
+   "id": "study_link_3247730e8c582651",
+   "product_id": "256",
+   "study_id": "study_890e0e53d8339b4e",
+   "result": "소프트웨어 A(Syngo.via VB30A, 판독자 1)와 소프트웨어 B(AVIEW v1.1.39.14, 판독자 2)의 부피 기준 분류 일치도는 κ 0.88(95% 신뢰구간 0.83~0.93)이었음. 합의 판독 기준으로 A는 오분류 12건(양성 오분류 11, 음성 오분류 1), B는 5건(양성 오분류 2, 음성 오분류 3)이었고 음성 예측도는 99.6%와 98.9%였음. 불일치 17건 중 11건은 판독자의 결절 선택·유형 분류 차이, 6건은 소프트웨어 부피값 차이였음.",
+   "sample": "300명",
+   "condition": "후향적 · 검진 기저 저선량 CT(NELCIN-B3, 네덜란드·중국 공동 검진 코호트) · 소프트웨어 2종 비교 · 제조사 소속 공저자 포함",
+   "version": "버전 미기재",
+   "limitations": "소프트웨어마다 판독자가 달라 소프트웨어 차이와 판독자 차이를 완전히 나눌 수 없음. 300명 단일 코호트이고 초록만 확인함. [초록만 확인 2027-01-01]",
+   "conflicts": "공저자 Yu D, Yi J가 코어라인소프트 소속",
+   "source_id": "src_890e0e53d8339b4e"
+  },
+  "study_link_36ad28bd4978b47c": {
+   "id": "study_link_36ad28bd4978b47c",
+   "product_id": "256",
+   "study_id": "study_65e2b1437d056d03",
+   "result": "초청자의 76.1%가 참여했고 모든 저선량 CT를 이 소프트웨어로 판독함. Lung-RADS v2022 범주 4 결절이 1.4%(14명, 흡연자 6명·비흡연자 8명)에서 확인됨. 새로 확인된 의미 있는 부수 소견은 25.9%였고(폐·종격동 5.1%, 심혈관 18.7%, 기타 2.1%), 참가자의 17.6%가 전문의에게 의뢰됨.",
+   "sample": "1,014명",
+   "condition": "전향적 시범사업 · 가정의학 센터 3곳 · 독립 연구팀(리투아니아)",
+   "version": "버전 미기재",
+   "limitations": "제품은 판독 도구로만 쓰였고 인공지능 결과와 판독자 판정을 비교한 자료가 없음. 추적 기간이 짧아 확진 암 수와 위양성 부담을 평가하기 어려움. [원문 확인 2027-01-01]",
+   "conflicts": "이해관계 없음으로 기재. 유럽연합 기금과 리투아니아 국가 예산 지원",
+   "source_id": "src_65e2b1437d056d03"
+  },
+  "study_link_15cb9c959e80f145": {
+   "id": "study_link_15cb9c959e80f145",
+   "product_id": "256",
+   "study_id": "study_8ccc88fded773459",
+   "result": "폐 전이 음성으로 판독된 복부골반 CT에서 놓친 폐 기저부 전이를 찾는 AUC는 0.911이었음. 환자 단위 민감도는 69.2~92.3%, 병변 단위 민감도는 46.2~92.3%였고 위양성률은 5.8~27.6%였음. 영상의학과 의사가 결과를 검토하면 민감도는 그대로이고 위양성률이 2.4~12.6%로 줄었음(모두 P<0.001).",
+   "sample": "878명(놓친 폐 기저부 전이 13명, 1.5%)",
+   "condition": "후향적 · 단일 기관 · 제조사 직원 공저 · 상용 제품을 바탕으로 조정한 모델",
+   "version": "AVIEW Lung Nodule CAD 기반 모델(버전 미기재)",
+   "limitations": "놓친 전이가 13명뿐이라 민감도 추정의 폭이 넓음. 허가 제품 그대로가 아니라 복부 CT에 맞춰 조정한 모델이어서 상용 제품 성능으로 바로 옮기기 어려움. [원문 확인 2027-01-01]",
+   "conflicts": "Yi J, Choi B가 코어라인소프트 직원. Hwang EJ, Park CM이 코어라인소프트 연구비 수령, Park CM은 스톡옵션 보유. 중소벤처기업부 기술개발사업 지원",
+   "source_id": "src_8ccc88fded773459"
+  },
+  "study_link_7ff8fb0f207b9cab": {
+   "id": "study_link_7ff8fb0f207b9cab",
+   "product_id": "256",
+   "study_id": "study_04707c25aa7a5cd6",
+   "result": "스캔 단위로 위험 우세 결절 유무를 맞힌 민감도는 중간 연부 커널(D45f/1mm) 77.5%, 선명 커널(B80f/1mm) 31.5%였음(p<0.0001). 기준 판독의 위험 우세 결절 검출률은 87.4% 대 82.0%로 유의차 없었으나(p=0.26), 결절 유형 분류 일치는 87.7%(50/57) 대 17.7%(11/62)로 크게 달랐음(p<0.0001). 두께·간격 변화(1mm 대 2mm)는 유의한 영향이 없었음(p>0.05).",
+   "sample": "300명(기준 판독상 위험 우세 결절 111명)",
+   "condition": "후향적 · 검진 기저 저선량 CT(NELCIN-B3) · 재구성 조건 4종 비교 · 제조사 소속 공저자 포함",
+   "version": "v1.1.39.14",
+   "limitations": "선명 커널에서는 유형 분류 일치가 17.7%까지 떨어져 도입 기관의 재구성 조건 확인이 필요함. 단일 코호트 300명이고 기준은 영상의학과 의사 2명의 합의 판독임. [원문 확인 2027-01-01]",
+   "conflicts": "공저자 Yu D, Yi J가 코어라인소프트 소속(자료 분석·관리에 관여하지 않았다고 기재). 네덜란드 왕립과학원 지원",
+   "source_id": "src_04707c25aa7a5cd6"
+  },
+  "study_link_8337e3a66ef37fd7": {
+   "id": "study_link_8337e3a66ef37fd7",
+   "product_id": "256",
+   "study_id": "study_af43c7ab92d77429",
+   "result": "경부 CT에 보인 폐암 123명 중 80명(65.0%)이 원래 판독문에 기술되지 않았음. 이 80건에 제품을 사후 적용하니 41건(51.3%)을 검출했고 영상·병변 특성에 따른 유의한 차이는 없었음. 놓친 경우 병리 확진까지의 기간이 길었고(중앙값 27.5개월 대 0개월, P<0.001) 병기 진행이 더 잦았음(47.5% 대 11.6%, P<0.001).",
+   "sample": "경부 CT에 보인 폐암 123명(선별 81,794명), 이 중 판독문에 없던 80명",
+   "condition": "후향적 · 단일 3차 병원 · 독립 연구팀 · 놓친 증례에 인공지능 사후 적용",
+   "version": "버전 미기재",
+   "limitations": "놓친 증례에만 적용해 위양성률과 특이도를 알 수 없음. 폐 전체가 찍히지 않는 경부 CT는 허가된 사용 범위 밖의 영상임. [원문 확인 2027-01-01]",
+   "conflicts": "이해관계 없음으로 기재, 연구비 없음",
+   "source_id": "src_af43c7ab92d77429"
+  },
+  "study_link_f54d01f99b7dfb98": {
+   "id": "study_link_f54d01f99b7dfb98",
+   "product_id": "256",
+   "study_id": "study_65f5ff29d3e00d42",
+   "result": "고형 결절에서 잡음 제거 후 일반 선량 CT 대비 지름 차이는 2.05%에서 1.44~1.52%로, 부피 차이는 5.95%에서 4.43~4.70%로 줄었음. 부분고형·간유리 결절은 잡음 제거 전 지름 15.41%, 부피 40.16% 차이였고 제거 후 7.54~15.94%, 17.54~29.29%였음. 고형 결절의 Lung-RADS 분류 정확도는 높아졌으나 부분고형·간유리 결절은 잡음과 잡음 제거에 따른 치우침의 영향을 계속 받았음.",
+   "sample": "대상 확인 필요",
+   "condition": "공개 자료(저선량 CT·투영 자료 모음) 기반 기술 평가 · 독립 연구팀(대만) · 제품은 결절 특성 측정 도구로 사용",
+   "version": "버전 미기재",
+   "limitations": "평가 대상은 잡음 제거 기법이고 제품은 측정 도구로 쓰였음. 저선량에서 부분고형·간유리 결절 부피가 40%까지 달라진 점은 측정 한계로 볼 수 있음. [원문 확인 2027-01-01]",
+   "conflicts": "이해관계 없음으로 기재. 가오슝의과대학 연구재단·대만 국가과학기술위원회 지원",
+   "source_id": "src_65f5ff29d3e00d42"
+  },
+  "study_link_b15fbcbf38499491": {
+   "id": "study_link_b15fbcbf38499491",
+   "product_id": "256",
+   "study_id": "study_9fc85babd3cbf638",
+   "result": "폐암 검출률은 영상의학과 의사(판독문 기준) 76.2%, 인공지능 77.4%로 비슷했고(P=0.551), 둘을 합치면 90.4%로 의사 단독보다 높았음(P<0.001). 인공지능은 작고 말초에 있는 부분고형 병변에서 검출률이 더 높았고(모두 P<0.001) 제한 병기 폐암 검출도 높았음(80.3% 대 74.7%, P=0.006). 의사가 놓친 증례의 94.2%에서 100일 넘는 진단 지연이 있었고 인공지능은 이 지연 증례의 58.5%를 찾아냈음.",
+   "sample": "심장 CT 652건(581명)",
+   "condition": "후향적 · 다기관 · 독립 연구팀 · 이후 폐암으로 진단된 환자의 심장 CT",
+   "version": "버전 미기재",
+   "limitations": "폐암으로 확진된 환자만 모아 위양성과 특이도를 평가하지 못했음. 폐 일부만 찍히는 심장 CT는 허가된 사용 범위 밖의 영상임. [원문 확인 2027-01-01]",
+   "conflicts": "이해관계 없음으로 기재. 연세대학교 의과대학 교수 연구비 지원",
+   "source_id": "src_9fc85babd3cbf638"
+  },
+  "study_link_c6c14cead2c7e221": {
+   "id": "study_link_c6c14cead2c7e221",
+   "product_id": "256",
+   "study_id": "study_cd7aa0ed0748c5a6",
+   "result": "결절 위치는 AI-I(Siemens AI-Rad Companion)과 AI-II(Aview LCS) 모두 판독문과 κ 0.95로 일치했고 결절 유형은 κ 0.46이었음. 크기의 급내상관계수(ICC, intraclass correlation coefficient)는 AI-I 0.93, AI-II 0.89였음. 악성 예측 AUC는 AI-II 0.77(95% 신뢰구간 0.72~0.81), AI-III(Optellum Virtual Nodule Clinic) 0.89(0.85~0.92)였고, AI-II는 양성 예측도(65.57% 대 87.20%)와 정확도(72.1% 대 82%)가 유의하게 낮았음(둘 다 p<0.001).",
+   "sample": "374명(대상 코호트 1,138명 중 선정)",
+   "condition": "후향적 · 제품 3종 비교 · 독립 연구팀 · 우연히 발견된 결절(병리 또는 2년 이상 추적으로 확정)",
+   "version": "v1.1.46.11-win",
+   "limitations": "악성 예측 비교에서 불리한 결과임. 결절이 있는 환자만 포함했고 기준은 판독문이어서 검출 민감도·위양성 평가는 제한적임. [원문 확인 2027-01-01]",
+   "conflicts": "상업적·재정적 이해관계 없음으로 기재",
+   "source_id": "src_cd7aa0ed0748c5a6"
+  },
+  "study_link_90a26a0840965fea": {
+   "id": "study_link_90a26a0840965fea",
+   "product_id": "256",
+   "study_id": "study_f847f779cfea5fde",
+   "result": "2012년부터 2024년 11월까지 95개 연구가 포함됐고 이 가운데 코어라인소프트 제품 연구는 6편(6.1%)으로 Siemens 20편, InferVision 16편, MeVis 16편, Optellum 11편보다 적었음. 초기(2012~2017년)에는 기술 효능·진단 정확도 단계 연구가 83.3%였고, 환자 결과·비용효과 단계 연구는 여전히 적었음. 모든 연구가 한 영역 이상에서 비뚤림 위험이 높았고 약 3분의 2에 제조사 연구비 또는 공저가 있었음.",
+   "sample": "95개 연구(코어라인소프트 제품 연구 6편)",
+   "condition": "체계적 문헌고찰(PRISMA) · 독립 연구팀(네덜란드) · CE 인증 또는 FDA 허가 제품 대상",
+   "version": null,
+   "limitations": "제품별 성능 수치를 합친 분석이 아니라 근거의 양과 단계를 분류한 검토임. 검색 기간이 2024년 11월까지라 이후 논문은 빠져 있음. [원문 확인 2027-01-01]",
+   "conflicts": "저자 일부가 다른 기관·기업 연구비 보고. 연구비 없음으로 기재",
+   "source_id": "src_f847f779cfea5fde"
   },
   "study_link_10d84c209abce536": {
    "id": "study_link_10d84c209abce536",
@@ -4443,6 +5820,366 @@
    "conflicts": null,
    "source_id": "src_d9c8ab7e31b9eee5"
   },
+  "study_link_8a88e2138d041fb5": {
+   "id": "study_link_8a88e2138d041fb5",
+   "product_id": "768",
+   "study_id": "study_6b3395717ad12801",
+   "result": "미생물학적 기준 대비 Insight CXR의 AUROC (area under the receiver operating characteristic curve, 수신자 조작 특성 곡선 아래 면적)는 지역사회 선별 0.84(95% CI 0.82–0.86), 의료기관 선별 0.86(0.84–0.88)으로 8개 제품 중 가장 높은 값으로 보고됨. 민감도 90% 고정 시 제품 전체의 특이도는 지역사회 26–56%, 의료기관 30–49%에 그침.",
+   "sample": "지역사회 선별 1,663건 · 의료기관 선별 2,252건 (전 제품 공통 분석은 1,656건 · 2,195건)",
+   "condition": "후향적 · 다국가 영상 자료(지역사회 선별·의료기관 선별 2종) · 독립 연구팀(WHO 공모 제품 8종 동일 조건 비교)",
+   "version": "v3.1.5.3",
+   "limitations": "결핵 선별 용도(TB 점수)에 한정된 평가이며 흉부 이상 소견 10종 검출 성능과는 별개임. 민감도 90%에서 특이도가 낮아 현장별 기준값 설정이 필요함. [원문 확인 2027-01-01]",
+   "conflicts": "저자 1명이 경쟁 제품 제조사(Delft Imaging) 현 소속. 루닛 소속 저자 없음",
+   "source_id": "src_6b3395717ad12801"
+  },
+  "study_link_0051386cda038bdd": {
+   "id": "study_link_0051386cda038bdd",
+   "product_id": "768",
+   "study_id": "study_2eeb4a3e3b8dabf9",
+   "result": "2주 이상 기침으로 외래를 찾은 성인에서 민감도 90% 기준 특이도는 제품별 30.9–73.5% 범위였음. CAD4TB가 73.5%(95% CI 71.9–75.1)로 가장 높았고, qXR과 INSIGHT CXR도 목표 특이도 70%를 달성함. 국가·하위집단별 편차가 있었고 HIV 감염인, 50세 이상, 결핵 과거력자에서는 집단별 기준값으로도 개선되지 않음.",
+   "sample": "3,901명",
+   "condition": "전향 등록 코호트의 단면 진단정확도 분석 · 7개국 다기관 · 독립 연구팀(R2D2 TB Network, FIND가 소프트웨어 구동)",
+   "version": "v3.1.4.1",
+   "limitations": "학술지판은 초록만 확인했고 제품별 세부 수치는 본문 확인이 필요함. 결핵 분류 용도에 한정된 결과임. [초록만 확인 2027-01-01]",
+   "conflicts": "CAD 소프트웨어는 모든 제조사가 FIND에 무상 제공. 제조사는 설계·분석·출판에 관여하지 않았다고 기재",
+   "source_id": "src_2eeb4a3e3b8dabf9"
+  },
+  "study_link_f98ea4243351c36f": {
+   "id": "study_link_f98ea4243351c36f",
+   "product_id": "768",
+   "study_id": "study_34e97e62c684557c",
+   "result": "Xpert MTB/RIF 기준 AUROC (area under the receiver operating characteristic curve, 수신자 조작 특성 곡선 아래 면적)는 qXR 90.81%, CAD4TB 90.34%, Lunit INSIGHT CXR 88.61%(95% CI 88.03–89.20), InferRead DR 84.90%, JF CXR-1 84.89%였음. 민감도 90%에서 WHO 목표 특이도 70%를 충족한 제품은 qXR과 CAD4TB뿐이었고 Lunit은 충족하지 못함. 5개 제품 모두 영상의학과 의사 3인보다 유의하게 높은 성능을 보였고, 민감도 90% 이상을 유지하면서 Xpert 검사를 50% 줄일 수 있었음.",
+   "sample": "23,954명",
+   "condition": "후향적 진단정확도 평가(연속 등록 자료) · 방글라데시 다카 결핵 선별센터 3곳 · 독립 연구팀(Stop TB Partnership)",
+   "version": "v4.9.0",
+   "limitations": "60세 초과와 결핵 과거력자에서 모든 제품의 성능이 낮아짐. [초록만 확인 2027-01-01]",
+   "conflicts": "이해상충 없음으로 신고. 연구비는 캐나다 정부",
+   "source_id": "src_34e97e62c684557c"
+  },
+  "study_link_fc92edc0a7257ee0": {
+   "id": "study_link_fc92edc0a7257ee0",
+   "product_id": "768",
+   "study_id": "study_d85e8431e04594e1",
+   "result": "사람 단독 판독의 평균 민감도 79.0%·특이도 84.8% 대비, CAD 단독(기준값 33)은 민감도 91.4%(aIRR 1.16, p=0.002)로 높았으나 특이도는 81.9%(aIRR 0.96, p<0.001)로 낮았음. 순차 판독은 민감도 78.8%로 비슷하면서 특이도 90.3%, 사람 판독량 67.5% 감소를 보였고, CAD 보조 판독의 민감도 상승(82.9%)은 유의하지 않았음(p=0.057).",
+   "sample": "흉부 X선 1,466건 (결핵 58건, 4.0%)",
+   "condition": "후향적 비교 평가 · 판독자 10인 2회 판독(세척 기간 6주) + 판독 방식 5종 모의 · 독립 연구팀(Friends for International TB Relief 등)",
+   "version": "v3.1.4.4",
+   "limitations": "CAD 기준값을 같은 자료에서 정해 성능이 낙관적으로 추정될 수 있음. 영상은 루닛에 보내 처리한 결과를 돌려받는 방식이었음. CAD 보조 판독에서 판독자 간 편차가 컸음. [원문 확인 2027-01-01]",
+   "conflicts": "루닛 소속 저자 없음. 영상 처리를 루닛이 수행. 연구비는 USAID·Stop TB Partnership TB REACH",
+   "source_id": "src_d85e8431e04594e1"
+  },
+  "study_link_67d92165a6fe7241": {
+   "id": "study_link_67d92165a6fe7241",
+   "product_id": "768",
+   "study_id": "study_bbb86c3957f80d97",
+   "result": "유병 결핵 검출 AUROC (area under the receiver operating characteristic curve, 수신자 조작 특성 곡선 아래 면적)는 CAD4TB v7.0 0.87(0.77–0.96), qXR v3.0.0 0.88(0.79–0.97), Lunit INSIGHT 0.91(0.83–0.99)이었음. 반면 기저 CAD 점수로 이후 발생 결핵을 가려내는 AUROC는 0.60–0.65로 낮았음. 권고 기준값 이상이면서 통상 객담 검사 음성이던 사람의 30% 이상이 강화 객담 검사 또는 추적에서 결핵으로 진단됨.",
+   "sample": "483명 (유병 결핵 23명, 발생 결핵 38명)",
+   "condition": "전향적 코호트 · 남아프리카공화국 리팜피신 내성 결핵 가구 접촉자 · 독립 연구팀 · 추적 중앙값 4.6년",
+   "version": "v3.1.4.111",
+   "limitations": "유병 결핵 23명으로 신뢰구간이 넓고 제품 간 차이는 통계적으로 구분되지 않음. 같은 연구의 사전공개본(medRxiv 10.1101/2024.06.30.24309731)이 있음. [원문 확인 2027-01-01]",
+   "conflicts": null,
+   "source_id": "src_bbb86c3957f80d97"
+  },
+  "study_link_814bf24331196739": {
+   "id": "study_link_814bf24331196739",
+   "product_id": "768",
+   "study_id": "study_3a3a8ba5d8d9306d",
+   "result": "기저 PET-CT (positron emission tomography–computed tomography, 양전자 방출 단층촬영-컴퓨터 단층촬영) 분류를 기준으로 할 때 세균학적 확진 결핵에 대한 흉부 X선 CAD (computer-aided detection, 컴퓨터 보조 검출) 3종(CAD4TB v7.0, qXR v3.0.0, Lunit)의 AUROC (area under the receiver operating characteristic curve, 수신자 조작 특성 곡선 아래 면적)는 0.86(95% CI 0.72–0.99)–0.89(0.75–1.00) 범위였음. 제품별 값은 초록에 구분되어 있지 않음.",
+   "sample": "250명 (1,107인년 추적)",
+   "condition": "전향적 종단 코호트 · 남아프리카공화국 케이프타운 · 무증상 HIV 음성 접촉자 · 독립 연구팀",
+   "version": "v3.1.4.111",
+   "limitations": "주된 목적은 무증상 결핵의 자연 경과이며 CAD는 부차 분석임. 결핵 진단 18명으로 표본이 작고, Lunit 단독 수치는 본문 표 확인이 필요함. [원문 확인 2027-01-01]",
+   "conflicts": "이해상충 없음으로 신고",
+   "source_id": "src_3a3a8ba5d8d9306d"
+  },
+  "study_link_4e945defb370b2f0": {
+   "id": "study_link_4e945defb370b2f0",
+   "product_id": "768",
+   "study_id": "study_ffcf81253dd6b500",
+   "result": "초경량 휴대형 X선(Fujifilm FDR Xair)과 LunitTB 판독 조합의 AUROC (area under the receiver operating characteristic curve, 수신자 조작 특성 곡선 아래 면적)는 0.89(95% CI 0.86–0.93)였음. 결핵 증상이 있는 사람에서는 0.93(0.90–0.97), 증상이 없는 사람에서는 0.87(0.81–0.92)로 유의하게 낮았음(p=0.033).",
+   "sample": "3,399명 (결핵 139명, 4.1%)",
+   "condition": "전향적 능동 환자 발견 자료 기반 진단정확도 연구 · 브라질 교도소 1곳 · 독립 연구팀",
+   "version": "v3.1.5.1",
+   "limitations": "논문은 제품을 'LunitTB'로 부르며 Lunit INSIGHT CXR의 결핵 점수로 보이나 제품명 대응은 확인이 필요함. 교도소 남성 집단으로 일반 인구에 그대로 적용하기 어려움. [원문 확인 2027-01-01]",
+   "conflicts": "이해상충 없음으로 신고. 연구비는 미국 국립알레르기·감염병연구소(NIAID)",
+   "source_id": "src_ffcf81253dd6b500"
+  },
+  "study_link_9c75ba237dfd9b70": {
+   "id": "study_link_9c75ba237dfd9b70",
+   "product_id": "768",
+   "study_id": "study_57a1dfaedad8883c",
+   "result": "전원 개별 Xpert 검사는 288명 중 82.9%(239명)를 찾고 카트리지 3,998개를 썼음. LunitTB 점수 20–80은 혼합(pooling) 검사, 80 초과는 개별 검사로 한 혼합 전략은 78.8%(227명)를 찾으면서 카트리지를 70.0% 적게 썼음.",
+   "sample": "3,998명 (결핵 288명, 7.2%)",
+   "condition": "전향 수집 자료 기반 모의 연구 · 브라질 남성 교도소 2곳 · 독립 연구팀",
+   "version": "v3.1.5.1",
+   "limitations": "모의 분석이며 일부 환자(약 4%포인트)를 놓치는 대가가 있음. 결핵 유병률이 매우 높은 교도소 환경에 한정됨. 제품 표기는 'LunitTB'임. [원문 확인 2027-01-01]",
+   "conflicts": null,
+   "source_id": "src_57a1dfaedad8883c"
+  },
+  "study_link_7316d1f3eb05540e": {
+   "id": "study_link_7316d1f3eb05540e",
+   "product_id": "768",
+   "study_id": "study_f22b085f22585ee4",
+   "result": "미생물학적 기준 대비 통합 AUROC (area under the receiver operating characteristic curve, 수신자 조작 특성 곡선 아래 면적)는 Lunit 83.3(95% CI 78.4–87.2), CAD4TB v6 76.4(72.1–80.3), qXR v2 76.4(72.1–80.3, 원문 표기 그대로)였음. 전문 영상의학과 의사와 같은 민감도(94.0%)에서 특이도는 Lunit 41.0%(30.1–53.0)로 의사(45.6%)보다 낮았고, 세 제품과 의사 모두 선별 목표(민감도 90%·특이도 70%)를 충족하지 못함.",
+   "sample": "2,756명 (미생물 검사 결과 보유 1,753명)",
+   "condition": "개별 참가자 자료 메타분석 · 6개 원천 연구 · FIND 주도(독립)",
+   "version": "v4.9.0",
+   "limitations": "동료 심사 전 사전공개본이며 이후 정식 출판 여부를 확인하지 못함. 원천 연구 간 성능 편차가 큼. 초록만 확인함. [초록만 확인 2027-01-01]",
+   "conflicts": null,
+   "source_id": "src_f22b085f22585ee4"
+  },
+  "study_link_b2c325f63aa9520f": {
+   "id": "study_link_b2c325f63aa9520f",
+   "product_id": "768",
+   "study_id": "study_0f57123472564da7",
+   "result": "주 평가 제품은 qXR v3(성인 AUROC (area under the receiver operating characteristic curve, 수신자 조작 특성 곡선 아래 면적) 0.88, 소아 0.95)였음. 함께 평가한 6개 제품 중 CAD4TB, Insight CXR, DrAid, Genki는 성인 AUROC 0.80 이상, 소아(6–16세) 0.90 이상이었고, InferRead DR Chest와 Radify Chest는 이보다 낮았음. Insight CXR 단독 수치는 초록에 없음.",
+   "sample": "성인 1,245명 (결핵 315명) · 소아 159명 (결핵 39명)",
+   "condition": "후향적 환자-대조군 + 전향적 단면 연구 결합 · 인도 델리 1차 의료기관 · 독립 연구팀",
+   "version": null,
+   "limitations": "동료 심사 전 사전공개본이고 초록만 확인함. Insight CXR의 버전과 제품별 수치는 본문 확인이 필요함. [초록만 확인 2027-01-01]",
+   "conflicts": null,
+   "source_id": "src_0f57123472564da7"
+  },
+  "study_link_63a6f70e8758f226": {
+   "id": "study_link_63a6f70e8758f226",
+   "product_id": "768",
+   "study_id": "study_7da91843d4b736b7",
+   "result": "미생물학적 기준 대비 통합 추정치는 Lunit INSIGHT CXR v3.1 민감도 0.853(95% CI 0.787–0.901)·특이도 0.646(0.627–0.665), qXR v2 민감도 0.944·특이도 0.692, CAD4TB v3.07 민감도 0.917·특이도 0.371이었음. 진단 오즈비는 qXR 3.63, Lunit 2.37, CAD4TB 1.91 순이었음(원문 표기값).",
+   "sample": "포함 연구 10편 중 8편 메타분석",
+   "condition": "신속 문헌고찰 + 메타분석 · 독립 연구팀(호주)",
+   "version": "v3.1",
+   "limitations": "포함 연구 수가 적고 결핵 저부담 환경 자료가 부족함. 초록만 확인함. [초록만 확인 2027-01-01]",
+   "conflicts": "이해상충 없음으로 신고",
+   "source_id": "src_7da91843d4b736b7"
+  },
+  "study_link_48d0d6f520a6b984": {
+   "id": "study_link_48d0d6f520a6b984",
+   "product_id": "768",
+   "study_id": "study_6ac3cf2577ed8378",
+   "result": "객담 배양 양성 결핵을 예측하는 다요소 모델에서 영상의학과 판독 대신 DLAD (deep learning-based automated detection algorithm, 딥러닝 기반 자동 검출 알고리즘)의 결핵 선별 점수를 넣었을 때 성능이 개선됨. 최적 모델의 AUROC (area under the receiver operating characteristic curve, 수신자 조작 특성 곡선 아래 면적)는 0.924(95% CI 0.871–0.976), 정밀도-재현율 곡선 아래 면적은 0.403(0.195–0.580)이었고, 민감도 90% 고정 시 특이도 81.4%였음.",
+   "sample": "대상 확인 필요",
+   "condition": "후향적 관찰 연구 · 국내 권역응급의료센터 단일기관 · 18세 이상 연속 환자",
+   "version": "v3.1.5.0",
+   "limitations": "논문은 이 결핵 점수 기능이 당시 상용화 전이라고 적고 있어 현재 제품의 기능과 같은지 확인이 필요함. 단일기관 후향 연구이고 정밀도-재현율 면적은 낮음. [원문 확인 2027-01-01]",
+   "conflicts": "이해상충 없음으로 신고",
+   "source_id": "src_6ac3cf2577ed8378"
+  },
+  "study_link_d8cfdf7b2d58079d": {
+   "id": "study_link_d8cfdf7b2d58079d",
+   "product_id": "768",
+   "study_id": "study_f05f9e28958eb508",
+   "result": "조치가 필요한 이상 소견 검출에서 AI의 AUROC (area under the curve, 곡선 아래 면적)는 0.958, 민감도 90.7%, 특이도 91.2%였음. 영상의학과 의사보다 민감도·F1 점수가 높고 검출 수율이 가장 높았으나(30.2%, p≤0.02), 잘못된 의뢰 비율은 5.8%로 의사 1인(1.7%)보다 높았음.",
+   "sample": "582건 (조치 필요 194건 · 정상 대조 388건)",
+   "condition": "후향적 환자-대조군 연구 · 국내 단일 대학병원 · 흉부 영상의학과 의사 3인 비교",
+   "version": "CXR3 v3.1.3.5",
+   "limitations": "양성 사례를 골라 모은 환자-대조군 설계여서 실제 유병률에서의 성능과 다를 수 있음. 저자에 루닛 소속이 포함됨. [원문 확인 2027-01-01]",
+   "conflicts": "루닛 소속 공저자 포함(소속 표기). 이해상충·연구비 없음으로 신고",
+   "source_id": "src_f05f9e28958eb508"
+  },
+  "study_link_df42d9fba13da6b3": {
+   "id": "study_link_df42d9fba13da6b3",
+   "product_id": "768",
+   "study_id": "study_279a01dad7bd8188",
+   "result": "기본 기준값 0.15에서 민감도 87.3%(95% CI 83.9–90.4), 음성예측도 87.0%였음. 기준값을 0.10으로 낮추면 민감도 93.2%(90.7–95.5), 음성예측도 91.3%로 오르고 특이도는 71.7%(67.3–76.1)가 됨.",
+   "sample": "성인 흉부 X선 816건",
+   "condition": "후향적 진단 성능 평가 · 싱가포르 1차 의료기관 2곳 + 3차 병원 · 제3자 AI 시험기관(Resaro) 협업",
+   "version": "CXR3 v3.1.5.3",
+   "limitations": "1차 의료에서 흔한 소견을 대표하도록 고른 표본이며 뼈 이상·의료기구 등 제품이 지원하지 않는 소견은 제외됨. 실제 운영 효과는 후속 평가 대상임. [원문 확인 2027-01-01]",
+   "conflicts": "연구비는 싱가포르 국립보건혁신센터(NHIC). 루닛 소속 저자 없음",
+   "source_id": "src_279a01dad7bd8188"
+  },
+  "study_link_78409f7999ee8072": {
+   "id": "study_link_78409f7999ee8072",
+   "product_id": "768",
+   "study_id": "study_7af9182e25955a21",
+   "result": "수치 결과 없음. 도입 정도는 의사마다 달랐고 AI 타당성·업무 흐름 통합, 의사의 신념·자신감, 조직 문화의 세 주제가 영향을 줌. AI의 과다 검출, 임상 맥락 부재, 법적 책임 우려가 AI에만 의존하는 것을 꺼리게 한 요인으로 보고됨.",
+   "sample": "1차 진료 의사 20명",
+   "condition": "질적 기술 연구(심층 면담 10건 + 초점집단 토의 2건) · 싱가포르 공공 1차 의료기관",
+   "version": null,
+   "limitations": "성능 평가가 아닌 사용 경험 연구임. 단일 기관·20명 대상이고 저자 일부가 사업 도입에 관여함. [원문 확인 2027-01-01]",
+   "conflicts": "저자 2명이 해당 AI 사업 도입에 관여, 1명은 사업 연구비 수혜",
+   "source_id": "src_7af9182e25955a21"
+  },
+  "study_link_b855ec7af9a1780e": {
+   "id": "study_link_b855ec7af9a1780e",
+   "product_id": "768",
+   "study_id": "study_e907c0f50483a11e",
+   "result": "보고서 작성 시간 중앙값이 AI 미사용 2분(IQR 1–4)에서 AI 사용 0.53분(IQR 0.22–1.12)으로 73.3% 줄었음(p<.001). 평균 판독 소요 시간(TAT)은 876.21분에서 82.25분으로 90.6% 줄었고, 긴급 검사를 포함한 모든 긴급도 범주에서 유의했음.",
+   "sample": "흉부 X선 1,054건",
+   "condition": "전향적 · 싱가포르 단일기관 · 짝지은 단일 순서 교차 설계(세척 기간 4주) · 영상의학과 전문의 8인",
+   "version": "v3.1.5.0",
+   "limitations": "AI 우선순위 작업 목록과 타사 보고서 생성 도구(Augmento, DeepTek)를 함께 적용해 Lunit 단독 효과를 분리할 수 없음. 순서 무작위화가 없는 설계이고 진단 정확도는 평가하지 않음. [원문 확인 2027-01-01]",
+   "conflicts": "이해상충 없음으로 신고",
+   "source_id": "src_e907c0f50483a11e"
+  },
+  "study_link_23d1b3feb5b63f29": {
+   "id": "study_link_23d1b3feb5b63f29",
+   "product_id": "768",
+   "study_id": "study_c651b20c10b8ce6a",
+   "result": "AI-CAD 사용은 흉부 CT 의뢰 증가(오즈비 1.33, p=0.008)와 결과가 음성인 CT 의뢰 증가(오즈비 1.46, p=0.005)와 독립적으로 연관됨. 결과가 양성인 CT 의뢰와는 유의한 연관이 없었음(오즈비 1.08).",
+   "sample": "도입 전 28,546건(14,565명) · 도입 후 25,888건(12,929명)",
+   "condition": "후향적 전후 비교(실사용) · 서울대학교병원 호흡기내과 외래 · 다변수 로지스틱 회귀",
+   "version": "v2.0.2.0",
+   "limitations": "AI 사용 여부를 의사가 선택한 관찰 연구여서 교란 가능성이 있음. 결절·경화·기흉 3종만 검출하던 v2 시기 결과로 현재 버전과 다름. 플랫폼 관점에서 불리한 결과(불필요한 CT 증가 가능성)에 해당함. [원문 확인 2027-01-01]",
+   "conflicts": "저자 2명이 루닛 연구비 수혜, 1명은 루닛 스톡옵션 보유(본 연구와 무관하다고 기재)",
+   "source_id": "src_c651b20c10b8ce6a"
+  },
+  "study_link_b3eaa00529a18cc1": {
+   "id": "study_link_b3eaa00529a18cc1",
+   "product_id": "768",
+   "study_id": "study_8917e782a8bb65d4",
+   "result": "판독문 기준 흉부 이상은 343명(11.0%), Lunit 결과 기준으로는 621명(20.1%)이었음. 영상의학과 의사와 AI의 일치율은 86.8%(수용 85.3%, 수정 0.9%, 추가 0.6%), 불일치율은 13.2%였음. 판독 시간 중앙값은 도입 후 19초로 도입 전 14초보다 길어짐(p<0.001).",
+   "sample": "3,113명",
+   "condition": "후향적 · 다기관 건강검진센터 · 실사용(판독 보조로 도입된 뒤의 판독문과 AI 결과 비교)",
+   "version": null,
+   "limitations": "AI가 이상으로 표시한 비율이 판독문의 약 2배여서 검진 환경에서 위양성 부담이 있음. CT 등 확진 기준이 없는 일치도 연구임. [원문 확인 2027-01-01]",
+   "conflicts": null,
+   "source_id": "src_8917e782a8bb65d4"
+  },
+  "study_link_34b0e9126fe50854": {
+   "id": "study_link_34b0e9126fe50854",
+   "product_id": "768",
+   "study_id": "study_31558fc774571e6f",
+   "result": "1단계(결절 유무 확률)에서 Lunit INSIGHT CXR의 AUROC (area under the curve, 곡선 아래 면적)는 0.932(95% CI 0.887–0.977), 민감도 0.920(0.840–0.990)으로 제조사 제시값(AUROC 0.920) 수준이었음. 영상의학과 의사 3인이 결절 분할·분류의 정확성까지 본 2·3단계에서는 AUROC 0.787(0.720–0.854), 민감도 0.574로 제조사 제시값보다 유의하게 낮았음.",
+   "sample": "흉부 X선 100건 (결절 50건 · 비결절 50건)",
+   "condition": "후향적 · 모스크바 컴퓨터 비전 실험 자료 · 독립 연구팀 · 제품 5종 비교(3단계 평가)",
+   "version": null,
+   "limitations": "표본 100건으로 작고 결절 유병률을 50%로 맞춘 자료임. 2·3단계는 제품 내부 기준값을 그대로 써 1단계와 조건이 다름. [원문 확인 2027-01-01]",
+   "conflicts": "연구비는 모스크바 보건의료 혁신기술센터. 그 밖의 이해상충 없음으로 신고",
+   "source_id": "src_31558fc774571e6f"
+  },
+  "study_link_4c4fd2a0651ad56a": {
+   "id": "study_link_4c4fd2a0651ad56a",
+   "product_id": "768",
+   "study_id": "study_70aa0c79c19e5589",
+   "result": "수술 전 흉부 X선에서 AI의 폐암 검출 민감도는 57.7%였고, 흉부 X선에서 보이는 폐암의 86%를 찾았음. 병기별 검출률은 IA 42.5%, IB 86.3%, II–III 90.9%였고, CT 병변 유형별로는 비고형 8.3%, 부분고형 46.8%, 고형 77.3%였음.",
+   "sample": "594명",
+   "condition": "후향적 · 국내 의뢰병원 2곳 · 폐암 수술 환자 · CT 기준",
+   "version": "v3.1.2",
+   "limitations": "폐암 환자만 대상으로 해 특이도·위양성은 평가되지 않음. 1기 초기와 비고형 결절에서는 검출률이 낮음. [원문 확인 2027-01-01]",
+   "conflicts": "이해상충 없음으로 신고",
+   "source_id": "src_70aa0c79c19e5589"
+  },
+  "study_link_12c7f567f2451f66": {
+   "id": "study_link_12c7f567f2451f66",
+   "product_id": "768",
+   "study_id": "study_4132117df8f845b2",
+   "result": "약 1%(152/14,563)에서 예상하지 못한 폐결절이 AI로 검출됨. 추적 검사가 있는 73명 중 69.9%가 실제 결절(진양성)이었음. 결절 이상 점수가 높을수록 악성과 연관됨(오즈비 1.076, p=0.001).",
+   "sample": "14,563명 중 AI 검출 결절 152명 (추적 검사 보유 73명)",
+   "condition": "후향적 · 국내 단일기관 실사용 · 호흡기내과·흉부외과 외 진료과 초진 환자",
+   "version": "v3 (세부 버전 미기재)",
+   "limitations": "AI 검출 152명 중 추적 검사가 있는 사람이 절반 이하여서 선택 편향 가능성이 있음. 등록된 같은 기관의 비호흡기 외래 연구(Front Med 2024)와 대상이 겹칠 수 있음. [원문 확인 2027-01-01]",
+   "conflicts": "이해상충 없음으로 신고",
+   "source_id": "src_4132117df8f845b2"
+  },
+  "study_link_4f7561236ee9f34f": {
+   "id": "study_link_4f7561236ee9f34f",
+   "product_id": "768",
+   "study_id": "study_f4006daa7922be5a",
+   "result": "전문가 합의 기준을 참조 기준으로 쓰면 병리 확진 기준에 비해 영상의학과 의사와 DLAD (deep learning-based automatic detection, 딥러닝 기반 자동 검출) 모델의 민감도는 과대, 특이도는 과소 추정됨(모두 p<0.05). 잠재계층분석 기준(민감도 72.6%, 특이도 100%)이 병리 기준과 가장 비슷했음.",
+   "sample": "흉부 X선 100건 (병리 확진 폐암 50건 · 대조 50건)",
+   "condition": "후향적 판독자 연구 · 전문가 10인의 기준 5종 구성 + 영상의학과 의사 10인 판독(AI 보조 전후)",
+   "version": "v4.7.2",
+   "limitations": "제품 성능 자체보다 평가 방법론이 주제이며 표본이 100건임. [원문 확인 2027-01-01]",
+   "conflicts": "저자 2명이 루닛 연구비 수혜, 1명은 루닛 스톡옵션 보유(본 연구와 무관하다고 기재)",
+   "source_id": "src_f4006daa7922be5a"
+  },
+  "study_link_0e2dbda7d41a394c": {
+   "id": "study_link_0e2dbda7d41a394c",
+   "product_id": "768",
+   "study_id": "study_9898afcfa5b11103",
+   "result": "기흉 검출에서 AI 단독의 AUROC (area under the curve, 곡선 아래 면적)는 0.965(95% CI 0.926–0.995)였음. AI 보조 시 6개 집단 모두 성능이 유의하게 향상됐고(p<0.01), 저연차 전공의·방사선사 등 경험이 적은 집단에서 향상 폭이 컸음.",
+   "sample": "흉부 X선 125건 · 판독자 18인",
+   "condition": "후향적 · 대만 단일기관 · 눈가림 다판독자 연구(6개 집단 18인, AI 보조 전후 1개월 간격)",
+   "version": "v3.1.4.1",
+   "limitations": "한 명의 영상의학과 의사가 고른 125건의 보강 표본이어서 실제 유병률과 다름. 단일기관 연구임. [원문 확인 2027-01-01]",
+   "conflicts": "이해상충 없음으로 신고",
+   "source_id": "src_9898afcfa5b11103"
+  },
+  "study_link_25de3dc144bc1d96": {
+   "id": "study_link_25de3dc144bc1d96",
+   "product_id": "768",
+   "study_id": "study_dda99cfa08706214",
+   "result": "AI 없이 판독한 저연차 의사의 민감도는 AI보다 유의하게 낮았고(p<0.001) 특이도는 유의하게 높았음(p<0.001). AI 보조 시 두 의사 모두 민감도가 올랐고(p<0.001) 특이도는 내려감(p≤0.004). 구체적 수치는 초록에 없음.",
+   "sample": "흉부 X선 500건 (기준 소견 600개)",
+   "condition": "후향적 판독자 연구 · 이탈리아(사피엔차 대학) 단일기관 · 경력 1년 미만 영상의학과 의사 2인(AI 보조 전후 3개월 간격)",
+   "version": "v3.1.1.0",
+   "limitations": "참조 기준이 AI 보조를 받은 숙련 판독자 1인이어서 AI에 유리한 편향 가능성이 있음. 균형을 맞춘 선별 표본임. [원문 확인 2027-01-01]",
+   "conflicts": "이해상충 없음으로 신고",
+   "source_id": "src_dda99cfa08706214"
+  },
+  "study_link_c5378dba3b929929": {
+   "id": "study_link_c5378dba3b929929",
+   "product_id": "768",
+   "study_id": "study_55259710bfe0f94a",
+   "result": "폐렴 관련 음영 검출에서 AUROC (area under the receiver operating characteristic curve, 수신자 조작 특성 곡선 아래 면적) 0.923, 민감도 95.4%, 특이도 66.0%, 양성예측도 80.2%, 음성예측도 90.8%였음.",
+   "sample": "948명",
+   "condition": "후향적 · 독일 응급실 · 호흡곤란 환자 · 영상의학과 의사 2인 판독을 참조 기준으로 함",
+   "version": "CXR3 (세부 버전 미기재)",
+   "limitations": "참조 기준이 영상의학과 판독(CT·미생물 확진 아님)이고 코로나19 유행기 자료임. 특이도가 낮아 위양성 부담이 있음. [원문 확인 2027-01-01]",
+   "conflicts": "이해상충 없음으로 신고",
+   "source_id": "src_55259710bfe0f94a"
+  },
+  "study_link_60e0a1a4271e37aa": {
+   "id": "study_link_60e0a1a4271e37aa",
+   "product_id": "768",
+   "study_id": "study_b476a82c6565dc06",
+   "result": "AI 경화 점수는 입원 중 30일 사망의 유의한 예측 변수였음(위험비 1.016, 95% CI 1.001–1.031). CURB-65·초기 산소 요구량·기관삽관·AI 경화 점수를 합친 모델의 C-지수는 시험군에서 0.726(0.644–0.809)으로 CURB-65(p<0.001)·폐렴 중증도 지수(p=0.017)보다 높았음.",
+   "sample": "489명",
+   "condition": "후향적 · 국내 단일기관 · 폐렴 입원 성인 · 예후 모델 개발(훈련 310명 · 시험 179명)",
+   "version": "v2 및 v3 (세부 버전 미기재)",
+   "limitations": "허가된 사용목적(이상 소견 검출 보조)이 아닌 예후 예측 활용임. 단일기관이고 AI 점수의 위험비 자체는 작음. [원문 확인 2027-01-01]",
+   "conflicts": "이해상충 없음으로 신고",
+   "source_id": "src_b476a82c6565dc06"
+  },
+  "study_link_fe6529aae4a43814": {
+   "id": "study_link_fe6529aae4a43814",
+   "product_id": "768",
+   "study_id": "study_3992b716ee8492b0",
+   "result": "CURB-65·AI 흉부 X선 판독·임상 정보를 모두 넣은 랜덤 생존 포레스트 모델의 C-지수는 시험군에서 0.872(95% CI 0.861–0.886)로, AI 흉부 X선 정보를 뺀 모델의 0.865(0.854–0.879)보다 유의하게 높았음.",
+   "sample": "응급실 방문 2,874건",
+   "condition": "후향적 · 국내 3차 병원 응급실 + 공개 자료(MIMIC-IV) · 생존 예측 모델 개발",
+   "version": "v3.1.5.1-S01",
+   "limitations": "향상 폭(0.865→0.872)이 작음. 허가된 사용목적이 아닌 예후 예측 활용이며, 특정 제품 결과에 의존한 모델이라고 저자도 한계로 적음. [원문 확인 2027-01-01]",
+   "conflicts": "이해상충 없음으로 신고",
+   "source_id": "src_3992b716ee8492b0"
+  },
+  "study_link_dc1ce08d92c0d71a": {
+   "id": "study_link_dc1ce08d92c0d71a",
+   "product_id": "768",
+   "study_id": "study_1c71280fb536773c",
+   "result": "입원 시 AI 점수는 입원 기간·합병증과 유의한 상관이 없었음. 경화 점수가 초기에 더 많이 줄수록 입원 기간이 짧았고(보정 β=-0.433, p<0.001), 장기 입원(7일 이상) 오즈가 낮았으며(10점당 보정 오즈비 0.54, p<0.001), 합병증도 적었음(보정 오즈비 0.71, p<0.001).",
+   "sample": "503명 (나이 중앙값 8.8세)",
+   "condition": "후향적 · 국내 단일기관 · 마이코플라스마 폐렴 입원 소아 · 연속 흉부 X선 AI 점수 분석",
+   "version": "v3.1.4.13",
+   "limitations": "성인용으로 허가된 제품을 소아에 쓴 허가 범위 밖 활용임. 관찰 연구로 인과나 예측 유용성을 입증하지 않는다고 저자가 밝힘. [원문 확인 2027-01-01]",
+   "conflicts": "이해상충 없음으로 신고",
+   "source_id": "src_1c71280fb536773c"
+  },
+  "study_link_ffdfa277606ef59b": {
+   "id": "study_link_ffdfa277606ef59b",
+   "product_id": "768",
+   "study_id": "study_d1d27612483695f2",
+   "result": "기저 경화 확률과 가중 면적 변화율을 넣은 다변수 Cox 모델의 C-지수는 0.75(95% CI 0.68–0.81)였고, 시간 의존 AUROC (area under the receiver operating characteristic curve, 수신자 조작 특성 곡선 아래 면적)는 일별 0.74–0.78이었음.",
+   "sample": "391명 (호전 309명 · 악화 82명)",
+   "condition": "후향적 · 국내 생활치료센터 · 코로나19 환자의 연속 흉부 X선 · 예측 모델 개발",
+   "version": "v3.1.4.1",
+   "limitations": "허가된 사용목적이 아닌 예후 예측 활용이며 AI 열지도를 연구진이 따로 분할해 만든 지표를 씀. 외부 검증이 없음. [원문 확인 2027-01-01]",
+   "conflicts": "이해상충 없음으로 신고",
+   "source_id": "src_d1d27612483695f2"
+  },
+  "study_link_3ce6a3621064d778": {
+   "id": "study_link_3ce6a3621064d778",
+   "product_id": "768",
+   "study_id": "study_6565383e3007cd84",
+   "result": "증상 발생 6–9일째 흉수 점수(보정 오즈비 1.022, 95% CI 1.003–1.042, p=0.020)와 9일째까지의 경화 점수(6–9일 보정 오즈비 1.052, 1.015–1.089, p=0.005)가 높을수록 스테로이드 반응이 좋지 않았음.",
+   "sample": "258명",
+   "condition": "후향적 환자-대조군 연구 · 국내 단일기관 · 스테로이드 치료를 받은 경증~중등증 코로나19 환자",
+   "version": "v3 (세부 버전 미기재)",
+   "limitations": "허가된 사용목적이 아닌 치료 반응 예측 활용임. 단일기관 후향 연구이고 오즈비가 1에 가까움. 같은 연구의 사전공개본(Preprints.org)이 있음. [원문 확인 2027-01-01]",
+   "conflicts": "이해상충 없음으로 신고",
+   "source_id": "src_6565383e3007cd84"
+  },
   "study_link_536369b6290e8832": {
    "id": "study_link_536369b6290e8832",
    "product_id": "768",
@@ -4707,6 +6444,30 @@
    "conflicts": null,
    "source_id": "src_2d0eea349a72fb27"
   },
+  "study_link_2706ccb3227823ef": {
+   "id": "study_link_2706ccb3227823ef",
+   "product_id": "9004",
+   "study_id": "study_387c6341c850986b",
+   "result": "AI 단독의 결절 위치 검출률(LLF, lesion localization fraction, 실제 결절 중 위치를 맞게 찾은 비율)은 놓치기 쉬운 영역(폐첨부·종격동 주변·횡격막 뒤)에서 64.2%로 그 밖의 영역 83.2%보다 낮았음(p = 0.008). 놓치기 쉬운 영역에서 AI 64.2%는 흉부 영상의학과 전문의 81.7%보다 낮았고(p < 0.001), 비흉부 전문의 56.4%·전공의 56.7%와는 유의차가 없었음. AI를 참고하면 전공의의 이 영역 검출률이 56.7%에서 65.6%로 올랐고(p = 0.021), 전체 성능(JAFROC FOM, jackknife alternative free-response receiver operating characteristic figure of merit, 위치까지 맞혔는지를 반영한 종합 지표)은 흉부 전문의 0.895→0.932, 전공의 0.806→0.862로 올랐으나 비흉부 전문의는 0.850→0.860으로 유의한 변화가 없었음. AI 단독 FOM은 0.836, 영상당 위양성은 0.20개였음.",
+   "sample": "흉부 X선 300건 (정상 100건, 폐결절 200건·결절 216개: 잘 보이는 영역 107개, 놓치기 쉬운 영역 109개)",
+   "condition": "후향적 · 단일기관(아주대병원) · 판독자 8명이 AI 없이 한 번, AI를 참고해 한 번 판독(4주 간격) · 제조사와 무관한 연구팀",
+   "version": "v1.0.1",
+   "limitations": "단일기관 자료이며, 두 영역의 결절을 1:1로 맞춰 고른 보강 표본이라 실제 유병 분포와 다름. 영상 단위 특이도는 평가하지 않았고 종격동 주변 결절의 AI 검출률은 52.5%에 그침. [원문 확인 2027-01-01]",
+   "conflicts": "이해상충 없음, 연구비 없음으로 기재. 저자 전원 아주대 소속",
+   "source_id": "src_387c6341c850986b"
+  },
+  "study_link_9ce6cb0ec58a2bdd": {
+   "id": "study_link_9ce6cb0ec58a2bdd",
+   "product_id": "9004",
+   "study_id": "study_9aeac866632f8641",
+   "result": "폐결절 검출 AI 7종의 AUROC (area under the receiver operating characteristic curve, 수신자 조작 특성 곡선 아래 면적)는 0.79~0.93이었고 판독자 평균은 0.81(95% CI 0.77~0.85)이었음. 7종 중 4종만 판독자 평균보다 유의하게 높았음(AUROC 0.86~0.93). 저장소에 이미 있는 원문 대조 기록(Table 5)에는 VUNO가 AUROC 0.84(0.80~0.88), 판독자 평균 대비 p = 0.26으로 유의차가 없는 3종에 속한다고 적혀 있음.",
+   "sample": "흉부 X선 386명 (평균 64세, 남 223명). 판독자 17명은 무작위 140건씩 판독",
+   "condition": "후향적 · 네덜란드 7개 병원 · 상용 AI 7종 단독 성능 독립 비교(Project AIR) · 기준은 CT를 바탕으로 한 흉부 영상의학과 전문의 판정",
+   "version": null,
+   "limitations": "이 작업에서는 초록만 직접 확인했고 VUNO의 개별 수치는 저장소의 기존 원문 대조 기록에서 옮겼으므로 등록 전에 원문 Table 5 재확인이 필요함. AI 단독 성능만 본 연구이며 결절이 있는 사례를 늘린 보강 표본임. 이 논문은 이미 508(골연령)과 768에 등록되어 있고 9004에는 없음. [초록만 확인 2027-01-01]",
+   "conflicts": "저장소 기존 기록 기준: 참여 업체(VUNO 포함)가 연구용 알고리즘을 무상 제공했고 자료와 출판에 대한 통제권은 없었음. 일부 저자는 다른 업체 강연료·주식 등을 공시함",
+   "source_id": "src_9aeac866632f8641"
+  },
   "study_link_6f41b0a92593671c": {
    "id": "study_link_6f41b0a92593671c",
    "product_id": "293",
@@ -4742,6 +6503,30 @@
    "limitations": "한 기관에서 조직검사를 받은 병변 110건만 본 소규모 후향적 연구. 치밀도 군 사이의 차이는 통계로 검정하지 않아 치밀유방에서 더 낫다고 단정하기 어려움.",
    "conflicts": null,
    "source_id": "src_d53e025bf9e55abd"
+  },
+  "study_link_593347587dd12a66": {
+   "id": "study_link_593347587dd12a66",
+   "product_id": "293",
+   "study_id": "study_e6a7826e664499e6",
+   "result": "AI가 제시한 악성 확률 평균은 침윤성 유관암 0.365 ± 0.306, 관내암 0.126 ± 0.196이었음(P < 0.001). AI의 BI-RADS 분류에서 침윤암은 4B 40.9%·4C 31.8%·5 4.6%였고, 관내암은 41.7%가 BI-RADS 3(평균 악성 확률 0.021)으로 분류됨. AUROC·민감도·특이도는 보고되지 않음.",
+   "sample": "34건 (관내암 12건, 침윤성 유관암 22건. 2023년 BI-RADS 4 병변 131건 중 양성 97건 제외)",
+   "condition": "후향적 · 단일기관(칠곡경북대병원) · 수술 병리로 확진된 유방암에서 AI 악성 확률을 관내암과 침윤암 사이에 비교",
+   "version": "v1.5",
+   "limitations": "34건의 소규모 후향 연구이며 양성 병변을 뺀 암만 분석해 진단 정확도를 알 수 없음. 같은 연구의 SABCS 2025 초록과 일부 p값이 다름(불규칙 모양: 초록 0.002, 논문 0.032). [원문 확인 2027-01-01]",
+   "conflicts": "논문에는 이해상충 없음으로 기재(저자 2명, 경북대 외과). 같은 연구의 SABCS 2025 초록에는 BeamWorks 연구개발 소속 저자 1명과 BeamWorks 창업자로 알려진 저자 2명이 공저자로 있음. 연구비는 한국보건산업진흥원 과제",
+   "source_id": "src_e6a7826e664499e6"
+  },
+  "study_link_ecd5c386bd5fddd2": {
+   "id": "study_link_ecd5c386bd5fddd2",
+   "product_id": "293",
+   "study_id": "study_06958cf5cb2d6ca1",
+   "result": "판독자 평균 AUC는 AI 전 0.816, AI 후 0.811로 거의 같았고, 민감도는 94.2%에서 98.8%로 올랐으나 특이도는 27.7%에서 16.5%로 내려감(검정 결과 미보고). 판독자 간 일치도(Randolph의 free-marginal Fleiss kappa)는 AI 후 높아져, 경계 소견이 0.2897에서 0.6871, 모양이 0.4826에서 0.8345가 됨.",
+   "sample": "유방 초음파 148건 (양성 84건, 악성 64건. 2024년 9월~2025년 3월 수집), 판독자 7명",
+   "condition": "후향적 판독자 연구 · 3개국(한국·홍콩·카자흐스탄) 자료 · 저연차 의사 7명이 AI 없이 판독한 뒤 1개월 간격을 두고 AI 정보를 3단계로 늘려 가며 다시 판독",
+   "version": null,
+   "limitations": "학회 초록뿐이라 통계 검정과 판독 조건이 자세히 나오지 않음. 판독자가 7명이고, 특이도 하락(27.7%→16.5%)은 불필요한 조직검사 증가로 이어질 수 있어 본 논문에서 확인이 필요함. [초록만 확인 2027-01-01]",
+   "conflicts": "초록의 이해상충 공시는 확인하지 못함. 공저자 Kim WH·Kim J는 다른 논문에서 BeamWorks 소속으로 기재된 인물임",
+   "source_id": "src_06958cf5cb2d6ca1"
   },
   "study_link_184a0dce731bfd90": {
    "id": "study_link_184a0dce731bfd90",
@@ -4910,6 +6695,30 @@
    "limitations": null,
    "conflicts": null,
    "source_id": "src_c008115367794ee2"
+  },
+  "study_link_61b19dbee20d182b": {
+   "id": "study_link_61b19dbee20d182b",
+   "product_id": "9001",
+   "study_id": "study_6c4343db86b2a75c",
+   "result": "병리학적 완전관해(pCR, pathological complete response) 비율은 AI 점수 70 미만 군 49.5%, 70 이상 군 28.3%였음(p=0.010). 전체 정확도는 58.3%에 그쳤고 다변량 분석에서 AI 점수는 경계선 수준(p=0.070)이었음. 치료 후 AI 점수는 낮아졌으나(p<0.001) 변화량은 완전관해 여부에 따라 다르지 않았음(p=0.877).",
+   "sample": "환자 151명(치료 전후 짝 비교 70명)",
+   "condition": "후향적 · 단일기관 · 수술 전 항암치료(NAC, neoadjuvant chemotherapy) 후 유방단층촬영(DBT, digital breast tomosynthesis) 분석 · 독립 연구팀",
+   "version": null,
+   "limitations": "허가된 사용목적(검진·진단 시 암 검출 보조)을 벗어난 치료 반응 평가 활용임. 정확도가 낮고 다변량 분석에서 유의하지 않아 보조 지표 수준으로 보아야 함. 호르몬수용체 양성·HER2 음성 종양에서는 구분 능력이 제한적이었음. [원문 확인 2027-01-01]",
+   "conflicts": "이해상충 없음·연구비 없음으로 기재",
+   "source_id": "src_6c4343db86b2a75c"
+  },
+  "study_link_637dcea0afb44d2e": {
+   "id": "study_link_637dcea0afb44d2e",
+   "product_id": "9001",
+   "study_id": "study_a76971627da35e8f",
+   "result": "두 AI의 AUROC (area under the curve, 곡선 아래 면적)는 소환 예측 0.676·0.670, 검진 발견암 0.952·0.908, 1년 내 진단암 0.852·0.907이었음(AI1·AI2 순, 어느 쪽이 Lunit인지 비공개). AI 점수 상위 2% 검사에 검진 발견암의 50%와 소환의 7.5~9.0%가 포함됨.",
+   "sample": "검진 DBT 3,468건(소환 213건, 1년 내 유방암 25건)",
+   "condition": "후향적 · 단일기관(미국 UC 데이비스) · 연속 검진 유방단층촬영(DBT, digital breast tomosynthesis) · AI 2종(iCAD ProFound, Lunit INSIGHT DBT) 적용 · 암등록 연계 · 독립 연구팀",
+   "version": "v1.0.0.2",
+   "limitations": "제조사와의 협약으로 두 알고리즘이 AI1·AI2로 가려져 있어 수치를 Lunit INSIGHT DBT에 특정해 쓸 수 없음. 암 25건의 소규모 자료이고, 평가한 기준점은 허가된 작동 기준과 다를 수 있다고 저자가 밝힘. 짧은 보고 형식의 논문임. [원문 확인 2027-01-01]",
+   "conflicts": null,
+   "source_id": "src_a76971627da35e8f"
   },
   "study_link_7dfa4f247efa5933": {
    "id": "study_link_7dfa4f247efa5933",
@@ -5523,6 +7332,438 @@
    "conflicts": null,
    "source_id": "src_ca787d7f16e08380"
   },
+  "study_link_2b38954621c7f7ff": {
+   "id": "study_link_2b38954621c7f7ff",
+   "product_id": "854",
+   "study_id": "study_c68d364b09b7355e",
+   "result": "전체 AUROC (area under the curve, 곡선 아래 면적) 0.96(95% 신뢰구간 0.86–1.00), 비치밀 유방 AUROC 0.96(0.88–1.00)으로 보고함. 대상 2,118명 중 추적 자료가 없는 1,517명 등이 제외되어 최종 78명만 분석됨.",
+   "sample": "여성 78명(유방 156개, 악성 유방 15개)",
+   "condition": "후향적 · 단일기관(독일 프라이부르크 대학병원) · 유증상 외래 환자 진단 정확도 연구 · 제조사 소속 공저자 포함",
+   "version": "v1.1.9.2",
+   "limitations": "대상 78명·암 14명으로 매우 작고 신뢰구간이 넓음. 제외 비율이 커 선택 편향 가능성이 있으며 제조사 소속 저자가 참여함. [원문 확인 2027-01-01]",
+   "conflicts": "공저자 1명 Lunit 소속(저자 소속 2번). 다른 저자는 Siemens Healthineers·Bayer 연구비·강연료 공개",
+   "source_id": "src_c68d364b09b7355e"
+  },
+  "study_link_3e67afe36b83847d": {
+   "id": "study_link_3e67afe36b83847d",
+   "product_id": "854",
+   "study_id": "study_6d3c53189678b748",
+   "result": "병변 위치가 병리 결과와 일치한 정도는 임상 정보를 참고한 영상의학과 의사가 AI 단독보다 높았음(카파 계수 0.819 대 0.698). 이전 유방촬영 참고(오즈비 8.55), 임상 증상(5.49), 지방형 유방(5.18)이 의사 판독 일치도와 관련됨.",
+   "sample": "악성 확진 여성 392명",
+   "condition": "후향적 · 단일기관(한국) · 암 확진 환자만 포함 · 독립 연구팀",
+   "version": "v1.1.3.0",
+   "limitations": "암 환자만 포함해 특이도·소환율을 평가할 수 없음. AI 양성 기준은 이상 점수 10% 이상으로 설정됨. [원문 확인 2027-01-01]",
+   "conflicts": "이해상충 없음·외부 연구비 없음으로 기재",
+   "source_id": "src_6d3c53189678b748"
+  },
+  "study_link_b90a86a619b82d26": {
+   "id": "study_link_b90a86a619b82d26",
+   "product_id": "854",
+   "study_id": "study_405f5820a3c4a36d",
+   "result": "AI 단독 민감도 79%, 특이도 89%, AUROC (area under the curve, 곡선 아래 면적) 0.897(95% 신뢰구간 0.860–0.934). 판독자 연구에서 AI 보조 시 AUC가 0.750에서 0.756(BI-RADS 기준, p=0.505), 0.750에서 0.761(악성 가능성 기준, p=0.110)로 변했으나 유의한 차이 없음.",
+   "sample": "검증 338명(유방 676개, 암 127개) · 판독자 연구 40건",
+   "condition": "후향적 · 단일기관(일본 쇼와의과대학병원) · 환자-대조군 외부 검증 + 40건 판독자 연구 · 독립 연구팀(후지필름 연구비)",
+   "version": "v1.1.7.2",
+   "limitations": "환자-대조군 설계로 암 비율이 높아 검진 환경 성능으로 볼 수 없음. 판독자 연구는 40건으로 검정력이 낮음. 같은 연구의 사전공개본(Research Square, 10.21203/rs.3.rs-4855505/v1)이 있음. [원문 확인 2027-01-01]",
+   "conflicts": "후지필름(FUJIFILM) 연구비 지원. 연구비 제공자는 설계·분석에 관여하지 않았다고 기재",
+   "source_id": "src_405f5820a3c4a36d"
+  },
+  "study_link_5d59bc92b5f49d87": {
+   "id": "study_link_5d59bc92b5f49d87",
+   "product_id": "854",
+   "study_id": "study_3449d40e318b26ce",
+   "result": "AI 단독 민감도 59.7%로 영상의학과 의사의 유방촬영 단독 평가 53.5%보다 6.2%p 높았음(p=0.009). 의사가 놓친 66건(14.5%)을 AI가 검출했고, AI 검출 271건 중 81건(29.9%)은 진단 중앙값 13.3개월 전 이전 사진에서 이미 표시됨.",
+   "sample": "반대쪽 유방암 454명 + 짝지은 대조군 454명(총 908명)",
+   "condition": "후향적 · 단일기관(서울대병원) · 짝지은 환자-대조군 · 유방암 치료 후 추적 유방촬영",
+   "version": "v1.1.7.3, v1.1.8.1",
+   "limitations": "환자-대조군 설계이고 치밀 유방이 79.9%인 집단임. 민감도 자체는 60% 안팎으로 낮으며, 수술 흉터가 포함된 영상에서 성능이 떨어질 수 있다고 저자가 언급함. [원문 확인 2027-01-01]",
+   "conflicts": "공저자 1명이 Lunit 전 직원. Lunit이 무상 기술 지원 제공(설계·분석 비관여로 기재)",
+   "source_id": "src_3449d40e318b26ce"
+  },
+  "study_link_baebb6501b569023": {
+   "id": "study_link_baebb6501b569023",
+   "product_id": "854",
+   "study_id": "study_32b73d05d82b82a9",
+   "result": "AI가 그린 중간 윤곽선으로 잰 종양 크기가 MRI (magnetic resonance imaging, 자기공명영상) 측정값과 가장 잘 맞았음(상관계수 0.897, 급내상관계수 0.866, 평균 차이 −0.19cm, ±0.5cm 일치율 61.1%). T 병기 일치도는 카파 0.743(일치 88.2%)이었고, 비종괴 조영증강 병변에서는 과소 병기가 17.2%로 종괴 단독(2.3%)보다 많았음.",
+   "sample": "여성 144명(병변 144개)",
+   "condition": "후향적 · 단일기관(한국) · 수술 전 항암치료 대상 침윤성 유방암 환자 · 독립 연구팀",
+   "version": "v1.1.8.2",
+   "limitations": "AI 이상 점수 10 이상인 환자만 포함해 AI가 놓친 암은 분석에서 빠짐. 허가된 사용목적(검출 보조)을 벗어난 크기 측정 활용임. [원문 확인 2027-01-01]",
+   "conflicts": "이해상충 없음으로 기재",
+   "source_id": "src_32b73d05d82b82a9"
+  },
+  "study_link_906f85eed42ffe08": {
+   "id": "study_link_906f85eed42ffe08",
+   "product_id": "854",
+   "study_id": "study_e7f401b778fe8f1a",
+   "result": "AI 점수는 악성에서 양성보다 높았음(72.1 대 20.9, p<0.001). 최적 기준점은 BI-RADS 4A에서 19(AUROC 0.685), 4B/4C에서 63(AUROC 0.908)으로 범주에 따라 달랐음. 불일치 사례에서 4A이면서 AI 35점 이상은 악성 비율 43.8%, 4B/4C이면서 35점 미만은 19.5%였음.",
+   "sample": "유방촬영 194건(BI-RADS 4A 76건, 4B/4C 118건)",
+   "condition": "후향적 · 단일기관 · BI-RADS (Breast Imaging Reporting and Data System, 유방영상 판독 분류 체계) 4 병변 대상 · 독립 연구팀",
+   "version": "v1.1.9.2",
+   "limitations": "조직검사를 받은 병변만 포함했고 판독 의사 1명 기준임. 4A 병변에서 AUC 0.685로 낮은 점을 함께 볼 필요가 있음. [원문 확인 2027-01-01]",
+   "conflicts": "이해상충 없음·외부 연구비 없음으로 기재",
+   "source_id": "src_e7f401b778fe8f1a"
+  },
+  "study_link_04567ad5edcb0db0": {
+   "id": "study_link_04567ad5edcb0db0",
+   "product_id": "854",
+   "study_id": "study_26d99cc628f236f5",
+   "result": "AI 기준점을 정할 때 쓴 집단이 실제 적용 집단과 다르면 암 발견율(CDR, cancer detection rate)이 크게 왜곡됨. 촬영 연도 불일치 −3%~+19%, 나이 불일치 −0.2%~+27%, 유방 치밀도 분포 불일치 +1%~+16%, 촬영 장비 제조사 불일치 −32%~+33%로 보고함.",
+   "sample": "대상 확인 필요",
+   "condition": "후향적 · 다기관(스웨덴 VAI-B 검증 플랫폼) · 상용 AI 3종(Lunit INSIGHT MMG, Vara, Therapixel MammoScreen) 모의 분석 · 독립 연구팀",
+   "version": "v1.1.7.2",
+   "limitations": "세 제품을 묶어 기준점 설정 방법의 영향을 본 연구로, 제품별 정확도 비교가 목적이 아님. 이 연구에서 유방 치밀도 분류도 Lunit INSIGHT MMG 출력을 사용함. [원문 확인 2027-01-01]",
+   "conflicts": "교신 저자 그룹 F.S.가 Lunit 강연료 수령, F.S.·F.C.는 ClearScanAI 주요 주주. 스웨덴 혁신청(Vinnova) 등 공공 연구비",
+   "source_id": "src_26d99cc628f236f5"
+  },
+  "study_link_326a4374cddbb227": {
+   "id": "study_link_326a4374cddbb227",
+   "product_id": "854",
+   "study_id": "study_bb12379d567bfe31",
+   "result": "두 AI 모두 상위 5% 점수를 주었으나 6년 내 암이 없었던 120건에서는 석회화 단독이 가장 흔한 AI 표시 소견이었고(모델 A 72%, 모델 B 68%), 이 중 76%는 의사가 양성(판독 점수 1)으로 판단함. 검진 발견암 120건에서는 침상 종괴(29%)가 가장 흔했음. 암이 없었던 군에서 매우 치밀한 유방(BI-RADS d)이 더 많았음(11% 대 3%).",
+   "sample": "검진 유방촬영 130,031건(여성 42,371명) 중 재검토 240건(암 없음 120건, 검진 발견암 120건)",
+   "condition": "후향적 · 노르웨이 국가 검진(BreastScreen Norway) · AI 2종(상용 Lunit INSIGHT MMG + 자체 개발 모델) 고위험 점수 사례 영상 재검토 · 독립 연구팀",
+   "version": "v1.1.7.2",
+   "limitations": "선별된 240건의 기술적 분석으로 정확도 지표를 제시하지 않음. 모델 A가 Lunit INSIGHT MMG임. 같은 자료의 전체 성능은 등록된 Radiology: Artificial Intelligence 2025 논문(10.1148/ryai.240039)에 있음. [원문 확인 2027-01-01]",
+   "conflicts": "노르웨이 암등록소가 Lunit과 소프트웨어 사용 연구 협약 체결. 저자 중 Lunit 직원·자문 없음, Lunit은 자료 접근·연구 관여 없음으로 기재",
+   "source_id": "src_bb12379d567bfe31"
+  },
+  "study_link_de33827646a36951": {
+   "id": "study_link_de33827646a36951",
+   "product_id": "854",
+   "study_id": "study_be768c1db45ba96b",
+   "result": "진단 4년 전 영상에서 AI 표시가 나중에 확인된 암 위치와 한 촬영 방향 이상에서 일치한 비율은 모델 A(Lunit) 61%, 모델 B 57%였음. 같은 영상을 영상의학과 의사는 89%에서 음성 또는 비특이적 미세 징후로 분류함.",
+   "sample": "검진 130,031건 중 연속 3회 검진 61세트(모델 A 43건, 모델 B 47건, 공통 29건)",
+   "condition": "후향적 · 노르웨이 국가 검진(BreastScreen Norway) · AI 2종(상용 Lunit INSIGHT MMG + 자체 개발 모델) · 진단 2년·4년 전 영상 재검토 · 독립 연구팀",
+   "version": "v1.1.7.2",
+   "limitations": "이전 두 차례 검진 모두 AI 점수 상위 10%였던 검진 발견암만 고른 소규모 기술 연구로, 같은 기준에서 암이 아닌 사례의 표시 빈도(거짓양성)는 다루지 않음. [원문 확인 2027-01-01]",
+   "conflicts": "노르웨이 암등록소가 Lunit과 소프트웨어 사용 연구 협약 체결. 저자 중 Lunit 직원·자문 없음으로 기재",
+   "source_id": "src_be768c1db45ba96b"
+  },
+  "study_link_db31b52ab4421a35": {
+   "id": "study_link_db31b52ab4421a35",
+   "product_id": "854",
+   "study_id": "study_bb901205a8fd0b8a",
+   "result": "기준점 0.40에서 AI가 표시한 비율은 양성 조직검사 이력이 없는 건강한 여성 3.5%, 양성 조직검사 소견이 있는 여성 11%, 유방암 여성 84%였음(p<0.001).",
+   "sample": "여성 10,889명(양성 조직검사 234명, 유방암 917명)",
+   "condition": "후향적 · 스웨덴 검진 자료(암 비율을 높인 환자-대조군) · 독립 연구팀(카롤린스카)",
+   "version": "v1.1.4.3",
+   "limitations": "양성 병변 이력이 AI 거짓양성을 늘릴 수 있음을 보인 결과임. 암 비율을 높인 자료라 실제 검진 집단의 소환율로 바로 옮길 수 없음. [원문 확인 2027-01-01]",
+   "conflicts": "저자 F.S.가 Lunit·Pfizer 강연료 수령, ClearScanAI 주주",
+   "source_id": "src_bb901205a8fd0b8a"
+  },
+  "study_link_6d54493770b718ce": {
+   "id": "study_link_6d54493770b718ce",
+   "product_id": "854",
+   "study_id": "study_9dec776079ce5d82",
+   "result": "원래 검진 환경의 민감도는 61%(232/379), 특이도 98%였음. 판독자 연구에서 AI 없이 민감도 81%(307/379)·특이도 67%(255/379), AI 사용 시 민감도 75%(284/379)·특이도 86%(326/379)로, AI 사용 시 민감도는 낮아지고 특이도는 높아짐(각 p<0.001).",
+   "sample": "여성 758명(암 379명, 건강 379명)",
+   "condition": "후향적 판독자 연구 · 단일기관(스웨덴 카롤린스카 대학병원) · 암 1:1 비율 자료 · AI 없이 판독 후 6주 뒤 AI와 함께 판독 · 독립 연구팀",
+   "version": null,
+   "limitations": "AI 보조가 민감도를 낮춘 불리한 결과가 포함됨. 암 비율 50%의 인위적 환경이고, AI의 틀린 음성 정보에 따라 양성 판정을 철회하는 경향이 판독자마다 달랐음. [원문 확인 2027-01-01]",
+   "conflicts": "저자 Fredrik Strand가 Lunit·Pfizer와 관계 공개. Region Stockholm 등 공공 연구비",
+   "source_id": "src_9dec776079ce5d82"
+  },
+  "study_link_99683487028b6203": {
+   "id": "study_link_99683487028b6203",
+   "product_id": "854",
+   "study_id": "study_b0c4c2e1d381cbee",
+   "result": "초대 여성 1인당 AI 단독 판독은 질보정수명(QALY, quality-adjusted life year) 0.00009 증가·평생 비용 159.55파운드 감소, 판독자 1명을 AI로 바꾼 방식은 QALY 0.00019 증가·비용 31.07파운드 감소, 2명+AI 삼중 판독은 QALY 0.00023 증가·비용 72.79파운드 증가로 추정됨. QALY당 2만 파운드 기준에서 AI 단독 방식이 비용효과적일 확률 100%로 보고함.",
+   "sample": "대상 확인 필요",
+   "condition": "경제성 평가 · 이산사건 모의실험(discrete-event simulation) 모형 · 영국 국가보건서비스(NHS) 관점 · 전향 임상시험 자료 기반 · 독립 연구팀(영국 NIHR 연구비)",
+   "version": "v1.1.6",
+   "limitations": "모형 추정 연구이며 건강 이득의 크기가 매우 작음. 정확도 입력값은 스웨덴의 전향 시험(본문은 원 시험 논문을 인용)에서 가져와 영국 환경에 적용한 것이어서 일반화에 주의가 필요함. [원문 확인 2027-01-01]",
+   "conflicts": "이해상충 없음으로 기재. 영국 국립보건연구원(NIHR) 정책연구 프로그램 연구비",
+   "source_id": "src_b0c4c2e1d381cbee"
+  },
+  "study_link_4107668aac5f3065": {
+   "id": "study_link_4107668aac5f3065",
+   "product_id": "854",
+   "study_id": "study_13e79d401787fa1e",
+   "result": "AI의 AUROC (area under the curve, 곡선 아래 면적)는 유방 단위 0.942, 병변 단위 0.929(차이 −0.013, p<0.01)였고, 판독자 평균 AUC는 유방 단위 0.878, 병변 단위 0.851(차이 −0.027, p<0.01)이었음. 두 분석 단위 모두에서 AI의 AUC가 판독자 평균보다 높았음(p<0.01).",
+   "sample": "유방촬영 1,200건(악성 유방 318개·암 병변 328개, 비악성 유방 882개), 판독자 1,258명",
+   "condition": "후향적 · 영국 검진 판독자 외부 정도관리 프로그램(PERFORMS) 시험 세트 · AI 단독 대 판독자 1,258명 비교 · 제조사 연구비",
+   "version": "v1.1.7.1",
+   "limitations": "어려운 사례를 모은 시험 세트(악성 27%)로 실제 검진 성능과 다름. Lunit이 연구비를 지원함(연구 수행에는 관여하지 않았다고 기재). [원문 확인 2027-01-01]",
+   "conflicts": "Lunit 연구비 지원(연구 수행 비관여로 기재). 저자 이해상충 없음으로 기재",
+   "source_id": "src_13e79d401787fa1e"
+  },
+  "study_link_819a4b63325ae758": {
+   "id": "study_link_819a4b63325ae758",
+   "product_id": "854",
+   "study_id": "study_33595da66c2d7f99",
+   "result": "AI 보조 시 일반 영상의학과 의사와 유방 세부전공 의사 모두에서 기준 판독과의 일치도가 높아졌음. 일반 영상의학과 의사의 유방 치밀도 분류 카파 값은 50.01%에서 81.38%로 상승했고, 세부전공 의사의 향상 폭은 더 작았음.",
+   "sample": "검진 여성 65명, 영상의학과 의사 14명",
+   "condition": "후향적 판독자 연구 · 다판독자·다증례 교차 설계(AI 보조 유무) · 독립 연구팀",
+   "version": "v1.1.3.0",
+   "limitations": "65명의 소규모 자료이고 기준 판독이 전문가 1명의 초기 판독임. 암 검출 정확도가 아니라 판독 일치도를 본 연구임. [원문 확인 2027-01-01]",
+   "conflicts": "이해상충 없음으로 기재",
+   "source_id": "src_33595da66c2d7f99"
+  },
+  "study_link_6c60533c159279e3": {
+   "id": "study_link_6c60533c159279e3",
+   "product_id": "854",
+   "study_id": "study_fd5f84b4be9a95ad",
+   "result": "초음파로 발견된 암 253개 중 AI가 유방촬영에서 검출한 것은 66개(26.1%)였고 187개(73.9%)는 검출하지 못함. AI 검출 66개 중 42개(63.6%)는 치밀 유방 조직에 가려 다시 보아도 식별이 어려운 소견이었고 24개(36.4%)는 판독 오류로 분류됨. 대조군 160명 중 거짓양성은 19명(11.9%)이었음.",
+   "sample": "무증상 환자 238명(암 253개) + 암 없는 대조군 160명",
+   "condition": "후향적 · 단일기관(서울대병원) · 보조 검진 초음파로 발견된 유방암 대상 · 독립 연구팀",
+   "version": "v1.1.4.0",
+   "limitations": "치밀 유방 비율이 90%를 넘는 집단임. AI가 대부분을 놓쳤다는 점에서 치밀 유방의 보조 검사를 AI 유방촬영 판독으로 갈음할 근거는 되지 않음. [원문 확인 2027-01-01]",
+   "conflicts": "이해상충 없음으로 기재. 서울대병원 연구비",
+   "source_id": "src_fd5f84b4be9a95ad"
+  },
+  "study_link_817f2e6baefb351b": {
+   "id": "study_link_817f2e6baefb351b",
+   "product_id": "854",
+   "study_id": "study_c5e4b7c59211e5ab",
+   "result": "영상의학과 의사의 진단 성능은 AI 결과 제공 여부에 따라 유의한 차이가 없었음. AI 보조 판독은 AI 단독과 민감도가 같았고(76.5%) 특이도(92.3% 대 93.8%), AUROC(0.844 대 0.851), 소환율(8.8% 대 7.4%)도 비슷했음. AI 없이 판독한 달에는 AI 단독보다 특이도(91.9% 대 94.6%)와 정확도(91.5% 대 94.1%)가 낮고 소환율(8.6% 대 5.9%)이 높았음.",
+   "sample": "여성 1,819명(검진 2,061건, 유방암 29명)",
+   "condition": "후향적 분석 · 단일기관(한국 용인) 실제 진료 · 달마다 AI 결과 제공·미제공을 번갈아 적용 · 유방촬영과 초음파 같은 날 시행",
+   "version": "v1.1.7.1",
+   "limitations": "AI 보조의 유의한 효과가 확인되지 않은 결과임. 암이 29명뿐이고, 같은 날 초음파를 함께 시행한 환경이어서 유방촬영 단독 검진에 그대로 적용하기 어려움. [원문 확인 2027-01-01]",
+   "conflicts": "과학기술정보통신부·정보통신산업진흥원(NIPA) 의료 AI 클리닉 사업 연구비",
+   "source_id": "src_c5e4b7c59211e5ab"
+  },
+  "study_link_b12e1a7d89c6874e": {
+   "id": "study_link_b12e1a7d89c6874e",
+   "product_id": "854",
+   "study_id": "study_bcc4154fbc09d4d5",
+   "result": "치료 전 병변 표시 일치율은 기존 CAD 90.9%, AI-CAD 97%였고 치료 후에는 88.6%, 89.4%였음. 병리학적 완전관해 예측 성능은 MRI가 가장 높았고, 다변량 분석에서는 MRI 음성·조직학적 등급 3·HER2 양성만 유의한 예측 인자로 남아 AI-CAD는 독립 예측 인자가 아니었음.",
+   "sample": "환자 132명",
+   "condition": "후향적 · 단일기관(한국) · 수술 전 항암치료 환자 · 기존 CAD (computer-aided detection, 컴퓨터 보조 검출)와 AI-CAD 비교 · 독립 연구팀",
+   "version": "v1.1.4.3",
+   "limitations": "허가된 사용목적(암 검출 보조)을 벗어난 치료 반응 평가 활용이며 다변량 분석에서 유의하지 않았음. [원문 확인 2027-01-01]",
+   "conflicts": "이해상충 없음·외부 연구비 없음으로 기재",
+   "source_id": "src_bcc4154fbc09d4d5"
+  },
+  "study_link_46ba828ed06a27ab": {
+   "id": "study_link_46ba828ed06a27ab",
+   "product_id": "854",
+   "study_id": "study_524359d3b789c676",
+   "result": "440개 중 117개(26.6%)가 수술 후 침윤암으로 상향 진단됨. 다변량 분석에서 AI 점수(오즈비 1.009, p=0.007), 50% 이상(1.960, p=0.017), 75% 이상(2.306, p=0.009)이 침윤암 상향과 독립적으로 관련됨.",
+   "sample": "DCIS 440개(여성 420명)",
+   "condition": "후향적 · 단일기관(한국) · 조직검사로 진단된 관상피내암(DCIS, ductal carcinoma in situ) 대상 · 독립 연구팀",
+   "version": "v1.1.4.3",
+   "limitations": "허가된 검출 보조 용도를 벗어난 예후 지표 활용이며 단일기관 후향 자료임. 점수 1점당 오즈비는 1.009로 작음. [원문 확인 2027-01-01]",
+   "conflicts": "이해상충 없음·연구비 없음으로 기재",
+   "source_id": "src_524359d3b789c676"
+  },
+  "study_link_a4c62d08797b4a61": {
+   "id": "study_link_a4c62d08797b4a61",
+   "product_id": "854",
+   "study_id": "study_166b6ed32b94cee5",
+   "result": "AI 단독의 소환율은 10.0%로 영상의학과 의사 판독 3.4%보다 유의하게 높았고(p<0.001), 민감도와 암 발견율은 유의한 차이가 없었음(p=0.086, 0.102). 처음 음성으로 판독된 암 9건 중 5건(전체 암의 17.9%)을 AI가 표시함. AI 소환 648건 중 89.0%는 암이 없는 검사였고 41.2%는 무시해도 되는 표시로 평가됨.",
+   "sample": "검진 유방촬영 6,499건(여성 5,228명, 암 28건)",
+   "condition": "후향적 · 단일 검진기관(한국) · 연속 검진 유방촬영 · AI 단독 대 과거 판독 비교",
+   "version": "v1.1.0.1",
+   "limitations": "초기 버전(v1.1.0.1) 평가이고 암이 28건으로 적음. 소환율 증가라는 불리한 결과가 분명히 제시됨. [원문 확인 2027-01-01]",
+   "conflicts": "관련 연구비 없음으로 기재",
+   "source_id": "src_166b6ed32b94cee5"
+  },
+  "study_link_0f9ed090d3b9e121": {
+   "id": "study_link_0f9ed090d3b9e121",
+   "product_id": "854",
+   "study_id": "study_57eec3e872989ae9",
+   "result": "AI 양성 유방 전체의 양성예측도(PPV, positive predictive value)는 32.5%(213/656)였음. 검진 유방촬영에서는 18.6%(58/312)였고 점수 구간별로 10–49점 5.1%, 50–69점 29.0%, 70–89점 57.9%, 90–100점 96.3%였음. 진단 목적 촬영에서는 45.1%(155/344)였음.",
+   "sample": "유방 656개(여성 599명, 유방암 213개)",
+   "condition": "후향적 · 단일기관(한국) · AI 양성(이상 점수 10 이상) 유방 대상 양성예측도 분석",
+   "version": "v1.1.1.0~v1.1.7.1",
+   "limitations": "AI 양성만 포함해 민감도·특이도는 알 수 없음. 연구 기간에 여러 버전(v1.1.1.0~v1.1.7.1)이 섞여 사용됨. [원문 확인 2027-01-01]",
+   "conflicts": "이해상충 없음으로 기재. 과학기술정보통신부 연구비",
+   "source_id": "src_57eec3e872989ae9"
+  },
+  "study_link_586f543e5487b99c": {
+   "id": "study_link_586f543e5487b99c",
+   "product_id": "854",
+   "study_id": "study_7e3d18d6ce17430d",
+   "result": "8종의 AUROC (area under the curve, 곡선 아래 면적)는 0.82–0.91이었고 1종은 나머지 모두보다 낮았음(p<0.001). 단독 판독에서는 4종만 단일 판독(민감도 62.9%) 대비 비열등했음(알고리즘 민감도 47.2–64.5%). 첫 번째 판독자와 짝지으면 민감도 64.7–67.4%로 1종을 제외하고 이중 판독(67.9%) 대비 비열등했고 특이도는 97.5%로 이중 판독(97.1%)보다 높았음. 저의심 분류로 37.4–65.7%의 검사를 제외하면서 검진 발견암 누락은 1.0% 이하였음.",
+   "sample": "유방촬영 22,778건(검진 발견암 294건, 간격암 151건, 다음 회차 암 209건)",
+   "condition": "후향적 · 영국 국가 검진 2개 기관(케임브리지·노리치, 2017년) · 5개사 상용 알고리즘 8종 직접 비교 · 3년 추적 · 독립 연구팀(케임브리지 대학)",
+   "version": "v1.1.7, v1.1.9",
+   "limitations": "Lunit INSIGHT MMG 두 버전(1.1.7, 1.1.9)이 포함되나 결과가 부호로 표기되어 이 자료만으로 제품별 수치를 특정하지 못함(본문 표·보충자료 확인 필요). 저자는 새 버전이 반드시 더 낫지는 않다고 밝힘. 후향적 모의 분석임. [원문 확인 2027-01-01]",
+   "conflicts": "저자 4명이 Merantix·ScreenPoint Medical·Lunit·iCAD·Google·Therapixel·Volpara와 연구 협약. 연구비는 Future Dreams 자선단체·영국 NIHR·Cancer Research UK",
+   "source_id": "src_7e3d18d6ce17430d"
+  },
+  "study_link_38ca40d1cac19150": {
+   "id": "study_link_38ca40d1cac19150",
+   "product_id": "854",
+   "study_id": "study_f01beed31318bff8",
+   "result": "이전 검진 영상의 AI 의심 점수 중앙값은 간격암 심사 범주가 나쁠수록 높았음: 반대쪽 정상 유방 1.1, 적정(satisfactory) 4.6, 학습점 있는 적정 19.7, 부적정 35.0(p<0.01). 적정 대 그 외를 구분하는 AUC는 0.74(95% 신뢰구간 0.69–0.80)였고, 기준점 6.4에서 적정 사례 양성예측도 92.4%, 심사 판독량 38.7%(792/2,045) 감소로 추정됨.",
+   "sample": "간격암 환자 409명(2013–2024년)",
+   "condition": "후향적 · 영국 국가 검진 2개 기관 · 간격암 환자의 이전 검진 유방촬영 · 제조사 연구비",
+   "version": "v1.1.7",
+   "limitations": "구분 능력(AUC 0.74)은 중간 수준임. 검진 판독이 아니라 사후 질 관리(심사) 분류에 적용한 것이며 Lunit이 연구비를 지원함. [원문 확인 2027-01-01]",
+   "conflicts": "Lunit 연구비 지원(원고 작성 비관여로 기재). 저자 2명은 Hologic·Becton Dickinson·GE Healthcare 강연료 공개",
+   "source_id": "src_f01beed31318bff8"
+  },
+  "study_link_1a1ea935ec7f73c4": {
+   "id": "study_link_1a1ea935ec7f73c4",
+   "product_id": "854",
+   "study_id": "study_4ebd3a7caff37d99",
+   "result": "디지털 유방촬영용 AI를 유방단층촬영에서 만든 합성 유방촬영에 적용하면 이상 점수 중앙값이 낮았고(71% 대 96%, p<0.001) 민감도도 낮았음(76.2% 대 82.8%, p<0.001). 특이도는 높았고(95.5% 대 91.8%) AUC는 비슷했음(0.86 대 0.87, p=0.127). 저자는 현재 제품을 합성 유방촬영에 허가 범위 밖으로 쓰는 것은 피해야 한다고 결론 내림.",
+   "sample": "여성 501명(유방 1,002개: 암 517개, 암 없음 485개)",
+   "condition": "후향적 · 단일기관(한국) · 수술 전 유방암 환자 · 같은 환자의 디지털 유방촬영(FFDM, full-field digital mammography)과 합성 유방촬영(SM, synthetic mammography) 비교 · 독립 연구팀",
+   "version": "v1.1.7.2",
+   "limitations": "평가 대상은 유방촬영용 제품(INSIGHT MMG)이며 유방단층촬영용 제품(INSIGHT DBT)이 아님. 기본 기준점 10%가 합성 영상에서는 다르게 작동한다는 불리한 결과임. 수술 전 환자 집단이라 암 비율이 높음. [원문 확인 2027-01-01]",
+   "conflicts": "저자 2명이 학술지 편집위원(심사 비관여). 보건복지부 연구비(HR22C1302)",
+   "source_id": "src_4ebd3a7caff37d99"
+  },
+  "study_link_13fdf4be3d2cde84": {
+   "id": "study_link_13fdf4be3d2cde84",
+   "product_id": "854",
+   "study_id": "study_fab20b7e6c808887",
+   "result": "한쪽만 분석했을 때 민감도는 양쪽 분석 대비 비열등했으나(78.6% 대 76.7%, 차이 1.9%p), 특이도는 열등했음(81.5% 대 91.9%, 차이 −10.5%p로 비열등 한계 −5%를 벗어남). 유방당 AI 표시 수는 두 방식 모두 평균 0.94개였음.",
+   "sample": "여성 694명(유방 1,388개, 유방암 730개)",
+   "condition": "후향적 · 단일기관(서울대병원) · 유방암 수술 환자의 진단 직전 유방촬영 · 한쪽 유방만 분석(유방 전절제 후 추적 상황 모의) 대 양쪽 분석 비교",
+   "version": null,
+   "limitations": "실제 전절제 환자가 아니라 양쪽 촬영에서 한쪽만 떼어 낸 모의 분석임. 제품은 양쪽 4장 입력을 전제로 개발된 것이어서 한쪽 입력은 허가 조건과 다를 수 있음. 초록과 출판사 페이지 일부만 읽음. [초록만 확인 2027-01-01]",
+   "conflicts": "감사의 글에 Lunit 직원이 소프트웨어 작동 원리를 설명해 주었다고 기재",
+   "source_id": "src_fab20b7e6c808887"
+  },
+  "study_link_e07877dc04660959": {
+   "id": "study_link_e07877dc04660959",
+   "product_id": "854",
+   "study_id": "study_05a7fa5becd51654",
+   "result": "치밀 유방에서 AI 판독의 민감도 88.29%, 특이도 96.34%, 양성예측도 92.2%, 음성예측도 94.4%, 정확도 94.5%로 보고함. 유방촬영+초음파 판독은 민감도 98.71%, 특이도 88.04%, 정확도 91.5%였음.",
+   "sample": "환자 3,300명(유방촬영 6,600건, 유방 이상 소견 4,061개)",
+   "condition": "전향적 · 이집트 · 치밀 유방(BI-RADS c·d) 환자 · 유방촬영+초음파 판독과 AI 판독 비교",
+   "version": "ver. 1.10.2(원문 표기)",
+   "limitations": "AI 민감도(88.3%)가 초음파 병용 판독(98.7%)보다 낮음. 진단 목적 환자가 섞인 집단으로 암 비율이 높아 검진 성능으로 볼 수 없고, 원문의 버전 표기가 불분명함. [원문 확인 2027-01-01]",
+   "conflicts": null,
+   "source_id": "src_05a7fa5becd51654"
+  },
+  "study_link_35d5a93839c2ae4c": {
+   "id": "study_link_35d5a93839c2ae4c",
+   "product_id": "854",
+   "study_id": "study_615e6a40d2326e6e",
+   "result": "의사와 프로그램 2종(S1, S2) 사이 일치율은 75.0–75.6%(카파 0.66–0.68)였고, 나머지 1종(S3)과 다른 방법 사이는 60.2–63.3%(카파 0.49–0.50)였음. S3는 가장 치밀한 범주(d)로 분류한 비율이 14.9%로 다른 방법(40.5–44.0%)보다 낮았고, 이에 따라 5년 유방암 위험 추정치도 달라짐.",
+   "sample": "여성 1,949명",
+   "condition": "후향적 · 단일기관(서울대병원) · 영상의학과 의사와 자동 유방 치밀도 측정 프로그램 3종(Volpara, Lunit INSIGHT MMG, Quantra) 일치도 비교 · 제조사 연구비",
+   "version": "v1.1.4.3",
+   "limitations": "결과에서 프로그램을 S1~S3로 표기해, 읽은 범위에서는 어느 것이 Lunit INSIGHT MMG인지 특정하지 못함(본문 표 확인 필요). 암 검출이 아니라 유방 치밀도 출력 기능에 관한 자료임. [원문 확인 2027-01-01]",
+   "conflicts": "Lunit 연구비(06-2022-3030)와 서울대병원 연구비 지원. 저자 이해상충 없음으로 기재",
+   "source_id": "src_615e6a40d2326e6e"
+  },
+  "study_link_70d161c078a33b8a": {
+   "id": "study_link_70d161c078a33b8a",
+   "product_id": "854",
+   "study_id": "study_418e1028e5f5d99c",
+   "result": "AI와 판독자 합의 사이 일치도는 카파 0.52(일치율 68.2%, 333/488), Volpara와 판독자 합의 사이는 0.50(62.7%), AI와 Volpara 사이는 0.54(61.5%)였음.",
+   "sample": "유방촬영 488건(488명)",
+   "condition": "후향적 · 단일기관(한국) · 연속 유방촬영 · 유방 치밀도 분류 일치도(의사·AI·Volpara)",
+   "version": null,
+   "limitations": "암 검출이 아니라 유방 치밀도 출력 기능 평가임. 일치도는 중간 수준(카파 0.5 안팎)임. 초록만 확인함. [초록만 확인 2027-01-01]",
+   "conflicts": null,
+   "source_id": "src_418e1028e5f5d99c"
+  },
+  "study_link_032ec35dbad56501": {
+   "id": "study_link_032ec35dbad56501",
+   "product_id": "854",
+   "study_id": "study_48488747feec3071",
+   "result": "전문가·일반 영상의학과 의사와 Volpara 사이 일치도는 카파 0.64–0.67(일치율 72.0%)이었으나, 의사와 AI(Lunit INSIGHT MMG) 사이는 카파 0.45–0.58(일치율 56.7–67.0%)로 더 낮았음. Volpara와 AI 사이는 카파 0.53(60.8%)이었음.",
+   "sample": "검진 유방촬영 1,015건",
+   "condition": "후향적 · 단일기관(서울아산병원 건강검진센터) · 유방 치밀도 분류 일치도(의사 4명·Volpara·AI) · 독립 연구팀",
+   "version": null,
+   "limitations": "제품의 유방 치밀도 출력이 비교 프로그램보다 의사와 덜 일치했다는 불리한 결과임. 암 검출 성능 자료는 아님. 초록만 확인함. [초록만 확인 2027-01-01]",
+   "conflicts": null,
+   "source_id": "src_48488747feec3071"
+  },
+  "study_link_bad7806426061ca5": {
+   "id": "study_link_bad7806426061ca5",
+   "product_id": "854",
+   "study_id": "study_312a40945cd0d029",
+   "result": "AI와 유방 영상의학과 의사 사이 가중 카파는 0.72(95% 신뢰구간 0.71–0.73)였음. 유방 치밀도는 나이가 들수록 낮아졌고 동북아시아 출신에서 가장 높았으며, 보형물이 있는 여성이 같은 연령대보다 높았음.",
+   "sample": "신뢰도 평가 15,518건 · 집단 분포 624,133건 · 보형물 4,047명 대 비보형물 396,301명",
+   "condition": "후향적 · 호주 뉴사우스웨일스주 검진(BreastScreen NSW) · AI 유방 치밀도 측정의 신뢰도와 인구 집단 분포 · 독립 연구팀(주 암연구소)",
+   "version": null,
+   "limitations": "암 검출이 아니라 유방 치밀도 출력 기능의 대규모 적용 자료임. 초록만 확인함. [초록만 확인 2027-01-01]",
+   "conflicts": null,
+   "source_id": "src_312a40945cd0d029"
+  },
+  "study_link_7404a681bb4d95ff": {
+   "id": "study_link_7404a681bb4d95ff",
+   "product_id": "854",
+   "study_id": "study_3607b75b73ace972",
+   "result": "수술 전 유방촬영에서 AI(이상 점수 10 이상)는 암 1,001개 중 717개(72%)를 검출하고 284개(28%)를 놓쳤음. 유방촬영 소견이 있는 경우(종괴 β=77.0, 석회화 단독 73.1, 구조 왜곡 49.4, 비대칭 47.6), 침윤 크기(1cm당 β=4.3), HER2 양성(β=9.2)이 높은 점수와 관련됨. 매우 치밀한 유방의 작은 비대칭, 1cm 미만·등밀도 병변, 희미한 무정형 석회화는 검출하지 못함.",
+   "sample": "환자 1,001명(침윤암 830개, 관상피내암 171개)",
+   "condition": "후향적 · 단일기관(서울대병원) · 무증상으로 발견되어 수술받은 유방암 연속 환자 · 독립 연구팀",
+   "version": "v1.1.4.0",
+   "limitations": "암 환자만 포함해 특이도는 평가하지 못함. 보조 초음파 등으로 발견된 무증상 암이 포함되어 유방촬영만으로는 찾기 어려운 암의 비율이 높을 수 있음. 초록만 확인함. [초록만 확인 2027-01-01]",
+   "conflicts": null,
+   "source_id": "src_3607b75b73ace972"
+  },
+  "study_link_98a3011968ddb3f9": {
+   "id": "study_link_98a3011968ddb3f9",
+   "product_id": "854",
+   "study_id": "study_2a8bc378125e25db",
+   "result": "AI의 AUC는 0.874(95% 신뢰구간 0.843–0.905)로 단일 판독 0.811, 이중 판독 0.863과 비교됨. 단일 판독 대비 특이도는 높고(81.0% 대 72.6%, p<0.001) 민감도는 낮았음(80.3% 대 89.6%, p=0.013). AI가 놓친 암 34건 중 22건(64.7%)은 미세석회화였음.",
+   "sample": "여성 1,982명(유방암 193명, 건강 대조 1,299명, 양성 소환 490명)",
+   "condition": "후향적 · 단일기관(싱가포르 KK 여성·아동병원) · 이중 판독 검진 자료에서 뽑은 환자-대조군 · 독립 연구팀",
+   "version": null,
+   "limitations": "민감도가 판독자보다 유의하게 낮은 불리한 결과가 포함됨. 이중 판독 민감도 100%는 후향 설계에서 생긴 값이라고 저자가 밝힘. [초록만 확인 2027-01-01]",
+   "conflicts": null,
+   "source_id": "src_2a8bc378125e25db"
+  },
+  "study_link_c2f252116d29553d": {
+   "id": "study_link_c2f252116d29553d",
+   "product_id": "854",
+   "study_id": "study_a6993f8466e2d39f",
+   "result": "AI 민감도는 전체 93.64%(103건 검출)였고 유방 치밀도별로 ACR A·B 100%, C 94.74%, D 76.47%였음. 유방 치밀도 분류는 AI와 의사가 80.00%(88명)에서 일치함.",
+   "sample": "유방암 환자 110명",
+   "condition": "후향적 · 이집트(카이로 대학병원 등) · 병리로 확진된 유방암 환자 · 독립 연구팀",
+   "version": "ver. 1.10.2(원문 표기)",
+   "limitations": "암 환자 110명만 포함한 소규모 연구로 특이도는 평가하지 못함. 매우 치밀한 유방(ACR D)에서 민감도가 76.5%로 떨어짐. [원문 확인 2027-01-01]",
+   "conflicts": "이해상충 없음·연구비 없음으로 기재",
+   "source_id": "src_a6993f8466e2d39f"
+  },
+  "study_link_736eb3b41d41f60b": {
+   "id": "study_link_736eb3b41d41f60b",
+   "product_id": "854",
+   "study_id": "study_6caf9f9d9169e44e",
+   "result": "AI의 정확도는 90.30%, 양성예측도 94.5%로 영상의학과 의사(82.84%, 82.8%)보다 높았으나, 민감도는 의사(100%)가 AI(93.7%)보다 높았음.",
+   "sample": "환자 130명(병변 134개)",
+   "condition": "단일기관(이집트 카이로 대학병원) · BI-RADS 4·5 병변 대상 · 조직검사 기준 · 독립 연구팀",
+   "version": null,
+   "limitations": "BI-RADS 4·5만 포함해 의사의 특이도·음성예측도는 계산할 수 없다고 저자가 밝힘. 소규모이고 선택된 집단임. [원문 확인 2027-01-01]",
+   "conflicts": "이해상충 없음·연구비 없음으로 기재",
+   "source_id": "src_6caf9f9d9169e44e"
+  },
+  "study_link_f6d3b17cd97bdbde": {
+   "id": "study_link_f6d3b17cd97bdbde",
+   "product_id": "854",
+   "study_id": "study_d74175cb1a0d0ec1",
+   "result": "디지털 유방촬영의 민감도는 AI 보조 시 93.9%, 조영증강 병용 시 94.4%였고 둘을 함께 쓰면 97.2%로 높아졌음(p<0.001). 음성예측도는 80.6%·79.6%에서 89.8%로, 정확도는 91.1%·88.8%에서 94.0%로 높아졌음.",
+   "sample": "유방 병변 1,524개(악성 1,165개, 양성 359개)",
+   "condition": "후향적 · 이집트 · BI-RADS 4·5 유방 병변 · 조영증강 유방촬영(CEM, contrast-enhanced mammography)과 AI 판독 병용 평가 · 독립 연구팀",
+   "version": "ver. 1.10.2(원문 표기)",
+   "limitations": "BI-RADS 4·5 병변만 포함해 악성 비율이 76.5%로 매우 높은 집단임. 원문의 버전 표기가 불분명함. 초록과 Methods 일부를 읽음. [원문 확인 2027-01-01]",
+   "conflicts": "이해상충 없음으로 기재",
+   "source_id": "src_d74175cb1a0d0ec1"
+  },
+  "study_link_9383a1f22eec6c19": {
+   "id": "study_link_9383a1f22eec6c19",
+   "product_id": "854",
+   "study_id": "study_2b227ccbd0497550",
+   "result": "AI 점수는 깨끗한 수술 부위 평균 15%(0–26%), 수술 후 양성 변화 평균 48.2%(10–88%), 재발암 평균 87.7%(65–99%)였음. 수술 부위 암 예측의 ROC 곡선 아래 면적은 0.906, 양성 변화와 재발을 가르는 최적 기준점은 56.5%였고, 병리·초음파 결과와의 일치도는 카파 0.894였음.",
+   "sample": "수술 후 유방촬영 577건(의심·악성 소견 62건은 조직검사로 확인)",
+   "condition": "후향적 코호트 · 이집트 · 유방암 수술 후 유방촬영 · 수술 부위 재발 평가 · 독립 연구팀",
+   "version": "ver. 1.10.2(원문 표기)",
+   "limitations": "수술 후 양성 변화의 점수 범위(10–88%)가 재발(65–99%)과 겹침. 제품 기본 기준점(10%)이 아니라 56.5%를 사용해야 구분이 되었음. 단일기관 후향 자료임. [원문 확인 2027-01-01]",
+   "conflicts": null,
+   "source_id": "src_2b227ccbd0497550"
+  },
+  "study_link_d78a866cba2900e9": {
+   "id": "study_link_d78a866cba2900e9",
+   "product_id": "854",
+   "study_id": "study_06d1a6e0749b7ed8",
+   "result": "유방 치밀도 분류에서 AI와 판독자 1 사이 일치도는 카파 0.879, 판독자 2와는 카파 0.599였음.",
+   "sample": "여성 592명",
+   "condition": "후향적 · 이집트 · 유방 치밀도 분류 일치도(AI 대 영상의학과 의사 2명) · 독립 연구팀",
+   "version": null,
+   "limitations": "판독자에 따라 일치도 차이가 큼. 암 검출이 아니라 유방 치밀도 출력 기능 평가이며, 원문이 제품을 'Lunit INSIGHT FFDM'(후지필름 장비 탑재)으로 표기해 INSIGHT MMG와 같은 제품인지 확인이 필요함. [원문 확인 2027-01-01]",
+   "conflicts": null,
+   "source_id": "src_06d1a6e0749b7ed8"
+  },
   "study_link_667947bd090d9a55": {
    "id": "study_link_667947bd090d9a55",
    "product_id": "236",
@@ -5619,6 +7860,210 @@
    "conflicts": null,
    "source_id": "src_6bd29d321f097bb1"
   },
+  "study_link_376de22528873e1f": {
+   "id": "study_link_376de22528873e1f",
+   "product_id": "236",
+   "study_id": "study_4c79534751135841",
+   "result": "수동 점수에서 확인된 관상동맥 석회화(CAC, coronary artery calcium) 병변 6,218개에 대한 병변 단위 민감도는 93.3%(5,800개), 위양성은 환자당 0.11개였음. Agatston 점수의 급내상관계수(ICC, intraclass correlation coefficient)는 전체 0.99(좌주간지 0.91, 좌전하행지 0.99, 좌회선지 0.96, 우관상동맥 0.99)였고 위험 범주(0, 1~10, 11~100, 101~400, 400 초과) 일치도는 가중 κ 0.94였음. 위양성 원인은 영상 잡음 29.1%, 대동맥 벽 석회화 25.5%, 심막 석회화 24.3%였음.",
+   "sample": "2,985명(무증상 2,647·유증상 220·판막 질환 118)",
+   "condition": "후향적 검증 · 기존 심장 CT 코호트 3개(CT 기종 4종) · 수동 점수 기준 · 개발 참여 연구팀",
+   "version": "AVIEW CAC 연구용 시제품(버전 미기재)",
+   "limitations": "개발에 참여한 연구팀의 검증이고 시판 전 연구용 시제품으로 기재되어 현재 판매 버전과 같은지 확인이 필요함. 좌주간지는 ICC 0.91로 다른 혈관보다 낮았음. [원문 확인 2027-01-01]",
+   "conflicts": "저자 Lee JG가 코어라인소프트 주식 보유",
+   "source_id": "src_4c79534751135841"
+  },
+  "study_link_c9432a120efeda36": {
+   "id": "study_link_c9432a120efeda36",
+   "product_id": "236",
+   "study_id": "study_c0ac9194153289ac",
+   "result": "자동 점수와 수동 점수의 ICC는 1.5mm 0.982, 3mm 0.969였음. 중증도 범주(0, 1~100, 101~400, 400 초과) 일치도는 1.5mm 가중 κ 0.851(95% 신뢰구간 0.823~0.879), 3mm 0.961(0.945~0.974)로 3mm에서 더 높았음.",
+   "sample": "844명(CT 1,688건)",
+   "condition": "후향적 · 단일 기관 · 심전도 동기 칼슘 점수 CT 1.5mm·3mm 비교 · 수동 점수 기준 · 제조사 직원 공저",
+   "version": null,
+   "limitations": "이미 등록된 연세대 학위논문(슬라이스 두께별 자동 CAC 점수 일치도)과 같은 연구일 가능성이 있어 중복 여부 확인이 필요함. 기준 수동 점수도 같은 제품의 수동 기능으로 매겼음. [원문 확인 2027-01-01]",
+   "conflicts": "Hong S, Park HJ가 코어라인소프트 직원, 회사가 소프트웨어 지원. Yang DH는 코어라인소프트와 기술이전 계약",
+   "source_id": "src_c0ac9194153289ac"
+  },
+  "study_link_a986ff678ca7f271": {
+   "id": "study_link_a986ff678ca7f271",
+   "product_id": "236",
+   "study_id": "study_1be565c20dffd7d2",
+   "result": "얇은 절편·선명 커널 저선량 CT 원본에 자동 점수를 적용하면 수동 칼슘 점수 CT 대비 치우침이 206.7, 일치상관계수(CCC, concordance correlation coefficient)가 0.269, 위험 범주 가중 κ가 0.115로 일치가 나빴음. 제품 내 딥러닝 커널 변환과 두께 변환을 거치면 치우침 -3.45, CCC 0.881(95% 신뢰구간 0.750~0.960), 가중 κ 0.792(0.731~0.847)로 좋아졌음.",
+   "sample": "225쌍",
+   "condition": "후향적 · 다기관(4개 기관) · 같은 환자의 저선량 흉부 CT와 칼슘 점수 CT 쌍 · 제조사 직원 공저",
+   "version": "v1.1.43",
+   "limitations": "변환 없이 쓰면 가중 κ 0.115 수준이어서 도입 기관의 재구성 조건에 따라 결과가 크게 달라질 수 있음. 제조사 직원이 분석에 참여했고 225쌍의 후향 자료임. [원문 확인 2027-01-01]",
+   "conflicts": "Hong S가 코어라인소프트 직원, 회사가 소프트웨어와 기술 지원 제공",
+   "source_id": "src_1be565c20dffd7d2"
+  },
+  "study_link_211124cb2a84279b": {
+   "id": "study_link_211124cb2a84279b",
+   "product_id": "236",
+   "study_id": "study_f33698f9b3d9f31d",
+   "result": "인공지능과 전문가의 칼슘 점수 상관은 Pearson R 0.996이었음. 그럼에도 14%에서 관상동맥 칼슘 자료·보고 체계(CAC-DRS, Coronary Artery Calcium Data and Reporting System) 범주가 바뀌었고, 이 중 13건은 범주 0과 1 사이였음. 원인은 인공지능의 우관상동맥 석회화 과소 측정, 우심실 음영 과대 측정, 사람의 우관상동맥 석회화 과소 측정이었음.",
+   "sample": "100건",
+   "condition": "후향적 · 무작위 추출한 비조영 칼슘 점수 CT · 전문가 판독 비교 · 독립 연구팀(미국)",
+   "version": "Coreline AVIEW(버전 미기재)",
+   "limitations": "점수 0과 1의 구분은 치료 결정에 영향을 줄 수 있어 낮은 점수 구간의 오분류가 주의점임. 100건의 소규모 자료이고 초록만 확인함. [초록만 확인 2027-01-01]",
+   "conflicts": null,
+   "source_id": "src_f33698f9b3d9f31d"
+  },
+  "study_link_c0c5e5a69a29b00b": {
+   "id": "study_link_c0c5e5a69a29b00b",
+   "product_id": "236",
+   "study_id": "study_4304f50f706706fe",
+   "result": "환자 단위 석회화 검출 민감도 85%, 특이도 90%였고 점수 일치도는 0.88(95% 신뢰구간 0.827~0.918)이었음. 위험 범주 일치는 가중 κ 0.8이었으나 44%에서 범주가 바뀌었고 39%는 한 단계 낮게 분류됨. 혈관별 일치도는 좌회선지 0.716에서 좌전하행지 0.863 범위였음.",
+   "sample": "종양 환자 100명",
+   "condition": "후향적 · 단일 기관(스위스 취리히) · 독립 연구팀 · 비동기 PET/CT의 CT 대 심전도 동기 CT 수동 점수",
+   "version": "클라우드 버전(버전 번호 미기재)",
+   "limitations": "호흡 조절과 심전도 동기가 없는 영상이라 39%에서 위험 범주가 한 단계 낮게 나온 점이 한계임. 같은 연구팀의 등록 논문(Journal of Nuclear Cardiology 2023)과 대상이 일부 겹칠 수 있음. [원문 확인 2027-01-01]",
+   "conflicts": "이해관계 없음으로 기재(소속 병원과 GE Healthcare의 연구 협약은 본 연구와 무관으로 기재). 제조사 연구비 기재 없음",
+   "source_id": "src_4304f50f706706fe"
+  },
+  "study_link_884087b5a4dc01fb": {
+   "id": "study_link_884087b5a4dc01fb",
+   "product_id": "236",
+   "study_id": "study_92619e0baa4bfb53",
+   "result": "Agatston 점수 1,000 이상인 고점수군에서 수동 기준 점수는 2200±1620, 자동 점수는 1300±1011로 평균 38.6±26% 낮게 나왔고 급내상관은 0.714(95% 신뢰구간 0.546~0.827)였음. 영상 품질이 충분하면 1,000 이상으로 바르게 분류한 비율이 유의하게 높았고(p=0.01) 그 경우 70% 넘게 바르게 분류함. 대조군에서는 모두 1,000 미만으로 바르게 분류해 위양성이 없었음.",
+   "sample": "100명",
+   "condition": "후향적 · 단일 기관(스위스 취리히) · 독립 연구팀 · 고점수군 50명과 대조군 50명",
+   "version": "v1.1.42(본문 표기 \"v1.1.42.-win\")",
+   "limitations": "고점수 구간에서 뚜렷한 과소 측정이 확인된 불리한 결과임. 대상 집단이 앞선 논문과 일부 겹친다고 본문에 기재됨. [원문 확인 2027-01-01]",
+   "conflicts": "이해관계 없음으로 기재. 취리히대학 연구 프로그램과 Palatin 재단 지원",
+   "source_id": "src_92619e0baa4bfb53"
+  },
+  "study_link_a3fc4320043e593b": {
+   "id": "study_link_a3fc4320043e593b",
+   "product_id": "236",
+   "study_id": "study_bdc7065190fc645d",
+   "result": "추적 9.3년 동안 10년 급성 관상동맥 사건 발생률은 0.7%였음. 다변량 분석에서 자동 CAC 점수는 유의한 위험 요인이었음(CAC 0 초과 대 0, 10년 발생률 6.2% 대 0.2%, P<0.001). CAC 0 초과군에서 평균 심장 선량별 10년 발생률은 0Gy 0%, 0~3Gy 3.7%, 3Gy 초과 13.7%였으나 유의하지 않았음(P=0.133). CAC 점수는 급성 관상동맥 사건 외 심장 질환을 예측하지 못했음(P>0.05).",
+   "sample": "1,111명(방사선치료 511명, 비치료 600명)",
+   "condition": "후향적 코호트 · 단일 기관 · 방사선치료 계획 CT와 PET-CT(비동기)에 자동 점수 적용 · 예후 분석",
+   "version": "v1.1.38.6",
+   "limitations": "사건 수가 적고(10년 발생률 0.7%) 자동 점수의 정확도를 수동 점수와 직접 비교하지는 않았음. 심전도 동기 없는 계획 CT·PET-CT 영상을 씀. [원문 확인 2027-01-01]",
+   "conflicts": "이해관계 없음으로 기재",
+   "source_id": "src_bdc7065190fc645d"
+  },
+  "study_link_0a31a4b630b92f2c": {
+   "id": "study_link_0a31a4b630b92f2c",
+   "product_id": "236",
+   "study_id": "study_f80fbbe370057b6b",
+   "result": "12년 전체 사망률은 8.5%(191명)였고 CAC 범주별로 0점 3.2%, 1~10점 4.9%, 11~100점 8.0%, 101~400점 11.5%, 400점 초과 17%였음. CAC 400점 초과는 0점 대비 전체 사망 위험비 5.75(95% 신뢰구간 2.08~15.92), 보정 후 3.80(1.35~10.74)이었음. 암 외 사망은 보정 전 위험비 10.62(1.43~78.98)였으나 보정 후에는 유의하지 않았음.",
+   "sample": "2,239명(추적 중앙값 190개월)",
+   "condition": "이탈리아 MILD 폐암 검진 시험 기저 저선량 CT의 후향 분석 · 독립 연구팀 · 예후 분석",
+   "version": null,
+   "limitations": "자동 점수의 정확도를 수동 점수와 비교한 연구가 아니라 예후 연관 분석임. 암 외 사망과의 관련은 보정 후 유의하지 않았음. 같은 내용의 medRxiv 사전공개본(10.1101/2022.06.13.22276338)이 있음. [원문 확인 2027-01-01]",
+   "conflicts": "이해관계 없음으로 기재",
+   "source_id": "src_f80fbbe370057b6b"
+  },
+  "study_link_f52109367729f196": {
+   "id": "study_link_f52109367729f196",
+   "product_id": "236",
+   "study_id": "study_8f745cc29738c77d",
+   "result": "자동 CAC 400 이상은 6년 전체 사망(위험비 2.13, 95% 신뢰구간 1.36~3.28), 암 외 사망(3.22, 1.62~6.39), 심혈관 사망(4.66, 1.80~12.58)을 독립적으로 예측했음. 저감쇠 영역 비율(%LAA, percentage of low attenuation areas)도 사망을 독립적으로 예측했음. 보정 후 폐암 발생과는 유의한 관련이 없었음.",
+   "sample": "4,098명",
+   "condition": "전향 검진 시험(이탈리아 BioMILD) 기저 저선량 CT 분석 · 독립 연구팀 · 예후 분석",
+   "version": null,
+   "limitations": "칼슘 점수와 폐기종 정량을 같은 회사 소프트웨어로 함께 분석해 폐기종 부분은 이 제품(AVIEW CAC) 범위가 아님. 수동 점수와의 정확도 비교는 없음. [원문 확인 2027-01-01]",
+   "conflicts": "이해관계 없음으로 기재. 이탈리아 암연구협회·보건부, 미국 국립암연구소, Gensignia Life Science 지원",
+   "source_id": "src_8f745cc29738c77d"
+  },
+  "study_link_da5e61e07acf59c2": {
+   "id": "study_link_da5e61e07acf59c2",
+   "product_id": "236",
+   "study_id": "study_2b6fc68fba81090c",
+   "result": "자동 CAC 점수 중앙값은 여성 8.7, 남성 41이었음(p<0.0001). 12년 전체 사망률은 여성 4.1%, 남성 7.7%였고(p<0.0001) 남녀 모두 CAC 점수가 높을수록 전체 사망이 늘었음(로그순위 p<0.0001). 폐암 발생률은 남녀 차이가 없었고 12년 폐암 사망률은 여성 1.0%, 남성 1.9%였음(p=0.0052).",
+   "sample": "6,495명(여성 2,368명, 남성 4,127명)",
+   "condition": "검진 시험 2개(MILD·BioMILD) 자료의 후향 분석 · 독립 연구팀 · 성별 비교",
+   "version": null,
+   "limitations": "제품은 공변량 측정 도구로 쓰였고 성능 평가는 없음. 위 MILD·BioMILD 논문과 대상이 겹침. [원문 확인 2027-01-01]",
+   "conflicts": "이해관계 없음으로 기재. 이탈리아 암연구협회·보건부 지원",
+   "source_id": "src_2b6fc68fba81090c"
+  },
+  "study_link_75510edbbeba5cb8": {
+   "id": "study_link_75510edbbeba5cb8",
+   "product_id": "236",
+   "study_id": "study_5bee39852cfc8fea",
+   "result": "CAC 400 이상 110명(20.5%), 100~399 149명(27.8%), 100 미만 277명(51.7%)이었음. 5년 생존율은 전체 80.3%, CAC 100 미만 84.7%, 100~399 77.5%, 400 이상 73.5%였음(p=0.0047).",
+   "sample": "1기 폐암 수술 환자 536명",
+   "condition": "후향적 코호트 · 단일 기관(이탈리아) · 독립 연구팀 · 수술 전 흉부 CT 자동 점수의 예후 분석",
+   "version": null,
+   "limitations": "절편 두께가 1~5mm로 다양한 진단용 CT를 썼고 점수 정확도 검증은 없음. 단일 기관 후향 분석임. [원문 확인 2027-01-01]",
+   "conflicts": "이해관계 없음으로 기재",
+   "source_id": "src_5bee39852cfc8fea"
+  },
+  "study_link_39279156e097fa0c": {
+   "id": "study_link_39279156e097fa0c",
+   "product_id": "236",
+   "study_id": "study_618bf32fcabd13cf",
+   "result": "육안 CAC 점수는 AVIEW CAC 자동 Agatston 점수와 유의한 상관을 보였음(r=0.72, P<0.001, 비조영 CT 30건). 방사선치료 후 22.3%에서 3등급 이상 심장 사건이 있었고, 다변량 모형에서 육안 CAC 점수 5 초과(위험비 2.51, 95% 신뢰구간 1.08~5.86)와 좌측 관상동맥 15Gy 조사 용적(위험비 1.38)이 독립 위험 요인이었음.",
+   "sample": "233명(자동 점수 비교는 비조영 CT 30건)",
+   "condition": "후향적 코호트 · 미국 · 독립 연구팀 · 육안 CAC 점수가 주 지표, 자동 점수는 일부 증례 비교용",
+   "version": null,
+   "limitations": "제품은 30건의 비교 기준으로만 쓰였고 예후 분석은 육안 점수 기반임. 상관계수 0.72는 자동 점수와 육안 등급 사이의 값이어서 제품 정확도로 해석하기 어려움. [원문 확인 2027-01-01]",
+   "conflicts": "북미영상의학회 연구교육재단 전공의 연구비 지원. 제조사 관련 기재 없음",
+   "source_id": "src_618bf32fcabd13cf"
+  },
+  "study_link_0561e1ad1cb22ac8": {
+   "id": "study_link_0561e1ad1cb22ac8",
+   "product_id": "236",
+   "study_id": "study_03bcec1e2a62b900",
+   "result": "영상이 있는 166명 중 78.9%는 측정 가능한 CAC가 없었음. 10년 3등급 이상 심장 사건 발생률은 8.5%(95% 신뢰구간 4.7~13.6%, 13건)였고, 림프절 양성 환자에서 위험이 약 3배였음(위험비 3.30).",
+   "sample": "174명(영상이 있는 166명에 CAC 산출)",
+   "condition": "후향적 코호트 · 미국 · 독립 연구팀 · 치료 전 비조영 CT에 자동 점수 적용",
+   "version": null,
+   "limitations": "사건이 13건뿐이고 CAC가 있는 환자가 적어 CAC와 심장 사건의 관련을 평가하기 어려움. 제품 정확도 검증은 없음. [원문 확인 2027-01-01]",
+   "conflicts": "이해관계 없음, 연구비 없음으로 기재",
+   "source_id": "src_03bcec1e2a62b900"
+  },
+  "study_link_254e6e64446bda78": {
+   "id": "study_link_254e6e64446bda78",
+   "product_id": "236",
+   "study_id": "study_a6d921f5006569a3",
+   "result": "방사선치료 후 주요 심뇌혈관 사건은 유도 코호트 6.1%, 검증 코호트 5.6%에서 발생함. CAC를 포함한 치료 후 위험 점수의 저·중·고위험군 사건 발생률은 유도 코호트 2.7%, 8.9%, 19.8%, 검증 코호트 3.9%, 6.6%, 16.4%였음. 자동 점수는 무작위 일부 환자의 계획 CT에서 함께 측정됐다고 기재됨.",
+   "sample": "유도 코호트 1,117명, 검증 코호트 413명",
+   "condition": "후향적 코호트 · 미국 Mayo Clinic · 독립 연구팀 · 수동 CAC 평가가 주 지표, 자동 점수는 무작위 일부 환자에 적용",
+   "version": null,
+   "limitations": "자동 점수를 적용한 환자 수와 수동 평가와의 일치 결과는 확인한 범위에서 찾지 못했음. 제품 성능 근거로서의 비중은 낮음. 발행 연도는 Europe PMC 표기(2026)를 따랐고 PubMed 등재 번호로 보아 온라인 공개는 더 이른 것으로 보임. [원문 확인 2027-01-01]",
+   "conflicts": "이해관계 없음으로 기재. 미국 국립보건원·국립암연구소 등 지원",
+   "source_id": "src_a6d921f5006569a3"
+  },
+  "study_link_fde11b80f7b5e596": {
+   "id": "study_link_fde11b80f7b5e596",
+   "product_id": "236",
+   "study_id": "study_31e4bd997f4419ca",
+   "result": "321명 중 17%에서 방사선 유발 심장 질환이 발생했고 면역관문억제제 사용은 전체 발생률에 영향을 주지 않았음. 기저 CAC는 자동으로 산출한 Agatston 점수로 위험 보정에 쓰였음.",
+   "sample": "321명",
+   "condition": "후향적 코호트 · 단일 기관(한국) · 기저 CAC를 자동 산출해 보정 변수로 사용",
+   "version": null,
+   "limitations": "제품은 보정 변수 측정에만 쓰였고 성능 평가는 없음. [원문 확인 2027-01-01]",
+   "conflicts": "한국연구재단·연세대학교 의과대학 연구비 지원",
+   "source_id": "src_31e4bd997f4419ca"
+  },
+  "study_link_629f9a93d0a180a3": {
+   "id": "study_link_629f9a93d0a180a3",
+   "product_id": "236",
+   "study_id": "study_627b4f392599b83f",
+   "result": "비동기 흉부 CT에서 자동으로 잰 CAC 부피와 대동맥 석회화 부피를 합한 흉부 혈관 석회화는 흉추 12번 골밀도와 모든 체형 표현형에서 역상관을 보였음(β -0.38, -0.36, -0.24, 모두 p<0.01). 근육 사이 지방 지수는 혈관 석회화와 독립적으로 관련됐음(β 0.15, 95% 신뢰구간 0.015~0.28, p=0.029).",
+   "sample": "만성폐쇄성폐질환 환자 539명",
+   "condition": "전향 다기관 코호트(독일 COSYCONET)의 흉부 CT 후향 분석 · 제조사 소프트웨어 지원",
+   "version": "v1.1.42.8-win",
+   "limitations": "제품은 여러 측정 도구 중 하나로 쓰였고 정확도 검증은 없음. Agatston 점수가 아니라 부피를 대동맥 석회화와 합산한 지표를 썼음. [원문 확인 2027-01-01]",
+   "conflicts": "Siemens Healthineers와 코어라인소프트가 소프트웨어 지원",
+   "source_id": "src_627b4f392599b83f"
+  },
+  "study_link_8c50b38560e28eeb": {
+   "id": "study_link_8c50b38560e28eeb",
+   "product_id": "236",
+   "study_id": "study_25902980876ddc2e",
+   "result": "초저선량 CT의 자동 CAC가 없거나 적은(A0/A1) 240명 중 80명(33.3%)에서 경동맥 초음파로 측정 가능한 죽상반이 있었고, 중증 죽상반 18건 중 10건(55.6%)이 이 군에 있었음. CAC 자료로는 173명 중 23명(13.3%)이 지질 강하 치료 대상으로 분류됐고, A0/A1 군에서 26명이 위험 요인(18명) 또는 초음파 소견(8명)으로 추가 분류됨.",
+   "sample": "250명",
+   "condition": "전향적 관찰 · 단일 기관(이탈리아 PEOPLHE 검진 시험) · 독립 연구팀 · 초저선량 CT 자동 CAC와 경동맥 초음파 비교",
+   "version": null,
+   "limitations": "제품 정확도가 아니라 CAC 지표 자체의 한계를 보여 주는 연구임. 250명 단일 기관 자료이고 실제 심혈관 사건 추적은 없음. [원문 확인 2027-01-01]",
+   "conflicts": "제품 관련 회사와 관계 없음으로 기재. Fondazione Cariparma 지원",
+   "source_id": "src_25902980876ddc2e"
+  },
   "study_link_c02671eb8e237b4a": {
    "id": "study_link_c02671eb8e237b4a",
    "product_id": "309",
@@ -5642,6 +8087,30 @@
    "limitations": "허가 임상(AUC 0.907)보다 낮음. 개발 초기 모델이라 현재 제품 성능과 다를 수 있음.",
    "conflicts": "저자 4명 모두 딥카디오 소속을 겸함",
    "source_id": "src_9b9ae3143b1a8c76"
+  },
+  "study_link_213034896b32d4d6": {
+   "id": "study_link_213034896b32d4d6",
+   "product_id": "309",
+   "study_id": "study_09d6040cd80e529d",
+   "result": "무작위 배정 시험의 결과는 아직 보고되지 않음(1차 평가변수: 6개월 내 새로 진단된 심방세동 발생률). 시험 전 외부 검증(서울대·아주대·이대서울·충북대병원 심전도 20,462건)에서 AUROC (area under the receiver operating characteristic curve, 수신자 조작 특성 곡선 아래 면적) 0.897(95% 신뢰구간 0.892~0.901), 민감도 89.2%(88.6~89.8), 특이도 71.0%, 양성예측도 74.6%로 기재함. 바탕이 된 선행 모델(Sci Rep 2021)의 AUROC는 0.75였고 이후 앙상블 모델로 개선했다고 밝힘.",
+   "sample": "시험 계획 1,230명(군당 615명) / 시험 전 외부 검증 심전도 20,462건(4개 병원) / 학습 심전도 16,496건(단일기관, 2005~2025년)",
+   "condition": "설계 논문(Design Paper) · 전향적 · 다기관(국내 상급종합병원 13곳) · 무작위 대조 우월성 시험 계획 · 제조사 공동창업자가 저자로 참여. 시험 결과는 아직 없고, 시험 전 외부 검증 수치를 함께 기재함",
+   "version": null,
+   "limitations": "설계 논문이므로 효과 근거로 쓸 수 없음. 외부 검증 수치는 본문에 한 단락으로만 제시되어 대상자 구성·유병률·분석 방법을 확인할 수 없고, 저자도 이 알고리즘의 결과 자료가 이전에 출판된 적이 없다고 밝힘. 특이도 71.0%와 양성예측도 74.6%는 신뢰구간이 없음. [원문 확인 2027-01-01]",
+   "conflicts": "교신저자 백용수(딥카디오 최고기술책임자)와 김대혁(공동대표)이 딥카디오 공동창업자임. 논문은 회사가 환자 등록·기관 관리·결과 판정·통계 분석·원고 작성에 관여하지 않는다고 기재함. 연구비는 인하대 연구비와 한국보건산업진흥원 과제(RS-2025-25460091). ClinicalTrials.gov NCT07173673",
+   "source_id": "src_09d6040cd80e529d"
+  },
+  "study_link_00b15602c7047a1a": {
+   "id": "study_link_00b15602c7047a1a",
+   "product_id": "309",
+   "study_id": "study_0c3b8f76f1f6c0b4",
+   "result": "추적 중앙값 7.6년 동안 1,383명(3.06%)에게 심방세동이 새로 생김. AI 심전도 위험 점수의 AUROC 0.719(95% 신뢰구간 0.695~0.743), 임상 점수 CHARGE-AF 0.708(0.687~0.729)로 신뢰구간이 겹치며 차이 검정값은 제시되지 않음. 나이를 더하면 AUROC 0.740, AI 추정 심장 나이까지 더하면 0.757. 예측 1년 위험 저·중·고 군의 5년 누적 발생률은 2.1%, 7.1%, 12.8%(p<0.001).",
+   "sample": "45,239명(심방세동 병력 없는 참가자, 2006~2010년 기저 12유도 심전도)",
+   "condition": "후향적 코호트 분석 · 영국 UK Biobank · 제조사 소속 저자 참여 · 학회 초록",
+   "version": null,
+   "limitations": "학회 초록이라 방법 상세가 없고, AI 단독과 CHARGE-AF의 AUC 차이(0.719 대 0.708)는 신뢰구간이 겹쳐 우월하다고 보기 어려움. 제품의 허가 용도(현재 숨어 있는 발작성 심방세동 가능성)와 달리 장기 신규 발생 예측을 본 연구임. [초록만 확인 2027-01-01]",
+   "conflicts": "저자 6명 중 3명이 DeepCardio Inc. 소속으로 기재됨(Crossref 소속 정보). 연구비 기재는 확인하지 못함",
+   "source_id": "src_0c3b8f76f1f6c0b4"
   },
   "study_link_4869080fb0b25baa": {
    "id": "study_link_4869080fb0b25baa",
@@ -5678,6 +8147,18 @@
    "limitations": "학회 초록이라 정식 논문 확인 필요. 연관성만 보여 줌.",
    "conflicts": null,
    "source_id": "src_6067b9bf31dc06a2"
+  },
+  "study_link_6660829d4f46cef1": {
+   "id": "study_link_6660829d4f46cef1",
+   "product_id": "653",
+   "study_id": "study_b96bb06bc40528e5",
+   "result": "전체 사망에 대한 통합 AUROC 0.848(95% 신뢰구간 0.805~0.884, 4편)이나 95% 예측구간이 0.556~0.962로 넓고 이질성 I²=99.9%임. 장기 전체 사망 통합 위험비 1.86(1.56~2.21, 4편)이며, 여기에 딥카디오 연구의 값(심전도 나이가 실제보다 6세 이상 많을 때 위험비 1.60, 1.42~1.79)이 포함됨. 11편 중 10편이 비뚤림 위험 높음으로 평가되었고, 딥카디오 연구는 환자 단위 자료 분리를 보고하지 않았으며 저자 전원이 회사 소속이라는 점이 지적됨.",
+   "sample": "포함 연구 11편(2020~2025년 출판, 6개국)",
+   "condition": "체계적 문헌고찰·메타분석 · 독립 연구팀(경상국립대 등) · 포함 연구 11편 가운데 1편이 딥카디오 심장 나이 연구(Baek 등, Front Cardiovasc Med 2023)",
+   "version": null,
+   "limitations": "심장 나이 알고리즘이 제품과 같은 모델이라는 전제는 이미 등록된 Front Cardiovasc Med 2023 논문과 같음(제조사 보도에서는 이 논문을 SmartECG-CV risk 연구로 소개함). 딥카디오 연구는 AUROC 통합에는 들어가지 않고 위험비 통합에만 쓰임. [원문 확인 2027-01-01]",
+   "conflicts": "저자 이해상충 없음, 연구비 없음으로 기재. 제조사와 무관한 연구팀",
+   "source_id": "src_b96bb06bc40528e5"
   },
   "study_link_81a04df212b7f7f1": {
    "id": "study_link_81a04df212b7f7f1",
@@ -5750,6 +8231,18 @@
    "limitations": "결과가 아직 없음",
    "conflicts": null,
    "source_id": "src_00a9c17c90970339"
+  },
+  "study_link_665885c5855416a4": {
+   "id": "study_link_665885c5855416a4",
+   "product_id": "936",
+   "study_id": "study_dc945c70443bc84e",
+   "result": "Heuron AD로 3T MRI(magnetic resonance imaging, 자기공명영상)에서 미리 정한 17개 영역 부피를 측정했을 때 아밀로이드 PET(positron emission tomography, 양전자방출단층촬영) 양성군은 9개 영역에서 부피가 유의하게 작았음. 편도체·하두정엽·상측두엽 부피로 아밀로이드 양성을 예측한 모형의 AUROC(area under the curve, 곡선 아래 면적)는 0.79(본문 0.795)였음. 해마 부피는 변수 선택에는 남았으나 최종 다변량 모형에서 유의하지 않았음(p=0.100).",
+   "sample": "206명 등록 (부피 분석 표는 아밀로이드 음성 105명·양성 95명)",
+   "condition": "전향적 코호트 · 단일기관(대만 기억 클리닉) · 2년 추적 · 독립 연구팀 (Heuron AD는 평가 대상이 아니라 부피 측정 도구로 사용됨)",
+   "version": "v1.0.4.0",
+   "limitations": "Heuron AD의 측정 정확도 자체를 검증한 연구가 아니라 제품을 측정 도구로 쓴 실사용 사례임. 단일기관 관찰 연구이며 부피 기반 예측 모형은 외부 검증이 없음. [원문 확인 2027-01-01]",
+   "conflicts": "저자 이해상충 없음으로 기재. 휴런 소속 저자 없음",
+   "source_id": "src_dc945c70443bc84e"
   },
   "study_link_cce451d75a915798": {
    "id": "study_link_cce451d75a915798",
@@ -5955,6 +8448,18 @@
    "conflicts": null,
    "source_id": "src_db5e362c07cff127"
   },
+  "study_link_2322acbdd32a4e64": {
+   "id": "study_link_2322acbdd32a4e64",
+   "product_id": "820",
+   "study_id": "study_0f865600998aef2b",
+   "result": "Heuron IPD가 판정한 나이그로좀 1(nigrosome 1) 이상(한쪽 또는 양쪽)으로 루이소체 치매(DLB, dementia with Lewy bodies)와 알츠하이머병을 구분했을 때 민감도 83.3%, 특이도 96.0%, 균형 정확도 89.7%였음. 도파민 운반체 영상을 찍은 루이소체 치매 환자의 83.3%에서 나이그로좀 1 이상이 있었고, 이상 범위가 넓을수록 도파민 운반체 영상 이상 빈도가 유의하게 높았음.",
+   "sample": "73명 (루이소체 치매 24명, 알츠하이머병 25명, 주관적 인지 저하 24명)",
+   "condition": "후향적 · 단일기관(연세대 원주의대) · 진단 정확도 연구 · 저자 소속에 휴런 없음",
+   "version": null,
+   "limitations": "후향적 단일기관 소규모(군당 24~25명) 연구이며 제품의 허가 용도(파킨슨증)를 벗어난 적용임. 전문을 구하지 못해 초록만 확인했으므로 버전·이해상충·세부 수치는 전문 확인이 필요함. [초록만 확인 2027-01-01]",
+   "conflicts": null,
+   "source_id": "src_0f865600998aef2b"
+  },
   "study_link_4de619b204cf8d7e": {
    "id": "study_link_4de619b204cf8d7e",
    "product_id": "137",
@@ -6014,6 +8519,18 @@
    "limitations": "특정 감별 상황에 한정된 후향적 판독자 연구 본문에서 제품 확인: Medical Insight+ Brain Hemorrhage.",
    "conflicts": null,
    "source_id": "src_4c18ded819811158"
+  },
+  "study_link_8e05ee51bcc45101": {
+   "id": "study_link_8e05ee51bcc45101",
+   "product_id": "493",
+   "study_id": "study_c7836e10749ff97a",
+   "result": "판독문 대비 음성 일치율(NPA, negative percent agreement)은 94.7%(94.0~95.4%)였음. 양성 일치율(PPA, positive percent agreement)은 양성 정의에 따라 달라, 급성·비미세·비모호 출혈로 한정하면 87.7%(79.2~95.0%)였으나 단순 이분류 표지로는 64.3%(58.8~70.0%)였고 만성 출혈 26.7%, 미세 출혈 39.4%, 두께 10mm 미만 경막하 혈종 51.9%로 낮았음. 최근 두개 내 수술이 있으면 음성 일치율이 57.1%로 떨어졌음.",
+   "sample": "4,000건 선정, 최종 분석 3,928건 (판독문 기준 뇌출혈 280건, 7.1%)",
+   "condition": "후향적 · 미국 2개 병원(Mass General Brigham 소속 대학병원·지역병원) 연속 검사 · 판독문에서 대규모 언어 모델로 뽑은 표지와 기기 출력의 일치도 평가 · 제조사 연구비",
+   "version": "v2.1.8",
+   "limitations": "동료심사 전 사전공개본이며, 기준이 전문가 합의 판독이 아니라 판독문에서 언어 모델이 뽑은 표지여서 민감도·특이도가 아닌 일치율로 해석해야 함. 평가 버전은 FDA(Food and Drug Administration, 미국 식품의약국) 허가 버전과 '유사한' 버전으로 기재됨. 본문 Results의 양성 예측도 49.2%와 Discussion의 47.9%가 서로 다름. [원문 확인 2027-01-01]",
+   "conflicts": "PurpleAI Inc 연구비(연구 설계·원고 작성·투고 결정에 관여, 자료 수집·분석에는 관여하지 않았다고 기재). 저자 2명(TJY, JWC)이 PurpleAI Inc 임원",
+   "source_id": "src_c7836e10749ff97a"
   },
   "study_link_4f1e2fa7094ba24b": {
    "id": "study_link_4f1e2fa7094ba24b",
@@ -6279,6 +8796,42 @@
    "conflicts": null,
    "source_id": "src_881629bc71e69b3a"
   },
+  "study_link_6e253280e394c369": {
+   "id": "study_link_6e253280e394c369",
+   "product_id": "508",
+   "study_id": "study_221b161b2c00d5fa",
+   "result": "치료 종료 시점에 Bayley-Pinneau 방식으로 예측한 성인키의 RMSE (root mean square error, 평균제곱근오차)는 AI 가중 골연령 2.875 cm(R² 0.822), 사람 판독 3.074 cm(0.797), AI 최고확률 골연령 3.082 cm(0.796)였고, 방법 간 절대 오차에 유의차가 없었음(P > 0.99). 치료 시작 시점의 RMSE는 4.055~4.407 cm로 더 컸음. 95% 일치 한계는 치료 시작 시 ±8.85~±9.84 cm, 종료 시 ±5.75~±7.59 cm였음.",
+   "sample": "중추성 성조숙증 여아 122명 (2000년 1월~2022년 11월, 성선자극호르몬 방출호르몬 작용제 2년 이상 치료)",
+   "condition": "후향적 · 단일기관(서울아산병원) · 사람 판독 골연령과 AI 골연령 2종으로 예측한 성인키를 실제 최종 성인키와 비교",
+   "version": "v1.2.2.20230616",
+   "limitations": "단일기관 후향 연구이며 1,254명 중 122명만 포함되어 선택 치우침 가능성이 있고 남아는 분석하지 못함. 개인별 예측 오차 범위가 ±6~10 cm로 넓어 개별 환자 예측에는 주의가 필요함. [원문 확인 2027-01-01]",
+   "conflicts": "이해상충 없음으로 기재. 연구비는 한국보건산업진흥원(보건복지부) 과제. 저자에 제조사 소속 없음",
+   "source_id": "src_221b161b2c00d5fa"
+  },
+  "study_link_cb5e9a84e28f6f35": {
+   "id": "study_link_cb5e9a84e28f6f35",
+   "product_id": "508",
+   "study_id": "study_7028a07b9259dcdb",
+   "result": "예측 성인키 평균은 전문의 남 174.8 cm·여 159.3 cm, AI 남 175.8 cm·여 160.5 cm였고, 조사된 최종 성인키는 남 173 cm·여 160.5 cm였음. Bland-Altman 일치 한계 안에 든 비율은 전문의 93%, AI 78%였고, 저자들은 AI 예측에 전문의 확인이 필요하다고 결론지음. 남아에서 예측과 실제의 차이가 더 컸음.",
+   "sample": "190명 (남 73명, 여 117명. 2012년 성장클리닉 방문 당시 8~12세, 전체 961명 중 조건을 충족한 인원)",
+   "condition": "후향적 · 단일기관(노원을지대병원) · 2012년 전문의 예측과 2021년 AI 예측을 전화로 조사한 최종 성인키와 비교 · 제조사와 무관한 연구팀",
+   "version": null,
+   "limitations": "짧은 서신 형식이며 최종 키는 전화 응답(응답률 약 40%)에 의존해 선택 치우침과 자가 보고 오차가 있음. 전문의 판독(2012년)과 AI 판독(2021년)의 시점이 다르고, 일치 한계 안 비율을 '정확도'로 부른 지표 정의도 통상적이지 않음. [원문 확인 2027-01-01]",
+   "conflicts": "이해상충 없음, 연구비 없음으로 기재. 저자들은 AI 업체가 이 글을 상업적으로 쓰지 말 것을 본문에 적음",
+   "source_id": "src_7028a07b9259dcdb"
+  },
+  "study_link_47deb54dde41c712": {
+   "id": "study_link_47deb54dde41c712",
+   "product_id": "508",
+   "study_id": "study_3b61fb5602246d35",
+   "result": "AI 골연령과 실제 나이의 상관계수는 남 0.85, 여 0.88이었고, 남아에서 골연령이 실제 나이보다 평균 0.21세 낮았으며(p = 0.002) 여아는 유의차가 없었음. 100명 표본에서 AI와 수동 판독 골연령의 ICC (intraclass correlation coefficient, 급내상관계수)는 0.95였음. 성장 급등기에 해당하는 경추 성숙 2단계의 평균 골연령은 남 11.00세·여 10.00세였음.",
+   "sample": "3,118명 (7~18세, 남 1,529명·여 1,589명, 2013년 6월~2021년 9월)",
+   "condition": "후향적 · 2개 치과병원(경희대·부산대) · AI 골연령을 경추 성숙 단계와 셋째 손가락 중간마디뼈 성숙 단계에 대응시킨 관찰 연구 · 제조사와 무관한 연구팀",
+   "version": "v1.0.3",
+   "limitations": "제품을 측정 도구로 쓴 연구라 성능 근거로는 약함(수동 판독 비교는 100명뿐임). 성장 말기 단계 환자가 적고, 이 작업에서는 학술지 누리집 본문을 요약 도구로 읽었으므로 등록 전 수치 재확인을 권함. [원문 확인 2027-01-01]",
+   "conflicts": "이해상충 없음으로 기재. 연구비는 한국연구재단(과학기술정보통신부) 과제",
+   "source_id": "src_3b61fb5602246d35"
+  },
   "study_link_83cd64ac413dbe9f": {
    "id": "study_link_83cd64ac413dbe9f",
    "product_id": "893",
@@ -6398,6 +8951,18 @@
    "limitations": "외부 검증 부족. 단기 예측의 높은 AUC는 이미 진행 중인 질환이 반영됐을 가능성 있음.",
    "conflicts": null,
    "source_id": "src_5119743dbdc07f71"
+  },
+  "study_link_8d35095a7418315d": {
+   "id": "study_link_8d35095a7418315d",
+   "product_id": "655",
+   "study_id": "study_d84bf80b47a4eaa1",
+   "result": "반복 검진 자료를 쓴 딥러닝(RNN-LSTM, recurrent neural network-long short-term memory, 순환 신경망 장단기 기억) 모델의 심혈관질환 예측 C-통계량은 내부 검증 남 0.896(0.886~0.907)·여 0.921(0.908~0.934), 국내 외부 검증 남 0.868(0.860~0.876)·여 0.889(0.876~0.898), Rotterdam 외부 검증 남 0.860(0.824~0.897)·여 0.867(0.830~0.903). Cox 회귀모형 대비 순재분류지수(NRI)는 내부 남 24.8%·여 29.0%, Rotterdam 남 36.9%·여 31.8%.",
+   "sample": "개발 412,030명(건보공단 검진 코호트 NHIS-HEALS) / 외부 검증 178,875명(NHIS-NSC), 4,296명(Rotterdam Study)",
+   "condition": "후향적 코호트 · 모델 개발과 내부 검증 및 외부 검증 2건(국내 건보공단 표본 코호트, 네덜란드 Rotterdam Study) · 제조사 소속 저자 참여",
+   "version": null,
+   "limitations": "심혈관질환 모델만 해당하며 제품의 10개 질환 전체 성능이 아님. 보정도(calibration) 평가와 실제 사용 환경에서의 검증은 제시되지 않음. [원문 확인 2027-01-01]",
+   "conflicts": "저자 채명훈이 Selvas AI 직원이며, 논문은 Selvas AI가 딥러닝 모델 개발에 기여했다고 기재함. 연구비는 정보통신기획평가원(IITP) 과제(2017-0-00255, 2018-0-00861). ClinicalTrials.gov NCT02931500",
+   "source_id": "src_d84bf80b47a4eaa1"
   }
  },
  "metrics": {
@@ -8416,6 +10981,84 @@
    "label": "Quantitative Imaging in Medicine and Surgery",
    "availability": "linked"
   },
+  "src_cd6598c6f8c148cf": {
+   "id": "src_cd6598c6f8c148cf",
+   "url": "https://doi.org/10.1590/1516-3180.2022.0130.r1.29042022",
+   "label": "São Paulo Medical Journal",
+   "availability": "linked"
+  },
+  "src_50bf50fe97a8f71e": {
+   "id": "src_50bf50fe97a8f71e",
+   "url": "https://doi.org/10.1371/journal.pone.0274583",
+   "label": "PLOS ONE",
+   "availability": "linked"
+  },
+  "src_62ff73a98271d659": {
+   "id": "src_62ff73a98271d659",
+   "url": "https://doi.org/10.1016/j.ejmp.2024.103344",
+   "label": "Physica Medica",
+   "availability": "linked"
+  },
+  "src_bfeed5913159c2f9": {
+   "id": "src_bfeed5913159c2f9",
+   "url": "https://doi.org/10.1136/thorax-2024-221662",
+   "label": "Thorax",
+   "availability": "linked"
+  },
+  "src_890e0e53d8339b4e": {
+   "id": "src_890e0e53d8339b4e",
+   "url": "https://doi.org/10.1016/j.ejrad.2025.112290",
+   "label": "European Journal of Radiology",
+   "availability": "linked"
+  },
+  "src_65e2b1437d056d03": {
+   "id": "src_65e2b1437d056d03",
+   "url": "https://doi.org/10.3390/cancers17121956",
+   "label": "Cancers",
+   "availability": "linked"
+  },
+  "src_8ccc88fded773459": {
+   "id": "src_8ccc88fded773459",
+   "url": "https://doi.org/10.4274/dir.2024.242835",
+   "label": "Diagnostic and Interventional Radiology",
+   "availability": "linked"
+  },
+  "src_04707c25aa7a5cd6": {
+   "id": "src_04707c25aa7a5cd6",
+   "url": "https://doi.org/10.1007/s00330-025-11949-8",
+   "label": "European Radiology",
+   "availability": "linked"
+  },
+  "src_af43c7ab92d77429": {
+   "id": "src_af43c7ab92d77429",
+   "url": "https://doi.org/10.3348/kjr.2025.1681",
+   "label": "Korean Journal of Radiology",
+   "availability": "linked"
+  },
+  "src_65f5ff29d3e00d42": {
+   "id": "src_65f5ff29d3e00d42",
+   "url": "https://doi.org/10.1002/acm2.70480",
+   "label": "Journal of Applied Clinical Medical Physics",
+   "availability": "linked"
+  },
+  "src_9fc85babd3cbf638": {
+   "id": "src_9fc85babd3cbf638",
+   "url": "https://doi.org/10.3346/jkms.2026.41.e208",
+   "label": "Journal of Korean Medical Science",
+   "availability": "linked"
+  },
+  "src_cd7aa0ed0748c5a6": {
+   "id": "src_cd7aa0ed0748c5a6",
+   "url": "https://doi.org/10.3389/fmed.2026.1806511",
+   "label": "Frontiers in Medicine",
+   "availability": "linked"
+  },
+  "src_f847f779cfea5fde": {
+   "id": "src_f847f779cfea5fde",
+   "url": "https://doi.org/10.1007/s00330-026-12745-8",
+   "label": "European Radiology",
+   "availability": "linked"
+  },
   "src_d92c5f2f76801a82": {
    "id": "src_d92c5f2f76801a82",
    "url": "https://emedi.mfds.go.kr/brd/MNU30115",
@@ -8950,6 +11593,186 @@
    "label": "Radiology",
    "availability": "linked"
   },
+  "src_6b3395717ad12801": {
+   "id": "src_6b3395717ad12801",
+   "url": "https://doi.org/10.1183/23120541.00215-2026",
+   "label": "ERJ Open Research",
+   "availability": "linked"
+  },
+  "src_2eeb4a3e3b8dabf9": {
+   "id": "src_2eeb4a3e3b8dabf9",
+   "url": "https://doi.org/10.1093/annalsats/aaoag011",
+   "label": "Annals of the American Thoracic Society",
+   "availability": "linked"
+  },
+  "src_34e97e62c684557c": {
+   "id": "src_34e97e62c684557c",
+   "url": "https://doi.org/10.1016/s2589-7500(21)00116-3",
+   "label": "The Lancet Digital Health",
+   "availability": "linked"
+  },
+  "src_d85e8431e04594e1": {
+   "id": "src_d85e8431e04594e1",
+   "url": "https://doi.org/10.1136/bmjph-2026-005566",
+   "label": "BMJ Public Health",
+   "availability": "linked"
+  },
+  "src_bbb86c3957f80d97": {
+   "id": "src_bbb86c3957f80d97",
+   "url": "https://doi.org/10.1093/cid/ciae528",
+   "label": "Clinical Infectious Diseases",
+   "availability": "linked"
+  },
+  "src_3a3a8ba5d8d9306d": {
+   "id": "src_3a3a8ba5d8d9306d",
+   "url": "https://doi.org/10.1016/s2213-2600(26)00056-1",
+   "label": "The Lancet Respiratory Medicine",
+   "availability": "linked"
+  },
+  "src_ffcf81253dd6b500": {
+   "id": "src_ffcf81253dd6b500",
+   "url": "https://doi.org/10.1186/s12879-025-11835-0",
+   "label": "BMC Infectious Diseases",
+   "availability": "linked"
+  },
+  "src_57a1dfaedad8883c": {
+   "id": "src_57a1dfaedad8883c",
+   "url": "https://doi.org/10.1093/ofid/ofag699",
+   "label": "Open Forum Infectious Diseases",
+   "availability": "linked"
+  },
+  "src_f22b085f22585ee4": {
+   "id": "src_f22b085f22585ee4",
+   "url": "https://doi.org/10.1101/2022.01.24.22269730",
+   "label": "medRxiv preprint (사전논문)",
+   "availability": "linked"
+  },
+  "src_0f57123472564da7": {
+   "id": "src_0f57123472564da7",
+   "url": "https://doi.org/10.21203/rs.3.rs-7739612/v1",
+   "label": "Research Square preprint (사전논문)",
+   "availability": "linked"
+  },
+  "src_7da91843d4b736b7": {
+   "id": "src_7da91843d4b736b7",
+   "url": "https://doi.org/10.1016/j.ijmedinf.2023.105159",
+   "label": "International Journal of Medical Informatics",
+   "availability": "linked"
+  },
+  "src_6ac3cf2577ed8378": {
+   "id": "src_6ac3cf2577ed8378",
+   "url": "https://doi.org/10.1038/s41598-023-47146-0",
+   "label": "Scientific Reports",
+   "availability": "linked"
+  },
+  "src_f05f9e28958eb508": {
+   "id": "src_f05f9e28958eb508",
+   "url": "https://doi.org/10.3348/jksr.2025.0071",
+   "label": "Journal of the Korean Society of Radiology",
+   "availability": "linked"
+  },
+  "src_279a01dad7bd8188": {
+   "id": "src_279a01dad7bd8188",
+   "url": "https://doi.org/10.1136/bmjopen-2025-111127",
+   "label": "BMJ Open",
+   "availability": "linked"
+  },
+  "src_7af9182e25955a21": {
+   "id": "src_7af9182e25955a21",
+   "url": "https://doi.org/10.2196/103006",
+   "label": "Journal of Medical Internet Research",
+   "availability": "linked"
+  },
+  "src_e907c0f50483a11e": {
+   "id": "src_e907c0f50483a11e",
+   "url": "https://doi.org/10.2196/92181",
+   "label": "Journal of Medical Internet Research",
+   "availability": "linked"
+  },
+  "src_c651b20c10b8ce6a": {
+   "id": "src_c651b20c10b8ce6a",
+   "url": "https://doi.org/10.3348/kjr.2023.0255",
+   "label": "Korean Journal of Radiology",
+   "availability": "linked"
+  },
+  "src_8917e782a8bb65d4": {
+   "id": "src_8917e782a8bb65d4",
+   "url": "https://doi.org/10.1371/journal.pone.0264383",
+   "label": "PLOS ONE",
+   "availability": "linked"
+  },
+  "src_31558fc774571e6f": {
+   "id": "src_31558fc774571e6f",
+   "url": "https://doi.org/10.21037/qims-24-160",
+   "label": "Quantitative Imaging in Medicine and Surgery",
+   "availability": "linked"
+  },
+  "src_70aa0c79c19e5589": {
+   "id": "src_70aa0c79c19e5589",
+   "url": "https://doi.org/10.21037/tlcr-24-745",
+   "label": "Translational Lung Cancer Research",
+   "availability": "linked"
+  },
+  "src_4132117df8f845b2": {
+   "id": "src_4132117df8f845b2",
+   "url": "https://doi.org/10.1038/s41598-023-47194-6",
+   "label": "Scientific Reports",
+   "availability": "linked"
+  },
+  "src_f4006daa7922be5a": {
+   "id": "src_f4006daa7922be5a",
+   "url": "https://doi.org/10.3348/kjr.2022.0548",
+   "label": "Korean Journal of Radiology",
+   "availability": "linked"
+  },
+  "src_9898afcfa5b11103": {
+   "id": "src_9898afcfa5b11103",
+   "url": "https://doi.org/10.3390/diagnostics15202639",
+   "label": "Diagnostics",
+   "availability": "linked"
+  },
+  "src_dda99cfa08706214": {
+   "id": "src_dda99cfa08706214",
+   "url": "https://doi.org/10.2174/0115734056407511250904090252",
+   "label": "Current Medical Imaging",
+   "availability": "linked"
+  },
+  "src_55259710bfe0f94a": {
+   "id": "src_55259710bfe0f94a",
+   "url": "https://doi.org/10.3390/diagnostics12061465",
+   "label": "Diagnostics",
+   "availability": "linked"
+  },
+  "src_b476a82c6565dc06": {
+   "id": "src_b476a82c6565dc06",
+   "url": "https://doi.org/10.1038/s41598-024-65488-1",
+   "label": "Scientific Reports",
+   "availability": "linked"
+  },
+  "src_3992b716ee8492b0": {
+   "id": "src_3992b716ee8492b0",
+   "url": "https://doi.org/10.1038/s41598-026-42378-2",
+   "label": "Scientific Reports",
+   "availability": "linked"
+  },
+  "src_1c71280fb536773c": {
+   "id": "src_1c71280fb536773c",
+   "url": "https://doi.org/10.3349/ymj.2026.0883",
+   "label": "Yonsei Medical Journal",
+   "availability": "linked"
+  },
+  "src_d1d27612483695f2": {
+   "id": "src_d1d27612483695f2",
+   "url": "https://doi.org/10.3390/bioengineering12101054",
+   "label": "Bioengineering",
+   "availability": "linked"
+  },
+  "src_6565383e3007cd84": {
+   "id": "src_6565383e3007cd84",
+   "url": "https://doi.org/10.3390/jcm12185852",
+   "label": "Journal of Clinical Medicine",
+   "availability": "linked"
+  },
   "src_ac60a97824c7c043": {
    "id": "src_ac60a97824c7c043",
    "url": "https://doi.org/10.3390/s22135007",
@@ -9184,6 +12007,12 @@
    "label": "ECR 2026",
    "availability": "linked"
   },
+  "src_387c6341c850986b": {
+   "id": "src_387c6341c850986b",
+   "url": "https://doi.org/10.1186/s13244-023-01497-4",
+   "label": "Insights into Imaging",
+   "availability": "linked"
+  },
   "src_132ffcdd68154d86": {
    "id": "src_132ffcdd68154d86",
    "url": "https://doi.org/10.1007/s00330-019-06532-x",
@@ -9278,6 +12107,18 @@
    "id": "src_d53e025bf9e55abd",
    "url": "https://www.mdpi.com/2072-6694/18/3/536",
    "label": "Cancers",
+   "availability": "linked"
+  },
+  "src_e6a7826e664499e6": {
+   "id": "src_e6a7826e664499e6",
+   "url": "https://doi.org/10.46268/jsu.2025.12.2.36",
+   "label": "Journal of Surgical Ultrasound",
+   "availability": "linked"
+  },
+  "src_06958cf5cb2d6ca1": {
+   "id": "src_06958cf5cb2d6ca1",
+   "url": "https://doi.org/10.1200/jco.2026.44.16_suppl.e12552",
+   "label": "ASCO Annual Meeting 2026 (학회 초록, Journal of Clinical Oncology 44권 16호 부록)",
    "availability": "linked"
   },
   "src_6cf557dfd5f01019": {
@@ -9428,6 +12269,18 @@
    "id": "src_c008115367794ee2",
    "url": "https://www.lunit.io/ko/publication/application-of-artificial-intelligence-based-computer-assisted-diagnosis-on-synthetic-mammograms-from-breast-tomosynthesis-comparison-with-digital-mammograms/",
    "label": "European Radiology",
+   "availability": "linked"
+  },
+  "src_6c4343db86b2a75c": {
+   "id": "src_6c4343db86b2a75c",
+   "url": "https://doi.org/10.1007/s00423-026-04116-0",
+   "label": "Langenbeck's Archives of Surgery",
+   "availability": "linked"
+  },
+  "src_a76971627da35e8f": {
+   "id": "src_a76971627da35e8f",
+   "url": "https://doi.org/10.1016/j.jacr.2026.04.023",
+   "label": "Journal of the American College of Radiology",
    "availability": "linked"
   },
   "src_7e180e4357cab463": {
@@ -9778,6 +12631,222 @@
    "label": "Scientific Reports",
    "availability": "linked"
   },
+  "src_c68d364b09b7355e": {
+   "id": "src_c68d364b09b7355e",
+   "url": "https://doi.org/10.3390/diagnostics16070984",
+   "label": "Diagnostics",
+   "availability": "linked"
+  },
+  "src_6d3c53189678b748": {
+   "id": "src_6d3c53189678b748",
+   "url": "https://doi.org/10.3390/diagnostics13010117",
+   "label": "Diagnostics",
+   "availability": "linked"
+  },
+  "src_405f5820a3c4a36d": {
+   "id": "src_405f5820a3c4a36d",
+   "url": "https://doi.org/10.7759/cureus.101466",
+   "label": "Cureus",
+   "availability": "linked"
+  },
+  "src_3449d40e318b26ce": {
+   "id": "src_3449d40e318b26ce",
+   "url": "https://doi.org/10.1245/s10434-026-19348-z",
+   "label": "Annals of Surgical Oncology",
+   "availability": "linked"
+  },
+  "src_32b73d05d82b82a9": {
+   "id": "src_32b73d05d82b82a9",
+   "url": "https://doi.org/10.3390/tomography11070072",
+   "label": "Tomography",
+   "availability": "linked"
+  },
+  "src_e7f401b778fe8f1a": {
+   "id": "src_e7f401b778fe8f1a",
+   "url": "https://doi.org/10.3390/diagnostics15111368",
+   "label": "Diagnostics",
+   "availability": "linked"
+  },
+  "src_26d99cc628f236f5": {
+   "id": "src_26d99cc628f236f5",
+   "url": "https://doi.org/10.1038/s41746-025-01623-0",
+   "label": "NPJ Digital Medicine",
+   "availability": "linked"
+  },
+  "src_bb12379d567bfe31": {
+   "id": "src_bb12379d567bfe31",
+   "url": "https://doi.org/10.1007/s00330-026-12579-4",
+   "label": "European Radiology",
+   "availability": "linked"
+  },
+  "src_be768c1db45ba96b": {
+   "id": "src_be768c1db45ba96b",
+   "url": "https://doi.org/10.1007/s00330-026-12689-z",
+   "label": "European Radiology",
+   "availability": "linked"
+  },
+  "src_bb901205a8fd0b8a": {
+   "id": "src_bb901205a8fd0b8a",
+   "url": "https://doi.org/10.2196/48123",
+   "label": "JMIR AI",
+   "availability": "linked"
+  },
+  "src_9dec776079ce5d82": {
+   "id": "src_9dec776079ce5d82",
+   "url": "https://doi.org/10.1007/s00330-023-10514-5",
+   "label": "European Radiology",
+   "availability": "linked"
+  },
+  "src_b0c4c2e1d381cbee": {
+   "id": "src_b0c4c2e1d381cbee",
+   "url": "https://doi.org/10.1038/s41416-026-03465-3",
+   "label": "British Journal of Cancer",
+   "availability": "linked"
+  },
+  "src_13e79d401787fa1e": {
+   "id": "src_13e79d401787fa1e",
+   "url": "https://doi.org/10.1007/s00330-025-11733-8",
+   "label": "European Radiology",
+   "availability": "linked"
+  },
+  "src_33595da66c2d7f99": {
+   "id": "src_33595da66c2d7f99",
+   "url": "https://doi.org/10.1038/s41598-025-31065-3",
+   "label": "Scientific Reports",
+   "availability": "linked"
+  },
+  "src_fd5f84b4be9a95ad": {
+   "id": "src_fd5f84b4be9a95ad",
+   "url": "https://doi.org/10.4048/jbc.2023.26.e39",
+   "label": "Journal of Breast Cancer",
+   "availability": "linked"
+  },
+  "src_c5e4b7c59211e5ab": {
+   "id": "src_c5e4b7c59211e5ab",
+   "url": "https://doi.org/10.1016/j.ejro.2023.100545",
+   "label": "European Journal of Radiology Open",
+   "availability": "linked"
+  },
+  "src_bcc4154fbc09d4d5": {
+   "id": "src_bcc4154fbc09d4d5",
+   "url": "https://doi.org/10.3390/life14111449",
+   "label": "Life",
+   "availability": "linked"
+  },
+  "src_524359d3b789c676": {
+   "id": "src_524359d3b789c676",
+   "url": "https://doi.org/10.1186/s13244-024-01673-0",
+   "label": "Insights into Imaging",
+   "availability": "linked"
+  },
+  "src_166b6ed32b94cee5": {
+   "id": "src_166b6ed32b94cee5",
+   "url": "https://doi.org/10.1016/j.ejro.2023.100509",
+   "label": "European Journal of Radiology Open",
+   "availability": "linked"
+  },
+  "src_57eec3e872989ae9": {
+   "id": "src_57eec3e872989ae9",
+   "url": "https://doi.org/10.3348/kjr.2023.0907",
+   "label": "Korean Journal of Radiology",
+   "availability": "linked"
+  },
+  "src_7e3d18d6ce17430d": {
+   "id": "src_7e3d18d6ce17430d",
+   "url": "https://doi.org/10.1007/s00330-026-12997-4",
+   "label": "European Radiology",
+   "availability": "linked"
+  },
+  "src_f01beed31318bff8": {
+   "id": "src_f01beed31318bff8",
+   "url": "https://doi.org/10.1007/s44502-026-00009-6",
+   "label": "European Radiology Breast",
+   "availability": "linked"
+  },
+  "src_4ebd3a7caff37d99": {
+   "id": "src_4ebd3a7caff37d99",
+   "url": "https://doi.org/10.3348/kjr.2024.0664",
+   "label": "Korean Journal of Radiology",
+   "availability": "linked"
+  },
+  "src_fab20b7e6c808887": {
+   "id": "src_fab20b7e6c808887",
+   "url": "https://doi.org/10.1007/s10278-025-01432-7",
+   "label": "Journal of Imaging Informatics in Medicine",
+   "availability": "linked"
+  },
+  "src_05a7fa5becd51654": {
+   "id": "src_05a7fa5becd51654",
+   "url": "https://doi.org/10.1259/bjro.20220018",
+   "label": "BJR Open",
+   "availability": "linked"
+  },
+  "src_615e6a40d2326e6e": {
+   "id": "src_615e6a40d2326e6e",
+   "url": "https://doi.org/10.4048/jbc.2024.0101",
+   "label": "Journal of Breast Cancer",
+   "availability": "linked"
+  },
+  "src_418e1028e5f5d99c": {
+   "id": "src_418e1028e5f5d99c",
+   "url": "https://doi.org/10.1007/s10278-021-00555-x",
+   "label": "Journal of Digital Imaging",
+   "availability": "linked"
+  },
+  "src_48488747feec3071": {
+   "id": "src_48488747feec3071",
+   "url": "https://doi.org/10.1177/02841851241257794",
+   "label": "Acta Radiologica",
+   "availability": "linked"
+  },
+  "src_312a40945cd0d029": {
+   "id": "src_312a40945cd0d029",
+   "url": "https://doi.org/10.1111/1754-9485.70146",
+   "label": "Journal of Medical Imaging and Radiation Oncology",
+   "availability": "linked"
+  },
+  "src_3607b75b73ace972": {
+   "id": "src_3607b75b73ace972",
+   "url": "https://doi.org/10.1016/j.acra.2023.12.006",
+   "label": "Academic Radiology",
+   "availability": "linked"
+  },
+  "src_2a8bc378125e25db": {
+   "id": "src_2a8bc378125e25db",
+   "url": "https://doi.org/10.1177/15581551261503778",
+   "label": "Breast Disease",
+   "availability": "linked"
+  },
+  "src_a6993f8466e2d39f": {
+   "id": "src_a6993f8466e2d39f",
+   "url": "https://doi.org/10.1186/s43055-023-01129-3",
+   "label": "Egyptian Journal of Radiology and Nuclear Medicine",
+   "availability": "linked"
+  },
+  "src_6caf9f9d9169e44e": {
+   "id": "src_6caf9f9d9169e44e",
+   "url": "https://doi.org/10.1186/s43055-023-01136-4",
+   "label": "Egyptian Journal of Radiology and Nuclear Medicine",
+   "availability": "linked"
+  },
+  "src_d74175cb1a0d0ec1": {
+   "id": "src_d74175cb1a0d0ec1",
+   "url": "https://doi.org/10.1186/s43055-023-01166-y",
+   "label": "Egyptian Journal of Radiology and Nuclear Medicine",
+   "availability": "linked"
+  },
+  "src_2b227ccbd0497550": {
+   "id": "src_2b227ccbd0497550",
+   "url": "https://doi.org/10.1186/s43055-024-01272-5",
+   "label": "Egyptian Journal of Radiology and Nuclear Medicine",
+   "availability": "linked"
+  },
+  "src_06d1a6e0749b7ed8": {
+   "id": "src_06d1a6e0749b7ed8",
+   "url": "https://doi.org/10.1186/s43055-025-01636-5",
+   "label": "Egyptian Journal of Radiology and Nuclear Medicine",
+   "availability": "linked"
+  },
   "src_3c2e8cc04d73c440": {
    "id": "src_3c2e8cc04d73c440",
    "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K211678",
@@ -9886,6 +12955,108 @@
    "label": "BMJ Digital Health & AI",
    "availability": "linked"
   },
+  "src_4c79534751135841": {
+   "id": "src_4c79534751135841",
+   "url": "https://doi.org/10.3348/kjr.2021.0148",
+   "label": "Korean Journal of Radiology",
+   "availability": "linked"
+  },
+  "src_c0ac9194153289ac": {
+   "id": "src_c0ac9194153289ac",
+   "url": "https://doi.org/10.21037/qims-22-835",
+   "label": "Quantitative Imaging in Medicine and Surgery",
+   "availability": "linked"
+  },
+  "src_1be565c20dffd7d2": {
+   "id": "src_1be565c20dffd7d2",
+   "url": "https://doi.org/10.3348/kjr.2025.0177",
+   "label": "Korean Journal of Radiology",
+   "availability": "linked"
+  },
+  "src_f33698f9b3d9f31d": {
+   "id": "src_f33698f9b3d9f31d",
+   "url": "https://doi.org/10.1097/mca.0000000000001244",
+   "label": "Coronary Artery Disease",
+   "availability": "linked"
+  },
+  "src_4304f50f706706fe": {
+   "id": "src_4304f50f706706fe",
+   "url": "https://doi.org/10.3390/diagnostics12081876",
+   "label": "Diagnostics",
+   "availability": "linked"
+  },
+  "src_92619e0baa4bfb53": {
+   "id": "src_92619e0baa4bfb53",
+   "url": "https://doi.org/10.1038/s41598-022-20005-0",
+   "label": "Scientific Reports",
+   "availability": "linked"
+  },
+  "src_bdc7065190fc645d": {
+   "id": "src_bdc7065190fc645d",
+   "url": "https://doi.org/10.1016/j.breast.2022.07.003",
+   "label": "The Breast",
+   "availability": "linked"
+  },
+  "src_f80fbbe370057b6b": {
+   "id": "src_f80fbbe370057b6b",
+   "url": "https://doi.org/10.1371/journal.pone.0285593",
+   "label": "PLOS ONE",
+   "availability": "linked"
+  },
+  "src_8f745cc29738c77d": {
+   "id": "src_8f745cc29738c77d",
+   "url": "https://doi.org/10.1097/rti.0000000000000698",
+   "label": "Journal of Thoracic Imaging",
+   "availability": "linked"
+  },
+  "src_2b6fc68fba81090c": {
+   "id": "src_2b6fc68fba81090c",
+   "url": "https://doi.org/10.1016/j.lungcan.2023.107387",
+   "label": "Lung Cancer",
+   "availability": "linked"
+  },
+  "src_5bee39852cfc8fea": {
+   "id": "src_5bee39852cfc8fea",
+   "url": "https://doi.org/10.1016/j.jtocrr.2025.100788",
+   "label": "JTO Clinical and Research Reports",
+   "availability": "linked"
+  },
+  "src_618bf32fcabd13cf": {
+   "id": "src_618bf32fcabd13cf",
+   "url": "https://doi.org/10.1016/j.jaccao.2023.08.007",
+   "label": "JACC: CardioOncology",
+   "availability": "linked"
+  },
+  "src_03bcec1e2a62b900": {
+   "id": "src_03bcec1e2a62b900",
+   "url": "https://doi.org/10.1016/j.adro.2025.101911",
+   "label": "Advances in Radiation Oncology",
+   "availability": "linked"
+  },
+  "src_a6d921f5006569a3": {
+   "id": "src_a6d921f5006569a3",
+   "url": "https://doi.org/10.1093/eurjpc/zwae323",
+   "label": "European Journal of Preventive Cardiology",
+   "availability": "linked"
+  },
+  "src_31e4bd997f4419ca": {
+   "id": "src_31e4bd997f4419ca",
+   "url": "https://doi.org/10.1016/j.ctro.2025.101069",
+   "label": "Clinical and Translational Radiation Oncology",
+   "availability": "linked"
+  },
+  "src_627b4f392599b83f": {
+   "id": "src_627b4f392599b83f",
+   "url": "https://doi.org/10.1007/s00330-026-12677-3",
+   "label": "European Radiology",
+   "availability": "linked"
+  },
+  "src_25902980876ddc2e": {
+   "id": "src_25902980876ddc2e",
+   "url": "https://doi.org/10.1007/s00330-026-12390-1",
+   "label": "European Radiology",
+   "availability": "linked"
+  },
   "src_b3a75e5cff5321bc": {
    "id": "src_b3a75e5cff5321bc",
    "url": "https://doi.org/10.3389/fonc.2022.989250",
@@ -9922,12 +13093,6 @@
    "label": "FDA 510(k) Premarket Notification Database",
    "availability": "linked"
   },
-  "src_4c79534751135841": {
-   "id": "src_4c79534751135841",
-   "url": "https://doi.org/10.3348/kjr.2021.0148",
-   "label": "논문 (Korean J Radiol 2021)",
-   "availability": "linked"
-  },
   "src_db9430282da1d9c5": {
    "id": "src_db9430282da1d9c5",
    "url": "https://corelinesoft.com/en-us/aview/cardiovascular/cac/",
@@ -9950,6 +13115,18 @@
    "id": "src_9b9ae3143b1a8c76",
    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8211689/",
    "label": "Scientific Reports",
+   "availability": "linked"
+  },
+  "src_09d6040cd80e529d": {
+   "id": "src_09d6040cd80e529d",
+   "url": "https://doi.org/10.1016/j.hroo.2026.07.009",
+   "label": "Heart Rhythm O2",
+   "availability": "linked"
+  },
+  "src_0c3b8f76f1f6c0b4": {
+   "id": "src_0c3b8f76f1f6c0b4",
+   "url": "https://doi.org/10.1093/europace/euag105.1204",
+   "label": "Europace 28 (Supplement_1), EHRA 2026 (학회 초록)",
    "availability": "linked"
   },
   "src_e8a8c73750090783": {
@@ -9986,12 +13163,6 @@
    "id": "src_f9897e05fdb4feac",
    "url": "https://clinicaltrials.gov/study/NCT05725187",
    "label": "Prospective Validation of AI-based Prediction Algorithm for Paroxysmal AF (NCT05725187)",
-   "availability": "linked"
-  },
-  "src_09d6040cd80e529d": {
-   "id": "src_09d6040cd80e529d",
-   "url": "https://doi.org/10.1016/j.hroo.2026.07.009",
-   "label": "DEEP-AF: SmartECG-AFrisk 활용군 vs 통상 진료군 다기관 무작위 임상 프로토콜 (Heart Rhythm O2 2026, 목표 1,230명·13개 병원, NCT07173673)",
    "availability": "linked"
   },
   "src_46d50282675d3d34": {
@@ -10052,6 +13223,12 @@
    "id": "src_6067b9bf31dc06a2",
    "url": "https://academic.oup.com/europace/article/25/Supplement_1/euad122.614/7177126",
    "label": "EP Europace (학회 초록)",
+   "availability": "linked"
+  },
+  "src_b96bb06bc40528e5": {
+   "id": "src_b96bb06bc40528e5",
+   "url": "https://doi.org/10.2196/105695",
+   "label": "Journal of Medical Internet Research",
    "availability": "linked"
   },
   "src_50aafa3f1af61c9f": {
@@ -10180,6 +13357,12 @@
    "label": "진행 중",
    "availability": "linked"
   },
+  "src_dc945c70443bc84e": {
+   "id": "src_dc945c70443bc84e",
+   "url": "https://doi.org/10.1002/dad2.70454",
+   "label": "Alzheimer's & Dementia: Diagnosis, Assessment & Disease Monitoring",
+   "availability": "linked"
+  },
   "src_7f61ac94505fd531": {
    "id": "src_7f61ac94505fd531",
    "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K231642",
@@ -10306,6 +13489,12 @@
    "label": "Radiology",
    "availability": "linked"
   },
+  "src_0f865600998aef2b": {
+   "id": "src_0f865600998aef2b",
+   "url": "https://doi.org/10.3174/ajnr.a9741",
+   "label": "AJNR American Journal of Neuroradiology",
+   "availability": "linked"
+  },
   "src_eff9274e5b43bf93": {
    "id": "src_eff9274e5b43bf93",
    "url": "https://doi.org/10.3174/ajnr.a8585",
@@ -10412,6 +13601,12 @@
    "id": "src_4c18ded819811158",
    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11116413/",
    "label": "Scientific Reports",
+   "availability": "linked"
+  },
+  "src_c7836e10749ff97a": {
+   "id": "src_c7836e10749ff97a",
+   "url": "https://doi.org/10.64898/2026.11.25.26368956",
+   "label": "medRxiv preprint (사전논문)",
    "availability": "linked"
   },
   "src_3fb54e3286a07b6e": {
@@ -10594,6 +13789,24 @@
    "label": "Children",
    "availability": "linked"
   },
+  "src_221b161b2c00d5fa": {
+   "id": "src_221b161b2c00d5fa",
+   "url": "https://doi.org/10.3348/kjr.2025.1221",
+   "label": "Korean Journal of Radiology",
+   "availability": "linked"
+  },
+  "src_7028a07b9259dcdb": {
+   "id": "src_7028a07b9259dcdb",
+   "url": "https://doi.org/10.3345/cep.2022.01116",
+   "label": "Clinical and Experimental Pediatrics (편집인에게 보내는 글, 자료 포함)",
+   "availability": "linked"
+  },
+  "src_3b61fb5602246d35": {
+   "id": "src_3b61fb5602246d35",
+   "url": "https://doi.org/10.5933/jkapd.2023.50.1.89",
+   "label": "The Journal of the Korean Academy of Pediatric Dentistry",
+   "availability": "linked"
+  },
   "src_ba24e4d61b1862cc": {
    "id": "src_ba24e4d61b1862cc",
    "url": "mfds/508_18-360.pdf",
@@ -10748,6 +13961,12 @@
    "id": "src_5119743dbdc07f71",
    "url": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0222809",
    "label": "PLOS ONE",
+   "availability": "linked"
+  },
+  "src_d84bf80b47a4eaa1": {
+   "id": "src_d84bf80b47a4eaa1",
+   "url": "https://doi.org/10.4070/kcj.2019.0105",
+   "label": "Korean Circulation Journal",
    "availability": "linked"
   },
   "src_991ab47bf13bd62a": {

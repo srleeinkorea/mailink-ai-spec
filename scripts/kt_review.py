@@ -32,6 +32,8 @@ def design_type(s):
         return 'META'
     if re.search(r'sample size for a randomi[sz]ed', text, re.I):
         return 'RET'
+    if re.search(r'설계 논문|연구 계획서', text):  # 결과가 아직 없는 시험 계획은 RCT로 세지 않음
+        return 'PRO'
     if re.search(r'RCT|randomi[sz]ed controlled|무작위.*(대조|시험)', text, re.I) and not re.search(r'비무작위|non.random', text, re.I):
         return 'RCT'
     if re.search(r'prospective|전향', text, re.I):
