@@ -49,7 +49,7 @@ site:
   kit: prompts/evidence-hub-kit         # Agent Kit 위치 (.evidence-kit 대신)
 
 style:
-  tone: {screen: "-습니다", internal_doc: "-함"}   # 화면 문체 / 내부 문서 문체
+  tone: {screen: "-함", internal_doc: "-함"}   # 화면·내부 문서 모두 명사형 종결(-함/-음/-임), 따로 지시한 경우만 예외
   abbreviations: full_name    # 약어 옆에 정식 명칭 병기 (헌장 6장)
 
 brief:
